@@ -1,0 +1,178 @@
+{
+  "id": "world-vfr-great-lakes",
+  "countries": ["TZ", "BI", "RW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Rwanda and Burundi: Where the Rain Decides",
+    "uk": "Руанда й Бурунді: Там, де дощ обирає шлях"
+  },
+  "summary": {
+    "en": "A hydrologist from Bujumbura and her cousin, a pilot from Kigali, fly along the mountain spine that splits the rain of Central Africa between the Congo and the Nile. Nine legs from Lake Tanganyika over the springs of the Nile, Lake Kivu and the Virunga volcanoes to the Kagera and the lakes of northern Burundi.",
+    "uk": "Гідрологиня з Бужумбури та її двоюрідний брат, пілот із Кігалі, летять уздовж гірського хребта, що ділить дощі Центральної Африки між Конго й Нілом. Дев'ять етапів — від озера Танганьїка над витоками Нілу, озером Ківу й вулканами Вірунга до Кагери й озер північного Бурунді."
+  },
+  "story": {
+    "en": "Along the western edge of Rwanda and Burundi runs a line you cannot see on the ground: the Congo–Nile Divide. It follows the crest of the mountains, through the rainforests of Nyungwe and Kibira, and it decides the fate of every drop of rain. Water that falls to the west runs down to Lake Kivu, the Rusizi and Lake Tanganyika, and in the end reaches the Atlantic through the Congo. Water that falls to the east gathers in the Akanyaru, the Ruvubu and the Kagera, flows into Lake Victoria and travels down the Nile to the Mediterranean. Two raindrops landing a metre apart may end up six thousand kilometres from each other.\n\nAngélique studies this line for a living. She is a hydrologist in Bujumbura, measuring how the forests on the crest feed the rivers on both sides, and this season she needs water samples from both basins, taken in the same week. Her cousin Eric flies a high-wing four-seater out of Kigali for a charter company and has, after some family pressure, agreed to be her pilot.\n\nThey begin outside both countries, at Kigoma on Lake Tanganyika in Tanzania, near Ujiji, where Henry Morton Stanley found David Livingstone in November 1871. From there they climb into Burundi to the southernmost spring of the Nile, cross the divide again and again, follow Lake Kivu north to the volcanoes, and finish where the eastern waters meet: the Kagera at Rusumo and the lakes of Kirundo. In her notebook Angélique keeps two columns, *Congo* and *Nile*. Help her fill both.",
+    "uk": "Уздовж західного краю Руанди й Бурунді проходить лінія, якої не видно на землі: вододіл Конго й Нілу. Він тягнеться гребенем гір крізь дощові ліси Ньюнгве й Кібіри й вирішує долю кожної краплі дощу. Вода, що впала на захід, стікає до озера Ківу, Рузізі та Танганьїки і врешті через Конго досягає Атлантики. Вода, що впала на схід, збирається в Аканьяру, Рувубу й Кагеру, вливається в озеро Вікторія і Нілом мандрує до Середземного моря. Дві краплі, що впали за метр одна від одної, можуть опинитися за шість тисяч кілометрів.\n\nАнжелік вивчає цю лінію професійно. Вона гідрологиня в Бужумбурі, вимірює, як ліси на гребені живлять ріки обабіч, і цього сезону їй потрібні проби води з обох басейнів, узяті за один тиждень. Її двоюрідний брат Ерік літає на чотиримісному високоплані з Кігалі для чартерної компанії і, не без тиску родини, погодився стати її пілотом.\n\nПочинають вони поза межами обох країн — у Кігомі на Танганьїці, в Танзанії, біля Уджиджі, де в листопаді 1871 року Генрі Мортон Стенлі розшукав Девіда Лівінгстона. Звідти вони підіймаються в Бурунді до найпівденнішого витоку Нілу, знову й знову перетинають вододіл, ідуть уздовж Ківу на північ до вулканів і закінчують там, де сходяться східні води: на Кагері біля Русумо й на озерах Кірундо. У блокноті Анжелік дві колонки — *Конго* і *Ніл*. Допоможіть їй заповнити обидві."
+  },
+  "legs": [
+    {
+      "from": "HTKA",
+      "to": "HBBK",
+      "via": [
+        {
+          "name": { "en": "Gombe National Park", "uk": "Національний парк Гомбе" },
+          "lat": -4.6667,
+          "lon": 29.6333,
+          "q": "Q856665"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 1 — The deep lake.** Angélique fills her first bottle from Lake Tanganyika at the Kigoma shore: the Congo column. Tanganyika is the longest freshwater lake in the world and the second deepest, more than 1,400 m at its deepest point. A few kilometres south lies Ujiji, where Stanley greeted Livingstone in 1871. Eric flies north along the shore over Gombe Stream, a narrow strip of forested valleys running down to the water, where Jane Goodall began her study of wild chimpanzees in 1960 — one of the longest-running animal studies ever made. Then he turns north-east, climbs over the escarpment and crosses into Burundi to the small grass strip at Gihohi.\n\n*Navigation:* depart Kigoma to the north and follow the lakeshore over Gombe, at least 2,000 ft above the forest, then turn north-east and climb steadily onto the plateau. Cruise 7,500 ft: the escarpment rises steeply above the lake. Gihohi's unpaved strip lies at about 4,100 ft; expect rough ground and cloud on the hills in the rainy season.",
+        "uk": "**Проба 1 — Глибоке озеро.** Першу пляшечку Анжелік набирає з Танганьїки біля берега Кігоми: колонка «Конго». Танганьїка — найдовше прісноводне озеро світу й друге за глибиною, понад 1400 м у найглибшому місці. За кілька кілометрів на південь лежить Уджиджі, де 1871 року Стенлі привітав Лівінгстона. Ерік летить на північ уздовж берега над Гомбе-Стрім — вузькою смугою лісистих долин, що збігають до води, де 1960 року Джейн Гудолл почала вивчати диких шимпанзе: одне з найтриваліших досліджень тварин в історії. А тоді він повертає на північний схід, набирає висоту над уступом і перетинає кордон Бурунді до невеликої трав'яної смуги Гігохі.\n\n*Навігація:* злітайте з Кігоми на північ і йдіть уздовж берега над Гомбе, щонайменше 2000 футів над лісом, тоді поверніть на північний схід і рівномірно набирайте висоту на плато. Крейсерська висота 7500 футів: уступ круто підіймається над озером. Ґрунтова смуга Гігохі — на висоті близько 4100 футів; зважайте на нерівний ґрунт і хмари на пагорбах у сезон дощів."
+      }
+    },
+    {
+      "from": "HBBK",
+      "to": "HBBE",
+      "via": [
+        {
+          "name": { "en": "Mount Kikizi", "uk": "Гора Кікізі" },
+          "lat": -3.9167,
+          "lon": 29.8333,
+          "q": "Q1878256"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 2 — The southernmost spring.** The second bottle is the first for the Nile column, and the one Angélique has looked forward to most. On the slopes of Mount Kikizi, a modest green hill, a small stone pyramid marks a spring that the German explorer Burkhart Waldecker identified in the 1930s as the southernmost source of the Nile. The water trickling from it joins the Ruvyironza, then the Ruvubu, then the Kagera, and after Lake Victoria and some 6,600 km it reaches the Mediterranean. From the air the pyramid is a white dot among the eucalyptus. Then north to Gitega, the old royal town of Burundi, where the drummers of the Gishora sanctuary keep the tradition of the royal drum, listed by UNESCO as intangible heritage.\n\n*Navigation:* fly west-north-west from Gihohi to Mount Kikizi, pass beside the hill and look for the pyramid on its slope, then turn north over the rolling hills to Gitega. Cruise 8,500 ft; the plateau lies at 5,000–6,000 ft. Gitega's unpaved runway lies at about 5,700 ft — thin air on warm days.",
+        "uk": "**Проба 2 — Найпівденніше джерело.** Друга пляшечка — перша в колонці «Ніл», і на неї Анжелік чекала найбільше. На схилі гори Кікізі, скромного зеленого пагорба, невелика кам'яна піраміда позначає джерело, яке німецький дослідник Буркгарт Вальдекер у 1930-х визначив як найпівденніший витік Нілу. Вода, що сочиться з нього, впадає в Рувіронцу, далі в Рувубу, тоді в Кагеру, а після озера Вікторія й приблизно 6600 км досягає Середземного моря. З повітря піраміда — біла цятка серед евкаліптів. Далі на північ до Гітеги, старого королівського міста Бурунді, де барабанщики святилища Гішора зберігають традицію королівського барабана, внесену ЮНЕСКО до списку нематеріальної спадщини.\n\n*Навігація:* летіть від Гігохі на захід-північний захід до гори Кікізі, пройдіть повз пагорб і пошукайте піраміду на схилі, тоді поверніть на північ над хвилястими пагорбами до Гітеги. Крейсерська висота 8500 футів; плато лежить на 5000–6000 футах. Ґрунтова смуга Гітеги — на висоті близько 5700 футів: у теплі дні повітря розріджене."
+      }
+    },
+    {
+      "from": "HBBE",
+      "to": "HBBA",
+      "via": [
+        {
+          "name": { "en": "Livingstone–Stanley Monument", "uk": "Пам'ятник Лівінгстону й Стенлі" },
+          "lat": -3.4822,
+          "lon": 29.3524,
+          "q": "Q1402785"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 3 — Down to the lake.** Today Eric crosses the divide for the first time on purpose. West of Gitega the hills rise to the crest, and then the ground falls away in one great plunge, more than a thousand metres down to the shore of Tanganyika. On the slope above the lake, at Mugere, a large stone carries the names of Livingstone and Stanley, who camped here in late 1871 while exploring the north of the lake together, a few weeks after their famous meeting. Below it Bujumbura spreads along the water, the largest city of Burundi, its port full of fishing boats that go out at night with lamps to catch the small sardine-like *ndagala*. Angélique takes her sample from the lake at sunset: Congo again.\n\n*Navigation:* fly west from Gitega over the hills and the crest of the divide, at least 9,000 ft near the ridge, then descend over the escarpment towards the lake, passing the monument at Mugere south of the city. Bujumbura International lies at about 2,600 ft beside the lake: expect a big descent, turbulence over the escarpment and airliner traffic.",
+        "uk": "**Проба 3 — Униз до озера.** Сьогодні Ерік уперше навмисно перетинає вододіл. На захід від Гітеги пагорби підіймаються до гребеня, а тоді земля обривається одним величезним уступом — понад тисячу метрів униз до берега Танганьїки. На схилі над озером, у Мугере, великий камінь носить імена Лівінгстона й Стенлі, які наприкінці 1871 року, через кілька тижнів після своєї славетної зустрічі, разом досліджували північ озера й ставали тут табором. Нижче вздовж води розкинулася Бужумбура, найбільше місто Бурунді; її порт повен рибальських човнів, що виходять уночі з ліхтарями ловити дрібну, схожу на сардину, *ндагалу*. Пробу з озера Анжелік бере на заході сонця: знову «Конго».\n\n*Навігація:* летіть від Гітеги на захід над пагорбами й гребенем вододілу, біля хребта щонайменше 9000 футів, тоді знижуйтеся над уступом до озера, минаючи пам'ятник у Мугере на південь від міста. Міжнародний аеропорт Бужумбури — на висоті близько 2600 футів біля озера: чекайте великого зниження, бовтанки над уступом і лайнерів."
+      }
+    },
+    {
+      "from": "HBBA",
+      "to": "HRYI",
+      "via": [
+        {
+          "name": { "en": "Kibira National Park", "uk": "Національний парк Кібіра" },
+          "lat": -2.9147,
+          "lon": 29.4336,
+          "q": "Q3084668"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 4 — The forest on the crest.** From the shore Eric climbs straight back up the escarpment, north-east into the clouds that often sit on the crest. Kibira is a mountain rainforest that runs along the very spine of the divide — on one side its streams flow to Tanganyika, on the other to the Nile — and across the border it continues as Rwanda's Nyungwe, one unbroken forest in two countries. Chimpanzees and colobus monkeys live under its canopy, and tea gardens line its edges in bright green terraces. Beyond the forest the land softens into the hills of southern Rwanda and the university town of Butare, also called Huye, home of the country's ethnographic museum. Angélique fills her Nile bottle from a stream by the runway.\n\n*Navigation:* climb north-east from Bujumbura up the escarpment to Kibira National Park and cross the forested crest at 9,500 ft or higher — cloud can cover it quickly, so turn back if it does. Continue north-east over hills into Rwanda to Butare. Butare's short paved runway lies at about 5,800 ft south of the town.",
+        "uk": "**Проба 4 — Ліс на гребені.** Від берега Ерік одразу набирає висоту назад угору уступом, на північний схід, у хмари, що часто лежать на гребені. Кібіра — гірський дощовий ліс, що тягнеться самим хребтом вододілу: з одного боку його струмки течуть до Танганьїки, з другого — до Нілу, а за кордоном він переходить у руандійський Ньюнгве — один суцільний ліс у двох країнах. Під його склепінням живуть шимпанзе й колобуси, а краї облямовують яскраво-зелені тераси чайних плантацій. За лісом земля м'якшає до пагорбів південної Руанди й університетського міста Бутаре, яке ще називають Гуйє, з етнографічним музеєм країни. Пляшечку для «Нілу» Анжелік набирає зі струмка біля смуги.\n\n*Навігація:* набирайте висоту від Бужумбури на північний схід угору уступом до національного парку Кібіра й перетинайте лісистий гребінь на 9500 футах або вище — хмари можуть швидко його накрити, тож у такому разі повертайте назад. Далі на північний схід над пагорбами в Руанду до Бутаре. Коротка бетонна смуга Бутаре — на висоті близько 5800 футів на південь від міста."
+      }
+    },
+    {
+      "from": "HRYI",
+      "to": "HRZA",
+      "via": [
+        {
+          "name": { "en": "Nyungwe Forest", "uk": "Ліс Ньюнгве" },
+          "lat": -2.5282,
+          "lon": 29.2758,
+          "q": "Q1356828"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 5 — The most distant stream.** West from Butare the hills turn into a wall of dark forest: Nyungwe, one of the oldest and largest mountain rainforests in Africa, home to chimpanzees and more than a dozen kinds of primates, with a canopy walkway hanging over a ravine. Somewhere under the trees rises a stream that some explorers trace as the most distant headwater of the Nile. Angélique says the argument about which spring is the \"true\" source will never end, and that she rather likes it that way. On the far side of the forest the land drops to the southern tip of Lake Kivu and the town of Kamembe, where the Rusizi river leaves the lake on its way south to Tanganyika.\n\n*Navigation:* fly west from Butare across the forest of Nyungwe at 9,500 ft — the crest rises to nearly 9,000 ft and the main road through the forest is your best guide and only escape route. Descend west to the southern end of Lake Kivu. Kamembe's paved runway lies at about 4,900 ft on a ridge above the lake and the Rusizi gorge.",
+        "uk": "**Проба 5 — Найдальший струмок.** На захід від Бутаре пагорби перетворюються на стіну темного лісу: Ньюнгве, один із найдавніших і найбільших гірських дощових лісів Африки, дім шимпанзе й понад десятка видів приматів, із підвісною стежкою над ущелиною на рівні крон. Десь під деревами б'є струмок, який деякі дослідники вважають найвіддаленішим витоком Нілу. Анжелік каже, що суперечка про «справжнє» джерело ніколи не закінчиться, і їй це радше подобається. По той бік лісу земля спадає до південного краю озера Ківу й міста Камембе, де річка Рузізі витікає з озера на шляху на південь, до Танганьїки.\n\n*Навігація:* летіть від Бутаре на захід над лісом Ньюнгве на 9500 футах — гребінь сягає майже 9000 футів, а головна дорога крізь ліс — найкращий орієнтир і єдиний шлях для відступу. Знижуйтеся на захід до південного краю озера Ківу. Бетонна смуга Камембе — на висоті близько 4900 футів на гребені над озером і ущелиною Рузізі."
+      }
+    },
+    {
+      "from": "HRZA",
+      "to": "HRYG",
+      "via": [
+        {
+          "name": { "en": "Idjwi Island", "uk": "Острів Іджві" },
+          "lat": -2.105,
+          "lon": 29.06,
+          "q": "Q1194327"
+        },
+        {
+          "name": { "en": "Lake Kivu", "uk": "Озеро Ківу" },
+          "lat": -1.8531,
+          "lon": 29.1353,
+          "q": "Q125912"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 6 — The lake that breathes.** The most relaxed leg of the trip: Eric simply follows Lake Kivu north, its shore folded into countless bays and green peninsulas, with fishing boats moving in pairs. Kivu is a strange lake. Deep in its water lie huge amounts of dissolved methane and carbon dioxide, and today some of that gas is pumped up to generate electricity. In the middle of the lake lies Idjwi, one of the largest inland islands in Africa, part of the Democratic Republic of the Congo. At the northern end Gisenyi, also called Rubavu, spreads along a sandy beach, and on the horizon rises the cone of Nyiragongo, one of the most active volcanoes in the world. Angélique's Kivu sample goes into the Congo column.\n\n*Navigation:* fly north from Kamembe along the lake, staying over the Rwandan side of the water and passing beside Idjwi. Cruise 6,500 ft, within gliding distance of the shore. Approaching Gisenyi, the international border with Goma lies right beside the airport: stay strictly east of it. Gisenyi's short runway lies at about 5,100 ft near the lakeshore.",
+        "uk": "**Проба 6 — Озеро, що дихає.** Найспокійніший етап мандрівки: Ерік просто йде вздовж Ківу на північ; береги складаються в незліченні затоки й зелені півострови, рибальські човни ходять парами. Ківу — дивне озеро. Глибоко в його воді розчинено величезні запаси метану й вуглекислого газу, і тепер частину цього газу викачують, щоб виробляти електрику. Посеред озера лежить Іджві — один із найбільших озерних островів Африки, що належить Демократичній Республіці Конго. На північному краю вздовж піщаного пляжу розкинулося Гісеньї, яке ще називають Рубаву, а на обрії здіймається конус Ньїрагонго — одного з найактивніших вулканів світу. Пробу з Ківу Анжелік записує в колонку «Конго».\n\n*Навігація:* летіть від Камембе на північ уздовж озера, тримаючись над руандійською частиною води й минаючи Іджві збоку. Крейсерська висота 6500 футів, у межах планування до берега. На підході до Гісеньї міжнародний кордон із Гомою проходить просто біля аеропорту: тримайтеся строго на схід від нього. Коротка смуга Гісеньї — на висоті близько 5100 футів біля берега."
+      }
+    },
+    {
+      "from": "HRYG",
+      "to": "HRYR",
+      "via": [
+        { "airport": "HRYU", "action": "low-pass", "lat": -1.5, "lon": 29.6333 },
+        {
+          "name": { "en": "Lake Ruhondo", "uk": "Озеро Рухондо" },
+          "lat": -1.4864,
+          "lon": 29.7489,
+          "q": "Q15045797"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 7 — Under the volcanoes.** North of Gisenyi the Virunga volcanoes stand in a line along the border: Karisimbi, Bisoke, Sabyinyo, Gahinga, Muhabura, their tops often hidden in cloud. On their bamboo-covered slopes live mountain gorillas, and between Karisimbi and Bisoke Dian Fossey founded the Karisoke research centre in 1967. Eric keeps the volcanoes on the left, well beside them, and flies a low pass over the field at Ruhengeri, or Musanze, at the foot of the range. Just east lie the twin lakes of Burera and Ruhondo, deep blue between steep terraced hills. Here the water runs east again: Nile column. Then over the hills to Kigali, spread across a dozen ridges.\n\n*Navigation:* fly east from Gisenyi along the southern foot of the volcanoes — never over them; the summits reach almost 15,000 ft. Cruise 9,500 ft. Low pass over Ruhengeri's unpaved strip at about 6,100 ft, then pass Lake Ruhondo and fly south-east over the hills to Kigali. Kigali International lies at about 4,900 ft east of the city; call early.",
+        "uk": "**Проба 7 — Під вулканами.** На північ від Гісеньї вздовж кордону шикуються вулкани Вірунга: Карісімбі, Бісоке, Сабіньйо, Гахінга, Мухабура; їхні вершини часто ховаються в хмарах. На вкритих бамбуком схилах живуть гірські горили, а між Карісімбі й Бісоке Діан Фоссі 1967 року заснувала дослідницький центр Карісоке. Ерік тримає вулкани ліворуч, далеко збоку, і проходить низько над аеродромом Рухенгері, або Мусанзе, біля підніжжя хребта. Трохи на схід лежать озера-близнюки Бурера й Рухондо, глибоко-сині між крутими терасованими пагорбами. Тут вода знову тече на схід: колонка «Ніл». А тоді над пагорбами до Кігалі, що розкинулося на десятку гребенів.\n\n*Навігація:* летіть від Гісеньї на схід уздовж південного підніжжя вулканів — ніколи над ними: вершини сягають майже 15 000 футів. Крейсерська висота 9500 футів. Низький проліт над ґрунтовою смугою Рухенгері на висоті близько 6100 футів, далі повз озеро Рухондо й на південний схід над пагорбами до Кігалі. Міжнародний аеропорт Кігалі — на висоті близько 4900 футів на схід від міста; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "HRYR",
+      "to": "HTNR",
+      "via": [
+        {
+          "name": { "en": "Lake Mugesera", "uk": "Озеро Мугесера" },
+          "lat": -2.108,
+          "lon": 30.315,
+          "q": "Q15045700"
+        },
+        {
+          "name": { "en": "Rusumo Falls", "uk": "Водоспад Русумо" },
+          "lat": -2.3753,
+          "lon": 30.7925,
+          "q": "Q959903"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 8 — The great collector.** East of Kigali the hills grow lower and the valleys fill with papyrus swamps and long, branching lakes such as Mugesera. Further east, beyond the horizon, lies Akagera National Park, savanna and lakes along the Tanzanian border. All of this water is heading the same way, into the Kagera, the largest river flowing into Lake Victoria and the most distant headstream of the Nile. At Rusumo the Kagera crashes through a rocky gap on the border between Rwanda and Tanzania, and a bridge and a new hydroelectric plant stand beside the falls. Angélique takes her sample from the river at Ngara, just across the border: Nile, of course.\n\n*Navigation:* fly south-east from Kigali over Lake Mugesera, then east along the valleys to the Kagera and Rusumo Falls on the border, and south-west to Ngara in Tanzania. Cruise 7,500 ft. Remember the border crossing and the flight plan. Ngara's unpaved strip lies at about 5,500 ft on a ridge; check the surface after rain.",
+        "uk": "**Проба 8 — Великий збирач.** На схід від Кігалі пагорби нижчають, а долини заповнюють папірусові болота й довгі розгалужені озера, як-от Мугесера. Далі на схід, за обрієм, лежить національний парк Акагера — савана й озера вздовж танзанійського кордону. Уся ця вода прямує в один бік — у Кагеру, найбільшу річку, що впадає в озеро Вікторія, і найвіддаленішу витокову гілку Нілу. Біля Русумо Кагера з гуркотом проривається крізь скелясту ущелину на кордоні Руанди й Танзанії, а поруч із водоспадом стоять міст і нова гідроелектростанція. Пробу з річки Анжелік бере в Нгарі, одразу за кордоном: «Ніл», звісно.\n\n*Навігація:* летіть від Кігалі на південний схід над озером Мугесера, тоді на схід долинами до Кагери й водоспаду Русумо на кордоні, а далі на південний захід до Нгари в Танзанії. Крейсерська висота 7500 футів. Пам'ятайте про перетин кордону й план польоту. Ґрунтова смуга Нгари — на гребені, на висоті близько 5500 футів; після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "HTNR",
+      "to": "HBBO",
+      "via": [
+        {
+          "name": { "en": "Lake Rweru", "uk": "Озеро Рверу" },
+          "lat": -2.3778,
+          "lon": 30.3236,
+          "q": "Q1808777"
+        }
+      ],
+      "briefing": {
+        "en": "**Sample 9 — The lakes of the birds.** The final leg takes them back across the Kagera to the north of Burundi. Lake Rweru lies right on the border between Rwanda and Burundi, its edges lost in papyrus, and around it a whole chain of lakes — Cohoha, Rwihinda and others — gives the province of Kirundo its nickname, the land of birds: herons, cormorants, kingfishers and pelicans gather here in great numbers. Angélique takes her last sample from the shore, closes the notebook and counts: nine bottles, two columns, one line of mountains between them. Eric asks whether next year they could study something flatter.\n\n*Navigation:* fly west from Ngara back across the Kagera to Lake Rweru, staying on the Burundi side, then south-west to Kirundo. Cruise 6,500 ft, at least 2,000 ft over the lakes so as not to disturb the bird colonies. Kirundo's unpaved strip lies at about 4,600 ft near the town; expect soft ground in the rainy season.",
+        "uk": "**Проба 9 — Озера птахів.** Останній етап веде їх назад через Кагеру на північ Бурунді. Озеро Рверу лежить просто на кордоні Руанди й Бурунді, його береги губляться в папірусі, а довкола цілий ланцюжок озер — Когога, Рвігінда та інші — дав провінції Кірундо прізвисько «край птахів»: чаплі, баклани, рибалочки й пелікани збираються тут величезними зграями. Останню пробу Анжелік бере з берега, закриває блокнот і рахує: дев'ять пляшечок, дві колонки, одна лінія гір між ними. Ерік запитує, чи не можна наступного року дослідити щось рівніше.\n\n*Навігація:* летіть від Нгари на захід назад через Кагеру до озера Рверу, тримаючись бурундійського боку, тоді на південний захід до Кірундо. Крейсерська висота 6500 футів, над озерами щонайменше 2000 футів, щоб не тривожити пташині колонії. Ґрунтова смуга Кірундо — біля міста, на висоті близько 4600 футів; у сезон дощів ґрунт може бути м'який."
+      }
+    }
+  ],
+  "sources": []
+}

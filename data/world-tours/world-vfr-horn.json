@@ -1,0 +1,143 @@
+{
+  "id": "world-vfr-horn",
+  "countries": ["DJ", "ER"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Djibouti and Eritrea: Where Africa Tears Apart",
+    "uk": "Джибуті та Еритрея: Де Африка розривається"
+  },
+  "summary": {
+    "en": "A geologist and her former student, now a pilot, fly along the Afar rift, where the African continent is slowly splitting, to see its scars from the air. Seven legs from the Gulf of Tadjoura past the salt of Lake Assal and the volcanoes of the Danakil coast, up the escarpment to Asmara and down into the western lowlands of Eritrea.",
+    "uk": "Геологиня та її колишній студент, а тепер пілот, летять уздовж Афарського рифту, де Африканський континент повільно розколюється, щоб побачити його шрами з повітря. Сім етапів від затоки Таджура повз сіль озера Ассаль і вулкани Данакільського узбережжя, угору уступом до Асмари й униз до західних низовин Еритреї."
+  },
+  "story": {
+    "en": "For thirty years Professor Hawa Ahmed has taught her students one sentence on the first day of term: \"Africa is breaking.\" Under the Afar triangle, where the Red Sea, the Gulf of Aden and the East African Rift meet, three plates of the Earth's crust are pulling apart, a few millimetres a year. Over millions of years the land here has sunk below sea level, volcanoes have opened along the cracks, and one day, geologists expect, the sea will flood in and a new ocean will be born.\n\nShe has walked the rift many times, but she has never seen it whole. Then a letter arrives from Daniel, one of her best students long ago, who left geology to become a pilot. He flies a light aircraft for survey work along the Red Sea coast and offers her a seat. \"You always said the rift is easiest to understand from above,\" he writes. \"Come and prove it.\"\n\nThey plan a journey of seven legs along the line of the cracks. It starts at Tadjoura, on a gulf that is itself a young arm of the ocean pushing into the continent, and passes Lake Assal, the lowest point in Africa, a basin of salt and turquoise water far below sea level. Then north into Eritrea, past the volcanoes of the Danakil coast to Massawa on the Red Sea, and finally up the great escarpment where the rift's shoulder rises more than two thousand metres to Asmara and the cool highlands beyond.\n\nEach leg is a chapter of the lecture Hawa has always wanted to give: about salt, fire, coral and stone. Fly them in order and watch the map of a continent being redrawn beneath your wings.",
+    "uk": "Тридцять років професорка Хава Ахмед у перший день семестру повторює студентам одне речення: «Африка розламується». Під Афарським трикутником, де сходяться Червоне море, Аденська затока й Східноафриканський рифт, три плити земної кори розходяться на кілька міліметрів щороку. За мільйони років земля тут опустилася нижче рівня моря, уздовж тріщин розкрилися вулкани, і колись, як очікують геологи, сюди хлине море й народиться новий океан.\n\nВона багато разів сходила рифт пішки, але ніколи не бачила його цілим. Аж ось приходить лист від Даніеля, одного з її найкращих студентів давніх років, який покинув геологію, щоб стати пілотом. Він літає на легкому літаку з обстеженнями вздовж узбережжя Червоного моря й пропонує їй місце. «Ви завжди казали, що рифт найлегше зрозуміти згори, — пише він. — Прилітайте й доведіть це».\n\nВони планують подорож із семи етапів уздовж лінії тріщин. Вона починається в Таджурі, на затоці, яка сама є молодим рукавом океану, що вклинюється в континент, і минає озеро Ассаль — найнижчу точку Африки, улоговину солі й бірюзової води глибоко нижче рівня моря. Далі на північ до Еритреї, повз вулкани Данакільського узбережжя, до Массауа на Червоному морі, а наостанок угору великим уступом, де плече рифту здіймається на понад дві тисячі метрів, до Асмари й прохолодних нагір'їв за нею.\n\nКожен етап — розділ лекції, яку Хава завжди хотіла прочитати: про сіль, вогонь, корали й камінь. Пролетіть їх по черзі й дивіться, як під вашими крилами перекреслюється мапа континенту."
+  },
+  "legs": [
+    {
+      "from": "XHD0005",
+      "to": "XHD0002",
+      "via": [
+        {
+          "name": { "en": "Djibouti City", "uk": "Місто Джибуті" },
+          "lat": 11.5944,
+          "lon": 43.1478
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — A gulf that wants to be an ocean.** Hawa starts the lecture at Tadjoura, one of the oldest towns on the coast, its white houses lined up along a dark volcanic shore. \"Look at the gulf,\" she says as they climb out. \"It is not just a bay. It is the tip of the Gulf of Aden, a crack in the continent that has been filling with sea for millions of years.\" Daniel flies south across the water to Djibouti City, on its peninsula of coral and port cranes, the terminus of the railway to Addis Ababa, first completed in 1917. Then inland over bare plains and basalt ridges to Ali Sabieh, a town of the hills near the railway line.\n\n*Navigation:* depart Tadjoura to the south-east and cross the Gulf of Tadjoura, about 15 NM of water, at 3,500 ft. Pass west of Djibouti City, staying clear of Djibouti Ambouli's airspace unless cleared, then fly south-west over desert hills, cruising 4,500 ft. Ali Sabieh's strip is unpaved, about 1,000 m, at about 2,300 ft; expect heat and gusty winds.",
+        "uk": "**Розділ 1 — Затока, що хоче стати океаном.** Хава починає лекцію в Таджурі, одному з найдавніших міст узбережжя, з білими будинками в ряд уздовж темного вулканічного берега. «Подивіться на затоку, — каже вона, коли вони набирають висоту. — Це не просто бухта. Це вістря Аденської затоки, тріщина в континенті, що мільйони років наповнюється морем». Даніель летить на південь через воду до міста Джибуті на півострові з коралів і портових кранів — кінцевої станції залізниці до Аддис-Абеби, вперше добудованої 1917 року. Далі вглиб над голими рівнинами й базальтовими хребтами до Алі-Сабіє — містечка серед пагорбів біля залізничної колії.\n\n*Навігація:* вилітайте з Таджури на південний схід і перетніть затоку Таджура — близько 15 миль води — на 3500 футах. Минайте місто Джибуті із заходу, поза повітряним простором аеропорту Джибуті-Амбулі, якщо немає дозволу, далі на південний захід над пустельними пагорбами, крейсерська висота 4500 футів. Смуга Алі-Сабіє ґрунтова, близько 1000 м, на висоті близько 2300 футів; чекайте спеки й поривчастого вітру."
+      }
+    },
+    {
+      "from": "XHD0002",
+      "to": "XHD0003",
+      "via": [
+        {
+          "name": { "en": "Lake Assal", "uk": "Озеро Ассаль" },
+          "lat": 11.65,
+          "lon": 42.4167
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 2 — Below the sea.** This is the heart of the lecture. North-west of Ali Sabieh the ground falls away into a basin of black lava, and at its bottom lies Lake Assal, about 155 m below sea level, the lowest point in Africa. Its water is far saltier than the sea, and around it lies a dazzling white plain of salt crystals. Just east of it the Ardoukoba fissure opened in 1978 in a short eruption, proof that the rift is still alive. \"Everything you see here,\" Hawa says, \"is the floor of a future ocean.\" Then Daniel climbs north over the mountains to Assa-Gueyla, a small Afar settlement in the hills.\n\n*Navigation:* fly north-west from Ali Sabieh over desert ridges, cruising 4,500 ft, and descend to no lower than 1,500 ft above the lake surface — remember that the surface is below sea level, so check your altimeter carefully. Then climb north over hills rising above 4,000 ft to Assa-Gueyla. The strip is unpaved and short (about 1,350 m); extreme heat is common.",
+        "uk": "**Розділ 2 — Нижче моря.** Це серце лекції. На північний захід від Алі-Сабіє земля спадає в улоговину чорної лави, а на її дні лежить озеро Ассаль, близько 155 м нижче рівня моря, — найнижча точка Африки. Вода в ньому набагато солоніша за морську, а довкола тягнеться сліпучо-біла рівнина кристалів солі. Трохи на схід від нього 1978 року під час короткого виверження розкрилася тріщина Ардукоба — доказ того, що рифт досі живий. «Усе, що ви тут бачите, — каже Хава, — це дно майбутнього океану». Тоді Даніель набирає висоту на північ над горами до Асса-Гейли, невеликого афарського поселення серед пагорбів.\n\n*Навігація:* летіть на північний захід від Алі-Сабіє над пустельними хребтами, крейсерська висота 4500 футів, і знижуйтеся не нижче ніж на 1500 футів над поверхнею озера — пам'ятайте, що вона нижче рівня моря, тож уважно стежте за висотоміром. Далі набирайте висоту на північ над пагорбами понад 4000 футів до Асса-Гейли. Смуга ґрунтова й коротка (близько 1350 м); сильна спека — звична справа."
+      }
+    },
+    {
+      "from": "XHD0003",
+      "to": "HHSB",
+      "via": [
+        {
+          "name": { "en": "Mousa Ali", "uk": "Муса-Алі" },
+          "lat": 12.4708,
+          "lon": 42.405,
+          "q": "Q1951029"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — The volcano on the corner.** North of Assa-Gueyla rises Mousa Ali, a large volcano whose summit, at about 2,030 m, is the highest point of Djibouti; its slopes are shared by three countries. Hawa points out the line of younger cones and lava fields running north-west from it, following the rift. Daniel keeps the mountain well off the left wing and descends towards the Red Sea. The land beyond is the Danakil, one of the hottest and driest places on Earth, home of the Afar people and their camel caravans. On the coast lies Assab, Eritrea's southern port, a town of low houses between the desert and the sea.\n\n*Navigation:* fly north from Assa-Gueyla, passing Mousa Ali on its eastern side at least 3 NM clear and at 7,500 ft, then descend north-north-east over lava fields to the coast. Assab's long paved runway lies near the sea north of the town. Expect very high temperatures and haze; plan an early-morning flight.",
+        "uk": "**Розділ 3 — Вулкан на розі.** На північ від Асса-Гейли здіймається Муса-Алі — великий вулкан, чия вершина, близько 2030 м, є найвищою точкою Джибуті; його схили поділяють три країни. Хава показує лінію молодших конусів і лавових полів, що тягнуться від нього на північний захід уздовж рифту. Даніель тримає гору далеко ліворуч і знижується до Червоного моря. Земля за нею — Данакіль, одне з найспекотніших і найсухіших місць на Землі, батьківщина афарів і їхніх верблюжих караванів. На узбережжі лежить Ассаб, південний порт Еритреї, — місто низьких будинків між пустелею й морем.\n\n*Навігація:* летіть на північ від Асса-Гейли, обходячи Муса-Алі зі сходу щонайменше за 3 милі на 7500 футах, далі знижуйтеся на північ-північний схід над лавовими полями до узбережжя. Довга смуга Ассаба з твердим покриттям — біля моря на північ від міста. Чекайте дуже високих температур та імли; плануйте виліт на світанку."
+      }
+    },
+    {
+      "from": "HHSB",
+      "to": "HHMS",
+      "via": [
+        {
+          "name": { "en": "Dubbi volcano", "uk": "Вулкан Дуббі" },
+          "lat": 13.5789,
+          "lon": 41.8092,
+          "q": "Q1262978"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — The fire coast.** The longest leg of the journey runs up the Danakil coast, with no airfield between Assab and Massawa. Inland stands a chain of volcanoes. Dubbi, close to the shore, erupted in 1861 in one of the largest eruptions recorded in Africa, and its lava flows still reach towards the sea. Further north lies Nabro, which erupted in 2011. Offshore, the sea is shallow and studded with coral islands. Hawa is quiet for a long time, watching the black lava meet the turquoise water. Then the Dahlak islands appear on the right, and Massawa, the old port of coral-stone houses built on islands joined by causeways, comes into view.\n\n*Navigation:* fly north-west along the coast from Assab, keeping the shore in sight and the volcanoes on your left, and pass Dubbi on its seaward side. Cruise 4,500 ft. This is a long leg over remote country: fuel to full tanks, carry water and survival equipment, and file a flight plan. Massawa's long runway lies on the mainland west of the old town.",
+        "uk": "**Розділ 4 — Вогняне узбережжя.** Найдовший етап подорожі йде вгору Данакільським узбережжям, і між Ассабом і Массауа немає жодного летовища. Углибині стоїть ланцюг вулканів. Дуббі, біля самого берега, 1861 року вибухнув одним із найбільших вивержень, зафіксованих в Африці, і його лавові потоки досі тягнуться до моря. Далі на північ лежить Набро, який вивергався 2011 року. Біля берега море мілке й поцятковане кораловими острівцями. Хава довго мовчить, дивлячись, як чорна лава зустрічається з бірюзовою водою. Тоді праворуч з'являються острови Дахлак, а попереду — Массауа, старий порт із будинків коралового каменю на островах, з'єднаних дамбами.\n\n*Навігація:* летіть на північний захід уздовж берега від Ассаба, тримаючи узбережжя в полі зору, а вулкани ліворуч, і минайте Дуббі з боку моря. Крейсерська висота 4500 футів. Це довгий етап над безлюдною місцевістю: повні баки, запас води й аварійне спорядження, подайте план польоту. Довга смуга Массауа — на материку на захід від старого міста."
+      }
+    },
+    {
+      "from": "HHMS",
+      "to": "HHAS",
+      "via": [
+        {
+          "name": {
+            "en": "Semenawi Bahri National Park",
+            "uk": "Національний парк Семенаві-Бахрі"
+          },
+          "lat": 15.5992,
+          "lon": 38.9355,
+          "q": "Q3334423"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The shoulder of the rift.** From Massawa, at sea level, the land rises more than 2,300 m in about forty miles: this is the rift's great shoulder, pushed up as the floor below sank. Hawa calls it the best geology lesson in Africa. On the way up lies the green forest of Semenawi Bahri, around Filfil, where mist from the Red Sea feeds a forest of tall trees on the escarpment — a surprise of green after the desert. The old railway from Massawa to Asmara winds up the same slopes through tunnels and over viaducts. Then the plateau opens, and Asmara appears, a city of modernist buildings from the 1930s, a UNESCO World Heritage Site since 2017.\n\n*Navigation:* climb west out of Massawa, reaching 9,500 ft before the escarpment: Asmara's plateau lies at about 7,600 ft. Fly over the Semenawi Bahri forest at least 1,500 ft above the ridges, then turn south-west to Asmara. Expect cloud and mist on the escarpment. At Asmara's high elevation, use long take-off and landing distances.",
+        "uk": "**Розділ 5 — Плече рифту.** Від Массауа, що на рівні моря, земля здіймається на понад 2300 м на відстані близько сорока миль: це велике плече рифту, яке піднялося, коли дно внизу опустилося. Хава називає його найкращим уроком геології в Африці. Дорогою вгору лежить зелений ліс Семенаві-Бахрі довкола Філфіла, де туман із Червоного моря живить ліс високих дерев на уступі, — несподівана зелень після пустелі. Тими ж схилами в'ється стара залізниця з Массауа до Асмари — тунелями й віадуками. Тоді плато розкривається, і з'являється Асмара, місто модерністських будівель 1930-х, пам'ятка світової спадщини ЮНЕСКО від 2017 року.\n\n*Навігація:* набирайте висоту на захід від Массауа, щоб до уступу мати 9500 футів: плато Асмари лежить на висоті близько 7600 футів. Пройдіть над лісом Семенаві-Бахрі щонайменше на 1500 футів вище хребтів, далі поворот на південний захід до Асмари. На уступі чекайте хмар і туману. Через велику висоту Асмари закладайте довгі дистанції зльоту й посадки."
+      }
+    },
+    {
+      "from": "HHAS",
+      "to": "XHH0006",
+      "via": [
+        {
+          "name": { "en": "Keren", "uk": "Керен" },
+          "lat": 15.7833,
+          "lon": 38.45
+        },
+        {
+          "name": { "en": "Agordat", "uk": "Агордат" },
+          "lat": 15.55,
+          "lon": 37.8833
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 6 — Down the western steps.** West of Asmara the highlands fall away in steps towards the Sudanese plains, and the rocks change: the young basalts of the rift give way to ancient granites and gneisses, among the oldest rocks of the region. Keren, in a green bowl surrounded by mountains, is a market town of gardens and bougainvillea, famous for its weekly camel and livestock market. Further down, the river valleys of the Anseba and the Barka lead to Agordat in the hot lowlands. Hawa talks about gold: these old rocks hold metals, and a mine with its own airstrip lies at Bisha, where they land for the night.\n\n*Navigation:* fly north-west from Asmara over the highlands at 9,500 ft, descending into the Keren basin (about 4,700 ft). Then follow the valleys west to Agordat at 5,500 ft and continue west-south-west to Bisha. The Bisha strip is unpaved, about 1,850 m, at about 2,800 ft. The lowlands are very hot; watch density altitude.",
+        "uk": "**Розділ 6 — Униз західними сходинками.** На захід від Асмари нагір'я спадає сходинками до суданських рівнин, і змінюються породи: молоді базальти рифту поступаються давнім гранітам і гнейсам, одним із найстаріших порід краю. Керен у зеленій чаші серед гір — ринкове місто садів і бугенвілій, відоме своїм щотижневим ринком верблюдів і худоби. Нижче річкові долини Ансеби й Барки ведуть до Агордата в спекотних низовинах. Хава розповідає про золото: ці давні породи багаті на метали, а в Біші є копальня з власною смугою, де вони сідають на ніч.\n\n*Навігація:* летіть на північний захід від Асмари над нагір'ям на 9500 футах, знижуючись до улоговини Керена (близько 4700 футів). Далі долинами на захід до Агордата на 5500 футах і далі на захід-південний захід до Біші. Смуга Біші ґрунтова, близько 1850 м, на висоті близько 2800 футів. У низовинах дуже спекотно; стежте за висотою за щільністю."
+      }
+    },
+    {
+      "from": "XHH0006",
+      "to": "XHH0003",
+      "via": [
+        {
+          "name": { "en": "Haykota", "uk": "Хайкота" },
+          "lat": 15.1817,
+          "lon": 37.0747
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 7 — The river at the end of the rift.** The last leg is a gentle one, over wide plains of acacia and dry grass where the Kunama and Nara peoples farm and herd. The villages are round huts with conical roofs, and the seasonal rivers are lines of green trees across the brown land. Past the market town of Haykota the Gash River appears, wide and sandy for most of the year, and on its bank stands Teseney, a frontier town of fruit gardens and markets. Hawa closes her notebook. \"From an ocean being born to the oldest rocks in the land,\" she says. \"That is the whole lecture.\" Daniel smiles and lines up for the last landing.\n\n*Navigation:* fly south-west from Bisha over open plains, cruising 4,500 ft. Pass Haykota, then follow the Gash River west to Teseney. The paved runway lies near the town at about 2,000 ft. Afternoon dust and heat haze can reduce visibility.",
+        "uk": "**Розділ 7 — Ріка на кінці рифту.** Останній етап спокійний — над широкими рівнинами акацій і сухої трави, де хліборобствують і пасуть худобу народи кунама й нара. Села — це круглі хатини з конічними дахами, а сезонні ріки — смуги зелених дерев на брунатній землі. За ринковим містечком Хайкота з'являється ріка Гаш, широка й піщана більшу частину року, а на її березі стоїть Тесеней — прикордонне місто фруктових садів і ринків. Хава закриває записник. «Від океану, що народжується, до найстаріших порід цієї землі, — каже вона. — Ось і вся лекція». Даніель усміхається й виходить на останню посадку.\n\n*Навігація:* летіть на південний захід від Біші над відкритими рівнинами, крейсерська висота 4500 футів. Минайте Хайкоту, далі вздовж ріки Гаш на захід до Тесенея. Смуга з твердим покриттям — біля міста, на висоті близько 2000 футів. Пообідній пил і спекотна імла можуть погіршувати видимість."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q81239",
+    "https://www.wikidata.org/wiki/Q534409",
+    "https://www.wikidata.org/wiki/Q1999229",
+    "https://www.wikidata.org/wiki/Q842854"
+  ]
+}

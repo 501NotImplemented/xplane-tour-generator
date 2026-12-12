@@ -1,0 +1,185 @@
+{
+  "id": "world-vfr-tn",
+  "countries": ["TN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Tunisia: The Location Scout",
+    "uk": "Туніс: Шукачка локацій"
+  },
+  "summary": {
+    "en": "A location scout from Tunis has nine days to find the backdrops for a desert film: a ruined city, a salt lake, a village carved into the earth. Nine legs from Carthage to the Sahara and the island of Djerba, over Roman amphitheatres, oases and the sets where cinema history was made.",
+    "uk": "Шукачка локацій із Туніса має дев'ять днів, щоб знайти тло для фільму про пустелю: зруйноване місто, соляне озеро, село, вирите в землі. Дев'ять етапів від Карфагена до Сахари й острова Джерба — над римськими амфітеатрами, оазами й знімальними майданчиками, де творилася історія кіно."
+  },
+  "story": {
+    "en": "Leila Mansour has scouted film locations for fifteen years, and she has learnt that the best ones are found from the air. When a European studio sends her a script — a caravan, a lost Roman town, a chase across a salt lake, a hidden village under the ground — she does not reach for the road atlas. She books the flying club's high-wing four-seater at Tunis, packs two cameras, a drone, a notebook of sun angles, and sets off for nine days.\n\nTunisia has played many parts on screen. The ribat of Monastir became Jerusalem in a famous British comedy in the late 1970s. The pit houses of Matmata, the salt flats near Nefta and the fortified granaries around Tataouine became a desert planet in the most famous space saga of all — the planet even took its name from Tataouine. Abandoned sets still stand in the dunes near Tozeur.\n\nBut Leila's script asks for more than a desert. It asks for the whole country in one story: Phoenician harbours and Roman temples in the green north, the great mosque of Kairouan, the amphitheatre of El Djem rising above a market town, oasis palms, the shimmering crust of the Chott el Djerid, the stone villages of the Dahar hills and the white houses of Djerba.\n\nEach leg is a scene of her location report. Fly them in order, from Carthage to the Sahara and out to the island where, the legend says, Odysseus's sailors ate the lotus and forgot their way home. Watch the light — Leila always does — and mind the heat and the sand in the south.",
+    "uk": "Лейла Мансур уже п'ятнадцять років шукає локації для зйомок і знає: найкращі знаходять із повітря. Коли європейська студія надсилає їй сценарій — караван, загублене римське місто, погоня через солоне озеро, приховане підземне село, — вона не береться за дорожній атлас. Вона бронює в аероклубі Туніса високоплан-чотиримісник, пакує дві камери, дрон, записник із кутами сонця й вирушає на дев'ять днів.\n\nТуніс зіграв на екрані чимало ролей. Рибат Монастіра наприкінці 1970-х став Єрусалимом у славетній британській комедії. Печерні будинки Матмати, солончаки біля Нефти й укріплені зерносховища довкола Татауїна стали пустельною планетою в найвідомішій космічній сазі — планета навіть отримала назву від Татауїна. Покинуті декорації досі стоять у дюнах біля Тозера.\n\nТа сценарій Лейли просить більше, ніж пустелю. Він просить усю країну в одній історії: фінікійські гавані й римські храми зеленої півночі, Велику мечеть Кайруана, амфітеатр Ель-Джема, що височить над торговим містечком, пальми оаз, мерехтливу кірку Шотт-ель-Джериду, кам'яні села пагорбів Дагар і білі будиночки Джерби.\n\nКожен етап — сцена її звіту про локації. Пролетіть їх по черзі, від Карфагена до Сахари й далі, на острів, де, за легендою, супутники Одіссея скуштували лотоса й забули дорогу додому. Стежте за світлом — Лейла завжди стежить — і зважайте на спеку й пісок на півдні."
+  },
+  "legs": [
+    {
+      "from": "DTTA",
+      "to": "DTKA",
+      "via": [
+        {
+          "name": { "en": "Carthage", "uk": "Карфаген" },
+          "lat": 36.8528,
+          "lon": 10.3233
+        },
+        {
+          "name": { "en": "Utica", "uk": "Утіка" },
+          "lat": 37.0564,
+          "lon": 10.0628
+        },
+        {
+          "name": { "en": "Lake Ichkeul", "uk": "Озеро Ішкель" },
+          "lat": 37.162,
+          "lon": 9.6671,
+          "q": "Q45894"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — Ancient harbours.** Leila's first shot list begins at Carthage, founded according to tradition by Phoenicians from Tyre in 814 BC and destroyed by Rome in 146 BC. From the air the round outline of its old military harbour is still visible beside the sea. Further north lies Utica, an even older Phoenician port, now stranded kilometres inland by the silt of the Medjerda river. Then Lake Ichkeul, where tens of thousands of ducks and geese spend the winter.\n\nAt Bizerte, a little to the north, Roland Garros landed on 23 September 1913 after the first flight across the Mediterranean.\n\n*Navigation:* depart Carthage to the east, circle the ruins and the harbours at 2,000 ft, then head north-west over the Medjerda plain to Utica and on to Lake Ichkeul, staying high over the national park. Follow the coast west past Cap Serrat. Cruise 3,000 ft. Tabarka's long runway lies inland of the town; wooded hills rise to the south.",
+        "uk": "**Сцена 1 — Давні гавані.** Перший список кадрів Лейли починається з Карфагена, заснованого, за переказом, фінікійцями з Тіра 814 року до н. е. й зруйнованого Римом 146 року до н. е. З повітря досі видно круглий обрис його давньої військової гавані біля моря. Далі на північ лежить Утіка, ще давніший фінікійський порт, який мул річки Меджерда відсунув на кілометри вглиб суходолу. Потім — озеро Ішкель, де зимують десятки тисяч качок і гусей.\n\nТрохи північніше, у Бізерті, 23 вересня 1913 року приземлився Ролан Гаррос після першого перельоту через Середземне море.\n\n*Навігація:* злітайте з Карфагена на схід, зробіть коло над руїнами й гаванями на 2000 футах, потім на північний захід над рівниною Меджерди до Утіки й далі до озера Ішкель, тримаючи висоту над нацпарком. Ідіть уздовж узбережжя на захід повз мис Серрат. Крейсерська висота 3000 футів. Довга смуга Табарки — углибині від міста; на півдні здіймаються лісисті пагорби."
+      }
+    },
+    {
+      "from": "DTKA",
+      "to": "DTNH",
+      "via": [
+        {
+          "name": { "en": "Dougga", "uk": "Дугга" },
+          "lat": 36.4236,
+          "lon": 9.22
+        },
+        {
+          "name": { "en": "Djebel Zaghouan", "uk": "Гора Загуан" },
+          "lat": 36.35,
+          "lon": 10.1167,
+          "q": "Q3032859"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — The lost Roman town.** Tabarka gives Leila cork-oak forests and a Genoese fort on a rocky island, but the script wants a Roman city, whole and silent. She finds it at Dougga: a hilltop town of the 2nd century with a Capitol, a theatre cut into the slope and streets running between olive groves, a UNESCO World Heritage Site since 1997. \"Golden hour, from the east,\" she writes.\n\nNext comes Djebel Zaghouan, the mountain whose springs once fed a Roman aqueduct more than a hundred kilometres long, carrying water all the way to Carthage.\n\n*Navigation:* fly south-east over the Kroumirie forests and the Medjerda valley to Dougga on its hillside, circle it at 2,000 ft above the ground, then head east and pass Djebel Zaghouan (1,295 m) on its southern side. Cruise 4,500 ft. Enfidha-Hammamet is a large, quiet airport on the coastal plain; expect sea breeze in the afternoon.",
+        "uk": "**Сцена 2 — Загублене римське місто.** Табарка дарує Лейлі ліси коркового дуба й генуезький форт на скелястому острові, але сценарій хоче римське місто — ціле й мовчазне. Вона знаходить його в Дуґґі: місто на пагорбі II століття з Капітолієм, театром, вирізаним у схилі, і вулицями поміж оливкових гаїв, об'єкт Світової спадщини ЮНЕСКО з 1997 року. «Золота година, зі сходу», — записує вона.\n\nДалі — гора Загуан, чиї джерела колись живили римський акведук завдовжки понад сто кілометрів, що ніс воду аж до Карфагена.\n\n*Навігація:* летіть на південний схід над лісами Крумірії й долиною Меджерди до Дуґґи на схилі, зробіть над нею коло на 2000 футах над землею, потім на схід і обійдіть гору Загуан (1295 м) з півдня. Крейсерська висота 4500 футів. Енфіда-Хаммамет — великий, спокійний аеропорт на прибережній рівнині; по обіді чекайте морського бризу."
+      }
+    },
+    {
+      "from": "DTNH",
+      "to": "DTTX",
+      "via": [
+        {
+          "name": { "en": "Great Mosque of Kairouan", "uk": "Велика мечеть Кайруана" },
+          "lat": 35.6814,
+          "lon": 10.1039
+        },
+        {
+          "name": { "en": "Amphitheatre of El Djem", "uk": "Амфітеатр Ель-Джема" },
+          "lat": 35.2964,
+          "lon": 10.7069
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The arena.** Kairouan was founded in 670 by the Arab general Uqba ibn Nafi, and its Great Mosque, with a square minaret and a vast courtyard, is one of the oldest in North Africa. Leila photographs it only from a respectful height. Then the scene the director keeps underlining: the amphitheatre of El Djem, built in the 3rd century for some 35,000 spectators and still towering over the low roofs of the town around it.\n\nThe coast of Sousse and Monastir glitters to the east; the ribat of Monastir is the one that played Jerusalem on screen.\n\n*Navigation:* head south-west over olive groves to Kairouan, pass it at 2,500 ft, then south-east across the flat Sahel to El Djem — the amphitheatre is unmistakable. Continue south over endless olive plantations to Sfax. Cruise 3,500 ft. Sfax Thyna lies south-west of the city near the salt pans.",
+        "uk": "**Сцена 3 — Арена.** Кайруан заснував 670 року арабський полководець Укба ібн Нафі, і його Велика мечеть із квадратним мінаретом і величезним двором — одна з найдавніших у Північній Африці. Лейла фотографує її тільки з шанобливої висоти. А далі — сцена, яку режисер підкреслює двічі: амфітеатр Ель-Джема, збудований у III столітті приблизно на 35 тисяч глядачів, що й досі височить над низькими дахами містечка довкола.\n\nНа сході виблискує узбережжя Сусса й Монастіра; саме рибат Монастіра зіграв на екрані Єрусалим.\n\n*Навігація:* летіть на південний захід над оливковими гаями до Кайруана, пройдіть над ним на 2500 футах, потім на південний схід через пласкатий Сахель до Ель-Джема — амфітеатр ні з чим не сплутаєте. Далі на південь над безкраїми оливковими плантаціями до Сфакса. Крейсерська висота 3500 футів. Сфакс-Тина — на південний захід від міста, біля соляних басейнів."
+      }
+    },
+    {
+      "from": "DTTX",
+      "to": "DTTF",
+      "via": [
+        {
+          "name": { "en": "Bou-Hedma National Park", "uk": "Національний парк Бу-Хедма" },
+          "lat": 34.4167,
+          "lon": 9.5,
+          "q": "Q894937"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The savanna.** The caravan in the script must cross a land of thorn trees, and Leila knows exactly where to find one. Bou-Hedma National Park protects a rare pseudo-savanna of umbrella acacias at the foot of a long mountain ridge, where antelopes that had vanished from Tunisia, such as the scimitar-horned oryx, have been brought back. From 2,000 ft above the ground it looks like East Africa transplanted to the edge of the Sahara.\n\nBeyond the park the road climbs to Gafsa, an ancient oasis town in a gap of the hills.\n\n*Navigation:* fly west from Sfax over olive groves that slowly thin into steppe, find the ridge of Djebel Bou-Hedma and follow its southern foot through the park, keeping high over the wildlife. Continue west to Gafsa. Cruise 4,500 ft. Gafsa's airport lies north-east of the town at about 1,000 ft elevation; expect heat and thermals in the afternoon.",
+        "uk": "**Сцена 4 — Савана.** Караван зі сценарію має перетнути край колючих дерев, і Лейла точно знає, де такий шукати. Національний парк Бу-Хедма охороняє рідкісну псевдосавану з парасолькових акацій біля підніжжя довгого гірського хребта, куди повернули антилоп, що були зникли з Тунісу, — наприклад, шаблерогого орикса. З висоти 2000 футів над землею це схоже на Східну Африку, перенесену на край Сахари.\n\nЗа парком дорога підіймається до Гафси — давнього міста-оази в проломі пагорбів.\n\n*Навігація:* летіть на захід від Сфакса над оливковими гаями, що поступово рідшають і переходять у степ, знайдіть хребет Джебель-Бу-Хедма й ідіть уздовж його південного підніжжя через парк, тримаючи висоту над тваринами. Далі на захід до Гафси. Крейсерська висота 4500 футів. Аеропорт Гафси — на північний схід від міста, на висоті близько 1000 футів; по обіді чекайте спеки й термічних потоків."
+      }
+    },
+    {
+      "from": "DTTF",
+      "to": "DTTZ",
+      "via": [
+        {
+          "name": { "en": "Metlaoui", "uk": "Метлауї" },
+          "lat": 34.3214,
+          "lon": 8.4014
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — The red train.** Phosphate was found in the hills around Metlaoui in the 1880s, and a railway was built to carry it to the coast. Today an old train with red carriages, the Lézard Rouge, takes visitors through the narrow Selja gorge west of the town — a canyon the director would like for a chase scene, if only the permits were as easy as the flying.\n\nThen the oases: Tozeur and Nefta, with hundreds of thousands of date palms fed by springs on the edge of the great salt lake. In the dunes north of Tozeur the abandoned set of a desert town still stands, built for a space film in the late 1990s.\n\n*Navigation:* fly west-south-west over the mining hills to Metlaoui, then follow the railway and the road south-west to Tozeur and on to Nefta. Cruise 4,000 ft. Nefta's long runway lies north-west of the town; in summer the air is very hot — mind your take-off performance on the next leg.",
+        "uk": "**Сцена 5 — Червоний потяг.** Фосфати знайшли в пагорбах довкола Метлауї у 1880-х роках, і для їх вивезення до узбережжя проклали залізницю. Нині старий потяг із червоними вагонами, «Червона ящірка», возить туристів вузькою ущелиною Сельджа на захід від міста — каньйоном, який режисер хотів би для сцени погоні, якби дозволи давалися так само легко, як польоти.\n\nДалі — оази: Тозер і Нефта, сотні тисяч фінікових пальм, які живлять джерела на краю великого солоного озера. У дюнах на північ від Тозера досі стоять покинуті декорації пустельного міста, збудовані наприкінці 1990-х для космічного фільму.\n\n*Навігація:* летіть на захід-південний захід над гірничими пагорбами до Метлауї, далі вздовж залізниці й дороги на південний захід до Тозера й Нефти. Крейсерська висота 4000 футів. Довга смуга Нефти — на північний захід від міста; влітку повітря дуже гаряче — зважайте на злітні характеристики перед наступним етапом."
+      }
+    },
+    {
+      "from": "DTTZ",
+      "to": "XDT0001",
+      "via": [
+        {
+          "name": { "en": "Chott el Djerid", "uk": "Шотт-ель-Джерид" },
+          "lat": 33.75,
+          "lon": 8.45
+        },
+        {
+          "name": { "en": "Kebili", "uk": "Кебілі" },
+          "lat": 33.7044,
+          "lon": 8.969
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The salt sea.** This is the scene that made Leila take the job: a chase across the Chott el Djerid, the largest salt pan of the Sahara, a white and pink crust that stretches to the horizon and throws up mirages in the heat. On its edge near Nefta, a small domed farmstead was filmed in 1977 as the desert home of a young hero who watched two suns set — the most famous sunset in cinema.\n\nA single road crosses the chott on a causeway to the oasis of Kebili, and from there the land rises through dunes and palm groves towards Gabès on the sea.\n\n*Navigation:* follow the causeway road east across the Chott el Djerid; with no horizon on the white surface, fly on instruments if the haze thickens. Pass Kebili, then cross the low hills east to Gabès. Cruise 3,500 ft. Gabès airport lies west of the city near the coast.",
+        "uk": "**Сцена 6 — Соляне море.** Саме ця сцена переконала Лейлу взятися за роботу: погоня через Шотт-ель-Джерид, найбільший солончак Сахари, біло-рожеву кірку, що тягнеться до обрію й породжує міражі в спеку. На його краю біля Нефти 1977 року знімали маленьку куполоподібну садибу — пустельний дім юного героя, що дивився, як заходять два сонця, — найславетніший захід сонця в історії кіно.\n\nЄдина дорога перетинає шотт дамбою до оази Кебілі, а звідти земля підіймається крізь дюни й пальмові гаї до Габеса на морі.\n\n*Навігація:* ідіть на схід уздовж дороги-дамби через Шотт-ель-Джерид; над білою поверхнею немає обрію, тож якщо імла густішає — пілотуйте за приладами. Пройдіть Кебілі, потім низькі пагорби на схід до Габеса. Крейсерська висота 3500 футів. Аеропорт Габеса — на захід від міста, поблизу узбережжя."
+      }
+    },
+    {
+      "from": "XDT0001",
+      "to": "DT70",
+      "via": [
+        {
+          "name": { "en": "Matmata", "uk": "Матмата" },
+          "lat": 33.5447,
+          "lon": 9.9681
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 7 — Houses under the ground.** The script's hidden village is real. In Matmata the Berber inhabitants dug their homes into the soft earth: round pits several metres deep, with rooms carved into their walls, cool in summer and warm in winter. From the air they look like craters on the moon. One of them, now a hotel, became the underground home of the young hero in 1977, and fans still come to sleep in it.\n\nLeila circles twice, marks the shadows in her notebook, and turns south-east for Medenine and its fortified granaries.\n\n*Navigation:* fly south from Gabès into the Matmata hills, find the pit houses around the village at 2,000 ft above the ground, then head south-east across the plain to Medenine. Cruise 3,000 ft. Medenine's strip is short and unpaved; inspect it on a low pass before landing, and watch for dust devils.",
+        "uk": "**Сцена 7 — Будинки під землею.** Приховане село зі сценарію існує насправді. У Матматі берберські мешканці вирили свої оселі в м'якому ґрунті: круглі ями завглибшки кілька метрів, із кімнатами, вирізаними в їхніх стінах, — прохолодні влітку й теплі взимку. З повітря вони схожі на кратери на Місяці. Одна з них, нині готель, 1977 року стала підземною домівкою юного героя, і шанувальники досі приїжджають у ній ночувати.\n\nЛейла робить два кола, позначає тіні в записнику й повертає на південний схід, до Меденіна та його укріплених зерносховищ.\n\n*Навігація:* летіть на південь від Габеса в пагорби Матмати, знайдіть печерні будинки довкола села на 2000 футах над землею, потім на південний схід через рівнину до Меденіна. Крейсерська висота 3000 футів. Смуга Меденіна коротка й ґрунтова; огляньте її з низького проходу перед посадкою й стежте за пиловими вихорами."
+      }
+    },
+    {
+      "from": "DT70",
+      "to": "DTTD",
+      "via": [
+        {
+          "name": { "en": "Chenini", "uk": "Шеніні" },
+          "lat": 32.9117,
+          "lon": 10.2633
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The ksour.** South of Medenine begins the land of the *ksour*, fortified granaries of the Berber villages, built of stone and mud in rows of vaulted cells stacked several storeys high. Around Tataouine they stand on hilltops and ridges, and one of them, Ksar Ouled Soltane, appeared in a space film in 1999. Chenini, a village of stone houses strung along a ridge with a white mosque at its top, is the image Leila has been looking for since Tunis.\n\nThe town of Tataouine lent its name to a desert planet; the real one is a market town where camels are still sold.\n\n*Navigation:* fly south-west into the Dahar hills, pass Tataouine and find Chenini on its ridge west of the town at 2,000 ft above the ground. Then follow the hills south to Remada. Cruise 4,000 ft — the terrain rises to about 2,000 ft. Remada is a military airfield deep in the south; request permission and expect strong heat.",
+        "uk": "**Сцена 8 — Ксури.** На південь від Меденіна починається край *ксурів* — укріплених зерносховищ берберських сіл, збудованих із каменю й глини рядами склепінчастих комірок у кілька поверхів. Довкола Татауїна вони стоять на пагорбах і хребтах, а один із них, Ксар-Улед-Солтан, 1999 року з'явився в космічному фільмі. Шеніні — село кам'яних хат, нанизаних на хребет, із білою мечеттю на вершині, — це той кадр, який Лейла шукала від самого Туніса.\n\nМісто Татауїн подарувало назву пустельній планеті; справжній Татауїн — торгове містечко, де досі продають верблюдів.\n\n*Навігація:* летіть на південний захід у пагорби Дагар, пройдіть Татауїн і знайдіть Шеніні на хребті на захід від міста, на 2000 футах над землею. Потім уздовж пагорбів на південь до Ремади. Крейсерська висота 4000 футів — рельєф підіймається приблизно до 2000 футів. Ремада — військовий аеродром на далекому півдні; запитайте дозвіл і чекайте сильної спеки."
+      }
+    },
+    {
+      "from": "DTTD",
+      "to": "DTTJ",
+      "via": [
+        {
+          "name": { "en": "Zarzis", "uk": "Зарзіс" },
+          "lat": 33.5039,
+          "lon": 11.1122
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The island of forgetting.** The last scene of the script is a homecoming by the sea, and Leila has saved Djerba for it. Tradition identifies the island with the land of the Lotus-eaters from Homer's *Odyssey*, where Odysseus's men tasted the sweet fruit and forgot their way home. Djerba is flat and white: whitewashed houses and mosques, olive and palm groves, potters at Guellala, and the old El Ghriba synagogue, one of the oldest in Africa. A Roman causeway still links it to the mainland.\n\nLeila sends the report from a café in Houmt Souk: nine scenes, one country.\n\n*Navigation:* fly north-east out of the desert across the Jeffara plain to the coast at Zarzis, then follow the coast north and cross the shallow lagoon to Djerba. Cruise 3,000 ft. Djerba-Zarzis airport lies in the north-west of the island near Houmt Souk; expect sea breeze and holiday traffic.",
+        "uk": "**Сцена 9 — Острів забуття.** Остання сцена сценарію — повернення додому біля моря, і Лейла зберегла для неї Джербу. Традиція ототожнює острів із краєм лотофагів із Гомерової «Одіссеї», де супутники Одіссея скуштували солодкого плоду й забули дорогу додому. Джерба пласка й біла: побілені будинки й мечеті, оливкові й пальмові гаї, гончарі Гелали й давня синагога Ель-Гриба, одна з найстаріших в Африці. Римська дамба досі з'єднує острів із суходолом.\n\nЛейла надсилає звіт із кав'ярні в Хумт-Суку: дев'ять сцен, одна країна.\n\n*Навігація:* летіть на північний схід із пустелі через рівнину Джеффара до узбережжя біля Зарзіса, потім уздовж берега на північ і через мілку лагуну до Джерби. Крейсерська висота 3000 футів. Аеропорт Джерба-Зарзіс — на північному заході острова біля Хумт-Сука; чекайте морського бризу й курортного трафіку."
+      }
+    }
+  ],
+  "sources": []
+}

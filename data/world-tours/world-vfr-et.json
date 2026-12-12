@@ -1,0 +1,189 @@
+{
+  "id": "world-vfr-et",
+  "countries": ["ET"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Ethiopia: Ten Cups to Lalibela",
+    "uk": "Ефіопія: Десять чашок до Лалібели"
+  },
+  "summary": {
+    "en": "A grandmother from the coffee forests has one wish: to spend Genna, the Ethiopian Christmas, among the rock churches of Lalibela. Her granddaughter, a young pilot, flies her there the long way — from the birthplace of coffee through the Rift Valley lakes, Addis Ababa, Lake Tana, Gondar, the Simien Mountains and Axum — with a coffee ceremony at every stop.",
+    "uk": "Бабуся з кавових лісів має одне бажання — зустріти Генну, ефіопське Різдво, серед скельних церков Лалібели. Її онука, молода пілотеса, везе її туди найдовшим шляхом — від батьківщини кави через озера Рифтової долини, Аддис-Абебу, озеро Тана, Гондер, гори Сим'єн і Аксум — і на кожній зупинці бабуся варить каву за давнім обрядом."
+  },
+  "story": {
+    "en": "Abebech Gebre has roasted coffee every morning of her life. She was born among the wild coffee trees of the south-west, where, as the old people say, the bean first came into the world, and she still keeps a clay *jebena* that belonged to her mother. At the age of eighty she has made one request of her family: she wants to stand on the rim of the rock churches of Lalibela on the night of Genna, the Ethiopian Christmas, when pilgrims dressed in white fill the trenches around the churches by candlelight.\n\nHer granddaughter Selam flies a light aircraft for a charter company in Addis Ababa. A bus would take days; a direct flight would take a few hours and show nothing. So Selam offers her grandmother a third way: ten short flights, north through the whole length of the country, from the coffee forests to the mountains of the north. Abebech agrees on one condition. She will bring a sack of green coffee from her own trees, and at every stop, wherever they land, she will hold a coffee ceremony — roast the beans, grind them, burn incense and pour the cups — for whoever is there.\n\nSo the logbook of this journey is counted in cups. The first is poured among the forests of Mizan Teferi, the last on the hills of Lalibela. Between them lie crocodile lakes and flamingo shores, the gorge of the Blue Nile, the castles of Gondar, the cliffs of the Simien, the stelae of Axum and the oldest temple in the land.\n\nFly the legs in order, listen to Abebech's stories in the briefings, and arrive in Lalibela in time for Genna. The coffee will be ready when you land.",
+    "uk": "Абебеч Гебре щоранку свого життя смажить каву. Вона народилася серед диких кавових дерев південного заходу, де, як кажуть старі люди, зерно вперше прийшло у світ, і досі береже глиняну *джебену*, що належала її матері. У свої вісімдесят вона попросила родину лише про одне: хоче стояти над скельними церквами Лалібели в ніч Генни, ефіопського Різдва, коли паломники в білому при світлі свічок заповнюють рови довкола храмів.\n\nЇї онука Селам літає на легкому літаку чартерної компанії в Аддис-Абебі. Автобусом це забрало б кілька днів, прямим рейсом — кілька годин і нічого не показало б. Тож Селам пропонує бабусі третій шлях: десять коротких перельотів на північ через усю країну, від кавових лісів до гір півночі. Абебеч погоджується з однією умовою. Вона візьме мішок зеленої кави з власних дерев і на кожній зупинці, де б вони не сіли, влаштує кавову церемонію — підсмажить зерна, змеле їх, запалить ладан і наллє чашки всім, хто буде поруч.\n\nТож бортжурнал цієї подорожі рахують чашками. Першу наливають серед лісів Мізан-Тефері, останню — на пагорбах Лалібели. Між ними — озера з крокодилами й береги з фламінго, ущелина Блакитного Нілу, замки Гондера, урвища Сим'єну, стели Аксума й найдавніший храм країни.\n\nЛетіть етапи по черзі, слухайте в брифінгах історії Абебеч і прибудьте до Лалібели якраз на Генну. Кава буде готова, щойно ви приземлитеся."
+  },
+  "legs": [
+    {
+      "from": "HAMT",
+      "to": "HAJM",
+      "via": [
+        {
+          "name": { "en": "Bonga (Kaffa coffee forests)", "uk": "Бонга (кавові ліси Каффи)" },
+          "lat": 7.27,
+          "lon": 36.24
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 1 — Where the bean was born.** The first ceremony is held under the trees at Mizan Teferi, where Abebech's cousins still pick coffee. Arabica coffee grows wild in the mountain forests of south-western Ethiopia, and the old province of Kaffa, around the town of Bonga, gave the drink its name, or so the people here will tell you. Abebech tells Selam the legend of Kaldi, the goatherd who noticed his goats dancing after they ate red berries — \"a story,\" she says, \"but a true one in the way that matters\". Then she packs the *jebena* in a blanket, straps herself in and announces that she is ready to see the country from above.\n\n*Navigation:* depart Mizan Teferi and fly north-east over green, hilly forest to Bonga, the heart of the Kaffa coffee region, then east across the valley of the Gojeb River to Jimma. Cruise 9,500 ft; ridges reach about 8,500 ft and clouds often sit on them. Mizan Teferi is an unpaved strip of about 1,200 m. Jimma has a long paved runway at about 5,500 ft elevation.",
+        "uk": "**Чашка 1 — Там, де народилося зерно.** Першу церемонію влаштовують під деревами в Мізан-Тефері, де кузени Абебеч досі збирають каву. Арабіка росте дикою в гірських лісах південного заходу Ефіопії, а давня провінція Каффа довкола міста Бонга, як вам тут охоче розкажуть, дала напою назву. Абебеч переказує Селам легенду про Калді — пастуха, який помітив, що його кози танцюють, наївшись червоних ягід. «Казка, — каже вона, — але правдива в тому, що важить». Потім загортає джебену в ковдру, пристібається й оголошує, що готова побачити країну згори.\n\n*Навігація:* від Мізан-Тефері летіть на північний схід над зеленими пагорбами й лісами до Бонги, серця кавового краю Каффа, далі на схід через долину річки Годжеб до Джимми. Крейсерська висота 9500 футів; хребти сягають близько 8500 футів, і на них часто лежать хмари. Мізан-Тефері — ґрунтова смуга близько 1200 м. Джимма має довгу бетонну смугу на висоті близько 5500 футів."
+      }
+    },
+    {
+      "from": "HAJM",
+      "to": "HAAM",
+      "via": [
+        {
+          "name": { "en": "Gilgel Gibe III Dam", "uk": "Гребля Гільгель-Гібе III" },
+          "lat": 6.8481,
+          "lon": 37.3014,
+          "q": "Q1136922"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 2 — The river that makes light.** In Jimma, the old coffee-trading town, the second ceremony gathers a crowd of mechanics in the hangar, and Abebech makes them sit down properly before she pours. Then south over the Omo basin. The Gibe River, which becomes the Omo further south, has been dammed here for electricity, and the great wall of Gibe III holds back a long lake between steep hills. Abebech, who grew up with oil lamps, asks Selam to circle so that she can look at the place where light comes from. Beyond it the land drops towards the Rift Valley and Arba Minch.\n\n*Navigation:* fly south-south-east from Jimma over high farmland to the Gibe III dam and its reservoir; pass beside the dam, not over it. Continue south-east over the hills and descend into the Rift Valley to Arba Minch. Cruise 9,500 ft, descending late — terrain stays high until the escarpment. Arba Minch lies at about 3,900 ft between the escarpment and the lakes; afternoon winds can be gusty.",
+        "uk": "**Чашка 2 — Річка, що дає світло.** У Джиммі, старому місті кавових торговців, друга церемонія збирає в ангарі цілий гурт механіків, і Абебеч змушує їх як слід сісти, перш ніж наливати. Далі на південь над басейном Омо. Річку Гібе, яка південніше стає Омо, тут перегородили заради електрики, і велика стіна Гібе III тримає довге озеро між крутими пагорбами. Абебеч, що виросла з гасовими лампами, просить Селам зробити коло, щоб подивитися на місце, звідки береться світло. За ним земля спадає до Рифтової долини й Арба-Мінча.\n\n*Навігація:* від Джимми летіть на південь-південний схід над високими полями до греблі Гібе III та її водосховища; пройдіть збоку від греблі, не над нею. Далі на південний схід над пагорбами й зниження в Рифтову долину до Арба-Мінча. Крейсерська висота 9500 футів, знижуйтеся пізно — рельєф лишається високим аж до уступу. Арба-Мінч лежить на висоті близько 3900 футів між уступом і озерами; по обіді вітер буває поривчастим."
+      }
+    },
+    {
+      "from": "HAAM",
+      "to": "HALA",
+      "via": [
+        {
+          "name": { "en": "Lake Abaya", "uk": "Озеро Абая" },
+          "lat": 6.236,
+          "lon": 37.832,
+          "q": "Q304933"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 3 — The forty springs.** Arba Minch means \"forty springs\", and the town sits on a green ridge between two lakes: Chamo to the south, famous for its crocodiles, and Abaya to the north, its water red-brown with silt. Between them lies a forested neck of land that people call the Bridge of God, the heart of Nechisar National Park. The third ceremony is held beside the runway, and a park ranger who stops by tells Abebech that the crocodiles of Chamo are some of the largest in Africa. She replies that she has no intention of meeting them and asks to fly along Lake Abaya instead, safely high.\n\n*Navigation:* depart Arba Minch to the north and follow the western shore of Lake Abaya, the largest of the Rift Valley lakes, then continue north-north-east up the valley to Hawassa. Cruise 7,500 ft; the escarpments on both sides rise much higher. Hawassa airport lies north of the town and of Lake Hawassa, at about 5,500 ft elevation, with a long paved runway.",
+        "uk": "**Чашка 3 — Сорок джерел.** Арба-Мінч означає «сорок джерел», і місто сидить на зеленому хребті між двома озерами: Чамо на півдні, відоме своїми крокодилами, й Абая на півночі, червоно-бура від мулу вода. Між ними лежить лісистий перешийок, який люди звуть Божим мостом, — серце Національного парку Нечісар. Третю церемонію влаштовують біля смуги, і рейнджер, що зазирнув на каву, розповідає Абебеч, що крокодили Чамо — одні з найбільших в Африці. Вона відповідає, що не має жодного наміру з ними знайомитися, і просить пролетіти натомість уздовж озера Абая, безпечно високо.\n\n*Навігація:* від Арба-Мінча беріть на північ і йдіть уздовж західного берега озера Абая, найбільшого з озер Рифтової долини, далі на північ-північний схід долиною до Хавасси. Крейсерська висота 7500 футів; уступи з обох боків значно вищі. Аеропорт Хавасси лежить на північ від міста й озера Хавасса, на висоті близько 5500 футів, смуга довга й бетонна."
+      }
+    },
+    {
+      "from": "HALA",
+      "to": "HAAL",
+      "via": [
+        {
+          "name": { "en": "Lake Langano", "uk": "Озеро Лангано" },
+          "lat": 7.596,
+          "lon": 38.754,
+          "q": "Q1804865"
+        },
+        {
+          "name": { "en": "Lake Zway", "uk": "Озеро Звай" },
+          "lat": 8.0,
+          "lon": 38.83,
+          "q": "Q231817"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 4 — The string of lakes.** North of Hawassa the Rift Valley holds a chain of lakes like beads on a string, each a different colour. Abijatta and Shalla, to the west, are salty and shallow, and flocks of flamingos and pelicans gather there; Langano is brown as tea and the only one, people say, where you can swim without fear of bilharzia; Zway is wide and dotted with islands, on which old monasteries stand. Abebech names every lake before Selam can, because she travelled this road by bus to her wedding sixty years ago. The fourth cup is poured in Addis Ababa, in a corner of the old Lideta airfield, for Selam's colleagues.\n\n*Navigation:* fly north up the Rift Valley, keeping Abijatta and Shalla to your left, past Lake Langano and over the eastern shore of Lake Zway, then climb north-west out of the valley towards Addis Ababa. Cruise 8,500 ft, climbing to 10,500 ft as the plateau rises. Addis Ababa lies at about 7,600 ft: expect high density altitude and busy airspace around Bole; Lideta is a small paved field in the west of the city.",
+        "uk": "**Чашка 4 — Намисто озер.** На північ від Хавасси Рифтова долина тримає низку озер, наче намистини на нитці, і кожне має свій колір. Абіятта й Шалла на заході — солоні й мілкі, там збираються зграї фламінго й пеліканів; Лангано буре, як чай, і, кажуть, єдине, де можна купатися, не боячись шистосомозу; Звай — широке, всіяне острівцями, на яких стоять давні монастирі. Абебеч називає кожне озеро раніше за Селам, бо шістдесят років тому їхала цією дорогою автобусом на власне весілля. Четверту чашку наливають в Аддис-Абебі, у куточку старого аеродрому Лідета, для колег Селам.\n\n*Навігація:* летіть на північ Рифтовою долиною, лишаючи Абіятту й Шаллу ліворуч, повз озеро Лангано й над східним берегом озера Звай, далі набирайте висоту на північний захід, виходячи з долини до Аддис-Абеби. Крейсерська висота 8500 футів із набором до 10 500, коли плато підіймається. Аддис-Абеба лежить на висоті близько 7600 футів: зважайте на велику барометричну висоту й жвавий повітряний простір довкола Боле; Лідета — невеликий аеродром із твердою смугою на заході міста."
+      }
+    },
+    {
+      "from": "HAAL",
+      "to": "HAFN",
+      "via": [
+        {
+          "name": { "en": "Mount Entoto", "uk": "Гора Ентото" },
+          "lat": 9.1156,
+          "lon": 38.7722,
+          "q": "Q2671162"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 5 — The new flower.** Before Addis Ababa there was Entoto, the mountain above it, where Emperor Menelik II kept his court. In 1886 he and Empress Taytu came down to the warm springs in the valley below, and the new town was given its name: Addis Ababa, \"new flower\". Abebech wants to see the eucalyptus forests of Entoto, planted to give the capital firewood, and Selam climbs out over the ridge before turning west across the high plateau. The fifth ceremony is held at Fincha, a quiet grass field among farmland and the sugar fields of the valley, where a farmer's family brings fresh bread in exchange for coffee.\n\n*Navigation:* depart Lideta to the north and climb over the ridge of Mount Entoto, then turn west-north-west across the plateau. Cruise 10,500 ft; the terrain is high everywhere, with ridges above 9,000 ft. Fincha is an unpaved strip of about 1,350 m at high elevation (about 7,500 ft): expect a long take-off run and use a lean mixture.",
+        "uk": "**Чашка 5 — Нова квітка.** До Аддис-Абеби був Ентото — гора над нею, де тримав свій двір імператор Менелік II. 1886 року він разом з імператрицею Тайту спустився до теплих джерел у долині під горою, і нове місто отримало назву: Аддис-Абеба, «нова квітка». Абебеч хоче побачити евкаліптові ліси Ентото, посаджені, щоб столиця мала дрова, і Селам набирає висоту над хребтом, перш ніж повернути на захід через високе плато. П'яту церемонію влаштовують у Фінчі — тихому ґрунтовому аеродромі серед полів і цукрових плантацій долини, де родина фермера приносить свіжий хліб в обмін на каву.\n\n*Навігація:* від Лідети беріть на північ і набирайте висоту над хребтом гори Ентото, далі поверніть на захід-північний захід через плато. Крейсерська висота 10 500 футів; рельєф усюди високий, хребти понад 9000 футів. Фінча — ґрунтова смуга близько 1350 м на великій висоті (близько 7500 футів): розбіг буде довгим, збіднюйте суміш."
+      }
+    },
+    {
+      "from": "HAFN",
+      "to": "HABD",
+      "via": [
+        {
+          "name": { "en": "Blue Nile Gorge", "uk": "Ущелина Блакитного Нілу" },
+          "lat": 10.0,
+          "lon": 37.45
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 6 — The great gorge.** North of Fincha the plateau suddenly breaks open. The Abay, the Blue Nile, has cut a canyon here more than a kilometre deep, and from the air it looks as if the earth has been torn in two. The river carries most of the water and nearly all of the silt that reaches Egypt, and it begins at the lake ahead of them. Abebech, who has never seen the canyon, holds Selam's arm the whole way across. On the far side the land turns green and wet towards Bahir Dar, and the sixth ceremony is held on the shore of Lake Tana, where fishermen still paddle boats made of papyrus.\n\n*Navigation:* fly north from Fincha and cross the Blue Nile gorge — keep well above the rim, as downdrafts are common over the canyon — then continue north across the Gojjam plateau to Bahir Dar on the southern shore of Lake Tana. Cruise 10,500 ft. Bahir Dar lies at about 5,980 ft with a long paved runway; the town and the outflow of the Blue Nile are just north of the airport.",
+        "uk": "**Чашка 6 — Велика ущелина.** На північ від Фінчі плато раптом розколюється. Абай, Блакитний Ніл, прорізав тут каньйон завглибшки понад кілометр, і з повітря здається, ніби землю розірвано навпіл. Річка несе більшість води й майже весь мул, що доходить до Єгипту, а починається вона з озера попереду. Абебеч, яка ніколи не бачила каньйону, тримає Селам за руку всю дорогу через нього. На тому боці земля стає зеленою й вологою аж до Бахр-Дара, а шосту церемонію влаштовують на березі озера Тана, де рибалки досі веслують на човнах із папірусу.\n\n*Навігація:* від Фінчі летіть на північ і перетніть ущелину Блакитного Нілу — тримайтеся значно вище краю, над каньйоном часті низхідні потоки, — далі на північ через плато Годжам до Бахр-Дара на південному березі озера Тана. Крейсерська висота 10 500 футів. Бахр-Дар лежить на висоті близько 5980 футів, смуга довга й бетонна; місто й витік Блакитного Нілу — трохи на північ від аеропорту."
+      }
+    },
+    {
+      "from": "HABD",
+      "to": "HAGN",
+      "via": [
+        {
+          "name": { "en": "Lake Tana", "uk": "Озеро Тана" },
+          "lat": 12.0,
+          "lon": 37.25,
+          "q": "Q116685"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 7 — The lake of islands.** Lake Tana is the largest lake in Ethiopia and the source of the Blue Nile. Its islands and peninsulas hide old monasteries whose churches are painted inside from floor to roof, and some of them have kept treasures and manuscripts for centuries. Just downstream from Bahir Dar the river falls over a basalt ledge at the Blue Nile Falls, which people call Tis Abay, \"smoking water\". Abebech asks Selam to fly straight up the lake so that she can count the islands; she loses count at twenty. On the northern shore the hills rise again towards Gondar, the city of castles.\n\n*Navigation:* depart Bahir Dar to the north and fly up the middle of Lake Tana, then over the northern shore and the hills to Gondar. Cruise 8,500 ft over the lake, 9,500 ft over the hills. Gondar's airport lies about 15 km south of the city on a ridge at about 6,450 ft; the terrain rises steeply to the north.",
+        "uk": "**Чашка 7 — Озеро островів.** Тана — найбільше озеро Ефіопії й витік Блакитного Нілу. Його острови й півострови ховають давні монастирі, церкви яких розписані зсередини від підлоги до даху, і деякі з них століттями зберігають скарби й рукописи. Трохи нижче за течією від Бахр-Дара річка падає з базальтового уступу — це водоспад Тіс-Абай, «вода, що димить». Абебеч просить Селам пролетіти просто вздовж озера, щоб порахувати острови, і збивається на двадцятому. На північному березі знову здіймаються пагорби — до Гондера, міста замків.\n\n*Навігація:* від Бахр-Дара беріть на північ і летіть серединою озера Тана, далі над північним берегом і пагорбами до Гондера. Крейсерська висота 8500 футів над озером і 9500 над пагорбами. Аеропорт Гондера лежить приблизно за 15 км на південь від міста на хребті, на висоті близько 6450 футів; на північ рельєф круто підіймається."
+      }
+    },
+    {
+      "from": "HAGN",
+      "to": "HAAX",
+      "via": [
+        {
+          "name": { "en": "Simien Mountains National Park", "uk": "Національний парк Гори Сим'єн" },
+          "lat": 13.1833,
+          "lon": 38.0667,
+          "q": "Q504315"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 8 — The roof of Africa.** Gondar was the royal capital from the seventeenth century, when Emperor Fasilides began the walled compound of castles called Fasil Ghebbi. The eighth ceremony is held after a morning among its towers. Then comes the most dramatic flight of the journey: the Simien Mountains, a World Heritage Site since 1978, where cliffs fall a kilometre and more to the lowlands, gelada baboons graze on the edges and the Walia ibex lives nowhere else on Earth. Ras Dashen, the highest peak of Ethiopia, rises to over 4,500 m to the east. Abebech watches the cliffs in silence and then says that God must have been in a hurry here.\n\n*Navigation:* climb out of Gondar to the north-east and reach at least 13,500 ft before the Simien escarpment; pass along the edge of the plateau, keeping the high peaks and Ras Dashen well to your right, then descend over the Tekeze valley to Axum. Watch for cloud building over the mountains after midday. Axum lies at about 6,950 ft with a paved runway east of the town.",
+        "uk": "**Чашка 8 — Дах Африки.** Гондер був королівською столицею від XVII століття, коли імператор Фасиледес почав будувати оточений мурами комплекс замків Фасіль-Гебі. Восьму церемонію влаштовують після ранку серед його веж. Потім — найдраматичніший політ подорожі: гори Сим'єн, об'єкт світової спадщини з 1978 року, де урвища спадають на кілометр і більше до низин, на краях пасуться бабуїни-гелади, а ефіопський гірський козел валія не живе більше ніде на Землі. На сході здіймається Рас-Дашен, найвища вершина Ефіопії, понад 4500 м. Абебеч мовчки дивиться на урвища, а тоді каже, що тут Бог, мабуть, поспішав.\n\n*Навігація:* від Гондера набирайте висоту на північний схід і перед уступом Сим'єну будьте не нижче 13 500 футів; пройдіть уздовж краю плато, лишаючи високі вершини й Рас-Дашен далеко праворуч, потім знижуйтеся над долиною Текезе до Аксума. Після полудня над горами наростає хмарність. Аксум лежить на висоті близько 6950 футів, бетонна смуга на схід від міста."
+      }
+    },
+    {
+      "from": "HAAX",
+      "to": "HAMK",
+      "via": [
+        {
+          "name": { "en": "Temple of Yeha", "uk": "Храм у Єсі" },
+          "lat": 14.2867,
+          "lon": 39.0194
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 9 — Stones of the ancients.** Axum was the capital of a great kingdom that traded with Rome, Persia and India in the first centuries AD, and its granite stelae still stand in the town — the tallest ones carved to look like many-storeyed towers. One of them, taken to Rome in 1937, came home in 2005. The ninth ceremony is held in the shade of the stelae park. Then a short flight east to Yeha, where the walls of a temple built more than 2,500 years ago still stand: the oldest building in the country. Abebech touches nothing and photographs everything with Selam's phone.\n\n*Navigation:* depart Axum to the east, pass the town of Adwa with its jagged volcanic peaks to your right and find Yeha in its valley north-east of Adwa. Then turn south-east across the plateau to Mekelle. Cruise 10,500 ft; isolated peaks rise above 9,000 ft. Mekelle lies at about 7,400 ft with a long paved runway south-east of the city.",
+        "uk": "**Чашка 9 — Камені стародавніх.** Аксум був столицею великого царства, що в перші століття нашої ери торгувало з Римом, Персією та Індією, і його гранітні стели досі стоять у місті — найвищі вирізьблені так, ніби це багатоповерхові вежі. Одну з них 1937 року вивезли до Рима; додому вона повернулася 2005-го. Дев'яту церемонію влаштовують у затінку парку стел. Далі короткий переліт на схід до Єхи, де стоять мури храму, збудованого понад 2500 років тому, — найдавнішої будівлі країни. Абебеч нічого не торкається й усе фотографує телефоном Селам.\n\n*Навігація:* від Аксума летіть на схід, лишаючи праворуч місто Адуа з його зубчастими вулканічними вершинами, і знайдіть Єху в долині на північний схід від Адуа. Тоді поверніть на південний схід через плато до Мекеле. Крейсерська висота 10 500 футів; окремі вершини здіймаються понад 9000 футів. Мекеле лежить на висоті близько 7400 футів, довга бетонна смуга на південний схід від міста."
+      }
+    },
+    {
+      "from": "HAMK",
+      "to": "HALL",
+      "via": [
+        {
+          "name": { "en": "Amba Alagi", "uk": "Амба-Алагі" },
+          "lat": 12.9833,
+          "lon": 39.55,
+          "q": "Q456557"
+        }
+      ],
+      "briefing": {
+        "en": "**Cup 10 — Genna.** The last leg runs south along the mountain spine of the north, past the flat-topped peak of Amba Alagi, towards the town that King Lalibela carved out of the living rock around the turn of the thirteenth century. Its eleven churches were cut downwards into the red stone, each a single block, and the cross-shaped Bete Giyorgis, the Church of Saint George, sits in its pit like a seal pressed into the earth. On the eve of Genna, the Ethiopian Christmas on 7 January, pilgrims in white shawls fill the hills. Abebech pours the tenth cup on the hillside at dusk, for strangers, and says it is the best coffee of her life.\n\n*Navigation:* fly south from Mekelle along the highlands, passing Amba Alagi to your left, then continue south-south-west over high ridges to Lalibela. Cruise 11,500 ft; the terrain around Lalibela rises above 12,000 ft to the east (Abuna Yosef) — keep it clear. Lalibela airport lies in a valley below the town at about 6,500 ft; the approach is between hills, so plan it carefully.",
+        "uk": "**Чашка 10 — Генна.** Останній етап іде на південь уздовж гірського хребта півночі, повз пласковерху вершину Амба-Алагі, до міста, яке король Лалібела на межі XII і XIII століть вирізьбив у живій скелі. Його одинадцять церков вирубали вглиб червоного каменю, кожну з цілої брили, і хрестоподібна Бете-Гіоргіс, церква Святого Георгія, сидить у своєму котловані, мов печатка, втиснута в землю. Напередодні Генни, ефіопського Різдва 7 січня, паломники в білих шалях заповнюють пагорби. Абебеч наливає десяту чашку на схилі в сутінках — незнайомцям — і каже, що це найкраща кава в її житті.\n\n*Навігація:* від Мекеле летіть на південь уздовж нагір'я, лишаючи Амба-Алагі ліворуч, далі на південь-південний захід над високими хребтами до Лалібели. Крейсерська висота 11 500 футів; на схід від Лалібели рельєф здіймається понад 12 000 футів (Абуна-Йосеф) — тримайтеся від нього подалі. Аеропорт Лалібели лежить у долині під містом на висоті близько 6500 футів; захід пролягає між пагорбами, тож плануйте його ретельно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
+    "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
+    "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela",
+    "https://en.wikipedia.org/wiki/Simien_Mountains_National_Park"
+  ]
+}

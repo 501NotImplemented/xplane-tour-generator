@@ -1,0 +1,190 @@
+{
+  "id": "world-vfr-ug",
+  "countries": ["UG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Uganda: Where the Nile Begins — a Picture Book from the Air",
+    "uk": "Уганда: Там, де починається Ніл — книжка з картинками з повітря"
+  },
+  "summary": {
+    "en": "An illustrator and her pilot brother fly the length of Uganda to draw a children's book about the water that becomes the Nile. Ten legs from the volcanoes of Kisoro and the Mountains of the Moon past Lake Victoria and the source at Jinja to Murchison Falls and the Albert Nile.",
+    "uk": "Ілюстраторка та її брат-пілот пролітають Уганду з краю в край, щоб намалювати дитячу книжку про воду, яка стає Нілом. Десять етапів від вулканів Кісоро й Місячних гір повз озеро Вікторія й витік у Джинджі до водоспаду Мерчисон і Альбертового Нілу."
+  },
+  "story": {
+    "en": "Winston Churchill called Uganda the Pearl of Africa, and anyone who has seen it from the air understands why: a green country of lakes, swamps, forests and mountains, laid across the equator, where it rains more often than not. Almost every drop that falls here ends up in the Nile.\n\nAkello draws picture books for children, and her publisher in Kampala has asked her for a new one: the story of two raindrops. One falls on the glaciers of the Rwenzori, the Mountains of the Moon, and runs down through Lake George, the Kazinga Channel and Lake Edward; the other falls into Lake Victoria and leaves it at Jinja, where the White Nile begins. After a long journey through swamps, lakes and a thundering gorge, the two meet in Lake Albert and flow north together towards Sudan and Egypt.\n\nAkello has never seen most of these places. Her older brother Okello has: he flies a small high-wing aircraft for safari lodges and missions, and he knows every red-earth strip in the country. He offers her the right seat, a thermos of tea and ten days in the air, on one condition — she must draw something on every leg, even in turbulence.\n\nTheir route starts in the far south-west, beneath the volcanoes where mountain gorillas live, and climbs to the foot of the Rwenzori. It crosses the cattle country of Ankole to the shores of Lake Victoria, follows the young Nile out of the lake, makes a long loop east to the waterfalls of Mount Elgon and the plains of Karamoja, and then follows the river west through Lake Kyoga to Murchison Falls and north along the Albert Nile.\n\nEach leg is one drawing in the book. Fly them in order, mind the afternoon storms that build over the lakes, and help the two raindrops find each other.",
+    "uk": "Вінстон Черчилль назвав Уганду перлиною Африки, і кожен, хто бачив її з повітря, розуміє чому: зелена країна озер, боліт, лісів і гір, розкинута на екваторі, де дощ іде частіше, ніж ні. Майже кожна крапля, що падає тут, урешті потрапляє до Нілу.\n\nАкелло малює книжки з картинками для дітей, і її кампальське видавництво замовило нову: історію двох дощових крапель. Одна падає на льодовики Рувензорі, Місячних гір, і збігає через озеро Джордж, протоку Казінга й озеро Едвард; друга падає в озеро Вікторія й витікає з нього в Джинджі, де починається Білий Ніл. Після довгої подорожі крізь болота, озера й гуркітливу ущелину обидві зустрічаються в озері Альберт і разом течуть на північ — до Судану та Єгипту.\n\nБільшості цих місць Акелло ніколи не бачила. Її старший брат Окелло бачив: він літає на невеликому високоплані для сафарі-лоджів і місій і знає кожну смугу з червоної землі в країні. Він пропонує їй праве крісло, термос із чаєм і десять днів у повітрі — з однією умовою: на кожному етапі вона мусить щось намалювати, навіть у бовтанку.\n\nЇхній маршрут починається на далекому південному заході, під вулканами, де живуть гірські горили, і підіймається до підніжжя Рувензорі. Він перетинає скотарський край Анколе до берегів озера Вікторія, іде за молодим Нілом із озера, робить довгу петлю на схід до водоспадів гори Елгон і рівнин Карамоджі, а тоді йде за рікою на захід крізь озеро Кьога до водоспаду Мерчисон і на північ уздовж Альбертового Нілу.\n\nКожен етап — один малюнок у книжці. Пролетіть їх по черзі, зважайте на пообідні грози над озерами й допоможіть двом краплям знайти одна одну."
+  },
+  "legs": [
+    {
+      "from": "HUKI",
+      "to": "HUKS",
+      "via": [
+        {
+          "name": { "en": "Lake Mutanda", "uk": "Озеро Мутанда" },
+          "lat": -1.235,
+          "lon": 29.67,
+          "q": "Q6477049"
+        },
+        {
+          "name": { "en": "Lake Bunyonyi", "uk": "Озеро Буньоньї" },
+          "lat": -1.2833,
+          "lon": 29.9167,
+          "q": "Q1010056"
+        },
+        { "airport": "HUMW", "action": "low-pass", "lat": -0.1667, "lon": 29.9333 }
+      ],
+      "briefing": {
+        "en": "**Drawing 1 — The sleeping volcanoes.** Akello's first page is the view from Kisoro: the Virunga volcanoes in a row along the border, Muhabura the tallest, their slopes home to mountain gorillas. Okello turns over Lake Mutanda below them, then east to Lake Bunyonyi, a long winding lake full of small islands among steep terraced hills. North lies the dark carpet of Bwindi Impenetrable Forest, a World Heritage Site where about half of the world's mountain gorillas live. Then down to the plains of Queen Elizabeth National Park and a low pass over Mweya, on its peninsula above the Kazinga Channel, where hippos crowd the banks. The Rwenzori rise ahead in cloud.\n\n*Navigation:* climb out of Kisoro to the north-west over Lake Mutanda, keep the volcanoes well to your left, turn east to Lake Bunyonyi, then north along the hills past Bwindi and descend over the rift floor to Mweya for a low pass. Continue north to Kasese. Cruise 8,500 ft over the highlands. Kisoro is at about 6,200 ft; watch density altitude and mountain cloud.",
+        "uk": "**Малюнок 1 — Сплячі вулкани.** Перша сторінка Акелло — краєвид із Кісоро: вулкани Вірунга рядком уздовж кордону, найвищий — Мухабура, а на їхніх схилах живуть гірські горили. Окелло розвертається над озером Мутанда під ними, тоді бере на схід до Буньоньї — довгого звивистого озера, повного острівців серед крутих терасованих пагорбів. На півночі темним килимом лежить Непрохідний ліс Бвінді — пам'ятка Світової спадщини, де живе близько половини гірських горил світу. Далі вниз, до рівнин Національного парку Королеви Єлизавети, і низький прохід над Мвеєю на півострові над протокою Казінга, де береги обліпили гіпопотами. Попереду в хмарах підноситься Рувензорі.\n\n*Навігація:* після зльоту з Кісоро — на північний захід над озером Мутанда, вулкани тримайте далеко ліворуч, поверніть на схід до Буньоньї, тоді на північ над пагорбами повз Бвінді й знижуйтеся над дном рифту до Мвеї на низький прохід. Далі на північ до Касесе. Крейсерська висота 8500 футів над високогір'ям. Кісоро лежить на висоті близько 6200 футів; зважайте на висоту за густиною й гірські хмари."
+      }
+    },
+    {
+      "from": "HUKS",
+      "to": "HUMA",
+      "via": [
+        {
+          "name": { "en": "Lake George", "uk": "Озеро Джордж" },
+          "lat": 0.0,
+          "lon": 30.2,
+          "q": "Q1509547"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 2 — The Mountains of the Moon.** Kasese sits at the foot of the Rwenzori, the range the ancient geographer Ptolemy is thought to have called the Mountains of the Moon. Margherita Peak on Mount Stanley rises to 5,109 metres, and there are glaciers within sight of the equator — this is where the first raindrop begins. Akello draws it falling on the ice. Okello flies south-east across the equator to Lake George, a shallow papyrus-fringed lake that feeds the Kazinga Channel, and then climbs over the hills into the rolling grassland of Ankole, famous for its cattle with enormous curved horns.\n\n*Navigation:* from Kasese, keep the Rwenzori to the north-west (do not try to cross them), fly south-east to the shore of Lake George, cross the equator, then climb south-east over the escarpment to Mbarara. Cruise 6,500 ft. Mbarara's runway is unpaved and lies at about 4,800 ft elevation; expect afternoon thunderstorms.",
+        "uk": "**Малюнок 2 — Місячні гори.** Касесе лежить біля підніжжя Рувензорі — хребта, який давній географ Птолемей, як вважають, назвав Місячними горами. Пік Маргарита на горі Стенлі сягає 5109 метрів, і тут видно льодовики неподалік від екватора — саме тут починається перша крапля. Акелло малює, як вона падає на лід. Окелло летить на південний схід через екватор до озера Джордж — мілкого, облямованого папірусом, яке живить протоку Казінга, — а тоді підіймається над пагорбами в хвилясті луки Анколе, славетні коровами з величезними вигнутими рогами.\n\n*Навігація:* з Касесе Рувензорі лишайте на північному заході (не намагайтеся їх перетнути), летіть на південний схід до берега озера Джордж, перетніть екватор, тоді набирайте висоту на південний схід над уступом до Мбарари. Крейсерська висота 6500 футів. Смуга Мбарари ґрунтова, на висоті близько 4800 футів; чекайте пообідніх гроз."
+      }
+    },
+    {
+      "from": "HUMA",
+      "to": "HUEN",
+      "via": [
+        {
+          "name": { "en": "Lake Nabugabo", "uk": "Озеро Набугабо" },
+          "lat": -0.37,
+          "lon": 31.9,
+          "q": "Q1962096"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 3 — The inland sea.** East from Mbarara the hills soften into farmland and banana groves, and then the horizon turns to water. Lake Nabugabo is a small lake cut off from Lake Victoria by a strip of sand and forest; beyond it the great lake itself stretches out of sight, the largest lake in Africa, shared by Uganda, Kenya and Tanzania. Akello draws the second raindrop landing among the fishing canoes. Okello follows the shore north-east past the Sesse Islands to Entebbe, on its peninsula among gardens and wetlands, where shoebills can sometimes be seen in the papyrus.\n\n*Navigation:* fly east from Mbarara across the hills to Lake Nabugabo near Masaka, then follow the shore of Lake Victoria north-east to Entebbe. Cruise 5,500 ft; the lake surface is at about 3,700 ft. Entebbe is an international airport with a long runway by the water; contact ATC early.",
+        "uk": "**Малюнок 3 — Внутрішнє море.** На схід від Мбарари пагорби м'якшають, переходячи в поля й бананові гаї, а тоді обрій стає водою. Набугабо — невелике озеро, відокремлене від Вікторії смугою піску й лісу; за ним, скільки сягає око, простягається саме велике озеро, найбільше в Африці, яке ділять Уганда, Кенія і Танзанія. Акелло малює, як друга крапля падає серед рибальських човнів. Окелло йде вздовж берега на північний схід повз острови Сесе до Ентеббе на півострові серед садів і боліт, де в папірусі часом можна побачити китоголова.\n\n*Навігація:* з Мбарари — на схід над пагорбами до озера Набугабо біля Масаки, тоді вздовж берега Вікторії на північний схід до Ентеббе. Крейсерська висота 5500 футів; поверхня озера — на висоті близько 3700 футів. Ентеббе — міжнародний аеропорт із довгою смугою біля води; виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "HUEN",
+      "to": "HUJI",
+      "via": [
+        {
+          "name": { "en": "Kasubi Tombs", "uk": "Гробниці Касубі" },
+          "lat": 0.3292,
+          "lon": 32.5533,
+          "q": "Q309426"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 4 — The kings' hill.** Kampala is a city of hills, and on Kasubi hill stand the tombs of the kabakas, the kings of Buganda: a great round house with a thatched roof that sweeps almost to the ground, a World Heritage Site since 2001. The main building burned in 2010, and rebuilding it by hand with traditional thatching skills has been a long labour of care. Akello draws the thatch like a giant beehive. Okello keeps high over the city, then heads east over sugar plantations and forest towards Jinja, on the northern shore of the lake.\n\n*Navigation:* fly north from Entebbe to Kampala, pass beside Kasubi hill at no less than 1,500 ft above the city (follow ATC instructions in the Entebbe and Kampala zones), then turn east along the main road and the lakeshore to Jinja. Cruise 5,500 ft. Jinja's runway is unpaved; watch for birds over the lake.",
+        "uk": "**Малюнок 4 — Пагорб царів.** Кампала — місто пагорбів, і на пагорбі Касубі стоять гробниці кабак, царів Буганди: велика кругла хата з солом'яним дахом, що спадає майже до землі, з 2001 року — пам'ятка Світової спадщини. Головна будівля згоріла 2010 року, і її відбудова вручну, за давніми прийомами покрівельників, стала довгою й дбайливою працею. Акелло малює стріху, наче велетенський вулик. Окелло тримається високо над містом, тоді бере на схід над цукровими плантаціями й лісом до Джинджі на північному березі озера.\n\n*Навігація:* з Ентеббе — на північ до Кампали, пройдіть поряд із пагорбом Касубі не нижче 1500 футів над містом (виконуйте вказівки диспетчерів зон Ентеббе й Кампали), тоді поверніть на схід уздовж головної дороги й берега озера до Джинджі. Крейсерська висота 5500 футів. Смуга Джинджі ґрунтова; над озером зважайте на птахів."
+      }
+    },
+    {
+      "from": "HUJI",
+      "to": "HUTO",
+      "via": [
+        {
+          "name": {
+            "en": "Ripon Falls, source of the White Nile",
+            "uk": "Водоспад Ріпон, витік Білого Нілу"
+          },
+          "lat": 0.4339,
+          "lon": 33.1935,
+          "q": "Q487912"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 5 — The source.** On 28 July 1862 the explorer John Hanning Speke stood above the Ripon Falls, where Lake Victoria pours out over a rock ledge, and declared that he had found the source of the Nile. The falls themselves disappeared under the water when the Owen Falls dam, now Nalubaale, was built downstream in the 1950s, but the place where the river leaves the lake is still easy to see: a sudden current, a line of foam, the start of a journey of more than six thousand kilometres. Akello draws the second raindrop slipping out of the lake. Then a short detour east, to Tororo with its strange volcanic plug of a rock.\n\n*Navigation:* overfly the source just west of Jinja at 2,000 ft above the water, then head east over farmland and swamps to Tororo, close to the Kenyan border; the steep Tororo Rock is a clear landmark beside the town. Cruise 5,500 ft. Tororo's runway is unpaved.",
+        "uk": "**Малюнок 5 — Витік.** 28 липня 1862 року дослідник Джон Геннінг Спік стояв над водоспадом Ріпон, де озеро Вікторія переливається через кам'яний уступ, і проголосив, що знайшов витік Нілу. Сам водоспад зник під водою, коли нижче за течією в 1950-х звели греблю Оуен-Фоллс, нині Налубаале, але місце, де ріка покидає озеро, видно й досі: раптова течія, смуга піни, початок подорожі завдовжки понад шість тисяч кілометрів. Акелло малює, як друга крапля вислизає з озера. А тоді короткий гак на схід, до Тороро з його дивною скелею — застиглим жерлом вулкана.\n\n*Навігація:* пройдіть над витоком трохи на захід від Джинджі на 2000 футах над водою, тоді на схід над полями й болотами до Тороро біля кордону з Кенією; крута скеля Тороро поряд із містом — чіткий орієнтир. Крейсерська висота 5500 футів. Смуга Тороро ґрунтова."
+      }
+    },
+    {
+      "from": "HUTO",
+      "to": "HUMO",
+      "via": [
+        {
+          "name": { "en": "Sipi Falls", "uk": "Водоспад Сіпі" },
+          "lat": 1.3378,
+          "lon": 34.3794,
+          "q": "Q6672465"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 6 — The mountain of waterfalls.** Mount Elgon, an old extinct volcano on the Kenyan border, has one of the widest calderas in the world, and its rivers drain west towards Lake Kyoga and the Nile. On its north-western slopes the Sipi Falls drop over a cliff in a long white veil, among small farms that grow some of Uganda's best arabica coffee. Akello draws the waterfall from the side, with the plains far below. Then north along the foot of the mountains into Karamoja, a dry land of wide plains and pastoral herders, to Moroto beneath its mountain.\n\n*Navigation:* fly north from Tororo with Mount Elgon to your right; do not try to cross the massif. Pass the Sipi Falls on the north-western slopes at a safe height, then continue north over the plains to Moroto at the foot of Mount Moroto. Cruise 7,500 ft. Moroto's runway is unpaved, at about 4,600 ft; mountain to the east.",
+        "uk": "**Малюнок 6 — Гора водоспадів.** Гора Елгон, давній згаслий вулкан на кордоні з Кенією, має одну з найширших кальдер у світі, а її ріки стікають на захід — до озера Кьога й Нілу. На її північно-західних схилах водоспад Сіпі довгою білою завісою падає з кручі серед невеликих господарств, що вирощують одну з найкращих в Уганді кав арабіка. Акелло малює водоспад збоку, з рівнинами далеко внизу. Далі на північ уздовж підніжжя гір до Карамоджі — посушливого краю широких рівнин і пастухів-скотарів, — до Морото під однойменною горою.\n\n*Навігація:* з Тороро — на північ, гора Елгон праворуч; не намагайтеся перетнути масив. Пройдіть повз водоспад Сіпі на північно-західних схилах на безпечній висоті, далі на північ над рівнинами до Морото біля підніжжя гори Морото. Крейсерська висота 7500 футів. Смуга Морото ґрунтова, на висоті близько 4600 футів; гора на схід від неї."
+      }
+    },
+    {
+      "from": "HUMO",
+      "to": "HUSO",
+      "via": [
+        {
+          "name": { "en": "Lake Opeta", "uk": "Озеро Опета" },
+          "lat": 1.7,
+          "lon": 34.2333,
+          "q": "Q6477213"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 7 — The swamp lakes.** South-west of Moroto the plains slope down into a chain of shallow, swampy lakes that belong to the Kyoga basin. Lake Opeta is fringed with papyrus and grass, and it is one of the few places where Fox's weaver, a small bird found only in Uganda, has been seen. Akello draws a weaver's nest hanging over the water. Then west over the plains to Soroti, a town known for its rocky outcrops and for Uganda's civil aviation academy, where many of the country's pilots learned to fly — Okello among them.\n\n*Navigation:* fly south-west from Moroto to Lake Opeta, then west over flat country and scattered granite outcrops to Soroti. Cruise 5,500 ft. Soroti has a paved runway and training traffic; keep a sharp lookout.",
+        "uk": "**Малюнок 7 — Болотяні озера.** На південний захід від Морото рівнини спускаються до ланцюга мілких болотистих озер басейну Кьоги. Озеро Опета облямоване папірусом і травою, і це одне з небагатьох місць, де бачили ткачика Фокса — пташку, що живе лише в Уганді. Акелло малює гніздо ткачика, яке звисає над водою. Далі на захід над рівнинами до Сороті — міста, знаного своїми скелястими останцями й авіаційною академією Уганди, де вчилися літати багато пілотів країни, і Окелло серед них.\n\n*Навігація:* з Морото — на південний захід до озера Опета, тоді на захід над рівниною з розкиданими гранітними останцями до Сороті. Крейсерська висота 5500 футів. У Сороті бетонна смуга й навчальні польоти; пильно стежте за повітрям."
+      }
+    },
+    {
+      "from": "HUSO",
+      "to": "HUMI",
+      "via": [
+        {
+          "name": { "en": "Lake Kwania", "uk": "Озеро Кванія" },
+          "lat": 1.7167,
+          "lon": 32.7,
+          "q": "Q487953"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 8 — The river that lost its way.** The Victoria Nile does not hurry to the north. It spreads out into Lake Kyoga and its western arm, Lake Kwania, a maze of shallow water, papyrus swamp and floating islands of vegetation that drift with the wind. From above it is hard to tell where the land ends and the water begins. Akello draws the raindrop resting on a lily leaf. Okello follows the lakes west, then crosses the farmland and forest towards Masindi, the gateway to Murchison Falls National Park.\n\n*Navigation:* fly west from Soroti along the northern shore of Lake Kyoga to Lake Kwania, then continue west over farmland and forest to Masindi. Cruise 5,500 ft. Few clear landmarks over the swamps: use the lakeshore and your heading. Masindi's runway is unpaved; check for animals.",
+        "uk": "**Малюнок 8 — Ріка, що заблукала.** Вікторія-Ніл не поспішає на північ. Він розливається в озеро Кьога та його західний рукав, озеро Кванія, — лабіринт мілкої води, папірусових боліт і плавучих острівців із рослин, що дрейфують за вітром. Згори важко сказати, де закінчується суходіл і починається вода. Акелло малює краплю, що відпочиває на листку латаття. Окелло йде вздовж озер на захід, а тоді перетинає поля й ліси до Масінді, воріт Національного парку Мерчисон-Фоллс.\n\n*Навігація:* із Сороті — на захід уздовж північного берега озера Кьога до Кванії, далі на захід над полями й лісом до Масінді. Крейсерська висота 5500 футів. Над болотами чітких орієнтирів мало: тримайтеся берега й курсу. Смуга Масінді ґрунтова; перевірте, чи немає на ній тварин."
+      }
+    },
+    {
+      "from": "HUMI",
+      "to": "HUKF",
+      "via": [
+        {
+          "name": { "en": "Murchison Falls", "uk": "Водоспад Мерчисон" },
+          "lat": 2.2783,
+          "lon": 31.6856,
+          "q": "Q495475"
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 9 — The thunder in the gorge.** Here the quiet river goes wild. At Murchison Falls the whole of the Nile forces itself through a cleft in the rock only about seven metres wide and drops some forty metres in a roar of spray. The explorer Samuel Baker reached this place in 1864 and named it after Roderick Murchison, the president of the Royal Geographical Society. Below the falls the river widens again, full of hippos and crocodiles, on its way to Lake Albert. Akello draws the raindrop leaping through the gorge with a rainbow behind it.\n\n*Navigation:* fly north from Masindi over the Budongo forest to Murchison Falls; pass beside the falls at 2,500 ft above the river and do not circle low over the park. Follow the river west towards Lake Albert to Pakuba. Cruise 4,500 ft. Pakuba's runway is unpaved; expect wildlife on and near the strip.",
+        "uk": "**Малюнок 9 — Грім в ущелині.** Тут тиха ріка шаленіє. На водоспаді Мерчисон увесь Ніл протискається крізь розколину в скелі завширшки лише близько семи метрів і падає приблизно з сорока метрів у ревищі бризок. Дослідник Семюел Бейкер дістався сюди 1864 року й назвав водоспад на честь Родеріка Мерчисона, президента Королівського географічного товариства. Нижче водоспаду ріка знову ширшає, повна гіпопотамів і крокодилів, на шляху до озера Альберт. Акелло малює краплю, що стрибає крізь ущелину, а за нею — веселку.\n\n*Навігація:* з Масінді — на північ над лісом Будонго до водоспаду Мерчисон; пройдіть поряд на 2500 футах над рікою й не кружляйте низько над парком. Далі вздовж ріки на захід, до озера Альберт, і до Пакуби. Крейсерська висота 4500 футів. Смуга Пакуби ґрунтова; чекайте диких тварин на смузі й поблизу."
+      }
+    },
+    {
+      "from": "HUKF",
+      "to": "HUAJ",
+      "via": [
+        {
+          "name": { "en": "Pakwach and the Albert Nile", "uk": "Паквач і Альбертів Ніл" },
+          "lat": 2.4617,
+          "lon": 31.4983
+        }
+      ],
+      "briefing": {
+        "en": "**Drawing 10 — Together.** Just below Pakuba the Victoria Nile flows into the northern end of Lake Albert, and out of the same corner flows the Albert Nile, carrying the waters of the Rwenzori and of Lake Victoria together. This is the last page of the book: the two raindrops meet. Akello draws them side by side as the river turns north past the bridge at Pakwach. Okello follows it through the wide valley between low hills to Adjumani, and from there the river runs on to the border at Nimule, to South Sudan, the deserts and, months later, the sea. The sketchbook is full.\n\n*Navigation:* fly north from Pakuba to Pakwach, cross the river at the bridge and follow the Albert Nile north-east along its valley to Adjumani, on the east bank. Cruise 3,500 ft. Adjumani's runway is unpaved and short, about 1,100 m; check the surface and watch for people and livestock.",
+        "uk": "**Малюнок 10 — Разом.** Трохи нижче від Пакуби Вікторія-Ніл впадає в північний край озера Альберт, а з того самого кутка витікає Альбертів Ніл, що несе разом води Рувензорі й озера Вікторія. Це остання сторінка книжки: дві краплі зустрічаються. Акелло малює їх поруч, коли ріка повертає на північ повз міст у Паквачі. Окелло йде за нею широкою долиною між невисокими пагорбами до Аджумані, а звідти ріка тече далі, до кордону в Німуле, до Південного Судану, пустель і, за багато місяців, до моря. Альбом заповнено.\n\n*Навігація:* з Пакуби — на північ до Паквача, перетніть ріку біля мосту й ідіть уздовж Альбертового Нілу долиною на північний схід до Аджумані на східному березі. Крейсерська висота 3500 футів. Смуга Аджумані ґрунтова й коротка, близько 1100 м; перевірте покриття й зважайте на людей та худобу."
+      }
+    }
+  ],
+  "sources": []
+}

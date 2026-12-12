@@ -1,0 +1,168 @@
+{
+  "id": "world-vfr-ga",
+  "countries": ["GA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Gabon: Shooting the Green Kingdom",
+    "uk": "Габон: Зйомки в Зеленому королівстві"
+  },
+  "summary": {
+    "en": "A small documentary crew has twelve flying days and one high-wing aircraft to film Gabon from the air, from the Cameroon border to the Atlantic beaches. Every leg is a scene on the shot list: waterfalls in the rainforest, manganese hills, gorilla country, hippos on the sand and Albert Schweitzer's hospital on the Ogooué.",
+    "uk": "Невелика документальна знімальна група має дванадцять льотних днів і один високоплан, щоб зняти Габон з повітря — від камерунського кордону до атлантичних пляжів. Кожен етап — сцена зі сценарного плану: водоспади в дощовому лісі, марганцеві пагорби, край горил, бегемоти на піску й лікарня Альберта Швейцера на Огове."
+  },
+  "story": {
+    "en": "In 2002 Gabon set aside thirteen national parks at once, about a tenth of the whole country. Twenty years later a small production company in Libreville wins a commission for a film about them, with one condition from the broadcaster: *show it from above, the way nobody sees it.*\n\nThe crew fits in a four-seat high-wing. Aurore Nzé, a bush pilot raised in Oyem, flies. Théo, a cameraman who has never been north of the equator before, sits behind her with a gyro-stabilised camera in the open window. Mireille, sound recordist and keeper of the shot list, holds the clipboard and the sandwiches. The plan is simple and very ambitious: start at the northern border, curve east through the deep forest, swing down to the savannas of the Haut-Ogooué, cross the Chaillu mountains to the south, then follow the coast back up to the capital.\n\nThe shot list reads like a map. Scene 3 is the Kongou Falls of the Ivindo. Scene 5 is the red earth of the Moanda manganese mine. Scene 8 is gorilla country at Moukalaba-Doudou; scene 9, the beaches of Loango where elephants and hippos walk on the sand. Scene 11 is the river island of Lambaréné, where Albert Schweitzer opened his hospital in 1913. The last shot, Mireille insists, must be the Komo estuary at dusk with Libreville's lights coming on.\n\nWeather in the equatorial belt does not read shot lists. Morning mist sits in the valleys, afternoon storms build over the hills, and the crew learns to fly early and film fast. Fly the twelve scenes in order, keep the camera side of the aircraft towards the subject, and bring the footage home before the rains close in.",
+    "uk": "2002 року Габон одним рішенням створив тринадцять національних парків — близько десятої частини всієї країни. Через двадцять років невелика продакшн-студія з Лібревіля отримує замовлення на фільм про них, з однією умовою телеканалу: *покажіть це згори, так, як ніхто не бачить.*\n\nЗнімальна група вміщується в чотиримісний високоплан. Пілотує Орор Нзе, бушпілотка, що виросла в Оємі. За нею сидить Тео, оператор, який ніколи раніше не бував на північ від екватора, з гіростабілізованою камерою у відчиненому вікні. Мірей, звукорежисерка й хранителька сценарного плану, тримає планшет і бутерброди. План простий і дуже амбітний: почати від північного кордону, дугою пройти на схід крізь глибокий ліс, спуститися до саван Верхнього Огове, перетнути на південь гори Шайю, а тоді вздовж узбережжя повернутися до столиці.\n\nСценарний план читається як карта. Сцена 3 — водоспад Конгу на Івіндо. Сцена 5 — червона земля марганцевого кар'єру в Моанді. Сцена 8 — край горил у Мукалаба-Дуду; сцена 9 — пляжі Лоанго, де слони й бегемоти виходять на пісок. Сцена 11 — річковий острів Ламбарене, де Альберт Швейцер 1913 року відкрив свою лікарню. Останній кадр, наполягає Мірей, — естуарій Комо в сутінках, коли засвічуються вогні Лібревіля.\n\nПогода в екваторіальному поясі сценаріїв не читає. Зранку в долинах лежить туман, по обіді над пагорбами наростають грози, і група вчиться вилітати рано й знімати швидко. Пролетіть дванадцять сцен по черзі, тримайте бік із камерою до об'єкта зйомки й привезіть відзняте додому, поки не почалися зливи."
+  },
+  "legs": [
+    {
+      "from": "FOOB",
+      "to": "FOGO",
+      "via": [{ "airport": "XFG0006", "action": "low-pass", "lat": 1.6364, "lon": 11.3032 }],
+      "briefing": {
+        "en": "**Scene 1 — Three borders.** The film opens where Gabon meets Cameroon and Equatorial Guinea. Bitam sits a few miles from both borders, and Aurore wants Théo to see how the forest ignores the lines on the map: the same green canopy rolls on in every direction. A low pass over the airstrip at Mongomo, just across the border river in Equatorial Guinea, gives the first establishing shot, then the crew turns south-east to Oyem, Aurore's home town and the capital of Woleu-Ntem province. Mireille logs the first take as *usable, a bit shaky*.\n\n*Navigation:* a short warm-up leg. From Bitam fly south-west to the Mongomo strip on the border river and make a low pass without landing, then turn south-east to Oyem. Cruise 2,500 ft over unbroken forest; few landmarks besides the road and the river. Oyem's paved runway lies on the town's edge.",
+        "uk": "**Сцена 1 — Три кордони.** Фільм починається там, де Габон сходиться з Камеруном та Екваторіальною Гвінеєю. Бітам лежить за кілька миль від обох кордонів, і Орор хоче, щоб Тео побачив, як ліс не зважає на лінії на мапі: той самий зелений полог котиться в усі боки. Проліт на малій висоті над злітною смугою Монгомо, одразу за прикордонною річкою в Екваторіальній Гвінеї, дає перший загальний план, а тоді група повертає на південний схід, до Оєма — рідного міста Орор і столиці провінції Волеу-Нтем. Мірей записує перший дубль як *годиться, трохи тремтить*.\n\n*Навігація:* короткий розминковий етап. Від Бітама летіть на південний захід до смуги Монгомо на прикордонній річці й пройдіть над нею без посадки, тоді поверніть на південний схід до Оєма. Крейсерська висота 2500 футів над суцільним лісом; орієнтирів, окрім дороги й річки, мало. Бетонна смуга Оєма — на околиці міста."
+      }
+    },
+    {
+      "from": "FOGO",
+      "to": "FOOK",
+      "via": [{ "name": { "en": "Mitzic", "uk": "Мітзік" }, "lat": 0.7833, "lon": 11.5667 }],
+      "briefing": {
+        "en": "**Scene 2 — Into the canopy.** South of Oyem the national road runs like a red thread through the trees to Mitzic, and then the roads give up. East of here lies some of the most intact rainforest on Earth, the country of forest elephants and of the great Ivindo river. Théo films the road as long as it lasts — the last sign of people for a while — and then just the canopy, crowns of giant trees breaking through the morning mist like islands.\n\nMakokou sits on the Ivindo, the gateway to the parks of the north-east.\n\n*Navigation:* follow the N2 road south from Oyem to the town of Mitzic, then turn east-south-east over continuous forest to Makokou. Cruise 3,000 ft; keep an eye on low cloud and mist in the valleys in the morning, and on building storms in the afternoon. Makokou's runway lies beside the Ivindo river; the river is your best lead-in.",
+        "uk": "**Сцена 2 — Під полог.** На південь від Оєма національна дорога червоною ниткою біжить між деревами до Мітзіка — а далі дороги здаються. На схід звідси лежить один із найменш порушених дощових лісів на Землі, край лісових слонів і великої річки Івіндо. Тео знімає дорогу, доки вона є, — останній слід людей надовго, — а потім тільки полог: крони велетенських дерев пробиваються крізь ранковий туман, наче острови.\n\nМакоку стоїть на Івіндо — це брама до парків північного сходу.\n\n*Навігація:* ідіть на південь від Оєма вздовж дороги N2 до містечка Мітзік, тоді поверніть на схід-південний схід над суцільним лісом до Макоку. Крейсерська висота 3000 футів; зранку стежте за низькою хмарністю й туманом у долинах, по обіді — за грозами, що наростають. Смуга Макоку лежить біля річки Івіндо; річка — найкращий орієнтир для заходу."
+      }
+    },
+    {
+      "from": "FOOK",
+      "to": "FOGQ",
+      "via": [
+        {
+          "name": { "en": "Ivindo National Park", "uk": "Національний парк Івіндо" },
+          "lat": 0.088,
+          "lon": 12.63,
+          "q": "Q9055979"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — The thunder of Kongou.** This is the scene the broadcaster asked for by name. Downstream of Makokou the Ivindo river breaks over a series of rapids and falls, the greatest of them the Kongou Falls, a wide curtain of brown water in the middle of the forest. Ivindo National Park became a UNESCO World Heritage Site in 2021. Aurore flies two slow orbits with the camera side towards the falls; Mireille records the roar through the open window and declares the soundtrack done.\n\nThen east, across the watershed, to the small town of Okondja in the Haut-Ogooué.\n\n*Navigation:* follow the Ivindo river south from Makokou; the falls are in the park, south of the town. Orbit at no lower than 1,500 ft above the river, then head east-south-east over forest to Okondja. Cruise 3,000 ft. Okondja has a paved runway of about 1,500 m with forest close to both ends.",
+        "uk": "**Сцена 3 — Грім Конгу.** Цю сцену телеканал замовив поіменно. Нижче за течією від Макоку Івіндо зривається низкою порогів і водоспадів, найбільший із яких — Конгу, широка завіса бурої води посеред лісу. 2021 року національний парк Івіндо внесли до Списку світової спадщини ЮНЕСКО. Орор робить два повільні кола боком із камерою до водоспаду; Мірей записує гуркіт крізь відчинене вікно й оголошує, що саундтрек готовий.\n\nДалі на схід, через вододіл, до містечка Оконджа у Верхньому Огове.\n\n*Навігація:* ідіть уздовж Івіндо на південь від Макоку; водоспади — в парку, на південь від міста. Кружляйте не нижче 1500 футів над річкою, потім беріть на схід-південний схід над лісом до Оконджі. Крейсерська висота 3000 футів. В Оконджі бетонна смуга завдовжки близько 1500 м, ліс підступає до обох її кінців."
+      }
+    },
+    {
+      "from": "FOGQ",
+      "to": "FOON",
+      "via": [{ "name": { "en": "Akiéni", "uk": "Акіені" }, "lat": -1.1833, "lon": 13.8833 }],
+      "briefing": {
+        "en": "**Scene 4 — Brazza's town.** South of Okondja the forest opens into grassy hills, the savannas of the Haut-Ogooué, and Théo gets the contrast shot he wanted: dark gallery forest along every stream, golden grass on every ridge. The crew passes the town of Akiéni and descends towards Franceville, founded in 1880 by the explorer Pierre Savorgnan de Brazza, who gave it its name. Today it is Gabon's south-eastern capital, built on hills above the upper Ogooué river.\n\nTonight the crew sleeps in a real hotel, and Mireille copies the day's cards twice.\n\n*Navigation:* fly south from Okondja over the forest edge into open savanna, pass over the town of Akiéni on the road, then continue south to Franceville. Cruise 3,500 ft; the hills rise towards the south. M'Vengue airport serving Franceville lies north of the city and has a long paved runway at about 1,450 ft elevation.",
+        "uk": "**Сцена 4 — Місто Бразза.** На південь від Оконджі ліс розступається трав'янистими пагорбами — саванами Верхнього Огове, — і Тео отримує контрастний кадр, якого хотів: темні галерейні ліси вздовж кожного струмка, золота трава на кожному гребені. Група минає містечко Акіені й знижується до Франсвіля, заснованого 1880 року дослідником П'єром Саворньяном де Бразза, який і дав йому назву. Сьогодні це столиця габонського південного сходу, збудована на пагорбах над верхів'ям Огове.\n\nЦієї ночі група спить у справжньому готелі, а Мірей двічі копіює денні картки.\n\n*Навігація:* летіть на південь від Оконджі через край лісу у відкриту савану, пройдіть над містечком Акіені на дорозі й продовжуйте на південь до Франсвіля. Крейсерська висота 3500 футів; пагорби на південь підвищуються. Аеропорт М'Венге, що обслуговує Франсвіль, лежить на північ від міста; довга бетонна смуга, перевищення близько 1450 футів."
+      }
+    },
+    {
+      "from": "FOON",
+      "to": "FOGK",
+      "via": [{ "name": { "en": "Moanda", "uk": "Моанда" }, "lat": -1.5667, "lon": 13.2 }],
+      "briefing": {
+        "en": "**Scene 5 — Red earth, old fire.** West of Franceville the hills around Moanda hold one of the world's great manganese deposits, and from the air the mine is a gash of red and black in the green. Nearby, at Oklo, geologists found in 1972 something unique: natural nuclear reactors, places where uranium ore started a chain reaction on its own about two billion years ago. There is nothing to film there now but hills, so Théo films the hills while Mireille reads the story aloud for the narration track.\n\nThen north-west over the forest again to Koulamoutou, on the Lolo river.\n\n*Navigation:* fly west from Franceville to the mining town of Moanda on its plateau, then turn north-west along the valley towards Koulamoutou. Cruise 3,500 ft, at least 1,500 ft above the town and the mine. Koulamoutou's paved runway sits among forested hills; fly a careful circuit and watch for rising ground to the south.",
+        "uk": "**Сцена 5 — Червона земля, давній вогонь.** На захід від Франсвіля пагорби довкола Моанди ховають одне з найбільших у світі родовищ марганцю, і з повітря кар'єр — червоно-чорна рана в зелені. Неподалік, в Окло, геологи 1972 року знайшли унікальне: природні ядерні реактори — місця, де уранова руда приблизно два мільярди років тому сама запустила ланцюгову реакцію. Знімати там тепер нічого, крім пагорбів, тож Тео знімає пагорби, а Мірей уголос читає цю історію для дикторського тексту.\n\nДалі знову на північний захід над лісом, до Куламуту на річці Лоло.\n\n*Навігація:* летіть на захід від Франсвіля до гірничого міста Моанда на плато, тоді поверніть на північний захід долиною до Куламуту. Крейсерська висота 3500 футів, не менше 1500 футів над містом і кар'єром. Бетонна смуга Куламуту лежить серед лісистих пагорбів; заходьте обережно, на півдні рельєф підвищується."
+      }
+    },
+    {
+      "from": "FOGK",
+      "to": "FOGM",
+      "via": [
+        {
+          "name": { "en": "Mont Iboundji", "uk": "Гора Ібунджі" },
+          "lat": -1.6747,
+          "lon": 12.0206,
+          "q": "Q1895747"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — The Chaillu mountains.** South-west of Koulamoutou rise the Chaillu mountains, named after Paul Du Chaillu, the explorer whose books about these forests in the mid-19th century gave Europe some of its first descriptions of the gorilla. Mont Iboundji is one of their highest summits, a forested dome that often wears its own cloud. Aurore keeps it beside the aircraft, never over it, and Théo films the cloud pouring off the ridge like a slow waterfall.\n\nOn the far side the land falls to the Ngounié river and the town of Mouila.\n\n*Navigation:* from Koulamoutou head south-west towards Mont Iboundji and pass it on its north side, keeping clear of cloud on the summit; then descend west-south-west to Mouila on the Ngounié river. Cruise 4,500 ft over the mountains, lower once over the Ngounié valley. Mouila's paved runway is beside the town.",
+        "uk": "**Сцена 6 — Гори Шайю.** На південний захід від Куламуту здіймаються гори Шайю, названі на честь Поля Дю Шайю — дослідника, чиї книжки про ці ліси в середині XIX століття дали Європі одні з перших описів горили. Гора Ібунджі — одна з найвищих їхніх вершин, вкритий лісом купол, що часто носить власну хмару. Орор тримає гору збоку від літака, ніколи не над нею, а Тео знімає, як хмара стікає з гребеня, наче повільний водоспад.\n\nПо той бік земля спадає до річки Нгуньє й міста Муїла.\n\n*Навігація:* від Куламуту беріть на південний захід до гори Ібунджі й обійдіть її з північного боку, тримаючись подалі від хмари на вершині; потім знижуйтеся на захід-південний захід до Муїли на річці Нгуньє. Над горами крейсерська висота 4500 футів, над долиною Нгуньє — нижче. Бетонна смуга Муїли — біля міста."
+      }
+    },
+    {
+      "from": "FOGM",
+      "to": "XFO0007",
+      "via": [{ "name": { "en": "Ndendé", "uk": "Нденде" }, "lat": -2.4014, "lon": 11.3589 }],
+      "briefing": {
+        "en": "**Scene 7 — Savanna roads.** The south of Gabon is a different country again: rolling grassland between forest islands, red roads running straight to the horizon. The crew follows the road south through Ndendé, the last big town before the Congo border, and Théo films long tracking shots of the road from the side window while Aurore holds the aircraft dead steady. Mireille calls it *the road-movie scene* and is very pleased with herself.\n\nTchibanga, capital of the Nyanga province, lies on the Nyanga river to the south-west.\n\n*Navigation:* follow the national road south from Mouila to Ndendé, then turn south-west across the savanna to Tchibanga. Cruise 3,000 ft. The terrain is open and easy to read here; low hills of the Mayombe range rise to the west. Tchibanga has a paved runway just outside town.",
+        "uk": "**Сцена 7 — Дороги савани.** Південь Габону — знову інша країна: хвиляста трав'яниста рівнина між лісовими острівцями, червоні дороги, що біжать прямо до обрію. Група йде вздовж дороги на південь через Нденде, останнє велике місто перед конголезьким кордоном, і Тео знімає довгі проїзди дороги з бічного вікна, поки Орор тримає літак ідеально рівно. Мірей називає це *сценою з роуд-муві* й дуже задоволена собою.\n\nТчібанга, столиця провінції Ньянга, лежить на річці Ньянга на південному заході.\n\n*Навігація:* ідіть уздовж національної дороги на південь від Муїли до Нденде, тоді поверніть на південний захід через савану до Тчібанги. Крейсерська висота 3000 футів. Рельєф тут відкритий і легко читається; на заході здіймаються низькі пагорби хребта Майомбе. Бетонна смуга Тчібанги — одразу за містом."
+      }
+    },
+    {
+      "from": "XFO0007",
+      "to": "XFO0006",
+      "via": [
+        {
+          "name": {
+            "en": "Moukalaba-Doudou National Park",
+            "uk": "Національний парк Мукалаба-Дуду"
+          },
+          "lat": -2.43,
+          "lon": 10.42,
+          "q": "Q6918943"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — Gorilla country.** Moukalaba-Doudou is a park of forested hills and savanna valleys where western lowland gorillas and chimpanzees live, and where researchers have spent years getting gorilla groups used to quiet human visitors. No aircraft could film a gorilla through the canopy, and the crew knows it: this scene is about the landscape that hides them — the Doudou hills, the Moukalaba river winding through grassland, the forest edge where the gorillas come out to feed.\n\nBeyond the hills lies the coast and the oil town of Gamba, on a lagoon at the edge of the Gamba protected area complex.\n\n*Navigation:* from Tchibanga fly north-west over the Doudou hills into the Moukalaba valley, then turn west-south-west to Gamba. Cruise 3,500 ft over the hills, which reach above 2,000 ft, and descend over the lagoons. Gamba's paved runway lies between the lagoon and the ocean.",
+        "uk": "**Сцена 8 — Край горил.** Мукалаба-Дуду — парк лісистих пагорбів і саванних долин, де живуть західні рівнинні горили й шимпанзе і де дослідники роками привчали групи горил до тихих людських гостей. Жоден літак не зніме горилу крізь полог, і група це знає: ця сцена — про краєвид, що їх ховає, — пагорби Дуду, річку Мукалаба, що петляє трав'янистою рівниною, узлісся, куди горили виходять годуватися.\n\nЗа пагорбами — узбережжя й нафтове містечко Гамба на лагуні, на краю природоохоронного комплексу Гамба.\n\n*Навігація:* від Тчібанги летіть на північний захід над пагорбами Дуду в долину Мукалаби, потім поверніть на захід-південний захід до Гамби. Над пагорбами, що сягають понад 2000 футів, крейсерська висота 3500 футів; над лагунами знижуйтеся. Бетонна смуга Гамби — між лагуною й океаном."
+      }
+    },
+    {
+      "from": "XFO0006",
+      "to": "FOOH",
+      "via": [
+        {
+          "name": { "en": "Loango National Park", "uk": "Національний парк Лоанго" },
+          "lat": -2.1667,
+          "lon": 9.5667,
+          "q": "Q1756690"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — Hippos on the beach.** This is the scene everyone back in Libreville is waiting for. Loango National Park runs for miles along the Atlantic, where forest, lagoon, savanna and beach meet, and where elephants, forest buffalo and even hippos walk out onto the sand. Aurore flies the shoreline slowly with the sea on the left and the camera on the right. Mireille spots the first elephant on the beach and nearly drops the clipboard out of the window.\n\nThe scene ends at Omboué, on the shore of the Fernan Vaz lagoon.\n\n*Navigation:* from Gamba fly north-west to the coast and follow the beach north through Loango National Park, then cut inland across the lagoon to Omboué. Cruise 1,500 ft along the beach — no lower: do not disturb the wildlife. Omboué's paved runway lies by the lagoon shore; expect sea breeze and haze.",
+        "uk": "**Сцена 9 — Бегемоти на пляжі.** Саме на цю сцену чекають усі в Лібревілі. Національний парк Лоанго тягнеться на милі вздовж Атлантики, там, де сходяться ліс, лагуна, савана й пляж і де слони, лісові буйволи й навіть бегемоти виходять на пісок. Орор повільно йде вздовж берега — море ліворуч, камера праворуч. Мірей помічає першого слона на пляжі й мало не впускає планшет у вікно.\n\nСцена закінчується в Омбуе, на березі лагуни Фернан-Ваз.\n\n*Навігація:* від Гамби летіть на північний захід до узбережжя й ідіть уздовж пляжу на північ через національний парк Лоанго, тоді зріжте вглиб над лагуною до Омбуе. Уздовж пляжу 1500 футів — не нижче: не турбуйте тварин. Бетонна смуга Омбуе — біля берега лагуни; очікуйте морського бризу й серпанку."
+      }
+    },
+    {
+      "from": "FOOH",
+      "to": "FOOG",
+      "via": [{ "name": { "en": "Cape Lopez", "uk": "Мис Лопес" }, "lat": -0.6244, "lon": 8.7081 }],
+      "briefing": {
+        "en": "**Scene 10 — The navigator's cape.** North of Omboué the coast dissolves into the delta of the Ogooué, a maze of channels, mangroves and islands. At its northern tip lies Cape Lopez, named after the Portuguese navigator Lopo Gonçalves, who sailed these waters in the 1470s. Port-Gentil, Gabon's oil capital, sits on the same island of Mandji. Théo films the cape from the sea side, waves breaking on the sandspit, and then the tankers lined up offshore — Mireille notes that the film needs the modern Gabon too.\n\n*Navigation:* fly north-west from Omboué along the coast and over the Ogooué delta, round Cape Lopez at the north-western end of Mandji Island, then turn back south-east to Port-Gentil airport. Cruise 1,500 ft over the delta and the coast. Port-Gentil is a busy airport with commercial and offshore helicopter traffic; follow the tower's instructions.",
+        "uk": "**Сцена 10 — Мис мореплавця.** На північ від Омбуе узбережжя розчиняється в дельті Огове — лабіринті проток, мангрів і островів. На її північному краю лежить мис Лопес, названий на честь португальського мореплавця Лопу Гонсалвіша, що ходив цими водами в 1470-х. Порт-Жантіль, нафтова столиця Габону, стоїть на тому самому острові Манджі. Тео знімає мис із боку моря — хвилі розбиваються об піщану косу, — а потім танкери, що вишикувалися на рейді: Мірей нотує, що фільмові потрібен і сучасний Габон.\n\n*Навігація:* летіть на північний захід від Омбуе вздовж узбережжя й над дельтою Огове, обійдіть мис Лопес на північно-західному краю острова Манджі, тоді поверніть назад на південний схід до аеропорту Порт-Жантіля. Над дельтою й узбережжям 1500 футів. Порт-Жантіль — завантажений аеропорт із комерційним рухом і гелікоптерами офшорних платформ; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "FOOG",
+      "to": "FOGR",
+      "via": [{ "airport": "XFO0005", "action": "low-pass", "lat": -0.4847, "lon": 9.5879 }],
+      "briefing": {
+        "en": "**Scene 11 — The doctor's island.** In 1913 Albert Schweitzer — theologian, organist and physician — arrived at Lambaréné on the Ogooué and opened a hospital at the mission there. He spent most of the rest of his life building it up, and received the Nobel Peace Prize for 1952. His hospital still works today, and the old buildings by the river are a museum.\n\nOn the way the crew makes a low pass over the airstrip of the Wonga-Wongué reserve, a land of coastal savanna and lagoons, before following the Ogooué inland.\n\n*Navigation:* fly east from Port-Gentil over the delta to the Wonga-Wongué strip and make a low pass, then continue east-south-east to the Ogooué and follow the river upstream to Lambaréné, built on an island in the river. Cruise 2,000 ft. Lambaréné's paved runway lies on the river bank; watch for birds over the water.",
+        "uk": "**Сцена 11 — Острів лікаря.** 1913 року Альберт Швейцер — богослов, органіст і лікар — прибув до Ламбарене на Огове й відкрив лікарню при тамтешній місії. Він провів більшу частину решти життя, розбудовуючи її, і отримав Нобелівську премію миру за 1952 рік. Його лікарня працює й сьогодні, а старі будинки над річкою стали музеєм.\n\nДорогою група робить проліт над злітною смугою заповідника Вонга-Вонгуе — краю приморських саван і лагун, — а тоді йде вздовж Огове вглиб країни.\n\n*Навігація:* летіть на схід від Порт-Жантіля над дельтою до смуги Вонга-Вонгуе й пройдіть над нею на малій висоті, потім продовжуйте на схід-південний схід до Огове й ідіть угору за течією до Ламбарене, збудованого на острові посеред річки. Крейсерська висота 2000 футів. Бетонна смуга Ламбарене — на березі річки; над водою стежте за птахами."
+      }
+    },
+    {
+      "from": "FOGR",
+      "to": "FOOL",
+      "via": [
+        { "name": { "en": "Equator crossing", "uk": "Перетин екватора" }, "lat": 0.0, "lon": 9.8 },
+        {
+          "name": { "en": "Pongara National Park", "uk": "Національний парк Понгара" },
+          "lat": 0.1245,
+          "lon": 9.539,
+          "q": "Q7227798"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 12 — Lights on the estuary.** The last leg crosses the equator, and Théo, who has never crossed it before, insists on filming the GPS as the latitude flips from south to north. Then comes Pongara, the park of mangroves and beaches on the south shore of the Komo estuary, where leatherback turtles come ashore to nest. Across the water lies Libreville, founded in 1849 as a settlement of freed slaves — its name means *free town*.\n\nAurore times the arrival for dusk. The estuary turns gold, the city lights come on one by one, and Mireille finally ticks the last box on the shot list.\n\n*Navigation:* fly north-west from Lambaréné over forest, cross the equator, and reach the Komo estuary at Pongara Point; then cross the estuary to Libreville. Cruise 2,500 ft, descending to 1,500 ft over the estuary. Léon-Mba International is a busy airport on the coast north of the city; follow the tower's instructions and expect a long paved runway.",
+        "uk": "**Сцена 12 — Вогні над естуарієм.** Останній етап перетинає екватор, і Тео, який ніколи раніше його не перетинав, наполягає, щоб зняти GPS тієї миті, коли широта зміниться з південної на північну. Далі — Понгара, парк мангрів і пляжів на південному березі естуарію Комо, де шкірясті черепахи виходять на берег відкладати яйця. За водою лежить Лібревіль, заснований 1849 року як поселення звільнених рабів, — його назва означає *вільне місто*.\n\nОрор розраховує прибуття на сутінки. Естуарій стає золотим, вогні міста засвічуються один за одним, і Мірей нарешті ставить позначку біля останнього пункту сценарного плану.\n\n*Навігація:* летіть на північний захід від Ламбарене над лісом, перетніть екватор і вийдіть до естуарію Комо біля мису Понгара; потім перетніть естуарій до Лібревіля. Крейсерська висота 2500 футів зі зниженням до 1500 футів над естуарієм. Міжнародний аеропорт Леон-Мба — завантажений аеропорт на узбережжі на північ від міста; виконуйте вказівки диспетчера, на вас чекає довга бетонна смуга."
+      }
+    }
+  ],
+  "sources": []
+}

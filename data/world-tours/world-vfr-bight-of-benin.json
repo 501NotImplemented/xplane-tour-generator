@@ -1,0 +1,178 @@
+{
+  "id": "world-vfr-bight-of-benin",
+  "countries": ["BJ", "TG", "GH"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Bight of Benin: The Coastal Cookbook",
+    "uk": "Бенінська затока: Кулінарна книга узбережжя"
+  },
+  "summary": {
+    "en": "A food writer and her cousin, a young bush pilot, fly from the yam fields of northern Benin to the lagoons of Cotonou, collecting one recipe at every landing. Ten legs through Benin, Togo and Ghana — tower-houses, elephants, Ashanti gold, castles of the Gold Coast, stilt villages and the markets of Lomé.",
+    "uk": "Кулінарна письменниця та її двоюрідний брат, молодий пілот, летять від ямсових полів півночі Беніну до лагун Котону й записують по рецепту на кожній посадці. Десять етапів через Бенін, Того й Гану — вежі-оселі, слони, золото ашанті, замки Золотого Берега, села на палях і ринки Ломе."
+  },
+  "story": {
+    "en": "Afua Boateng writes about food. Her grandmother was from Kumasi, her grandfather from Ouidah, and she grew up in Accra arguing with her friends about whose jollof rice is best. Her publisher has finally agreed to the book she has wanted to write for years: the cooking of the Bight of Benin, the long curve of coast from Ghana to Benin, told through the people who cook it — not in restaurants, but in yards, markets and village kitchens.\n\nHer cousin Kodzo has just started flying for a charter company in Lomé and has a week off. He also has a well-used four-seat high-wing and an appetite to match Afua's. Together they plan a route that follows the ingredients: from the yam and sorghum country of the north, where the savanna is dry for half the year, through the forest belt of cocoa and plantain, down to the coast of fish, palm oil, cassava and corn.\n\nAlong the way the food leads them into history. The tower-houses of the Batammariba, the royal towns of Dagbon and Ashanti, the gold of Obuasi, the castles of Elmina and Cape Coast where the Atlantic slave trade left its darkest mark, the treaty village on Lake Togo, the memorial at Ouidah, and the stilt village of Ganvié on Lake Nokoué. Afua writes down every recipe with the name of the person who taught it to her; Kodzo writes down every landing.\n\nFly the ten legs in order. Each briefing is a page of the cookbook — one recipe, one place, and a pilot's notes on how to get there.",
+    "uk": "Афуа Боатенг пише про їжу. Її бабуся родом з Кумасі, дід — з Уіди, а виросла вона в Аккрі, де з друзями вічно сперечалася, чий джолоф найкращий. Видавець нарешті погодився на книгу, про яку вона мріяла роками: кухня Бенінської затоки, довгої дуги узбережжя від Гани до Беніну, розказана через людей, які готують ці страви, — не в ресторанах, а на подвір'ях, ринках і сільських кухнях.\n\nЇї двоюрідний брат Кодзо щойно почав літати в чартерній компанії в Ломе й має тиждень вихідних. А ще він має добре вживаний чотиримісний високоплан і апетит, що не поступається Афуїному. Разом вони планують маршрут, що йде за інгредієнтами: від краю ямсу й сорго на півночі, де савана пів року стоїть суха, через лісовий пояс какао й плантанів до узбережжя риби, пальмової олії, маніоки й кукурудзи.\n\nДорогою їжа заводить їх в історію. Вежі-оселі батаммаріба, королівські міста Дагбону й Ашанті, золото Обуасі, замки Ельміни й Кейп-Коста, де атлантична работоргівля залишила свій найтемніший слід, село договору на озері Того, меморіал в Уіді й село на палях Ганв'є на озері Нокуе. Афуа записує кожен рецепт з ім'ям людини, яка його навчила; Кодзо записує кожну посадку.\n\nЛетіть десять етапів по черзі. Кожен брифінг — сторінка кулінарної книги: один рецепт, одне місце й нотатки пілота про те, як туди дістатися."
+  },
+  "legs": [
+    {
+      "from": "DBBP",
+      "to": "DXNG",
+      "via": [
+        {
+          "name": {
+            "en": "Koutammakou, Land of the Batammariba",
+            "uk": "Кутаммаку, земля батаммаріба"
+          },
+          "lat": 10.1,
+          "lon": 1.0667,
+          "q": "Q508040"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 1 — Pounded yam.** The book begins in Parakou, in the heart of West Africa's yam belt, where Afua learns to make pounded yam the old way: boiled yam beaten in a wooden mortar until it is smooth and elastic, served with a peanut or vegetable sauce. Then the cousins fly west into Togo over Koutammakou, the land of the Batammariba, whose two-storey mud tower-houses, the takienta, look like small castles among the fields. The landscape was inscribed as a UNESCO World Heritage Site in 2004. Their stop for the night is Niamtougou, in the hills of the Kara region.\n\n*Navigation:* depart Parakou to the north-west over wooded savanna, crossing the Atakora foothills. Find Koutammakou in the valley along the Benin–Togo border north of Niamtougou, circle at 2,000 ft above ground to see the tower-houses, then turn south to Niamtougou. Cruise 4,500 ft; hills rise to around 800 m. Parakou's runway is unpaved; Niamtougou has a long paved runway in a valley.",
+        "uk": "**Рецепт 1 — Товчений ямс.** Книга починається в Параку, у серці західноафриканського ямсового поясу, де Афуа вчиться готувати товчений ямс по-старому: варений ямс товчуть у дерев'яній ступі, доки він не стане гладким і пружним, і подають з арахісовим чи овочевим соусом. Далі кузени летять на захід, до Того, над Кутаммаку — землею батаммаріба, чиї двоповерхові глиняні вежі-оселі такієнта схожі на маленькі замки серед полів. 2004 року цей ландшафт внесли до Світової спадщини ЮНЕСКО. Ночують вони в Ньямтугу, серед пагорбів краю Кара.\n\n*Навігація:* вилітайте з Параку на північний захід над лісистою саваною, перетинаючи передгір'я Атакори. Знайдіть Кутаммаку в долині вздовж кордону Беніну й Того на північ від Ньямтугу, покружляйте на 2000 футах над землею, щоб роздивитися вежі, потім поверніть на південь до Ньямтугу. Крейсерська висота 4500 футів; пагорби сягають близько 800 м. У Параку ґрунтова смуга; у Ньямтугу довга смуга з твердим покриттям у долині."
+      }
+    },
+    {
+      "from": "DXNG",
+      "to": "DGLE",
+      "via": [{ "airport": "DGLY", "action": "low-pass", "lat": 9.4251, "lon": -0.0053 }],
+      "briefing": {
+        "en": "**Recipe 2 — Tuo zaafi.** Crossing into Ghana, Kodzo flies over Yendi, the seat of the king of Dagbon, one of the old kingdoms of the north; a low pass over its strip is his salute. In Tamale, the great city of northern Ghana, a market woman teaches Afua tuo zaafi — \"TZ\" to everyone here — a stiff millet or maize porridge eaten with a green, slippery soup of ayoyo leaves. She also buys a block of shea butter, made by women's groups across the north from the nuts of the wild shea tree, and the cousins argue about how much of it to put in the soup.\n\n*Navigation:* fly west from Niamtougou across the Oti valley into Ghana, over flat savanna and scattered villages. Make a low pass at Yendi's unpaved strip, then follow the main road west to Tamale. Cruise 4,500 ft. Tamale is a joint civil and military airport with a long paved runway: contact the tower early. In the dry season harmattan dust may reduce visibility to a few kilometres.",
+        "uk": "**Рецепт 2 — Туо-зафі.** Перетинаючи кордон Гани, Кодзо пролітає над Єнді — резиденцією короля Дагбону, одного з давніх королівств півночі; низький проліт над тамтешньою смугою — його вітання. У Тамале, великому місті північної Гани, ринкова торговка вчить Афуа готувати туо-зафі — тут усі кажуть просто «ТіЗі»: густу кашу з проса чи кукурудзи, яку їдять із зеленим, тягучим супом з листя айойо. А ще Афуа купує брусок масла ші, яке жіночі гуртки по всій півночі роблять з горіхів дикого дерева ші, і кузени сперечаються, скільки його класти в суп.\n\n*Навігація:* летіть на захід від Ньямтугу через долину Оті до Гани, над пласкою саваною й розкиданими селами. Пройдіть на малій висоті над ґрунтовою смугою Єнді, далі вздовж головної дороги на захід до Тамале. Крейсерська висота 4500 футів. Тамале — аеропорт спільного цивільного й військового базування з довгою смугою з твердим покриттям: заздалегідь зв'яжіться з вежею. У сухий сезон пил харматану може знизити видимість до кількох кілометрів."
+      }
+    },
+    {
+      "from": "DGLE",
+      "to": "DGLW",
+      "via": [
+        {
+          "name": { "en": "Mole National Park", "uk": "Національний парк Моле" },
+          "lat": 9.3684,
+          "lon": -2.0935,
+          "q": "Q1585600"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 3 — Guinea fowl.** Mole National Park is Ghana's largest wildlife reserve, a vast wooded savanna where elephants come down to the waterholes below the park lodge in the dry season. Next to the park lies the village of Larabanga with its white mud mosque in the Sudanese style, said to be one of the oldest in West Africa. In Wa, capital of the Upper West, a family welcomes the cousins with guinea fowl roasted with pepper and dawadawa, a pungent seasoning made from fermented locust beans that Afua swears no city kitchen uses enough.\n\n*Navigation:* fly west from Tamale over savanna to the eastern edge of Mole, near Larabanga and the escarpment where the lodge stands. Overfly the park at 2,000 ft above ground or higher so as not to disturb the animals, then continue north-west to Wa. Cruise 4,500 ft. Wa has a paved runway on the edge of the town; thermals over the savanna make the afternoon air bumpy.",
+        "uk": "**Рецепт 3 — Цесарка.** Національний парк Моле — найбільший заповідник Гани, безмежна лісиста савана, де в сухий сезон слони спускаються до водопоїв під лоджем парку. Поруч лежить село Ларабанга з білою глиняною мечеттю в суданському стилі, яку вважають однією з найстаріших у Західній Африці. У Ва, столиці Верхнього Заходу, родина зустрічає гостей цесаркою, запеченою з перцем і давадавою — гострою приправою з ферментованих бобів дерева паркії, якої, за словами Афуа, жодна міська кухня не кладе досить.\n\n*Навігація:* летіть на захід від Тамале над саваною до східного краю Моле, біля Ларабанги й уступу, на якому стоїть лодж. Над парком тримайтеся щонайменше 2000 футів над землею, щоб не турбувати тварин, далі на північний захід до Ва. Крейсерська висота 4500 футів. У Ва смуга з твердим покриттям на краю міста; термічні потоки над саваною роблять пообіднє повітря неспокійним."
+      }
+    },
+    {
+      "from": "DGLW",
+      "to": "DGSN",
+      "via": [
+        {
+          "name": { "en": "Bui National Park", "uk": "Національний парк Буй" },
+          "lat": 8.2998,
+          "lon": -2.3628,
+          "q": "Q1002702"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 4 — River fish with kontomire.** South of Wa the cousins follow the Black Volta, the border with Côte d'Ivoire, into Bui National Park. Hippos live in the river here, and a large hydroelectric dam, completed in the 2010s, has formed a new lake among the hills. Fishermen on its shore sell Afua tilapia, which she cooks that evening in Sunyani the way her grandmother did: in a stew of kontomire — young cocoyam leaves — with palm oil and smoked fish. The forest begins here; the dry north is behind them.\n\n*Navigation:* fly south from Wa over savanna, keeping the Black Volta and the border on your right; do not cross into Côte d'Ivoire. Find the Bui reservoir among wooded hills and circle at 2,000 ft above ground, then continue south over increasingly green country to Sunyani. Cruise 4,500 ft. This leg is long (about 165 NM): check fuel. Sunyani has a short paved runway near the town.",
+        "uk": "**Рецепт 4 — Річкова риба з контоміре.** На південь від Ва кузени летять уздовж Чорної Вольти — кордону з Кот-д'Івуаром — до національного парку Буй. Тут у річці живуть гіпопотами, а велика ГЕС, добудована в 2010-х, утворила серед пагорбів нове озеро. Рибалки на березі продають Афуа тиляпію, і ввечері в Суньяні вона готує її, як колись бабуся: у рагу з контоміре — молодого листя таро — з пальмовою олією й копченою рибою. Тут починається ліс; суха північ залишилася позаду.\n\n*Навігація:* летіть на південь від Ва над саваною, тримаючи Чорну Вольту й кордон праворуч; не перетинайте кордону Кот-д'Івуару. Знайдіть водосховище Буй серед лісистих пагорбів і покружляйте на 2000 футах над землею, далі на південь над дедалі зеленішим краєм до Суньяні. Крейсерська висота 4500 футів. Етап довгий (близько 165 миль): перевірте пальне. У Суньяні коротка смуга з твердим покриттям біля міста."
+      }
+    },
+    {
+      "from": "DGSN",
+      "to": "XDG0001",
+      "via": [
+        { "airport": "DGSI", "action": "low-pass", "lat": 6.7146, "lon": -1.5908 },
+        { "name": { "en": "Lake Bosumtwi", "uk": "Озеро Босумтві" }, "lat": 6.5, "lon": -1.41 }
+      ],
+      "briefing": {
+        "en": "**Recipe 5 — Fufu and light soup.** Afua's grandmother came from Kumasi, the capital of the Ashanti kingdom, and no book about this coast would be complete without Kumasi fufu: boiled cassava and plantain pounded together and served in a peppery tomato \"light soup\" with goat or fish. Kodzo makes a low pass over Kumasi airport while Afua points out the roofs of Kejetia market, one of the biggest in West Africa. South-east of the city lies Lake Bosumtwi, a round lake in a crater made by a meteorite impact about a million years ago, sacred to the Ashanti. Their stop is Obuasi, the gold town.\n\n*Navigation:* fly south-east from Sunyani over forest and cocoa farms to Kumasi; contact the tower for a low pass. Then head south-east to the crater lake, which you will see from far away as a perfect circle of water ringed by forested hills; circle above the rim. Then turn west to Obuasi. Cruise 4,500 ft. Obuasi's paved runway belongs to the mine; the town lies among hills.",
+        "uk": "**Рецепт 5 — Фуфу з «легким супом».** Бабуся Афуа була з Кумасі, столиці королівства Ашанті, і жодна книга про це узбережжя не обійдеться без кумасійського фуфу: варені маніока й плантан, стовчені разом і подані в пекучому томатному «легкому супі» з козлятиною чи рибою. Кодзо проходить на малій висоті над аеропортом Кумасі, а Афуа показує дахи ринку Кеджетія, одного з найбільших у Західній Африці. На південний схід від міста лежить Босумтві — кругле озеро в кратері, який залишив метеорит близько мільйона років тому; для ашанті воно священне. Зупинка — Обуасі, місто золота.\n\n*Навігація:* летіть на південний схід від Суньяні над лісом і плантаціями какао до Кумасі; запросіть у вежі дозвіл на низький проліт. Далі на південний схід до кратерного озера — ідеального кола води в обрамленні лісистих пагорбів, яке видно здалеку; покружляйте над краєм кратера. Потім поверніть на захід до Обуасі. Крейсерська висота 4500 футів. Смуга Обуасі з твердим покриттям належить копальні; місто лежить серед пагорбів."
+      }
+    },
+    {
+      "from": "XDG0001",
+      "to": "DGTK",
+      "via": [
+        {
+          "name": { "en": "Kakum National Park", "uk": "Національний парк Какум" },
+          "lat": 5.3536,
+          "lon": -1.3833,
+          "q": "Q568693"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 6 — Cocoa, fresh from the pod.** Ghana is one of the world's largest cocoa producers, but few people who eat chocolate have tasted the sweet white pulp around the fresh beans. On a farm near Obuasi a grower cracks a pod for Afua, and she writes down a drink of cocoa pulp and ginger. Then the cousins fly south over the rainforest of Kakum National Park, where a canopy walkway hangs about 40 m above the ground between giant trees, and reach the sea at Takoradi, the harbour city of the west.\n\n*Navigation:* fly south from Obuasi over forest and farmland to Kakum; the walkway is hidden in the canopy, so look for the visitor centre clearing on the park's southern edge. Overfly at 2,000 ft above the trees. Then turn south-west towards the coast and Takoradi. Cruise 3,500 ft; low cloud often hangs over the forest in the morning. Takoradi is an air force base with civil traffic: follow ATC instructions.",
+        "uk": "**Рецепт 6 — Какао просто зі стручка.** Гана — один із найбільших у світі виробників какао, але мало хто з любителів шоколаду куштував солодку білу м'якоть довкола свіжих бобів. На фермі біля Обуасі фермер розколює для Афуа стручок, і вона записує напій із какаової м'якоті та імбиру. Далі кузени летять на південь над тропічним лісом національного парку Какум, де між велетенськими деревами приблизно на 40 м над землею висить підвісна стежка в кронах, і досягають моря в Такораді, портовому місті заходу.\n\n*Навігація:* летіть на південь від Обуасі над лісом і полями до Какуму; стежка схована в кронах, тож шукайте галявину візит-центру на південному краю парку. Проходьте на 2000 футах над деревами. Потім поверніть на південний захід до узбережжя й Такораді. Крейсерська висота 3500 футів; уранці над лісом часто висить низька хмарність. Такораді — база ВПС із цивільним рухом: виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "DGTK",
+      "to": "DGAA",
+      "via": [
+        { "name": { "en": "Elmina Castle", "uk": "Замок Ельміна" }, "lat": 5.0828, "lon": -1.3486 },
+        {
+          "name": { "en": "Cape Coast Castle", "uk": "Замок Кейп-Кост" },
+          "lat": 5.1031,
+          "lon": -1.2414
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 7 — Kenkey and fried fish.** The coast east of Takoradi is lined with white castles. Elmina was begun by the Portuguese in 1482, the oldest European building south of the Sahara; Cape Coast Castle stands a few miles further on. For centuries both were centres of the Atlantic slave trade, and their dungeons are now museums and memorials that Afua will not leave out of her book. In the fishing harbour below Cape Coast, a fishwife teaches her Fante kenkey: fermented corn dough wrapped in plantain leaves and boiled, eaten with fried fish and hot pepper sauce. Then on to Accra, the capital, where on 6 March 1957 Ghana became one of the first African colonies to win independence.\n\n*Navigation:* fly east along the coast from Takoradi at 1,500 ft over the beaches and fishing villages, with the sea on your right. Circle Elmina Castle and Cape Coast Castle, then follow the coast past Winneba to Accra. Contact Accra approach early: Kotoka is a busy international airport. Expect sea breezes and afternoon showers.",
+        "uk": "**Рецепт 7 — Кенкей і смажена риба.** Узбережжя на схід від Такораді обрамлюють білі замки. Ельміну почали будувати португальці 1482 року — це найстаріша європейська будівля на південь від Сахари; замок Кейп-Кост стоїть за кілька миль далі. Століттями обидва були осередками атлантичної работоргівлі, і їхні підземелля тепер стали музеями й меморіалами, про які Афуа не може не написати. У рибальській гавані під Кейп-Костом торговка рибою вчить її готувати фантійський кенкей: ферментоване кукурудзяне тісто, загорнуте в листя плантана й зварене, яке їдять зі смаженою рибою та гострим перцевим соусом. Далі — Аккра, столиця, де 6 березня 1957 року Гана однією з перших серед африканських колоній здобула незалежність.\n\n*Навігація:* летіть на схід уздовж узбережжя від Такораді на 1500 футах над пляжами й рибальськими селами, тримаючи море праворуч. Покружляйте над замками Ельміна й Кейп-Кост, потім уздовж берега повз Віннебу до Аккри. Заздалегідь зв'яжіться з підходом Аккри: Котока — завантажений міжнародний аеропорт. Чекайте морського бризу й пообідніх злив."
+      }
+    },
+    {
+      "from": "DGAA",
+      "to": "DGAH",
+      "via": [
+        {
+          "name": { "en": "Kpong Dam", "uk": "Гребля Кпонг" },
+          "lat": 6.12,
+          "lon": 0.125,
+          "q": "Q6435738"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 8 — Jollof, settled at last.** In Accra Afua finally settles the argument of her childhood: she cooks jollof rice with three aunties in one yard, and each insists hers is the real one. All three go in the book. Then the cousins fly north-east to the Volta. The Akosombo dam, finished in 1965, created Lake Volta, one of the largest artificial lakes in the world by area; just downstream the smaller Kpong dam spans the river. Beyond it rise the green hills of the Volta Region and Ho, its capital, where Kodzo's mother's family lives.\n\n*Navigation:* depart Accra to the north-east over the Accra plains, staying clear of the international traffic. Follow the Volta river to the Kpong dam and circle at 2,000 ft, with the Akosombo gorge and the lake visible to the north. Then continue east-north-east over farmland to Ho at the foot of the hills. Cruise 3,500 ft. Ho has a paved runway; the hills to the north and west rise to over 600 m.",
+        "uk": "**Рецепт 8 — Джолоф: суперечку завершено.** В Аккрі Афуа нарешті розв'язує суперечку свого дитинства: вона готує джолоф із трьома тітоньками на одному подвір'ї, і кожна наполягає, що справжній — саме її. До книги потрапляють усі три. Далі кузени летять на північний схід до Вольти. Гребля Акосомбо, добудована 1965 року, утворила озеро Вольта — одне з найбільших за площею штучних озер світу; трохи нижче за течією річку перегороджує менша гребля Кпонг. За нею здіймаються зелені пагорби регіону Вольта і Хо, його столиця, де живе родина матері Кодзо.\n\n*Навігація:* вилітайте з Аккри на північний схід над рівниною Аккри, оминаючи міжнародний рух. Летіть уздовж Вольти до греблі Кпонг і покружляйте на 2000 футах; на півночі видно ущелину Акосомбо й озеро. Далі на схід-північний схід над полями до Хо біля підніжжя пагорбів. Крейсерська висота 3500 футів. У Хо смуга з твердим покриттям; пагорби на півночі й заході сягають понад 600 м."
+      }
+    },
+    {
+      "from": "DGAH",
+      "to": "DXXX",
+      "via": [{ "name": { "en": "Tsévié", "uk": "Тсеві" }, "lat": 6.4261, "lon": 1.2133 }],
+      "briefing": {
+        "en": "**Recipe 9 — Akoumé and the Nana Benz.** In Ho, Kodzo's aunt shows Afua how the Ewe make akple, a smooth corn dough eaten with okra soup — across the border in Togo almost the same dish is called akoumé. They fly east into Togo, with Mount Agou, the country's highest peak, standing over the cocoa and coffee hills on the northern horizon, and turn south at the town of Tsévié to Lomé. In the Grand Marché, Afua meets the cloth traders whose mothers and grandmothers, the famous \"Nana Benz\", grew rich selling wax-print fabric and drove the first Mercedes cars in town.\n\n*Navigation:* fly east-south-east from Ho across the border into Togo over flat farmland, with Mount Agou visible to the north-east — no need to go closer. Overfly Tsévié at 1,500 ft above ground, then follow the main road south to Lomé. Cruise 3,500 ft. Lomé is an international airport close to the Ghana border and the city: contact approach early and do not stray west into Ghanaian airspace.",
+        "uk": "**Рецепт 9 — Акуме й «Нана Бенц».** У Хо тітка Кодзо показує Афуа, як еве готують акпле — гладке кукурудзяне тісто, яке їдять із супом з окри; за кордоном, у Того, майже ту саму страву називають акуме. Вони летять на схід до Того: на північному обрії над пагорбами какао й кави стоїть гора Агу, найвища вершина країни, — і біля містечка Тсеві повертають на південь до Ломе. На Великому ринку Афуа знайомиться з торговками тканинами, чиї матері й бабусі, славетні «Нана Бенц», розбагатіли на воскових набивних тканинах і першими в місті їздили на «мерседесах».\n\n*Навігація:* летіть на схід-південний схід від Хо через кордон до Того над пласкими полями; гору Агу видно на північному сході — ближче підлітати не треба. Пройдіть над Тсеві на 1500 футах над землею, далі вздовж головної дороги на південь до Ломе. Крейсерська висота 3500 футів. Ломе — міжнародний аеропорт поблизу кордону з Ганою й міста: заздалегідь зв'яжіться з підходом і не заходьте на захід, у повітряний простір Гани."
+      }
+    },
+    {
+      "from": "DXXX",
+      "to": "DBBB",
+      "via": [
+        {
+          "name": { "en": "Lake Togo", "uk": "Озеро Того" },
+          "lat": 6.25,
+          "lon": 1.4167,
+          "q": "Q943221"
+        },
+        {
+          "name": { "en": "Door of No Return, Ouidah", "uk": "Брама неповернення, Уіда" },
+          "lat": 6.324,
+          "lon": 2.0894,
+          "q": "Q18467833"
+        },
+        {
+          "name": { "en": "Lake Nokoué (Ganvié)", "uk": "Озеро Нокуе (Ганв'є)" },
+          "lat": 6.4328,
+          "lon": 2.4256,
+          "q": "Q268631"
+        }
+      ],
+      "briefing": {
+        "en": "**Recipe 10 — Amiwo on the lagoon.** The last page. Lake Togo, a lagoon behind the beaches, is where in 1884 a German envoy signed the treaty at Togoville that gave the country its name. On the Benin coast the Door of No Return at Ouidah, a memorial arch on the beach, marks the end of the old slave route from the town to the sea; Afua's grandfather came from Ouidah, and she stands there a long while. Then over Lake Nokoué to Ganvié, a town of houses on stilts, founded according to tradition by people seeking refuge from slave raiders. There, in a kitchen above the water, she learns the final recipe: amiwo, red corn paste cooked with tomato and palm oil, served with chicken.\n\n*Navigation:* depart Lomé to the east along the coast at 1,500 ft. Circle Lake Togo, cross into Benin, follow the beach past the lagoons to Ouidah and the memorial arch, then continue east to Cotonou and turn north over Lake Nokoué; Ganvié lies in the middle of the lake. Contact Cotonou early; the airport lies between the city and the sea.",
+        "uk": "**Рецепт 10 — Аміво на лагуні.** Остання сторінка. Озеро Того — лагуна за пляжами, де 1884 року в Тоговілі німецький посланець підписав договір, що дав країні її назву. На бенінському узбережжі Брама неповернення в Уіді, меморіальна арка на пляжі, позначає кінець старого шляху невільників від міста до моря; дід Афуа був з Уіди, і вона довго стоїть там. Далі над озером Нокуе до Ганв'є — міста будинків на палях, заснованого, за переказами, людьми, що рятувалися від мисливців на рабів. Там, у кухні над водою, Афуа записує останній рецепт: аміво — червоне кукурудзяне тісто, зварене з томатами й пальмовою олією, яке подають з куркою.\n\n*Навігація:* вилітайте з Ломе на схід уздовж узбережжя на 1500 футах. Покружляйте над озером Того, перетніть кордон Беніну, летіть уздовж пляжу повз лагуни до Уіди й меморіальної арки, далі на схід до Котону й поверніть на північ над озером Нокуе; Ганв'є лежить посеред озера. Заздалегідь зв'яжіться з Котону; аеропорт лежить між містом і морем."
+      }
+    }
+  ],
+  "sources": []
+}

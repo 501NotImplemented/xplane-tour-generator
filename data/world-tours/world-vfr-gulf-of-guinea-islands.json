@@ -1,0 +1,179 @@
+{
+  "id": "world-vfr-gulf-of-guinea-islands",
+  "countries": ["CM", "GQ", "ST", "GA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Gulf of Guinea: Along the Line of Fire",
+    "uk": "Гвінейська затока: Уздовж вогняної лінії"
+  },
+  "summary": {
+    "en": "An astronomer writing a book about the 1919 eclipse expedition and a Cameroonian pilot follow the chain of volcanoes that runs from the Cameroon highlands out into the Atlantic. Ten legs over Mount Cameroon, Bioko, Príncipe, São Tomé and remote Annobón, then back to the mainland through the Ogooué country of Gabon and along the coast of Río Muni to Douala.",
+    "uk": "Астрономка, яка пише книжку про експедицію до затемнення 1919 року, і камерунський пілот ідуть уздовж ланцюга вулканів, що тягнеться від Камерунського нагір'я далеко в Атлантику. Десять етапів над горою Камерун, Біоко, Принсіпі, Сан-Томе й далеким Аннобоном, а тоді назад на материк — через край Огове в Габоні й уздовж узбережжя Ріо-Муні до Дуали."
+  },
+  "story": {
+    "en": "On 29 May 1919 the astronomer Arthur Eddington stood on a cocoa plantation on the island of Príncipe, waiting for the clouds to clear. When the Moon covered the Sun, he and his assistant Edwin Cottingham photographed the stars around it. Months later, measurements from those plates and from a second team at Sobral in Brazil showed that starlight bends around the Sun exactly as Albert Einstein's new theory of gravity predicted. A small island in the Gulf of Guinea had helped change the way we understand the universe.\n\nDr. Inês Carvalho, an astronomer from Lisbon, is writing a book about that expedition. She wants to see Príncipe the way the island first appears to a traveller — from far away, as a dark shape on the sea — and she wants to understand where these islands came from. The answer is a line of fire: the Cameroon Volcanic Line, a chain of volcanoes that starts in the highlands of Cameroon, rises to Mount Cameroon on the coast and continues out into the ocean as Bioko, Príncipe, São Tomé and Annobón.\n\nHer pilot is Emmanuel Ebong from Douala, who has flown this coast for years and loves every island on it. He plans a route that follows the volcanoes from the mountains to the open Atlantic, then turns back to the mainland: the Ogooué river, the hospital of Lambaréné, Libreville and the beaches of Río Muni and Kribi.\n\nThe sea legs are long, so carry life jackets and plan your fuel carefully. Fly the ten legs along the line of fire, and land on the island where the stars once bent.",
+    "uk": "29 травня 1919 року астроном Артур Еддінгтон стояв на какаовій плантації на острові Принсіпі й чекав, поки розійдуться хмари. Коли Місяць затулив Сонце, він і його помічник Едвін Коттінгем сфотографували зорі довкола нього. Через кілька місяців вимірювання цих пластинок і знімків другої групи в бразильському Собралі показали: світло зір відхиляється біля Сонця точно так, як передбачала нова теорія тяжіння Альберта Ейнштейна. Маленький острів у Гвінейській затоці допоміг змінити наше розуміння Всесвіту.\n\nДокторка Інеш Карвалью, астрономка з Лісабона, пише книжку про ту експедицію. Вона хоче побачити Принсіпі таким, яким острів уперше постає перед мандрівником, — здалеку, темним обрисом на морі, — і зрозуміти, звідки ці острови взялися. Відповідь — вогняна лінія: Камерунська вулканічна лінія, ланцюг вулканів, що починається на Камерунському нагір'ї, здіймається горою Камерун на узбережжі й тягнеться далі в океан островами Біоко, Принсіпі, Сан-Томе й Аннобон.\n\nЇї пілот — Еммануель Ебонг із Дуали, який роками літає над цим узбережжям і любить кожен його острів. Він прокладає маршрут уздовж вулканів від гір до відкритої Атлантики, а потім назад на материк: річка Огове, лікарня в Ламбарене, Лібревіль і пляжі Ріо-Муні та Кріб.\n\nМорські етапи довгі, тож візьміть рятувальні жилети й ретельно розрахуйте пальне. Пролетіть десять етапів уздовж вогняної лінії й сядьте на острові, де колись відхилилося світло зір."
+  },
+  "legs": [
+    {
+      "from": "FKKU",
+      "to": "FKKC",
+      "via": [
+        {
+          "name": { "en": "Ekom-Nkam Falls", "uk": "Водоспад Еком-Нкам" },
+          "lat": 5.0625,
+          "lon": 10.0296,
+          "q": "Q2967737"
+        },
+        {
+          "name": { "en": "Mount Kupe", "uk": "Гора Купе" },
+          "lat": 4.801,
+          "lon": 9.707,
+          "q": "Q3321906"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — Where the line begins.** The journey starts in the Bamiléké highlands around Bafoussam, green volcanic country of crater lakes and terraced fields. \"This is the land end of the line,\" Emmanuel explains as they climb out. South-west of the town the Nkam river drops over a basalt cliff at the Ekom-Nkam Falls, deep in the forest. Then the route passes Mount Kupe, a forested volcanic peak rising alone above the plain, and descends towards the coast. Ahead, if the haze allows, a huge dark shape fills the horizon: Mount Cameroon.\n\n*Navigation:* depart Bafoussam south-west to the Ekom-Nkam Falls, then continue south-west past Mount Kupe — keep it on your left with good clearance — and descend over the plantations to Tiko. Cruise 7,500 ft over the highlands, descending to 3,000 ft near the coast. Tiko's paved runway lies among banana and palm plantations on the estuary, with Mount Cameroon rising to the west.",
+        "uk": "**Розділ 1 — Там, де лінія починається.** Подорож починається на нагір'ї бамілеке навколо Бафусама — зеленому вулканічному краї кратерних озер і терасованих полів. «Це материковий кінець лінії», — пояснює Еммануель, набираючи висоту. На південний захід від міста річка Нкам падає з базальтової скелі водоспадом Еком-Нкам, глибоко в лісі. Далі маршрут іде повз гору Купе — лісистий вулканічний пік, що самотньо височіє над рівниною, — і спускається до узбережжя. Попереду, якщо дозволить серпанок, обрій заступає величезний темний обрис: гора Камерун.\n\n*Навігація:* злітайте з Бафусама на південний захід до водоспаду Еком-Нкам, далі на південний захід повз гору Купе — тримайте її ліворуч із добрим запасом — і знижуйтеся над плантаціями до Тіко. Над нагір'ям — 7500 футів, біля узбережжя — 3000 футів. Асфальтова смуга Тіко лежить серед бананових і пальмових плантацій над лиманом, на заході здіймається гора Камерун."
+      }
+    },
+    {
+      "from": "FKKC",
+      "to": "FGSL",
+      "via": [{ "name": { "en": "Limbe", "uk": "Лімбе" }, "lat": 4.0167, "lon": 9.2167 }],
+      "briefing": {
+        "en": "**Chapter 2 — The mountain of the gods.** Mount Cameroon rises more than 4,000 metres straight from the sea, the highest mountain in West and Central Africa and one of the most active volcanoes on the continent. Its lava flows have reached the coast within living memory. Emmanuel keeps well south of the slopes, flying along the shore to Limbe, a seaside town with black volcanic sand and a botanical garden laid out in the German colonial era. Then out over the water: Bioko, the first island of the line, is already visible, crowned by Pico Basilé.\n\n*Navigation:* fly west-south-west from Tiko along the coast to Limbe at 2,500 ft, staying over the shoreline and away from the mountain and its clouds. Then cross the strait south-west to Bioko and Malabo. Malabo is an international airport on the north coast of the island; contact the tower early, and expect clouds to hang over Pico Basilé to the south-east.",
+        "uk": "**Розділ 2 — Гора богів.** Гора Камерун здіймається понад 4000 метрів просто з моря — найвища гора Західної й Центральної Африки та один із найактивніших вулканів континенту. Її лава на пам'яті нинішніх поколінь доходила до узбережжя. Еммануель тримається далеко на південь від схилів і летить уздовж берега до Лімбе — приморського містечка з чорним вулканічним піском і ботанічним садом, закладеним ще за німецьких колоніальних часів. Потім — над водою: Біоко, перший острів лінії, уже видно, і його вінчає Піко-Базіле.\n\n*Навігація:* летіть від Тіко на захід-південний захід уздовж узбережжя до Лімбе на 2500 футах, тримаючись берегової лінії й подалі від гори та її хмар. Потім перетніть протоку на південний захід до Біоко й Малабо. Малабо — міжнародний аеропорт на північному березі острова; викликайте вежу заздалегідь і зважайте, що над Піко-Базіле на південному сході зазвичай висять хмари."
+      }
+    },
+    {
+      "from": "FGSL",
+      "to": "FPPR",
+      "via": [
+        {
+          "name": { "en": "Pico Basilé", "uk": "Піко-Базіле" },
+          "lat": 3.5833,
+          "lon": 8.7667,
+          "q": "Q1518286"
+        },
+        { "name": { "en": "Luba", "uk": "Луба" }, "lat": 3.45, "lon": 8.55 }
+      ],
+      "briefing": {
+        "en": "**Chapter 3 — The island on the horizon.** Bioko is the largest island of the line, and Pico Basilé, at just over 3,000 metres, is the highest point of Equatorial Guinea. Emmanuel passes it on the western side and follows the coast to the little port of Luba, then turns out to sea. For an hour there is only water. Inês watches the horizon, and at last a dark, jagged shape appears: Príncipe, exactly as Eddington must have seen it from the deck of his ship. She writes the time in her notebook. The island is a UNESCO biosphere reserve, almost entirely covered in forest.\n\n*Navigation:* depart Malabo and climb along the west side of Bioko, keeping Pico Basilé well to your left, to Luba on the south-west coast. Then fly south-west over the open sea to Príncipe. Cruise 5,500 ft over the water, with life jackets on board and a careful fuel check. Príncipe's runway lies on the north of the island; the terrain rises steeply to the south.",
+        "uk": "**Розділ 3 — Острів на обрії.** Біоко — найбільший острів лінії, а Піко-Базіле, трохи понад 3000 метрів, — найвища точка Екваторіальної Гвінеї. Еммануель обходить гору із заходу й тримається узбережжя до невеликого порту Луба, а тоді повертає в море. Годину внизу тільки вода. Інеш вдивляється в обрій, і нарешті з'являється темний зубчастий обрис: Принсіпі, точнісінько такий, яким його мав бачити Еддінгтон із палуби свого корабля. Вона записує час у нотатник. Острів — біосферний заповідник ЮНЕСКО, майже весь укритий лісом.\n\n*Навігація:* злітайте з Малабо й набирайте висоту вздовж західного боку Біоко, тримаючи Піко-Базіле далеко ліворуч, до Луби на південно-західному березі. Далі летіть на південний захід над відкритим морем до Принсіпі. Над водою — 5500 футів, рятувальні жилети на борту й ретельна перевірка пального. Смуга Принсіпі — на півночі острова; на південь рельєф круто здіймається."
+      }
+    },
+    {
+      "from": "FPPR",
+      "to": "FPST",
+      "via": [
+        {
+          "name": { "en": "Pico do Príncipe", "uk": "Піку-ду-Принсіпі" },
+          "lat": 1.5833,
+          "lon": 7.3833,
+          "q": "Q1822774"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 4 — The plates of 1919.** Before leaving, Inês walks among the old plantation buildings at Roça Sundy, where a plaque marks the place of Eddington's observation. In 1919 he waited all morning under heavy cloud; it thinned only minutes before totality, and only a few of his photographs showed enough stars. They were enough. From the air the island looks wild and green, with volcanic towers rising out of the forest. Emmanuel passes the Pico do Príncipe on its eastern side and sets course south-west for São Tomé, the larger sister island.\n\n*Navigation:* depart Príncipe and fly south around the eastern side of the Pico do Príncipe, well clear of its slopes and clouds, then head south-west over the sea to São Tomé. Cruise 4,500 ft. São Tomé International lies on the north-east coast of the island near the capital; the interior rises to over 2,000 m, so approach from the sea.",
+        "uk": "**Розділ 4 — Пластинки 1919 року.** Перед вильотом Інеш блукає між старими плантаційними будівлями Роса-Сунді, де табличка позначає місце спостереження Еддінгтона. 1919 року він увесь ранок чекав під щільними хмарами; вони порідшали лише за кілька хвилин до повної фази, і тільки на кількох його знімках вийшло досить зір. Цього вистачило. Згори острів здається диким і зеленим, із вулканічними вежами, що виростають із лісу. Еммануель обходить Піку-ду-Принсіпі зі сходу й бере курс на південний захід, до Сан-Томе — більшого острова-брата.\n\n*Навігація:* злітайте з Принсіпі й летіть на південь уздовж східного боку Піку-ду-Принсіпі, далеко від його схилів і хмар, потім на південний захід над морем до Сан-Томе. Крейсерська висота 4500 футів. Міжнародний аеропорт Сан-Томе — на північно-східному березі острова біля столиці; у глибині острова гори сягають понад 2000 метрів, тож заходьте з моря."
+      }
+    },
+    {
+      "from": "FPST",
+      "to": "FGAB",
+      "via": [
+        {
+          "name": { "en": "Pico Cão Grande", "uk": "Піку-Кан-Гранде" },
+          "lat": 0.1181,
+          "lon": 6.5664,
+          "q": "Q2082148"
+        },
+        {
+          "name": { "en": "Ilhéu das Rolas (Equator)", "uk": "Острівець Ролаш (екватор)" },
+          "lat": -0.0038,
+          "lon": 6.5224
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The needle and the equator.** São Tomé was once the world's largest producer of cocoa, and old plantation houses still stand in its forests. The most famous sight of the island is Pico Cão Grande, a needle of volcanic rock rising hundreds of metres above the jungle in the south. Emmanuel flies down the east coast to see it, then crosses the islet of Ilhéu das Rolas, where the equator passes and a monument marks the line. Beyond it lies the longest stretch of open water yet, to Annobón, the lonely last island of the line.\n\n*Navigation:* fly south along the east coast of São Tomé at 3,500 ft, view Pico Cão Grande from the coast side without entering the valleys, then cross Ilhéu das Rolas and climb to 5,500 ft south-west over the open sea to Annobón. Check fuel and weather carefully before departure — there is nothing between the islands. Annobón's runway lies on the north of the small, steep island.",
+        "uk": "**Розділ 5 — Голка й екватор.** Колись Сан-Томе був найбільшим у світі виробником какао, і в його лісах досі стоять старі плантаційні садиби. Найславетніша пам'ятка острова — Піку-Кан-Гранде, голка вулканічної породи, що на сотні метрів здіймається над джунглями на півдні. Еммануель летить уздовж східного берега, щоб її побачити, а тоді перетинає острівець Ролаш, через який проходить екватор і де лінію позначає пам'ятник. За ним — найдовший досі відрізок відкритої води, до Аннобона, самотнього останнього острова лінії.\n\n*Навігація:* летіть на південь уздовж східного берега Сан-Томе на 3500 футах, огляньте Піку-Кан-Гранде з боку узбережжя, не залітаючи в долини, далі перетніть острівець Ролаш і наберіть 5500 футів курсом на південний захід над відкритим морем до Аннобона. Ретельно перевірте пальне й погоду перед вильотом — між островами нічого немає. Смуга Аннобона — на півночі маленького крутого острова."
+      }
+    },
+    {
+      "from": "FGAB",
+      "to": "FOOG",
+      "via": [{ "name": { "en": "Cape Lopez", "uk": "Мис Лопес" }, "lat": -0.6244, "lon": 8.7081 }],
+      "briefing": {
+        "en": "**Chapter 6 — The longest crossing.** Annobón is the end of the line: a small volcanic island far out in the Atlantic, part of Equatorial Guinea, whose people speak their own Portuguese-based creole. A crater lake lies in the hills above the village. Inês stands on the runway and looks back north: four islands and a mountain, all born of the same fire. Then comes the longest leg of the tour, almost two hundred miles east over open ocean, until the low green coast of Gabon appears at Cape Lopez, the tip of the peninsula that shelters Port-Gentil.\n\n*Navigation:* climb to 6,500 ft and fly east over the open sea to Cape Lopez. This leg is long — plan fuel with a generous reserve, file a flight plan and keep in radio contact. Make landfall at Cape Lopez and turn south-east to Port-Gentil. The airport lies on flat ground beside the town; expect oil-industry helicopter traffic.",
+        "uk": "**Розділ 6 — Найдовший переліт.** Аннобон — кінець лінії: маленький вулканічний острів далеко в Атлантиці, частина Екваторіальної Гвінеї, мешканці якого говорять власною креольською мовою на португальській основі. У пагорбах над селищем лежить кратерне озеро. Інеш стоїть на смузі й дивиться на північ: чотири острови й гора, усі народжені тим самим вогнем. А далі — найдовший етап туру, майже двісті миль на схід над відкритим океаном, аж поки біля мису Лопес не з'явиться низький зелений берег Габону — край півострова, що прикриває Порт-Жантіль.\n\n*Навігація:* наберіть 6500 футів і летіть на схід над відкритим морем до мису Лопес. Етап довгий — розрахуйте пальне з щедрим запасом, подайте план польоту й тримайте радіозв'язок. Вийдіть до берега біля мису Лопес і поверніть на південний схід до Порт-Жантіля. Аеропорт — на рівнині поруч із містом; чекайте гелікоптерів нафтовиків."
+      }
+    },
+    {
+      "from": "FOOG",
+      "to": "FOGR",
+      "via": [{ "airport": "XFO0005", "action": "low-pass", "lat": -0.4847, "lon": 9.5879 }],
+      "briefing": {
+        "en": "**Chapter 7 — The doctor on the river.** Port-Gentil is Gabon's oil capital, built on the delta of the Ogooué, the great river of the country. Emmanuel follows the river's maze of channels, lakes and forest upstream, with a low pass over the airstrip of the Wonga-Wongué reserve on the way. Then comes Lambaréné, a town on islands in the Ogooué. Here in 1913 the doctor, theologian and organist Albert Schweitzer founded the hospital that made him famous; he received the Nobel Peace Prize for 1952. Inês wants to see it: another scientist who chose an unlikely place.\n\n*Navigation:* fly east from Port-Gentil over the Ogooué delta to the Wonga-Wongué airstrip for a low pass, then east-south-east to the river and Lambaréné. Cruise 2,500 ft. The delta is a maze of water and forest with no roads — keep the main river channel in sight. Lambaréné's paved runway lies beside the river near the town.",
+        "uk": "**Розділ 7 — Лікар на ріці.** Порт-Жантіль — нафтова столиця Габону, збудована в дельті Огове, великої ріки країни. Еммануель іде вгору лабіринтом її проток, озер і лісів, дорогою пройшовши низько над злітною смугою заповідника Вонга-Вонгує. Далі — Ламбарене, місто на островах посеред Огове. Тут 1913 року лікар, богослов і органіст Альберт Швейцер заснував лікарню, яка його прославила; Нобелівську премію миру він отримав за 1952 рік. Інеш хоче її побачити: ще один учений, що обрав неймовірне місце.\n\n*Навігація:* летіть від Порт-Жантіля на схід над дельтою Огове до смуги Вонга-Вонгує для низького проходу, потім на схід-південний схід до ріки й Ламбарене. Крейсерська висота 2500 футів. Дельта — лабіринт води й лісу без доріг, тримайте головне русло в полі зору. Асфальтова смуга Ламбарене — біля ріки поруч із містом."
+      }
+    },
+    {
+      "from": "FOGR",
+      "to": "FOOL",
+      "via": [
+        {
+          "name": { "en": "Pongara National Park", "uk": "Національний парк Понгара" },
+          "lat": 0.1245,
+          "lon": 9.539,
+          "q": "Q7227798"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 8 — Turtles and a free town.** North-west of Lambaréné the forest runs on to the Gabon estuary. On its southern shore lies Pongara National Park, whose beaches are among the nesting grounds of the giant leatherback turtle. Across the estuary is Libreville, the capital, whose name means \"free town\": it was founded in 1849 as a settlement for people freed from a slave ship. Emmanuel and Inês land there for a night of fish grilled on the waterfront and long talk about stars and turtles.\n\n*Navigation:* fly north-west from Lambaréné over the forest to Pongara National Park on the estuary, then cross the water north to Libreville. Cruise 2,500 ft, descending to 1,500 ft over the estuary. Libreville Léon M'ba is an international airport on the coast north of the city centre; contact approach before crossing the estuary.",
+        "uk": "**Розділ 8 — Черепахи й вільне місто.** На північний захід від Ламбарене ліс тягнеться аж до естуарію Габону. На його південному березі — національний парк Понгара, пляжі якого серед місць, де відкладають яйця гігантські шкірясті черепахи. Через естуарій — Лібревіль, столиця, чия назва означає «вільне місто»: його заснували 1849 року як поселення для людей, звільнених із невільницького корабля. Еммануель та Інеш сідають тут на ніч — з рибою на грилі на набережній і довгою розмовою про зорі й черепах.\n\n*Навігація:* летіть від Ламбарене на північний захід над лісом до парку Понгара на березі естуарію, потім перетніть воду на північ до Лібревіля. Крейсерська висота 2500 футів, над естуарієм — 1500 футів. Лібревіль Леон Мба — міжнародний аеропорт на узбережжі на північ від центру; зв'яжіться з підходом, перш ніж перетинати естуарій."
+      }
+    },
+    {
+      "from": "FOOL",
+      "to": "FGBT",
+      "via": [
+        {
+          "name": { "en": "Akanda National Park", "uk": "Національний парк Аканда" },
+          "lat": 0.6167,
+          "lon": 9.55,
+          "q": "Q3105583"
+        },
+        { "name": { "en": "Corisco Island", "uk": "Острів Коріско" }, "lat": 0.9167, "lon": 9.3167 }
+      ],
+      "briefing": {
+        "en": "**Chapter 9 — Mangroves and white sand.** North of Libreville the coast dissolves into the mangroves of Akanda National Park, a labyrinth of channels where migrating shorebirds gather by the thousand. Then the bay of Corisco opens up, with its small island of white beaches belonging to Equatorial Guinea. Beyond the Muni estuary begins Río Muni, the mainland part of Equatorial Guinea: a coast of long beaches and forest that rises inland towards the mountains. Bata, its largest city, spreads along the shore.\n\n*Navigation:* fly north from Libreville along the coast over Akanda National Park at 2,000 ft — no lower over the bird colonies — then north-west to Corisco Island and north along the coast past the Muni estuary to Bata. Cruise 2,500 ft. Bata's airport lies on the coast just north of the city, with a long runway parallel to the shore.",
+        "uk": "**Розділ 9 — Мангри й білий пісок.** На північ від Лібревіля узбережжя розчиняється в мангрових заростях національного парку Аканда — лабіринті проток, де тисячами збираються перелітні кулики. Потім відкривається затока Коріско з невеликим островом білих пляжів, що належить Екваторіальній Гвінеї. За естуарієм Муні починається Ріо-Муні — материкова частина Екваторіальної Гвінеї: узбережжя довгих пляжів і лісу, що вглиб суходолу здіймається до гір. Уздовж берега розкинулася Бата, її найбільше місто.\n\n*Навігація:* летіть від Лібревіля на північ уздовж берега над парком Аканда на 2000 футах — над пташиними колоніями не нижче, — потім на північний захід до острова Коріско й на північ уздовж узбережжя повз естуарій Муні до Бати. Крейсерська висота 2500 футів. Аеропорт Бати — на узбережжі трохи північніше міста, з довгою смугою, паралельною до берега."
+      }
+    },
+    {
+      "from": "FGBT",
+      "to": "FKKD",
+      "via": [
+        {
+          "name": { "en": "Campo Ma'an National Park", "uk": "Національний парк Кампо-Маан" },
+          "lat": 2.3453,
+          "lon": 9.9912,
+          "q": "Q1031366"
+        },
+        { "name": { "en": "Lobé Falls", "uk": "Водоспад Лобе" }, "lat": 2.8815, "lon": 9.8977 }
+      ],
+      "briefing": {
+        "en": "**Chapter 10 — The waterfall into the sea.** The last leg follows the coast back into Cameroon. The forests of Campo Ma'an National Park, home to forest elephants and gorillas, run down to the border river. Then, just south of the beach town of Kribi, comes one of the rarest sights in Africa: the Lobé Falls, where a river tumbles over rocks straight into the ocean. Inês asks for one more circle. Ahead the coast bends into the wide estuary of the Wouri, and Douala, the largest city of Cameroon, comes into view. Her notebook is full; the book can begin.\n\n*Navigation:* fly north from Bata across the border river over Campo Ma'an National Park, then along the coast to the Lobé Falls south of Kribi, keeping 1,500 ft over the beaches. Continue north along the coast and over the Sanaga estuary to Douala. Cruise 2,500 ft. Douala International is busy — contact approach well before the Wouri estuary and expect jets.",
+        "uk": "**Розділ 10 — Водоспад у море.** Останній етап веде узбережжям назад до Камеруну. Ліси національного парку Кампо-Маан, де живуть лісові слони й горили, спускаються до прикордонної річки. А трохи південніше пляжного містечка Кріб — одне з найрідкісніших видовищ Африки: водоспад Лобе, де річка перекочується через скелі просто в океан. Інеш просить ще одне коло. Попереду узбережжя загинається в широкий естуарій Вурі, і з'являється Дуала — найбільше місто Камеруну. Нотатник Інеш заповнений до останньої сторінки; книжку можна починати.\n\n*Навігація:* летіть від Бати на північ через прикордонну річку над парком Кампо-Маан, далі вздовж узбережжя до водоспаду Лобе на південь від Кріба, тримаючись 1500 футів над пляжами. Продовжуйте на північ уздовж берега й над гирлом Санаги до Дуали. Крейсерська висота 2500 футів. Міжнародний аеропорт Дуали жвавий — зв'яжіться з підходом задовго до естуарію Вурі й будьте готові до реактивних літаків."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1535148",
+    "https://www.wikidata.org/wiki/Q1795349",
+    "https://www.wikidata.org/wiki/Q129030"
+  ]
+}

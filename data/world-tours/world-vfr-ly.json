@@ -1,0 +1,179 @@
+{
+  "id": "world-vfr-ly",
+  "countries": ["LY"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Libya: An Atlas of Stone",
+    "uk": "Лівія: Атлас із каменю"
+  },
+  "summary": {
+    "en": "An aerial photographer and a young archaeologist fly the length of the Libyan coast to photograph its ancient cities for a new atlas. Ten legs from Sabratha to Cyrene — Phoenician, Roman and Greek ruins, desert wadis and the long shore of the Gulf of Sidra.",
+    "uk": "Аерофотограф і молода археологиня пролітають усе лівійське узбережжя, щоб сфотографувати його античні міста для нового атласу. Десять етапів від Сабрати до Кірени — фінікійські, римські й грецькі руїни, пустельні ваді й довгий берег затоки Сидра."
+  },
+  "story": {
+    "en": "Yusuf Hamdi has photographed Libya from the air for thirty years, first for oil companies, then for maps, and finally for himself. His archive is full of ruins: columns lying in the sand, theatres facing the sea, farmhouses of stone in dry valleys. Now a university has asked him to turn it into an atlas, with one condition — every site must be photographed again, from the same angle, so that the new book shows what has survived.\n\nHis partner on the flight is Mariam Saleh, an archaeology student who has studied these places in books and never seen them from above. She brings the old prints and a clipboard; Yusuf brings a high-wing four-seater with a camera port in the floor and a habit of circling twice.\n\nLibya's coast is almost two thousand kilometres long, and the ancient world left its mark on nearly all of it. In the west lie the cities the Phoenicians founded and Rome rebuilt — Sabratha and Leptis Magna, where the emperor Septimius Severus was born. In the middle stretches the empty shore of the Gulf of Sidra, which in antiquity separated the lands of Carthage from those of the Greeks. In the east rise the green hills of Cyrenaica and the cities of the Greek colonists, above all Cyrene.\n\nThe route follows the coast from Zuwara to the Green Mountain, with one turn inland to the desert valleys where Roman-era farmers caught the rare floods. Each leg is a page of the atlas. Fly them in order, keep a safe height over the sites and a watchful eye on dust and heat, and finish where Greek history in Africa began.",
+    "uk": "Юсуф Хамді тридцять років фотографує Лівію з повітря — спершу для нафтових компаній, потім для карт, а зрештою для себе. Його архів повен руїн: колони, що лежать у піску, театри, звернені до моря, кам'яні садиби в сухих долинах. Тепер університет попросив його зробити з цього атлас — з однією умовою: кожну пам'ятку треба сфотографувати знову, з того самого ракурсу, щоб нова книжка показала, що вціліло.\n\nЙого напарниця в польоті — Мар'ям Салех, студентка-археологиня, яка вивчала ці місця з книжок і жодного разу не бачила їх згори. Вона бере старі відбитки й планшет із паперами; Юсуф — високоплан-чотиримісник із фотолюком у підлозі та звичкою робити два кола.\n\nУзбережжя Лівії має завдовжки майже дві тисячі кілометрів, і античний світ лишив слід майже на всьому ньому. На заході — міста, які заснували фінікійці й відбудував Рим: Сабрата й Лептіс-Магна, де народився імператор Септимій Север. Посередині тягнеться порожній берег затоки Сидра, що в давнину розділяв землі Карфагена й греків. На сході здіймаються зелені пагорби Киренаїки й міста грецьких колоністів, передусім Кірена.\n\nМаршрут іде вздовж узбережжя від Зувари до Зеленої гори, з одним поворотом углиб пустелі — до долин, де хлібороби римської доби ловили рідкісні повені. Кожен етап — сторінка атласу. Пролетіть їх по черзі, тримайте безпечну висоту над пам'ятками, стежте за пилом і спекою — і завершіть там, де почалася грецька історія Африки."
+  },
+  "legs": [
+    {
+      "from": "HLZW",
+      "to": "HLLM",
+      "via": [
+        {
+          "name": { "en": "Sabratha", "uk": "Сабрата" },
+          "lat": 32.8058,
+          "lon": 12.4847
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The theatre by the sea.** Mariam's first old print shows Sabratha, a Phoenician trading post that became a Roman city. Its theatre, built in the late 2nd century, keeps a stage wall three storeys high, with columns standing against the blue of the Mediterranean. Sabratha has been a UNESCO World Heritage Site since 1982. Yusuf circles twice, matches the angle of the old photograph, and nods: the columns are still there.\n\nThen east along the coast to Tripoli, where a Roman arch of Marcus Aurelius still stands in the old town by the harbour.\n\n*Navigation:* depart Zuwara and follow the coast east over palm groves and beaches. Sabratha lies right on the shore; circle the theatre at 1,500 ft. Continue along the coast to Tripoli, staying at least 1,500 ft above the city. Cruise 2,500 ft. Mitiga lies on the eastern side of the city near the sea; follow the controllers' instructions.",
+        "uk": "**Таблиця 1 — Театр біля моря.** Перший старий відбиток у Мар'ям — Сабрата, фінікійська торгова станція, що стала римським містом. Її театр, збудований наприкінці II століття, зберіг сценічну стіну заввишки в три поверхи, з колонами на тлі синього Середземного моря. Сабрата — об'єкт Світової спадщини ЮНЕСКО з 1982 року. Юсуф робить два кола, вирівнює ракурс зі старим знімком і киває: колони на місці.\n\nДалі на схід уздовж узбережжя до Триполі, де в старому місті біля гавані досі стоїть римська арка Марка Аврелія.\n\n*Навігація:* злітайте із Зувари й ідіть на схід уздовж берега над пальмовими гаями й пляжами. Сабрата лежить просто на березі; зробіть коло над театром на 1500 футах. Далі вздовж узбережжя до Триполі, тримаючись щонайменше на 1500 футах над містом. Крейсерська висота 2500 футів. Мітіґа — на східному боці міста, біля моря; виконуйте вказівки диспетчерів."
+      }
+    },
+    {
+      "from": "HLLM",
+      "to": "HL76",
+      "via": [
+        {
+          "name": { "en": "Leptis Magna", "uk": "Лептіс-Магна" },
+          "lat": 32.6383,
+          "lon": 14.2931
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The emperor's city.** Leptis Magna is the page Mariam has been waiting for. Founded by the Phoenicians, it grew into one of the greatest cities of Roman Africa, and its son Septimius Severus became emperor in 193. He rebuilt his home town in marble: a four-way arch, a forum and basilica, a harbour, an amphitheatre cut into the ground by the sea. Sand covered much of it for centuries, which is partly why so much survives.\n\nYusuf's camera clicks for ten minutes while Mariam reads out the names of the buildings.\n\n*Navigation:* follow the coast east from Tripoli past the town of Al Khums. Leptis Magna lies on the shore just east of it at the mouth of a wadi; circle at 1,500 ft and keep well clear of the ruins. Continue along the coast through Zliten to Misrata. Cruise 2,500 ft. Misrata's airport lies south of the city; the terrain is flat.",
+        "uk": "**Таблиця 2 — Місто імператора.** Лептіс-Магна — сторінка, на яку Мар'ям чекала найбільше. Засноване фінікійцями, місто виросло в одне з найбільших у римській Африці, а його син Септимій Север 193 року став імператором. Він відбудував рідне місто в мармурі: чотиристороння арка, форум і базиліка, гавань, амфітеатр, вирізаний у землі біля моря. Століттями пісок укривав більшу частину міста — почасти тому так багато й збереглося.\n\nЗатвор Юсуфової камери клацає десять хвилин поспіль, а Мар'ям зачитує назви будівель.\n\n*Навігація:* ідіть уздовж узбережжя на схід від Триполі повз місто Ель-Хумс. Лептіс-Магна лежить на березі одразу на схід від нього, біля гирла ваді; зробіть коло на 1500 футах, тримаючись подалі від руїн. Далі вздовж берега через Злітен до Місурати. Крейсерська висота 2500 футів. Аеропорт Місурати — на південь від міста; рельєф пласкатий."
+      }
+    },
+    {
+      "from": "HL76",
+      "to": "HL54",
+      "via": [
+        {
+          "name": { "en": "Zliten", "uk": "Злітен" },
+          "lat": 32.4674,
+          "lon": 14.5687
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The gladiators of Zliten.** Near Zliten, in 1913, a Roman villa by the sea yielded one of the most famous mosaics of North Africa: gladiators, musicians and wild animals fighting in an arena, framed by scenes of fishing and farm life. The mosaic is now in a museum, but Mariam wants a photograph of the coast where it was found, to set beside it in the atlas.\n\nThen the route turns inland, away from the sea, into the dry country of the wadis.\n\n*Navigation:* fly back west along the coast to Zliten, then turn south-west inland over farmland that gives way to stony plateau. Bani Walid lies in a deep wadi, its old town on the cliffs above the valley floor. Cruise 4,000 ft. The airfield is south-east of the town on the plateau; expect heat, thermals and dust in the afternoon.",
+        "uk": "**Таблиця 3 — Гладіатори Злітена.** Поблизу Злітена 1913 року римська вілла біля моря подарувала одну з найвідоміших мозаїк Північної Африки: гладіатори, музиканти й дикі звірі, що б'ються на арені, в обрамленні сцен риболовлі й сільського життя. Мозаїка тепер у музеї, але Мар'ям хоче знімок узбережжя, де її знайшли, щоб покласти поруч в атласі.\n\nДалі маршрут повертає вглиб суходолу, геть від моря, у сухий край ваді.\n\n*Навігація:* летіть назад на захід уздовж берега до Злітена, потім поверніть на південний захід углиб суходолу — над полями, що переходять у кам'янисте плато. Бані-Валід лежить у глибокому ваді, його старе місто — на кручах над дном долини. Крейсерська висота 4000 футів. Аеродром — на південний схід від міста, на плато; по обіді чекайте спеки, термічних потоків і пилу."
+      }
+    },
+    {
+      "from": "HL54",
+      "to": "HL83",
+      "via": [
+        {
+          "name": { "en": "Gasr Banat", "uk": "Ґаср-Банат" },
+          "lat": 31.4618,
+          "lon": 14.7045,
+          "q": "Q2641357"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The farmers of the wadis.** The desert south of the coast was not always empty. In Roman times farmers built dams and walls across the wadis to catch the rare winter floods and grew grain and olives where today there is only stone. They lived in fortified farmhouses, *gsur*, and buried their dead in tall tower tombs. Gasr Banat, in the Wadi Nefed, keeps both, and from the air the old field walls draw a faint net across the valley floor.\n\nMariam finds the walls on a print from the 1970s and on the ground below at the same moment.\n\n*Navigation:* fly south-east from Bani Walid over the stony plateau into the Wadi Nefed, find Gasr Banat and circle at 1,500 ft above the ground. Continue east to Nanur. Cruise 4,500 ft. Nanur is a remote desert airstrip with a very long paved runway and no services; carry water and plan your fuel.",
+        "uk": "**Таблиця 4 — Хлібороби ваді.** Пустеля на південь від узбережжя не завжди була порожня. За римських часів хлібороби будували греблі й мури впоперек ваді, щоб ловити рідкісні зимові повені, і вирощували зерно й оливки там, де нині тільки камінь. Вони жили в укріплених садибах — *ґсурах* — і ховали померлих у високих гробницях-вежах. Ґаср-Банат у ваді Нефед зберіг і те, і те, а з повітря давні межові мури малюють на дні долини ледь помітну сітку.\n\nМар'ям знаходить ці мури на відбитку з 1970-х і на землі внизу в ту саму мить.\n\n*Навігація:* летіть на південний схід від Бані-Валіда над кам'янистим плато у ваді Нефед, знайдіть Ґаср-Банат і зробіть коло на 1500 футах над землею. Далі на схід до Нанура. Крейсерська висота 4500 футів. Нанур — віддалена пустельна смуга з дуже довгим покриттям і без жодного обслуговування; майте воду й плануйте пальне."
+      }
+    },
+    {
+      "from": "HL83",
+      "to": "HLGD",
+      "via": [
+        {
+          "name": { "en": "Buerat", "uk": "Буерат" },
+          "lat": 31.438,
+          "lon": 15.678
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — Where the gulf begins.** Back to the sea. At the small fishing port of Buerat the coast turns from south to east, and the great bight of the Gulf of Sidra begins — the Syrtis of the ancient geographers, feared by sailors for its shallows and shifting sandbanks. For the next two days the atlas has few ruins and a great deal of horizon: salt marshes, dunes, a straight coastal road and the white line of the surf.\n\nYusuf calls this stretch \"the empty page\" and photographs it anyway.\n\n*Navigation:* fly east from Nanur over the desert to the coast at Buerat, then follow the shore south-east to Sirte. Cruise 3,500 ft over the desert, 2,000 ft along the coast. Sirte's airport lies south of the city; it has a long paved runway in flat terrain. Expect a strong sea breeze in the afternoon.",
+        "uk": "**Таблиця 5 — Де починається затока.** Назад до моря. Біля маленького рибальського порту Буерат узбережжя повертає з півдня на схід і починається велика дуга затоки Сидра — Сирт давніх географів, якого моряки боялися через мілини й рухливі піщані коси. Наступні два дні в атласі мало руїн і дуже багато обрію: солончаки, дюни, пряма прибережна дорога й біла смуга прибою.\n\nЮсуф називає цей відрізок «порожньою сторінкою» — і все одно його фотографує.\n\n*Навігація:* летіть на схід від Нанура над пустелею до берега біля Буерата, потім уздовж узбережжя на південний схід до Сирта. Над пустелею крейсерська висота 3500 футів, над узбережжям — 2000. Аеропорт Сирта — на південь від міста, довга смуга з покриттям серед пласкої місцевості. По обіді чекайте сильного морського бризу."
+      }
+    },
+    {
+      "from": "HLGD",
+      "to": "HL80",
+      "via": [
+        {
+          "name": { "en": "Gulf of Sidra shore", "uk": "Берег затоки Сидра" },
+          "lat": 31.1,
+          "lon": 17.4
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — The altars of the brothers.** Somewhere on this shore stood the border between two ancient worlds. The Roman historian Sallust told how Carthage and Cyrene agreed to fix their frontier where runners sent from each city would meet; the two Carthaginian brothers Philaeni ran so far that the Greeks accused them of cheating, and the brothers chose to be buried alive on the spot rather than give it up. Altars in their memory marked the frontier for centuries.\n\nMariam reads the story aloud over the intercom while the coast slides by, empty to the horizon.\n\n*Navigation:* follow the coast of the Gulf of Sidra east-south-east from Sirte, keeping the shoreline on your left side. Cruise 2,500 ft. Matratin is a small desert airstrip near the oil terminals at the bottom of the gulf; the surroundings are flat and featureless, so check your position against the coast.",
+        "uk": "**Таблиця 6 — Вівтарі братів.** Десь на цьому березі пролягав кордон між двома античними світами. Римський історик Саллюстій переказував, як Карфаген і Кірена домовилися провести межу там, де зустрінуться бігуни, вислані з кожного міста; двоє карфагенських братів Філенів пробігли так далеко, що греки звинуватили їх в обмані, і брати воліли бути похованими живцем на тому місці, ніж його віддати. Вівтарі на їхню пам'ять століттями позначали кордон.\n\nМар'ям читає цю історію вголос через інтерком, а за вікном пливе берег, порожній до самого обрію.\n\n*Навігація:* ідіть уздовж берега затоки Сидра на схід-південний схід від Сирта, тримаючи берегову лінію ліворуч. Крейсерська висота 2500 футів. Матратін — невелика пустельна смуга біля нафтових терміналів у глибині затоки; місцевість пласка й без орієнтирів, тож звіряйте місце з лінією берега."
+      }
+    },
+    {
+      "from": "HL80",
+      "to": "HLMB",
+      "via": [{ "airport": "HLNF", "action": "low-pass", "lat": 30.5, "lon": 18.5272 }],
+      "briefing": {
+        "en": "**Plate 7 — The oil coast.** The modern history of this shore began in 1959, when oil was found in the desert at Zelten, south of here. Pipelines were laid to the bottom of the gulf, and the terminals of Es Sider, Ras Lanuf and Brega grew up on the empty coast. Yusuf flew his first aerial survey photographs over these pipelines as a young man, and he shows Mariam the straight scars they still draw across the sand.\n\nA low pass over the oil company's airstrip at Ras Lanuf, and on along the gulf to Brega.\n\n*Navigation:* follow the coast east-south-east to Ras Lanuf and make a low pass over its airstrip, keeping well away from the tank farms and flare stacks. Continue along the shore to Marsa Brega. Cruise 2,500 ft; avoid overflying the terminals at low level. Marsa Brega's airport lies near the coast beside the town; expect dust and a sea breeze.",
+        "uk": "**Таблиця 7 — Нафтове узбережжя.** Новітня історія цього берега почалася 1959 року, коли в пустелі на півдні, у Зелтені, знайшли нафту. До глибини затоки проклали трубопроводи, і на порожньому узбережжі виросли термінали Ес-Сідер, Рас-Лануф і Брега. Юсуф замолоду знімав над цими трубопроводами свої перші аерофотознімки й показує Мар'ям прямі шрами, які вони досі креслять на піску.\n\nНизький прохід над смугою нафтової компанії в Рас-Лануфі — і далі вздовж затоки до Бреги.\n\n*Навігація:* ідіть уздовж берега на схід-південний схід до Рас-Лануфа й пройдіть на малій висоті над його смугою, тримаючись подалі від резервуарів і факелів. Далі вздовж берега до Марса-Бреги. Крейсерська висота 2500 футів; не пролітайте низько над терміналами. Аеропорт Марса-Бреги — біля узбережжя, поруч із містом; чекайте пилу й морського бризу."
+      }
+    },
+    {
+      "from": "HLMB",
+      "to": "HL64",
+      "via": [
+        {
+          "name": { "en": "Ajdabiya", "uk": "Адждабія" },
+          "lat": 30.755,
+          "lon": 20.226
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — The bomber in the sand.** Ajdabiya is a crossroads town where the coastal road meets the tracks to the southern oases. North of it lay the wartime airfields around Benghazi. From one of them, on 4 April 1943, the American B-24 bomber *Lady Be Good* took off on a raid and never came back: on the return flight in the dark the crew overflew the coast and flew on deep into the desert until their fuel ran out. The wreck was found only in 1958, by an oil exploration team, hundreds of kilometres from the sea.\n\nYusuf checks his GPS twice and says nothing.\n\n*Navigation:* fly north-east from Brega over the flat coastal steppe to Ajdabiya, then turn north along the main road towards Benghazi. Cruise 3,000 ft. Qaryat al Karmal is a small paved strip south of Benghazi; it is short, so plan a careful approach.",
+        "uk": "**Таблиця 8 — Бомбардувальник у піску.** Адждабія — місто на роздоріжжі, де прибережна дорога зустрічається зі шляхами до південних оаз. На північ від неї лежали аеродроми воєнних років довкола Бенгазі. З одного з них 4 квітня 1943 року американський бомбардувальник B-24 *Lady Be Good* вилетів на завдання й не повернувся: дорогою назад у темряві екіпаж проминув узбережжя й полетів далеко вглиб пустелі, аж доки скінчилося пальне. Уламки знайшли лише 1958 року — нафтові розвідники, за сотні кілометрів від моря.\n\nЮсуф двічі перевіряє GPS і нічого не каже.\n\n*Навігація:* летіть на північний схід від Бреги над пласким прибережним степом до Адждабії, потім на північ уздовж головної дороги до Бенгазі. Крейсерська висота 3000 футів. Карьят-аль-Кармаль — невелика смуга з покриттям на південь від Бенгазі; вона коротка, тож плануйте захід уважно."
+      }
+    },
+    {
+      "from": "HL64",
+      "to": "HL60",
+      "via": [
+        {
+          "name": { "en": "Benghazi Cathedral", "uk": "Собор Бенгазі" },
+          "lat": 32.1139,
+          "lon": 20.0594,
+          "q": "Q773980"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — The city of two names.** Benghazi stands on the site of two Greek cities, Euesperides and Berenice, named after a queen of the Ptolemaic dynasty. Its waterfront is marked by the two great domes of the old cathedral, built in the Italian period, which Yusuf uses as a landmark the way sailors once used lighthouses. Beyond the city the coastal plain narrows, and the first ridges of the Jebel Akhdar, the Green Mountain, rise from the sea.\n\nMariam notes the first trees of the trip — juniper and cypress on the slopes.\n\n*Navigation:* fly north to Benghazi, pass the cathedral domes on the waterfront at 2,000 ft, then turn north-east along the coastal plain with the escarpment on your right. Climb onto the plateau to Al Marj. Cruise 3,500 ft. Al Marj lies in a fertile basin on the plateau at about 1,000 ft; the terrain rises around it.",
+        "uk": "**Таблиця 9 — Місто двох імен.** Бенгазі стоїть на місці двох грецьких міст — Евесперід і Береніки, названої на честь цариці з династії Птолемеїв. Його набережну позначають два великі куполи старого собору, збудованого в італійський період, і Юсуф користується ними як орієнтиром — так, як моряки колись маяками. За містом прибережна рівнина звужується, і з моря постають перші пасма Джебель-Ахдару, Зеленої гори.\n\nМар'ям записує перші дерева мандрівки — ялівці й кипариси на схилах.\n\n*Навігація:* летіть на північ до Бенгазі, пройдіть над куполами собору на набережній на 2000 футах, потім поверніть на північний схід уздовж прибережної рівнини, тримаючи уступ праворуч. Підніміться на плато до Ель-Марджа. Крейсерська висота 3500 футів. Ель-Мардж лежить у родючій улоговині на плато, на висоті близько 1000 футів; довкола рельєф підвищується."
+      }
+    },
+    {
+      "from": "HL60",
+      "to": "HLLQ",
+      "via": [
+        {
+          "name": { "en": "Ptolemais", "uk": "Птолемаїда" },
+          "lat": 32.709,
+          "lon": 20.95
+        },
+        {
+          "name": { "en": "Wadi el Kuf Bridge", "uk": "Міст через ваді Ель-Куф" },
+          "lat": 32.6967,
+          "lon": 21.5656,
+          "q": "Q996209"
+        },
+        {
+          "name": { "en": "Cyrene", "uk": "Кірена" },
+          "lat": 32.8247,
+          "lon": 21.8586
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — The Greek city.** The last page belongs to the Greeks. Ptolemais, on the shore below Al Marj, was one of the cities of the ancient Pentapolis. Then, a modern wonder: the bridge over the deep gorge of Wadi el Kuf, a cable-stayed span designed by the Italian engineer Riccardo Morandi and opened in the early 1970s. And finally Cyrene, founded around 631 BC by settlers from the island of Thera, a city of temples, a sanctuary of Apollo by a sacred spring and a great Temple of Zeus, looking down from its terrace to the port of Apollonia and the sea.\n\nMariam holds up the last old print against the window. It matches.\n\n*Navigation:* descend to the coast at Ptolemais, then fly east along the escarpment to the Wadi el Kuf gorge and its bridge, staying well above the gorge walls. Continue east over the plateau to Cyrene and circle at 2,000 ft above the ground. Cruise 4,000 ft. Al Abraq lies on the plateau east of Al Bayda at about 2,000 ft elevation.",
+        "uk": "**Таблиця 10 — Грецьке місто.** Остання сторінка належить грекам. Птолемаїда на березі під Ель-Марджем була одним із міст давнього Пентаполя. Далі — сучасне диво: міст над глибокою ущелиною ваді Ель-Куф, вантовий проліт, спроєктований італійським інженером Ріккардо Моранді й відкритий на початку 1970-х. І нарешті Кірена, заснована близько 631 року до н. е. переселенцями з острова Тера, — місто храмів зі святилищем Аполлона біля священного джерела й великим храмом Зевса, що дивиться зі своєї тераси на порт Аполлонію й море.\n\nМар'ям прикладає останній старий відбиток до вікна. Збігається.\n\n*Навігація:* знизьтеся до берега біля Птолемаїди, потім летіть на схід уздовж уступу до ущелини ваді Ель-Куф і мосту над нею, тримаючись високо над стінами ущелини. Далі на схід над плато до Кірени й коло на 2000 футах над землею. Крейсерська висота 4000 футів. Аль-Абрак — на плато на схід від Ель-Бейди, на висоті близько 2000 футів."
+      }
+    }
+  ],
+  "sources": ["https://www.fao.org/fishery/docs/CDrom/ARTFIMED/ArtFiWeb/lby/ports/LBYBUHdp.Html"]
+}

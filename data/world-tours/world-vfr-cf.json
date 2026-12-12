@@ -1,0 +1,129 @@
+{
+  "id": "world-vfr-cf",
+  "countries": ["CF", "CG", "CD"],
+  "coversWithoutStop": ["CM"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Central African Republic: The Elephant Collars of the Ubangi",
+    "uk": "Центральноафриканська Республіка: Нашийники для слонів Убангі"
+  },
+  "summary": {
+    "en": "A wildlife vet and a bush pilot carry satellite collars for forest elephants through the heart of Africa. Seven long legs over the rainforest of the Sangha, along the great Ubangi river past Bangui, and north to the savanna town of Bria — across the Central African Republic, Congo and DR Congo, with Cameroon's Lobéké forest on the way.",
+    "uk": "Ветеринарка дикої природи й пілот буш-авіації везуть супутникові нашийники для лісових слонів через серце Африки. Сім довгих етапів над дощовим лісом Санги, уздовж великої річки Убангі повз Бангі й на північ, до саванного містечка Брія, — через Центральноафриканську Республіку, Конго й ДР Конго, з камерунським лісом Лобеке дорогою."
+  },
+  "story": {
+    "en": "Dr. Esther Ngalé has spent her life with elephants that most people never see. Forest elephants are smaller than their cousins of the savanna, with straight tusks and rounded ears, and they live hidden under the canopy of the Congo basin, walking paths that their ancestors trod for centuries. To protect those paths, researchers need to know where they lead — and for that they need collars that talk to satellites.\n\nThis year Esther has twelve collars, a cool box of medicines and a tranquilliser rifle, and a promise from Jonas Mbaye, a bush pilot who has flown the region for twenty years in a sturdy high-wing four-seater. Their job: deliver collars and fresh batteries to the field teams in three countries, and on the way count the elephants' clearings from the air.\n\nThe route begins at Berberati in the west of the Central African Republic and dives south into the Sangha Trinational, where the forests of Cameroon, the Central African Republic and Congo meet in one UNESCO World Heritage Site. Then it turns east to the Ubangi, the great river that forms the border between the Central African Republic and the two Congos before joining the Congo itself. The pilots of the region use it as a highway in the sky: wide, brown, and impossible to lose.\n\nUp the Ubangi past Bangui, the capital named after the river's rapids, to Gbadolite and Kotakoli, and finally north over the savanna to Bria on the Kotto river. Seven legs, long ones — the airfields here are few and far apart. Each is a page of Esther's field diary. Fly them in order, plan your fuel with care, and keep away from the afternoon thunderstorms that build over the forest.",
+    "uk": "Доктор Естер Нгале все життя прожила поруч зі слонами, яких більшість людей ніколи не бачить. Лісові слони менші за своїх саванних родичів, мають прямі бивні й округлі вуха й живуть сховані під кронами басейну Конго, ходячи стежками, які століттями протоптували їхні предки. Щоб захистити ці стежки, дослідники мусять знати, куди вони ведуть, — а для цього потрібні нашийники, що розмовляють із супутниками.\n\nЦього року в Естер дванадцять нашийників, термосумка з ліками, рушниця зі снодійним і обіцянка Йонаса Мбає — пілота буш-авіації, що вже двадцять років літає над цим краєм на міцному високоплані-чотиримісці. Їхнє завдання — доставити нашийники й свіжі батареї польовим групам у трьох країнах, а дорогою порахувати з повітря слонячі галявини.\n\nМаршрут починається в Бербераті на заході Центральноафриканської Республіки й пірнає на південь у Тринаціональний парк Санга, де ліси Камеруну, ЦАР і Конго сходяться в один об'єкт Світової спадщини ЮНЕСКО. Потім він повертає на схід, до Убангі — великої річки, що розділяє ЦАР і обидва Конго, перш ніж влитися в саму Конго. Місцеві пілоти користуються нею як небесним шосе: широка, бура, загубити неможливо.\n\nВгору по Убангі повз Бангі — столицю, названу на честь річкових порогів, — до Гбадоліте й Котаколі, а наостанок на північ над саваною до Брії на річці Котто. Сім етапів, і всі довгі: аеродромів тут мало, і стоять вони далеко один від одного. Кожен — сторінка польового щоденника Естер. Пролетіть їх по черзі, ретельно плануйте пальне й тримайтеся подалі від пообідніх гроз, що здіймаються над лісом."
+  },
+  "legs": [
+    {
+      "from": "FEFT",
+      "to": "FCOU",
+      "via": [
+        {
+          "name": { "en": "Lobéké National Park", "uk": "Національний парк Лобеке" },
+          "lat": 2.25,
+          "lon": 15.75,
+          "q": "Q1815584"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 1 — Three countries, one forest.** From Berberati the savanna gives way to an unbroken green carpet as Jonas flies south along the Sangha river. On the east bank lies Dzanga-Sangha, home of Dzanga Bai, a forest clearing where a hundred or more elephants may gather in a single day to dig for minerals in the mud. On the west bank lies Cameroon's Lobéké National Park, where Esther drops a bag of batteries to a team waiting by a river camp. Together with Congo's Nouabalé-Ndoki, they form the Sangha Trinational, a UNESCO World Heritage Site since 2012.\n\n*Navigation:* fly south from Berberati over forest and savanna patches until you meet the Sangha river, then follow it south between the Central African Republic and Cameroon, passing over Lobéké. Continue down the river to Ouesso. Cruise 4,500 ft. This is a long leg over forest with no alternates: carry full fuel. Ouesso lies on the Sangha; the runway is long and paved.",
+        "uk": "**День 1 — Три країни, один ліс.** За Бербераті савана поступається суцільному зеленому килиму, і Йонас летить на південь уздовж річки Санга. На східному березі — Дзанга-Санга, де лежить Дзанга-Баї, лісова галявина, куди за один день може зійтися сотня й більше слонів, щоб рити мінерали в багнюці. На західному березі — камерунський національний парк Лобеке, де Естер скидає торбу батарей групі, що чекає в таборі біля річки. Разом із конголезьким Нуабале-Ндокі вони утворюють Тринаціональний парк Санга — об'єкт Світової спадщини ЮНЕСКО з 2012 року.\n\n*Навігація:* летіть на південь від Бербераті над лісом і клаптями савани, доки не вийдете на річку Санга, потім ідіть уздовж неї на південь між ЦАР і Камеруном, над Лобеке. Далі вниз по річці до Уесо. Крейсерська висота 4500 футів. Це довгий етап над лісом без запасних аеродромів: заправтеся повністю. Уесо стоїть на Санзі; смуга довга, з покриттям."
+      }
+    },
+    {
+      "from": "FCOU",
+      "to": "XFC0003",
+      "via": [
+        {
+          "name": { "en": "Nouabalé-Ndoki National Park", "uk": "Національний парк Нуабале-Ндокі" },
+          "lat": 2.4428,
+          "lon": 16.5542,
+          "q": "Q3015170"
+        }
+      ],
+      "briefing": {
+        "en": "**Day 2 — The forest without roads.** Nouabalé-Ndoki is one of the most untouched rainforests in Africa: no roads, no villages, only rivers, swamps and clearings where elephants, gorillas and forest buffalo come to drink. Researchers here have met chimpanzees that had never seen humans before. Esther fits her first two collars at a clearing near the park's camp and returns to the plane with mud to her knees.\n\nThen east, over the endless swamp forests of the Likouala, to Impfondo on the Ubangi.\n\n*Navigation:* fly north-east from Ouesso to the clearings of Nouabalé-Ndoki, staying at least 2,000 ft above the canopy to avoid disturbing the wildlife. Then turn south-east across the flooded forests of the Likouala to the Ubangi river and Impfondo on its west bank. Cruise 4,500 ft. Another long leg with no alternates: plan the fuel. Impfondo's runway is paved; afternoon storms are frequent.",
+        "uk": "**День 2 — Ліс без доріг.** Нуабале-Ндокі — один із найнедоторканіших дощових лісів Африки: ні доріг, ні сіл, лише річки, болота й галявини, куди приходять пити слони, горили й лісові буйволи. Дослідники зустрічали тут шимпанзе, які ніколи раніше не бачили людей. Естер одягає перші два нашийники на галявині поблизу табору парку й повертається до літака в багнюці по коліна.\n\nДалі на схід — над безкраїми болотяними лісами Лікуали до Імпфондо на Убангі.\n\n*Навігація:* летіть на північний схід від Уесо до галявин Нуабале-Ндокі, тримаючись щонайменше на 2000 футах над кронами, щоб не тривожити тварин. Потім поверніть на південний схід через затоплені ліси Лікуали до річки Убангі та Імпфондо на її західному березі. Крейсерська висота 4500 футів. Ще один довгий етап без запасних: плануйте пальне. Смуга Імпфондо з покриттям; по обіді часто бувають грози."
+      }
+    },
+    {
+      "from": "XFC0003",
+      "to": "FZFK",
+      "via": [
+        {
+          "name": { "en": "Ubangi River", "uk": "Річка Убангі" },
+          "lat": 1.65,
+          "lon": 18.1
+        }
+      ],
+      "briefing": {
+        "en": "**Day 3 — Across the brown river.** At Impfondo the Ubangi is already a giant, almost a kilometre wide, brown with the silt of half a continent, with long wooded islands and fishermen's dugouts in its slow current. It is the largest right-bank tributary of the Congo, and for most of its length it is a border: here, between the Republic of the Congo and the Democratic Republic of the Congo.\n\nJonas crosses it straight after take-off and sets course north-east over the forest to Gemena, where a team from the DR Congo is waiting for four collars and a crate of tinned sardines.\n\n*Navigation:* climb out of Impfondo and cross the Ubangi to the east, then fly north-east over continuous forest and swamps towards Gemena. Cruise 4,500 ft. Long leg over forest: keep a margin of fuel. Gemena lies on a low plateau where the forest opens into farmland; the runway is paved.",
+        "uk": "**День 3 — Через буру ріку.** Біля Імпфондо Убангі вже велетень: майже кілометр завширшки, бура від мулу пів континенту, з довгими лісистими островами й рибальськими пірогами на повільній течії. Це найбільша права притока Конго, і майже на всій довжині — кордон: тут — між Республікою Конго й Демократичною Республікою Конго.\n\nЙонас перетинає її одразу після зльоту й бере курс на північний схід над лісом до Гемени, де група з ДР Конго чекає на чотири нашийники й ящик консервованих сардин.\n\n*Навігація:* після зльоту з Імпфондо перетніть Убангі на схід, потім летіть на північний схід над суцільним лісом і болотами до Гемени. Крейсерська висота 4500 футів. Довгий етап над лісом: майте запас пального. Гемена стоїть на низькому плато, де ліс переходить у поля; смуга з покриттям."
+      }
+    },
+    {
+      "from": "FZFK",
+      "to": "FEFF",
+      "via": [
+        {
+          "name": { "en": "Zongo", "uk": "Зонго" },
+          "lat": 4.345,
+          "lon": 18.595
+        }
+      ],
+      "briefing": {
+        "en": "**Day 4 — The city of the rapids.** North-west over the farmland and forest of the DR Congo's Sud-Ubangi to the river again, which here bends around Bangui in a wide curve. Zongo lies on the southern bank, in the DR Congo; Bangui on the northern, in the Central African Republic, its name taken from the rapids that break the river just upstream. Pirogues cross between the two towns all day long.\n\nIn Bangui Esther restocks the cool box at the veterinary laboratory, and Jonas services the engine under a mango tree beside the hangar.\n\n*Navigation:* fly north-west from Gemena over mixed forest and fields until the Ubangi appears ahead. Cross over Zongo on the south bank, then turn for Bangui M'Poko, north-west of the city. Cruise 4,500 ft; descend over the river as instructed by ATC. M'Poko is the country's main international airport; the hills north of the city rise to about 2,000 ft.",
+        "uk": "**День 4 — Місто порогів.** На північний захід над полями й лісами конголезької провінції Південне Убангі — знову до річки, яка тут огинає Бангі широкою дугою. Зонго лежить на південному березі, у ДР Конго; Бангі — на північному, у ЦАР, а назву свою має від порогів, що розбивають ріку трохи вище за течією. Піроги цілий день снують між двома містами.\n\nУ Бангі Естер поповнює термосумку у ветеринарній лабораторії, а Йонас обслуговує двигун під манговим деревом біля ангара.\n\n*Навігація:* летіть на північний захід від Гемени над мішаним лісом і полями, доки попереду не з'явиться Убангі. Пройдіть над Зонго на південному березі, потім поверніть на Бангі-М'Поко на північний захід від міста. Крейсерська висота 4500 футів; знижуйтеся над річкою за вказівками диспетчера. М'Поко — головний міжнародний аеропорт країни; пагорби на північ від міста здіймаються приблизно до 2000 футів."
+      }
+    },
+    {
+      "from": "FEFF",
+      "to": "FZFD",
+      "via": [
+        {
+          "name": { "en": "Ubangi at Bangui", "uk": "Убангі біля Бангі" },
+          "lat": 4.36,
+          "lon": 18.6
+        }
+      ],
+      "briefing": {
+        "en": "**Day 5 — Upriver.** Above Bangui the Ubangi runs from the east, and Jonas follows it like a road. For a hundred and fifty nautical miles there is nothing but the river, its islands and sandbanks, villages of thatched roofs on the banks and the forest on both sides, thinning slowly towards the savanna in the north. Esther counts hippos on the sandbanks and loses count at forty.\n\nThe day ends at Gbadolite on the DR Congo side, where a ranger team will carry the next collars into the reserves of the north.\n\n*Navigation:* depart Bangui, pass over the river and the rapids east of the city, then follow the Ubangi upstream to the east. The river makes wide meanders: cut the bends but keep it in sight. Cruise 3,500 ft. Long leg: carry full fuel. Gbadolite lies south of the river on the DR Congo side; the runway is long and paved.",
+        "uk": "**День 5 — Угору по річці.** Вище від Бангі Убангі тече зі сходу, і Йонас іде вздовж неї, як дорогою. Сто п'ятдесят миль — нічого, крім ріки, її островів і піщаних кіс, сіл під солом'яними дахами на берегах і лісу обабіч, що поволі рідшає в бік савани на півночі. Естер рахує бегемотів на мілинах і збивається на сороковому.\n\nДень завершується в Гбадоліте на конголезькому боці, де група рейнджерів понесе наступні нашийники в заповідники півночі.\n\n*Навігація:* злітайте з Бангі, пройдіть над річкою й порогами на схід від міста, потім ідіть угору по Убангі на схід. Ріка робить широкі меандри: зрізайте закрути, але не втрачайте її з поля зору. Крейсерська висота 3500 футів. Довгий етап: заправтеся повністю. Гбадоліте — на південь від річки, на боці ДР Конго; смуга довга, з покриттям."
+      }
+    },
+    {
+      "from": "FZFD",
+      "to": "FZFP",
+      "via": [
+        {
+          "name": { "en": "Mobaye", "uk": "Мобає" },
+          "lat": 4.317,
+          "lon": 21.183
+        }
+      ],
+      "briefing": {
+        "en": "**Day 6 — A short hop.** The shortest leg of the journey, and the most relaxed. Jonas flies back to the river at Mobaye, a Central African town on the northern bank facing its Congolese twin across the water, and follows the Ubangi east for a few minutes before turning south to the grass and laterite strip of Kotakoli. Further upstream, near Yakoma, the Ubangi itself is born where the Mbomou and the Uele rivers meet.\n\nAt Kotakoli Esther fits the last collar of the trip — on a young female she names after Jonas's daughter.\n\n*Navigation:* fly north-east from Gbadolite to the Ubangi at Mobaye, then follow the river east and turn south to Kotakoli. Cruise 2,500 ft. Kotakoli's runway is unpaved and can be soft after rain; inspect it on a low pass before landing.",
+        "uk": "**День 6 — Короткий переліт.** Найкоротший етап мандрівки — і найспокійніший. Йонас повертається до річки біля Мобає — центральноафриканського містечка на північному березі навпроти свого конголезького близнюка за водою — і кілька хвилин іде вздовж Убангі на схід, а тоді повертає на південь, до ґрунтово-латеритної смуги Котаколі. Вище за течією, біля Якоми, народжується сама Убангі — там, де зливаються річки Мбому й Уеле.\n\nУ Котаколі Естер одягає останній нашийник мандрівки — на молоду слониху, яку називає на честь доньки Йонаса.\n\n*Навігація:* летіть на північний схід від Гбадоліте до Убангі біля Мобає, потім уздовж річки на схід і поворот на південь до Котаколі. Крейсерська висота 2500 футів. Смуга Котаколі ґрунтова й після дощу може розкиснути; огляньте її з низького проходу перед посадкою."
+      }
+    },
+    {
+      "from": "FZFP",
+      "to": "XFE0002",
+      "via": [
+        {
+          "name": { "en": "Ubangi River", "uk": "Річка Убангі" },
+          "lat": 4.3,
+          "lon": 21.72
+        }
+      ],
+      "briefing": {
+        "en": "**Day 7 — North to the savanna.** The last leg leaves the forest behind. Jonas crosses the Ubangi one final time and heads north over a landscape that changes by the minute: forest galleries along the rivers, then wooded savanna, then open grassland with granite outcrops and termite mounds. Bria lies on the Kotto river in the heart of the country, a town of diamond diggers and traders. To the north stretch the wild plains of Manovo-Gounda St Floris National Park, a UNESCO World Heritage Site since 1988.\n\nEsther writes the last line of her diary: twelve collars, seven days, three countries — and a river that never once let them get lost.\n\n*Navigation:* climb out of Kotakoli, cross the Ubangi northwards, and fly north over the savanna to Bria on the Kotto river. Cruise 4,500 ft. Long leg: plan the fuel. Bria's runway is unpaved; inspect it before landing and watch for animals and people crossing.",
+        "uk": "**День 7 — На північ, до савани.** Останній етап лишає ліс позаду. Йонас востаннє перетинає Убангі й бере на північ над краєвидом, що змінюється щохвилини: галерейні ліси вздовж річок, потім лісиста савана, а далі відкриті трав'янисті рівнини з гранітними останцями й термітниками. Брія стоїть на річці Котто в серці країни — містечко старателів-алмазників і торговців. На північ тягнуться дикі рівнини національного парку Маново-Гунда-Сен-Флоріс, об'єкта Світової спадщини ЮНЕСКО з 1988 року.\n\nЕстер записує останній рядок щоденника: дванадцять нашийників, сім днів, три країни — і ріка, що жодного разу не дала їм заблукати.\n\n*Навігація:* після зльоту з Котаколі перетніть Убангі на північ і летіть над саваною до Брії на річці Котто. Крейсерська висота 4500 футів. Довгий етап: плануйте пальне. Смуга Брії ґрунтова; огляньте її перед посадкою й стежте за тваринами й людьми, що переходять її."
+      }
+    }
+  ],
+  "sources": []
+}

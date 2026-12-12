@@ -1,0 +1,190 @@
+{
+  "id": "world-vfr-zw",
+  "countries": ["ZW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Zimbabwe: The Flame Lily Air Rally",
+    "uk": "Зімбабве: Авіаралі «Полум'яна лілія»"
+  },
+  "summary": {
+    "en": "A father-and-daughter crew enters a friendly air rally across Zimbabwe, where points are won not for speed but for precise timing and spotting the landmarks on the way. Eleven legs from the spray of Victoria Falls over Lake Kariba, the Eastern Highlands and the Lowveld to the stone walls of Great Zimbabwe and the granite hills of Matobo.",
+    "uk": "Екіпаж батька й доньки бере участь у дружньому авіаралі через Зімбабве, де бали дають не за швидкість, а за точність у часі й за впізнані дорогою орієнтири. Одинадцять етапів від водяного пилу водоспаду Вікторія через озеро Кариба, Східне нагір'я й Лоувелд до кам'яних мурів Великого Зімбабве й гранітних пагорбів Матобо."
+  },
+  "story": {
+    "en": "Farai Moyo has flown the Flame Lily Rally — named after Zimbabwe's national flower — eleven times and never won it. The rally is not a race in the ordinary sense. Every crew gets the route only on the morning of each leg, together with a sheet of photographs taken from the air: a bridge, a bend of a river, a kopje of piled granite boulders. Points are given for crossing each turning point within seconds of the planned time and for spotting which photographs really lie on the route — and which are traps.\n\nThis year Farai has a new navigator: his daughter Rudo, nineteen, a student pilot with sharp eyes and no patience for his old paper maps. She navigates with a tablet; he insists on a stopwatch and a pencil. They argue about everything from the first briefing at Victoria Falls, but by the time the rally reaches Lake Kariba they have discovered that her eyes and his memory of the country make a very good team. Rudo spots the photographs; Farai tells the stories behind them.\n\nThe route crosses the whole country in a great arc: from the Zambezi and the elephant country of Hwange, along the shores of Kariba, through Harare and up into the cool Eastern Highlands, down to the hot Lowveld, and finally west past Great Zimbabwe, the stone city that gave the country its name, to the finish at Bulawayo under the Matobo hills.\n\nFly the eleven legs on time, find every landmark, and help the Moyo crew finally bring the trophy home.",
+    "uk": "Фараї Мойо літав ралі «Полум'яна лілія» — назване на честь національної квітки Зімбабве — одинадцять разів і жодного разу не переміг. Це ралі — не гонка у звичному сенсі. Кожен екіпаж отримує маршрут лише вранці перед етапом разом з аркушем аерофотознімків: міст, вигин річки, копьє з нагромаджених гранітних брил. Бали дають за проходження кожної поворотної точки з точністю до секунд від запланованого часу й за те, чи впізнаєш, які знімки справді лежать на маршруті, а які — пастки.\n\nЦього року в Фараї новий штурман — його донька Рудо, дев'ятнадцять років, студентка-пілот із гострим зором і без жодного терпіння до батькових паперових мап. Вона прокладає курс на планшеті; він наполягає на секундомірі й олівці. Вони сперечаються про все від першого брифінгу біля водоспаду Вікторія, але коли ралі доходить до озера Кариба, з'ясовується, що її очі та його пам'ять про країну — чудова команда. Рудо знаходить знімки, Фараї розповідає історії за ними.\n\nМаршрут перетинає всю країну великою дугою: від Замбезі й слонового краю Хванге, вздовж берегів Кариби, через Хараре й угору, у прохолодне Східне нагір'я, вниз до спекотного Лоувелду і нарешті на захід, повз Велике Зімбабве — кам'яне місто, що дало країні назву, — до фінішу в Булавайо під пагорбами Матобо.\n\nПролетіть одинадцять етапів вчасно, знайдіть кожен орієнтир і допоможіть екіпажу Мойо нарешті привезти кубок додому."
+  },
+  "legs": [
+    {
+      "from": "FVFA",
+      "to": "FVWN",
+      "via": [
+        {
+          "name": { "en": "Victoria Falls", "uk": "Водоспад Вікторія" },
+          "lat": -17.9248,
+          "lon": 25.8581,
+          "q": "Q43278"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The smoke that thunders.** The rally opens with a lap over the falls. The Zambezi drops more than a hundred metres into a narrow chasm along a front almost two kilometres wide, and the spray rises so high it can be seen from far away — hence the local name Mosi-oa-Tunya, \"the smoke that thunders\". David Livingstone saw the falls in 1855 and named them after Queen Victoria. The first photograph on Rudo's sheet is the railway bridge over the gorge; she ticks it off before they have even levelled out. Then south-east into Hwange.\n\n*Navigation:* climb out of Victoria Falls International and circle the falls at 3,500 ft, staying on the Zimbabwean side of the river and clear of the sightseeing helicopters. Then fly south-east over the teak and mopane woodland to Hwange National Park airport. Cruise 5,500 ft. The airfield has a very long paved runway in the middle of the bush; watch for wildlife on it.",
+        "uk": "**Етап 1 — Дим, що гримить.** Ралі відкривається колом над водоспадом. Замбезі падає понад сто метрів у вузьку прірву фронтом майже двокілометрової ширини, а водяний пил здіймається так високо, що його видно здалеку, — звідси місцева назва Мосі-оа-Тунья, «дим, що гримить». Девід Лівінгстон побачив водоспад 1855 року й назвав його на честь королеви Вікторії. Перший знімок на аркуші Рудо — залізничний міст над ущелиною; вона позначає його ще до того, як вони вирівняли літак. Далі — на південний схід, до Хванге.\n\n*Навігація:* злітайте з міжнародного аеропорту Вікторія-Фоллз і зробіть коло над водоспадом на 3500 футах, тримаючись зімбабвійського берега й подалі від екскурсійних гелікоптерів. Потім летіть на південний схід над тиковими й мопановими рідколіссями до аеродрому національного парку Хванге. Крейсерська висота 5500 футів. Аеродром має дуже довгу асфальтову смугу посеред бушу — стежте за тваринами на ній."
+      }
+    },
+    {
+      "from": "FVWN",
+      "to": "FVBI",
+      "via": [
+        {
+          "name": { "en": "Hwange National Park", "uk": "Національний парк Хванге" },
+          "lat": -18.735,
+          "lon": 26.955,
+          "q": "Q1571380"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Elephant country.** Hwange is Zimbabwe's largest national park and home to one of the biggest elephant populations in Africa. In the dry season the herds walk long distances between the pumped waterholes, and from the air you can see their paths radiating out like the spokes of a wheel. The trap photograph on this leg shows a waterhole that is actually in Botswana; Rudo spots it at once. Then north to Binga, on the shore of Lake Kariba, the home of the Tonga people, who were resettled from the Zambezi valley when the lake was created.\n\n*Navigation:* depart south over the park for a short loop around its waterholes — stay at least 2,000 ft above ground — then turn north over the woodland to the escarpment of the Zambezi valley and Binga on the lake. Cruise 5,500 ft, descending into the valley. Binga's paved runway is short and the valley is hot; plan your approach early.",
+        "uk": "**Етап 2 — Слоновий край.** Хванге — найбільший національний парк Зімбабве, де живе одна з найбільших популяцій слонів в Африці. У сухий сезон стада долають великі відстані між водопоями, і згори видно їхні стежки, що розходяться, мов спиці колеса. Знімок-пастка на цьому етапі показує водопій, який насправді в Ботсвані; Рудо помічає це одразу. Далі — на північ до Бінги на березі озера Кариба, батьківщини народу тонга, якого переселили з долини Замбезі, коли створювали озеро.\n\n*Навігація:* після зльоту зробіть невелике коло над водопоями парку на південь від аеродрому — не нижче 2000 футів над землею, — потім поверніть на північ над рідколіссям до уступу долини Замбезі й до Бінги на озері. Крейсерська висота 5500 футів зі зниженням у долину. Асфальтова смуга Бінги коротка, а в долині спекотно — плануйте захід заздалегідь."
+      }
+    },
+    {
+      "from": "FVBI",
+      "to": "FVBM",
+      "via": [
+        {
+          "name": { "en": "Lake Kariba", "uk": "Озеро Кариба" },
+          "lat": -16.9,
+          "lon": 28.0,
+          "q": "Q1047206"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The river god's lake.** Farai tells the Tonga story of Nyami Nyami, the river god with the body of a snake and the head of a fish, who was said to be angry when the dam cut him off from his wife downstream. The lake that the dam created is so wide that it has its own horizon, its own storms and its own fishing fleets. The leg runs north-east along the open water to Bumi Hills, where a lodge sits on a ridge above the shore. It is the first leg where the Moyo crew hits every turning point within five seconds.\n\n*Navigation:* fly north-east along the Zimbabwean shore of Lake Kariba, keeping the shoreline within gliding distance. Cruise 3,500 ft. The far shore belongs to Zambia — stay south of the middle of the lake. Bumi Hills' unpaved runway lies on high ground above the lake; expect turbulence from the ridge in a strong lake wind.",
+        "uk": "**Етап 3 — Озеро річкового бога.** Фараї розповідає легенду тонга про Ньямі-Ньямі, річкового бога з тілом змія й головою риби, який, кажуть, розгнівався, коли гребля відрізала його від дружини нижче за течією. Озеро, яке створила гребля, таке широке, що має власний обрій, власні бурі й власні рибальські флотилії. Етап іде на північний схід над відкритою водою до Бумі-Гіллз, де на гребені над берегом стоїть лодж. Це перший етап, на якому екіпаж Мойо проходить кожну поворотну точку з точністю до п'яти секунд.\n\n*Навігація:* летіть на північний схід уздовж зімбабвійського берега озера Кариба, тримаючи берег у межах планерування. Крейсерська висота 3500 футів. Протилежний берег належить Замбії — тримайтеся на південь від середини озера. Ґрунтова смуга Бумі-Гіллз лежить на підвищенні над озером; за сильного вітру з води чекайте бовтанки від гребеня."
+      }
+    },
+    {
+      "from": "FVBM",
+      "to": "FVKB",
+      "via": [
+        {
+          "name": { "en": "Matusadona National Park", "uk": "Національний парк Матусадона" },
+          "lat": -16.95,
+          "lon": 28.6,
+          "q": "Q1375934"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The drowned forest.** A short leg, but the most beautiful so far. Along the shore of Matusadona National Park the skeletons of trees still stand in the water, drowned when the lake filled more than sixty years ago. Hippos rest among them, and fish eagles sit on the dead branches. Beyond the park the mountains close in on the lake, and the town of Kariba appears, spread over the hills above the dam. Rudo finds the trap photograph — an island that lies far to the west — and Farai admits that a tablet has its uses.\n\n*Navigation:* fly east along the shore over Matusadona — at least 2,000 ft above ground over the park — then follow the lake to Kariba. Cruise 3,500 ft. Kariba airport lies on high ground above the town; the hills around it are steep, so fly the published circuit and expect gusts.",
+        "uk": "**Етап 4 — Затоплений ліс.** Етап короткий, але досі найкрасивіший. Уздовж берега національного парку Матусадона з води досі стирчать скелети дерев, затоплених, коли озеро наповнилося понад шістдесят років тому. Між ними відпочивають бегемоти, а на сухих гілках сидять орлани-крикуни. За парком гори підступають до озера, і з'являється місто Кариба, розкидане по пагорбах над греблею. Рудо знаходить знімок-пастку — острів, що лежить далеко на заході, — і Фараї визнає, що й з планшета буває користь.\n\n*Навігація:* летіть на схід уздовж берега над Матусадоною — над парком не нижче 2000 футів над землею, — потім за озером до Кариби. Крейсерська висота 3500 футів. Аеропорт Кариби — на підвищенні над містом; пагорби довкола круті, тож летіть установленим колом і будьте готові до поривів."
+      }
+    },
+    {
+      "from": "FVKB",
+      "to": "FV77",
+      "via": [
+        { "name": { "en": "Kariba Dam", "uk": "Гребля Кариба" }, "lat": -16.5217, "lon": 28.7614 }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The wall in the gorge.** The leg starts over the dam itself: a curved concrete wall in the Kariba gorge, completed in 1959, holding back one of the largest reservoirs in the world by volume. Zimbabwe and Zambia share it, and the border runs along the river below. Then the rally turns its back on the Zambezi and climbs the escarpment onto the highveld. The farmland opens up, and the old copper-mining town of Mhangura appears among the hills. Farai remembers flying mail here as a young pilot.\n\n*Navigation:* fly west from the airport to the dam wall, orbit it once on the Zimbabwean side at 3,500 ft, then head east-south-east, climbing over the escarpment. Cruise 6,500 ft on the plateau. Mhangura's paved runway lies near the town among low hills; the field elevation is around 4,000 ft.",
+        "uk": "**Етап 5 — Стіна в ущелині.** Етап починається над самою греблею: вигнута бетонна стіна в ущелині Кариба, завершена 1959 року, тримає одне з найбільших за об'ємом водосховищ світу. Зімбабве й Замбія ділять його, а кордон іде рікою внизу. Далі ралі повертається спиною до Замбезі й видирається уступом на хайвелд. Відкриваються поля, і серед пагорбів з'являється старе мідне шахтарське містечко Мхангура. Фараї згадує, як замолоду возив сюди пошту.\n\n*Навігація:* летіть від аеропорту на захід до стіни греблі, зробіть над нею коло із зімбабвійського боку на 3500 футах, потім беріть на схід-південний схід, набираючи висоту над уступом. На плато — 6500 футів. Асфальтова смуга Мхангури — біля містечка серед невисоких пагорбів; висота аеродрому близько 4000 футів."
+      }
+    },
+    {
+      "from": "FV77",
+      "to": "FVCP",
+      "via": [
+        {
+          "name": { "en": "Lake Chivero", "uk": "Озеро Чіверо" },
+          "lat": -17.9003,
+          "lon": 30.7911,
+          "q": "Q4864496"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The capital's reservoir.** Over the rich farmland of Mashonaland the turning points come thick and fast: a grain silo, a crossroads, a dam on a small river. The last one is Lake Chivero, the reservoir that supplies Harare with water, with a recreational park along its shore. From there it is a short hop to Charles Prince, the light-aircraft airfield on the north-west side of the capital, where the rally stops for the night. On the results board the Moyo crew is in third place.\n\n*Navigation:* fly south-east over the highveld farmland to Lake Chivero, then turn north-east to Charles Prince. Cruise 6,500 ft and keep well clear of Harare International's controlled airspace to the south-east — talk to Harare approach. Charles Prince lies at about 4,800 ft elevation; on a warm day expect reduced climb performance.",
+        "uk": "**Етап 6 — Столичне водосховище.** Над родючими полями Машоналенду поворотні точки сиплються одна за одною: елеватор, перехрестя, гребля на невеликій річці. Остання — озеро Чіверо, водосховище, що постачає воду Хараре, з парком відпочинку вздовж берега. Звідти — коротенький перескок до Чарльз-Прінс, аеродрому легкої авіації на північно-західному боці столиці, де ралі зупиняється на ніч. На табло результатів екіпаж Мойо — третій.\n\n*Навігація:* летіть на південний схід над полями хайвелду до озера Чіверо, потім поверніть на північний схід до Чарльз-Прінс. Крейсерська висота 6500 футів; тримайтеся подалі від контрольованого простору міжнародного аеропорту Хараре на південному сході й зв'яжіться з підходом Хараре. Чарльз-Прінс лежить на висоті близько 4800 футів — спекотного дня набір висоти буде млявим."
+      }
+    },
+    {
+      "from": "FVCP",
+      "to": "FVMT",
+      "via": [{ "airport": "FVHA", "action": "low-pass", "lat": -17.9328, "lon": 31.0939 }],
+      "briefing": {
+        "en": "**Leg 7 — Balancing rocks.** The morning brings a special task: a timed low pass along the runway of Harare's international airport, judged from the tower. Farai flies it to the second. Then the rally heads north-east into granite country, where the bedrock breaks through the soil in domes and in piles of boulders balanced impossibly on top of each other. Rudo has to pick out one particular kopje from the photograph sheet among hundreds that look the same — and she does. Mutoko is a district town among these granite hills.\n\n*Navigation:* fly south-east from Charles Prince and coordinate the low pass at Harare International with approach and tower; then turn east-north-east to Mutoko. Cruise 6,500 ft, at least 1,500 ft above the city. Mutoko's paved runway lies among granite outcrops; some hills near the field rise several hundred feet above it.",
+        "uk": "**Етап 7 — Балансуючі камені.** Ранок приносить особливе завдання: проліт на малій висоті вздовж смуги міжнародного аеропорту Хараре на час, який фіксує вежа. Фараї проходить його секунда в секунду. Далі ралі йде на північний схід, у гранітний край, де корінна порода проривається з-під ґрунту куполами й купами брил, що неймовірно балансують одна на одній. Рудо має вибрати з аркуша знімків одне конкретне копьє серед сотень однакових — і їй це вдається. Мутоко — районне містечко серед цих гранітних пагорбів.\n\n*Навігація:* летіть від Чарльз-Прінс на південний схід і погодьте проліт над міжнародним аеропортом Хараре з підходом і вежею; потім беріть на схід-північний схід до Мутоко. Крейсерська висота 6500 футів, над містом — щонайменше 1500 футів над забудовою. Асфальтова смуга Мутоко лежить серед гранітних виходів; деякі пагорби біля аеродрому вищі за нього на кількасот футів."
+      }
+    },
+    {
+      "from": "FVMT",
+      "to": "FVMU",
+      "via": [
+        {
+          "name": { "en": "Mount Nyangani", "uk": "Гора Ньянгані" },
+          "lat": -18.3111,
+          "lon": 32.8506,
+          "q": "Q152294"
+        },
+        {
+          "name": { "en": "Mutarazi Falls", "uk": "Водоспад Мутаразі" },
+          "lat": -18.4842,
+          "lon": 32.7925,
+          "q": "Q3123675"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The cool mountains.** The Eastern Highlands are a different Zimbabwe: pine forests, trout streams, mist and moorland. Mount Nyangani, at 2,592 metres the highest mountain in the country, is often hidden in cloud, and the rally route passes it on the west side. A few miles south, the Mutarazi Falls, the highest waterfall in Zimbabwe, drop off the edge of the escarpment towards the lowlands of Mozambique. Then the route follows the mountains south to Mutare, the border city in a bowl of hills.\n\n*Navigation:* fly south-east from Mutoko and climb to 8,500 ft before the highlands. Pass Mount Nyangani on its western side with good clearance — never fly into cloud on the summit — and continue south to Mutarazi Falls, then follow the escarpment south to Mutare. Mutare's unpaved runway is short and surrounded by hills; descend early and fly a careful approach.",
+        "uk": "**Етап 8 — Прохолодні гори.** Східне нагір'я — інше Зімбабве: соснові ліси, форелеві струмки, туман і верещовища. Гора Ньянгані, найвища в країні — 2592 метри, — часто ховається в хмарах, і маршрут ралі обходить її із заходу. За кілька миль на південь водоспад Мутаразі, найвищий у Зімбабве, падає з краю уступу до низовин Мозамбіку. Далі маршрут іде вздовж гір на південь до Мутаре — прикордонного міста в чаші пагорбів.\n\n*Навігація:* летіть від Мутоко на південний схід і перед нагір'ям наберіть 8500 футів. Обминіть гору Ньянгані із західного боку з добрим запасом — ніколи не входьте в хмару на вершині — і тримайте на південь до водоспаду Мутаразі, потім уздовж уступу на південь до Мутаре. Ґрунтова смуга Мутаре коротка й оточена пагорбами — знижуйтеся завчасно й заходьте обережно."
+      }
+    },
+    {
+      "from": "FVMU",
+      "to": "FVCZ",
+      "via": [
+        {
+          "name": { "en": "Birchenough Bridge", "uk": "Міст Берченоу" },
+          "lat": -19.9619,
+          "lon": 32.3442
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The bridge.** The longest leg leaves the mountains and drops into the hot Lowveld. The key turning point is Birchenough Bridge over the Save river, a single steel arch opened in 1935 and designed by Ralph Freeman, the engineer behind the Sydney Harbour Bridge. Farai tells Rudo that they are flying over the same idea in miniature. South of the bridge the country is flat and dry, with baobabs and, near Chiredzi, the green circles and rectangles of the Lowveld sugar estates. Gonarezhou National Park, with its red sandstone cliffs, lies further south-east.\n\n*Navigation:* fly south-south-west from Mutare, following the valley road down to the Save river and Birchenough Bridge, then continue south-south-west over the Lowveld to Buffalo Range. Cruise 5,500 ft, descending as the land falls. It gets very hot here — check density altitude. Buffalo Range has a long paved runway near Chiredzi.",
+        "uk": "**Етап 9 — Міст.** Найдовший етап залишає гори й спускається в спекотний Лоувелд. Ключова поворотна точка — міст Берченоу через річку Саве, одна сталева арка, відкрита 1935 року за проєктом Ральфа Фрімена — інженера, який стоїть і за сіднейським мостом Гарбор-Бридж. Фараї каже Рудо, що вони летять над тією самою ідеєю в мініатюрі. На південь від мосту край плаский і сухий, із баобабами, а біля Чіредзі — зелені кола й прямокутники цукрових плантацій Лоувелду. Ще далі на південний схід лежить національний парк Гонарежу з червоними пісковиковими скелями.\n\n*Навігація:* летіть від Мутаре на південь-південний захід, тримаючись дороги долиною вниз до річки Саве й мосту Берченоу, далі на південь-південний захід над Лоувелдом до Баффало-Рейндж. Крейсерська висота 5500 футів зі зниженням разом із рельєфом. Тут дуже спекотно — врахуйте висоту за щільністю. Баффало-Рейндж має довгу асфальтову смугу біля Чіредзі."
+      }
+    },
+    {
+      "from": "FVCZ",
+      "to": "FVSH",
+      "via": [
+        {
+          "name": { "en": "Great Zimbabwe", "uk": "Велике Зімбабве" },
+          "lat": -20.27,
+          "lon": 30.933,
+          "q": "Q209217"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The stone city.** Every rally needs a leg that crews remember for the rest of their lives, and this is it. North-west of the Lowveld, among granite hills, stand the walls of Great Zimbabwe, the capital of a Shona kingdom that flourished between the eleventh and fifteenth centuries. Its Great Enclosure, built of stone blocks fitted without mortar, is the largest ancient structure south of the Sahara, and the soapstone birds found here became the national emblem. The country took its name from these \"houses of stone\". Then west to the mining town of Zvishavane.\n\n*Navigation:* climb north-west out of the Lowveld to the Great Zimbabwe ruins near Lake Mutirikwi; circle them at 2,000 ft above ground, keeping clear of the hill complex. Then fly west to Zvishavane. Cruise 6,500 ft. Zvishavane's unpaved runway lies near the town, with mine dumps and hills around; check the windsock carefully.",
+        "uk": "**Етап 10 — Кам'яне місто.** Кожне ралі має етап, який екіпажі пам'ятають усе життя, і це саме він. На північний захід від Лоувелду, серед гранітних пагорбів, стоять мури Великого Зімбабве — столиці королівства шона, що процвітало з XI по XV століття. Його Велика огорожа, складена з кам'яних блоків без жодного розчину, — найбільша давня споруда на південь від Сахари, а знайдені тут птахи з мильного каменю стали національним гербовим символом. Країна взяла свою назву саме від цих «кам'яних домів». Далі — на захід, до шахтарського містечка Звішаване.\n\n*Навігація:* набирайте висоту на північний захід із Лоувелду до руїн Великого Зімбабве біля озера Мутірікві; зробіть над ними коло на 2000 футах над землею, тримаючись подалі від пагорба з укріпленнями. Потім летіть на захід до Звішаване. Крейсерська висота 6500 футів. Ґрунтова смуга Звішаване — біля міста, довкола відвали й пагорби; уважно дивіться на вітрознак."
+      }
+    },
+    {
+      "from": "FVSH",
+      "to": "FVBU",
+      "via": [
+        {
+          "name": { "en": "Matobo Hills", "uk": "Пагорби Матобо" },
+          "lat": -20.55,
+          "lon": 28.508,
+          "q": "Q1778838"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The finish under the hills.** The final leg is the hardest for navigation: the Matobo Hills are a maze of granite domes, balancing boulders and narrow valleys, and every kopje looks like the one in the photograph. The hills are a World Heritage Site, rich in ancient San rock paintings. Rudo calls the turning points one by one; Farai flies the times to the second. Then the city of Bulawayo appears to the north, and the finish line is the runway. When the results go up, the Moyo crew is first — by four points. Farai lets Rudo hold the trophy.\n\n*Navigation:* fly west-south-west from Zvishavane across the plateau to the Matobo Hills, then turn north to Bulawayo. Cruise 6,500 ft; the hills rise several hundred feet above the surrounding land — keep at least 1,500 ft above them. Bulawayo's Joshua Mqabuko Nkomo International lies north of the city; talk to approach before you reach the hills' northern edge.",
+        "uk": "**Етап 11 — Фініш під пагорбами.** Останній етап найважчий для навігації: пагорби Матобо — це лабіринт гранітних куполів, балансуючих брил і вузьких долин, і кожне копьє схоже на те, що на знімку. Пагорби внесено до Світової спадщини, вони багаті на давні наскельні малюнки сан. Рудо називає поворотні точки одну за одною, Фараї витримує час до секунди. Потім на півночі з'являється Булавайо, і фінішна лінія — це смуга. Коли вивішують результати, екіпаж Мойо — перший, із перевагою в чотири бали. Фараї дає Рудо потримати кубок.\n\n*Навігація:* летіть від Звішаване на захід-південний захід через плато до пагорбів Матобо, потім поверніть на північ до Булавайо. Крейсерська висота 6500 футів; пагорби здіймаються на кількасот футів над околицями — тримайтеся щонайменше 1500 футів над ними. Міжнародний аеропорт Булавайо імені Джошуа Мкабуко Нкомо — на північ від міста; зв'яжіться з підходом ще до північного краю пагорбів."
+      }
+    }
+  ],
+  "sources": []
+}

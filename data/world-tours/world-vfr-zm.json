@@ -1,0 +1,158 @@
+{
+  "id": "world-vfr-zm",
+  "countries": ["ZM", "NA", "BW", "ZW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Zambia: The Zambezi Cup Air Rally",
+    "uk": "Замбія: Авіаралі «Кубок Замбезі»"
+  },
+  "summary": {
+    "en": "A brother and sister enter a light-aircraft navigation rally that runs from the floodplains of the upper Zambezi to the Copperbelt. Ten checkpoints, each with a photo task: the Ngonye Falls, the corner where four countries meet, the smoke that thunders at Victoria Falls, Lake Kariba, the Lower Zambezi and the mining towns of the north.",
+    "uk": "Брат і сестра вирушають на навігаційне ралі легкомоторних літаків, що проходить від заплав верхньої Замбезі до Мідного поясу. Десять контрольних пунктів, на кожному — фотозавдання: водоспад Нгоньє, куточок, де сходяться чотири країни, «дим, що гримить» на водоспаді Вікторія, озеро Кариба, Нижня Замбезі й гірничі міста півночі."
+  },
+  "story": {
+    "en": "The Zambezi Cup is not a race for speed. It is a navigation rally of the old school: each crew gets a sealed envelope at the start of every leg with a checkpoint to find and a photograph to take, and points are lost for every minute early or late and every landmark missed. Fast aircraft win nothing; good maps and sharp eyes win everything.\n\nNatasha Phiri flies a twenty-year-old high-wing she has restored herself. Her younger brother Mwila, a geography teacher from Lusaka, has never navigated an aircraft before, but he has spent his whole life with maps and has volunteered — he says — out of pure scientific curiosity. Natasha suspects he simply wants the trophy for his classroom.\n\nThe rally starts in Mongu, on the edge of the great Barotse floodplain, and follows the Zambezi downstream: over the Ngonye Falls, past the strip of land where Zambia, Namibia, Botswana and Zimbabwe almost touch, to the Victoria Falls and along the gorges to Lake Kariba. Because the Zambian shore of the lake has no usable airfields, the route borrows a few from the neighbours, as rally organisers in this corner of Africa always have. Then it leaves the river, climbs the escarpment to Lusaka and runs north up the old Great North Road to the copper towns of the north, ending at Solwezi near the Congo border.\n\nTen checkpoints, ten photographs, one trophy. The rules are simple: no GPS on the scoring sheet, only the map, the compass and the clock. Fly the legs in order, find each checkpoint, and see whether a geography teacher can beat the professionals.",
+    "uk": "«Кубок Замбезі» — не перегони на швидкість. Це навігаційне ралі старої школи: на старті кожного етапу екіпаж отримує запечатаний конверт із контрольним пунктом, який треба знайти, і кадром, який треба зняти, а бали втрачаються за кожну хвилину раніше чи пізніше та за кожен пропущений орієнтир. Швидкі літаки нічого не виграють; добрі карти й гострий зір виграють усе.\n\nНаташа Пхірі літає на двадцятирічному високоплані, який відреставрувала сама. Її молодший брат Мвіла, вчитель географії з Лусаки, ніколи раніше не був штурманом, зате все життя провів із мапами й зголосився — за його словами — із суто наукової цікавості. Наташа підозрює, що він просто хоче кубок для свого класу.\n\nРалі стартує в Монгу, на краю великої заплави Баротсе, і йде вниз за течією Замбезі: над водоспадом Нгоньє, повз смужку землі, де Замбія, Намібія, Ботсвана й Зімбабве майже торкаються одна одної, до водоспаду Вікторія і вздовж ущелин до озера Кариба. Оскільки на замбійському березі озера придатних аеродромів немає, маршрут позичає кілька в сусідів — як завжди робили організатори ралі в цьому куточку Африки. Потім він лишає річку, здіймається на уступ до Лусаки й біжить на північ старою Великою Північною дорогою до мідних міст півночі, щоб фінішувати в Солвезі біля конголезького кордону.\n\nДесять контрольних пунктів, десять кадрів, один кубок. Правила прості: жодного GPS у протоколі — лише карта, компас і годинник. Пролетіть етапи по черзі, знайдіть кожен пункт і перевірте, чи може вчитель географії обійти професіоналів."
+  },
+  "legs": [
+    {
+      "from": "FLMG",
+      "to": "FYKM",
+      "via": [
+        {
+          "name": { "en": "Ngonye Falls", "uk": "Водоспад Нгоньє" },
+          "lat": -16.6542,
+          "lon": 23.5722,
+          "q": "Q1650303"
+        }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 1 — The king's floodplain.** Mongu stands on a ridge above the Barotse floodplain, where every year the Zambezi spreads its water across a plain many miles wide. When the floods rise, the Lozi king leaves his dry-season palace at Lealui for higher ground at Limulunga, carried across the water on the royal barge *Nalikwanda* to the sound of drums: the Kuomboka ceremony. Mwila photographs the plain from the climb-out for luck.\n\nThe first real checkpoint is the Ngonye Falls, where the Zambezi breaks over a horseshoe of rock in many channels. Then the river leads south to Katima Mulilo, across the border in Namibia.\n\n*Navigation:* a long first leg — check fuel. Fly south from Mongu along the eastern edge of the floodplain, keeping the Zambezi in sight on your right, to the Ngonye Falls; then follow the river south-east to Katima Mulilo. Cruise 2,500 ft. Katima Mulilo's paved runway lies just south-west of the town.",
+        "uk": "**Пункт 1 — Королівська заплава.** Монгу стоїть на гребені над заплавою Баротсе, де щороку Замбезі розливає воду на рівнину завширшки в багато миль. Коли вода підіймається, король народу лозі залишає свій палац сухого сезону в Леалуї й перебирається на вищі землі в Лімулунгу — через воду, на королівській барці *Налікванда*, під бій барабанів: це церемонія Куомбока. На удачу Мвіла фотографує заплаву ще під час набору висоти.\n\nПерший справжній пункт — водоспад Нгоньє, де Замбезі зривається багатьма рукавами з підкови скель. Далі річка веде на південь до Катіма-Муліло, вже в Намібії.\n\n*Навігація:* довгий перший етап — перевірте пальне. Летіть на південь від Монгу вздовж східного краю заплави, тримаючи Замбезі праворуч у полі зору, до водоспаду Нгоньє; потім уздовж річки на південний схід до Катіма-Муліло. Крейсерська висота 2500 футів. Бетонна смуга Катіма-Муліло — трохи на південний захід від міста."
+      }
+    },
+    {
+      "from": "FYKM",
+      "to": "FBKE",
+      "via": [
+        {
+          "name": { "en": "Impalila Island", "uk": "Острів Імпаліла" },
+          "lat": -17.7833,
+          "lon": 25.2234
+        }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 2 — Four countries.** Downstream of Katima Mulilo the Zambezi meets the Chobe river, and at the tip of Impalila Island, a sliver of Namibia between the two rivers, four countries come within sight of each other: Namibia, Botswana, Zambia and Zimbabwe. The checkpoint photograph must show at least three of them. Mwila spends ten minutes arguing over the map about which bank is which and gets it right.\n\nKasane, in Botswana, is the gateway to Chobe National Park, famous for its great herds of elephants that come down to the river to drink in the dry season.\n\n*Navigation:* follow the Zambezi east from Katima Mulilo across the floodplain to Impalila Island at the confluence with the Chobe, then turn back a few miles south-west to Kasane. Cruise 2,000 ft; stay high enough not to disturb the animals along the river. Kasane has a long paved runway beside the town; expect scenic-flight traffic.",
+        "uk": "**Пункт 2 — Чотири країни.** Нижче Катіма-Муліло Замбезі зустрічається з річкою Чобе, і на кінчику острова Імпаліла — клаптика Намібії між двома річками — у полі зору одна одної опиняються чотири країни: Намібія, Ботсвана, Замбія й Зімбабве. На контрольному фото мають бути щонайменше три з них. Мвіла десять хвилин сперечається над картою, котрий берег чий, — і вгадує правильно.\n\nКасане в Ботсвані — брама до національного парку Чобе, славного великими стадами слонів, що в сухий сезон спускаються до річки на водопій.\n\n*Навігація:* ідіть уздовж Замбезі на схід від Катіма-Муліло через заплаву до острова Імпаліла біля злиття з Чобе, потім поверніть на кілька миль на південний захід до Касане. Крейсерська висота 2000 футів; тримайтеся достатньо високо, щоб не турбувати тварин біля річки. У Касане довга бетонна смуга біля міста; очікуйте екскурсійних польотів."
+      }
+    },
+    {
+      "from": "FBKE",
+      "to": "FLHN",
+      "via": [
+        {
+          "name": { "en": "Kazungula Bridge", "uk": "Міст Казунгула" },
+          "lat": -17.7911,
+          "lon": 25.2625
+        },
+        {
+          "name": { "en": "Victoria Falls", "uk": "Водоспад Вікторія" },
+          "lat": -17.9248,
+          "lon": 25.8581,
+          "q": "Q43278"
+        }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 3 — The smoke that thunders.** The leg starts over the Kazungula Bridge, opened in 2021 to replace the old ferry between Botswana and Zambia across the Zambezi. Then comes the checkpoint every crew has been waiting for. Long before they reach it, Natasha and Mwila see the spray of the Victoria Falls rising like smoke above the plain — hence its local name, *Mosi-oa-Tunya*, the smoke that thunders. David Livingstone saw the falls in November 1855 and named them after his queen. More than 1.5 km wide, the Zambezi drops here into a narrow chasm over a hundred metres deep.\n\nMwila takes forty photographs. The rules allow one.\n\n*Navigation:* from Kasane fly east over the Kazungula Bridge and follow the Zambezi downstream to the falls. Stay at least 1,500 ft above the falls and keep a sharp lookout for the many helicopters and microlights flying scenic circuits; follow the local procedures. Then turn north to Livingstone, a short distance away, with a long paved runway.",
+        "uk": "**Пункт 3 — Дим, що гримить.** Етап починається над мостом Казунгула, відкритим 2021 року замість старої переправи між Ботсваною й Замбією через Замбезі. Далі — пункт, на який чекав кожен екіпаж. Задовго до нього Наташа й Мвіла бачать бризки водоспаду Вікторія, що здіймаються над рівниною, наче дим, — звідси й місцева назва *Мосі-оа-Тунья*, «дим, що гримить». Девід Лівінгстон побачив водоспад у листопаді 1855 року й назвав його на честь своєї королеви. Тут Замбезі завширшки понад 1,5 км падає у вузьку прірву понад сто метрів завглибшки.\n\nМвіла робить сорок фото. Правила дозволяють одне.\n\n*Навігація:* від Касане летіть на схід над мостом Казунгула й ідіть униз за течією Замбезі до водоспаду. Тримайтеся щонайменше на 1500 футів над водоспадом і пильно стежте за численними гелікоптерами й мікролайтами на екскурсійних колах; дотримуйтеся місцевих процедур. Потім поверніть на північ до Лівінгстона — він зовсім поруч, з довгою бетонною смугою."
+      }
+    },
+    {
+      "from": "FLHN",
+      "to": "FVBI",
+      "via": [
+        { "name": { "en": "Batoka Gorge", "uk": "Ущелина Батока" }, "lat": -17.9117, "lon": 26.27 }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 4 — The zigzag gorges.** Livingstone was the capital of Northern Rhodesia until 1935, when the government moved to Lusaka. Below the falls the Zambezi does not calm down: it races through a series of zigzag gorges cut into the basalt, each one an old line of the falls, and then through the long, deep Batoka Gorge. The checkpoint photo is the gorge from directly above the river — Natasha has to hold the aircraft perfectly level while Mwila leans out.\n\nThe gorge opens at last into Lake Kariba. On its southern shore lies Binga, in Zimbabwe, a town of the Tonga people, many of whom were moved from the valley when the lake was filled.\n\n*Navigation:* fly east from Livingstone along the gorges of the Zambezi through the Batoka Gorge, then follow the river and the western arm of Lake Kariba to Binga. Cruise 3,500 ft; the escarpments on both sides rise well above the river. Binga's paved runway is about 1,100 m long, near the lake shore.",
+        "uk": "**Пункт 4 — Зигзаг ущелин.** Лівінгстон був столицею Північної Родезії до 1935 року, коли уряд переїхав до Лусаки. Нижче водоспаду Замбезі не вгамовується: вона мчить крізь низку зигзагоподібних ущелин, вирізаних у базальті, — кожна з них колишня лінія водоспаду, — а далі крізь довгу глибоку ущелину Батока. Контрольний кадр — ущелина просто згори над річкою: Наташа мусить тримати літак ідеально рівно, поки Мвіла вихиляється у вікно.\n\nНарешті ущелина відкривається в озеро Кариба. На його південному березі, в Зімбабве, лежить Бінга — місто народу тонга, багатьох представників якого переселили з долини, коли озеро заповнювалося.\n\n*Навігація:* летіть на схід від Лівінгстона вздовж ущелин Замбезі через ущелину Батока, далі вздовж річки й західного рукава озера Кариба до Бінги. Крейсерська висота 3500 футів; уступи обабіч здіймаються значно вище річки. Бетонна смуга Бінги завдовжки близько 1100 м, біля берега озера."
+      }
+    },
+    {
+      "from": "FVBI",
+      "to": "FVKB",
+      "via": [
+        {
+          "name": { "en": "Lake Kariba", "uk": "Озеро Кариба" },
+          "lat": -16.9,
+          "lon": 28.0,
+          "q": "Q1047206"
+        },
+        { "airport": "FVBM", "action": "low-pass", "lat": -16.8165, "lon": 28.345 },
+        { "name": { "en": "Kariba Dam", "uk": "Гребля Кариба" }, "lat": -16.5217, "lon": 28.7614 }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 5 — An inland sea.** Lake Kariba is one of the largest man-made lakes in the world, stretching for more than 220 km along the Zambezi. It was created by the Kariba Dam, built between 1955 and 1959; as the water rose over the valley, rangers of *Operation Noah* rescued thousands of animals stranded on shrinking islands. Today drowned trees still stand in the bays, and the lake looks like a sea.\n\nThe envelope asks for three photographs: open water with no shore in sight, the lodge strip at Bumi Hills from a low pass, and the curved concrete wall of the dam itself.\n\n*Navigation:* fly north-east from Binga out over the lake, then follow the southern shore to the Bumi Hills strip for a low pass, and on along the lake to the dam at its eastern end. Cruise 2,500 ft; keep the shore within gliding distance where you can. Kariba airport lies on the hills just east of the dam; expect a hilly approach.",
+        "uk": "**Пункт 5 — Внутрішнє море.** Озеро Кариба — одне з найбільших штучних озер світу, що тягнеться на понад 220 км уздовж Замбезі. Його створила гребля Кариба, збудована в 1955–1959 роках; коли вода піднімалася над долиною, рейнджери *операції «Ной»* рятували тисячі тварин, що опинилися на островах, які дедалі меншали. Досі в затоках стоять затоплені дерева, а саме озеро схоже на море.\n\nКонверт вимагає трьох фото: відкрита вода без жодного берега на обрії, смуга лоджу в Бумі-Гіллз з малої висоти й вигнута бетонна стіна самої греблі.\n\n*Навігація:* летіть на північний схід від Бінги над озеро, далі вздовж південного берега до смуги Бумі-Гіллз для проліту, і так само вздовж озера до греблі на його східному краю. Крейсерська висота 2500 футів; де можливо, тримайте берег у межах планування. Аеропорт Кариби — на пагорбах трохи на схід від греблі; очікуйте заходу над горбистою місцевістю."
+      }
+    },
+    {
+      "from": "FVKB",
+      "to": "FLJK",
+      "via": [
+        {
+          "name": { "en": "Lower Zambezi National Park", "uk": "Національний парк Нижня Замбезі" },
+          "lat": -15.75,
+          "lon": 29.3333,
+          "q": "Q503518"
+        }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 6 — The river of islands.** Below the dam the Zambezi runs free again through a wide valley between steep escarpments. On the Zambian bank lies the Lower Zambezi National Park, and directly opposite, on the Zimbabwean bank, Mana Pools, a UNESCO World Heritage Site since 1984. Between them the river spreads into channels, sandbanks and islands where elephants wade across from one country to the other.\n\nThe photo task is a herd of elephants crossing the river. Mwila insists they wait for the perfect shot; Natasha points at the clock. They compromise on one orbit.\n\n*Navigation:* fly north-east from Kariba down the Zambezi valley, past the border town of Chirundu, and along the Zambian bank into the Lower Zambezi National Park. Cruise 2,000 ft over the valley, no lower over wildlife; the escarpment rises steeply to the north. Jeki is an unpaved bush strip of under 1,000 m: plan a careful short-field landing and check the runway for animals.",
+        "uk": "**Пункт 6 — Річка островів.** Нижче греблі Замбезі знову тече вільно — широкою долиною між крутими уступами. На замбійському березі лежить національний парк Нижня Замбезі, а просто навпроти, на зімбабвійському, — Мана-Пулс, з 1984 року внесений до Списку світової спадщини ЮНЕСКО. Між ними річка розсипається на протоки, мілини й острови, де слони бредуть з однієї країни до іншої.\n\nФотозавдання — стадо слонів, що переходить річку. Мвіла наполягає зачекати ідеального кадру; Наташа показує на годинник. Зупиняються на одному колі.\n\n*Навігація:* летіть на північний схід від Кариби вниз долиною Замбезі, повз прикордонне містечко Чірунду, і вздовж замбійського берега в національний парк Нижня Замбезі. Над долиною крейсерська висота 2000 футів, над тваринами не нижче; на півночі круто здіймається уступ. Джекі — ґрунтова смуга в буші коротша за 1000 м: плануйте обережну посадку на коротку смугу й перевірте, чи немає на смузі тварин."
+      }
+    },
+    {
+      "from": "FLJK",
+      "to": "FLLC",
+      "via": [
+        { "name": { "en": "Kafue Gorge", "uk": "Ущелина Кафуе" }, "lat": -15.8708, "lon": 28.53 }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 7 — Up the escarpment.** The rally now leaves the Zambezi. West of the Lower Zambezi the Kafue river comes down from the plateau through the Kafue Gorge, where a hydroelectric scheme harnesses its fall, and the route climbs with it out of the hot valley onto the cool highveld. The checkpoint photo is the gorge, with the river far below.\n\nAt the top lies Lusaka, capital of Zambia since 1935, when it replaced Livingstone. The crews land at Lusaka's old city airport for the halfway night stop, and Mwila discovers that they are in third place.\n\n*Navigation:* climb out of Jeki westward over the Zambezi escarpment — climb early, the ground rises more than 2,000 ft — to the Kafue Gorge, then turn north-west to Lusaka. Cruise 6,500 ft. Lusaka City airport lies inside the city at about 3,800 ft elevation; it is close to Kenneth Kaunda International's airspace, so contact Lusaka in good time.",
+        "uk": "**Пункт 7 — Угору на уступ.** Тепер ралі лишає Замбезі. На захід від Нижньої Замбезі річка Кафуе спускається з плато крізь ущелину Кафуе, де гідроелектростанція приборкує її падіння, і маршрут підіймається разом із нею з гарячої долини на прохолодне високогірне плато. Контрольний кадр — ущелина з річкою глибоко внизу.\n\nНагорі лежить Лусака — столиця Замбії з 1935 року, коли вона заступила Лівінгстон. Екіпажі сідають у старому міському аеропорту Лусаки на ночівлю посередині маршруту, і Мвіла з'ясовує, що вони на третьому місці.\n\n*Навігація:* після зльоту з Джекі набирайте висоту на захід над уступом Замбезі — набирайте завчасно, рельєф підіймається більш ніж на 2000 футів — до ущелини Кафуе, потім поверніть на північний захід до Лусаки. Крейсерська висота 6500 футів. Міський аеропорт Лусаки лежить у межах міста на висоті близько 3800 футів, поруч із зоною міжнародного аеропорту імені Кеннета Каунди, тож вчасно виходьте на зв'язок із Лусакою."
+      }
+    },
+    {
+      "from": "FLLC",
+      "to": "XFL0002",
+      "via": [{ "name": { "en": "Kabwe", "uk": "Кабве" }, "lat": -14.4333, "lon": 28.45 }],
+      "briefing": {
+        "en": "**Checkpoint 8 — The Broken Hill skull.** The second day starts with the longest leg, straight north up the Great North Road. Halfway lies Kabwe, once called Broken Hill, an old lead and zinc mining town. In 1921 miners there found a fossil human skull, the Kabwe or Broken Hill skull, one of the most important early human fossils ever found in Africa. Mwila, the teacher, has prepared a whole lecture; Natasha lets him give it over the intercom.\n\nThe leg ends at Ndola, the gateway to the Copperbelt. Near the city, in September 1961, the United Nations Secretary-General Dag Hammarskjöld was killed when his aircraft crashed on approach; a memorial now stands at the site.\n\n*Navigation:* a long leg — check fuel. Fly north from Lusaka along the Great North Road and the railway to Kabwe, then continue north-north-east to Ndola. Cruise 5,500 ft over the plateau. Ndola's international airport has a long paved runway; follow the tower's instructions.",
+        "uk": "**Пункт 8 — Череп із Брокен-Гілла.** Другий день починається з найдовшого етапу — просто на північ Великою Північною дорогою. Посередині лежить Кабве, колись Брокен-Гілл, старе місто свинцевих і цинкових копалень. 1921 року гірники знайшли там викопний людський череп — череп із Кабве, або Брокен-Гілла, одну з найважливіших знахідок ранніх людей в Африці. Мвіла, вчитель, приготував цілу лекцію; Наташа дозволяє прочитати її по інтеркому.\n\nЕтап закінчується в Ндолі — брамі Мідного поясу. Поблизу міста у вересні 1961 року загинув Генеральний секретар ООН Даг Гаммаршельд, коли його літак розбився на заході на посадку; тепер на тому місці стоїть меморіал.\n\n*Навігація:* довгий етап — перевірте пальне. Летіть на північ від Лусаки вздовж Великої Північної дороги й залізниці до Кабве, потім продовжуйте на північ-північний схід до Ндоли. Над плато крейсерська висота 5500 футів. Міжнародний аеропорт Ндоли має довгу бетонну смугу; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "XFL0002",
+      "to": "FLKE",
+      "via": [{ "airport": "FLSO", "action": "low-pass", "lat": -12.9, "lon": 28.15 }],
+      "briefing": {
+        "en": "**Checkpoint 9 — The copper towns.** The Copperbelt is a chain of mining towns strung along the Congo border: Ndola, Kitwe, Chingola and more, built on one of the richest copper deposits in the world. From the air the land is a patchwork of green bush, mine dumps, open pits and tidy towns laid out in grids. The checkpoint is a low pass over Southdowns airfield at Kitwe, one of Zambia's largest cities, and the photo must show a headframe — the tall steel tower over a mine shaft.\n\nThe leg ends at Kasompe, the airfield of Chingola, near the vast Nchanga open pit.\n\n*Navigation:* a short leg. Fly west from Ndola to Southdowns at Kitwe and make a low pass, then continue north-west to Kasompe. Cruise 5,500 ft; keep clear of the mine areas and watch for other traffic around the Copperbelt airfields. Kasompe's paved runway is about 1,450 m long.",
+        "uk": "**Пункт 9 — Мідні міста.** Мідний пояс — ланцюжок гірничих міст уздовж конголезького кордону: Ндола, Кітве, Чінгола та інші, збудовані на одному з найбагатших родовищ міді у світі. З повітря земля — клаптикова ковдра зеленого бушу, відвалів, кар'єрів і охайних міст, розпланованих кварталами. Контрольний пункт — проліт над аеродромом Саутдаунз у Кітве, одному з найбільших міст Замбії, і на фото має бути копер — висока сталева вежа над шахтним стволом.\n\nЕтап закінчується в Касомпе, аеродромі Чінголи, поруч із велетенським кар'єром Нчанга.\n\n*Навігація:* короткий етап. Летіть на захід від Ндоли до Саутдаунза в Кітве й пройдіть над ним на малій висоті, далі на північний захід до Касомпе. Крейсерська висота 5500 футів; тримайтеся подалі від гірничих об'єктів і стежте за іншими літаками довкола аеродромів Мідного поясу. Бетонна смуга Касомпе завдовжки близько 1450 м."
+      }
+    },
+    {
+      "from": "FLKE",
+      "to": "FLSW",
+      "via": [
+        { "name": { "en": "Chililabombwe", "uk": "Чілілабомбве" }, "lat": -12.3667, "lon": 27.8333 }
+      ],
+      "briefing": {
+        "en": "**Checkpoint 10 — The finish line.** The final leg runs north to Chililabombwe, the last Copperbelt town before the Congo border, and then west across the bush of the North-Western Province to Solwezi. Somewhere further west, in the hills near Mwinilunga, a small spring becomes the Zambezi — the river the crews have followed for three days. Mwila wants the last photograph to be of the river's source; Natasha reminds him that the rally ends here, and that the source will have to wait for next year.\n\nAt Solwezi the results are read out under a mango tree beside the apron. Whether the geography teacher's maps have beaten the professionals is for you to decide.\n\n*Navigation:* fly north from Kasompe to Chililabombwe, keeping south of the Congo border, then turn west over forest and bush to Solwezi. Cruise 5,500 ft. Solwezi's paved runway lies near the town; the area is busy with mining traffic.",
+        "uk": "**Пункт 10 — Фініш.** Останній етап біжить на північ до Чілілабомбве, останнього міста Мідного поясу перед конголезьким кордоном, а тоді на захід через буш Північно-Західної провінції до Солвезі. Десь далі на заході, в пагорбах біля Мвінілунги, маленьке джерело стає Замбезі — річкою, вздовж якої екіпажі летіли три дні. Мвіла хоче, щоб останнім кадром був витік річки; Наташа нагадує, що ралі закінчується тут, а витік доведеться відкласти до наступного року.\n\nУ Солвезі результати оголошують під манговим деревом біля перону. Чи перемогли мапи вчителя географії професіоналів — вирішувати вам.\n\n*Навігація:* летіть на північ від Касомпе до Чілілабомбве, тримаючись південніше конголезького кордону, потім поверніть на захід над лісом і бушем до Солвезі. Крейсерська висота 5500 футів. Бетонна смуга Солвезі — біля міста; тут жвавий рух гірничої авіації."
+      }
+    }
+  ],
+  "sources": []
+}

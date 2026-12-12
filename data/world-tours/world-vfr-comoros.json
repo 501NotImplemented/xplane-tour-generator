@@ -1,0 +1,177 @@
+{
+  "id": "world-vfr-comoros",
+  "countries": ["KM", "YT", "MG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Comoros, Mayotte and Northern Madagascar: The Perfumer's Islands",
+    "uk": "Коморські острови, Майотта й північ Мадагаскару: Острови парфумерки"
+  },
+  "summary": {
+    "en": "A perfumer born in Moroni returns home from France to gather the scents for a perfume that tells the story of her islands. Twelve legs from the volcano of Grande Comore over Mohéli, Anjouan and the lagoon of Mayotte, across the Mozambique Channel to Nosy Be and down the vanilla coast of northern Madagascar to the pirates' island of Sainte-Marie.",
+    "uk": "Парфумерка, що народилася в Мороні, повертається з Франції додому, щоб зібрати аромати для парфумів, які розповідатимуть історію її островів. Дванадцять етапів — від вулкана Великого Комора над Мохелі, Анжуаном і лагуною Майотти, через Мозамбіцьку протоку до Нусі-Бе й униз ванільним узбережжям північного Мадагаскару до піратського острова Сент-Марі."
+  },
+  "story": {
+    "en": "Zaïnaba left Grande Comore at eighteen to study chemistry in Marseille and stayed in France to become a perfumer. For fifteen years she has composed scents for other people's brands. Now, for the first time, a small perfume house has asked her to create something entirely her own, and she knows at once what it must be: a perfume of the islands she grew up among.\n\nThe Comoros are called the perfume islands for a reason. Ylang-ylang, a tree with drooping yellow-green flowers, grows on every hillside, and the islands are among the world's largest producers of its essential oil, distilled in small family stills. Across the channel, Nosy Be is famous for the same flower, and further south-east, on the north-east coast of Madagascar, lies the SAVA region, where much of the world's vanilla is grown and every flower is still pollinated by hand.\n\nZaïnaba wants to smell everything at its source. Her childhood friend Malik flies a twin-tank four-seater on island charters out of Moroni and has done the crossing to Madagascar more times than he can count. Together they plan the route: Grande Comore under the volcano Karthala, Mohéli with its turtles, Anjouan with its distilleries, the great lagoon of Mayotte, then the long crossing to Nosy Be and on along the coast of Madagascar — through the tsingy and rainforest of the north to the vanilla towns, the whale bay of Antongil and the old pirate island of Sainte-Marie.\n\nEach leg is a note in the perfume: top, heart, base. Fly them in order and help Zaïnaba find all three.",
+    "uk": "Заїнаба поїхала з Великого Комора у вісімнадцять, щоб вивчати хімію в Марселі, і залишилася у Франції, ставши парфумеркою. П'ятнадцять років вона складала аромати для чужих брендів. Тепер невеликий парфумерний дім уперше попросив її створити щось цілком своє, і вона одразу знає, що це має бути: парфуми островів, серед яких вона виросла.\n\nКоморські острови недарма називають островами пахощів. Іланг-іланг — дерево зі звислими жовто-зеленими квітами — росте на кожному схилі, і острови належать до найбільших у світі виробників його ефірної олії, яку переганяють у невеликих родинних кубах. По той бік протоки тією самою квіткою славиться Нусі-Бе, а південно-східніше, на північно-східному узбережжі Мадагаскару, лежить регіон SAVA, де вирощують чималу частку світової ванілі й досі запилюють кожну квітку вручну.\n\nЗаїнаба хоче відчути кожен запах біля його джерела. Її друг дитинства Малік літає на чотиримісному літаку з додатковими баками на острівних чартерах із Мороні й перелітав до Мадагаскару більше разів, ніж може злічити. Разом вони складають маршрут: Великий Комор під вулканом Картала, Мохелі з його черепахами, Анжуан із його перегінними кубами, велика лагуна Майотти, а тоді довгий переліт до Нусі-Бе й далі вздовж берегів Мадагаскару — крізь цинжі й дощові ліси півночі до ванільних міст, китової затоки Антонжиль і старого піратського острова Сент-Марі.\n\nКожен етап — нота парфумів: верхня, серцева, базова. Пролетіть їх по черзі й допоможіть Заїнабі знайти всі три."
+  },
+  "legs": [
+    {
+      "from": "FMCH",
+      "to": "FMCI",
+      "via": [{ "name": { "en": "Moroni", "uk": "Мороні" }, "lat": -11.7, "lon": 43.256 }],
+      "briefing": {
+        "en": "**Note 1 — Salt and lava.** The first note is the smell of home: sea salt, wet black lava and woodsmoke. Malik takes off from Hahaya and turns south along the west coast of Grande Comore to Moroni, the capital, where the white Old Friday Mosque stands on the harbour front among the old stone houses of the medina. Behind the town rises Mount Karthala, one of the most active volcanoes of the Indian Ocean, its summit crowned by a vast crater; its lava flows have reached the sea many times. Zaïnaba asks Malik to fly beside it, not over it. Then south-east across open water to Mohéli, the smallest and greenest of the three islands, still barely touched by tourism.\n\n*Navigation:* depart Hahaya, follow the coast south to Moroni, at least 1,500 ft above the town, keeping Karthala well to the east — its summit rises above 7,500 ft and is often in cloud. Then head south-east over the sea to Mohéli. Cruise 3,500 ft; stay within reach of the coast as long as you can. Bandar es Salam's runway lies on the north coast of Mohéli near Fomboni.",
+        "uk": "**Нота 1 — Сіль і лава.** Перша нота — запах дому: морська сіль, мокра чорна лава й дим від багаття. Малік злітає з Хахаї й повертає на південь уздовж західного берега Великого Комора до столиці Мороні, де на набережній гавані серед старих кам'яних будинків медини біліє Стара п'ятнична мечеть. За містом здіймається Картала — один із найактивніших вулканів Індійського океану з величезним кратером на вершині; його лава вже не раз доходила до моря. Заїнаба просить Маліка пролетіти поруч із ним, а не над ним. Далі на південний схід через відкриту воду до Мохелі — найменшого й найзеленішого з трьох островів, якого туризм майже не торкнувся.\n\n*Навігація:* злітайте з Хахаї, ідіть уздовж берега на південь до Мороні, щонайменше 1500 футів над містом, тримаючи Карталу далеко на сході — її вершина перевищує 7500 футів і часто в хмарах. Тоді беріть курс на південний схід над морем до Мохелі. Крейсерська висота 3500 футів; якомога довше тримайтеся в досяжності берега. Смуга Бандар-ес-Салам — на північному узбережжі Мохелі біля Фомбоні."
+      }
+    },
+    {
+      "from": "FMCI",
+      "to": "FMCV",
+      "via": [{ "name": { "en": "Mutsamudu", "uk": "Муцамуду" }, "lat": -12.167, "lon": 44.4 }],
+      "briefing": {
+        "en": "**Note 2 — The flower and the fish.** On Mohéli Zaïnaba spends a night at the edge of the marine park, where green turtles crawl up the beaches to lay their eggs, and humpback whales pass offshore in the southern winter. In the morning the crossing to Anjouan is short. The island rises steeply out of the sea, its ridges covered in forest and ylang-ylang plantations, and Mutsamudu, the main town, climbs the hillside below an old citadel. Here, in small sheds by the roadside, Zaïnaba finds what she came for: copper stills bubbling over wood fires and the heavy, sweet smell of ylang-ylang — the heart note. Malik reminds her that the waters off Anjouan are also where, in December 1952, fishermen caught a coelacanth, a fish known before only from fossils and from one specimen taken off South Africa in 1938.\n\n*Navigation:* depart Mohéli to the east over the open channel, then fly along the north-west coast of Anjouan to Mutsamudu, at least 1,500 ft above the town. Cruise 3,500 ft. Ouani's runway lies just east of Mutsamudu, between the sea and steep hills; expect gusty winds off the mountains.",
+        "uk": "**Нота 2 — Квітка й риба.** На Мохелі Заїнаба ночує на краю морського парку, де зелені черепахи виповзають на пляжі відкладати яйця, а в південну зиму повз острів пропливають горбаті кити. Уранці переліт до Анжуана короткий. Острів круто здіймається з моря, його гребені вкриті лісом і плантаціями іланг-ілангу, а головне місто Муцамуду дереться схилом під старою цитаделлю. Тут, у невеликих повітках при дорозі, Заїнаба знаходить те, по що приїхала: мідні куби, що булькочуть над дровами, і важкий солодкий запах іланг-ілангу — серцеву ноту. Малік нагадує, що саме у водах біля Анжуана в грудні 1952 року рибалки зловили целаканта — рибу, відому до того лише зі скам'янілостей та з одного екземпляра, виловленого біля Південної Африки 1938 року.\n\n*Навігація:* злітайте з Мохелі на схід над відкритою протокою, тоді летіть уздовж північно-західного берега Анжуана до Муцамуду, щонайменше 1500 футів над містом. Крейсерська висота 3500 футів. Смуга Уані — трохи на схід від Муцамуду, між морем і крутими пагорбами; зважайте на пориви вітру з гір."
+      }
+    },
+    {
+      "from": "FMCV",
+      "to": "FMCZ",
+      "via": [
+        {
+          "name": { "en": "Mtsamboro Islet", "uk": "Острівець Мцамборо" },
+          "lat": -12.6447,
+          "lon": 45.0314,
+          "q": "Q927869"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 3 — The turquoise ring.** South-east of Anjouan lies Mayotte, the oldest island of the archipelago, worn down by time and surrounded by one of the largest lagoons in the world, enclosed by a barrier reef. From the air the water changes colour in bands — deep navy outside the reef, a ring of white surf, then every shade of turquoise inside. Malik crosses the reef at the northern tip, over the islet of Mtsamboro, and follows the lagoon south-east to Petite-Terre, the small island facing Mamoudzou where the airport lies on a strip between the sea and a crater lake. Zaïnaba keeps a note in her book: \"Top note: green, watery, a little salt.\"\n\n*Navigation:* fly south-east from Anjouan across the open sea to the northern tip of Mayotte and Mtsamboro islet, then follow the lagoon along the east coast to Petite-Terre. Cruise 3,500 ft over the sea, 1,500 ft over the lagoon. Dzaoudzi–Pamandzi has scheduled jet traffic and its runway ends at the water at both ends — fly a stable approach.",
+        "uk": "**Нота 3 — Бірюзове кільце.** На південний схід від Анжуана лежить Майотта — найстаріший острів архіпелагу, стертий часом і оточений однією з найбільших лагун світу, яку замикає бар'єрний риф. З повітря вода змінює колір смугами: темно-синя за рифом, біле кільце прибою, а всередині всі відтінки бірюзи. Малік перетинає риф на північному краю, над острівцем Мцамборо, і йде лагуною на південний схід до Петіт-Терр — маленького острова навпроти Мамудзу, де аеропорт затиснутий між морем і кратерним озером. Заїнаба записує в блокнот: «Верхня нота: зелена, водяна, трохи солі».\n\n*Навігація:* летіть від Анжуана на південний схід через відкрите море до північного краю Майотти й острівця Мцамборо, тоді вздовж лагуни по східному берегу до Петіт-Терр. Крейсерська 3500 футів над морем, 1500 над лагуною. У Дзаудзі-Памандзі регулярні реактивні рейси, а смуга з обох кінців упирається у воду — заходьте стабільно."
+      }
+    },
+    {
+      "from": "FMCZ",
+      "to": "FMNN",
+      "via": [
+        {
+          "name": { "en": "Nosy Komba", "uk": "Нусі-Комба" },
+          "lat": -13.4661,
+          "lon": 48.3503,
+          "q": "Q2355776"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 4 — The crossing.** The long leg: almost two hundred miles across the Mozambique Channel with nothing below but water and, if they are lucky, the spout of a whale. Malik has filled both tanks, filed his flight plan and checked the life jackets twice; Zaïnaba is too excited to be nervous. After two hours the horizon thickens into a line of green mountains — Madagascar — and the islands of its north-west coast float in front of it. Malik aims for Nosy Komba, a round, forested island famous for its black lemurs, which crowd the village at the waterfront, and then turns north to Nosy Be, the island of ylang-ylang, where the air near the plantations smells of the flower Zaïnaba already knows.\n\n*Navigation:* depart Dzaoudzi to the east-south-east and hold the course across the channel; carry full fuel, life jackets and a filed flight plan, and keep a careful log of your fuel and position. Cruise 6,500–8,500 ft for range and radio coverage. Make landfall at Nosy Komba, then fly north past Hell-Ville to Fascene airport on Nosy Be.",
+        "uk": "**Нота 4 — Переліт.** Довгий етап: майже двісті миль над Мозамбіцькою протокою, а внизу лише вода й, якщо пощастить, фонтан кита. Малік заправив обидва баки, подав план польоту й двічі перевірив рятувальні жилети; Заїнаба надто схвильована, щоб нервувати. За дві години обрій густішає в смугу зелених гір — Мадагаскар, — а перед ним пливуть острови його північно-західного узбережжя. Малік бере курс на Нусі-Комбу, круглий лісистий острів, відомий чорними лемурами, що юрмляться в селі біля води, а тоді повертає на північ до Нусі-Бе, острова іланг-ілангу, де біля плантацій повітря пахне вже знайомою Заїнабі квіткою.\n\n*Навігація:* злітайте з Дзаудзі на схід-південний схід і тримайте курс через протоку; візьміть повне пальне, рятувальні жилети й подайте план польоту, ретельно ведіть облік пального й місця. Крейсерська 6500–8500 футів заради дальності й радіозв'язку. Вийдіть на берег біля Нусі-Комби, тоді летіть на північ повз Хелл-Віль до аеропорту Фасен на Нусі-Бе."
+      }
+    },
+    {
+      "from": "FMNN",
+      "to": "FMNE",
+      "via": [{ "airport": "FMNZ", "action": "touch-and-go", "lat": -13.4858, "lon": 48.6325 }],
+      "briefing": {
+        "en": "**Note 5 — Cocoa river.** On Nosy Be Zaïnaba spends a morning at a distillery among the ylang-ylang trees, then Malik flies across the narrow strait to the mainland. The Sambirano valley opens to the south-east, a warm, wet river valley where cocoa trees grow in the shade of taller trees and the beans are fermented and dried in the villages — Madagascar's finest cocoa comes from here. Malik makes a touch-and-go at Ampampamena near Ambanja, and the air through the open vent smells of fermenting cocoa. Then north-east along the coast plain to Ambilobe, a market town at the foot of the limestone massif of Ankarana.\n\n*Navigation:* depart Nosy Be to the east across the strait to the mainland, then fly to Ampampamena for a touch-and-go, and continue east-north-east over the coastal plain to Ambilobe. Cruise 2,500 ft; mountains rise to the south — keep them beside you. Ambilobe's paved runway lies near the town on the flat coastal plain.",
+        "uk": "**Нота 5 — Какаова ріка.** На Нусі-Бе Заїнаба проводить ранок на перегінні серед дерев іланг-ілангу, а тоді Малік перелітає вузьку протоку до материка. На південний схід розкривається долина Самбірано — тепла, волога долина ріки, де какаові дерева ростуть у затінку вищих дерев, а боби ферментують і сушать просто в селах: звідси походить найкраще какао Мадагаскару. Малік виконує «дотик і зліт» в Ампампамені біля Амбанджі, і крізь відчинену кватирку тягне запахом какао, що бродить. Далі на північний схід прибережною рівниною до Амбілубе, ринкового містечка біля підніжжя вапнякового масиву Анкарана.\n\n*Навігація:* злітайте з Нусі-Бе на схід через протоку до материка, тоді летіть до Ампампамени для «дотику і зльоту» й далі на схід-північний схід над прибережною рівниною до Амбілубе. Крейсерська висота 2500 футів; на півдні здіймаються гори — тримайте їх збоку. Бетонна смуга Амбілубе — біля міста на рівній прибережній рівнині."
+      }
+    },
+    {
+      "from": "FMNE",
+      "to": "FMNA",
+      "via": [{ "name": { "en": "Ankarana", "uk": "Анкарана" }, "lat": -12.95, "lon": 49.12 }],
+      "briefing": {
+        "en": "**Note 6 — The stone forest.** North of Ambilobe the land is cut by a long grey wall: the Ankarana massif, a plateau of limestone eroded into tsingy — fields of razor-sharp pinnacles so jagged that nothing can walk across them. Below the surface run some of the longest cave systems in Africa, with underground rivers, and the forests in the canyons hide lemurs and crowned sifakas. Zaïnaba has no scent to collect here, only the smell of hot stone and dust, but she writes it down anyway. Then north to the tip of the island and the city of Antsiranana, or Diego-Suarez, on one of the largest natural bays in the world.\n\n*Navigation:* fly north from Ambilobe along the western side of the Ankarana massif, at least 2,000 ft above the plateau, then follow the main road north to Antsiranana. Cruise 3,500 ft. Arrachart airport lies south of the city near the bay; expect the strong south-east trade wind, the *varatraza*, that blows here for much of the year.",
+        "uk": "**Нота 6 — Кам'яний ліс.** На північ від Амбілубе землю розтинає довга сіра стіна: масив Анкарана, вапнякове плато, вивітрене в цинжі — поля гострих, мов бритва, шпилів, такі зубчасті, що ними неможливо пройти. Під поверхнею тягнуться одні з найдовших печерних систем Африки з підземними ріками, а ліси в каньйонах ховають лемурів і коронованих сифак. Тут Заїнабі нема чого збирати, лише запах розпеченого каменю й пилу, але вона все одно його записує. Далі на північ, до краю острова й міста Анцеранана, або Дієго-Суарес, на одній із найбільших природних заток світу.\n\n*Навігація:* летіть від Амбілубе на північ уздовж західного боку масиву Анкарана, щонайменше 2000 футів над плато, тоді за головною дорогою на північ до Анцерананы. Крейсерська висота 3500 футів. Аеропорт Аррашар — на південь від міста біля затоки; зважайте на сильний південно-східний пасат, *варатразу*, що дме тут більшу частину року."
+      }
+    },
+    {
+      "from": "FMNA",
+      "to": "FMNV",
+      "via": [
+        {
+          "name": { "en": "Amber Mountain National Park", "uk": "Національний парк Гора Амбр" },
+          "lat": -12.595,
+          "lon": 49.155,
+          "q": "Q1968934"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 7 — Rain on the mountain.** South of Diego rises Montagne d'Ambre, Amber Mountain, an old volcano whose slopes catch the moisture of the trade winds and are covered in a cool, green rainforest — an island of mist above the dry plains. Waterfalls drop into crater lakes, and the forest is home to lemurs and some of the smallest chameleons on Earth. Zaïnaba asks for a pass along its flank with the window open: wet leaves, moss, earth after rain — a note she has been trying to reproduce in the laboratory for years. Then Malik turns south-east to the Indian Ocean coast and Vohémar, the first of the vanilla towns.\n\n*Navigation:* fly south-west from Arrachart to the eastern flank of Amber Mountain, passing beside the summit (about 4,800 ft) and its clouds, then turn south-east across dry country to the east coast and follow it to Vohémar. Cruise 5,500 ft near the mountain, 3,500 ft beyond. Vohémar's runway lies near the town on the coast.",
+        "uk": "**Нота 7 — Дощ на горі.** На південь від Дієго здіймається Монтань-д'Амбр, Бурштинова гора — старий вулкан, схили якого ловлять вологу пасатів і вкриті прохолодним зеленим дощовим лісом: острів туману над сухими рівнинами. Водоспади падають у кратерні озера, а в лісі живуть лемури й одні з найменших хамелеонів на Землі. Заїнаба просить пройти вздовж схилу з відчиненим вікном: мокре листя, мох, земля після дощу — нота, яку вона роками намагається відтворити в лабораторії. А тоді Малік повертає на південний схід до узбережжя Індійського океану й Воемара, першого з ванільних міст.\n\n*Навігація:* летіть від Аррашара на південний захід до східного схилу гори Амбр, минаючи збоку вершину (близько 4800 футів) і її хмари, тоді поверніть на південний схід над сухим краєм до східного узбережжя й ідіть уздовж нього до Воемара. Крейсерська 5500 футів біля гори, далі 3500. Смуга Воемара — біля міста на узбережжі."
+      }
+    },
+    {
+      "from": "FMNV",
+      "to": "FMNH",
+      "via": [{ "airport": "FMNS", "action": "low-pass", "lat": -14.2786, "lon": 50.1746 }],
+      "briefing": {
+        "en": "**Note 8 — The hand of a child.** This is the vanilla coast, the SAVA region — Sambava, Antalaha, Vohémar, Andapa — where much of the world's vanilla is grown. The orchid came from Mexico, and outside its homeland it would not set pods, because the bee that pollinated it lived only there. In 1841, on the island of Réunion, a twelve-year-old enslaved boy, Edmond Albius, found a way to pollinate the flowers by hand with a thin stick and his thumb. His method is still used today on every vanilla vine in Madagascar. Malik flies south along the palm-fringed coast, low over the field at Sambava, to Antalaha, where Zaïnaba will spend two days among the curing sheds, where the green pods slowly turn black and fragrant.\n\n*Navigation:* fly south from Vohémar along the coast, over beaches, river mouths and coconut groves, to Sambava for a low pass, then continue along the coast to Antalaha. Cruise 2,500 ft, at least 1,500 ft above towns. Antalaha's paved runway lies just north of the town by the sea; expect showers and the trade wind from the east.",
+        "uk": "**Нота 8 — Рука дитини.** Це ванільне узбережжя, регіон SAVA — Самбава, Анталаха, Воемар, Андапа, — де вирощують чималу частку світової ванілі. Орхідея походить із Мексики, і поза батьківщиною не зав'язувала стручків, бо бджола, що її запилювала, жила лише там. 1841 року на острові Реюньйон дванадцятирічний поневолений хлопчик Едмон Альбіус знайшов спосіб запилювати квіти вручну — тоненькою паличкою й великим пальцем. Його метод і нині застосовують на кожній ванільній ліані Мадагаскару. Малік летить на південь уздовж облямованого пальмами берега, низько над аеродромом Самбави, до Анталахи, де Заїнаба проведе два дні серед сушарень, у яких зелені стручки повільно чорніють і набирають аромату.\n\n*Навігація:* летіть від Воемара на південь уздовж узбережжя, над пляжами, гирлами річок і кокосовими гаями, до Самбави для низького прольоту, далі вздовж берега до Анталахи. Крейсерська висота 2500 футів, над містами щонайменше 1500 футів. Бетонна смуга Анталахи — трохи на північ від міста біля моря; зважайте на зливи й східний пасат."
+      }
+    },
+    {
+      "from": "FMNH",
+      "to": "FMND",
+      "via": [
+        {
+          "name": { "en": "Marojejy National Park", "uk": "Національний парк Марожежі" },
+          "lat": -14.435,
+          "lon": 49.706,
+          "q": "Q2485097"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 9 — The hidden basin.** Inland from the coast the mountains rise in a wall of rainforest, and behind them lies the Andapa basin, a flat bowl of rice paddies and vanilla gardens surrounded on all sides by peaks. Malik flies north-west towards the Marojejy massif, whose granite summits rise above 2,000 m and are clothed in forest from the lowlands to the cloud-wrapped ridges; it is the home of the silky sifaka, one of the rarest lemurs. Zaïnaba is quiet on this leg. She is thinking about the base note — something deep and green that lasts. Andapa's vanilla, growers tell her, ripens slowly in the cool basin and has the deepest scent of all.\n\n*Navigation:* fly north-west from Antalaha into the hills, passing beside the Marojejy massif and its peaks — never over them, they are often in cloud — then turn south-west into the Andapa basin. Cruise 5,500 ft and turn back if the cloud closes the valleys. Andapa's paved runway lies at about 1,500 ft in the basin, surrounded by mountains: fly a tight, careful circuit.",
+        "uk": "**Нота 9 — Прихована улоговина.** Углибині від узбережжя гори здіймаються стіною дощового лісу, а за ними лежить улоговина Андапа — рівна чаша рисових полів і ванільних садів, оточена вершинами з усіх боків. Малік летить на північний захід до масиву Марожежі, гранітні вершини якого перевищують 2000 м і вкриті лісом від низин до гребенів, оповитих хмарами; тут живе шовковиста сифака, один із найрідкісніших лемурів. На цьому етапі Заїнаба мовчить. Вона думає про базову ноту — щось глибоке й зелене, що тримається довго. Ваніль Андапи, кажуть їй фермери, повільно дозріває в прохолодній улоговині й має найглибший аромат з усіх.\n\n*Навігація:* летіть від Анталахи на північний захід у пагорби, минаючи збоку масив Марожежі та його вершини — ніколи над ними, вони часто в хмарах, — тоді поверніть на південний захід в улоговину Андапа. Крейсерська 5500 футів; якщо хмари закривають долини, повертайте назад. Бетонна смуга Андапи — в улоговині на висоті близько 1500 футів, довкола гори: заходьте щільним, обережним колом."
+      }
+    },
+    {
+      "from": "FMND",
+      "to": "FMNR",
+      "via": [
+        {
+          "name": { "en": "Nosy Mangabe", "uk": "Нусі-Мангабе" },
+          "lat": -15.5,
+          "lon": 49.7667,
+          "q": "Q2001725"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 10 — The island of the aye-aye.** From Andapa Malik follows a river valley south through the mountains, over unbroken rainforest, until the green opens onto a huge bay: Antongil, the largest bay of Madagascar. Just offshore lies Nosy Mangabe, a small, steep island covered in forest, a reserve where the aye-aye — a strange nocturnal lemur with a long, thin middle finger for tapping on wood — was released in the 1960s to protect it. Across the bay the Masoala peninsula, the largest protected rainforest of Madagascar, runs down to the sea. Maroantsetra sits at the head of the bay among rivers and rice fields.\n\n*Navigation:* fly south from Andapa through the mountains, following the valleys and keeping the ridges beside you, then descend over the forest to the head of Antongil Bay. Circle Nosy Mangabe at 1,500 ft, then turn back to Maroantsetra. Cruise 5,500 ft over the mountains. Maroantsetra's paved runway lies near the town by the bay; heavy showers are frequent here at any time of year.",
+        "uk": "**Нота 10 — Острів ай-ай.** Від Андапи Малік іде долиною ріки на південь крізь гори, над суцільним дощовим лісом, аж поки зелень не розкривається величезною затокою: Антонжиль, найбільша затока Мадагаскару. Неподалік від берега лежить Нусі-Мангабе — невеликий крутий острів, укритий лісом, заповідник, куди в 1960-х випустили ай-ай, щоб урятувати цей вид, — дивного нічного лемура з довгим тонким середнім пальцем, яким він постукує по деревині. По той бік затоки до моря спускається півострів Масоала — найбільший заповідний дощовий ліс Мадагаскару. Маруанцетра стоїть у вершині затоки серед річок і рисових полів.\n\n*Навігація:* летіть від Андапи на південь крізь гори, тримаючись долин і залишаючи гребені збоку, тоді знижуйтеся над лісом до вершини затоки Антонжиль. Обійдіть Нусі-Мангабе на 1500 футах і поверніть назад до Маруанцетри. Крейсерська 5500 футів над горами. Бетонна смуга Маруанцетри — біля міста над затокою; сильні зливи тут часті в будь-яку пору року."
+      }
+    },
+    {
+      "from": "FMNR",
+      "to": "FMNC",
+      "via": [
+        { "name": { "en": "Antongil Bay", "uk": "Затока Антонжиль" }, "lat": -15.75, "lon": 49.83 }
+      ],
+      "briefing": {
+        "en": "**Note 11 — The singers in the bay.** Between July and September the humpback whales come to Antongil Bay from the Antarctic to give birth and to sing, and Zaïnaba has timed the trip for it. Malik flies out over the middle of the bay, high enough not to disturb them, and they count blows — white puffs on the blue — and once the black arc of a tail. Zaïnaba is not looking for a scent on this leg; she says the perfume needs a silence in the middle, and this is it. Then south along the coast to Mananara, a small town near a biosphere reserve of forest, reefs and islands.\n\n*Navigation:* fly south from Maroantsetra over the middle of Antongil Bay, at least 1,500 ft above the water — do not circle low over whales — then follow the coast south to Mananara. Cruise 2,500 ft, staying within gliding distance of the shore. Mananara's paved runway lies near the coast just outside the town.",
+        "uk": "**Нота 11 — Співаки в затоці.** З липня до вересня до затоки Антонжиль припливають з Антарктики горбаті кити, щоб народжувати дитинчат і співати, і Заїнаба розпланувала подорож саме під цей час. Малік вилітає над середину затоки, досить високо, щоб не турбувати їх, і вони рахують фонтани — білі хмаринки на синяві — і одного разу бачать чорну дугу хвоста. Запаху на цьому етапі Заїнаба не шукає; вона каже, що парфумам потрібна тиша посередині, і ось вона. Далі на південь уздовж узбережжя до Мананари — містечка біля біосферного заповідника лісів, рифів і островів.\n\n*Навігація:* летіть від Маруанцетри на південь над серединою затоки Антонжиль, щонайменше 1500 футів над водою — не кружляйте низько над китами, — тоді йдіть уздовж берега на південь до Мананари. Крейсерська висота 2500 футів, у межах планування до берега. Бетонна смуга Мананари — біля узбережжя одразу за містом."
+      }
+    },
+    {
+      "from": "FMNC",
+      "to": "FMMS",
+      "via": [
+        {
+          "name": {
+            "en": "Nosy Boraha (Île Sainte-Marie)",
+            "uk": "Нусі-Бураха (острів Сент-Марі)"
+          },
+          "lat": -16.9,
+          "lon": 49.9,
+          "q": "Q1321311"
+        }
+      ],
+      "briefing": {
+        "en": "**Note 12 — Cloves and pirates.** The final leg. South of Mananara a long, narrow island lies parallel to the coast: Nosy Boraha, better known as Île Sainte-Marie. In the late seventeenth and early eighteenth centuries its sheltered bays were a base for pirates who raided the ships sailing to and from India, and an old cemetery on a hill above the harbour is still called the pirates' cemetery. Today the island is quieter: clove trees, palm groves, whales offshore in the season. Zaïnaba takes her last sample — clove buds drying on mats by the road — and on the flight back to Moroni next week she will decide on the name. Malik lands on the narrow strip at the southern end of the island, beside the islet of Île aux Nattes.\n\n*Navigation:* fly south from Mananara along the coast, then cross the narrow channel to the northern end of Nosy Boraha and follow the island south along its west coast. Cruise 2,500 ft, at least 1,500 ft above villages. Sainte-Marie's runway lies near the southern tip of the island, between the sea and the lagoon; expect crosswinds.",
+        "uk": "**Нота 12 — Гвоздика й пірати.** Останній етап. На південь від Мананари паралельно берегу лежить довгий вузький острів: Нусі-Бураха, краще відомий як острів Сент-Марі. Наприкінці XVII — на початку XVIII століття його захищені затоки були базою піратів, що нападали на кораблі, які ходили до Індії й назад, і старий цвинтар на пагорбі над гаванню досі називають піратським. Тепер острів спокійніший: гвоздичні дерева, пальмові гаї, у сезон кити біля берега. Заїнаба бере останню пробу — бутони гвоздики, що сохнуть на циновках при дорозі, — а назву вирішить наступного тижня, на зворотному шляху до Мороні. Малік сідає на вузьку смугу на південному краю острова, поруч з острівцем Іль-о-Натт.\n\n*Навігація:* летіть від Мананари на південь уздовж узбережжя, тоді перетніть вузьку протоку до північного краю Нусі-Бурахи й ідіть уздовж острова на південь його західним берегом. Крейсерська висота 2500 футів, над селами щонайменше 1500 футів. Смуга Сент-Марі — біля південного краю острова, між морем і лагуною; зважайте на бічний вітер."
+      }
+    }
+  ],
+  "sources": []
+}

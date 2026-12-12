@@ -1,0 +1,226 @@
+{
+  "id": "world-vfr-bw",
+  "countries": ["BW"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Botswana: The Census Season",
+    "uk": "Ботсвана: Сезон підрахунку"
+  },
+  "summary": {
+    "en": "A young bush pilot from Maun is hired to fly a wildlife census team across Botswana at the end of the dry season. Fourteen legs from the elephants of the Chobe through the Okavango Delta and the salt pans of Makgadikgadi to the diamond country of the south — every leg a new count, every count a new surprise.",
+    "uk": "Молоду пілотесу бушу з Мауна наймають возити команду, що рахує диких тварин, через усю Ботсвану наприкінці сухого сезону. Чотирнадцять етапів — від слонів Чобе через дельту Окаванго й солончаки Макгадікгаді до діамантового краю на півдні: кожен етап — новий підрахунок, кожен підрахунок — нова несподіванка."
+  },
+  "story": {
+    "en": "Lesedi Mothibi learned to fly by watching the Cessnas come and go at Maun, where the safari pilots taxi past the airport fence all day long. Now she has her own commercial licence, a borrowed high-wing four-seater, and her first real contract: the dry-season census.\n\nEvery few years the wildlife scientists of Botswana count what lives in the country — elephants on the Chobe, buffalo in the swamps, zebra on the grasslands of the pans. The method is old and simple. Two observers sit in the back, one at each window, a strip of tape on each wing strut marks the edge of the counting band, and the pilot holds height and heading as if her life depended on it. Lesedi's observers are Dr. Naledi Kgosi, a zoologist from Gaborone who has done the count for twenty years, and Tumi, a student who has never flown before and is not sure he likes it.\n\nThe season runs from north to south. They begin at Kasane, where four countries almost touch on the Zambezi, and work through the Chobe and the Savuti, across the Okavango Delta while its floodwaters are at their highest, out to the painted rocks of Tsodilo, back to Maun, and then east into the white silence of the Makgadikgadi. From there the team follows the road of diamonds and cattle down to the capital and on to Jwaneng, where the report will be finished.\n\nEach leg of this tour is one day of the count, a numbered chapter in Naledi's field book. Fly low enough to see the animals, high enough not to disturb them, and keep your heading steady: someone in the back is counting.",
+    "uk": "Леседі Мотібі вчилася літати, спостерігаючи, як у Мауні злітають і сідають «Цессни»: там сафарі-пілоти цілісінький день рулять повз паркан аеропорту. Тепер у неї є власне комерційне свідоцтво, позичений чотиримісний високоплан і перший справжній контракт — підрахунок сухого сезону.\n\nРаз на кілька років науковці Ботсвани рахують усе, що живе в країні: слонів на Чобе, буйволів на болотах, зебр на травах солончаків. Метод давній і простий. Двоє спостерігачів сидять позаду, кожен біля свого вікна, смужка стрічки на підкосі крила позначає межу смуги підрахунку, а пілот тримає висоту й курс так, ніби від цього залежить її життя. Спостерігачі Леседі — доктор Наледі Кгосі, зоологиня з Габороне, яка веде підрахунок уже двадцять років, і Тумі, студент, що ніколи не літав і ще не вирішив, чи йому це подобається.\n\nСезон іде з півночі на південь. Вони починають у Касане, де на Замбезі майже сходяться чотири країни, проходять Чобе й Савуті, перетинають дельту Окаванго, поки її паводок на піку, летять до розписаних скель Цоділо, повертаються до Мауна, а тоді — на схід, у білу тишу Макгадікгаді. Звідти команда йде дорогою діамантів і худоби до столиці й далі до Джваненга, де допишуть звіт.\n\nКожен етап туру — один день підрахунку, пронумерований розділ польового записника Наледі. Летіть досить низько, щоб бачити звірів, і досить високо, щоб їх не сполохати, і тримайте курс рівно: позаду хтось рахує."
+  },
+  "legs": [
+    {
+      "from": "FBKE",
+      "to": "FBSV",
+      "via": [
+        {
+          "name": { "en": "Chobe Riverfront", "uk": "Береги Чобе" },
+          "lat": -17.82,
+          "lon": 25.0
+        },
+        {
+          "name": { "en": "Chobe National Park", "uk": "Національний парк Чобе" },
+          "lat": -18.65,
+          "lon": 24.4,
+          "q": "Q859389"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 1 — The river of elephants.** Naledi wants the first strip flown along the Chobe River, because nowhere else on Earth do so many elephants come to drink. Botswana holds the largest elephant population of any country, and at the end of the dry season it seems that half of them stand on these banks. Tumi forgets to be airsick within five minutes: grey backs by the hundred, hippos in the shallows, a herd of buffalo raising dust on the floodplain. Lesedi holds the line west along the river, then turns south into the dry woodland of the park towards the Savuti, where the clicking of Naledi's counter slows down to a few elephants an hour.\n\n*Navigation:* depart Kasane to the west and follow the Chobe River upstream along the riverfront, then turn south-west over the woodland of Chobe National Park to the Savuti. Cruise 4,500 ft (about 1,000 ft above the ground here); stay above 1,500 ft AGL over herds and lodges. Savuti is an unpaved bush strip of about 1,000 m — watch for animals on the runway and make a low pass first if in doubt.",
+        "uk": "**Підрахунок 1 — Річка слонів.** Першу смугу Наледі хоче пролетіти вздовж річки Чобе, бо ніде більше на Землі на водопій не приходить стільки слонів. У Ботсвані живе найбільша популяція слонів серед усіх країн, і наприкінці сухого сезону здається, що половина з них стоїть саме на цих берегах. Уже за п'ять хвилин Тумі забуває про нудоту: сотні сірих спин, бегемоти на мілинах, стадо буйволів здіймає куряву на заплаві. Леседі тримає лінію на захід уздовж річки, а тоді повертає на південь, у суху рідколісну савану парку, до Савуті, де клацання лічильника Наледі сповільнюється до кількох слонів на годину.\n\n*Навігація:* після зльоту з Касане беріть на захід і йдіть угору за течією Чобе вздовж берегів, потім поверніть на південний захід над лісами Національного парку Чобе до Савуті. Крейсерська висота 4500 футів (близько 1000 футів над землею); над стадами й лоджами тримайтеся не нижче 1500 футів над рельєфом. Савуті — ґрунтова смуга бушу завдовжки близько 1000 м: стежте за тваринами на смузі, за потреби спершу пройдіть над нею на малій висоті."
+      }
+    },
+    {
+      "from": "FBSV",
+      "to": "FBKR",
+      "via": [
+        {
+          "name": { "en": "Mababe Depression", "uk": "Западина Мабабе" },
+          "lat": -18.75,
+          "lon": 24.25
+        }
+      ],
+      "briefing": {
+        "en": "**Count 2 — The channel that comes and goes.** Savuti is famous for two things: its lions, which have learned to hunt even young elephants, and the Savuti Channel, which has a habit of running dry for decades and then filling again without warning. Naledi has flown the count in years of dust and in years of water, and she reads the channel from the air like a calendar. This morning she marks it as *wet*. They fly south-east over the Mababe Depression, the flat floor of an old lake where the grass is short and the zebra and wildebeest gather. Tumi counts his first giraffe and insists it be written down twice, \"because it is so tall\".\n\n*Navigation:* from Savuti head south-east to the open plain of the Mababe Depression, then south-west along the edge of the Moremi woodland to the Khwai River. Cruise 4,500 ft. Khwai River Lodge has an unpaved strip of about 1,100 m in game country; expect animals near the strip and keep the approach stable.",
+        "uk": "**Підрахунок 2 — Канал, що приходить і зникає.** Савуті славиться двома речами: левами, які навчилися полювати навіть на молодих слонів, і каналом Савуті, що має звичку пересихати на десятиліття, а потім раптом знову наповнюватися. Наледі літала на підрахунок і в роки пилу, і в роки води, і читає канал із повітря, як календар. Цього ранку вона записує: *вода є*. Вони летять на південний схід над западиною Мабабе — пласким дном давнього озера, де трава низька і збираються зебри та антилопи гну. Тумі нараховує свого першого жирафа й наполягає, щоб його записали двічі, «бо він такий високий».\n\n*Навігація:* із Савуті беріть на південний схід до відкритої рівнини западини Мабабе, далі на південний захід уздовж краю лісів Мореми до річки Хваї. Крейсерська висота 4500 футів. Смуга лоджу Хваї — ґрунтова, близько 1100 м, у краю диких тварин: зважайте на звірів біля смуги й тримайте стабільний захід."
+      }
+    },
+    {
+      "from": "FBKR",
+      "to": "FBXG",
+      "via": [
+        {
+          "name": { "en": "Moremi Game Reserve", "uk": "Заповідник Мореми" },
+          "lat": -19.17,
+          "lon": 23.4
+        }
+      ],
+      "briefing": {
+        "en": "**Count 3 — Into the water.** West of the Khwai the land dissolves into water. This is the Okavango Delta, a river that never reaches the sea: it rises in the highlands of Angola and spreads out into the Kalahari sand, where it evaporates and sinks away. The flood arrives months after the rains, so the delta is fullest in the middle of the dry season — exactly when the animals of the whole region come to it. In 2014 the delta became the thousandth site on UNESCO's World Heritage List. Over the Moremi Game Reserve, created by the local BaTawana people, Naledi switches from elephants to buffalo and red lechwe, the antelope that wades. Lesedi sees her own reflection in a lagoon and has to concentrate on the altitude.\n\n*Navigation:* fly west over the islands, channels and floodplains of Moremi Game Reserve to Xugana Lagoon in the north of the delta. Few landmarks: hold your heading and use the GPS. Cruise 4,000 ft. Xugana is an unpaved strip of about 1,000 m beside the lagoon; birds are common on the approach.",
+        "uk": "**Підрахунок 3 — У воду.** На захід від Хваї суходіл розчиняється у воді. Це дельта Окаванго — річка, що ніколи не досягає моря: вона бере початок у високогір'ях Анголи й розтікається калахарським піском, де випаровується і йде в землю. Паводок приходить за кілька місяців після дощів, тож дельта найповніша посеред сухого сезону — саме тоді, коли до неї сходяться тварини з усього краю. 2014 року дельта стала тисячним об'єктом у Списку світової спадщини ЮНЕСКО. Над заповідником Мореми, який створили місцеві батавана, Наледі перемикається зі слонів на буйволів і червоних личі — антилоп, що бродять по воді. Леседі бачить своє відображення в лагуні й мусить зосередитися на висоті.\n\n*Навігація:* летіть на захід над острівцями, протоками й заплавами заповідника Мореми до лагуни Ксугана на півночі дельти. Орієнтирів мало: тримайте курс і користуйтеся GPS. Крейсерська висота 4000 футів. Ксугана — ґрунтова смуга близько 1000 м біля лагуни; на заході часто бувають птахи."
+      }
+    },
+    {
+      "from": "FBXG",
+      "to": "FBNX",
+      "via": [{ "airport": "FB71", "action": "low-pass", "lat": -18.8221, "lon": 22.4215 }],
+      "briefing": {
+        "en": "**Count 4 — The panhandle.** North-west of Xugana the delta narrows into the panhandle, where the Okavango flows between papyrus walls in a single winding stream before it fans out. This is fishing country and the realm of the crocodile; Naledi counts boats as well as animals, because the census also records how people use the river. At Seronga, on the eastern bank, a village strip lies beside the water, and Lesedi flies a low pass along it so that Tumi can wave to his cousin, who is supposed to be watching. Whether anybody waved back stays a matter of dispute for the rest of the season.\n\n*Navigation:* head north-west across the upper delta to Seronga and make a low pass along its strip, then cross the papyrus-lined river of the panhandle to Nxamaseri on the western bank. Cruise 4,000 ft, descending to 1,000 ft AGL only for the low pass, clear of the village. Nxamaseri has a paved strip of about 900 m; it is short, so plan a careful approach.",
+        "uk": "**Підрахунок 4 — Рукоять.** На північний захід від Ксугани дельта звужується в «рукоять» — там Окаванго тече між стінами папірусу одним звивистим руслом, перш ніж розкритися віялом. Це край рибалок і царство крокодилів; Наледі рахує не лише звірів, а й човни, бо підрахунок фіксує й те, як люди користуються річкою. У Серонзі на східному березі біля води лежить сільська смуга, і Леседі проходить над нею на малій висоті, щоб Тумі міг помахати своєму кузенові, який нібито мав дивитися вгору. Чи хтось помахав у відповідь — це питання лишиться дискусійним до кінця сезону.\n\n*Навігація:* курс на північний захід через верхню дельту до Серонги, проліт на малій висоті вздовж її смуги, далі перетніть оточену папірусом річку «рукояті» до Нксамасері на західному березі. Крейсерська висота 4000 футів; до 1000 футів над рельєфом знижуйтеся лише для прольоту, оминаючи село. Нксамасері має бетонну смугу близько 900 м — коротку, тож плануйте захід уважно."
+      }
+    },
+    {
+      "from": "FBNX",
+      "to": "FBGM",
+      "via": [
+        {
+          "name": { "en": "Tsodilo Hills", "uk": "Пагорби Цоділо" },
+          "lat": -18.75,
+          "lon": 21.76
+        }
+      ],
+      "briefing": {
+        "en": "**Count 5 — The mountains of the gods.** There is no census planned at Tsodilo, but Naledi has a rule: whoever flies the count for the first time must see the hills. They rise straight out of the flat Kalahari — the Male, the Female and the Child, as the San call them — and their rocks carry more than four thousand paintings, some of them many thousands of years old. UNESCO listed Tsodilo as a World Heritage Site in 2001. From the air they are dark islands in a sea of sand. Naledi says nothing for a long time; then she asks Lesedi to circle once more, and writes a single word in her field book: *ancestors*.\n\n*Navigation:* head west-south-west from Nxamaseri; the hills appear from far away as the only high ground for many miles. Pass beside them, not over — the highest hill rises about 1,300 ft above the plain — then turn south-east to Gumare near the western edge of the delta. Cruise 5,000 ft. Gumare has a paved strip of about 1,100 m.",
+        "uk": "**Підрахунок 5 — Гори богів.** У Цоділо підрахунку не заплановано, але Наледі має правило: той, хто вперше літає на підрахунок, мусить побачити ці пагорби. Вони виростають просто з пласкої Калахарі — Чоловік, Жінка й Дитина, як називають їх сан, — і на їхніх скелях понад чотири тисячі малюнків, деяким із них багато тисяч років. ЮНЕСКО внесло Цоділо до Списку світової спадщини 2001 року. З повітря вони — темні острови в морі піску. Наледі довго мовчить, потім просить Леседі зробити ще одне коло й записує в польовому записнику одне слово: *предки*.\n\n*Навігація:* від Нксамасері беріть на захід-південний захід; пагорби видно здалеку — це єдина височина на багато миль. Обійдіть їх збоку, а не над вершинами (найвищий пагорб здіймається приблизно на 1300 футів над рівниною), тоді поверніть на південний схід до Гумаре на західному краю дельти. Крейсерська висота 5000 футів. Гумаре має бетонну смугу близько 1100 м."
+      }
+    },
+    {
+      "from": "FBGM",
+      "to": "FBMN",
+      "via": [{ "airport": "FB26", "action": "low-pass", "lat": -19.3, "lon": 22.5833 }],
+      "briefing": {
+        "en": "**Count 6 — Home for a night.** The longest counting strip of the season crosses the heart of the delta, from the western fringe to Maun. Naledi asks for a perfectly straight line; Lesedi gives her one, past the camp at Jao, where a lodge strip lies among palm islands, and on over the permanent swamps. The count here is of everything at once: elephants wading belly-deep, sitatunga in the reeds, a fish eagle that refuses to move off its tree. Then the water thins out, cattle appear, and the sprawl of Maun rises out of the mopane — the town that grew up as the gateway to the delta, and Lesedi's home.\n\n*Navigation:* fly east-south-east across the delta, making a low pass at the Jao camp strip, then on over the swamps to Maun. Cruise 4,000 ft. Maun is a busy airport with many light aircraft flying to and from the safari camps; listen carefully, follow the traffic pattern and expect to be sequenced behind other Cessnas.",
+        "uk": "**Підрахунок 6 — Вдома на одну ніч.** Найдовша смуга підрахунку за сезон перетинає серце дельти від західного краю до Мауна. Наледі просить ідеально пряму лінію, і Леседі її дає — повз табір Джао, де смуга лоджу лежить серед пальмових острівців, і далі над постійними болотами. Тут рахують усе одразу: слонів, що бредуть по черево у воді, ситатунг в очереті, орлана-крикуна, який навідріз відмовляється злітати зі свого дерева. Потім вода рідшає, з'являється худоба, і з мопане виростає Маун — місто, що виросло як брама до дельти, і дім Леседі.\n\n*Навігація:* летіть на схід-південний схід через дельту з прольотом на малій висоті над смугою табору Джао, далі над болотами до Мауна. Крейсерська висота 4000 футів. Маун — жвавий аеропорт, де безліч легких літаків літає до сафарі-таборів і назад: уважно слухайте ефір, тримайтеся схеми руху й будьте готові стати в чергу за іншими «Цесснами»."
+      }
+    },
+    {
+      "from": "FBMN",
+      "to": "FB22",
+      "via": [
+        {
+          "name": { "en": "Nxai Pan National Park", "uk": "Національний парк Нксаї-Пан" },
+          "lat": -20.0417,
+          "lon": 24.7689,
+          "q": "Q859377"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 7 — The zebra road.** Naledi's favourite chapter. Every year thousands of zebra walk from the rivers of the north to the grasslands of Nxai Pan and Makgadikgadi when the rains come, and back again in the dry season — one of the longest animal migrations on the African continent. The census tracks where the herds are now. East of Maun the swamp gives way to dry grassland and fossil pans. At the southern edge of Nxai Pan stand Baines' Baobabs, a group of giant trees painted in 1862 by the explorer and artist Thomas Baines; they look the same in his picture as they do today. Tumi counts zebra until his pencil breaks.\n\n*Navigation:* depart Maun to the east along the road towards Nata, then over the grey-white pans of Nxai Pan National Park; look for the cluster of baobabs on the edge of the southern pan. Continue east to Gweta. Cruise 4,500 ft. Gweta has an unpaved strip of about 1,100 m near the village.",
+        "uk": "**Підрахунок 7 — Дорога зебр.** Улюблений розділ Наледі. Щороку тисячі зебр ідуть від річок півночі до трав Нксаї-Пан і Макгадікгаді, коли приходять дощі, і назад — у сухий сезон: це одна з найдовших міграцій тварин на Африканському континенті. Підрахунок відстежує, де стада зараз. На схід від Мауна болота поступаються сухим травам і давнім висохлим озерам-панам. На південному краю Нксаї-Пан стоять баобаби Бейнса — гурт велетенських дерев, яких 1862 року намалював мандрівник і художник Томас Бейнс; на його картині вони такі самі, як сьогодні. Тумі рахує зебр, доки не ламається олівець.\n\n*Навігація:* від Мауна летіть на схід уздовж дороги на Нату, далі над сіро-білими панами Національного парку Нксаї-Пан; шукайте гурт баобабів на краю південного пану. Тримайте на схід до Гвети. Крейсерська висота 4500 футів. Гвета має ґрунтову смугу близько 1100 м біля села."
+      }
+    },
+    {
+      "from": "FB22",
+      "to": "FBOR",
+      "via": [
+        {
+          "name": { "en": "Kubu Island", "uk": "Острів Кубу" },
+          "lat": -20.883,
+          "lon": 25.817
+        }
+      ],
+      "briefing": {
+        "en": "**Count 8 — The island without a sea.** South of Gweta lies the Makgadikgadi, a chain of salt pans so wide that the horizon disappears. They are the floor of an ancient lake that dried up long ago; in the dry season the surface is white, hard and empty, and the census has nothing to count. Naledi uses the time to teach Tumi how to estimate a herd from a photograph. Then a rocky hump rises from the salt: Kubu Island, a granite outcrop crowned with baobabs, standing in the middle of the pan as if waiting for the water to come back. Lesedi circles it twice. Nobody speaks.\n\n*Navigation:* fly south-east over Ntwetwe Pan to Kubu Island on the western edge of Sowa Pan, then south-west to Orapa. Over the pans there are no landmarks and the white glare can hide the horizon: fly on instruments if needed and keep at least 1,500 ft AGL. Cruise 4,500 ft. Orapa has a paved runway of about 1,700 m beside the mine town.",
+        "uk": "**Підрахунок 8 — Острів без моря.** На південь від Гвети лежить Макгадікгаді — ланцюг солончаків такий широкий, що зникає обрій. Це дно давнього озера, яке висохло дуже давно; у сухий сезон поверхня біла, тверда й порожня, і підрахункові нема чого рахувати. Наледі використовує час, щоб навчити Тумі оцінювати стадо за фотографією. Аж ось із солі виростає скелястий горб — острів Кубу, гранітна брила, увінчана баобабами, що стоїть посеред пану, ніби чекає, коли повернеться вода. Леседі робить над ним два кола. Ніхто не каже ні слова.\n\n*Навігація:* летіть на південний схід над паном Нтветве до острова Кубу на західному краю пану Сова, тоді на південний захід до Орапи. Над панами орієнтирів немає, а білий відблиск може сховати обрій: за потреби летіть за приладами й тримайтеся не нижче 1500 футів над поверхнею. Крейсерська висота 4500 футів. Орапа має бетонну смугу близько 1700 м біля містечка рудника."
+      }
+    },
+    {
+      "from": "FBOR",
+      "to": "FBFT",
+      "via": [{ "airport": "FB89", "action": "low-pass", "lat": -21.3333, "lon": 26.0 }],
+      "briefing": {
+        "en": "**Count 9 — Stones and cattle.** Orapa is a different kind of landmark: one of the largest diamond mines in the world, discovered in 1967, a year after Botswana's independence. Diamonds changed the country, Naledi says, but cattle are still its heart, and the next strip is a count of livestock and fences across the ranch land to the east. It is not glamorous work. Tumi asks whether cows really count as wildlife, and is told that the census counts everything that eats grass. At a farm strip on the way Lesedi drops low to check the windsock — and to look at a herd of eland grazing among the cattle.\n\n*Navigation:* fly east over flat bush and ranch land, making a low pass at the farm strip of Whyle, then continue east to Francistown. Cruise 5,000 ft; the terrain rises slowly towards the east. Francistown is a large airport with a long paved runway and a mixture of airline and light traffic; join the pattern as instructed.",
+        "uk": "**Підрахунок 9 — Каміння й худоба.** Орапа — орієнтир іншого роду: один із найбільших алмазних рудників світу, відкритий 1967 року, через рік після здобуття Ботсваною незалежності. Діаманти змінили країну, каже Наледі, але її серцем досі лишається худоба, і наступна смуга — це підрахунок стад і огорож на ранчо на схід звідси. Робота не з романтичних. Тумі питає, чи корови справді вважаються дикою природою, і чує у відповідь, що підрахунок враховує все, що їсть траву. Над фермерською смугою дорогою Леседі знижується, щоб глянути на вітровказ — і на стадо антилоп канна, що пасеться серед корів.\n\n*Навігація:* летіть на схід над пласким бушем і ранчо з прольотом на малій висоті над фермерською смугою Вайл, далі на схід до Франсистауна. Крейсерська висота 5000 футів; рельєф поволі підіймається на схід. Франсистаун — великий аеропорт із довгою бетонною смугою, де змішуються рейсові й легкі літаки: входьте в коло за вказівками."
+      }
+    },
+    {
+      "from": "FBFT",
+      "to": "FBPY",
+      "via": [{ "airport": "FBSP", "action": "touch-and-go", "lat": -22.0566, "lon": 27.8205 }],
+      "briefing": {
+        "en": "**Count 10 — The eastern edge.** Francistown, Botswana's second city, grew out of a gold rush in the late nineteenth century; today it is the place where the census team restocks fuel, film and patience. The eastern strip runs south along the railway and the hills near the Zimbabwean border. At Selebi-Phikwe, a copper-mining town, Lesedi flies a touch-and-go because Naledi wants a photograph of the reservoir from low level — water levels are part of the count too. Then they swing west to Palapye, in the middle of the old trade road between north and south.\n\n*Navigation:* fly south-east from Francistown to Selebi-Phikwe, make a touch-and-go there, then head west-south-west to Palapye, crossing low rocky hills on the way. Cruise 5,500 ft. Palapye has an unpaved strip of about 1,100 m; the town and a large power station lie close by.",
+        "uk": "**Підрахунок 10 — Східний край.** Франсистаун, друге за величиною місто Ботсвани, виріс із золотої лихоманки наприкінці XIX століття; сьогодні тут команда підрахунку поповнює запаси пального, пам'яті для камер і терпіння. Східна смуга йде на південь уздовж залізниці й пагорбів біля кордону із Зімбабве. У Селебі-Пхікве, місті мідних копалень, Леседі робить «торкання й зліт», бо Наледі хоче сфотографувати водосховище з малої висоти — рівень води теж частина підрахунку. Тоді вони повертають на захід до Палап'є, що лежить посередині давнього торгового шляху між північчю й півднем.\n\n*Навігація:* від Франсистауна беріть на південний схід до Селебі-Пхікве, виконайте там «торкання й зліт», далі курс на захід-південний захід до Палап'є через невисокі скелясті пагорби. Крейсерська висота 5500 футів. Палап'є має ґрунтову смугу близько 1100 м; поруч місто й велика електростанція."
+      }
+    },
+    {
+      "from": "FBPY",
+      "to": "FB40",
+      "via": [
+        {
+          "name": { "en": "Serowe", "uk": "Серове" },
+          "lat": -22.387,
+          "lon": 26.71
+        }
+      ],
+      "briefing": {
+        "en": "**Count 11 — The village of kings.** Serowe, a short hop west of Palapye, is one of the largest villages in southern Africa and the old seat of the Bamangwato kings. Sir Seretse Khama, the first President of Botswana after independence in 1966, was born here, and the royal graves lie on the hill above the village. Naledi has no census strip here; she simply asks Lesedi to fly over, because her grandmother came from Serowe. Then the team turns south over the bush to Lephepe, back to work: kudu, steenbok and one very surprised ostrich.\n\n*Navigation:* fly west to Serowe and pass along the edge of the village, keeping 1,500 ft above it, then turn south over flat thornveld and cattle posts to Lephepe. Cruise 5,500 ft. Lephepe is an unpaved strip of about 1,000 m with few features around it; check the surface on a low pass before landing.",
+        "uk": "**Підрахунок 11 — Село королів.** Серове, зовсім поруч на захід від Палап'є, — одне з найбільших сіл Південної Африки й давня резиденція королів бамангвато. Тут народився сер Серетсе Кхама, перший президент Ботсвани після здобуття незалежності 1966 року, а на пагорбі над селом лежать королівські могили. Смуги підрахунку тут немає — Наледі просто просить Леседі пролетіти над селом, бо її бабуся була родом із Серове. Потім команда повертає на південь над бушем до Лепхепе, знову до роботи: куду, стенбоки й один дуже здивований страус.\n\n*Навігація:* летіть на захід до Серове й пройдіть уздовж краю села, тримаючись 1500 футів над ним, тоді поверніть на південь над пласким колючим вельдом і пасовищами до Лепхепе. Крейсерська висота 5500 футів. Лепхепе — ґрунтова смуга близько 1000 м, довкола мало орієнтирів: перед посадкою перевірте покриття прольотом на малій висоті."
+      }
+    },
+    {
+      "from": "FB40",
+      "to": "FBSK",
+      "via": [
+        {
+          "name": { "en": "Mochudi", "uk": "Мочуді" },
+          "lat": -24.383,
+          "lon": 26.15
+        }
+      ],
+      "briefing": {
+        "en": "**Count 12 — Towards the capital.** The bush grows greener and busier as they fly south: more villages, more roads, more fences. Mochudi, the old capital of the Bakgatla, spreads around its hill on the bank of the Notwane River, its traditional round houses mixed with new roofs. This is the last strip of the season with wild animals in it, and Naledi counts carefully, because every number from the edge of the cities tells how the country is changing. Then Gaborone appears — a young city, built as the capital only in the 1960s, when Botswana became independent.\n\n*Navigation:* fly south-south-east over bushveld to Mochudi on the Notwane River, then follow the river and the main road south to Gaborone. Cruise 5,500 ft. Sir Seretse Khama International is a large controlled airport: contact approach early, expect airline traffic and follow instructions; the city lies to the south.",
+        "uk": "**Підрахунок 12 — До столиці.** Що далі на південь, то зеленіший і людніший буш: більше сіл, доріг, огорож. Мочуді, давня столиця бакгатла, розкинулося довкола свого пагорба на березі річки Нотване: традиційні круглі хатини впереміш із новими дахами. Це остання смуга сезону, на якій трапляються дикі тварини, і Наледі рахує ретельно, бо кожна цифра з околиць міст розповідає, як змінюється країна. Аж ось і Габороне — молоде місто, збудоване як столиця лише в 1960-х, коли Ботсвана стала незалежною.\n\n*Навігація:* летіть на південь-південний схід над бушвельдом до Мочуді на річці Нотване, далі вздовж річки й головної дороги на південь до Габороне. Крейсерська висота 5500 футів. Міжнародний аеропорт імені сера Серетсе Кхами — великий, із диспетчерським контролем: виходьте на зв'язок заздалегідь, зважайте на рейсові літаки й виконуйте вказівки; місто лежить на південь від аеропорту."
+      }
+    },
+    {
+      "from": "FBSK",
+      "to": "FBKY",
+      "via": [
+        {
+          "name": { "en": "Kgale Hill", "uk": "Пагорб Кгале" },
+          "lat": -24.6928,
+          "lon": 25.8653,
+          "q": "Q4352520"
+        },
+        {
+          "name": { "en": "Otse Hill", "uk": "Пагорб Отсе" },
+          "lat": -25.0183,
+          "lon": 25.7258,
+          "q": "Q3491942"
+        }
+      ],
+      "briefing": {
+        "en": "**Count 13 — The hills of the south.** After eleven days of flat country, the hills around Gaborone feel like mountains. Kgale Hill, the \"sleeping giant\" above the city, is where the people of the capital climb for exercise at dawn; Naledi used to run up it as a student. Further south, Otse Hill is one of the highest points in Botswana, rising only a few hundred metres above the plain, and its cliffs are home to a colony of Cape vultures, which the census counts from a respectful distance. Then the strip ends at Kanye, an old Bangwaketse town on a hilltop, where Naledi's colleagues are waiting with tea.\n\n*Navigation:* depart Gaborone to the south-west, pass west of Kgale Hill and the Gaborone Dam, then follow the road south to Otse Hill — stay well clear of the cliffs and the vultures. Turn west to Kanye. Cruise 5,500 ft; terrain up to about 4,900 ft. Kanye has an unpaved strip of about 1,100 m at around 4,000 ft elevation.",
+        "uk": "**Підрахунок 13 — Пагорби півдня.** Після одинадцяти днів рівнини пагорби довкола Габороне здаються горами. Кгале, «сплячий велетень» над містом, — туди мешканці столиці на світанку піднімаються для розминки; Наледі студенткою вибігала на нього бігом. Далі на південь пагорб Отсе — одна з найвищих точок Ботсвани, хоч і здіймається над рівниною всього на кілька сотень метрів; на його скелях живе колонія капських сипів, яких підрахунок рахує з шанобливої відстані. Смуга закінчується в Каньє, давньому місті бангвакетсе на вершині пагорба, де колеги Наледі вже чекають із чаєм.\n\n*Навігація:* від Габороне беріть на південний захід, пройдіть на захід від пагорба Кгале й водосховища Габороне, далі вздовж дороги на південь до пагорба Отсе — тримайтеся подалі від скель і грифів. Поверніть на захід до Каньє. Крейсерська висота 5500 футів; рельєф до 4900 футів. Каньє має ґрунтову смугу близько 1100 м на висоті приблизно 4000 футів."
+      }
+    },
+    {
+      "from": "FBKY",
+      "to": "FBJW",
+      "via": [
+        {
+          "name": { "en": "Jwaneng Diamond Mine", "uk": "Алмазний рудник Джваненг" },
+          "lat": -24.523,
+          "lon": 24.702
+        }
+      ],
+      "briefing": {
+        "en": "**Count 14 — The last number.** The final flight carries no counting strip, only the field books. Jwaneng, on the edge of the Kalahari, is where the census office has rented a room to finish the report, and it is also home to one of the richest diamond mines in the world by value. From the air the pit is a vast stepped crater, its terraces spiralling down into the ground. Naledi adds up the season on her knee as they fly: elephants, buffalo, zebra, lechwe, one giraffe written down twice. Tumi asks if he can come next time. Lesedi is already thinking about the rains, and the zebra road, and her next season.\n\n*Navigation:* fly north-west from Kanye over the Kalahari bush, following the road to Jwaneng. Pass beside the open pit of the mine — do not overfly the mine area itself — and land at Jwaneng just south of it. Cruise 5,500 ft. Jwaneng has a paved runway of about 1,700 m at about 3,900 ft elevation; expect a hot, high-density-altitude afternoon.",
+        "uk": "**Підрахунок 14 — Остання цифра.** Останній політ — без смуги підрахунку, лише з польовими записниками. У Джванензі, на краю Калахарі, бюро підрахунку орендувало кімнату, щоб дописати звіт; тут же — один із найбагатших за вартістю алмазних рудників світу. З повітря кар'єр — величезний ступінчастий кратер, тераси якого спіраллю спускаються в землю. Дорогою Наледі на коліні підсумовує сезон: слони, буйволи, зебри, личі, один жираф, записаний двічі. Тумі питає, чи можна йому наступного разу. А Леседі вже думає про дощі, про дорогу зебр і про свій наступний сезон.\n\n*Навігація:* від Каньє летіть на північний захід над бушем Калахарі вздовж дороги на Джваненг. Пройдіть збоку від відкритого кар'єру — над самою територією рудника не літайте — і сідайте в Джванензі трохи на південь від нього. Крейсерська висота 5500 футів. Джваненг має бетонну смугу близько 1700 м на висоті близько 3900 футів; зважайте на спеку й велику барометричну висоту по обіді."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mababe_Depression",
+    "https://en.wikipedia.org/wiki/Jwaneng_diamond_mine",
+    "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "https://en.wikipedia.org/wiki/Tsodilo"
+  ]
+}

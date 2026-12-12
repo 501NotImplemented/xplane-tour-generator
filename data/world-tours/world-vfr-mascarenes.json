@@ -1,0 +1,103 @@
+{
+  "id": "world-vfr-mascarenes",
+  "countries": ["RE", "MU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Mascarenes: Portraits of the Rarest Birds",
+    "uk": "Маскаренські острови: Портрети найрідкісніших птахів"
+  },
+  "summary": {
+    "en": "A wildlife photographer sets out to portray the rare birds that survived where the dodo did not. Five legs around the Mascarene Islands — the cirques and volcano of Réunion, the gorges of Mauritius and the lagoon of far-off Rodrigues — with two long ocean crossings.",
+    "uk": "Фотографиня дикої природи вирушає знімати портрети рідкісних птахів, які вижили там, де не вижив додо. П'ять етапів довкола Маскаренських островів — цирки й вулкан Реюньйону, ущелини Маврикію та лагуна далекого Родригесу — з двома довгими перельотами над океаном."
+  },
+  "story": {
+    "en": "The Mascarene Islands — Réunion, Mauritius and Rodrigues — rose from the Indian Ocean as volcanoes and stayed empty of people until the age of sail. Without predators, their birds grew large, tame and often flightless. The best known of them, the dodo of Mauritius, was gone by the end of the 17th century; the solitaire of Rodrigues soon followed. What is left today is a handful of species that came within a few birds of the same fate and were pulled back by stubborn conservation work.\n\nClaire Hoarau, a wildlife photographer from Saint-Denis, has spent ten years photographing seabirds on cliffs and petrels in the mountains of her own island. Now a natural-history museum has commissioned a set of portraits for a new gallery: one plate for each of the rare birds of the Mascarenes, photographed in the wild, in the places where they were saved.\n\nThe islands are far apart — Rodrigues lies more than 300 NM east of Mauritius — so Claire charters a twin turboprop and a pilot used to long legs over water, Ravi Seegoolam from Mauritius. Between the ocean crossings, there are mountains to fly around: the jagged walls of Réunion's cirques, the active cone of Piton de la Fournaise and the green gorges of the Black River. The weather is ruled by the trade winds, which pile clouds against the eastern slopes and leave the western coasts dry and bright.\n\nFly the five legs in order. Each briefing is one plate of the gallery — one bird, one island, and how to get there across the water.",
+    "uk": "Маскаренські острови — Реюньйон, Маврикій і Родригес — піднялися з Індійського океану вулканами й лишалися безлюдними аж до доби вітрильників. Без хижаків їхні птахи ставали великими, довірливими й часто нелітаючими. Найвідоміший із них, маврикійський додо, зник до кінця XVII століття; невдовзі за ним пішов і родригеський пустельник. Сьогодні лишилася жменька видів, які опинилися за кілька птахів від тієї самої долі й були врятовані завзятою природоохоронною працею.\n\nКлер Оарау, фотографиня дикої природи із Сен-Дені, десять років знімала морських птахів на скелях і буревісників у горах рідного острова. Тепер природничий музей замовив їй серію портретів для нової зали: по одному знімку кожного рідкісного птаха Маскаренів, сфотографованого в дикій природі — там, де його врятували.\n\nОстрови далеко один від одного — Родригес лежить понад 300 миль на схід від Маврикію, — тож Клер наймає двомоторний турбогвинтовий літак і пілота, звиклого до довгих етапів над водою, маврикійця Раві Сеґулама. Між океанськими перельотами — гори, які треба облітати: зубчасті стіни цирків Реюньйону, діючий конус Пітон-де-ла-Фурнез і зелені ущелини Блек-Рівер. Погодою керують пасати: вони громадять хмари на східних схилах і залишають західні узбережжя сухими й світлими.\n\nЛетіть п'ять етапів по черзі. Кожен брифінг — один знімок для зали: один птах, один острів і шлях туди над водою."
+  },
+  "legs": [
+    {
+      "from": "FMEE",
+      "to": "FMEP",
+      "via": [{ "name": { "en": "Saint-Paul", "uk": "Сен-Поль" }, "lat": -21.01, "lon": 55.27 }],
+      "briefing": {
+        "en": "**Plate 1 — The tuit-tuit.** The airport at Saint-Denis bears the name of Roland Garros, born in the town in 1888, who in 1913 became the first pilot to fly across the Mediterranean. Claire's first portrait was taken before the flight even began: at dawn in the Roche Écrite forest above Saint-Denis, she photographed the Réunion cuckooshrike, the tuit-tuit, a small grey bird that survives only there. Now Ravi takes her along the dry west coast to Saint-Pierre, past the old capital Saint-Paul, with the walls of the Mafate and Cilaos cirques — part of a UNESCO World Heritage Site since 2010 — rising inland.\n\n*Navigation:* depart Roland Garros to the west and follow the coast at 1,500 ft, with the steep cliffs of the north-west coast on your left. Pass Saint-Paul and its bay, then continue south along the beaches and lagoons of the west coast to Saint-Pierre. Do not enter the cirques at low altitude: their walls rise above 2,000 m and cloud fills them by late morning. Pierrefonds lies on the coast west of Saint-Pierre.",
+        "uk": "**Знімок 1 — Туїт-туїт.** Аеропорт Сен-Дені носить ім'я Ролана Ґарроса, який народився в цьому місті 1888 року, а 1913-го першим перелетів через Середземне море. Перший портрет Клер зробила ще до польоту: на світанку в лісі Рош-Екріт над Сен-Дені вона сфотографувала реюньйонського шикачика, туїт-туїта, — маленьку сіру пташку, що живе лише там. Тепер Раві веде її вздовж сухого західного узбережжя до Сен-П'єра повз стару столицю Сен-Поль, а в глибині острова здіймаються стіни цирків Мафат і Сілаос — від 2010 року частини Світової спадщини ЮНЕСКО.\n\n*Навігація:* вилітайте з Ролан-Ґаррос на захід і йдіть уздовж берега на 1500 футах, тримаючи круті скелі північно-західного узбережжя ліворуч. Минайте Сен-Поль і його бухту, далі на південь уздовж пляжів і лагун західного берега до Сен-П'єра. Не заходьте в цирки на малій висоті: їхні стіни сягають понад 2000 м, а до пізнього ранку їх заповнюють хмари. Аеродром П'єрфон лежить на березі на захід від Сен-П'єра."
+      }
+    },
+    {
+      "from": "FMEP",
+      "to": "FIMP",
+      "via": [
+        {
+          "name": { "en": "Piton de la Fournaise", "uk": "Пітон-де-ла-Фурнез" },
+          "lat": -21.244,
+          "lon": 55.708
+        },
+        {
+          "name": {
+            "en": "Black River Gorges National Park",
+            "uk": "Національний парк Блек-Рівер-Горджес"
+          },
+          "lat": -20.4167,
+          "lon": 57.4167,
+          "q": "Q2421766"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 2 — The kestrel that came back.** Before leaving Réunion, Ravi flies Claire past Piton de la Fournaise, one of the most active volcanoes on Earth, its summit crater and fresh lava flows running down to the sea on the south-east coast. Then it is the open ocean to Mauritius. In the Black River Gorges the plate she wants is the Mauritius kestrel: in 1974 only four wild birds were known, and today, after decades of captive breeding and release, there are hundreds. A ranger has promised her a nest site on the cliffs.\n\n*Navigation:* depart Pierrefonds to the east and pass the Fournaise massif along its southern side at 9,500 ft — beside it, never over the active crater; check for eruption notices before flight. Then head east-north-east across the sea to Mauritius, about 100 NM of open water. Make landfall over the south-west coast and cross the Black River Gorges at 4,500 ft, then descend east to Sir Seewoosagur Ramgoolam International. Follow ATC instructions.",
+        "uk": "**Знімок 2 — Боривітер, що повернувся.** Перш ніж залишити Реюньйон, Раві пролітає з Клер повз Пітон-де-ла-Фурнез — один із найактивніших вулканів Землі: кратер на вершині й свіжі потоки лави, що стікають до моря на південно-східному узбережжі. Далі — відкритий океан до Маврикію. В ущелинах Блек-Рівер Клер шукає маврикійського боривітра: 1974 року в дикій природі знали лише чотирьох птахів, а сьогодні, після десятиліть розведення в неволі й випуску, їх сотні. Рейнджер пообіцяв показати їй гніздо на скелях.\n\n*Навігація:* вилітайте з П'єрфона на схід і обійдіть масив Фурнез з південного боку на 9500 футах — поруч, ніколи не над діючим кратером; перед вильотом перевірте повідомлення про виверження. Далі на схід-північний схід над морем до Маврикію — близько 100 миль відкритої води. Вийдіть на південно-західне узбережжя, перетніть ущелини Блек-Рівер на 4500 футах і знижуйтеся на схід до міжнародного аеропорту імені Сівусагура Рамгулама. Виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "FIMP",
+      "to": "FIMR",
+      "via": [
+        { "name": { "en": "Île aux Aigrettes", "uk": "Іль-о-Егрет" }, "lat": -20.42, "lon": 57.73 }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — The pink pigeon.** Just off the coast near the airport lies Île aux Aigrettes, a small coral island where conservationists removed rats and invasive plants and replanted the old coastal forest. Pink pigeons and Telfair's skinks live there again, and Claire's third plate — a pink pigeon on an ebony branch — was taken on the island the morning before this flight. Then comes the longest leg of the tour: more than 300 NM of open ocean to Rodrigues, the small, remote island where the solitaire once lived.\n\n*Navigation:* depart Plaisance to the east and fly over Île aux Aigrettes at 1,500 ft, then climb to a cruising level suited to your aircraft and set course east-north-east. There is nothing but sea until Rodrigues appears with its huge pale-blue lagoon. Plan fuel with generous reserves and check the trade-wind forecast; you will have a headwind component. Plaine Corail lies at the south-western tip of the island on coral limestone.",
+        "uk": "**Знімок 3 — Рожевий голуб.** Неподалік берега біля аеропорту лежить Іль-о-Егрет — маленький кораловий острів, де природоохоронці винищили щурів та інвазивні рослини й заново висадили давній прибережний ліс. Тут знову живуть рожеві голуби й сцинки Телфера, і третій знімок Клер — рожевий голуб на гілці ебенового дерева — зроблено на острові вранці перед цим польотом. А далі — найдовший етап туру: понад 300 миль відкритого океану до Родригесу, маленького віддаленого острова, де колись жив пустельник.\n\n*Навігація:* вилітайте з Плезансу на схід, пройдіть над Іль-о-Егрет на 1500 футах, потім наберіть ешелон, що пасує вашому літаку, і беріть курс на схід-північний схід. До самого Родригесу — тільки море, аж поки острів не з'явиться зі своєю величезною блідо-блакитною лагуною. Плануйте пальне з великим запасом і перевірте прогноз пасатів: буде зустрічна складова вітру. Аеропорт Плен-Кораль лежить на південно-західному краю острова на кораловому вапняку."
+      }
+    },
+    {
+      "from": "FIMR",
+      "to": "FIMP",
+      "via": [
+        {
+          "name": { "en": "Pieter Both", "uk": "Пітер-Бот" },
+          "lat": -20.1923,
+          "lon": 57.5552,
+          "q": "Q260580"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The fody and the fruit bat.** On Rodrigues the forests were almost all cut down, and by the late 20th century the Rodrigues fody and the Rodrigues warbler were down to a few pairs; replanting of native trees brought both back. Claire photographs a bright-orange male fody in the reserve on Grande Montagne, and at dusk the Rodrigues fruit bat, a large golden flying fox found nowhere else. In the 1690s a small group of French Huguenot settlers led by François Leguat lived here for two years and described the solitaire, already gone a century later. Then Ravi turns back west across the ocean.\n\n*Navigation:* depart Plaine Corail to the west and set course for Mauritius, now with a tailwind. Make landfall on the north-east coast and pass beside Pieter Both, the mountain with a boulder balanced on its summit, keeping well clear at 4,500 ft. Then turn south-east along the east side of the island to Plaisance and follow ATC instructions. Trade-wind showers often hang over the central plateau.",
+        "uk": "**Знімок 4 — Фоді й летюча лисиця.** На Родригесі ліси майже повністю вирубали, і наприкінці XX століття від родригеського фоді й родригеської очеретянки лишилося по кілька пар; висаджування місцевих дерев повернуло обидва види. Клер фотографує яскраво-помаранчевого самця фоді в заповіднику на Гранд-Монтань, а в сутінках — родригеську летючу лисицю, великого золотистого кажана, якого більше ніде немає. У 1690-х невеличка група французьких гугенотів на чолі з Франсуа Лега два роки жила тут і описала пустельника, якого через століття вже не стало. Тоді Раві повертає назад, на захід через океан.\n\n*Навігація:* вилітайте з Плен-Кораль на захід і беріть курс на Маврикій — тепер із попутним вітром. Вийдіть на північно-східне узбережжя й пройдіть поруч із Пітер-Ботом — горою з брилою, що балансує на вершині, — тримаючись подалі на 4500 футах. Далі поверніть на південний схід уздовж східного боку острова до Плезансу й виконуйте вказівки диспетчера. Над центральним плато часто висять пасатні зливи."
+      }
+    },
+    {
+      "from": "FIMP",
+      "to": "FMEE",
+      "via": [
+        {
+          "name": { "en": "Ganga Talao (Grand Bassin)", "uk": "Ганга-Талао (Гран-Бассен)" },
+          "lat": -20.4181,
+          "lon": 57.4919,
+          "q": "Q2338515"
+        },
+        {
+          "name": { "en": "Le Morne Brabant", "uk": "Ле-Морн-Брабан" },
+          "lat": -20.456,
+          "lon": 57.313
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The echo parakeet, and home.** The last portrait is the echo parakeet, the only surviving native parrot of the Mascarenes, which fell to around a dozen birds in the 1980s and now numbers in the hundreds. Claire finds a pair near Grand Bassin, the sacred crater lake of the Hindu community, where every year pilgrims walk to the water for Maha Shivaratri. Her final frame of the trip is Le Morne Brabant, the great basalt rock on the south-west tip of Mauritius, a UNESCO World Heritage Site that remembers the escaped slaves who found refuge on its slopes. Then Ravi turns west, and the clouds over Réunion's peaks rise out of the sea ahead.\n\n*Navigation:* depart Plaisance to the west and climb over the central plateau to Grand Bassin at 4,500 ft. Continue south-west to Le Morne and circle the rock offshore, then set course west across about 100 NM of open sea to Réunion. Arrive over the north-east coast and contact Roland Garros early; the mountains behind Saint-Denis rise steeply and are often covered in cloud.",
+        "uk": "**Знімок 5 — Маврикійський папуга, і додому.** Останній портрет — маврикійський кільчастий папуга, єдиний уцілілий місцевий папуга Маскаренів: у 1980-х їх лишалося близько дюжини, а тепер — сотні. Клер знаходить пару біля Гран-Бассена, священного кратерного озера індуїстської громади, куди щороку на свято Маха-Шиваратрі йдуть паломники. Останній кадр подорожі — Ле-Морн-Брабан, велика базальтова скеля на південно-західному краю Маврикію, пам'ятка Світової спадщини ЮНЕСКО, що зберігає пам'ять про втікачів-невільників, які знаходили прихисток на її схилах. Тоді Раві повертає на захід, і попереду з моря постають хмари над вершинами Реюньйону.\n\n*Навігація:* вилітайте з Плезансу на захід і набирайте висоту над центральним плато до Гран-Бассена на 4500 футах. Далі на південний захід до Ле-Морна й покружляйте над скелею з боку моря, потім беріть курс на захід — близько 100 миль відкритого моря до Реюньйону. Виходьте на північно-східне узбережжя й заздалегідь зв'яжіться з Ролан-Ґаррос: гори за Сен-Дені здіймаються круто й часто сховані в хмарах."
+      }
+    }
+  ],
+  "sources": []
+}

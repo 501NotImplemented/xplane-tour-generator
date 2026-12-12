@@ -1,0 +1,178 @@
+{
+  "id": "world-vfr-eh",
+  "countries": ["MA", "EH", "MR", "SN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Atlantic Sahara: The Southern Mail",
+    "uk": "Атлантична Сахара: Південна пошта"
+  },
+  "summary": {
+    "en": "Two pilots carry a sack of letters down the old route of the Aéropostale, the airline of Mermoz, Guillaumet and Saint-Exupéry. Eleven legs from Essaouira along the Atlantic edge of the Sahara, past Cap Juby, Dakhla and the Banc d'Arguin, to Saint-Louis at the mouth of the Senegal river.",
+    "uk": "Двоє пілотів везуть мішок листів старим шляхом «Аеропосталі» — авіакомпанії Мермоза, Гійоме й Сент-Екзюпері. Одинадцять етапів від Ессувейри вздовж атлантичного краю Сахари, повз Кап-Джубі, Дахлу й Банк-д'Арген, до Сен-Луї в гирлі ріки Сенегал."
+  },
+  "story": {
+    "en": "In the 1920s the French airline of Pierre-Georges Latécoère, later called the Aéropostale, set out to carry mail from Toulouse to South America. The hardest stretch was the first one in Africa: from Morocco down to Senegal, along thousands of kilometres of empty coast between the Atlantic and the Sahara, in fragile single-engined biplanes. Its pilots became legends. Jean Mermoz, Henri Guillaumet and Antoine de Saint-Exupéry all flew this line, and from October 1927 Saint-Exupéry ran the lonely airstrip at Cap Juby — the desert he later turned into his first novel, *Southern Mail*, published in 1929.\n\nA century later, a small flying club in Agadir has collected letters for a celebration in Saint-Louis, the old southern end of the African line: notes from schoolchildren, postcards, a few envelopes stamped with drawings of biplanes. Inès, a ferry pilot who has flown deserts on three continents, offers to carry them. Her co-pilot is Youssef, a mechanic from the club who has read *Wind, Sand and Stars* so many times that the pages are falling out.\n\nThey will follow the old line as closely as today's airfields allow. From Essaouira and Agadir they fly south along the coast to the gates of the desert at Guelmim and Tan-Tan, then to Cap Juby, now the town of Tarfaya. South of there the coast has no airfields, so they swing inland across the desert plateaus to the airstrips of the interior, and return to the ocean at Dakhla, the old Villa Cisneros. Then come Nouadhibou, once Port-Étienne, the bird islands of the Banc d'Arguin, and finally the Senegal river and the bridge of Saint-Louis.\n\nEach leg is a stage of the mail. The legs are long, the trade wind blows hard, sand haze can hide the horizon, and fuel is never to be wasted. Fly them in order, keep the sea in sight whenever you can, and deliver the mail.",
+    "uk": "У 1920-х французька авіакомпанія П'єра-Жоржа Латекоера, згодом названа «Аеропосталь», узялася возити пошту з Тулузи до Південної Америки. Найтяжчим був перший африканський відтинок: від Марокко до Сенегалу, тисячі кілометрів порожнього узбережжя між Атлантикою і Сахарою, на тендітних одномоторних біпланах. Його пілоти стали легендами. Жан Мермоз, Анрі Гійоме й Антуан де Сент-Екзюпері — усі літали цією лінією, а з жовтня 1927 року Сент-Екзюпері очолював самотній аеродром у Кап-Джубі — пустелю, яку він згодом переніс у свій перший роман, «Південну пошту», що вийшов 1929 року.\n\nЧерез століття невеликий аероклуб в Агадірі зібрав листи для свята в Сен-Луї, колишньому південному кінці африканської лінії: записки школярів, листівки, кілька конвертів із намальованими біпланами. Інес, пілотеса-перегонниця, що літала над пустелями трьох континентів, береться їх доставити. Її другий пілот — Юсеф, механік із клубу, який перечитував «Планету людей» стільки разів, що сторінки вже випадають.\n\nВони йтимуть старою лінією так близько, як дозволяють нинішні аеродроми. З Ессувейри й Агадіра — на південь уздовж узбережжя до воріт пустелі в Гельмімі й Тан-Тані, тоді до Кап-Джубі, нині міста Тарфая. Південніше на узбережжі аеродромів немає, тож вони звертають углиб, через пустельні плато до смуг у глибині суходолу, і повертаються до океану в Дахлі, колишній Вілья-Сіснерос. Далі — Нуадібу, колишній Пор-Етьєн, пташині острови Банк-д'Арген і, нарешті, ріка Сенегал і міст Сен-Луї.\n\nКожен етап — відтинок поштової лінії. Етапи довгі, пасат дме сильно, піщаний серпанок може сховати обрій, а пальне не можна марнувати. Пролетіть їх по черзі, тримайте море в полі зору, коли тільки можна, і доставте пошту."
+  },
+  "legs": [
+    {
+      "from": "GMMI",
+      "to": "GMAA",
+      "via": [
+        {
+          "name": { "en": "Agadir Oufella kasbah", "uk": "Касба Агадір-Уфелла" },
+          "lat": 30.4253,
+          "lon": -9.6211
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 1 — Loading the sack.** Essaouira, the old Mogador, is a walled port town of white houses and blue boats, its medina a World Heritage Site, its ramparts lined with old cannon facing the Atlantic. The wind that makes it a capital of kitesurfing is the same trade wind that will push the crew south all the way to Senegal. Youssef stows the mail sack behind the seats. The coast runs south past argan forests and the high cape of Cap Ghir, where the Atlas mountains meet the sea, to Agadir; on the hill above its harbour stand the walls of the Agadir Oufella kasbah, all that remains of the old town after the earthquake of 1960.\n\n*Navigation:* follow the coast south from Essaouira, keeping the sea on your right; pass Cap Ghir and the bay of Agadir, circle the kasbah hill at 1,500 ft, then land at Inezgane south of the city. Cruise 2,500 ft. Stay clear of Agadir Al Massira traffic to the east.",
+        "uk": "**Етап 1 — Вантажимо мішок.** Ессувейра, давній Могадор, — портове місто за мурами з білими будинками й синіми човнами; його медина — пам'ятка Світової спадщини, а на мурах уздовж Атлантики стоять старі гармати. Вітер, що зробив його столицею кайтсерфінгу, — той самий пасат, який штовхатиме екіпаж на південь аж до Сенегалу. Юсеф кладе поштовий мішок за сидіння. Узбережжя тягнеться на південь повз арганові ліси й високий мис Кап-Гір, де Атлаські гори сходяться з морем, до Агадіра; на пагорбі над його гаванню стоять мури касби Агадір-Уфелла — усе, що лишилося від старого міста після землетрусу 1960 року.\n\n*Навігація:* з Ессувейри — на південь уздовж берега, море праворуч; пройдіть мис Кап-Гір і затоку Агадіра, опишіть коло над пагорбом касби на 1500 футах і сідайте в Інезгані на південь від міста. Крейсерська висота 2500 футів. Тримайтеся осторонь руху аеропорту Агадір-Аль-Масіра на сході."
+      }
+    },
+    {
+      "from": "GMAA",
+      "to": "GMAG",
+      "via": [
+        {
+          "name": { "en": "Souss-Massa National Park", "uk": "Національний парк Сус-Масса" },
+          "lat": 30.075,
+          "lon": -9.67,
+          "q": "Q784621"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 2 — The bald ibis.** South of Agadir the Souss-Massa National Park stretches along the coast between dunes, river mouths and steppe. It shelters the main wild colony of the northern bald ibis, a strange, dark, red-faced bird that has vanished from almost everywhere else in the world. Inès flies high and slow so as not to disturb the cliffs. Inland the Anti-Atlas rises in brown folds. Then the green fades: Guelmim, long known as the gate of the desert, was a great caravan town where traders and camel herders from the Sahara met the merchants of the north.\n\n*Navigation:* fly south along the coast from Inezgane over Souss-Massa at 2,000 ft or higher, then turn south-south-west, inland over the foothills of the Anti-Atlas, to Guelmim. Cruise 3,500 ft. Guelmim has a long paved runway; expect wind and dust in the afternoon.",
+        "uk": "**Етап 2 — Лисий ібіс.** На південь від Агадіра вздовж узбережжя між дюнами, гирлами річок і степом тягнеться Національний парк Сус-Масса. Він прихищає головну дику колонію лисого ібіса — дивного темного птаха з червоним обличчям, що зник майже звідусіль у світі. Інес летить високо й повільно, щоб не стривожити скелі. Углибині бурими складками підноситься Антиатлас. А тоді зелень блякне: Гельмім, здавна знаний як ворота пустелі, був великим караванним містом, де торговці й верблюдарі із Сахари зустрічалися з купцями півночі.\n\n*Навігація:* з Інезгані — на південь уздовж берега над Сус-Массою на 2000 футах або вище, тоді на південний південний захід, углиб над передгір'ями Антиатласу, до Гельміма. Крейсерська висота 3500 футів. У Гельмімі довга бетонна смуга; пополудні чекайте вітру й пилу."
+      }
+    },
+    {
+      "from": "GMAG",
+      "to": "GMAT",
+      "via": [{ "name": { "en": "Tan-Tan", "uk": "Тан-Тан" }, "lat": 28.438, "lon": -11.103 }],
+      "briefing": {
+        "en": "**Stage 3 — The gathering of tents.** The road and the crew turn south-west into the true desert, crossing the wide, usually dry valley of the Draa, the longest river of Morocco, which reaches the sea only in rare floods. Tan-Tan is a town of the nomads, and every year it hosts the Moussem of Tan-Tan, a great gathering of desert tribes with camel races, tents, poetry and music, recognised by UNESCO as part of the intangible heritage of humanity. Youssef points out the camels grazing on the hamada. The airfield, named after the white beach on the coast, lies just west of the town.\n\n*Navigation:* fly south-west from Guelmim over stony plateau, cross the Draa valley and follow the road to Tan-Tan; overfly the town at 1,500 ft above the ground and land west of it. Cruise 3,500 ft. Expect strong crosswinds from the north and possible sand haze.",
+        "uk": "**Етап 3 — Збори наметів.** Дорога й екіпаж повертають на південний захід, у справжню пустелю, перетинаючи широку, зазвичай суху долину Драа — найдовшої ріки Марокко, яка сягає моря лише в рідкісні повені. Тан-Тан — місто кочовиків, і щороку тут відбувається мусем Тан-Тану — велике зібрання пустельних племен із верблюжими перегонами, наметами, поезією й музикою, яке ЮНЕСКО визнало частиною нематеріальної спадщини людства. Юсеф показує верблюдів, що пасуться на гамаді. Аеродром, названий на честь білого пляжу на узбережжі, лежить трохи на захід від міста.\n\n*Навігація:* з Гельміма — на південний захід над кам'янистим плато, перетніть долину Драа й ідіть уздовж дороги до Тан-Тану; пройдіть над містом на 1500 футах над землею й сідайте на захід від нього. Крейсерська висота 3500 футів. Чекайте сильного бічного вітру з півночі й можливого піщаного серпанку."
+      }
+    },
+    {
+      "from": "GMAT",
+      "to": "GMML",
+      "via": [
+        {
+          "name": { "en": "Khenifiss lagoon", "uk": "Лагуна Хеніфіс" },
+          "lat": 27.972,
+          "lon": -12.37,
+          "q": "Q3302476"
+        },
+        {
+          "name": { "en": "Tarfaya (Cap Juby)", "uk": "Тарфая (Кап-Джубі)" },
+          "lat": 27.9386,
+          "lon": -12.9256
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 4 — The little prince's airfield.** The coast south-west of Tan-Tan is a line of cliffs, dunes and the long lagoon of Khenifiss, where flamingos and waders gather behind a barrier of sand. Then Cap Juby, today Tarfaya. Here, from October 1927, Saint-Exupéry was head of a tiny Aéropostale station between the sea and the sand: a hut, a fence, a few mechanics, and the job of rescuing pilots forced down in the desert. In the surf just off the beach stands the old trading post called Casa del Mar, and in the town a small monument recalls the mail planes. Inès makes a slow pass along the shore before heading south.\n\n*Navigation:* follow the coast south-west from Tan-Tan over the Khenifiss lagoon at 2,000 ft, continue along the shore to Tarfaya, then turn south-south-east inland to Laayoune. Long leg: cruise 3,500 ft and keep the sea on your right. Hassan I airport lies on the plateau east of the city.",
+        "uk": "**Етап 4 — Аеродром маленького принца.** Узбережжя на південний захід від Тан-Тану — це скелі, дюни й довга лагуна Хеніфіс, де за піщаним валом збираються фламінго й кулики. А тоді Кап-Джубі, нині Тарфая. Тут від жовтня 1927 року Сент-Екзюпері очолював крихітну станцію «Аеропосталі» між морем і піском: барак, огорожа, кілька механіків і обов'язок рятувати пілотів, що здійснили вимушену посадку в пустелі. У прибої біля самого пляжу стоїть стара торгова фортеця Каса-дель-Мар, а в місті невеликий пам'ятник нагадує про поштові літаки. Інес повільно проходить уздовж берега, перш ніж повернути на південь.\n\n*Навігація:* з Тан-Тану — на південний захід уздовж берега над лагуною Хеніфіс на 2000 футах, далі вздовж берега до Тарфаї, тоді на південний південний схід углиб суходолу до Лаюна. Етап довгий: крейсерська висота 3500 футів, море праворуч. Аеропорт Хасан I — на плато на схід від міста."
+      }
+    },
+    {
+      "from": "GMML",
+      "to": "GMMA",
+      "via": [
+        {
+          "name": { "en": "Laayoune and the Saguia el-Hamra", "uk": "Лаюн і Сегієт-ель-Хамра" },
+          "lat": 27.1536,
+          "lon": -13.2033
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 5 — The red river.** South of Laayoune the coast offers no airfield for hundreds of kilometres, so the crew does what the old pilots never could and turns inland. Laayoune lies on the banks of the Saguia el-Hamra, the \"red channel\", a wide dry riverbed that crosses the desert from the east and only rarely carries water to the sea. Inès follows it upstream over the flat, stony hamada, where the only shapes are the shadows of a few acacias and the tracks of camels. The sky is huge and empty. Youssef reads aloud from *Wind, Sand and Stars*, about the silence of the desert.\n\n*Navigation:* climb out of Laayoune, overfly the riverbed east of the city and follow the Saguia el-Hamra valley east to Smara. Cruise 4,500 ft. Few landmarks: hold your heading and keep track of time. Smara's long paved runway lies on the plateau; expect heat and dust devils.",
+        "uk": "**Етап 5 — Червона ріка.** На південь від Лаюна узбережжя на сотні кілометрів не має жодного аеродрому, тож екіпаж робить те, чого старі пілоти не могли, — звертає вглиб. Лаюн лежить на берегах Сегієт-ель-Хамри, «червоного русла» — широкого сухого річища, що перетинає пустелю зі сходу й лише зрідка доносить воду до моря. Інес іде ним угору над пласкою кам'янистою гамадою, де єдині обриси — тіні кількох акацій і сліди верблюдів. Небо величезне й порожнє. Юсеф уголос читає з «Планети людей» про тишу пустелі.\n\n*Навігація:* після зльоту з Лаюна пройдіть над річищем на схід від міста й ідіть долиною Сегієт-ель-Хамри на схід до Смари. Крейсерська висота 4500 футів. Орієнтирів мало: тримайте курс і стежте за часом. Довга бетонна смуга Смари лежить на плато; чекайте спеки й пилових вихорів."
+      }
+    },
+    {
+      "from": "GMMA",
+      "to": "GQPT",
+      "via": [{ "name": { "en": "Smara", "uk": "Смара" }, "lat": 26.7384, "lon": -11.6719 }],
+      "briefing": {
+        "en": "**Stage 6 — The northern fort.** From Smara the crew heads south across one of the emptiest landscapes they have ever seen: rock plateaus, dark hills rising like islands, and streaks of sand. Inès thinks of the Aéropostale pilots who were forced down in country like this with a broken engine and waited days for rescue, rationing their water. She checks the fuel twice. At the end of the leg lies Bir Moghrein, the northernmost town of Mauritania, which grew up around a desert fort once called Fort-Trinquet, near the wells that give it its name.\n\n*Navigation:* overfly Smara after take-off, then fly south over the stony plateau to Bir Moghrein. There are no reliable landmarks; use your heading, your timing and the GPS, and note your fuel at the halfway point. Cruise 4,500 ft. Bir Moghrein has a paved runway in open desert; expect strong wind and blowing sand.",
+        "uk": "**Етап 6 — Північний форт.** Зі Смари екіпаж бере курс на південь, через один із найпорожніших краєвидів, які вони будь-коли бачили: кам'яні плато, темні пагорби, що здіймаються, мов острови, і смуги піску. Інес думає про пілотів «Аеропосталі», які з поламаним двигуном сідали в такому краї й днями чекали на порятунок, ощадячи воду. Вона двічі перевіряє пальне. Наприкінці етапу — Бір-Могрейн, найпівнічніше місто Мавританії, що виросло довкола пустельного форту, колись званого Фор-Тренке, біля криниць, які дали йому назву.\n\n*Навігація:* після зльоту пройдіть над Смарою, тоді на південь над кам'янистим плато до Бір-Могрейна. Надійних орієнтирів немає: тримайте курс, стежте за часом і GPS, на півдорозі запишіть залишок пального. Крейсерська висота 4500 футів. У Бір-Могрейні бетонна смуга серед відкритої пустелі; чекайте сильного вітру й піщаної завірюхи."
+      }
+    },
+    {
+      "from": "GQPT",
+      "to": "XGS0002",
+      "via": [
+        { "name": { "en": "Bir Moghrein", "uk": "Бір-Могрейн" }, "lat": 25.2333, "lon": -11.62 }
+      ],
+      "briefing": {
+        "en": "**Stage 7 — Turning back to the sea.** Now the route bends west again, back towards the Atlantic. Below, the plateau is cut by dry valleys and scattered with rocky ridges; in the low morning sun every stone throws a long shadow, and by noon the whole land turns white with glare. Youssef spots a line of camels walking in single file, the first living thing for an hour. Inès points the nose at the horizon where, somewhere beyond the haze, the ocean waits. The night stop is at Oum Dreyga, a lonely airstrip in the middle of the desert.\n\n*Navigation:* fly west-south-west from Bir Moghrein over the open desert to Oum Dreyga. No landmarks of note: navigate by heading, time and GPS, and keep a generous fuel reserve. Cruise 4,500 ft. Oum Dreyga's runway is paved, about 2,000 m, in open desert; strong thermals in the afternoon.",
+        "uk": "**Етап 7 — Назад до моря.** Тепер маршрут знову вигинається на захід, до Атлантики. Унизу плато порізане сухими долинами й поцятковане скелястими гребенями; у низькому ранковому сонці кожен камінь кидає довгу тінь, а опівдні вся земля біліє від сліпучого світла. Юсеф помічає вервечку верблюдів, що йдуть один за одним, — першу живу істоту за годину. Інес спрямовує ніс літака на обрій, де десь за серпанком чекає океан. Нічна зупинка — в Умм-Дрейзі, самотній смузі посеред пустелі.\n\n*Навігація:* з Бір-Могрейна — на захід південний захід над відкритою пустелею до Умм-Дрейги. Помітних орієнтирів немає: ідіть за курсом, часом і GPS і майте щедрий запас пального. Крейсерська висота 4500 футів. Смуга Умм-Дрейги бетонна, близько 2000 м, серед відкритої пустелі; пополудні сильні термічні потоки."
+      }
+    },
+    {
+      "from": "XGS0002",
+      "to": "GMMH",
+      "via": [
+        { "name": { "en": "Bay of Dakhla", "uk": "Затока Дахла" }, "lat": 23.78, "lon": -15.82 }
+      ],
+      "briefing": {
+        "en": "**Stage 8 — Villa Cisneros.** The plateau slopes down towards the sea, and suddenly there it is: a long blue lagoon behind a thin finger of land, the peninsula of Dakhla. In the days of the Aéropostale this was Villa Cisneros, a small fort and a landing ground, one of the few places on this coast where a mail plane could refuel in safety. Today the calm, shallow bay is one of the best places in the world for kitesurfing, and oysters are farmed in its clear water. Inès crosses the bay low enough to see the kites, and lands on the peninsula to the sound of Youssef cheering.\n\n*Navigation:* fly west-south-west from Oum Dreyga over the desert to the coast, cross the Bay of Dakhla at 1,500 ft and land on the peninsula. Long leg: cruise 4,500 ft until the coast. Dakhla's runway is in the town; expect a strong, steady north wind.",
+        "uk": "**Етап 8 — Вілья-Сіснерос.** Плато спускається до моря, і раптом ось вона: довга синя лагуна за тонким пальцем суходолу — півострів Дахла. За часів «Аеропосталі» тут був Вілья-Сіснерос — невеликий форт і посадковий майданчик, одне з небагатьох місць на цьому узбережжі, де поштовий літак міг безпечно дозаправитися. Сьогодні спокійна мілка затока — одне з найкращих у світі місць для кайтсерфінгу, а в її прозорій воді вирощують устриць. Інес перетинає затоку так низько, щоб видно було кайти, і сідає на півострові під радісні вигуки Юсефа.\n\n*Навігація:* з Умм-Дрейги — на захід південний захід над пустелею до узбережжя, перетніть затоку Дахла на 1500 футах і сідайте на півострові. Етап довгий: до узбережжя крейсерська висота 4500 футів. Смуга Дахли в межах міста; чекайте сильного рівного північного вітру."
+      }
+    },
+    {
+      "from": "GMMH",
+      "to": "GQPP",
+      "via": [
+        {
+          "name": { "en": "Dakhla (old Villa Cisneros)", "uk": "Дахла (давній Вілья-Сіснерос)" },
+          "lat": 23.705,
+          "lon": -15.937
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 9 — The longest stage.** The longest leg of the journey follows the coast where the old mail planes flew: endless beaches, cliffs, and the dunes marching down to the surf, with no town and no runway for well over a hundred miles. Inès climbs for range and keeps the shoreline under the right wing, as the Aéropostale pilots did when the compass and the coast were all they had. At the end a long peninsula reaches south into the ocean: Cap Blanc, where one of the last colonies of Mediterranean monk seals lives in the caves, and on its sheltered side Nouadhibou, once Port-Étienne, where the iron-ore trains from the desert end their journey.\n\n*Navigation:* overfly Dakhla after take-off and follow the coast south-south-west to the Cap Blanc peninsula; Nouadhibou airport lies on its eastern side. Cruise 4,500 ft, ideally offshore of the cliffs. Plan fuel carefully: this leg is close to 180 NM with no alternate.",
+        "uk": "**Етап 9 — Найдовший відтинок.** Найдовший етап мандрівки йде узбережжям, над яким літали старі поштові літаки: нескінченні пляжі, кручі й дюни, що сходять до самого прибою, і на понад сотню миль — жодного міста, жодної смуги. Інес набирає висоту заради дальності й тримає берегову лінію під правим крилом, як пілоти «Аеропосталі», коли все, що вони мали, — компас і берег. Наприкінці довгий півострів простягається на південь в океан: Кап-Блан, де в печерах живе одна з останніх колоній середземноморського тюленя-монаха, а на його захищеному боці — Нуадібу, колишній Пор-Етьєн, де закінчують свій шлях поїзди із залізною рудою з пустелі.\n\n*Навігація:* після зльоту пройдіть над Дахлою й ідіть уздовж берега на південний південний захід до півострова Кап-Блан; аеропорт Нуадібу — на його східному боці. Крейсерська висота 4500 футів, бажано над морем, осторонь круч. Ретельно сплануйте пальне: етап близько 180 морських миль без запасного аеродрому."
+      }
+    },
+    {
+      "from": "GQPP",
+      "to": "GQNO",
+      "via": [
+        {
+          "name": { "en": "Tidra Island, Banc d'Arguin", "uk": "Острів Тідра, Банк-д'Арген" },
+          "lat": 19.7417,
+          "lon": -16.4005,
+          "q": "Q2299220"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 10 — The birds and the Medusa.** South of Nouadhibou the coast dissolves into the Banc d'Arguin, a vast shallow sea of sandbanks, islands and mudflats where the desert meets the ocean. It is a World Heritage Site and one of the most important places in the world for migrating shorebirds, millions of which spend the winter here; the Imraguen fishermen still sail its channels. On these banks, in July 1816, the French frigate *Méduse* ran aground — the disaster painted by Géricault in *The Raft of the Medusa*. Inès crosses the bank high above the birds, past the island of Tidra, then follows the dunes south to Nouakchott.\n\n*Navigation:* fly south-east from Nouadhibou across the bay, then south over the Banc d'Arguin past Tidra at 3,000 ft or higher — do not fly low over the bird colonies. Continue along the coast to Nouakchott. Cruise 3,500 ft. Long leg; Nouakchott-Oumtounsy lies north of the city.",
+        "uk": "**Етап 10 — Птахи й «Медуза».** На південь від Нуадібу узбережжя розчиняється в Банк-д'Арген — величезному мілкому морі піщаних мілин, островів і обмілин, де пустеля зустрічається з океаном. Це пам'ятка Світової спадщини й одне з найважливіших у світі місць для мігрувальних куликів: мільйони з них зимують тут, а рибалки-імрагени досі ходять його протоками під вітрилом. На цих мілинах у липні 1816 року сів на мілину французький фрегат «Медуза» — катастрофа, яку Жеріко зобразив у «Плоті „Медузи“». Інес перетинає банку високо над птахами, повз острів Тідра, тоді вздовж дюн на південь до Нуакшота.\n\n*Навігація:* з Нуадібу — на південний схід через затоку, тоді на південь над Банк-д'Арген повз Тідру на 3000 футах або вище — не пролітайте низько над пташиними колоніями. Далі вздовж берега до Нуакшота. Крейсерська висота 3500 футів. Етап довгий; аеропорт Нуакшот-Умтунсі — на північ від міста."
+      }
+    },
+    {
+      "from": "GQNO",
+      "to": "GOSS",
+      "via": [
+        {
+          "name": { "en": "Diawling National Park", "uk": "Національний парк Діаулінг" },
+          "lat": 16.4167,
+          "lon": -16.35,
+          "q": "Q1209241"
+        }
+      ],
+      "briefing": {
+        "en": "**Stage 11 — The end of the line.** The last stage follows the long straight beach south, where fishing pirogues are hauled up on the sand in rows. Then the desert gives way to green: Diawling, on the delta of the Senegal river, is a park of floodplains and lagoons full of pelicans and flamingos. Across the river lies Saint-Louis, the old capital of Senegal, a town of colonial houses on a narrow island linked to the mainland by the iron Faidherbe bridge. From here, on 12 May 1930, Jean Mermoz took off in a seaplane and crossed the South Atlantic to Natal in Brazil with the mail. Inès hands over the sack. The letters have arrived.\n\n*Navigation:* fly south along the coast from Nouakchott, pass over Diawling at 2,000 ft without disturbing the birds, cross the Senegal river and land at Saint-Louis, north of the town. Cruise 3,000 ft. Expect sea breeze and haze; Saint-Louis is in Senegal — plan the border crossing.",
+        "uk": "**Етап 11 — Кінець лінії.** Останній етап іде на південь уздовж довгого рівного пляжу, де рядами витягнуті на пісок рибальські піроги. А тоді пустеля поступається зелені: Діаулінг у дельті ріки Сенегал — парк заплав і лагун, повних пеліканів і фламінго. За рікою лежить Сен-Луї, давня столиця Сенегалу, — місто колоніальних будинків на вузькому острові, з'єднаному з материком залізним мостом Федерба. Звідси 12 травня 1930 року Жан Мермоз злетів на гідролітаку й перетнув Південну Атлантику до Наталя в Бразилії з поштою. Інес передає мішок. Листи прибули.\n\n*Навігація:* з Нуакшота — на південь уздовж берега, пройдіть над Діаулінгом на 2000 футах, не тривожачи птахів, перетніть ріку Сенегал і сідайте в Сен-Луї на північ від міста. Крейсерська висота 3000 футів. Чекайте морського бризу й серпанку; Сен-Луї — у Сенегалі, сплануйте перетин кордону."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+    "https://en.wikipedia.org/wiki/Courrier_sud_(novel)"
+  ]
+}

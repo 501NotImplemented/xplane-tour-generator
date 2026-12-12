@@ -1,0 +1,153 @@
+{
+  "id": "world-vfr-mr",
+  "countries": ["MR", "SN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Mauritania: The Southern Mail Flies Again",
+    "uk": "Мавританія: Південна пошта летить знову"
+  },
+  "summary": {
+    "en": "A century after the Aéropostale pilots landed at Port-Étienne, a class of schoolchildren in Nouadhibou writes letters to pupils across Mauritania, and an air-taxi pilot agrees to carry them. Eleven legs of desert mail: the bird islands of Banc d'Arguin, the Senegal River, the Road of Hope, the ancient caravan towns of Tichitt and the Adrar, and the iron mountain of Zouérat.",
+    "uk": "Через століття після того, як пілоти «Аеропосталі» сідали в Порт-Етьєні, клас школярів у Нуадібу пише листи учням по всій Мавританії, а пілот повітряного таксі погоджується їх доставити. Одинадцять етапів пустельної пошти: пташині острови Банк-д'Арген, річка Сенегал, Дорога надії, давні караванні міста Тішит і Адрар та залізна гора Зуерата."
+  },
+  "story": {
+    "en": "In the 1920s Nouadhibou was called Port-Étienne, and it was a lonely, vital stop on one of the bravest air routes ever flown. The pilots of the Aéropostale carried mail from Toulouse down the coast of Africa to Dakar in open-cockpit biplanes, across a desert where a forced landing could mean days of waiting. One of them, Antoine de Saint-Exupéry, turned that life into his first novel, *Southern Mail* (1929).\n\nAminetou teaches history at a school in Nouadhibou, and every year she tells her pupils about the mail planes. This year the class asks a question she cannot answer: *who would we write to, if we had a plane?* The answer becomes a project. The children write letters to schools in eleven towns across the country — about the sea, the port, the trains of iron ore, the seals of Cap Blanc — and Aminetou's cousin Sidi, who flies a small air-taxi out of Nouakchott, agrees to deliver them by air, the old way.\n\nThe mailbag is canvas, stencilled *Courrier Sud* in Aminetou's careful letters. The route follows the coast south past the bird islands of Banc d'Arguin to the capital, crosses to the Senegal River and follows it upstream, then turns east along the Road of Hope towards the Sahel. From there it climbs north to the stone towns of Tichitt and Tidjikja, crosses the Adrar plateau to Atar and ends beneath Kediet ej Jill, the iron mountain where the great ore trains begin their journey back to Nouadhibou.\n\nEvery stop has a sealed envelope, and every school writes back. Fly the eleven legs in order, watch the sand haze, and keep the mailbag dry.",
+    "uk": "У 1920-х Нуадібу називався Порт-Етьєн, і це була самотня, життєво важлива зупинка на одному з найсміливіших повітряних маршрутів в історії. Пілоти «Аеропосталі» возили пошту з Тулузи вздовж узбережжя Африки до Дакара на біпланах із відкритою кабіною, над пустелею, де вимушена посадка могла означати дні очікування. Один із них, Антуан де Сент-Екзюпері, перетворив це життя на свій перший роман — «Південна пошта» (1929).\n\nАмінету викладає історію в школі в Нуадібу й щороку розповідає учням про поштові літаки. Цього року клас ставить запитання, на яке вона не має відповіді: *кому б ми написали, якби мали літак?* Відповідь стає проєктом. Діти пишуть листи до шкіл в одинадцяти містах по всій країні — про море, порт, потяги із залізною рудою, тюленів Кап-Блану, — а двоюрідний брат Амінету Сіді, який літає на маленькому повітряному таксі з Нуакшота, погоджується доставити їх повітрям, по-старому.\n\nПоштовий мішок — брезентовий, з написом *Courrier Sud*, старанно виведеним рукою Амінету. Маршрут іде узбережжям на південь повз пташині острови Банк-д'Арген до столиці, перетинає країну до річки Сенегал і підіймається вгору її течією, тоді повертає на схід уздовж Дороги надії до Сахелю. Звідти він здіймається на північ до кам'яних міст Тішит і Тіджикжа, перетинає плато Адрар до Атара й закінчується під Кедіет-ель-Джіль — залізною горою, звідки великі рудні потяги вирушають назад до Нуадібу.\n\nНа кожній зупинці чекає запечатаний конверт, і кожна школа пише у відповідь. Пролетіть одинадцять етапів по черзі, стежте за піщаним серпанком і бережіть мішок від вологи."
+  },
+  "legs": [
+    {
+      "from": "GQPP",
+      "to": "GQNO",
+      "via": [
+        {
+          "name": { "en": "Tidra", "uk": "Тідра" },
+          "lat": 19.7417,
+          "lon": -16.4005,
+          "q": "Q2299220"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 1 — From the seals' cape.** The first letters are for the capital, and the pupils have written about home: the fishing harbour, the ore port, and the rare monk seals that still live in the caves of Cap Blanc. Sidi takes off from the same airfield where the Aéropostale biplanes refuelled a century ago and turns south along the coast. Soon the shore breaks up into the shallows and islands of Banc d'Arguin National Park, a UNESCO World Heritage Site since 1989, where millions of migrating shorebirds spend the winter and Imraguen fishermen still sail small boats. Tidra is the largest of its islands.\n\n*Navigation:* a long coastal leg — check fuel and wind before departure. Fly south-east from Nouadhibou along the coast over the Banc d'Arguin and pass over Tidra Island, then follow the shore south to Nouakchott. Cruise 1,500 ft over the water and the park; do not descend low over the bird colonies. Nouakchott–Oumtounsy is a large airport north of the city.",
+        "uk": "**Лист 1 — З мису тюленів.** Перші листи — до столиці, і учні написали про дім: рибальську гавань, рудний порт і рідкісних тюленів-монахів, що досі живуть у печерах Кап-Блану. Сіді злітає з того самого аеродрому, де століття тому заправлялися біплани «Аеропосталі», і повертає на південь уздовж узбережжя. Невдовзі берег розсипається на мілини й острови національного парку Банк-д'Арген — з 1989 року він у Списку світової спадщини ЮНЕСКО: тут зимують мільйони перелітних куликів, а рибалки-імрагени досі ходять під вітрилом на невеликих човнах. Тідра — найбільший із його островів.\n\n*Навігація:* довгий прибережний етап — перед вильотом перевірте пальне й вітер. Летіть на південний схід від Нуадібу вздовж узбережжя над Банк-д'Арген, пройдіть над островом Тідра, далі берегом на південь до Нуакшота. Над водою й парком 1500 футів; не знижуйтеся над пташиними колоніями. Нуакшот-Умтунсі — великий аеропорт на північ від міста."
+      }
+    },
+    {
+      "from": "GQNO",
+      "to": "XGO0004",
+      "via": [{ "name": { "en": "Rosso", "uk": "Россо" }, "lat": 16.5128, "lon": -15.805 }],
+      "briefing": {
+        "en": "**Letter 2 — Across the river.** Nouakchott was built as the new capital from 1958, on open dunes near the sea; the pupils' letter to a school here asks how a city can grow so fast. Sidi picks up the reply and turns south across the sand towards the Senegal River, the green border between the desert and the Sahel. At Rosso the ferry crosses the river between the twin towns on each bank. A few miles upstream lies Richard Toll in Senegal, named after the garden a French gardener laid out here in the 19th century, and today surrounded by sugar-cane fields.\n\nThis envelope is addressed to the pupils' pen-friends on the other bank.\n\n*Navigation:* fly south-south-east from Nouakchott over dunes and the coastal plain to Rosso on the river, then turn east along the south bank to Richard Toll. Cruise 2,000 ft. Richard Toll's paved strip is about 1,500 m, beside the town and the plantations; expect dust and crop-spraying traffic.",
+        "uk": "**Лист 2 — За ріку.** Нуакшот будували як нову столицю з 1958 року — на відкритих дюнах біля моря; лист учнів до тутешньої школи питає, як місто може рости так швидко. Сіді забирає відповідь і повертає на південь через піски до річки Сенегал — зеленого кордону між пустелею й Сахелем. У Россо пором перетинає річку між містами-близнюками на обох берегах. За кілька миль вище за течією, вже в Сенегалі, лежить Рішар-Толль — названий на честь саду, який розбив тут у XIX столітті французький садівник, а нині оточений плантаціями цукрової тростини.\n\nЦей конверт адресовано друзям по листуванню з того берега.\n\n*Навігація:* летіть на південь-південний схід від Нуакшота над дюнами й прибережною рівниною до Россо на річці, потім поверніть на схід уздовж південного берега до Рішар-Толля. Крейсерська висота 2000 футів. Бетонна смуга Рішар-Толля — близько 1500 м, біля міста й плантацій; очікуйте пилу й сільськогосподарської авіації."
+      }
+    },
+    {
+      "from": "XGO0004",
+      "to": "XGO0005",
+      "via": [{ "name": { "en": "Dagana", "uk": "Дагана" }, "lat": 16.5106, "lon": -15.5035 }],
+      "briefing": {
+        "en": "**Letter 3 — The river trading post.** Upstream the Senegal River coils between flood plains and fields of rice. For centuries it was the great road of the region: boats carried gum arabic, grain and cloth between the coast and the interior, and trading towns grew up along the banks — Dagana, and then Podor, with its old fort and its long riverside quay. Podor sits at the western end of a long island between two arms of the river.\n\nThe letter for Podor is the shortest of all: the pupil who wrote it simply asks *what is it like to live on a river?*\n\n*Navigation:* a short leg. Follow the river east from Richard Toll, pass the town of Dagana on the south bank, and continue along the meanders to Podor. Cruise 1,500 ft; the river is the only line you need. Podor's paved strip lies close to the town; watch for birds over the wetlands.",
+        "uk": "**Лист 3 — Річкова факторія.** Вище за течією Сенегал звивається між заплавами й рисовими полями. Століттями ця річка була головною дорогою краю: човни возили гуміарабік, зерно й тканини між узбережжям і глибинкою, а на берегах виростали торгові містечка — Дагана, а за нею Подор зі старим фортом і довгою набережною. Подор стоїть на західному краю довгого острова між двома рукавами річки.\n\nЛист до Подора найкоротший з усіх: учень, що його писав, просто питає: *як це — жити на річці?*\n\n*Навігація:* короткий етап. Ідіть уздовж річки на схід від Рішар-Толля, минайте містечко Дагана на південному березі й продовжуйте вздовж меандрів до Подора. Крейсерська висота 1500 футів; річка — єдина лінія, яка вам потрібна. Бетонна смуга Подора — поблизу міста; над водно-болотними угіддями стежте за птахами."
+      }
+    },
+    {
+      "from": "XGO0005",
+      "to": "GQNK",
+      "via": [{ "name": { "en": "Boghé", "uk": "Боге" }, "lat": 16.59, "lon": -14.27 }],
+      "briefing": {
+        "en": "**Letter 4 — Back to the north bank.** From Podor the route crosses the river back into Mauritania and follows it upstream past the town of Boghé to Kaédi, the capital of the Gorgol region. This is farming country: after the rains the river floods its plain, and when the water falls back the farmers plant in the wet soil, as they have done for generations. From the air the fields form long green bands parallel to the water.\n\nAt Kaédi the headmaster has prepared a surprise — a reply written by the whole school on one long roll of paper. It barely fits into the mailbag.\n\n*Navigation:* fly east from Podor along the river, crossing to the north bank, past Boghé, and continue to Kaédi. Cruise 2,000 ft. Kaédi's paved runway lies outside the town near the river; in the dry season expect strong heat and turbulence after midday.",
+        "uk": "**Лист 4 — Назад на північний берег.** Від Подора маршрут перетинає річку назад у Мавританію й підіймається вгору її течією повз містечко Боге до Каеді, столиці регіону Горгол. Це хліборобський край: після дощів річка заливає свою заплаву, а коли вода спадає, селяни сіють у вологу землю, як робили це поколіннями. З повітря поля лягають довгими зеленими смугами вздовж води.\n\nУ Каеді директор школи приготував сюрприз — відповідь, написану всією школою на одному довгому сувої паперу. Вона ледве вміщується в поштовий мішок.\n\n*Навігація:* летіть на схід від Подора вздовж річки, перейдіть на північний берег, минайте Боге й продовжуйте до Каеді. Крейсерська висота 2000 футів. Бетонна смуга Каеді лежить за містом біля річки; у сухий сезон після полудня очікуйте сильної спеки й бовтанки."
+      }
+    },
+    {
+      "from": "GQNK",
+      "to": "GQNS",
+      "via": [{ "airport": "GOTB", "action": "low-pass", "lat": 14.8667, "lon": -12.4833 }],
+      "briefing": {
+        "en": "**Letter 5 — Three countries on one river.** The river leads on south-east to where Mauritania, Senegal and Mali almost meet. On the Senegalese bank lies Bakel, an old river post with a 19th-century French fort on the hill above the water, and Sidi flies a low pass over its airstrip so that the pupils' photograph of the fort can be checked against the real thing. Then he turns back north across the river to Sélibaby, capital of Guidimakha, the greenest corner of Mauritania, where baobabs and acacias replace the dunes.\n\n*Navigation:* follow the Senegal River south-east from Kaédi to Bakel and make a low pass over the strip without landing, then cross the river north-east to Sélibaby. Cruise 2,500 ft; low rocky hills appear around Sélibaby. Sélibaby's paved runway lies outside the town.",
+        "uk": "**Лист 5 — Три країни на одній річці.** Річка веде далі на південний схід — туди, де майже сходяться Мавританія, Сенегал і Малі. На сенегальському березі лежить Бакель, старий річковий пост із французьким фортом XIX століття на пагорбі над водою, і Сіді проходить над його смугою на малій висоті, щоб звірити учнівське фото форту з оригіналом. Потім він повертає на північ через річку до Селібабі, столиці Гідімахи — найзеленішого куточка Мавританії, де баобаби й акації заступають дюни.\n\n*Навігація:* ідіть уздовж річки Сенегал на південний схід від Каеді до Бакеля й пройдіть над смугою без посадки, потім перетніть річку на північний схід до Селібабі. Крейсерська висота 2500 футів; довкола Селібабі з'являються низькі скелясті пагорби. Бетонна смуга Селібабі — за містом."
+      }
+    },
+    {
+      "from": "GQNS",
+      "to": "GQNF",
+      "via": [{ "name": { "en": "Kankossa", "uk": "Канкосса" }, "lat": 15.9372, "lon": -11.5208 }],
+      "briefing": {
+        "en": "**Letter 6 — The bead makers.** North of Sélibaby the green fades into Sahel savanna and then into the sandstone hills of the Assaba. Sidi passes the small town of Kankossa and reaches Kiffa, a crossroads town on the Road of Hope. Kiffa is famous across West Africa for its beads, made by women from powdered glass, painted grain by grain into tiny patterns and fired in the embers. The pupils in Nouadhibou have asked for a photograph of a Kiffa bead, and the reply envelope comes back heavier than expected: there is a real one inside.\n\n*Navigation:* fly north-north-east from Sélibaby over open savanna to Kankossa, then north to Kiffa. Cruise 3,000 ft; the Assaba hills rise to the west of Kiffa. Kiffa's paved runway lies on the edge of town; sand haze can reduce visibility, especially with an easterly wind.",
+        "uk": "**Лист 6 — Майстрині намиста.** На північ від Селібабі зелень блякне в саванах Сахелю, а далі — в пісковикових пагорбах Ассаби. Сіді минає містечко Канкосса й долітає до Кіффи — міста на перехресті Дороги надії. Кіффа славиться на всю Західну Африку своїм намистом: жінки роблять його зі скляного порошку, зернятко до зернятка розписуючи дрібними візерунками, і випалюють у жаринах. Учні з Нуадібу попросили фото намистини з Кіффи — і конверт-відповідь повертається важчим, ніж очікували: всередині справжня.\n\n*Навігація:* летіть на північ-північний схід від Селібабі над відкритою саваною до Канкосси, потім на північ до Кіффи. Крейсерська висота 3000 футів; на захід від Кіффи здіймаються пагорби Ассаби. Бетонна смуга Кіффи — на околиці міста; піщаний серпанок може погіршувати видимість, особливо при східному вітрі."
+      }
+    },
+    {
+      "from": "GQNF",
+      "to": "GQNA",
+      "via": [{ "name": { "en": "Tintane", "uk": "Тінтан" }, "lat": 16.384, "lon": -10.1624 }],
+      "briefing": {
+        "en": "**Letter 7 — The Road of Hope.** From Kiffa the Road of Hope runs east across the Sahel. Built in the 1970s and 1980s, it links Nouakchott with Néma, more than a thousand kilometres away, and towns, markets and wells have grown up along it like beads on a string. Sidi follows the black line of asphalt past Tintane to Aïoun el Atrouss, capital of the Hodh el Gharbi, where low rocky hills rise from the sand.\n\nThe children of Aïoun write back about the road itself: everything that reaches their town — letters, teachers, medicines, visitors — comes along it.\n\n*Navigation:* follow the Road of Hope east from Kiffa through Tintane to Aïoun el Atrouss. Cruise 2,500 ft; the road is the best line in a featureless landscape. Aïoun's paved runway lies near the town among rocky outcrops; check the wind, which often blows sand across the runway in the afternoon.",
+        "uk": "**Лист 7 — Дорога надії.** Від Кіффи Дорога надії біжить на схід через Сахель. Збудована в 1970–1980-х, вона з'єднує Нуакшот із Немою за понад тисячу кілометрів, і вздовж неї, мов намистини на нитці, виросли містечка, ринки й колодязі. Сіді йде вздовж чорної стрічки асфальту повз Тінтан до Аюн-ель-Атрусу, столиці Ход-ель-Гарбі, де з піску здіймаються низькі скелясті пагорби.\n\nДіти Аюна пишуть у відповідь про саму дорогу: усе, що потрапляє до їхнього міста, — листи, вчителі, ліки, гості, — приходить нею.\n\n*Навігація:* ідіть уздовж Дороги надії на схід від Кіффи через Тінтан до Аюн-ель-Атрусу. Крейсерська висота 2500 футів; у безликому краєвиді дорога — найкращий орієнтир. Бетонна смуга Аюна лежить біля міста серед скельних виходів; перевірте вітер — по обіді він часто несе пісок через смугу."
+      }
+    },
+    {
+      "from": "GQNA",
+      "to": "XGQ0002",
+      "via": [
+        {
+          "name": { "en": "Aoukar Depression", "uk": "Западина Аукар" },
+          "lat": 17.6928,
+          "lon": -9.5369
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 8 — The town at the cliff.** Now the route leaves every road behind. North of Aïoun lies the Aoukar, a vast sandy basin, and on its far side rises the long escarpment of the Dhar Tichitt. At its foot stands Tichitt, one of the four ancient caravan towns of Mauritania — with Ouadane, Chinguetti and Oualata — inscribed together on the UNESCO World Heritage List in 1996. Along the cliffs archaeologists have found the remains of stone villages around four thousand years old, some of the oldest in West Africa.\n\nThe school in Tichitt is small, and its reply is written in beautiful Arabic calligraphy. Aminetou will frame it.\n\n*Navigation:* navigate by heading and time across the Aoukar — there are no reliable landmarks — then pick up the escarpment and the town at its foot. Cruise 3,000 ft. Tichitt's strip is long but unpaved, with soft sand at the edges; land in the morning before the heat and wind.",
+        "uk": "**Лист 8 — Місто під кручею.** Тепер маршрут лишає позаду всі дороги. На північ від Аюна лежить Аукар — величезна піщана западина, а на її дальньому боці здіймається довгий уступ Дхар-Тішит. Біля його підніжжя стоїть Тішит — одне з чотирьох давніх караванних міст Мавританії, разом з Уаданом, Шингетті та Уалатою внесене 1996 року до Списку світової спадщини ЮНЕСКО. Уздовж урвищ археологи знайшли рештки кам'яних поселень віком близько чотирьох тисяч років — одних із найдавніших у Західній Африці.\n\nШкола в Тішиті маленька, а її відповідь написана гарною арабською каліграфією. Амінету поставить її в рамку.\n\n*Навігація:* перетинайте Аукар за курсом і часом — надійних орієнтирів немає, — потім знайдіть уступ і місто біля його підніжжя. Крейсерська висота 3000 футів. Смуга Тішита довга, але ґрунтова, з м'яким піском по краях; сідайте зранку, до спеки й вітру."
+      }
+    },
+    {
+      "from": "XGQ0002",
+      "to": "GQND",
+      "via": [
+        {
+          "name": { "en": "Tagant Plateau", "uk": "Плато Тагант" },
+          "lat": 18.4692,
+          "lon": -11.0522
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 9 — Palms on the plateau.** West of Tichitt the escarpment rises into the Tagant, a plateau of dark rock cut by dry valleys, with green palm groves hidden in the gorges wherever water seeps out. Tidjikja, the capital of the Tagant region, is one of those oases: a long ribbon of date palms in a valley, with the old town on the slopes above.\n\nThe pupils of Tidjikja send back a letter about the date harvest, the *guetna*, when families gather in the palm groves in summer. Sidi promises to bring a box of dates back to Nouadhibou on the next run.\n\n*Navigation:* fly west from Tichitt along the escarpment and over the Tagant plateau to Tidjikja. Cruise 3,500 ft over the plateau; the gorges are deep, and the surface is rough and uninviting for a forced landing. Tidjikja's paved runway lies near the palm valley; the field is short for the area — plan the approach early.",
+        "uk": "**Лист 9 — Пальми на плато.** На захід від Тішита уступ переходить у Тагант — плато з темного каменю, порізане сухими долинами, де в ущелинах, скрізь, де просочується вода, ховаються зелені пальмові гаї. Тіджикжа, столиця регіону Тагант, — одна з таких оаз: довга стрічка фінікових пальм у долині, а над нею на схилах — старе місто.\n\nУчні з Тіджикжі надсилають лист про збір фініків — *гетну*, коли влітку родини збираються в пальмових гаях. Сіді обіцяє наступним рейсом привезти до Нуадібу коробку фініків.\n\n*Навігація:* летіть на захід від Тішита вздовж уступу й над плато Тагант до Тіджикжі. Над плато крейсерська висота 3500 футів; ущелини глибокі, а поверхня груба й непридатна для вимушеної посадки. Бетонна смуга Тіджикжі лежить біля пальмової долини; для цього краю вона коротка — плануйте захід завчасно."
+      }
+    },
+    {
+      "from": "GQND",
+      "to": "GQPA",
+      "via": [
+        {
+          "name": { "en": "Amogjar Pass", "uk": "Перевал Амоджар" },
+          "lat": 20.54,
+          "lon": -12.7752,
+          "q": "Q27749504"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 10 — The library town.** The longest desert crossing of the tour leads north over empty sand and rock to the Adrar plateau. Just east of the route lies Chinguetti, a caravan town founded in the Middle Ages and famous for its family libraries of old manuscripts, kept for centuries in wooden chests. Sidi carries a letter for a Chinguetti school, which a teacher will drive down to collect in Atar.\n\nThe route crosses the edge of the Adrar at the Amogjar pass, where the road from Chinguetti winds down the cliffs, and drops into the valley of Atar, the capital of the Adrar region.\n\n*Navigation:* a long leg over remote desert: carry full fuel and file your route. Fly north-north-west from Tidjikja to the Amogjar pass on the edge of the Adrar plateau, then descend west into the valley to Atar. Cruise 4,500 ft. Atar has a long paved runway; strong winds and blowing sand are common in the afternoon.",
+        "uk": "**Лист 10 — Місто бібліотек.** Найдовший пустельний перехід туру веде на північ над порожнім піском і камінням до плато Адрар. Трохи на схід від маршруту лежить Шингетті — караванне місто, засноване в середньовіччі й славне родинними бібліотеками старовинних рукописів, які століттями зберігають у дерев'яних скринях. Сіді везе листа для школи в Шингетті — учитель приїде по нього до Атара.\n\nМаршрут перетинає край Адрару на перевалі Амоджар, де дорога від Шингетті петляє вниз по кручах, і спускається в долину Атара, столиці регіону Адрар.\n\n*Навігація:* довгий етап над безлюдною пустелею: беріть повні баки й подайте маршрут. Летіть на північ-північний захід від Тіджикжі до перевалу Амоджар на краю плато Адрар, потім знижуйтеся на захід у долину до Атара. Крейсерська висота 4500 футів. В Атарі довга бетонна смуга; по обіді часті сильні вітри й піщані замети."
+      }
+    },
+    {
+      "from": "GQPA",
+      "to": "GQPZ",
+      "via": [
+        {
+          "name": { "en": "Kediet ej Jill", "uk": "Кедіет-ель-Джіль" },
+          "lat": 22.6539,
+          "lon": -12.5747,
+          "q": "Q2595789"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 11 — The iron mountain.** The last envelope goes to Zouérat, the mining town at the foot of Kediet ej Jill. At 915 m it is the highest mountain in Mauritania, and it is so rich in iron ore that it disturbs magnetic compasses nearby. From the mines here the ore trains run about 700 km to Nouadhibou — some of the longest and heaviest trains in the world, up to three kilometres long. The line opened in 1963.\n\nThe pupils' last letter asks the miners' children a simple question: *what does it feel like when the train leaves?* Their answer will ride home on the very next train to Nouadhibou — the mail run has come full circle.\n\n*Navigation:* fly north-north-east from Atar across the desert; pass beside Kediet ej Jill and land at Zouérat just beyond it. Cruise 4,500 ft. Expect the magnetic compass to swing near the mountain: navigate by GPS and landmarks. Zouérat's paved runway lies by the town and the mine.",
+        "uk": "**Лист 11 — Залізна гора.** Останній конверт летить до Зуерата — гірничого міста біля підніжжя Кедіет-ель-Джіль. Ця гора заввишки 915 м — найвища в Мавританії, і в ній стільки залізної руди, що поблизу вона збиває магнітні компаси. Від тутешніх кар'єрів рудні потяги йдуть близько 700 км до Нуадібу — одні з найдовших і найважчих потягів у світі, завдовжки до трьох кілометрів. Лінію відкрили 1963 року.\n\nОстанній лист учнів ставить дітям гірників просте запитання: *що відчуваєш, коли відходить потяг?* Їхня відповідь поїде додому найближчим потягом до Нуадібу — поштовий рейс замкнув коло.\n\n*Навігація:* летіть на північ-північний схід від Атара через пустелю; пройдіть збоку від Кедіет-ель-Джіль і сідайте в Зуераті одразу за нею. Крейсерська висота 4500 футів. Біля гори магнітний компас відхилятиметься: навігуйте за GPS і орієнтирами. Бетонна смуга Зуерата — біля міста й кар'єру."
+      }
+    }
+  ],
+  "sources": []
+}

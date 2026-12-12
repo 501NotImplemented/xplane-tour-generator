@@ -1,0 +1,106 @@
+{
+  "id": "world-vfr-sc",
+  "countries": ["SC"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Seychelles: Grandfather's Island",
+    "uk": "Сейшели: Дідів острів"
+  },
+  "summary": {
+    "en": "A young pilot from Mahé flies her grandfather back to the far-flung outer islands where he cut copra as a boy, sixty years ago. Seven legs from the granite islands over the Amirantes and the open Indian Ocean to the atolls near Aldabra, the realm of giant tortoises.",
+    "uk": "Молода пілотеса з Мае везе свого діда на далекі зовнішні острови, де шістдесят років тому він хлопчиком заготовляв копру. Сім етапів від гранітних островів над Амірантами й відкритим Індійським океаном до атолів біля Альдабри — царства гігантських черепах."
+  },
+  "story": {
+    "en": "For most visitors the Seychelles are the granite islands: Mahé, Praslin, La Digue, with their smooth boulders and green mountains. But the country is scattered over a huge stretch of the Indian Ocean, and far to the south-west lie the outer islands — low coral atolls and sand cays, some a thousand kilometres from the capital. In the middle of the twentieth century many of them were coconut plantations, and young men from Mahé signed on for a season or two to cut copra, the dried coconut flesh that was the colony's main export.\n\nJoseph was fifteen when he first sailed south on a schooner, seasick for three days, to work on an atoll whose name his granddaughter Mireille has heard at every family meal. He never went back. Now Mireille has her commercial licence and a borrowed twin-engine aircraft, and she has decided that her grandfather will see his island again — this time from above, the way he never could.\n\nThe route follows the old schooner track, island by island. It begins with a farewell to the granite: the peaks of Mahé, the marine park off Victoria, the palm valley of Praslin. Then come the bird islands of the north, the long line of the Amirantes, the lonely atolls of Alphonse, Providence and Farquhar, and finally the far south-west, where Astove, Assumption and Aldabra rise from the deep sea. On Aldabra more than a hundred thousand giant tortoises still roam, more than in the rest of the world together.\n\nEach leg brings back one of Joseph's stories. The distances over open water are long, the weather can change in an hour, and the runways on the atolls are short. Fly them in order, watch your fuel, and take Joseph home to his island.",
+    "uk": "Для більшості гостей Сейшели — це гранітні острови: Мае, Праслен, Ла-Діг із їхніми гладенькими валунами й зеленими горами. Та країна розкидана величезним простором Індійського океану, і далеко на південному заході лежать зовнішні острови — низькі коралові атоли й піщані коси, деякі за тисячу кілометрів від столиці. У середині XX століття на багатьох із них були кокосові плантації, і юнаки з Мае наймалися на сезон-другий заготовляти копру — висушену м'якоть кокоса, головний експортний товар колонії.\n\nЖозефові було п'ятнадцять, коли він уперше вирушив на південь на шхуні, три дні потерпаючи від морської хвороби, щоб працювати на атолі, назву якого його онука Мірей чує на кожному родинному обіді. Він туди так і не повернувся. Тепер у Мірей є комерційна ліцензія й позичений двомоторний літак, і вона вирішила, що дід побачить свій острів знову — цього разу згори, як ніколи не бачив.\n\nМаршрут іде старим шляхом шхун, від острова до острова. Він починається прощанням із гранітом: вершини Мае, морський парк біля Вікторії, пальмова долина Праслена. Далі — пташині острови півночі, довгий ланцюг Амірантів, самотні атоли Альфонс, Провіденс і Фаркуар і, нарешті, далекий південний захід, де з морських глибин підіймаються Астов, Асампшен і Альдабра. На Альдабрі досі живе понад сто тисяч гігантських черепах — більше, ніж в усьому іншому світі разом.\n\nКожен етап повертає одну з Жозефових історій. Відстані над відкритою водою великі, погода може змінитися за годину, а смуги на атолах короткі. Пролетіть етапи по черзі, стежте за пальним і доставте Жозефа додому, на його острів."
+  },
+  "legs": [
+    {
+      "from": "FSIA",
+      "to": "FSPP",
+      "via": [
+        {
+          "name": { "en": "Morne Seychellois", "uk": "Морн-Сейшелуа" },
+          "lat": -4.6438,
+          "lon": 55.4389,
+          "q": "Q1579060"
+        },
+        {
+          "name": { "en": "Cerf Island", "uk": "Острів Серф" },
+          "lat": -4.6333,
+          "lon": 55.4994,
+          "q": "Q28685"
+        }
+      ],
+      "briefing": {
+        "en": "**Story 1 — Farewell to the granite.** Joseph grew up below Morne Seychellois, at 905 metres the highest peak of the country, its slopes still covered in mist forest. Mireille flies beside the mountain so he can find the valley of his childhood, then turns over Victoria, one of the smallest capitals in the world, with its little silver clock tower in the centre of town. Off the harbour lie the islands of the Sainte Anne Marine National Park, Cerf among them, ringed by reefs. Then north-east across the channel to Praslin, where in the Vallée de Mai the coco de mer palm grows the largest seed in the plant kingdom.\n\n*Navigation:* climb out of Seychelles International to the north, pass beside Morne Seychellois at 3,000 ft (stay clear of the cloud on the summit), turn east over Cerf Island and the marine park, then cross the channel to Praslin. Cruise 2,000 ft over the sea. Praslin's runway is short and ends near the water; expect gusty trade winds.",
+        "uk": "**Історія 1 — Прощання з гранітом.** Жозеф виріс під Морн-Сейшелуа — найвищою вершиною країни, 905 метрів, чиї схили досі вкриті туманним лісом. Мірей пролітає поряд із горою, щоб дід відшукав долину свого дитинства, тоді розвертається над Вікторією, однією з найменших столиць світу, з маленькою срібною годинниковою вежею посеред міста. Навпроти гавані лежать острови морського національного парку Сент-Анн, серед них Серф, оперезаний рифами. Далі на північний схід через протоку до Праслена, де в долині Ме росте пальма коко-де-мер, що дає найбільше насіння в рослинному світі.\n\n*Навігація:* після зльоту з Міжнародного аеропорту Сейшел — на північ, пройдіть поряд із Морн-Сейшелуа на 3000 футах (оминайте хмару на вершині), поверніть на схід над островом Серф і морським парком, тоді через протоку до Праслена. Крейсерська висота над морем 2000 футів. Смуга Праслена коротка й закінчується біля води; чекайте поривчастого пасату."
+      }
+    },
+    {
+      "from": "FSPP",
+      "to": "FSSB",
+      "via": [
+        { "name": { "en": "Aride Island", "uk": "Острів Арід" }, "lat": -4.21, "lon": 55.665 }
+      ],
+      "briefing": {
+        "en": "**Story 2 — The cloud of terns.** \"The first night at sea,\" Joseph says, \"the sky was full of birds.\" Aride, a small granite island north of Praslin, is a nature reserve and one of the most important seabird islands of the Indian Ocean, with noddies, shearwaters and tropicbirds nesting on its steep slopes. Beyond it the granite ends: Bird Island lies on the edge of the Seychelles Bank, a flat coral cay where, in the nesting season, hundreds of thousands of sooty terns cover the ground and fill the air. Mireille keeps well above the colony and lands on the grass strip between the palms.\n\n*Navigation:* fly north from Praslin to Aride and pass beside it at 1,500 ft without disturbing the birds, then continue north-west over open sea to Bird Island. Cruise 2,000 ft. The runway is grass, about 900 m; birds are the main hazard — make a low inspection pass before landing.",
+        "uk": "**Історія 2 — Хмара крячків.** «Першої ночі в морі, — каже Жозеф, — небо було повне птахів». Арід — невеликий гранітний острів на північ від Праслена — заповідник і один із найважливіших пташиних островів Індійського океану: на його крутих схилах гніздяться крячки-тупоголови, буревісники й фаетони. За ним граніт закінчується: Пташиний острів лежить на краю Сейшельської банки — плаский кораловий острівець, де в пору гніздування сотні тисяч темноспинних крячків укривають землю й заповнюють повітря. Мірей тримається високо над колонією й сідає на трав'яну смугу між пальмами.\n\n*Навігація:* з Праслена — на північ до Аріда, пройдіть поряд на 1500 футах, не тривожачи птахів, далі на північний захід над відкритим морем до Пташиного острова. Крейсерська висота 2000 футів. Смуга трав'яна, близько 900 м; головна небезпека — птахи: перед посадкою зробіть низький оглядовий прохід."
+      }
+    },
+    {
+      "from": "FSSB",
+      "to": "FSDR",
+      "via": [{ "airport": "FSDA", "action": "low-pass", "lat": -5.4195, "lon": 53.2969 }],
+      "briefing": {
+        "en": "**Story 3 — The long line of the Amirantes.** The first long crossing. South-west of the Seychelles Bank the sea turns deep blue, and after an hour the Amirantes appear: a chain of low islands and atolls strung along a submerged ridge. Joseph remembers the schooner anchoring off D'Arros to unload rice and take on copra sacks, the men wading through the surf with the bags on their heads. Mireille makes a low pass along the D'Arros strip, beside the perfect ring of St Joseph Atoll, then turns south-east to Desroches, a long island fringed by a white beach and a coral reef that drops into deep water.\n\n*Navigation:* fly south-west over open sea from Bird Island; check fuel and position regularly. Make a low pass at D'Arros, then head south-east to Desroches. Cruise 4,500 ft for range and radio contact. Desroches has a paved runway of about 1,400 m in the middle of the island; watch for squalls over the atolls.",
+        "uk": "**Історія 3 — Довгий ланцюг Амірантів.** Перший довгий переліт. На південний захід від Сейшельської банки море стає темно-синім, і за годину з'являються Аміранти: ланцюг низьких острівців і атолів, нанизаних на підводний хребет. Жозеф пам'ятає, як шхуна ставала на якір біля Д'Арроса, щоб вивантажити рис і взяти мішки з копрою, а чоловіки брели крізь прибій із мішками на головах. Мірей проходить на малій висоті над смугою Д'Арроса, поряд із досконалим кільцем атола Сен-Жозеф, тоді повертає на південний схід до Дерошу — довгого острова з білим пляжем і кораловим рифом, що обривається в глибину.\n\n*Навігація:* з Пташиного острова — на південний захід над відкритим морем; регулярно перевіряйте пальне й місцеположення. Пройдіть на малій висоті над Д'Арросом, тоді на південний схід до Дерошу. Крейсерська висота 4500 футів — заради дальності й радіозв'язку. На Дероші бетонна смуга близько 1400 м посередині острова; над атолами зважайте на шквали."
+      }
+    },
+    {
+      "from": "FSDR",
+      "to": "FSAL",
+      "via": [{ "airport": "FSMA", "action": "low-pass", "lat": -6.1804, "lon": 53.1464 }],
+      "briefing": {
+        "en": "**Story 4 — The salt and the sun.** Joseph's stories become sharper the further south they go. On Marie Louise, a tiny island at the southern end of the Amirantes, the schooner once waited a week for the wind, and the men caught fish and ate seabird eggs until the sails filled again. Mireille makes a low pass over its short strip and the ring of white sand. Then on to Alphonse, an atoll with a wide shallow lagoon whose colours go from turquoise to milk-white over the sand flats. Its neighbours, Bijoutier and St François, lie just to the south.\n\n*Navigation:* fly south-west from Desroches to Marie Louise and make a low pass, then continue south-south-west over open sea to Alphonse. Cruise 3,500 ft. Alphonse has a paved runway of about 1,150 m across the island; the approach is over water at both ends, and the crosswind can be strong.",
+        "uk": "**Історія 4 — Сіль і сонце.** Що далі на південь, то чіткіші Жозефові спогади. Біля Марі-Луїз, крихітного острова на південному краю Амірантів, шхуна якось тиждень чекала на вітер, і чоловіки ловили рибу та їли яйця морських птахів, поки вітрила знову не наповнилися. Мірей проходить на малій висоті над його короткою смугою й кільцем білого піску. Далі — Альфонс, атол із широкою мілкою лагуною, барви якої над піщаними мілинами переходять від бірюзової до молочно-білої. Його сусіди, Біжутьє й Сен-Франсуа, лежать трохи південніше.\n\n*Навігація:* з Дерошу — на південний захід до Марі-Луїз, низький прохід, далі на південний південний захід над відкритим морем до Альфонса. Крейсерська висота 3500 футів. На Альфонсі бетонна смуга близько 1150 м упоперек острова; захід з обох боків над водою, бічний вітер може бути сильним."
+      }
+    },
+    {
+      "from": "FSAL",
+      "to": "FSFA",
+      "via": [
+        { "name": { "en": "Providence Atoll", "uk": "Атол Провіденс" }, "lat": -9.23, "lon": 51.03 }
+      ],
+      "briefing": {
+        "en": "**Story 5 — The empty sea.** The longest leg of the journey crosses more than two hundred miles of open ocean, and for an hour there is nothing below but the swell. Joseph goes quiet. Then a pale line on the horizon: Providence, a long narrow atoll on a shallow bank, home to a handful of people and countless seabirds. Mireille follows it south, and soon the lagoon of Farquhar opens ahead — a wide ring of islets around a sheltered lagoon, the last stop before the far south-west. In Joseph's time, he says, the schooners stopped here to take on water and coconuts.\n\n*Navigation:* fly south-south-west over open sea from Alphonse; plan fuel carefully and keep a log of positions. Pass beside Providence Atoll, then continue south to Farquhar. Cruise 5,500 ft. Farquhar's runway is about 1,150 m on the main island at the north of the atoll; expect trade-wind showers.",
+        "uk": "**Історія 5 — Порожнє море.** Найдовший етап мандрівки перетинає понад двісті миль відкритого океану, і впродовж години внизу немає нічого, крім брижів. Жозеф замовкає. Аж ось на обрії бліда смужка: Провіденс, довгий вузький атол на мілкій банці, де живе жменька людей і безліч морських птахів. Мірей іде вздовж нього на південь, і незабаром попереду відкривається Фаркуар — широке кільце острівців довкола захищеної лагуни, остання зупинка перед далеким південним заходом. За Жозефових часів, каже він, шхуни заходили сюди по воду й кокоси.\n\n*Навігація:* з Альфонса — на південний південний захід над відкритим морем; ретельно сплануйте пальне й записуйте місцеположення. Пройдіть поряд з атолом Провіденс, далі на південь до Фаркуара. Крейсерська висота 5500 футів. Смуга Фаркуара — близько 1150 м на головному острові в північній частині атола; чекайте пасатних злив."
+      }
+    },
+    {
+      "from": "FSFA",
+      "to": "FSSA",
+      "via": [
+        { "name": { "en": "Cosmoledo Atoll", "uk": "Атол Космоледо" }, "lat": -9.72, "lon": 47.58 }
+      ],
+      "briefing": {
+        "en": "**Story 6 — The wall.** Another long crossing to the west, into the Aldabra group, the most remote part of the country. Cosmoledo is a ring of small islands around a huge lagoon, a nesting place for boobies and frigatebirds. Just south of it lies Astove, a raised coral island whose reef falls almost vertically into the deep ocean a short distance from the shore — divers call it the Wall. Joseph points at it and laughs: this is where he cut copra for two seasons, among the rows of palms, and where a boy from Mahé learned to swim properly. He is home.\n\n*Navigation:* fly west over open sea from Farquhar; there is no land for well over a hundred miles, so check fuel at the halfway point. Pass beside Cosmoledo, then turn south-east to Astove. Cruise 5,500 ft. Astove's runway is about 1,100 m long; the island is low and hard to see in haze — use your heading and timing.",
+        "uk": "**Історія 6 — Стіна.** Ще один довгий переліт на захід, до групи Альдабра — найвіддаленішої частини країни. Космоледо — кільце невеличких острівців довкола величезної лагуни, місце гніздування олуш і фрегатів. Трохи південніше лежить Астов — піднятий кораловий острів, чий риф неподалік від берега майже прямовисно обривається в океанську глибину; дайвери звуть це місце Стіною. Жозеф показує на нього й сміється: саме тут він два сезони заготовляв копру серед рядів пальм, і саме тут хлопчина з Мае навчився як слід плавати. Він удома.\n\n*Навігація:* з Фаркуара — на захід над відкритим морем; суходолу немає понад сотню миль, тож на півдорозі перевірте пальне. Пройдіть поряд із Космоледо, тоді поверніть на південний схід до Астова. Крейсерська висота 5500 футів. Смуга Астова — близько 1100 м; острів низький і в серпанку його важко помітити — зважайте на курс і час."
+      }
+    },
+    {
+      "from": "FSSA",
+      "to": "FSAS",
+      "via": [
+        { "name": { "en": "Aldabra Atoll", "uk": "Атол Альдабра" }, "lat": -9.44, "lon": 46.45 }
+      ],
+      "briefing": {
+        "en": "**Story 7 — The tortoises' kingdom.** The last leg is a gift from Mireille. Aldabra, one of the largest raised coral atolls in the world, became a UNESCO World Heritage Site in 1982 and is protected so strictly that only scientists and rangers live there. Its giant tortoises — more than a hundred thousand of them — graze on the \"tortoise turf\", and its lagoon empties and fills with every tide through narrow channels. Joseph saw it once from the schooner's deck as a dark line on the horizon. Today he sees the whole of it. They land on Assumption, its southern neighbour, at the end of the journey.\n\n*Navigation:* fly west-north-west from Astove towards Aldabra; stay outside the atoll at 3,000 ft or higher — do not overfly it low or circle over the wildlife. Then turn south to Assumption, a short distance away. The runway is about 1,200 m along the island; expect gusty winds and possible salt haze.",
+        "uk": "**Історія 7 — Царство черепах.** Останній етап — подарунок від Мірей. Альдабра, один із найбільших піднятих коралових атолів у світі, 1982 року потрапила до Світової спадщини ЮНЕСКО й охороняється так суворо, що живуть там лише науковці й рейнджери. Її гігантські черепахи — понад сто тисяч — пасуться на «черепаховому дерні», а лагуна з кожним припливом спорожнюється й наповнюється крізь вузькі протоки. Жозеф бачив її колись із палуби шхуни темною смужкою на обрії. Сьогодні він бачить її всю. Наприкінці мандрівки вони сідають на Асампшені, її південному сусідові.\n\n*Навігація:* з Астова — на захід північний захід до Альдабри; тримайтеся поза атолом на 3000 футах або вище — не пролітайте над ним низько й не кружляйте над тваринами. Тоді поверніть на південь до Асампшена, що зовсім поруч. Смуга — близько 1200 м уздовж острова; чекайте поривчастого вітру й можливого соляного серпанку."
+      }
+    }
+  ],
+  "sources": []
+}

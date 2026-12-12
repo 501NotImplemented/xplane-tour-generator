@@ -1,0 +1,203 @@
+{
+  "id": "world-vfr-dz",
+  "countries": ["DZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Algeria: Shadows in Raking Light",
+    "uk": "Алжир: Тіні в косому світлі"
+  },
+  "summary": {
+    "en": "An archaeology student and her pilot cousin take an old book of aerial photographs and set out to see northern Algeria the way the first air archaeologists did. Eleven legs from Tlemcen to Annaba, over Roman towns, Numidian tombs, the Kabyle mountains and the edge of the Sahara.",
+    "uk": "Студентка-археологиня та її двоюрідний брат-пілот беруть стару книжку аерофотознімків і вирушають подивитися на північ Алжиру так, як бачили її перші повітряні археологи. Одинадцять етапів від Тлемсена до Аннаби — над римськими містами, нумідійськими гробницями, горами Кабілії й краєм Сахари."
+  },
+  "story": {
+    "en": "Nadia is writing her thesis on Roman Africa, and her favourite book in the university library is not a book of texts at all. It is *Fossatum Africae*, published in 1949 by Jean Baradez, a French air force officer who studied hundreds of military aerial photographs of Algeria. In pictures taken in the low light of early morning or late afternoon, when every wall and ditch throws a long shadow, he traced roads, forts and frontier works of the Roman army that no one on the ground had noticed.\n\nNadia has never seen her country from above. Her cousin Karim has: he is a flying instructor in Oran, and when she shows him the grainy plates he grins. \"Raking light,\" he says. \"Take-off at dawn, then.\"\n\nThey plan a journey from west to east across the north of Algeria, taking the light seriously: early starts, long shadows, landings before the midday heat. The route links the places Nadia has only read about. The Zayyanid citadel of Tlemcen. Tipasa on its rocks by the sea. The ruins of Djemila in their mountain saddle and the gridded streets of Timgad, laid out for Trajan's veterans. The bridges of Constantine over their gorge. The palms of Biskra, where Baradez's frontier ran along the desert. And at the end, Annaba, once Hippo Regius, where Saint Augustine was bishop.\n\nEach leg is a plate in Nadia's notebook — a photograph she takes herself, and a page of notes beside it. Fly them in order, keep the sun low behind you, and look for the shadows that turn a field into a map of the past.",
+    "uk": "Наді пише дипломну роботу про римську Африку, і її улюблена книжка в університетській бібліотеці — зовсім не збірка текстів. Це «Fossatum Africae», видана 1949 року Жаном Барадезом, офіцером французьких повітряних сил, який вивчив сотні військових аерознімків Алжиру. На кадрах, зроблених у низькому світлі раннього ранку чи пізнього пообіддя, коли кожна стіна й кожен рів кидають довгу тінь, він простежив дороги, форти й прикордонні споруди римського війська, яких ніхто на землі не помічав.\n\nНаді ніколи не бачила своєї країни згори. А от її двоюрідний брат Карім бачив: він льотний інструктор в Орані, і коли вона показує йому зернисті таблиці, він усміхається. «Косе світло, — каже він. — Отже, зліт на світанку».\n\nВони планують подорож із заходу на схід через північ Алжиру, ставлячись до світла серйозно: ранні вильоти, довгі тіні, посадки до полуденної спеки. Маршрут поєднує місця, про які Наді досі лише читала. Цитадель Заянідів у Тлемсені. Тіпаза на скелях над морем. Руїни Джеміли в гірській сідловині й розкреслені вулиці Тімгада, закладеного для ветеранів Траяна. Мости Костянтини над ущелиною. Пальми Біскри, де Барадезів кордон ішов уздовж пустелі. А наприкінці — Аннаба, колишній Гіппон, де єпископом був святий Августин.\n\nКожен етап — таблиця в Надиному записнику: знімок, який вона робить сама, і сторінка нотаток поруч. Пролетіть їх по черзі, тримайте низьке сонце за спиною й шукайте тіні, що перетворюють поле на мапу минулого."
+  },
+  "legs": [
+    {
+      "from": "DAON",
+      "to": "DAOS",
+      "via": [
+        {
+          "name": { "en": "El Mechouar Palace, Tlemcen", "uk": "Палац Ель-Мешуар, Тлемсен" },
+          "lat": 34.8809,
+          "lon": -1.3086,
+          "q": "Q3360854"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 1 — The city of the sultans.** Nadia's first photograph is not Roman at all. Tlemcen was the capital of the Zayyanid kingdom from the thirteenth century, and its citadel, El Mechouar, still stands in the middle of the old town with its walls and mosque. Karim lifts off at sunrise, and the long shadows of the ramparts fall across the streets exactly as Nadia hoped. Beyond the town the land rises into the green hills of the Tlemcen mountains, with olive groves and orchards. Then they turn east to Sidi Bel Abbès, a town in a wide farming plain.\n\n*Navigation:* depart Zenata to the south-east, fly over Tlemcen and orbit the citadel at 1,500 ft above the town. Then head east-north-east over farmland and low hills. Cruise 3,500 ft. Sidi Bel Abbès has a short paved runway (about 1,400 m) at around 1,600 ft elevation; check the wind, as it can blow strongly across the plain.",
+        "uk": "**Таблиця 1 — Місто султанів.** Перший знімок Наді зовсім не римський. Тлемсен від XIII століття був столицею держави Заянідів, і його цитадель Ель-Мешуар досі стоїть посеред старого міста зі своїми мурами й мечеттю. Карім злітає на світанку, і довгі тіні фортечних стін лягають на вулиці саме так, як сподівалася Наді. За містом земля здіймається в зелені пагорби Тлемсенських гір з оливковими гаями й садами. Далі вони повертають на схід, до Сіді-Бель-Аббеса — міста серед широкої хліборобської рівнини.\n\n*Навігація:* злітайте із Зенати на південний схід, пройдіть над Тлемсеном і облетіть цитадель на 1500 футах над містом. Далі курс на схід-північний схід над полями й низькими пагорбами. Крейсерська висота 3500 футів. Сіді-Бель-Аббес має коротку смугу з твердим покриттям (близько 1400 м) на висоті приблизно 1600 футів; перевірте вітер — над рівниною він буває сильним і бічним."
+      }
+    },
+    {
+      "from": "DAOS",
+      "to": "DAOI",
+      "via": [{ "airport": "DAAZ", "action": "low-pass", "lat": 35.753, "lon": 0.6259 }],
+      "briefing": {
+        "en": "**Plate 2 — The valley of the Chelif.** The longest river of Algeria, the Chelif, runs through a broad valley between the coastal hills and the Ouarsenis mountains, and it has always been a highway between west and east. Nadia photographs the patchwork of fields and irrigation channels, and Karim points out how a dry season shows old field boundaries as faint lines in the soil — the very effect air archaeologists look for. A low pass over Relizane breaks the leg, then they follow the valley to Chlef, a town rebuilt more than once after strong earthquakes.\n\n*Navigation:* fly north-east from Sidi Bel Abbès over hills to Relizane and make a low pass along its runway. Then follow the Chelif valley east-north-east to Chlef. Cruise 3,500 ft. Chlef's runway is long and paved, in the valley floor at about 470 ft; summer afternoons in the valley are very hot, so plan an early arrival.",
+        "uk": "**Таблиця 2 — Долина Шеліфу.** Найдовша ріка Алжиру, Шеліф, тече широкою долиною між прибережними пагорбами й горами Уарсеніс, і ця долина завжди була шляхом між заходом і сходом. Наді фотографує клаптикову ковдру полів і зрошувальних каналів, а Карім показує, як у посуху давні межі полів проступають на ґрунті ледь помітними лініями — саме цей ефект і шукають повітряні археологи. Проліт над Релізаном ділить етап навпіл, а далі вони тримаються долини до Шлефа — міста, яке після сильних землетрусів відбудовували не раз.\n\n*Навігація:* летіть на північний схід від Сіді-Бель-Аббеса над пагорбами до Релізана й пройдіть на малій висоті над його смугою. Далі вздовж долини Шеліфу на схід-північний схід до Шлефа. Крейсерська висота 3500 футів. Смуга Шлефа довга, з твердим покриттям, на дні долини на висоті близько 470 футів; літні пообіддя в долині дуже спекотні, тож прилітайте зранку."
+      }
+    },
+    {
+      "from": "DAOI",
+      "to": "DAAB",
+      "via": [
+        {
+          "name": { "en": "Mount Chenoua", "uk": "Гора Шенуа" },
+          "lat": 36.6064,
+          "lon": 2.3717,
+          "q": "Q334948"
+        },
+        {
+          "name": { "en": "Tipasa", "uk": "Тіпаза" },
+          "lat": 36.5951,
+          "lon": 2.4408
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 3 — Ruins by the sea.** From Chlef the cousins cross to the coast and meet the Mediterranean beside Mount Chenoua, a green massif rising straight from the water. Just east of it lies Tipasa: a Punic trading post that became a Roman town, with its basilicas, baths and cemeteries scattered on rocky headlands among pines. It has been on the UNESCO World Heritage List since 1982, and Albert Camus wrote about its sun and sea in *Nuptials at Tipasa*. Nadia gets her first truly Roman photograph, with the shadows of the columns falling towards the sea. Then they turn inland to Blida, at the foot of the Atlas.\n\n*Navigation:* fly north-east from Chlef over coastal hills to the sea, pass Mount Chenoua on its seaward side and follow the coast east to Tipasa. Orbit the ruins at 1,500 ft. Then turn south-east across the Mitidja plain to Blida. Cruise 3,000 ft. Stay clear of Algiers airspace to the east; Blida lies under the steep Blida Atlas.",
+        "uk": "**Таблиця 3 — Руїни над морем.** Зі Шлефа брати перетинають пагорби до узбережжя й зустрічають Середземне море біля гори Шенуа — зеленого масиву, що здіймається просто з води. Одразу на схід від нього лежить Тіпаза: пунічна торговельна факторія, що стала римським містом, із базиліками, термами й некрополями, розкиданими по скелястих мисах серед сосон. Від 1982 року вона у Списку світової спадщини ЮНЕСКО, а Альбер Камю писав про її сонце й море в есе «Весілля в Тіпазі». Наді робить перший справді римський знімок — тіні колон падають у бік моря. А тоді курс углиб, до Бліди, біля підніжжя Атласу.\n\n*Навігація:* летіть на північний схід від Шлефа над прибережними пагорбами до моря, обійдіть гору Шенуа з боку моря й ідіть уздовж берега на схід до Тіпази. Облетіть руїни на 1500 футах. Далі поворот на південний схід через рівнину Мітіджа до Бліди. Крейсерська висота 3000 футів. Тримайтеся подалі від повітряного простору Алжира на сході; Бліда лежить під крутим Блідським Атласом."
+      }
+    },
+    {
+      "from": "DAAB",
+      "to": "DAAE",
+      "via": [
+        {
+          "name": { "en": "Djurdjura National Park", "uk": "Національний парк Джурджура" },
+          "lat": 36.4667,
+          "lon": 4.1333,
+          "q": "Q2580089"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 4 — The Kabyle wall.** East of Blida the mountains of Kabylie close in, and the limestone ridge of the Djurdjura rises above the villages that cling to every crest. Its highest summit, Lalla Khedidja, reaches about 2,300 m and keeps its snow well into spring; cedars and Barbary macaques live in the national park. Nadia's plate here is about people rather than ruins: hilltop villages with red roofs, olive terraces and narrow roads along the ridges. Then the Soummam valley leads down to Béjaïa, the port where, around 1200, the young Leonardo Fibonacci learned the Hindu-Arabic numerals he later made famous in Europe.\n\n*Navigation:* fly east from Blida, staying south of Algiers airspace, over hills to the Djurdjura. Pass the ridge on its northern side at 8,500 ft or higher, never through the passes in cloud, then follow the Soummam valley north-east to the coast. Expect mountain turbulence. Béjaïa's runway lies at the river mouth beside the sea.",
+        "uk": "**Таблиця 4 — Кабільська стіна.** На схід від Бліди підступають гори Кабілії, і вапнякове пасмо Джурджури здіймається над селами, що чіпляються за кожен гребінь. Найвища вершина, Лалла-Хедіджа, сягає близько 2300 м і тримає сніг до пізньої весни; у національному парку ростуть кедри й живуть берберійські макаки. Ця таблиця в Наді про людей, а не про руїни: села на вершинах пагорбів із червоними дахами, оливкові тераси й вузькі дороги по хребтах. А далі долина Суммам веде вниз до Беджаї — порту, де близько 1200 року юний Леонардо Фібоначчі вивчив індо-арабські цифри, які згодом прославив у Європі.\n\n*Навігація:* летіть на схід від Бліди, на південь від повітряного простору Алжира, над пагорбами до Джурджури. Обійдіть пасмо з півночі на висоті 8500 футів або вище, ніколи не пхайтеся в перевали, затягнуті хмарою, тоді тримайтеся долини Суммам на північний схід до узбережжя. Чекайте гірської турбулентності. Смуга Беджаї — у гирлі ріки біля моря."
+      }
+    },
+    {
+      "from": "DAAE",
+      "to": "DAAV",
+      "via": [
+        {
+          "name": { "en": "Taza National Park", "uk": "Національний парк Таза" },
+          "lat": 36.7002,
+          "lon": 5.5594,
+          "q": "Q2671615"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 5 — The corniche.** This is the shortest and perhaps the prettiest leg. East of Béjaïa the mountains fall straight into the sea along the Corniche of Jijel, a coast of cliffs, coves and forest. Taza National Park protects a stretch of it, with cork oaks running down to the water and grottoes cut by the waves. Nadia gives the camera a rest for once and simply looks. Karim flies just off the shore so that the cliffs pass by on the right like the pages of a book. They land at Jijel, a quiet port town between the mountains and the sea.\n\n*Navigation:* follow the coastline east from Béjaïa across the gulf, keeping the shore on your right. Cruise 2,000 ft over the water, at least 500 ft above the cliff tops and clear of the ridges, which rise steeply to over 3,000 ft just inland. Jijel's runway runs along the coast east of the town; expect a sea breeze.",
+        "uk": "**Таблиця 5 — Корніш.** Це найкоротший і, мабуть, найгарніший етап. На схід від Беджаї гори падають просто в море вздовж Джиджельського корнішу — узбережжя скель, бухт і лісу. Національний парк Таза охороняє його частину: коркові дуби спускаються тут до самої води, а хвилі видовбали в скелях гроти. Наді вперше дає камері відпочити й просто дивиться. Карім летить трохи віддалік від берега, щоб кручі пропливали праворуч, як сторінки книжки. Посадка в Джиджелі, тихому портовому місті між горами й морем.\n\n*Навігація:* тримайтеся берегової лінії на схід від Беджаї через затоку, з берегом праворуч. Крейсерська висота 2000 футів над водою, щонайменше на 500 футів вище від верху скель і подалі від хребтів, які зовсім поруч круто здіймаються понад 3000 футів. Смуга Джиджеля тягнеться вздовж берега на схід від міста; чекайте морського бризу."
+      }
+    },
+    {
+      "from": "DAAV",
+      "to": "DAAS",
+      "via": [
+        {
+          "name": { "en": "Babor Mountains", "uk": "Гори Бабор" },
+          "lat": 36.55,
+          "lon": 5.4667,
+          "q": "Q2877938"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 6 — Over the Babors.** To reach the high plains the cousins must cross the Babor mountains, one of the wildest ranges of northern Algeria. Their upper slopes hold forests of Algerian fir, a tree that grows almost nowhere else in the world. Karim climbs early, while the air is still calm, and Nadia watches the green valleys fall away and the land behind the mountains change completely: wide, open, golden plains of wheat. Sétif sits in the middle of them, more than a thousand metres up, and was the Roman town of Sitifis.\n\n*Navigation:* climb south-west out of Jijel and pass the Babor massif on its eastern side, staying well above the ridges (peaks around 6,500 ft). Cruise 8,500 ft. Then descend over the high plains to Sétif. The airport lies at about 3,350 ft; afternoon heat and turbulence over the mountains are common, so plan the crossing for the morning.",
+        "uk": "**Таблиця 6 — Над Баборами.** Щоб дістатися високих рівнин, брати мусять перетнути гори Бабор — одне з найдикіших пасом північного Алжиру. На їхніх верхніх схилах ростуть ліси алжирської ялиці — дерева, що майже ніде більше у світі не трапляється. Карім набирає висоту рано, поки повітря ще спокійне, і Наді дивиться, як зелені долини відступають донизу, а земля за горами зовсім змінюється: широкі відкриті золоті рівнини пшениці. Посеред них, на висоті понад тисячу метрів, стоїть Сетіф — колишнє римське місто Сітіфіс.\n\n*Навігація:* набирайте висоту на південний захід від Джиджеля й обійдіть масив Бабор зі сходу, значно вище хребтів (вершини близько 6500 футів). Крейсерська висота 8500 футів. Далі зниження над високими рівнинами до Сетіфа. Аеропорт на висоті близько 3350 футів; пообідня спека й турбулентність над горами звичні, тож перетинайте їх уранці."
+      }
+    },
+    {
+      "from": "DAAS",
+      "to": "DABC",
+      "via": [
+        {
+          "name": { "en": "Djémila (Cuicul)", "uk": "Джеміла (Куїкул)" },
+          "lat": 36.3206,
+          "lon": 5.7367
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 7 — The town in the saddle.** Djémila is the place Nadia has dreamt about. The Roman town of Cuicul was built on a narrow ridge between two ravines, and from above its forums, temples, arch and theatre lie neatly along the spine of the hill like a model. It is one of the best preserved Roman towns in North Africa and has been a World Heritage Site since 1982. Karim circles it twice with the morning sun behind them, and Nadia takes the photograph she will put on the cover of her thesis. Then on to Constantine, the city built on a rock above a gorge.\n\n*Navigation:* head north-east from Sétif over hilly farmland to Djémila, about 25 NM out; orbit at 1,500 ft above the site. Then fly east over rolling wheat country to Constantine. Cruise 5,500 ft. Constantine's airport lies south of the city at about 2,300 ft; the runway is long and paved.",
+        "uk": "**Таблиця 7 — Місто в сідловині.** Про Джемілу Наді мріяла найбільше. Римське місто Куїкул збудували на вузькому гребені між двома ярами, і згори його форуми, храми, арка й театр лежать уздовж хребта пагорба акуратно, мов макет. Це одне з найкраще збережених римських міст Північної Африки, у Списку світової спадщини від 1982 року. Карім двічі облітає його з ранковим сонцем за спиною, і Наді робить знімок, який поставить на обкладинку дипломної. Далі — до Костянтини, міста на скелі над ущелиною.\n\n*Навігація:* курс на північний схід від Сетіфа над горбистими полями до Джеміли, приблизно за 25 миль; облетіть її на 1500 футах над руїнами. Далі на схід над хвилястим пшеничним краєм до Костянтини. Крейсерська висота 5500 футів. Аеропорт Костянтини на південь від міста, на висоті близько 2300 футів; смуга довга, з твердим покриттям."
+      }
+    },
+    {
+      "from": "DABC",
+      "to": "DABT",
+      "via": [
+        {
+          "name": { "en": "Madghacen mausoleum", "uk": "Мавзолей Медрасен" },
+          "lat": 35.7073,
+          "lon": 6.4345
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 8 — The tomb of the Numidian kings.** Before leaving Constantine, Karim takes a short detour north over the old city so Nadia can see the deep gorge of the Rhumel and the bridges that leap across it, among them the Sidi M'Cid suspension bridge, opened in 1912. Then they fly south across the high plains to a monument older than anything Roman on their route. The Madghacen is a great round tomb of stone, a stepped cone on a cylinder, built for Numidian kings more than two thousand years ago. In the low light its rings of steps throw perfect circles of shadow. Batna, at the foot of the Aurès, is only a few miles beyond.\n\n*Navigation:* fly south from Constantine over open plateau with salt lakes, cruising 5,500 ft. The mausoleum stands alone near the road north-east of Batna; orbit at 1,500 ft. Batna's airport lies at about 2,700 ft with high ground to the south and west.",
+        "uk": "**Таблиця 8 — Гробниця нумідійських царів.** Перед відльотом із Костянтини Карім робить невеликий гак на північ над старим містом, щоб Наді побачила глибоку ущелину Румеля й мости, що перелітають через неї, — серед них підвісний міст Сіді-М'Сід, відкритий 1912 року. А далі вони летять на південь через високі рівнини до пам'ятки, старшої за все римське на їхньому шляху. Медрасен — велика кругла кам'яна гробниця, ступінчастий конус на циліндрі, споруджена для нумідійських царів понад дві тисячі років тому. У низькому світлі кільця її сходинок кидають бездоганні кола тіні. Батна біля підніжжя Оресу — лише за кілька миль далі.\n\n*Навігація:* летіть на південь від Костянтини над відкритим плато із солоними озерами, крейсерська висота 5500 футів. Мавзолей стоїть самотньо біля дороги на північний схід від Батни; облетіть його на 1500 футах. Аеропорт Батни на висоті близько 2700 футів, із високим рельєфом на півдні й заході."
+      }
+    },
+    {
+      "from": "DABT",
+      "to": "DAUB",
+      "via": [
+        {
+          "name": { "en": "Timgad (Thamugadi)", "uk": "Тімгад (Тамугаді)" },
+          "lat": 35.4842,
+          "lon": 6.4687
+        },
+        {
+          "name": { "en": "Ghoufi canyon", "uk": "Каньйон Гуфі" },
+          "lat": 35.0492,
+          "lon": 6.1673
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 9 — The chessboard city and the gate of the desert.** Timgad is the photograph every air archaeologist wants. Founded around the year 100 under Emperor Trajan as a colony for veterans, Thamugadi was laid out as an almost perfect grid of streets, and from above it still looks like a chessboard of stone with the Arch of Trajan at one corner. Then the Aurès mountains: Karim follows a valley south to the Ghoufi canyon, where abandoned Berber villages of stone cling to the cliffs above a ribbon of palm gardens. Beyond it the mountains end and the Sahara begins at Biskra.\n\n*Navigation:* fly south-east from Batna to Timgad (about 17 NM) and orbit at 1,500 ft. Then turn south-west across the Aurès, staying in the valleys only with good visibility and well above the ridges (peaks over 6,500 ft). Pass over Ghoufi, then descend south-west to Biskra. Cruise 7,500 ft. Biskra lies at only about 290 ft, and it is very hot from late morning.",
+        "uk": "**Таблиця 9 — Місто-шахівниця і брама пустелі.** Тімгад — знімок, про який мріє кожен повітряний археолог. Тамугаді заснували близько 100 року за імператора Траяна як колонію для ветеранів і розпланували майже досконалою сіткою вулиць; згори воно й досі схоже на кам'яну шахівницю з аркою Траяна на розі. Далі — гори Орес: Карім тримається долини на південь до каньйону Гуфі, де покинуті кам'яні берберські села чіпляються за кручі над стрічкою пальмових садів. За ним гори закінчуються, і в Біскрі починається Сахара.\n\n*Навігація:* летіть на південний схід від Батни до Тімгада (близько 17 миль) і облетіть його на 1500 футах. Далі поворот на південний захід через Орес — долинами лише за доброї видимості й значно вище хребтів (вершини понад 6500 футів). Пройдіть над Гуфі, тоді знижуйтеся на південний захід до Біскри. Крейсерська висота 7500 футів. Біскра лежить лише на висоті близько 290 футів, і з пізнього ранку там дуже спекотно."
+      }
+    },
+    {
+      "from": "DAUB",
+      "to": "DABS",
+      "via": [
+        {
+          "name": { "en": "Djebel Chélia", "uk": "Джебель-Шелія" },
+          "lat": 35.3183,
+          "lon": 6.6375,
+          "q": "Q4115846"
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 10 — Baradez's frontier.** South of Biskra, along the edge of the desert, Baradez traced the line he called the *fossatum*: long earthworks and roads around the Roman fort of Gemellae, which he believed guarded the frontier of the province. Scholars still argue about what exactly he saw, but his photographs changed how the Roman desert frontier was studied. Nadia looks south into the shimmering plain and imagines the patrols. Then Karim turns north-east, back over the Aurès past Djebel Chélia, at about 2,330 m the highest summit of northern Algeria, towards Tébessa, the Roman Theveste.\n\n*Navigation:* climb out of Biskra early and head north-east, passing Djebel Chélia on its southern side at least 2 NM clear. Cruise 9,500 ft over the high ground, descending over the plateau towards Tébessa. Tébessa's airport lies at about 2,650 ft. Watch for strong afternoon turbulence over the Aurès.",
+        "uk": "**Таблиця 10 — Кордон Барадеза.** На південь від Біскри, уздовж краю пустелі, Барадез простежив лінію, яку назвав «фосатум»: довгі земляні вали й дороги довкола римського форту Гемелли, які, на його думку, стерегли кордон провінції. Науковці й досі сперечаються, що саме він побачив, але його знімки змінили те, як вивчають римський пустельний кордон. Наді вдивляється на південь у мерехтливу рівнину й уявляє патрулі. А тоді Карім повертає на північний схід, знову над Оресом, повз Джебель-Шелію — близько 2330 м, найвищу вершину північного Алжиру, — до Тебесси, римської Тевести.\n\n*Навігація:* злітайте з Біскри рано й беріть на північний схід, обходячи Джебель-Шелію з півдня щонайменше за 2 милі. Крейсерська висота 9500 футів над високим рельєфом, далі зниження над плато до Тебесси. Аеропорт Тебесси на висоті близько 2650 футів. Пообідня турбулентність над Оресом буває сильною."
+      }
+    },
+    {
+      "from": "DABS",
+      "to": "DABB",
+      "via": [
+        {
+          "name": { "en": "Souk Ahras (Thagaste)", "uk": "Сук-Ахрас (Тагаста)" },
+          "lat": 36.2864,
+          "lon": 7.9511
+        }
+      ],
+      "briefing": {
+        "en": "**Plate 11 — Augustine's road.** The last leg follows the life of one man. At Thagaste, today Souk Ahras, Augustine was born in 354; he studied in Carthage, taught in Italy, and came home to North Africa to become bishop of Hippo Regius, where he wrote his great works and where he died in 430 while the Vandals besieged the city. Nadia photographs Souk Ahras in its green hills, and then the land falls away towards the coast. Annaba appears by the sea, with the ruins of Hippo beside the modern city and the basilica of Saint Augustine on the hill above. The last plate in the notebook shows its dome in the evening light.\n\n*Navigation:* head north from Tébessa over the plateau and forested hills to Souk Ahras, about 50 NM out; orbit at 1,500 ft above the town. Then follow the valleys north-north-west down to the coastal plain. Cruise 5,500 ft, descending to 2,500 ft. Annaba's runway lies south of the city near Lake Fetzara.",
+        "uk": "**Таблиця 11 — Шлях Августина.** Останній етап іде слідом життя однієї людини. У Тагасті, нинішньому Сук-Ахрасі, 354 року народився Августин; він навчався в Карфагені, викладав в Італії й повернувся до Північної Африки, щоб стати єпископом Гіппона, де написав свої великі твори і де помер 430 року, коли місто облягали вандали. Наді фотографує Сук-Ахрас серед зелених пагорбів, а далі земля спадає до узбережжя. Біля моря з'являється Аннаба — з руїнами Гіппона поруч із сучасним містом і базилікою святого Августина на пагорбі над ними. Остання таблиця в записнику — її баня у вечірньому світлі.\n\n*Навігація:* летіть на північ від Тебесси над плато й лісистими пагорбами до Сук-Ахраса, приблизно за 50 миль; облетіть місто на 1500 футах над ним. Далі долинами на північ-північний захід униз до прибережної рівнини. Крейсерська висота 5500 футів зі зниженням до 2500. Смуга Аннаби лежить на південь від міста, біля озера Фецара."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fossatum_Africae",
+    "https://www.wikidata.org/wiki/Q1538575",
+    "https://www.wikidata.org/wiki/Q459629",
+    "https://www.wikidata.org/wiki/Q457362",
+    "https://www.wikidata.org/wiki/Q3529269"
+  ]
+}
