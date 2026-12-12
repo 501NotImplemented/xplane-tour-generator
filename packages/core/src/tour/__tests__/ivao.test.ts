@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { AircraftClasses, AircraftClassId } from '../../generator/generator.constants';
-import { ivaoFlightPlan, ivaoFlightPlanLink, IvaoFlightPlanUrl } from '../ivao';
+import { icaoRoutePoint, ivaoFlightPlan, ivaoFlightPlanLink, IvaoFlightPlanUrl } from '../ivao';
 import { FlightRules } from '../tour.constants';
 import type { Tour } from '../tour-types';
 
@@ -59,6 +59,31 @@ describe('IVAO flight plan', () => {
       'DEST/UA-0042 POLE BROVARY DOF/261214 RMK/KYIV - LVIV LEG 1 OF 1 X-PLANE TOUR GENERATOR',
     );
     expect(ivaoFlightPlan(tour(AircraftClassId.lightPiston), 1)).toBeUndefined();
+  });
+
+  it('routes a VFR leg through its waypoints, an airport by its code', () => {
+    const base = tour(AircraftClassId.lightPiston);
+    const [leg] = base.legs;
+    if (leg === undefined) throw new Error('expected a leg');
+    const bent = {
+      ...base,
+      legs: [
+        {
+          ...leg,
+          waypoints: [
+            { ident: null, name: 'Lake', latitude: 47.4334, longitude: 11.7166, radiusNm: 2 },
+            { ident: 'LOWS', name: 'Salzburg', latitude: 47.79, longitude: 13.0, radiusNm: 3 },
+            { ident: null, name: null, latitude: -33.95, longitude: -0.5, radiusNm: null },
+          ],
+        },
+      ],
+    } as Tour;
+    expect(ivaoFlightPlan(bent, 0)?.route).toBe('DCT 4726N01143E DCT LOWS DCT 3357S00030W DCT');
+  });
+
+  it('writes a point as degrees and minutes', () => {
+    expect(icaoRoutePoint(47.4, 12)).toBe('4724N01200E');
+    expect(icaoRoutePoint(50.9999, 30.9999)).toBe('5100N03100E');
   });
 
   it('files an IFR route at a flight level, the type from the profile', () => {

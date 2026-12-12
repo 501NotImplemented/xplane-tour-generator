@@ -57,6 +57,9 @@ const MinutesPerHour = 60;
 const MaxRemarks = 200;
 const DateDigits = 2;
 const YearDigits = 2;
+const MinutesPerDegree = 60;
+const LatitudeDegreeDigits = 2;
+const LongitudeDegreeDigits = 3;
 
 /** Classes that are light whatever the aircraft (under 7,000 kg). */
 const LightClasses: ReadonlySet<AircraftClassId> = new Set([
@@ -131,6 +134,31 @@ function planText(text: string): string {
 
 const pad = (value: number, digits: number) => String(value).padStart(digits, '0');
 
+/** A point as a flight plan's route writes it: degrees and minutes, 4724N01143E. */
+export function icaoRoutePoint(latitude: number, longitude: number): string {
+  const part = (value: number, degreeDigits: number, positive: string, negative: string) => {
+    const minutes = Math.round(Math.abs(value) * MinutesPerDegree);
+    return `${pad(Math.floor(minutes / MinutesPerDegree), degreeDigits)}${pad(
+      minutes % MinutesPerDegree,
+      DateDigits,
+    )}${value < 0 ? negative : positive}`;
+  };
+  return (
+    part(latitude, LatitudeDegreeDigits, 'N', 'S') +
+    part(longitude, LongitudeDegreeDigits, 'E', 'W')
+  );
+}
+
+/** A leg flown by sight: direct, through its waypoints (an airport by its code). */
+function waypointRoute(leg: Tour['legs'][number]): string {
+  const points = (leg.waypoints ?? []).map((waypoint) =>
+    waypoint.ident !== null && IcaoAirport.test(waypoint.ident)
+      ? waypoint.ident
+      : icaoRoutePoint(waypoint.latitude, waypoint.longitude),
+  );
+  return ['DCT', ...points.flatMap((point) => [point, 'DCT'])].join(' ');
+}
+
 /** The leg's plan for IVAO's form; undefined when the tour has no such leg. */
 export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | undefined {
   const leg = tour.legs[legIndex];
@@ -177,7 +205,7 @@ export function ivaoFlightPlan(tour: Tour, legIndex: number): IvaoFlightPlan | u
     ),
     altitudeType: flightLevel ? 'F' : 'A',
     altitude: Math.round(feet / HundredFeet),
-    route: leg.ifr?.routeString.trim() || 'DCT',
+    route: leg.ifr?.routeString.trim() || waypointRoute(leg),
     arrivalId,
     eet: Math.round(leg.minutes) * SecondsPerMinute,
     ...(alternates[0] === undefined ? {} : { alternativeId: alternates[0] }),
