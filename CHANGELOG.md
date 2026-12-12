@@ -45,6 +45,14 @@ section becomes the notes of the GitHub release.
   My schedules too, where it always applied; the 2014 and WD marks
   explain themselves on hover; an airline with no ICAO or IATA code shows
   a dash instead of an inner code (Z001).
+- Plan → Airlines: the airport boards and your saved timetables join the
+  one list as a fourth source ("Board"), by the airline code in the flight
+  number; routes from schedules and boards show their days and times; the
+  "Data sources" fold tells each source's date while closed, and a first
+  visit downloads both lists with one button; "Update the VRS routes" sits
+  by the VRS line; base and routes of 2014 are in pale italics instead of a
+  second "2014" mark; the source names match their marks, also in the
+  night theme; your own routes and timetables have their own heading.
 - Plan → Airlines: one list instead of three tabs. Today's airlines (VRS),
   OpenFlights' of 2014 and your own schedules (Random Flight Database,
   OpenSky) are merged by ICAO code (IATA without one, the exact name

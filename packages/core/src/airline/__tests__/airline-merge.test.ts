@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { mergeAirlineLists, sameAirlineName } from '../airline-merge';
+import { flightAirlineCode, mergeAirlineLists, sameAirlineName } from '../airline-merge';
 
 const airline = (code: string, name: string, icao: string, iata: string, more = {}) => ({
   code,
@@ -64,5 +64,31 @@ describe('mergeAirlineLists', () => {
       historic: [airline('7W', 'Wind Rose Aviation', '', '7W')],
     });
     expect(rows).toHaveLength(1);
+  });
+});
+
+describe('flightAirlineCode', () => {
+  it('reads the ICAO or IATA code a flight number begins with', () => {
+    expect(flightAirlineCode('PS 101')).toBe('PS');
+    expect(flightAirlineCode('ps101')).toBe('PS');
+    expect(flightAirlineCode('AUI101')).toBe('AUI');
+    expect(flightAirlineCode('S7 2501')).toBe('S7');
+    expect(flightAirlineCode('7W 131')).toBe('7W');
+    expect(flightAirlineCode('12 345')).toBeUndefined();
+    expect(flightAirlineCode('Рейс 5')).toBeUndefined();
+  });
+});
+
+describe('mergeAirlineLists with boards', () => {
+  it('joins the boards to airlines already listed, by IATA or ICAO', () => {
+    const rows = mergeAirlineLists({
+      current: [airline('AUI', 'Ukraine International', 'AUI', 'PS')],
+      boards: [
+        { code: 'PS', routes: 5 },
+        { code: 'ZZ', routes: 2 },
+      ],
+    });
+    expect(rows).toHaveLength(1);
+    expect(rows[0]?.sources).toEqual({ current: 'AUI', board: 'PS' });
   });
 });

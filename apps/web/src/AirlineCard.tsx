@@ -26,6 +26,7 @@ import {
   type AirlineSearch,
   type AirlineSourceMode,
   type ListedAirline,
+  type RouteDeparture,
 } from './api-client';
 import {
   GapKeys,
@@ -222,6 +223,8 @@ export function AirlineCard({
   const date = (iso: string): string =>
     new Date(iso).toLocaleDateString(i18n.language, { dateStyle: 'medium' });
   const split = network === undefined ? undefined : splitRoutes(network.routes);
+  // Days and times are shown when a schedule or a board gives some.
+  const timed = network?.routes.some((route) => (route.departures?.length ?? 0) > 0) === true;
   const ticked = split?.flyable.filter((route) => !unticked.has(routeKey(route))).length ?? 0;
   const routes = useMemo(
     () => (network === undefined ? [] : tickedRoutes(network.routes, unticked)),
@@ -234,6 +237,15 @@ export function AirlineCard({
       reloadList();
     });
   const dates = search?.sourceDates;
+  // The first visit: both lists in one go; the schedules need the pilot's files.
+  const loadBoth = (): Promise<void> =>
+    run(async () => {
+      await api.refreshAirlines(false);
+      await api.refreshAirlines(true);
+      reloadList();
+    });
+  const sourceDate = (iso: string | null | undefined): string =>
+    iso == null ? '—' : new Date(iso).toLocaleDateString(i18n.language, { dateStyle: 'short' });
   const readSchedules = async (
     kind: 'rfdb' | 'opensky',
     work: () => Promise<void>,
@@ -413,24 +425,31 @@ export function AirlineCard({
               ).map((part) => (
                 <span key={part.source}>
                   <SourceTag source={part.source} />{' '}
-                  {part.info.schedules === true
-                    ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(part.fetchedAt) })} · ${part.info.name}`
-                    : t(CommonKey.airlinesDataFrom, {
-                        date: date(part.fetchedAt),
-                        source: part.info.name,
-                        license: part.info.license,
-                      })}
+                  {part.source === 'board'
+                    ? t(CommonKey.airlinesBoardFrom, { titles: part.info.name })
+                    : part.info.schedules === true
+                      ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(part.fetchedAt) })} · ${part.info.name}`
+                      : t(CommonKey.airlinesDataFrom, {
+                          date: date(part.fetchedAt),
+                          source: part.info.name,
+                          license: part.info.license,
+                        })}
+                  {part.source === 'current' && (
+                    <>
+                      {' '}
+                      <button
+                        type="button"
+                        className="link"
+                        disabled={busy}
+                        onClick={() => void loadRoutes(airline, true)}
+                      >
+                        {t(CommonKey.airlinesRefreshVrs)}
+                      </button>
+                    </>
+                  )}
                   <br />
                 </span>
               ))}
-              <button
-                type="button"
-                className="link"
-                disabled={busy}
-                onClick={() => void loadRoutes(airline, true)}
-              >
-                {t(CommonKey.airlinesRefresh)}
-              </button>
               {network.addedFrom !== undefined && (
                 <>
                   <br />
@@ -492,6 +511,7 @@ export function AirlineCard({
                       {(network.parts?.length ?? 0) > 1 && (
                         <th>{t(CommonKey.airlinesColSource)}</th>
                       )}
+                      {timed && <th>{t(CommonKey.airlinesColTimetable)}</th>}
                     </tr>
                   </thead>
                   <tbody>
@@ -529,6 +549,11 @@ export function AirlineCard({
                               {route.sources?.map((source) => (
                                 <SourceTag key={source} source={source} />
                               ))}
+                            </td>
+                          )}
+                          {timed && (
+                            <td className="small">
+                              <Departures flights={route.departures ?? []} />
                             </td>
                           )}
                         </tr>
@@ -576,7 +601,14 @@ export function AirlineCard({
       <h2>{t(CommonKey.airlinesTitle)}</h2>
       <p className="muted small">{t(CommonKey.airlinesIntro)}</p>
       <details className="airline-sources" open={search !== undefined && search.fetchedAt === null}>
-        <summary>{t(CommonKey.airlinesDataSources)}</summary>
+        <summary>
+          {t(CommonKey.airlinesDataSources)}:{' '}
+          <span className="muted small">
+            <SourceTag source="current" /> {sourceDate(dates?.current)} ·{' '}
+            <SourceTag source="historic" /> {sourceDate(dates?.historic)} ·{' '}
+            <SourceTag source="schedules" /> {sourceDate(dates?.schedules)}
+          </span>
+        </summary>
         <p className="muted small">{t(CommonKey.airlinesDataSourcesIntro)}</p>
         <table className="airline-table small">
           <tbody>
@@ -627,6 +659,15 @@ export function AirlineCard({
               </td>
               <td>{scheduleButtons}</td>
             </tr>
+            <tr>
+              <td>
+                <SourceTag source="board" /> {t(CommonKey.airlinesBoard)}
+                <br />
+                <span className="muted">{t(CommonKey.airlinesBoardNote)}</span>
+              </td>
+              <td />
+              <td />
+            </tr>
           </tbody>
         </table>
         <details className="muted small">
@@ -650,7 +691,12 @@ export function AirlineCard({
         </details>
       </details>
       {search !== undefined && search.fetchedAt === null && (
-        <p className="muted">{t(CommonKey.airlinesNothingLoaded)}</p>
+        <p className="muted">
+          {t(CommonKey.airlinesNothingLoaded)}{' '}
+          <button type="button" className="primary" disabled={busy} onClick={() => void loadBoth()}>
+            <BusyLabel busy={busy}>{t(CommonKey.airlinesLoadBoth)}</BusyLabel>
+          </button>
+        </p>
       )}
       {error !== undefined && (
         <p className="error small" role="alert">
@@ -718,6 +764,7 @@ export function AirlineCard({
                 <option value="current">{t(CommonKey.airlinesCurrent)}</option>
                 <option value="historic">{t(CommonKey.airlinesHistoric)}</option>
                 <option value="schedules">{t(CommonKey.airlinesSchedules)}</option>
+                <option value="board">{t(CommonKey.airlinesBoard)}</option>
               </select>
             </label>
             <label>
@@ -783,7 +830,7 @@ export function AirlineCard({
                       </button>
                     </td>
                     <td>
-                      {(['current', 'historic', 'schedules'] as const).map(
+                      {(['current', 'historic', 'schedules', 'board'] as const).map(
                         (source) =>
                           entry.sources?.[source] !== undefined && (
                             <SourceTag key={source} source={source} />
@@ -793,32 +840,30 @@ export function AirlineCard({
                     <td className="muted">
                       {entry.country === undefined ? '' : countryName(entry.country)}
                     </td>
-                    <td>
+                    <td
+                      className={entry.factsOf2014 === true ? 'facts-old' : undefined}
+                      title={
+                        entry.factsOf2014 === true ? t(CommonKey.airlinesFactsOf2014) : undefined
+                      }
+                    >
                       {entry.base === undefined ? (
                         ''
                       ) : (
                         <code title={entry.hubs?.join(', ')}>{entry.base}</code>
                       )}
-                      {entry.baseOfWikidata === true ? (
+                      {entry.baseOfWikidata === true && (
                         <sup className="facts-2014" title={t(CommonKey.airlinesBaseOfWikidata)}>
                           WD
                         </sup>
-                      ) : (
-                        entry.factsOf2014 === true &&
-                        entry.base !== undefined && (
-                          <sup className="facts-2014" title={t(CommonKey.airlinesFactsOf2014)}>
-                            2014
-                          </sup>
-                        )
                       )}
                     </td>
-                    <td className="figure">
+                    <td
+                      className={entry.factsOf2014 === true ? 'figure facts-old' : 'figure'}
+                      title={
+                        entry.factsOf2014 === true ? t(CommonKey.airlinesFactsOf2014) : undefined
+                      }
+                    >
                       {entry.routes === undefined ? '' : number(entry.routes)}
-                      {entry.factsOf2014 === true && entry.routes !== undefined && (
-                        <sup className="facts-2014" title={t(CommonKey.airlinesFactsOf2014)}>
-                          2014
-                        </sup>
-                      )}
                     </td>
                   </tr>
                 ))}
@@ -852,6 +897,7 @@ export function AirlineCard({
           )}
         </>
       )}
+      <h3 className="airline-own-section">{t(CommonKey.airlinesOwnSection)}</h3>
       <div className="airline-own-aircraft">
         <p className="small">{t(CommonKey.airlinesOwnAircraft)}</p>
         {aircraft}
@@ -889,7 +935,45 @@ const SourceTagKeys: Readonly<Record<AirlineSourceMode, readonly [CommonKey, Com
   current: [CommonKey.airlinesTagCurrent, CommonKey.airlinesCurrent],
   historic: [CommonKey.airlinesTagHistoric, CommonKey.airlinesHistoric],
   schedules: [CommonKey.airlinesTagSchedules, CommonKey.airlinesSchedules],
+  board: [CommonKey.airlinesTagBoard, CommonKey.airlinesBoard],
 };
+
+/** 1 January of this year was a Monday. */
+const MondayYear = 2024;
+
+/** Weekday names, 1 Monday … 7 Sunday, short, in the UI language. */
+function weekdayName(day: number, language: string): string {
+  return new Date(Date.UTC(MondayYear, 0, day)).toLocaleDateString(language, {
+    weekday: 'short',
+    timeZone: 'UTC',
+  });
+}
+
+/** Most flights a route's cell lists; the rest are in its tooltip. */
+const DeparturesShown = 3;
+
+/** A route's flights as "KBP→LWO Mon Wed 09:00". */
+function Departures({ flights }: { readonly flights: readonly RouteDeparture[] }) {
+  const { i18n } = useTranslation();
+  const lines = flights.map((flight) =>
+    `${flight.from}→${flight.to} ${flight.days.map((day) => weekdayName(day, i18n.language)).join(' ')} ${flight.departs}`.replace(
+      /\s+/gu,
+      ' ',
+    ),
+  );
+  return (
+    <span title={lines.join('\n')}>
+      {lines.slice(0, DeparturesShown).map((line) => (
+        <span key={line} className="departure">
+          {line}
+        </span>
+      ))}
+      {lines.length > DeparturesShown && (
+        <span className="muted"> +{lines.length - DeparturesShown}</span>
+      )}
+    </span>
+  );
+}
 
 /** Where an airline or a route comes from, as a small mark. */
 function SourceTag({ source }: { readonly source: AirlineSourceMode }) {

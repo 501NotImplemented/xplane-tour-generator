@@ -158,7 +158,7 @@ export interface AirlineSource {
 }
 
 /** Which airlines the Airline tab shows. */
-export type AirlineSourceMode = 'current' | 'historic' | 'schedules';
+export type AirlineSourceMode = 'current' | 'historic' | 'schedules' | 'board';
 
 /** The airline's code in each source that has it (the merged list). */
 export type AirlineSources = { readonly [source in AirlineSourceMode]?: string };
@@ -197,6 +197,16 @@ export interface ListedAirline extends Airline {
   readonly hubs?: readonly string[];
 }
 
+/** A flight on a route as a schedule or a board gives it. */
+export interface RouteDeparture {
+  readonly from: string;
+  readonly to: string;
+  readonly flightNumber: string;
+  /** 1 Monday … 7 Sunday; empty: not known. */
+  readonly days: readonly number[];
+  readonly departs: string;
+}
+
 export interface AirlineNetwork {
   /** Routes added to the data from another source, which it names. */
   readonly addedFrom?: { readonly title: string; readonly url: string; readonly license: string };
@@ -206,7 +216,11 @@ export interface AirlineNetwork {
   readonly hubs: string[];
   readonly hubsOnly: boolean;
   readonly allRoutes: number;
-  readonly routes: (AirlineRoute & { readonly sources?: readonly AirlineSourceMode[] })[];
+  readonly routes: (AirlineRoute & {
+    readonly sources?: readonly AirlineSourceMode[];
+    /** The flights schedules and boards give the route, with days and time. */
+    readonly departures?: readonly RouteDeparture[];
+  })[];
   /** The merged network: each source's routes and when they were fetched. */
   readonly parts?: readonly {
     readonly source: AirlineSourceMode;
