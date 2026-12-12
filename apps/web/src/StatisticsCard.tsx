@@ -14,6 +14,32 @@ import { AwardList } from './TourAwards';
 import type { DrawnRoute } from './map/route-layers';
 import { coverageRoute } from './coverage-view';
 
+/** "BGBW (Narsarsuaq)": the code with the airport's name, when it is known. */
+const withName = (ident: string, name: string | undefined): string =>
+  name === undefined || name === '' ? ident : `${ident} (${name})`;
+
+/** The names of the airports, looked up one by one; a code not in the database has none. */
+function useAirportNames(idents: readonly string[]): (string | undefined)[] {
+  const [names, setNames] = useState<Readonly<Record<string, string>>>({});
+  const key = idents.join(' ');
+  useEffect(() => {
+    let live = true;
+    for (const ident of key.split(' ').filter((code) => code !== '')) {
+      api.airport(ident).then(
+        (airport) =>
+          live &&
+          airport !== undefined &&
+          setNames((known) => ({ ...known, [ident]: airport.name })),
+        () => undefined,
+      );
+    }
+    return () => {
+      live = false;
+    };
+  }, [key]);
+  return idents.map((ident) => names[ident]);
+}
+
 export function StatisticsCard({
   lastFlightId,
   onShow,
@@ -35,6 +61,9 @@ export function StatisticsCard({
       () => setFailed(true),
     );
   }, [lastFlightId, onShow]);
+  const longestNames = useAirportNames(
+    statistics?.longest == null ? [] : [statistics.longest.from, statistics.longest.to],
+  );
 
   if (statistics === undefined) {
     return failed ? <p className="error">{t(CommonKey.statisticsFailed)}</p> : null;
@@ -69,8 +98,8 @@ export function StatisticsCard({
           {statistics.longest !== null && (
             <p>
               {t(CommonKey.statisticsLongest, {
-                from: statistics.longest.from,
-                to: statistics.longest.to,
+                from: withName(statistics.longest.from, longestNames[0]),
+                to: withName(statistics.longest.to, longestNames[1]),
                 distance: `${number(statistics.longest.distanceNm)} NM`,
               })}
             </p>

@@ -13,6 +13,7 @@ import {
   CommonKey,
   type AircraftClassId,
   type CatalogView,
+  shownDescription,
 } from '@xtour/core';
 import { api } from './api-client';
 import { CatalogPreview } from './CatalogPreview';
@@ -327,7 +328,9 @@ function CatalogTourRow({
           .filter(Boolean)
           .join(' · ')}
       </div>
-      {tour.description !== '' && <p className="catalog-description">{tour.description}</p>}
+      {tour.description !== '' && (
+        <p className="catalog-description">{shownDescription(tour.description)}</p>
+      )}
       <div className="catalog-actions">
         <button type="button" aria-expanded={previewing} onClick={() => setPreviewing(!previewing)}>
           {t(previewing ? CommonKey.catalogPreviewHide : CommonKey.catalogPreview)}

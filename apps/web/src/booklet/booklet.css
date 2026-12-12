@@ -439,25 +439,25 @@ body:has(.booklet) {
 }
 
 .booklet .route-map .stop.visited,
-.booklet .map-legend .dot.visited {
+.booklet .grand-map-legend .dot.visited {
   fill: var(--booklet-route);
   background: var(--booklet-route);
 }
 
 .booklet .route-map .stop.planned,
-.booklet .map-legend .dot.planned {
+.booklet .grand-map-legend .dot.planned {
   fill: #e0a030;
   background: #e0a030;
 }
 
 .booklet .route-map .stop.remaining,
-.booklet .map-legend .dot.remaining {
+.booklet .grand-map-legend .dot.remaining {
   fill: #ffffff;
   background: #ffffff;
 }
 
 .booklet .route-map .stop.home,
-.booklet .map-legend .dot.home {
+.booklet .grand-map-legend .dot.home {
   fill: var(--booklet-ink);
   background: var(--booklet-ink);
 }
@@ -469,7 +469,7 @@ body:has(.booklet) {
   stroke-width: 1.5;
 }
 
-.booklet .map-legend .dot {
+.booklet .grand-map-legend .dot {
   display: inline-block;
   width: 0.7em;
   height: 0.7em;

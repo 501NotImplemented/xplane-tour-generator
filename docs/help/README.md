@@ -75,7 +75,7 @@ flight is checked against the next leg of the tour.
 **Plan → Grand tour** flies to every airport of a country, some of its
 regions or an area drawn on the map. Choose the country (or start from
 an example such as "Every airport in Ukraine"), the aircraft, the home
-airport and how to split it, then **Work it out** and create it. Each
+airport and how to split it, then **Generate** and create it. Each
 part is an ordinary tour under **Tours**; the grand tour counts
 landings even when they were flown outside it.
 

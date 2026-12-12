@@ -31,6 +31,7 @@ import {
   type TourPicture,
   type TourSummary,
   type GeoBox,
+  shownDescription,
 } from '@xtour/core';
 import {
   api,
@@ -1081,7 +1082,7 @@ function TourEditor({
               </p>
             )}
             {tour.description.trim() !== '' && (
-              <p className="tour-description">{tour.description}</p>
+              <p className="tour-description">{shownDescription(tour.description)}</p>
             )}
             {tour.origin && <TourOriginView origin={tour.origin} />}
             {tour.event !== null && <EventLine event={tour.event} plannedAt={tour.plannedAt} />}

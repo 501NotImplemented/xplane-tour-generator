@@ -8,7 +8,12 @@
  * article only in another language (a German-only airfield) gives no text,
  * since nothing is translated. The place is the item's "place served by transport hub"
  * (P931), told the same way. Only what Wikipedia has is shown: nothing is
- * made up, and an airport without an article has no text.
+ * made up.
+ *
+ * An airfield with no item of its own (most small Ukrainian ones) is told by
+ * the place it is named after: a Wikipedia article within 10 km whose title,
+ * written in Latin letters, is a word of the airfield's name or city
+ * ("Filyutka" finds the village "Філютка").
  */
 import type { AirportAbout, WikipediaExtract } from '@xtour/core';
 import { articleOf, type FetchJson } from './wikimedia-picture';
@@ -18,6 +23,10 @@ export interface AboutAirport {
   readonly ident: string;
   readonly icaoCode: string | null;
   readonly wikipediaLink: string | null;
+  readonly name?: string;
+  readonly city?: string | null;
+  readonly latitude?: number;
+  readonly longitude?: number;
 }
 
 const Wikidata = 'https://www.wikidata.org/w/api.php';
@@ -28,6 +37,68 @@ const ServedPlace = 'P931';
 const IcaoProperty = 'P239';
 const IcaoCode = /^[A-Z]{4}$/;
 const CacheLimit = 500;
+/** How far from the airfield the place it is named after may lie, in metres. */
+const NearbyRadiusMeters = 10_000;
+const NearbyArticles = 30;
+/** Shorter words ("im", "de") are no place names. */
+const MinNameKey = 3;
+
+/** Cyrillic letters in Latin ones, loosely: only for comparing names. */
+const Latin: Readonly<Record<string, string>> = {
+  а: 'a',
+  б: 'b',
+  в: 'v',
+  г: 'h',
+  ґ: 'g',
+  д: 'd',
+  е: 'e',
+  є: 'ie',
+  ж: 'zh',
+  з: 'z',
+  и: 'y',
+  і: 'i',
+  ї: 'i',
+  й: 'i',
+  к: 'k',
+  л: 'l',
+  м: 'm',
+  н: 'n',
+  о: 'o',
+  п: 'p',
+  р: 'r',
+  с: 's',
+  т: 't',
+  у: 'u',
+  ф: 'f',
+  х: 'kh',
+  ц: 'ts',
+  ч: 'ch',
+  ш: 'sh',
+  щ: 'shch',
+  ь: '',
+  ъ: '',
+  ы: 'y',
+  э: 'e',
+  ё: 'e',
+  ю: 'iu',
+  я: 'ia',
+};
+
+/**
+ * A name reduced so that its spellings meet: "Filyutka", "Filiutka" and
+ * "Філютка" all become "filiutka"; г/h/g, y/i/j and doubled letters are
+ * not told apart.
+ */
+export function nameKey(name: string): string {
+  return [...name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')]
+    .map((letter) => Latin[letter] ?? letter)
+    .join('')
+    .replace(/[^a-z]/g, '')
+    .replace(/[yj]/g, 'i')
+    .replace(/[gh]/g, '')
+    .replace(/w/g, 'v')
+    .replace(/(.)\1+/g, '$1');
+}
 
 const query = (base: string, params: Record<string, string>): string =>
   `${base}?${new URLSearchParams({ ...params, format: 'json', formatversion: '2', origin: '*' })}`;
@@ -104,9 +175,56 @@ export function languagesFor(uiLanguage: string): string[] {
   return [...new Set([uiLanguage, FallbackLanguage])];
 }
 
+/**
+ * What tells how a word sounds: a phonetic transcription (IPA, МФА, API,
+ * AFI) or a link to a recording ("listen", "прослухати", ⓘ). The
+ * application plays no sound, so such asides are left out.
+ */
+const Pronunciation =
+  /(?<!\p{L})(?:IPA|МФА|MFA|API|AFI)\s*:|ⓘ|прослухати|послухати|\blisten\b|écouter|escuchar|anhören|ascolta|posłuchaj|ouvir|poslech|\/[^/]*[ˈˌː][^/]*\/|\[[^\]]*[ˈˌː][^\]]*\]/iu;
+
+/** A bracketed aside without its pronunciation parts; empty when nothing else is left. */
+function keptAside(inner: string): string {
+  if (!Pronunciation.test(inner)) return inner;
+  return inner
+    .split(';')
+    .map((part) => part.trim())
+    .filter((part) => part !== '' && !Pronunciation.test(part))
+    .join('; ');
+}
+
+/**
+ * The text without pronunciation asides, "Ки́їв (МФА: [ˈkɪjiu̯] ( прослухати))"
+ * becoming "Київ", and without stress marks, which only dictionaries write.
+ */
+export function withoutPronunciation(text: string): string {
+  let out = '';
+  const open: string[] = [];
+  const write = (piece: string) => {
+    if (open.length === 0) out += piece;
+    else open[open.length - 1] += piece;
+  };
+  for (const character of text.normalize('NFC')) {
+    if (character === '(') {
+      open.push('');
+    } else if (character === ')' && open.length > 0) {
+      const kept = keptAside(open.pop() ?? '');
+      write(kept === '' ? '' : `(${kept})`);
+    } else {
+      write(character);
+    }
+  }
+  for (const unclosed of open) out += `(${unclosed}`;
+  return out
+    .replace(/\u0301/g, '')
+    .replace(/\s+([,.;:])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 /** The opening sentences of an article, cut at a sentence end. */
 export function shortened(extract: string): string {
-  const flat = extract.replace(/\s+/g, ' ').trim();
+  const flat = withoutPronunciation(extract.replace(/\s+/g, ' '));
   if (flat.length <= MaxText) return flat;
   const cut = flat.slice(0, MaxText);
   const end = cut.lastIndexOf('. ');
@@ -121,31 +239,78 @@ async function extractOf(
   for (const language of languages) {
     const title = found.sitelinks[`${language.replace(/-/g, '_')}wiki`];
     if (title === undefined) continue;
+    const extract = await extractOfTitle(fetchJson, language, title);
+    if (extract !== null) return extract;
+  }
+  return null;
+}
+
+/** The place an airfield is named after, from the articles around it. */
+async function nearbyPlace(
+  fetchJson: FetchJson,
+  airport: AboutAirport,
+  languages: readonly string[],
+): Promise<WikipediaExtract | null> {
+  if (airport.latitude === undefined || airport.longitude === undefined) return null;
+  const keys = new Set(
+    [airport.name ?? '', airport.city ?? '']
+      .flatMap((name) => name.split(/[^\p{L}'’-]+/u))
+      .map(nameKey)
+      .filter((key) => key.length >= MinNameKey),
+  );
+  if (keys.size === 0) return null;
+  for (const language of languages) {
     const answer = await fetchJson(
       query(wikipediaApi(language), {
         action: 'query',
-        prop: 'extracts|info',
-        inprop: 'url',
-        exintro: '1',
-        explaintext: '1',
-        exsentences: String(Sentences),
-        redirects: '1',
-        titles: title,
+        list: 'geosearch',
+        gscoord: `${airport.latitude}|${airport.longitude}`,
+        gsradius: String(NearbyRadiusMeters),
+        gslimit: String(NearbyArticles),
       }),
     );
-    const page = at(answer, 'query', 'pages', 0);
-    const extract = text(at(page, 'extract'));
-    if (extract === undefined) continue;
-    return {
-      title: text(at(page, 'title')) ?? title,
-      text: shortened(extract),
-      url:
-        text(at(page, 'fullurl')) ??
-        `https://${language}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`,
-      language,
-    };
+    const found = at(answer, 'query', 'geosearch');
+    if (!Array.isArray(found)) continue;
+    for (const article of found) {
+      const title = text(at(article, 'title'));
+      if (title === undefined) continue;
+      // "Григорівка (Обухівський район)": the place's name without what tells it apart.
+      if (!keys.has(nameKey(title.replace(/\s*\(.*$/, '')))) continue;
+      const extract = await extractOfTitle(fetchJson, language, title);
+      if (extract !== null) return extract;
+    }
   }
   return null;
+}
+
+async function extractOfTitle(
+  fetchJson: FetchJson,
+  language: string,
+  title: string,
+): Promise<WikipediaExtract | null> {
+  const answer = await fetchJson(
+    query(wikipediaApi(language), {
+      action: 'query',
+      prop: 'extracts|info',
+      inprop: 'url',
+      exintro: '1',
+      explaintext: '1',
+      exsentences: String(Sentences),
+      redirects: '1',
+      titles: title,
+    }),
+  );
+  const page = at(answer, 'query', 'pages', 0);
+  const extract = text(at(page, 'extract'));
+  if (extract === undefined || extract.trim() === '') return null;
+  return {
+    title: text(at(page, 'title')) ?? title,
+    text: shortened(extract),
+    url:
+      text(at(page, 'fullurl')) ??
+      `https://${language}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`,
+    language,
+  };
 }
 
 /** What Wikipedia says about the airport and its place, in the UI language where it can. */
@@ -160,10 +325,10 @@ export async function findAirportAbout(
       ? undefined
       : await itemOfArticle(fetchJson, airport.wikipediaLink)) ??
     (icao === null ? undefined : await itemOfIcao(fetchJson, icao));
-  if (id === undefined) return { airport: null, place: null };
-  const found = await item(fetchJson, id);
-  if (found === undefined) return { airport: null, place: null };
   const languages = languagesFor(uiLanguage);
+  const found = id === undefined ? undefined : await item(fetchJson, id);
+  if (found === undefined)
+    return { airport: null, place: await nearbyPlace(fetchJson, airport, languages) };
   const about = await extractOf(fetchJson, found, languages);
   const served = found.served === undefined ? undefined : await item(fetchJson, found.served);
   const place = served === undefined ? null : await extractOf(fetchJson, served, languages);

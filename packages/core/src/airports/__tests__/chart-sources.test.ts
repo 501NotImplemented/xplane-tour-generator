@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ChartAccess, ChartSourceKind, chartLinks } from '../chart-sources';
+import { ChartAccess, ChartSourceKind, EadBasic, chartLinks } from '../chart-sources';
 
 describe('chartLinks', () => {
   it('points to ChartFox by ICAO code and to the country AIP', () => {
@@ -22,6 +22,12 @@ describe('chartLinks', () => {
         url: 'https://aip.dfs.de/BasicIFR/',
         access: ChartAccess.free,
       },
+      {
+        kind: ChartSourceKind.ead,
+        provider: EadBasic.provider,
+        url: EadBasic.url,
+        access: ChartAccess.registration,
+      },
     ]);
   });
 
@@ -31,7 +37,15 @@ describe('chartLinks', () => {
     );
     expect(chartLinks({ ident: 'XUK0001', icaoCode: null, isoCountry: 'UA' })).toEqual([
       expect.objectContaining({ provider: 'AIS of Ukraine', access: ChartAccess.subscription }),
+      expect.objectContaining({ kind: ChartSourceKind.ead, access: ChartAccess.registration }),
     ]);
     expect(chartLinks({ ident: '3AK5', icaoCode: null, isoCountry: 'NZ' })).toEqual([]);
+  });
+
+  it('offers EUROCONTROL EAD for ECAC states only', () => {
+    const kinds = (isoCountry: string) =>
+      chartLinks({ ident: 'XXXX', icaoCode: null, isoCountry }).map((link) => link.kind);
+    expect(kinds('IS')).toContain(ChartSourceKind.ead);
+    expect(kinds('US')).not.toContain(ChartSourceKind.ead);
   });
 });

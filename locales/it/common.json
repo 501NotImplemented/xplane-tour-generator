@@ -336,6 +336,7 @@
     "sourceAll": "Tutti",
     "sourceMine": "Miei",
     "sourceCommunity": "Community",
+    "sourceExamples": "Esempi",
     "sourceLabel": "Di chi sono i tour",
     "filterContinent": "Continente",
     "filterCountries": "Paesi",
@@ -652,7 +653,11 @@
     "colCountry": "Paese",
     "colBase": "Base",
     "colRoutes": "Rotte",
-    "notOpened": "Base e rotte compaiono dopo aver aperto la compagnia.",
+    "filterCountry": "Paese",
+    "filterCountryAny": "Qualsiasi paese",
+    "filterBase": "Base",
+    "filterBasePlaceholder": "Codice aeroporto, es. LIRF",
+    "factsOf2014": "Base e rotte segnate 2014 sono di OpenFlights, aggiornate a giugno 2014; aprire una compagnia per vedere quelle attuali.",
     "shownOf": "{{shown}} di {{total}} mostrate: digitare un nome o un codice per trovare le altre.",
     "planTour": "Pianifica un tour",
     "colFrom": "Da",
@@ -681,6 +686,9 @@
     "recAirborne": "In volo",
     "recLandingRoll": "Corsa di atterraggio",
     "recOff": "Registrazione disattivata",
+    "recNoPlugin": "Nessun plugin in X-Plane",
+    "recWaiting": "La registrazione attende X-Plane",
+    "attention": "richiede attenzione",
     "theme": "Tema",
     "themeSystem": "Come in Windows",
     "themeDay": "Giorno",
@@ -775,7 +783,8 @@
     "checksum": "Un file del pacchetto è stato modificato o danneggiato.",
     "bad-tour": "Il tour nel pacchetto non è leggibile.",
     "bad-series": "Impossibile creare la serie: servono un paese, una base con un raggio o degli aeroporti di partenza.",
-    "no-navdata": "I dati di navigazione di X-Plane (earth_awy.dat, CIFP) non sono stati trovati: impostare la cartella di X-Plane nelle Impostazioni."
+    "no-navdata": "I dati di navigazione di X-Plane (earth_awy.dat, CIFP) non sono stati trovati: impostare la cartella di X-Plane nelle Impostazioni.",
+    "no-airline-routes": "I dati aperti non hanno rotte per questa compagnia: nessuno dei suoi voli è stato ancora registrato. Scegliere un'altra compagnia, oppure indicarne le rotte in «Rotte personali» sotto l'elenco."
   },
   "testTours": {
     "alaska": "Un anello di tratte brevi da Merrill Field, Anchorage, con un monomotore a pistoni a metà gennaio. Gli aerodromi sono molto distanti tra loro, molti hanno piste in ghiaia e alcune tratte non hanno un aeroporto alternato raggiungibile: controllare il carburante prima di ogni tratta. La luce del giorno dura solo circa sei ore, quindi partire presto per ogni tratta.",
@@ -796,6 +805,12 @@
     "simBrief": "Pianifica {{from}} → {{to}} in SimBrief",
     "times": "{{depart}} – {{arrive}} UTC",
     "courseTrue": "rotta vera {{course}}°",
+    "departureAirport": "Aeroporto di partenza",
+    "destinationAirport": "Aeroporto di destinazione",
+    "onTheWay": "Lungo la rotta",
+    "weather": "Meteo",
+    "elevationLabel": "Elevazione",
+    "feetValue": "{{feet, number}} ft",
     "elevation": "Elevazione {{feet, number}} ft",
     "runways": "Piste",
     "runway": "{{name}}: {{length, number}} × {{width, number}} m, {{surface}}",
@@ -805,6 +820,7 @@
     "charts": "Carte",
     "chartsAccount": "account VATSIM gratuito",
     "chartsSubscription": "abbonamento",
+    "chartsRegistration": "serve un account gratuito",
     "wikipediaFailed": "Impossibile raggiungere Wikipedia.",
     "metar": "Ottieni METAR",
     "metarAgain": "Aggiorna METAR",
@@ -1250,6 +1266,7 @@
       "pl-public-airports": "Tutti gli aeroporti pubblici della Polonia"
     },
     "stageBy": "Parti",
+    "stageByHint": "Un grand tour è troppo lungo per un solo tour, quindi viene diviso in parti: ogni parte è un tour normale in Tour, da volare una dopo l'altra. Ogni N tratte: ogni parte ha il numero di tratte indicato accanto. Per ore di volo: una parte finisce quando il suo tempo di volo raggiunge le ore indicate. Una per regione: una parte per ogni regione del paese.",
     "stageByLegs": "Ogni N tratte",
     "stageByHours": "Per ore di volo",
     "stageByRegion": "Una per regione",
@@ -1260,7 +1277,6 @@
     "returnHome": "Tornare alla base alla fine",
     "skipVisited": "Saltare gli aeroporti già visitati",
     "onlyScenery": "Solo aeroporti con scenari installati",
-    "preview": "Calcola",
     "airports_one": "{{count}} aeroporto",
     "airports_many": "{{count}} di aeroporti",
     "airports_other": "{{count}} aeroporti",
@@ -1502,7 +1518,8 @@
     "passport": "Passaporto",
     "passportIntro": "Un timbro per ogni Paese in cui si è atterrati: dove e quando vi si è atterrati per la prima volta.",
     "passportContinent": "{{continent}}: {{stamped}} di {{total}}",
-    "passportCounts": "Atterraggi: {{landings}}, aeroporti: {{airports}}"
+    "passportCounts": "Atterraggi: {{landings}}, aeroporti: {{airports}}",
+    "passportArrival": "ARRIVO"
   },
   "profiles": {
     "title": "Profili degli aeromobili",
@@ -1587,7 +1604,7 @@
   },
   "ferry": {
     "plannerTitle": "Pianifica un volo di trasferimento",
-    "plannerIntro": "Tratte che rientrano ciascuna nel carburante con la riserva in più, prima quelle con meno scali. Un piano, non un dispatch: verificare personalmente carburante, permessi e meteo.",
+    "plannerIntro": "Un volo di trasferimento (ferry flight) porta un aereo da A a B per consegnarlo: a un nuovo proprietario, in manutenzione o a un'altra base, senza passeggeri né merci. Spesso il viaggio è più lungo di quanto l'aereo voli con un pieno, quindi atterra per rifornirsi. Il pianificatore divide la rotta in tratte che rientrano ciascuna nel carburante del profilo dell'aereo con la riserva in più, con il minor numero di scali possibile. Un piano, non un dispatch: verificare personalmente carburante, permessi e meteo.",
     "departure": "Da",
     "destination": "A",
     "profile": "Profilo dell'aeromobile",
@@ -1703,7 +1720,8 @@
     "xplane": "Cartella di X-Plane",
     "pickXPlane": "La cartella di X-Plane 12",
     "xplaneHint": "Trovata automaticamente dall'installer di X-Plane; sceglierne un'altra se si hanno più copie di X-Plane.",
-    "xplaneRestart": "L'app inizia a usare questa cartella dopo il riavvio.",
+    "xplaneChosenHint": "La cartella scelta. Svuotare il campo e salvare per usare quella che conosce l'installer di X-Plane.",
+    "xplaneMissingHint": "X-Plane 12 non è stato trovato automaticamente: scegliere la cartella in cui è installato.",
     "notXPlane": "Questa non è una cartella di X-Plane: non contiene Resources/plugins."
   },
   "logbook": {
@@ -1744,6 +1762,9 @@
     "airportsWaiting": "Il database degli aeroporti viene letto non appena è nota la cartella di X-Plane",
     "airportsFailed": "Impossibile leggere il database degli aeroporti",
     "airportsAction": "Apri il database",
+    "planFolder": "X-Plane 12 non è stato trovato, quindi non ci sono ancora aeroporti per pianificare.",
+    "planReading": "La pianificazione parte quando il database degli aeroporti è stato letto: {{done}} di {{total}} pacchetti di scenari.",
+    "planFailed": "Impossibile leggere il database degli aeroporti, quindi non ci sono aeroporti per pianificare.",
     "optional": "Facoltativo",
     "openAip": "Chiave openAIP: punti di riporto VFR e spazi aerei nei briefing",
     "openAipAction": "Aggiungi una chiave",
@@ -2212,8 +2233,8 @@
   },
   "terrain": {
     "title": "Terreno lungo la tratta",
-    "highest": "Terreno più alto {{feet}} ft, a {{distance}} NM da {{from}}",
-    "planned": "pianificata {{feet}} ft",
+    "highest": "Terreno più alto: {{feet, number}} ft, a {{distance}} NM da {{from}}.",
+    "planned": "Quota pianificata: {{feet, number}} ft.",
     "low": "La quota pianificata è a meno di 1.000 ft sopra il terreno più alto lungo il percorso.",
     "source": "Altezze:",
     "failed": "Impossibile caricare il terreno lungo la tratta."

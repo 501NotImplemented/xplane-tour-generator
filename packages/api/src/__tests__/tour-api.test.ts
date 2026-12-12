@@ -2118,7 +2118,12 @@ describe('airline routes', () => {
         }
         if (url.endsWith('GRD-all.csv')) return strToU8(routes);
         if (url.endsWith('airlines.dat')) {
-          return strToU8('7,"Old Grid",\\N,"OG","OGD","","Ukraine","N"' + '\n');
+          return strToU8(
+            [
+              '7,"Old Grid",\\N,"OG","OGD","","Ukraine","N"',
+              '8,"Grid Air",\\N,"GR","GRD","","Moldova","Y"',
+            ].join('\n'),
+          );
         }
         if (url.endsWith('airports.dat')) {
           return strToU8(
@@ -2126,7 +2131,17 @@ describe('airline routes', () => {
           );
         }
         if (url.endsWith('routes.dat')) {
-          return strToU8(['OG,7,F55,1,G56,2,,0,AN2', 'OG,7,G56,2,F55,1,,0,AN2'].join('\n'));
+          return strToU8(
+            [
+              'OG,7,F55,1,G56,2,,0,AN2',
+              'OG,7,G56,2,F55,1,,0,AN2',
+              'GR,8,G65,3,G56,2,,0,AN2',
+              'GR,8,G65,3,G55,1,,0,AN2',
+              'GR,8,G65,3,G45,4,,0,AN2',
+              'GR,8,G65,3,G44,5,,0,AN2',
+              'GR,8,G65,3,G99,6,,0,AN2',
+            ].join('\n'),
+          );
         }
         throw new Error('404');
       }),
@@ -2165,6 +2180,29 @@ describe('airline routes', () => {
       }),
     );
     expect(all.routes).toHaveLength(7);
+  });
+
+  it("gives every airline OpenFlights' country, base and routes of 2014 until it is opened", async () => {
+    const api = await withAirlines();
+    await api.refreshAirlines();
+    const before = await api.searchAirlines({ query: 'GRD', historic: false });
+    expect(before.airlines[0]).toMatchObject({
+      country: 'Moldova',
+      base: 'G65',
+      routes: 5,
+      factsOf2014: true,
+    });
+    expect(before.countries).toEqual([{ country: 'Moldova', count: 1 }]);
+    expect(
+      (await api.searchAirlines({ query: '', historic: false, country: 'Ukraine' })).total,
+    ).toBe(0);
+    expect((await api.searchAirlines({ query: '', historic: false, base: 'g65' })).total).toBe(1);
+    await api.airlineNetwork(
+      AirlineNetworkInput.parse({ code: 'GRD', aircraftClass: AircraftClassId.lightPiston }),
+    );
+    const opened = await api.searchAirlines({ query: '', historic: false, base: 'G55' });
+    expect(opened.airlines[0]).toMatchObject({ code: 'GRD', base: 'G55', routes: 7 });
+    expect(opened.airlines[0]?.factsOf2014).toBeUndefined();
   });
 
   it('lists an opened airline first, with its base and number of routes', async () => {
@@ -2430,9 +2468,14 @@ describe('airline routes', () => {
     expect((await api.searchAirlines({ query: 'old', historic: true })).fetchedAt).toBeNull();
     const list = await api.refreshAirlines({ historic: true });
     expect(list.source).toMatchObject({ name: 'OpenFlights', historic: true });
-    expect(list.airlines).toEqual([
-      { code: 'OGD', name: 'Old Grid', icao: 'OGD', iata: 'OG', country: 'Ukraine', routes: 1 },
-    ]);
+    expect(list.airlines).toContainEqual({
+      code: 'OGD',
+      name: 'Old Grid',
+      icao: 'OGD',
+      iata: 'OG',
+      country: 'Ukraine',
+      routes: 1,
+    });
     const network = await api.airlineNetwork(
       AirlineNetworkInput.parse({
         code: 'OGD',

@@ -336,6 +336,7 @@
     "sourceAll": "Todos",
     "sourceMine": "Meus",
     "sourceCommunity": "Comunidade",
+    "sourceExamples": "Exemplos",
     "sourceLabel": "Tours de quem",
     "filterContinent": "Continente",
     "filterCountries": "Países",
@@ -652,7 +653,11 @@
     "colCountry": "País",
     "colBase": "Base",
     "colRoutes": "Rotas",
-    "notOpened": "A base e as rotas aparecem depois que a companhia aérea for aberta.",
+    "filterCountry": "País",
+    "filterCountryAny": "Qualquer país",
+    "filterBase": "Base",
+    "filterBasePlaceholder": "Código do aeroporto, ex.: SBGR",
+    "factsOf2014": "A base e as rotas marcadas com 2014 são do OpenFlights, de junho de 2014; abra uma companhia para ver as atuais.",
     "shownOf": "{{shown}} de {{total}} exibidas: digite um nome ou um código para encontrar as outras.",
     "planTour": "Planejar um tour",
     "colFrom": "De",
@@ -681,6 +686,9 @@
     "recAirborne": "No ar",
     "recLandingRoll": "Corrida após o pouso",
     "recOff": "Gravação desligada",
+    "recNoPlugin": "Sem plugin no X-Plane",
+    "recWaiting": "A gravação aguarda o X-Plane",
+    "attention": "precisa de atenção",
     "theme": "Tema",
     "themeSystem": "Como no Windows",
     "themeDay": "Dia",
@@ -775,7 +783,8 @@
     "checksum": "Um arquivo do pacote foi alterado ou danificado.",
     "bad-tour": "O tour do pacote não pode ser lido.",
     "bad-series": "Não é possível criar a série: ela precisa de um país, de uma base com raio ou de aeroportos de partida.",
-    "no-navdata": "Os dados de navegação do X-Plane (earth_awy.dat, CIFP) não foram encontrados: defina a pasta do X-Plane em Configurações."
+    "no-navdata": "Os dados de navegação do X-Plane (earth_awy.dat, CIFP) não foram encontrados: defina a pasta do X-Plane em Configurações.",
+    "no-airline-routes": "Os dados abertos não têm rotas desta companhia: nenhum de seus voos foi registrado ainda. Escolha outra companhia ou informe você mesmo as rotas em “Suas próprias rotas”, abaixo da lista."
   },
   "testTours": {
     "alaska": "Um circuito de trechos curtos a partir de Merrill Field, Anchorage, em um monomotor a pistão em meados de janeiro. Os aeródromos ficam distantes entre si, muitos têm pistas de cascalho e alguns trechos não têm aeródromo de alternativa ao alcance: verifique o combustível antes de cada trecho. A luz do dia dura apenas cerca de seis horas, então comece cada trecho cedo.",
@@ -796,6 +805,12 @@
     "simBrief": "Planejar {{from}} → {{to}} no SimBrief",
     "times": "{{depart}} – {{arrive}} UTC",
     "courseTrue": "curso verdadeiro {{course}}°",
+    "departureAirport": "Aeródromo de partida",
+    "destinationAirport": "Aeródromo de destino",
+    "onTheWay": "No caminho",
+    "weather": "Tempo",
+    "elevationLabel": "Elevação",
+    "feetValue": "{{feet, number}} ft",
     "elevation": "Elevação {{feet, number}} ft",
     "runways": "Pistas",
     "runway": "{{name}}: {{length, number}} × {{width, number}} m, {{surface}}",
@@ -805,6 +820,7 @@
     "charts": "Cartas",
     "chartsAccount": "conta VATSIM gratuita",
     "chartsSubscription": "assinatura",
+    "chartsRegistration": "requer conta gratuita",
     "wikipediaFailed": "Não foi possível acessar a Wikipédia.",
     "metar": "Obter METAR",
     "metarAgain": "Atualizar METAR",
@@ -1250,6 +1266,7 @@
       "pl-public-airports": "Todos os aeroportos públicos da Polônia"
     },
     "stageBy": "Partes",
+    "stageByHint": "Um grande tour é longo demais para um só tour, então é dividido em partes: cada parte é um tour comum em Tours, voadas uma após a outra. A cada N trechos: cada parte tem o número de trechos indicado ao lado. Por horas de voo: uma parte termina quando seu tempo de voo chega às horas indicadas. Uma por região: uma parte para cada região do país.",
     "stageByLegs": "A cada N trechos",
     "stageByHours": "Por horas de voo",
     "stageByRegion": "Uma por região",
@@ -1260,7 +1277,6 @@
     "returnHome": "Voltar à origem no final",
     "skipVisited": "Pular aeroportos já visitados",
     "onlyScenery": "Apenas aeroportos com cenário instalado",
-    "preview": "Calcular",
     "airports_one": "{{count}} aeroporto",
     "airports_many": "{{count}} de aeroportos",
     "airports_other": "{{count}} aeroportos",
@@ -1502,7 +1518,8 @@
     "passport": "Passaporte",
     "passportIntro": "Um carimbo para cada país em que você pousou: onde e quando pousou lá pela primeira vez.",
     "passportContinent": "{{continent}}: {{stamped}} de {{total}}",
-    "passportCounts": "Pousos: {{landings}}, aeroportos: {{airports}}"
+    "passportCounts": "Pousos: {{landings}}, aeroportos: {{airports}}",
+    "passportArrival": "CHEGADA"
   },
   "profiles": {
     "title": "Perfis de aeronave",
@@ -1587,7 +1604,7 @@
   },
   "ferry": {
     "plannerTitle": "Planejar um voo de traslado",
-    "plannerIntro": "Trechos que cabem no combustível com a reserva por cima, menos paradas primeiro. Um plano, não um despacho: verifique combustível, autorizações e tempo por conta própria.",
+    "plannerIntro": "Um voo de traslado (ferry flight) leva um avião de A para B para entregá-lo: a um novo dono, à manutenção ou a outra base, sem passageiros nem carga. Muitas vezes o caminho é mais longo do que o avião voa com um tanque, então ele pousa para reabastecer. O planejador divide a rota em trechos que cabem no combustível do seu perfil de avião com a reserva por cima, com o menor número de paradas possível. Um plano, não um despacho: verifique combustível, autorizações e tempo por conta própria.",
     "departure": "De",
     "destination": "Para",
     "profile": "Perfil de aeronave",
@@ -1703,7 +1720,8 @@
     "xplane": "Pasta do X-Plane",
     "pickXPlane": "A pasta do X-Plane 12",
     "xplaneHint": "Encontrada automaticamente pelo instalador do X-Plane; escolha outra quando você tiver várias cópias do X-Plane.",
-    "xplaneRestart": "O aplicativo passa a usar esta pasta após reiniciar.",
+    "xplaneChosenHint": "A pasta que você escolheu. Esvazie o campo e salve para usar a que o instalador do X-Plane conhece.",
+    "xplaneMissingHint": "O X-Plane 12 não foi encontrado automaticamente: escolha a pasta onde ele está instalado.",
     "notXPlane": "Esta não é uma pasta do X-Plane: não tem Resources/plugins."
   },
   "logbook": {
@@ -1744,6 +1762,9 @@
     "airportsWaiting": "A base de dados de aeroportos é lida assim que a pasta do X-Plane for conhecida",
     "airportsFailed": "Não foi possível ler a base de dados de aeroportos",
     "airportsAction": "Abrir a base de dados",
+    "planFolder": "O X-Plane 12 não foi encontrado, então ainda não há aeroportos para planejar.",
+    "planReading": "O planejamento começa quando a base de dados de aeroportos for lida: {{done}} de {{total}} pacotes de cenário.",
+    "planFailed": "Não foi possível ler a base de dados de aeroportos, então não há aeroportos para planejar.",
     "optional": "Opcional",
     "openAip": "Chave do openAIP: pontos de notificação VFR e espaço aéreo nos briefings",
     "openAipAction": "Adicionar uma chave",
@@ -2212,8 +2233,8 @@
   },
   "terrain": {
     "title": "Terreno ao longo do trecho",
-    "highest": "Terreno mais alto {{feet}} ft, a {{distance}} NM de {{from}}",
-    "planned": "planejado {{feet}} ft",
+    "highest": "Terreno mais alto: {{feet, number}} ft, a {{distance}} NM de {{from}}.",
+    "planned": "Altitude planejada: {{feet, number}} ft.",
     "low": "A altitude planejada fica menos de 1.000 ft acima do terreno mais alto no caminho.",
     "source": "Altitudes:",
     "failed": "Não foi possível carregar o terreno ao longo do trecho."

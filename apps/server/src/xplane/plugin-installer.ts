@@ -65,7 +65,8 @@ export async function readPluginManifest(file: string): Promise<PluginManifest |
 export interface PluginInstallerOptions {
   /** The plugin folder the application carries (see AssetPaths.plugin). */
   readonly bundleFolder: string;
-  readonly xplaneRoot: string | null;
+  /** The X-Plane folder in use; it can change while the application runs. */
+  readonly xplaneRoot: () => string | null;
   readonly platform: PlatformKind;
   readonly logger: Logger;
 }
@@ -80,7 +81,8 @@ export class PluginInstaller {
   /** What is installed against what could be. */
   async state(installed: boolean): Promise<PluginInstallState> {
     const bundled = await this.bundledManifest();
-    const { xplaneRoot, platform } = this.options;
+    const { platform } = this.options;
+    const xplaneRoot = this.options.xplaneRoot();
     const present =
       installed && xplaneRoot !== null
         ? await readPluginManifest(pluginPaths(xplaneRoot, platform).manifestFile)
@@ -102,7 +104,8 @@ export class PluginInstaller {
    * connected, so X-Plane has it loaded; refused before touching any file.
    */
   async install(xplaneRunning: boolean): Promise<PluginManifest> {
-    const { xplaneRoot, platform, logger } = this.options;
+    const { platform, logger } = this.options;
+    const xplaneRoot = this.options.xplaneRoot();
     if (xplaneRoot === null) {
       throw new PluginInstallError(
         PluginInstallErrorCode.noXPlane,

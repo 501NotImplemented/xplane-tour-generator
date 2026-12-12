@@ -40,6 +40,7 @@ export function SettingsPanel({
   locales,
   theme,
   onTheme,
+  xplaneFolder,
 }: {
   /** General settings, or where the files are (the aircraft profiles are a card of their own). */
   view: typeof SettingsView.general | typeof SettingsView.paths;
@@ -47,13 +48,15 @@ export function SettingsPanel({
   locales: LocalesResponse | undefined;
   theme: Theme;
   onTheme: (theme: Theme) => void;
+  /** The X-Plane folder in use: when it changes, the paths are read again. */
+  xplaneFolder?: string | null | undefined;
 }) {
   const { t } = useTranslation();
 
   if (view === SettingsView.paths)
     return (
       <section className="card settings">
-        <PathsSettings />
+        <PathsSettings xplaneFolder={xplaneFolder} />
       </section>
     );
   return (
@@ -218,7 +221,7 @@ function ScoringSettings() {
 }
 
 /** Where the logbook and the aircraft profiles are read from. */
-function PathsSettings() {
+function PathsSettings({ xplaneFolder }: { readonly xplaneFolder: string | null | undefined }) {
   const { t } = useTranslation();
   const [paths, setPaths] = useState<PathSettings>();
   const [logbook, setLogbook] = useState('');
@@ -235,7 +238,7 @@ function PathsSettings() {
   };
   useEffect(() => {
     api.pathSettings().then(show, () => undefined);
-  }, []);
+  }, [xplaneFolder]);
 
   const blank = (value: string) => (value.trim() === '' ? null : value.trim());
   const save = async (next: { logbook: string; profiles: string }) => {
@@ -255,7 +258,7 @@ function PathsSettings() {
     }
   };
 
-  /** Keeps another X-Plane folder; it is used after a restart. */
+  /** Keeps another X-Plane folder; the app starts using it at once. */
   const saveXPlane = async (folder: string) => {
     setBusy(true);
     setFailed(undefined);
@@ -339,6 +342,7 @@ function PathsSettings() {
             id="settings-xplane"
             type="text"
             spellCheck={false}
+            placeholder={paths.xplane === null ? (paths.xplaneInUse ?? '') : ''}
             value={xplane}
             onChange={(event) => setXPlane(event.target.value)}
             onKeyDown={(event) => {
@@ -361,9 +365,12 @@ function PathsSettings() {
             </button>
           )}
         </div>
-        <p className="muted small">{t(CommonKey.pathsXPlaneHint)}</p>
-        {paths.xplane !== null && paths.xplane !== paths.xplaneInUse && (
-          <p className="warning-text">{t(CommonKey.pathsXPlaneRestart)}</p>
+        {paths.xplaneInUse === null ? (
+          <p className="warning-text">{t(CommonKey.pathsXPlaneMissingHint)}</p>
+        ) : (
+          <p className="muted small">
+            {t(paths.xplane === null ? CommonKey.pathsXPlaneHint : CommonKey.pathsXPlaneChosenHint)}
+          </p>
         )}
         <label htmlFor="settings-logbook">{t(CommonKey.pathsLogbook)}</label>
         <div className="path-row">

@@ -104,6 +104,17 @@ describe('XPlaneService', () => {
     expect(changed()).toBe(2);
   });
 
+  it('starts using another X-Plane folder at once, telling the UI', async () => {
+    const { service, changed } = setup();
+    await service.useInstallation('D:/X-Plane 12');
+    expect(service.status()).toMatchObject({
+      installationPath: 'D:/X-Plane 12',
+      pluginInstalled: true,
+      plugin: { installedVersion: '0.1.0', bundledVersion: '0.2.0' },
+    });
+    expect(changed()).toBe(1);
+  });
+
   it('does not install while X-Plane has the plugin loaded', async () => {
     const { service, connect } = setup();
     connect();

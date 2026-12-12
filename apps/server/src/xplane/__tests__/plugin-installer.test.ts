@@ -21,7 +21,7 @@ async function writeBundle(version: string): Promise<void> {
 }
 
 const installer = (xplaneRoot: string | null = xplane) =>
-  new PluginInstaller({ bundleFolder: bundle, xplaneRoot, platform, logger });
+  new PluginInstaller({ bundleFolder: bundle, xplaneRoot: () => xplaneRoot, platform, logger });
 
 beforeEach(async () => {
   root = await mkdtemp(path.join(os.tmpdir(), 'xtour-installer-'));

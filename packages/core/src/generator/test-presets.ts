@@ -6,6 +6,9 @@
 import { AircraftClassId, RouteTopology } from './generator.constants';
 import type { GeneratorRequestInput } from './generator-types';
 
+/** The tag of the test tours made from the presets, to find them in the library. */
+export const TestTourTag = 'test';
+
 export const TestPresetId = {
   alaska: 'alaska',
   /** The Phase 5 float-plane variant: water runways only. */

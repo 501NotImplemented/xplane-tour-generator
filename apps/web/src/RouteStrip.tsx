@@ -132,9 +132,10 @@ export function RouteStripView({
         {t(CommonKey.terrainHighest, {
           feet: strip.highest.elevationFeet,
           distance: Math.round(strip.highest.alongNm),
+          count: Math.round(strip.highest.alongNm),
           from,
         })}
-        {plannedFeet !== undefined && ` · ${t(CommonKey.terrainPlanned, { feet: plannedFeet })}`}
+        {plannedFeet !== undefined && ` ${t(CommonKey.terrainPlanned, { feet: plannedFeet })}`}
       </p>
       {low && <p className="warning-text small">{t(CommonKey.terrainLow)}</p>}
       <p className="muted small">

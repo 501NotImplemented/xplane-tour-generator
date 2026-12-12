@@ -13,7 +13,9 @@ at the top right of every page.
 The card at the top lists what the app needs before your first tour: the
 X-Plane folder, the app's plugin in X-Plane (without it flights are not
 recorded) and the airport database. Optional: an openAIP key. The card
-goes away once everything is done.
+goes away once everything is done. While a needed step is left, a dot
+marks the Settings tab. **Choose the folder** opens the folder dialog
+right away.
 
 ## General
 
@@ -39,7 +41,9 @@ goes away once everything is done.
 ![Settings → Files](images/tabs/settings-files.jpg)
 
 - **X-Plane folder**: found by itself from X-Plane's installer. Choose
-  another when you have several copies of X-Plane.
+  another when you have several copies of X-Plane. The app starts using
+  the new folder at once: it writes the plugin's connection file there
+  and reads its airports, no restart needed.
 - **X-Plane logbook**: empty means the logbooks in X-Plane's
   `Output/logbooks` folder. Give a file or a folder when you keep the
   logbook elsewhere, a backup copy for example.

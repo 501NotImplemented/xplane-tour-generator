@@ -12,10 +12,13 @@ import {
   openFlightsAirportIdents,
   parseOpenFlightsAirlines,
   parseOpenFlightsRoutes,
+  parseOpenFlightsRoutesByAirline,
+  airlineFacts,
   parseVrsAirlines,
   parseVrsRoutes,
   vrsRoutePaths,
   type Airline,
+  type AirlineFacts,
   type AirlineFlight,
   type HistoricAirline,
 } from '@xtour/core';
@@ -43,6 +46,18 @@ interface Meta {
   readonly historicAt?: string | null;
 }
 
+/** The data has no routes for the airline (none of its files exists), not a failed download. */
+export class NoAirlineRoutesError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'NoAirlineRoutesError';
+  }
+}
+
+/** The file is not there: the server answered 404 (see httpFetchBytes). */
+const isMissingFile = (error: unknown): boolean =>
+  error instanceof Error && error.message.startsWith('404 ');
+
 const EmptyMeta: Meta = { airlinesAt: null, routesAt: {}, historicAt: null };
 
 async function readText(file: string): Promise<string | undefined> {
@@ -65,6 +80,10 @@ async function writeAtomic(file: string, text: string): Promise<void> {
 const safeCode = (code: string): string => code.toUpperCase().replace(/[^A-Z0-9]/gu, '');
 
 export class AirlineData {
+  /** historicFacts, kept for the download they were read from. */
+  private facts:
+    { readonly fetchedAt: string; readonly byCode: ReadonlyMap<string, AirlineFacts> } | undefined;
+
   constructor(
     private readonly folder: string,
     private readonly fetchBytes: FetchBytes,
@@ -103,12 +122,17 @@ export class AirlineData {
     };
   }
 
-  /** Downloads the airline list again. */
+  /**
+   * Downloads the airline list again, and OpenFlights' files with it: the
+   * list names no country and no base, OpenFlights does (as of 2014). Those
+   * files failing to come does not fail the list.
+   */
   async refreshAirlines(): Promise<string> {
     const bytes = await this.fetchBytes(`${VrsSource.raw}${VrsSource.airlines}`, MaxAirlinesBytes);
     await writeAtomic(path.join(this.folder, AirlineFile.airlines), strFromU8(bytes));
     const fetchedAt = this.now().toISOString();
     await this.saveMeta({ ...(await this.meta()), airlinesAt: fetchedAt });
+    await this.refreshHistoric().catch(() => undefined);
     return fetchedAt;
   }
 
@@ -132,10 +156,13 @@ export class AirlineData {
     code: string,
   ): Promise<{ readonly fetchedAt: string; readonly flights: AirlineFlight[] }> {
     const paths = vrsRoutePaths(safeCode(code));
+    // A file that is not there is skipped; any other failure is kept to report.
+    let failure: unknown;
     const fetch = async (file: string): Promise<string | undefined> => {
       try {
         return strFromU8(await this.fetchBytes(`${VrsSource.raw}${file}`, MaxRoutesBytes));
-      } catch {
+      } catch (error) {
+        if (!isMissingFile(error)) failure = error;
         return undefined;
       }
     };
@@ -143,7 +170,10 @@ export class AirlineData {
     if (texts.length === 0) {
       texts = (await Promise.all(paths.split.map(fetch))).filter((text) => text !== undefined);
     }
-    if (texts.length === 0) throw new Error(`${VrsSource.name} has no routes for ${code}.`);
+    if (texts.length === 0) {
+      if (failure !== undefined) throw failure;
+      throw new NoAirlineRoutesError(`${VrsSource.name} has no routes for ${code}.`);
+    }
     // One file: the header once, then every file's rows.
     const [first = '', ...rest] = texts;
     const text = [first, ...rest.map((other) => other.split(/\r?\n/u).slice(1).join('\n'))].join(
@@ -203,6 +233,33 @@ export class AirlineData {
     return new Map(
       airlines.map((airline) => [airline.code, parseOpenFlightsRoutes(routes, airline, idents)]),
     );
+  }
+
+  /**
+   * The base and number of routes of every OpenFlights airline, by its
+   * code: read once per download of the files and kept. Empty before then.
+   */
+  async historicFacts(): Promise<ReadonlyMap<string, AirlineFacts>> {
+    const { fetchedAt, airlines } = await this.historicAirlines();
+    if (fetchedAt === null) return new Map();
+    if (this.facts?.fetchedAt === fetchedAt) return this.facts.byCode;
+    const routes = await readText(this.historicFile(OpenFlightsSource.routes));
+    const airports = await readText(this.historicFile(OpenFlightsSource.airports));
+    const networks =
+      routes === undefined
+        ? new Map<string, AirlineFlight[]>()
+        : parseOpenFlightsRoutesByAirline(
+            routes,
+            airlines,
+            openFlightsAirportIdents(airports ?? ''),
+          );
+    const byCode = new Map(
+      [...networks].flatMap(([code, flights]) =>
+        flights.length === 0 ? [] : [[code, airlineFacts(flights)] as const],
+      ),
+    );
+    this.facts = { fetchedAt, byCode };
+    return byCode;
   }
 
   /** A historic airline's routes; undefined before the files are downloaded. */

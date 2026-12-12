@@ -52,7 +52,8 @@ const ProgressEverySources = 50;
 
 export interface AirportDatabaseServiceOptions {
   readonly databaseFile: string;
-  readonly xplaneRoot: string | null;
+  /** The X-Plane folder in use; it can change while the application runs. */
+  readonly xplaneRoot: () => string | null;
   /** Folder of the OurAirports snapshot shipped with the application (data/ourairports). */
   readonly ourAirportsDirectory: string;
   /** Folder where Update from OurAirports stores its download. */
@@ -76,7 +77,7 @@ export class AirportDatabaseService {
     const airportCount = this.database.airportCount();
     this.status = {
       state:
-        options.xplaneRoot === null && airportCount === 0
+        options.xplaneRoot() === null && airportCount === 0
           ? AirportDatabaseState.unavailable
           : AirportDatabaseState.ready,
       airportCount,
@@ -144,6 +145,14 @@ export class AirportDatabaseService {
   }
 
   /**
+   * Another X-Plane folder is in use: its airports are read once a refresh
+   * already under way (of the old folder) is over.
+   */
+  folderChanged(): Promise<AirportDatabaseStatus> {
+    return (this.running ?? Promise.resolve()).then(() => this.refresh());
+  }
+
+  /**
    * Downloads the current OurAirports data and refreshes with it. Answers
    * when both are done; a second request while one runs joins it.
    */
@@ -178,7 +187,7 @@ export class AirportDatabaseService {
   }
 
   private async run(force: boolean): Promise<AirportDatabaseStatus> {
-    const root = this.options.xplaneRoot;
+    const root = this.options.xplaneRoot();
     if (root === null) return this.status;
     const { logger } = this.options;
     const started = Date.now();

@@ -9,6 +9,7 @@ import { ChartAccess, chartLinks, CommonKey, type AirportSummary } from '@xtour/
 const AccessKeys: Readonly<Partial<Record<ChartAccess, CommonKey>>> = {
   [ChartAccess.account]: CommonKey.legsChartsAccount,
   [ChartAccess.subscription]: CommonKey.legsChartsSubscription,
+  [ChartAccess.registration]: CommonKey.legsChartsRegistration,
 };
 
 /** "chartfox.org/EDLB" from "https://chartfox.org/EDLB". */
@@ -18,14 +19,34 @@ const shortUrl = (url: string): string =>
 export function ChartLinks({
   airport,
   print = false,
+  bare = false,
 }: {
   airport: Pick<AirportSummary, 'ident' | 'icaoCode' | 'isoCountry'>;
   /** On paper: the address is written out, since a link cannot be clicked. */
   print?: boolean;
+  /** Only the links, one per line, for a list that names them "Charts" itself. */
+  bare?: boolean;
 }) {
   const { t } = useTranslation();
   const links = chartLinks(airport);
   if (links.length === 0) return null;
+  if (bare) {
+    return (
+      <>
+        {links.map((link) => {
+          const access = AccessKeys[link.access];
+          return (
+            <div key={link.url}>
+              <a href={link.url} target="_blank" rel="noreferrer">
+                {link.provider}
+              </a>
+              {access !== undefined && <span className="muted"> ({t(access)})</span>}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
   return (
     <p className="chart-links">
       {t(CommonKey.legsCharts)}:{' '}

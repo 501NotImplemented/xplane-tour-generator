@@ -65,6 +65,8 @@ import {
 } from './shell.constants';
 import { ViewTabs } from './ViewTabs';
 import { ReadinessCard, ReadyPlace } from './ReadinessCard';
+import { PlanReadiness } from './PlanReadiness';
+import { needsSetup, planBlock } from './readiness-view';
 import { GrandPart } from './GrandTourCard';
 import { useTheme } from './theme';
 import { PanelResizer, usePanelWidth } from './PanelResizer';
@@ -303,6 +305,7 @@ export function App() {
           xplane={xplane}
           recorder={recorder}
           locales={locales}
+          attention={needsSetup(xplane, airportDatabase) ? [Section.settings] : []}
           onLanguage={(language) => {
             // Stored in the server's settings, so the tray menu follows.
             void api.setUiLanguage(language).then(() => i18n.changeLanguage(language));
@@ -323,6 +326,11 @@ export function App() {
             {panel(
               Section.plan,
               <>
+                <PlanReadiness
+                  xplane={xplane}
+                  airports={airportDatabase}
+                  onOpenAirports={() => setSection(Section.airports)}
+                />
                 <ViewTabs
                   views={Object.values(PlanMode)}
                   labels={PlanModeLabels}
@@ -340,6 +348,7 @@ export function App() {
                       picking={pickingPlace}
                       onPicking={setPickingPlace}
                       picked={pickedPlace}
+                      blocked={planBlock(xplane, airportDatabase) !== undefined}
                     />
                   )}
                   {planMode === PlanMode.grand && (
@@ -512,9 +521,7 @@ export function App() {
                       setSection(Section.tours);
                     } else if (place === ReadyPlace.airports) setSection(Section.airports);
                     else {
-                      setSettingsView(
-                        place === ReadyPlace.paths ? SettingsView.paths : SettingsView.general,
-                      );
+                      setSettingsView(SettingsView.general);
                       setSection(Section.settings);
                     }
                   }}
@@ -539,6 +546,7 @@ export function App() {
                       locales={locales}
                       theme={theme}
                       onTheme={setTheme}
+                      xplaneFolder={xplane?.installationPath}
                     />
                   )}
                 </div>

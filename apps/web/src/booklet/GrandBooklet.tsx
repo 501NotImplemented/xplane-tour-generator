@@ -159,7 +159,7 @@ function GrandPages({ view, onMapReady }: { view: GrandTourView; onMapReady: () 
           </div>
         </dl>
         <RouteMapSvg stops={stops} legs={legs} legNumbers={numbers} compact onReady={onMapReady} />
-        <p className="muted map-legend">
+        <p className="muted grand-map-legend">
           <span className={`dot ${GrandTargetStatus.visited}`} /> {t(BookletKey.grandLegendVisited)}{' '}
           <span className={`dot ${GrandTargetStatus.planned}`} /> {t(BookletKey.grandLegendPlanned)}{' '}
           <span className={`dot ${GrandTargetStatus.remaining}`} />{' '}
