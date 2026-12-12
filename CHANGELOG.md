@@ -16,6 +16,11 @@ section becomes the notes of the GitHub release.
   not airports are waypoints, and every leg is briefed from the guide's leg
   cards: courses, distance, time at 100 kt, VFR altitudes and landmarks. A
   built-in grand tour the pilot deleted does not come back.
+- `xtg group-series` joins the library's tours that are parts of one series
+  ("Title (2/6)", "Title Part 2", "Title Stage 6-10") into grand tours, one
+  stage per part, flown in the order their ends join. `--skip` leaves out
+  series by title, `--dry-run` only lists them; tours already in a grand
+  tour are left out, so a second run adds only what is new.
 
 ## 0.8.3
 
