@@ -5,21 +5,9 @@
  * shown this way, by airport, a season to a fold; each fold's routes can be
  * planned as a tour that flies on the timetable's days and at its times.
  */
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-import {
-  BuiltInTimetableSource,
-  CommonKey,
-  TimeBasis,
-  builtInAircraftName,
-  parseDays,
-  timetableRoutes,
-  type AircraftClassId,
-  type Timetable,
-} from '@xtour/core';
-import { api, type TimetableSummary } from './api-client';
-import { AirlineTourPlanner } from './AirlineTourPlanner';
-import { errorText } from './error-text';
+import { CommonKey, TimeBasis, builtInAircraftName, parseDays, type Timetable } from '@xtour/core';
 
 const DaysPerWeek = 7;
 /** A run of this many weekdays or more is written as a range ("Mon–Fri"). */
@@ -123,128 +111,5 @@ export function TimetableBoard({ timetable }: { readonly timetable: Timetable })
         </tbody>
       </table>
     </div>
-  );
-}
-
-/** A season's fold: its board loaded when first opened, and its routes planned on request. */
-function SeasonFold({
-  summary,
-  aircraftClass,
-  onSaved,
-}: {
-  readonly summary: TimetableSummary;
-  readonly aircraftClass: AircraftClassId;
-  readonly onSaved: (grandTourId: string) => void;
-}) {
-  const { t } = useTranslation();
-  const [timetable, setTimetable] = useState<Timetable>();
-  const [planning, setPlanning] = useState(false);
-  const [error, setError] = useState<string>();
-  const load = () => {
-    if (timetable !== undefined) return;
-    api
-      .timetable(summary.id)
-      .then(setTimetable, (caught: unknown) => setError(errorText(caught, t)));
-  };
-  const routes = useMemo(
-    () => (timetable === undefined ? [] : timetableRoutes(timetable.lines)),
-    [timetable],
-  );
-  return (
-    <details
-      className="board-season"
-      onToggle={(event) => {
-        if (event.currentTarget.open) load();
-      }}
-    >
-      <summary>
-        {summary.title} <span className="muted">· {summary.lines}</span>
-      </summary>
-      {error !== undefined && <p className="error small">{error}</p>}
-      {timetable !== undefined && (
-        <>
-          <TimetableBoard timetable={timetable} />
-          {!planning ? (
-            <button type="button" onClick={() => setPlanning(true)}>
-              {t(CommonKey.timetablePlanTour)}
-            </button>
-          ) : (
-            <AirlineTourPlanner
-              routes={routes}
-              hubs={summary.origin === null ? [] : [summary.origin]}
-              mode="current"
-              aircraftClass={aircraftClass}
-              onSaved={onSaved}
-              name={summary.title}
-              source={`${summary.title} (${BuiltInTimetableSource.name})`}
-              timetableId={summary.id}
-            />
-          )}
-        </>
-      )}
-    </details>
-  );
-}
-
-/** The timetables that come with the app: an airport chosen, its seasons, the latest first. */
-export function BuiltInTimetableBoards({
-  summaries,
-  aircraftClass,
-  onSaved,
-}: {
-  readonly summaries: readonly TimetableSummary[];
-  readonly aircraftClass: AircraftClassId;
-  readonly onSaved: (grandTourId: string) => void;
-}) {
-  const { t } = useTranslation();
-  const airports = useMemo(() => {
-    const byOrigin = new Map<string, { name: string; seasons: TimetableSummary[] }>();
-    for (const summary of summaries) {
-      if (!summary.builtIn || summary.origin === null) continue;
-      const entry = byOrigin.get(summary.origin) ?? {
-        // The title begins with the airport: "Lviv (UKLL) departures, …".
-        name: summary.title.slice(0, summary.title.indexOf(')') + 1),
-        seasons: [],
-      };
-      entry.seasons.push(summary);
-      byOrigin.set(summary.origin, entry);
-    }
-    return [...byOrigin].sort((a, b) => a[1].name.localeCompare(b[1].name));
-  }, [summaries]);
-  const [origin, setOrigin] = useState('');
-  if (airports.length === 0) return null;
-  const chosen = airports.find(([ident]) => ident === origin) ?? airports[0];
-  return (
-    <details>
-      <summary>{t(CommonKey.timetableBuiltIn)}</summary>
-      <p className="muted small">
-        {t(CommonKey.timetableBuiltInIntro)}{' '}
-        {chosen !== undefined && (
-          <a href={BuiltInTimetableSource.page(chosen[0])} target="_blank" rel="noreferrer">
-            {BuiltInTimetableSource.name}
-          </a>
-        )}
-      </p>
-      <p>
-        <label>
-          {t(CommonKey.timetableBuiltInAirport)}{' '}
-          <select value={chosen?.[0] ?? ''} onChange={(event) => setOrigin(event.target.value)}>
-            {airports.map(([ident, entry]) => (
-              <option key={ident} value={ident}>
-                {entry.name} — {t(CommonKey.timetableBuiltInCount, { count: entry.seasons.length })}
-              </option>
-            ))}
-          </select>
-        </label>
-      </p>
-      {chosen?.[1].seasons.map((summary) => (
-        <SeasonFold
-          key={summary.id}
-          summary={summary}
-          aircraftClass={aircraftClass}
-          onSaved={onSaved}
-        />
-      ))}
-    </details>
   );
 }

@@ -8,11 +8,12 @@ import {
   CommonKey,
   RouteGap,
   ScheduleImportStage,
+  boardCity,
   localCountryName,
   type AirlineRoute,
   type ScheduleImportProgress,
 } from '@xtour/core';
-import type { AirlineNetwork } from './api-client';
+import type { AirlineNetwork, BoardRef } from './api-client';
 import type { DrawnRoute } from './map/route-layers';
 import { FullHue, HueHashFactor } from './airline.constants';
 
@@ -132,4 +133,28 @@ export function countryChoice(
   const typed = plain(text.replace(/\s*\([\d\s\u00a0,.]+\)\s*$/u, ''));
   return options.find((option) => plain(option.name) === typed || plain(option.country) === typed)
     ?.country;
+}
+
+/** Boards a network's data line names at most; the rest are counted. */
+export const BoardsNamed = 3;
+
+/** A board's name in the UI language: "Чернівці (UKLN): вильоти, зима 2021", or its own title. */
+export function boardTitle(board: BoardRef, t: TFunction, language: string): string {
+  if ('title' in board) return board.title;
+  return t(CommonKey.airlinesBoardTitle, {
+    city: boardCity(board.origin, language),
+    ident: board.origin,
+    season: t(
+      board.season === 'summer' ? CommonKey.airlinesSeasonSummer : CommonKey.airlinesSeasonWinter,
+    ),
+    year: board.year,
+  });
+}
+
+/** The boards named one after another, the rest as "+n". */
+export function boardTitles(boards: readonly BoardRef[], t: TFunction, language: string): string {
+  const named = boards.slice(0, BoardsNamed).map((board) => boardTitle(board, t, language));
+  return boards.length > BoardsNamed
+    ? `${named.join('; ')}; +${boards.length - BoardsNamed}`
+    : named.join('; ');
 }

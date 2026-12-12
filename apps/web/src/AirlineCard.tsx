@@ -38,6 +38,8 @@ import {
   countryChoice,
   countryOptions,
   importProgressText,
+  boardTitle,
+  boardTitles,
 } from './airline-view';
 import {
   AirlineSearchDelayMs,
@@ -54,6 +56,8 @@ import { aircraftClassGroups, aircraftClassSummary } from './aircraft-class-view
 import { AircraftClassKeys } from './generator-form';
 import { useLengthUnit } from './length-unit';
 import { TimetableCard } from './TimetableCard';
+import { CountryCombobox } from './CountryCombobox';
+import { boardDays } from './TimetableBoard';
 import { errorText } from './error-text';
 import type { DrawnRoute } from './map/route-layers';
 
@@ -426,7 +430,9 @@ export function AirlineCard({
                 <span key={part.source}>
                   <SourceTag source={part.source} />{' '}
                   {part.source === 'board'
-                    ? t(CommonKey.airlinesBoardFrom, { titles: part.info.name })
+                    ? t(CommonKey.airlinesBoardFrom, {
+                        titles: boardTitles(part.boards ?? [], t, i18n.language),
+                      })
                     : part.info.schedules === true
                       ? `${t(CommonKey.airlinesSchedulesFrom, { date: date(part.fetchedAt) })} · ${part.info.name}`
                       : t(CommonKey.airlinesDataFrom, {
@@ -716,14 +722,12 @@ export function AirlineCard({
           <div className="airline-filters">
             <label>
               {t(CommonKey.airlinesFilterCountry)}{' '}
-              <input
-                type="search"
-                className="airline-country-filter"
-                list="airline-countries"
-                value={countryText}
+              <CountryCombobox
+                options={countries}
+                text={countryText}
+                label={t(CommonKey.airlinesFilterCountry)}
                 placeholder={t(CommonKey.airlinesFilterCountryAny)}
-                onChange={(change) => {
-                  const text = change.target.value;
+                onText={(text) => {
                   setCountryText(text);
                   if (text.trim() === '') setCountryFilter('');
                   else {
@@ -731,14 +735,11 @@ export function AirlineCard({
                     if (chosen !== undefined) setCountryFilter(chosen);
                   }
                 }}
+                onChoose={(option) => {
+                  setCountryText(option.name);
+                  setCountryFilter(option.country);
+                }}
               />
-              <datalist id="airline-countries">
-                {countries.map((entry) => (
-                  <option key={entry.country} value={entry.name}>
-                    {number(entry.count)}
-                  </option>
-                ))}
-              </datalist>
             </label>
             <label>
               {t(CommonKey.airlinesFilterBase)}{' '}
@@ -949,20 +950,35 @@ function weekdayName(day: number, language: string): string {
   });
 }
 
+const DaysPerWeek = 7;
+
 /** Most flights a route's cell lists; the rest are in its tooltip. */
 const DeparturesShown = 3;
 
 /** A route's flights as "KBP→LWO Mon Wed 09:00". */
 function Departures({ flights }: { readonly flights: readonly RouteDeparture[] }) {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const short = Array.from({ length: DaysPerWeek }, (_, index) =>
+    weekdayName(index + 1, i18n.language),
+  );
   const lines = flights.map((flight) =>
-    `${flight.from}→${flight.to} ${flight.days.map((day) => weekdayName(day, i18n.language)).join(' ')} ${flight.departs}`.replace(
-      /\s+/gu,
-      ' ',
-    ),
+    [
+      `${flight.from}→${flight.to}`,
+      boardDays(flight.days, short),
+      flight.departs,
+      flight.utc === true ? 'UTC' : '',
+    ]
+      .filter((part) => part !== '')
+      .join(' '),
+  );
+  // The tooltip names the board each flight is on.
+  const full = flights.map((flight, index) =>
+    flight.board === undefined
+      ? (lines[index] ?? '')
+      : `${lines[index] ?? ''} — ${boardTitle(flight.board, t, i18n.language)}`,
   );
   return (
-    <span title={lines.join('\n')}>
+    <span title={full.join('\n')}>
       {lines.slice(0, DeparturesShown).map((line) => (
         <span key={line} className="departure">
           {line}

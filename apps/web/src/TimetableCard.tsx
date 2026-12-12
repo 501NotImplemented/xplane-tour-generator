@@ -22,7 +22,6 @@ import {
 } from '@xtour/core';
 import { api, type TimetableCheck, type TimetableDraft, type TimetableSummary } from './api-client';
 import { AirlineTourPlanner } from './AirlineTourPlanner';
-import { BuiltInTimetableBoards } from './TimetableBoard';
 import { errorText } from './error-text';
 import { useConfirm } from './ConfirmDialog';
 
@@ -255,7 +254,6 @@ export function TimetableCard({
 
   return (
     <>
-      <BuiltInTimetableBoards summaries={saved} aircraftClass={aircraftClass} onSaved={onSaved} />
       <details className="airline-own timetable">
         <summary>{t(CommonKey.timetableTitle)}</summary>
         <p className="muted small">{t(CommonKey.timetableIntro)}</p>

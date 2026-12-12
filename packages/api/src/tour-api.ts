@@ -176,6 +176,8 @@ import {
   wikidataHubsOf,
   mergeAirlineLists,
   flightAirlineCode,
+  builtInBoard,
+  type BuiltInBoard,
   parseDays,
   AirlineListSource,
   type AirlineSources,
@@ -618,7 +620,14 @@ export interface RouteDeparture {
   readonly days: readonly number[];
   /** "HH:MM" as the source gives it. */
   readonly departs: string;
+  /** The time is UTC (OpenSky, the boards that come with the app), not local. */
+  readonly utc?: boolean;
+  /** The board it is on: one that comes with the app, or the pilot's own by title. */
+  readonly board?: BoardRef;
 }
+
+/** A board that comes with the app by airport and season, or the pilot's own by its title. */
+export type BoardRef = BuiltInBoard | { readonly title: string };
 
 /** Boards named in the data line of a network at most. */
 const MaxBoardTitles = 3;
@@ -656,6 +665,8 @@ export interface AirlineNetworkResult {
     readonly source: AirlineListSource;
     readonly info: AirlineSourceInfo;
     readonly fetchedAt: string;
+    /** The boards the routes come from, the latest first. */
+    readonly boards?: readonly BoardRef[];
   }[];
   /** The merged network: 2014's routes are there to add (`with2014`). */
   readonly has2014?: boolean;
@@ -3292,6 +3303,7 @@ export class TourApi {
       info: AirlineSourceInfo;
       fetchedAt: string;
       flights: readonly AirlineFlight[];
+      boards?: readonly BoardRef[];
     }[] = [];
     let airline: Airline | undefined;
     if (sources.schedules !== undefined) {
@@ -3361,13 +3373,16 @@ export class TourApi {
     }
     const departures: RouteDeparture[] = [];
     if (sources.schedules !== undefined) {
-      for (const flight of (await this.scheduleData().flights(sources.schedules)) ?? []) {
+      const schedules = this.scheduleData();
+      const utc = (await schedules.list())?.kind === ScheduleKind.openSky;
+      for (const flight of (await schedules.flights(sources.schedules)) ?? []) {
         departures.push({
           from: flight.from,
           to: flight.to,
           flightNumber: flight.flightNumber,
           days: flight.days,
           departs: flight.departs,
+          ...(utc ? { utc } : {}),
         });
       }
     }
@@ -3375,6 +3390,7 @@ export class TourApi {
       const board = (await this.boardFlights()).get(sources.board) ?? [];
       if (board.length > 0) {
         const titles = [...new Set(board.map((line) => line.title))];
+        const boards = [...new Map(board.map((line) => [line.title, line.board])).values()];
         parts.push({
           source: AirlineListSource.board,
           info: {
@@ -3387,6 +3403,7 @@ export class TourApi {
               'Flights read from airport boards and timetables, by the airline code in the flight number.',
             historic: false,
           },
+          boards,
           fetchedAt:
             board
               .map((line) => line.updatedAt)
@@ -3405,6 +3422,8 @@ export class TourApi {
               flightNumber: line.flightNumber,
               days: line.days,
               departs: line.departs,
+              board: line.board,
+              ...(line.utc ? { utc: true } : {}),
             });
           }
         }
@@ -3453,7 +3472,12 @@ export class TourApi {
           ...(flights.length === 0 ? {} : { departures: uniqueDepartures(flights) }),
         };
       }),
-      parts: parts.map(({ source, info, fetchedAt }) => ({ source, info, fetchedAt })),
+      parts: parts.map(({ source, info, fetchedAt, boards }) => ({
+        source,
+        info,
+        fetchedAt,
+        ...(boards === undefined ? {} : { boards }),
+      })),
       has2014: sources.historic !== undefined && !only2014,
       ...(addedFrom === undefined ? {} : { addedFrom }),
     };
@@ -3473,6 +3497,8 @@ export class TourApi {
         readonly days: readonly number[];
         readonly departs: string | null;
         readonly title: string;
+        readonly board: BoardRef;
+        readonly utc: boolean;
         readonly updatedAt: string;
       }[]
     >
@@ -3486,11 +3512,18 @@ export class TourApi {
         days: readonly number[];
         departs: string | null;
         title: string;
+        board: BoardRef;
+        utc: boolean;
         updatedAt: string;
       }[]
     >();
     const timetables = (await this.options.timetables?.list().catch(() => [])) ?? [];
-    for (const timetable of timetables) {
+    // The latest season first: its board is named first.
+    const ordered = [...timetables].sort(
+      (a, b) => (builtInBoard(b.id)?.year ?? 0) - (builtInBoard(a.id)?.year ?? 0),
+    );
+    for (const timetable of ordered) {
+      const board: BoardRef = builtInBoard(timetable.id) ?? { title: timetable.title };
       for (const line of timetable.lines) {
         const code = flightAirlineCode(line.flightNumber ?? '');
         if (code === undefined || line.fromIdent === null || line.toIdent === null) continue;
@@ -3503,6 +3536,8 @@ export class TourApi {
           days: parseDays(line.days ?? '') ?? [],
           departs: line.departs,
           title: timetable.title,
+          board,
+          utc: timetable.timeBasis === TimeBasis.utc,
           updatedAt: timetable.updatedAt,
         });
         byCode.set(code, list);
