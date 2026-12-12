@@ -649,6 +649,8 @@
     "historic": "Historyczne linie lotnicze (2014)",
     "historicNote": "Połączenia według stanu z czerwca 2014 z OpenFlights (openflights.org, ODbL 1.0): wyłącznie o wartości historycznej, dla linii, które zniknęły lub się zmieniły, takich jak Malév, Air Berlin czy Transaero.",
     "downloadHistoric": "Pobierz historyczne linie lotnicze (kilka MB)",
+    "withRoutes": "Tylko z trasami",
+    "baseOfWikidata": "WD: dane nie mają tras, z których wynika baza, więc to port przesiadkowy linii według Wikidanych (CC0).",
     "schedules": "Moje rozkłady",
     "schedulesNote": "Rozkłady z Twojego pliku Random Flight Database (archiwum darmowego programu, Random Flight Database.zip, lub jego Database.db). Loty zachowują numery, dni tygodnia i godzinę odlotu czasu lokalnego lotniska odlotu; godzina przylotu jest wyliczana. Plik zostaje na tym komputerze; jego aktualność zależy od pliku.",
     "schedulesImport": "Wczytaj plik Random Flight Database",

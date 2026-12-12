@@ -81,6 +81,9 @@ Flies a real airline's routes.
 
 - The list shows **Current airlines** (VRS standing data) and **Historic
   airlines** (OpenFlights, 2014). Search by name, ICAO or IATA code.
+  **Only with routes** (on at first) hides the many airlines the data
+  has no routes for. An airline whose routes give no base shows its hub
+  on Wikidata, marked _WD_.
 - **My schedules** reads your own copy of the free Random Flight Database
   program: choose its archive (`Random Flight Database.zip`) or its
   `Database.db` once. Its airlines then come with their flights: number,

@@ -1041,6 +1041,10 @@ export const SearchAirlinesInput = z.object({
     .describe(
       "The pilot's own airline schedules (Random Flight Database file, read with import_schedules) instead of downloaded routes",
     ),
+  withRoutes: z
+    .union([z.boolean(), z.enum(['true', 'false']).transform((value) => value === 'true')])
+    .default(false)
+    .describe('Only airlines with routes in the data (most of the list has none)'),
   country: z
     .string()
     .trim()

@@ -176,6 +176,10 @@ export interface ListedAirline extends Airline {
   readonly base?: string;
   readonly routes?: number;
   readonly factsOf2014?: boolean;
+  /** No routes to tell: the base is the airline's hub on Wikidata. */
+  readonly baseOfWikidata?: boolean;
+  /** All its hubs on Wikidata, when the base is Wikidata's. */
+  readonly hubs?: readonly string[];
 }
 
 export interface AirlineNetwork {
@@ -952,7 +956,12 @@ export const api = {
   airlines: async (
     query: string,
     mode: AirlineSourceMode = 'current',
-    filter: { readonly country?: string; readonly base?: string } = {},
+    filter: {
+      readonly country?: string;
+      readonly base?: string;
+      /** Only airlines with routes in the data. */
+      readonly withRoutes?: boolean;
+    } = {},
   ): Promise<AirlineSearch> =>
     send(
       'GET',
@@ -962,6 +971,7 @@ export const api = {
         schedules: String(mode === 'schedules'),
         country: filter.country ?? '',
         base: filter.base ?? '',
+        withRoutes: String(filter.withRoutes ?? false),
       }).toString()}`,
     ),
   refreshAirlines: async (historic = false): Promise<AirlineSearch> =>

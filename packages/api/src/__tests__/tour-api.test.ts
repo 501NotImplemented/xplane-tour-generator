@@ -2108,13 +2108,36 @@ describe('airline routes', () => {
     'GRD7,GRD,7,GRD,G00-G01',
   ].join('\n');
 
-  async function withAirlines(online = true) {
+  /** Wikidata's hubs: Old Grid's is G56, a Grid Air of other years has G01. */
+  const wikidataAnswer = {
+    results: {
+      bindings: [
+        {
+          airline: { value: 'Q1' },
+          icao: { value: 'OGD' },
+          name: { value: 'Old Grid' },
+          hubIcao: { value: 'G56' },
+        },
+        {
+          airline: { value: 'Q2' },
+          icao: { value: 'GRD' },
+          name: { value: 'Grid Air' },
+          hubIcao: { value: 'G01' },
+        },
+      ],
+    },
+  };
+
+  async function withAirlines(online = true, wikidata = false) {
     directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-airlines-'));
     const api = new TourApi({
       airports: source,
       now: () => now,
       airlineData: new AirlineData(directory, async (url) => {
         if (!online) throw new Error('offline');
+        if (wikidata && url.startsWith('https://query.wikidata.org/sparql?')) {
+          return strToU8(JSON.stringify(wikidataAnswer));
+        }
         if (url.endsWith('airlines.csv')) {
           return strToU8('Code,Name,ICAO,IATA\nGRD,Grid Air,GRD,GR\n');
         }
@@ -2489,6 +2512,28 @@ describe('airline routes', () => {
     expect(network.airline.name).toBe('Old Grid');
     expect(network.routes.map((route) => [route.from, route.to])).toEqual([['G55', 'G56']]);
     expect(network.source.historic).toBe(true);
+  });
+
+  it('gives an airline with no base from routes its Wikidata hub, and keeps only those with routes on request', async () => {
+    const api = await withAirlines(true, true);
+    const list = await api.refreshAirlines({ historic: true });
+    // Old Grid flies one route, too few for a base: Wikidata's hub stands in.
+    expect(list.airlines.find((airline) => airline.code === 'OGD')).toMatchObject({
+      routes: 1,
+      base: 'G56',
+      hubs: ['G56'],
+      baseOfWikidata: true,
+    });
+    // Grid Air's base comes from its routes, not from Wikidata.
+    const grid = list.airlines.find((airline) => airline.code === 'GRD');
+    expect(grid).toMatchObject({ base: 'G65', routes: 5 });
+    expect(grid?.baseOfWikidata).toBeUndefined();
+    expect((await api.searchAirlines({ query: '', historic: true, base: 'G56' })).total).toBe(1);
+    const all = await api.searchAirlines({ query: '', historic: true });
+    const flown = await api.searchAirlines({ query: '', historic: true, withRoutes: true });
+    expect(all.total).toBe(2);
+    expect(flown.total).toBe(2);
+    expect(flown.airlines.every((airline) => (airline.routes ?? 0) > 0)).toBe(true);
   });
 
   it('says when the data cannot be downloaded', async () => {

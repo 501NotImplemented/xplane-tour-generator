@@ -649,6 +649,8 @@
     "historic": "Historické aerolinky (2014)",
     "historicNote": "Trasy ke červnu 2014 z OpenFlights (openflights.org, ODbL 1.0): jen historická hodnota, pro aerolinky, které zanikly nebo se změnily, jako Malév, Air Berlin nebo Transaero.",
     "downloadHistoric": "Stáhnout historické aerolinky (několik MB)",
+    "withRoutes": "Jen s linkami",
+    "baseOfWikidata": "WD: data nemají linky, ze kterých by šlo určit základnu; je to uzel společnosti podle Wikidat (CC0).",
     "schedules": "Moje letové řády",
     "schedulesNote": "Letové řády z vašeho souboru Random Flight Database (archiv bezplatného programu, Random Flight Database.zip, nebo jeho Database.db). Lety si ponechají číslo, dny v týdnu a čas odletu v místním čase letiště odletu; čas příletu se dopočítá. Soubor zůstává v tomto počítači; jak je aktuální, záleží na souboru.",
     "schedulesImport": "Načíst soubor Random Flight Database",
