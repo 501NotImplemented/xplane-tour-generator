@@ -17,6 +17,10 @@ section becomes the notes of the GitHub release.
   aircraft) and **Plan a tour** that flies on its days and at its times.
   MCP `list_timetables` lists them too. Only some flights of a few
   airlines each year, not the whole schedule.
+- `xtg import-tours` keeps the briefings a download carries: the tour's
+  introduction in each language and the briefing of each leg, found by its
+  two airports (`briefings` and `legBriefings` in `meta.json`), so IVAO
+  division tours come with their texts.
 
 ### Fixed
 
