@@ -6,6 +6,13 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.4
 
+### Added
+
+- Historic airlines: Lviv Airlines (1993–2011) has its routes, which the
+  open data lacked: scheduled flights from Lviv and the charters whose both
+  ends are known, from Ukrainian Wikipedia (CC BY-SA 4.0). Its base is
+  Lviv, and the opened airline names where the routes come from.
+
 ## 0.9.3
 
 ### Added

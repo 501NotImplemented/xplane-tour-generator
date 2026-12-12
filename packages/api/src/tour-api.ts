@@ -170,6 +170,7 @@ import {
   sortedEvents,
   VrsSource,
   OpenFlightsSource,
+  AirlineRouteAdditions,
   ScheduleSource,
   OpenSkySource,
   wikidataHubsOf,
@@ -556,6 +557,8 @@ export interface ListedAirline extends Airline {
 
 export interface AirlineNetworkResult {
   readonly airline: Airline;
+  /** Routes added to the data from another source (airline-route-additions). */
+  readonly addedFrom?: { readonly title: string; readonly url: string; readonly license: string };
   readonly fetchedAt: string;
   readonly source: AirlineSourceInfo;
   readonly hubs: readonly string[];
@@ -2983,7 +2986,10 @@ export class TourApi {
         );
       }
     }
-    return this.networkResult(airline, kept, this.airlineSource(input.historic), input);
+    const result = this.networkResult(airline, kept, this.airlineSource(input.historic), input);
+    // Routes added from another source say where they come from.
+    const addition = AirlineRouteAdditions.find((entry) => entry.icao === airline.icao);
+    return addition === undefined ? result : { ...result, addedFrom: addition.source };
   }
 
   /** An airline's routes for the aircraft class asked, with its hubs and airports. */
