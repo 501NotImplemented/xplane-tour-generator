@@ -248,6 +248,16 @@ export function AirlineCard({
               >
                 {t(CommonKey.airlinesRefresh)}
               </button>
+              {network.addedFrom !== undefined && (
+                <>
+                  <br />
+                  {t(CommonKey.airlinesAddedFrom)}{' '}
+                  <a href={network.addedFrom.url} target="_blank" rel="noreferrer">
+                    {network.addedFrom.title}
+                  </a>{' '}
+                  ({network.addedFrom.license})
+                </>
+              )}
             </p>
             <p className="small">
               {network.hubs.length > 0 &&

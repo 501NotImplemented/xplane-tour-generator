@@ -184,6 +184,8 @@ export interface ListedAirline extends Airline {
 }
 
 export interface AirlineNetwork {
+  /** Routes added to the data from another source, which it names. */
+  readonly addedFrom?: { readonly title: string; readonly url: string; readonly license: string };
   readonly airline: Airline;
   readonly fetchedAt: string;
   readonly source: AirlineSource;
