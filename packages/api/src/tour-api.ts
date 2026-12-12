@@ -2701,7 +2701,9 @@ export class TourApi {
   ): Promise<AirlineSearchResult> {
     const country = input.country ?? '';
     const base = input.base?.toUpperCase() ?? '';
-    const withRoutes = input.withRoutes ?? false;
+    // The current list knows an airline's routes only once it is opened: there no airline is
+    // left out for having none known. The historic list and the schedules know them all.
+    const withRoutes = (input.withRoutes ?? false) && (input.historic || input.schedules === true);
     if (input.schedules === true) {
       return this.searchSchedules(input.query, country, base, withRoutes);
     }
