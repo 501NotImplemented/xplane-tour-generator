@@ -214,7 +214,7 @@ describe('a grand tour drawn whole', () => {
   });
 
   it('keeps an ordinary tour in the route colour, with no other parts', () => {
-    const features = routeFeatures({ ...part, context: undefined });
+    const features = routeFeatures({ airports: part.airports, legs: [] });
     expect(features.context.features).toEqual([]);
     expect(features.line.features[0]?.properties).toEqual({ done: false, current: false });
   });
