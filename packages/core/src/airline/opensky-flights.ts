@@ -73,23 +73,64 @@ export function openSkyColumns(header: string): OpenSkyColumns | undefined {
   };
 }
 
+/**
+ * A flight seen more than once. Kept small, since a few years of lists hold
+ * millions of them: weekdays as bits, the times and aircraft as flat
+ * [value, count, value, count, …] lists.
+ */
 interface Seen {
-  /** Sightings by the five minutes of the day (UTC) the flight was first seen. */
-  readonly times: Map<number, number>;
-  readonly days: Set<number>;
-  readonly aircraft: Map<string, number>;
   count: number;
+  /** Bit d is set when the flight was seen on weekday d (1 Monday … 7 Sunday). */
+  days: number;
+  /** Five-minute steps of the day (UTC) the flight was first seen, with counts. */
+  readonly times: number[];
+  /** Aircraft types (numbers from `types`), with counts. */
+  readonly aircraft: number[];
 }
 
-const most = <T>(counts: ReadonlyMap<T, number>): T | undefined =>
-  [...counts].sort((a, b) => b[1] - a[1])[0]?.[0];
+const StepsPerDay = 288;
+/** A value and its count, in the flat lists. */
+const PairSize = 2;
+const DaysSpan = 8;
+
+/** Adds one to `value`'s count in a flat [value, count, …] list. */
+function tally(list: number[], value: number): void {
+  for (let index = 0; index < list.length; index += PairSize) {
+    if (list[index] === value) {
+      list[index + 1] = (list[index + 1] ?? 0) + 1;
+      return;
+    }
+  }
+  list.push(value, 1);
+}
+
+/** The value with the highest count in a flat [value, count, …] list. */
+function mostOf(list: readonly number[]): number | undefined {
+  let best: number | undefined;
+  let top = 0;
+  for (let index = 0; index < list.length; index += PairSize) {
+    const count = list[index + 1] ?? 0;
+    if (count > top) {
+      top = count;
+      best = list[index];
+    }
+  }
+  return best;
+}
 
 /**
  * Collects the lines of one or more flight lists; then gives schedule
  * rows, one per flight and weekday, as the schedules file has them.
  */
 export class OpenSkyFlights {
-  private readonly seen = new Map<string, Seen>();
+  /**
+   * By "callsign|from|to": a flight seen once is one number (its step, day
+   * and aircraft packed together), one seen again a `Seen`.
+   */
+  private readonly seen = new Map<string, number | Seen>();
+  /** Aircraft types by number; 0 is none. */
+  private readonly types: string[] = [''];
+  private readonly typeNumbers = new Map<string, number>([['', 0]]);
   /** Lines read, and of them airline flights with both airports. */
   lines = 0;
   flights = 0;
@@ -112,21 +153,41 @@ export class OpenSkyFlights {
     const at = Date.parse((fields[columns.firstseen] ?? '').trim());
     if (Number.isNaN(at)) return;
     this.flights += 1;
-    const key = `${callsign}|${from}|${to}`;
-    const entry = this.seen.get(key) ?? {
-      times: new Map<number, number>(),
-      days: new Set<number>(),
-      aircraft: new Map<string, number>(),
-      count: 0,
-    };
     const minute = Math.floor(at / MsPerMinute) % MinutesPerDay;
-    const step = (Math.round(minute / TimeStepMinutes) * TimeStepMinutes) % MinutesPerDay;
-    entry.times.set(step, (entry.times.get(step) ?? 0) + 1);
-    entry.days.add(new Date(at).getUTCDay() || SundayIndex);
-    const type = (fields[columns.typecode] ?? '').trim().toUpperCase();
-    if (type !== '') entry.aircraft.set(type, (entry.aircraft.get(type) ?? 0) + 1);
+    const step = Math.round(minute / TimeStepMinutes) % StepsPerDay;
+    const day = new Date(at).getUTCDay() || SundayIndex;
+    const type = this.typeNumber((fields[columns.typecode] ?? '').trim().toUpperCase());
+    const key = `${callsign}|${from}|${to}`;
+    const kept = this.seen.get(key);
+    if (kept === undefined) {
+      this.seen.set(key, step + StepsPerDay * (day + DaysSpan * type));
+      return;
+    }
+    const entry = typeof kept === 'number' ? this.unpack(kept) : kept;
     entry.count += 1;
-    this.seen.set(key, entry);
+    entry.days |= 1 << day;
+    tally(entry.times, step);
+    if (type !== 0) tally(entry.aircraft, type);
+    if (entry !== kept) this.seen.set(key, entry);
+  }
+
+  private typeNumber(type: string): number {
+    let number = this.typeNumbers.get(type);
+    if (number === undefined) {
+      number = this.types.length;
+      this.types.push(type);
+      this.typeNumbers.set(type, number);
+    }
+    return number;
+  }
+
+  /** A flight seen once, as a `Seen` to add its second sighting to. */
+  private unpack(packed: number): Seen {
+    const step = packed % StepsPerDay;
+    const rest = Math.floor(packed / StepsPerDay);
+    const day = rest % DaysSpan;
+    const type = Math.floor(rest / DaysSpan);
+    return { count: 1, days: 1 << day, times: [step, 1], aircraft: type === 0 ? [] : [type, 1] };
   }
 
   /**
@@ -135,13 +196,15 @@ export class OpenSkyFlights {
    */
   *rows(name: (code: string) => string): Generator<ScheduleRow> {
     for (const [key, entry] of this.seen) {
-      if (entry.count < OpenSkyMinSightings) continue;
+      if (typeof entry === 'number' || entry.count < OpenSkyMinSightings) continue;
       const [callsign = '', from = '', to = ''] = key.split('|');
       const code = AirlineCallsign.exec(callsign)?.[1] ?? '';
-      const minutes = most(entry.times) ?? 0;
+      const minutes = (mostOf(entry.times) ?? 0) * TimeStepMinutes;
       const departs = `${String(Math.floor(minutes / MinutesPerHour)).padStart(TimeDigits, '0')}:${String(minutes % MinutesPerHour).padStart(TimeDigits, '0')}`;
-      const aircraft = most(entry.aircraft) ?? null;
-      for (const day of [...entry.days].sort()) {
+      const type = mostOf(entry.aircraft);
+      const aircraft = type === undefined ? null : (this.types[type] ?? null);
+      for (let day = 1; day <= SundayIndex; day += 1) {
+        if ((entry.days & (1 << day)) === 0) continue;
         yield {
           airline: name(code),
           from,
