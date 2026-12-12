@@ -1,0 +1,222 @@
+{
+  "id": "world-vfr-hispaniola",
+  "countries": ["HT", "DO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Hispaniola: The School Post Around the Island",
+    "uk": "Еспаньйола: Шкільна пошта довкола острова"
+  },
+  "summary": {
+    "en": "Twelve schools in Haiti and the Dominican Republic have agreed to write to each other, and a pilot from Jérémie volunteers to carry the satchel. Twelve legs around Hispaniola, along Columbus's north coast, over the mountains of the Cibao and back along the Caribbean shore, collecting letters and drawings at every stop.",
+    "uk": "Дванадцять шкіл Гаїті та Домініканської Республіки домовилися листуватися, і пілотеса з Жеремі зголошується возити сумку з листами. Дванадцять етапів довкола Еспаньйоли: північним узбережжям Колумба, над горами Сібао і назад уздовж карибського берега — з листами й малюнками з кожної зупинки."
+  },
+  "story": {
+    "en": "It started with a map on a classroom wall in Jérémie. A teacher pinned up a drawing of the whole island, both countries on one piece of paper, and asked her pupils who lived on the other end of it. Nobody knew. So she wrote to a colleague she had met at a conference in Santo Domingo, and within a year twelve schools around Hispaniola had promised to write to each other — in French, Spanish and Creole, with drawings for those too young to write.\n\nThe post, though, was slow. That is where Marie-Ange Désir comes in. She flies a high-wing four-seater out of Jérémie, mostly carrying medicines and spare parts, and she offered to carry a canvas satchel around the island once a term. Each school brings its bundle to the nearest airfield; each takes away the letters addressed to it.\n\nHer round follows the shape of the island. North across the Windward Passage to the place where Columbus first stepped ashore on Hispaniola in December 1492, along the coast where his *Santa María* was lost on Christmas night, past the Citadelle on its mountain and the ruins of La Isabela. Then up into the cool valleys of the Cibao and the Cordillera Central, out to the whale bay of Samaná, around the eastern plains to the old colonial streets of Santo Domingo, and home along the Caribbean shore through Barahona, Jacmel and Les Cayes.\n\nEvery leg is a letter in the satchel: a child's question, a drawing, a story about their town. Fly them in order, deliver every bundle, and bring the last answers home to the classroom where the map still hangs.",
+    "uk": "Усе почалося з мапи на стіні класу в Жеремі. Учителька повісила малюнок усього острова — обидві країни на одному аркуші — і спитала учнів, хто живе на іншому його кінці. Ніхто не знав. Тоді вона написала колезі, з якою познайомилася на конференції в Санто-Домінго, і за рік дванадцять шкіл довкола Еспаньйоли пообіцяли листуватися — французькою, іспанською та креольською, а наймолодші — малюнками.\n\nОт тільки пошта йшла повільно. Тут і з'являється Марі-Анж Дезір. Вона літає з Жеремі на високоплані-чотиримісці, здебільшого возить ліки й запчастини, і запропонувала раз на чверть облітати острів із полотняною сумкою. Кожна школа приносить свій пакунок на найближчий аеродром і забирає листи, адресовані їй.\n\nЇї маршрут повторює обриси острова. На північ через Навітряну протоку — до місця, де Колумб у грудні 1492 року вперше ступив на Еспаньйолу, уздовж берега, де на Різдво загинула його *Санта-Марія*, повз Цитадель на горі й руїни Ла-Ісабели. Далі вгору, у прохолодні долини Сібао та Кордильєри-Сентраль, до китової затоки Самана, через східні рівнини до старих колоніальних вулиць Санто-Домінго — і додому карибським берегом через Барахону, Жакмель і Ле-Ке.\n\nКожен етап — лист у сумці: дитяче запитання, малюнок, розповідь про своє місто. Пролетіть їх по черзі, доставте кожен пакунок і привезіть останні відповіді до класу, де досі висить та мапа."
+  },
+  "legs": [
+    {
+      "from": "MTJE",
+      "to": "MTPX",
+      "via": [
+        {
+          "name": { "en": "Môle-Saint-Nicolas", "uk": "Моль-Сен-Ніколя" },
+          "lat": 19.8,
+          "lon": -73.38
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 1 — Where Columbus landed.** The first bundle comes from Marie-Ange's own town. Jérémie calls itself the city of poets, and the general Thomas-Alexandre Dumas, father of the novelist, was born near here in 1762; the pupils have copied out a poem for their friends in the east. Marie-Ange crosses the Gulf of Gonâve to the north-western tip of the island. At Môle-Saint-Nicolas, on 6 December 1492, Christopher Columbus first reached Hispaniola and named the harbour after Saint Nicholas, whose feast day it was. A boy in Port-de-Paix has asked in his letter whether the sea there is the same colour as in Jérémie. It is.\n\n*Navigation:* depart Jérémie north-east and cross the mouth of the Gulf of Gonâve, about 60 NM over water, to the north-western peninsula at Môle-Saint-Nicolas. Then follow the north coast east to Port-de-Paix. Cruise 4,500 ft over the water; carry life jackets. Both Jérémie and Port-de-Paix have short unpaved runways; check the surface after rain.",
+        "uk": "**Лист 1 — Там, де висадився Колумб.** Перший пакунок — із рідного міста Марі-Анж. Жеремі називає себе містом поетів, а генерал Тома-Александр Дюма, батько романіста, народився неподалік 1762 року; учні переписали для друзів на сході вірш. Марі-Анж перетинає затоку Гонав до північно-західного краю острова. У Моль-Сен-Ніколя 6 грудня 1492 року Христофор Колумб уперше дістався Еспаньйоли й назвав гавань на честь святого Миколая, чиє свято припадало на той день. Хлопчик із Пор-де-Пе питає в листі, чи море там такого ж кольору, як у Жеремі. Такого самого.\n\n*Навігація:* з Жеремі на північний схід, перетніть гирло затоки Гонав — близько 60 миль над водою — до північно-західного півострова біля Моль-Сен-Ніколя. Далі вздовж північного узбережжя на схід до Пор-де-Пе. Крейсерська висота 4500 футів над водою; візьміть рятувальні жилети. І Жеремі, і Пор-де-Пе мають короткі ґрунтові смуги; після дощу перевірте покриття."
+      }
+    },
+    {
+      "from": "MTPX",
+      "to": "MTCH",
+      "via": [
+        {
+          "name": { "en": "Tortuga", "uk": "Тортуга" },
+          "lat": 20.0397,
+          "lon": -72.79,
+          "q": "Q208345"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 2 — The turtle island.** Just across the channel from Port-de-Paix lies Tortuga, a long humped island that Columbus named for its turtle-shell shape. In the seventeenth century it was a famous base of the buccaneers, and the children of Port-de-Paix have drawn pirate ships all over their envelopes. Marie-Ange circles the island, then follows the green north coast east, past bays and fishing villages, to Cap-Haïtien. Christmas is the theme of the next bundle: it was on Christmas night of 1492 that the *Santa María* ran aground on a reef off this coast, and from her timbers Columbus's crew built a small fort called La Navidad.\n\n*Navigation:* depart Port-de-Paix north across the channel to Tortuga, then turn east along the north coast to Cap-Haïtien. Cruise 2,500 ft. Cap-Haïtien International lies south-east of the city on the bay, with mountains rising steeply to the south; expect showers building over the hills by afternoon.",
+        "uk": "**Лист 2 — Черепаховий острів.** Просто через протоку від Пор-де-Пе лежить Тортуга — довгий горбатий острів, який Колумб назвав так за схожість із черепашачим панциром. У XVII столітті це була славетна база буканірів, і діти Пор-де-Пе розмалювали конверти піратськими кораблями. Марі-Анж кружляє над островом, а тоді йде зеленим північним узбережжям на схід, повз затоки й рибальські селища, до Кап-Аїтьєна. Тема наступного пакунка — Різдво: саме в різдвяну ніч 1492 року *Санта-Марія* сіла на риф біля цього берега, і з її дерева команда Колумба збудувала невеликий форт Ла-Навідад.\n\n*Навігація:* з Пор-де-Пе на північ через протоку до Тортуги, тоді на схід уздовж північного узбережжя до Кап-Аїтьєна. Крейсерська висота 2500 футів. Міжнародний аеропорт Кап-Аїтьєна лежить на південний схід від міста біля затоки, а на півдні круто здіймаються гори; по обіді над пагорбами збираються зливи."
+      }
+    },
+    {
+      "from": "MTCH",
+      "to": "MDDJ",
+      "via": [
+        {
+          "name": { "en": "Sans-Souci Palace", "uk": "Палац Сан-Сусі" },
+          "lat": 19.6047,
+          "lon": -72.2186,
+          "q": "Q930795"
+        },
+        {
+          "name": { "en": "Citadelle Laferrière", "uk": "Цитадель Лаферр'єр" },
+          "lat": 19.5736,
+          "lon": -72.2439,
+          "q": "Q12125635"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 3 — The fortress in the clouds.** The pupils of Cap-Haïtien sent a drawing that fills a whole sheet: a stone ship of a fortress on a mountain top. In the early nineteenth century King Henri Christophe built the Citadelle Laferrière on a peak above the town of Milot, and below it his palace of Sans-Souci; together they form a National History Park on UNESCO's World Heritage list. Marie-Ange flies past the ruined palace and around the mountain, keeping a safe distance from the summit, and the Citadelle's great prow appears out of the cloud. Then east over the plain to the border river and the Dominican town of Dajabón, where a big market fills the bridge area twice a week.\n\n*Navigation:* depart Cap-Haïtien south to Milot and Sans-Souci, pass the Citadelle on its 900 m peak keeping it to your right, then turn east across the plain of the north to Dajabón. Cruise 4,500 ft around the Citadelle. You cross into the Dominican Republic at the border river; the strip at Dajabón is unpaved.",
+        "uk": "**Лист 3 — Фортеця в хмарах.** Учні Кап-Аїтьєна надіслали малюнок на весь аркуш: кам'яний корабель-фортеця на вершині гори. На початку XIX століття король Анрі Крістоф збудував Цитадель Лаферр'єр на піку над містечком Мілло, а нижче — свій палац Сан-Сусі; разом вони утворюють Національний історичний парк зі списку Світової спадщини ЮНЕСКО. Марі-Анж пролітає повз руїни палацу й облітає гору, тримаючись безпечно далеко від вершини, — і з хмари виринає величезний ніс Цитаделі. Далі на схід над рівниною до прикордонної річки та домініканського містечка Дахабон, де двічі на тиждень біля мосту вирує великий ринок.\n\n*Навігація:* з Кап-Аїтьєна на південь до Мілло й Сан-Сусі, пройдіть повз Цитадель на її 900-метровому піку, лишаючи її праворуч, тоді на схід через Північну рівнину до Дахабона. Крейсерська висота 4500 футів біля Цитаделі. На прикордонній річці ви перетинаєте кордон Домініканської Республіки; смуга Дахабона ґрунтова."
+      }
+    },
+    {
+      "from": "MDDJ",
+      "to": "MDPP",
+      "via": [
+        { "airport": "MDMC", "action": "low-pass", "lat": 19.8653, "lon": -71.6453 },
+        {
+          "name": {
+            "en": "La Isabela archaeological site",
+            "uk": "Археологічна пам'ятка Ла-Ісабела"
+          },
+          "lat": 19.8884,
+          "lon": -71.0809
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 4 — The first town.** Now the letters are in Spanish. North to Monte Cristi, where a flat-topped hill, El Morro, rises over salt pans and mangroves; Columbus anchored here on his way home in January 1493 and gave the place its name. Marie-Ange makes a low pass over the airfield for the school that waits by the fence, then follows the Atlantic coast east. On a low cliff above La Isabela Bay lie the foundations of La Isabela, the town Columbus founded on his second voyage in 1494, one of the first European settlements in the Americas. A girl from Puerto Plata writes that she has walked among its stones and wants to know if anyone in Jérémie has seen them from the sky.\n\n*Navigation:* depart Dajabón north to Monte Cristi and low-pass its airfield, then follow the coast east past Luperón to La Isabela and continue along the shore to Puerto Plata. Cruise 2,500 ft. Puerto Plata's airport is a long-runway international field east of the city; the Cordillera Septentrional rises close to the south.",
+        "uk": "**Лист 4 — Перше місто.** Тепер листи вже іспанською. На північ до Монте-Крісті, де над соляними полями й манграми підноситься пласка гора Ель-Морро; Колумб став тут на якір на зворотному шляху в січні 1493 року й дав місцю назву. Марі-Анж робить низький прохід над аеродромом для школи, що чекає біля огорожі, а тоді йде атлантичним узбережжям на схід. На низькій скелі над затокою Ла-Ісабела лежать фундаменти Ла-Ісабели — міста, яке Колумб заснував під час другої подорожі 1494 року, одного з перших європейських поселень в Америці. Дівчинка з Пуерто-Плати пише, що ходила серед цих каменів, і хоче знати, чи бачив їх хтось у Жеремі з неба.\n\n*Навігація:* з Дахабона на північ до Монте-Крісті — низький прохід над аеродромом, тоді вздовж узбережжя на схід повз Луперон до Ла-Ісабели й далі берегом до Пуерто-Плати. Крейсерська висота 2500 футів. Аеропорт Пуерто-Плати — міжнародний, із довгою смугою, на схід від міста; гори Кордильєра-Септентріональ здіймаються зовсім близько на півдні."
+      }
+    },
+    {
+      "from": "MDPP",
+      "to": "MDCZ",
+      "via": [{ "airport": "MDST", "action": "low-pass", "lat": 19.4061, "lon": -70.6047 }],
+      "briefing": {
+        "en": "**Letter 5 — Strawberries in the clouds.** Over the northern range and down into the Cibao, the broad fertile valley of tobacco, rice and cacao, with Santiago, the second city, spread across it. Marie-Ange flies a low pass along the Cibao International runway to wave to the pupils of a Santiago school who came out to watch. Then the Cordillera Central rises ahead, the highest mountains in the Caribbean: Pico Duarte, just over 3,000 m, stands to the west. In a high valley at about 1,200 m lies Constanza, where it can be cold enough at night for frost, and where the children grow strawberries in their school garden. Their bundle smells faintly of them.\n\n*Navigation:* depart Puerto Plata south over the Cordillera Septentrional, low-pass Santiago's Cibao airport with ATC approval, then fly south into the Cordillera Central, following the valleys to Constanza. Cruise 7,500 ft over the mountains, and keep Pico Duarte well to your right. Constanza is a high-elevation airfield in a valley ringed by peaks; expect reduced climb performance and turbulence.",
+        "uk": "**Лист 5 — Полуниці в хмарах.** Над північним хребтом і вниз, у Сібао — широку родючу долину тютюну, рису й какао, на якій розкинувся Сантьяго, друге місто країни. Марі-Анж робить низький прохід уздовж смуги аеропорту Сібао, щоб помахати учням сантьязької школи, які вийшли подивитися. Далі попереду встає Кордильєра-Сентраль — найвищі гори Карибів: на заході стоїть Пік Дуарте, трохи вищий за 3000 метрів. У високій долині на висоті близько 1200 метрів лежить Констанса, де вночі буває так холодно, що випадає іній, а діти вирощують полуниці на шкільному городі. Їхній пакунок ледь-ледь ними пахне.\n\n*Навігація:* з Пуерто-Плати на південь над Кордильєрою-Септентріональ, низький прохід над аеропортом Сібао в Сантьяго з дозволу диспетчера, тоді на південь у Кордильєру-Сентраль долинами до Констанси. Крейсерська висота 7500 футів над горами; тримайте Пік Дуарте далеко праворуч. Констанса — високогірний аеродром у долині, оточеній вершинами; чекайте гіршого набору висоти й турбулентності."
+      }
+    },
+    {
+      "from": "MDCZ",
+      "to": "MDCY",
+      "via": [
+        {
+          "name": { "en": "Los Haitises National Park", "uk": "Національний парк Лос-Гаїтіс" },
+          "lat": 19.0258,
+          "lon": -69.63,
+          "q": "Q42090"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 6 — The whale bay.** Down from the mountains, east across the rice fields of the lower Cibao, to a landscape unlike any other on the island. In Los Haitises hundreds of steep, forested limestone hills rise straight out of mangroves and the sea, with caves where the Taíno left drawings on the walls. Beyond them opens the Bay of Samaná, Columbus's last anchorage on the island before he sailed home in January 1493. Every winter, from about January to March, humpback whales come into the bay to give birth, and the pupils of Samaná have drawn them in every shade of blue. Marie-Ange looks for spouts as she crosses the water.\n\n*Navigation:* depart Constanza east, descending out of the mountains over Bonao, then cross the lowlands to the south shore of Samaná Bay at Los Haitises. Fly along the edge of the park, then cross the bay north to El Catey. Cruise 3,500 ft; keep clear of the haystack hills in low cloud. Samaná El Catey is an international airport with a long runway near the north shore of the bay.",
+        "uk": "**Лист 6 — Китова затока.** Із гір униз, на схід над рисовими полями нижнього Сібао, до краєвиду, якого більше ніде на острові немає. У Лос-Гаїтісі сотні крутих лісистих вапнякових пагорбів виростають просто з мангрів і моря, а в печерах таїно лишили малюнки на стінах. За ними відкривається затока Самана — остання стоянка Колумба на острові, перш ніж він у січні 1493 року відплив додому. Щозими, приблизно з січня до березня, у затоку запливають горбаті кити, щоб народити китенят, і учні Самани намалювали їх усіма відтінками синього. Перетинаючи затоку, Марі-Анж виглядає фонтани.\n\n*Навігація:* з Констанси на схід зі зниженням із гір над Бонао, тоді через низовину до південного берега затоки Самана біля Лос-Гаїтісу. Пройдіть уздовж краю парку, потім на північ через затоку до Ель-Катея. Крейсерська висота 3500 футів; за низької хмарності тримайтеся осторонь пагорбів-копиць. Самана Ель-Катей — міжнародний аеропорт із довгою смугою біля північного берега затоки."
+      }
+    },
+    {
+      "from": "MDCY",
+      "to": "MDLR",
+      "via": [
+        {
+          "name": {
+            "en": "Basilica of Our Lady of Altagracia, Higüey",
+            "uk": "Базиліка Богоматері Альтаграсії, Ігуей"
+          },
+          "lat": 18.6161,
+          "lon": -68.7169,
+          "q": "Q4868422"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 7 — The tall arch.** South across Samaná Bay and the green hills of El Seibo to the cattle plains of the east. Over the town of Higüey a huge concrete arch rises above the roofs: the Basilica of Our Lady of Altagracia, consecrated in 1971, the most visited shrine of the country. Every 21 January pilgrims come from all over the island for the feast of the Virgin of Altagracia, and the pupils of La Romana have written about walking there with their grandparents. Then south-west over sugar-cane fields to La Romana and the Chavón river, where the gorge bends towards the sea.\n\n*Navigation:* depart El Catey south across Samaná Bay, then over the hills of El Seibo to Higüey and circle the basilica, then turn south-west to La Romana. Cruise 3,000 ft. La Romana International lies east of the town near the coast; expect airline and business jet traffic.",
+        "uk": "**Лист 7 — Висока арка.** На південь через затоку Самана й зелені пагорби Ель-Сейбо до скотарських рівнин сходу. Над містом Ігуей над дахами здіймається величезна бетонна арка: базиліка Богоматері Альтаграсії, освячена 1971 року, найвідвідуваніша святиня країни. Щороку 21 січня з усього острова сюди сходяться прочани на свято Діви Альтаграсії, і учні Ла-Романи написали, як ходили туди з дідусями й бабусями. Далі на південний захід над тростиновими полями до Ла-Романи й річки Чавон, де ущелина повертає до моря.\n\n*Навігація:* з Ель-Катея на південь через затоку Самана, далі над пагорбами Ель-Сейбо до Ігуея — коло над базилікою, тоді на південний захід до Ла-Романи. Крейсерська висота 3000 футів. Міжнародний аеропорт Ла-Романи лежить на схід від міста біля узбережжя; чекайте рейсових і бізнес-літаків."
+      }
+    },
+    {
+      "from": "MDLR",
+      "to": "MDJB",
+      "via": [
+        {
+          "name": {
+            "en": "Alcázar de Colón, Santo Domingo",
+            "uk": "Алькасар-де-Колон, Санто-Домінго"
+          },
+          "lat": 18.4772,
+          "lon": -69.8833
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 8 — The oldest street.** The capital at last, where the whole idea began with a letter between two teachers. West along the Caribbean coast, past the beaches of Juan Dolio and Boca Chica, to the mouth of the Ozama River. On its west bank stands the Colonial City of Santo Domingo, founded in 1496, the oldest permanent European city in the Americas and a World Heritage Site: the cathedral, completed in 1540, and the Alcázar, the palace of Columbus's son Diego, overlooking the river. The pupils here are the most numerous correspondents of all, and their bundle is the heaviest; Marie-Ange has to make room in the back seat.\n\n*Navigation:* depart La Romana west along the coast, staying clear of the Las Américas airport zone (contact approach early), to the Ozama river mouth and the Colonial City, then turn north-west to La Isabela International (Higüero) on the northern edge of the city. Cruise 2,000 ft along the coast, 2,500 ft over the city. Higüero is a busy general aviation airport; expect flight-school traffic.",
+        "uk": "**Лист 8 — Найстаріша вулиця.** Нарешті столиця, де вся ідея й почалася — з листа між двома вчительками. На захід уздовж карибського берега, повз пляжі Хуан-Доліо й Бока-Чика, до гирла річки Осама. На її західному березі стоїть Колоніальне місто Санто-Домінго, засноване 1496 року, — найстаріше постійне європейське місто в Америці й об'єкт Світової спадщини: собор, завершений 1540 року, і Алькасар — палац Колумбового сина Дієго над річкою. Тутешні учні — найзавзятіші кореспонденти, і їхній пакунок найважчий: Марі-Анж мусить звільняти місце на задньому сидінні.\n\n*Навігація:* з Ла-Романи на захід уздовж узбережжя, оминаючи зону аеропорту Лас-Америкас (заздалегідь вийдіть на зв'язок із підходом), до гирла Осами й Колоніального міста, тоді на північний захід до міжнародного аеропорту Ла-Ісабела (Іґуеро) на північній околиці міста. Крейсерська висота 2000 футів над берегом, 2500 футів над містом. Іґуеро — жвавий аеропорт авіації загального призначення; чекайте навчальних польотів."
+      }
+    },
+    {
+      "from": "MDJB",
+      "to": "MDBH",
+      "via": [
+        {
+          "name": { "en": "Baní dunes (Las Calderas)", "uk": "Дюни Бані (Лас-Кальдерас)" },
+          "lat": 18.215,
+          "lon": -70.54
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 9 — Sand and blue stone.** Now the satchel turns for home. South-west over the plains to the coast at Baní, where the sand dunes of Las Calderas, the largest in the Caribbean, roll beside the salt pans and the sea; a class has sent a small jar of their sand, carefully taped. Then along the wide bay of Ocoa, with the mountains of the Cordillera Central dropping steeply into the water, to Barahona. This is the only place in the world where larimar is found, a sky-blue stone that the pupils of Barahona have glued, in tiny chips, onto their drawings of the sea.\n\n*Navigation:* depart Higüero south-west across the coastal plain to Baní and the dunes, then follow the coast of Ocoa Bay west to Barahona. Cruise 2,500 ft; the mountains rise right from the shore west of Azua. Barahona's María Montez airport lies north of the town near the sea, with a long runway.",
+        "uk": "**Лист 9 — Пісок і блакитний камінь.** Тепер сумка повертає додому. На південний захід над рівнинами до узбережжя біля Бані, де дюни Лас-Кальдерас — найбільші в Карибах — хвилями лежать поміж соляними полями й морем; один клас надіслав маленьку баночку їхнього піску, ретельно обмотану стрічкою. Далі вздовж широкої затоки Окоа, де гори Кордильєри-Сентраль круто спадають у воду, до Барахони. Тільки тут у всьому світі знаходять ларимар — небесно-блакитний камінь, крихітні уламки якого учні Барахони наклеїли на свої малюнки моря.\n\n*Навігація:* з Іґуеро на південний захід через прибережну рівнину до Бані й дюн, тоді вздовж берега затоки Окоа на захід до Барахони. Крейсерська висота 2500 футів; на захід від Асуа гори здіймаються просто від берега. Аеропорт імені Марії Монтес у Барахоні — на північ від міста біля моря, з довгою смугою."
+      }
+    },
+    {
+      "from": "MDBH",
+      "to": "MTJA",
+      "via": [
+        {
+          "name": { "en": "Jaragua National Park", "uk": "Національний парк Харагуа" },
+          "lat": 17.7892,
+          "lon": -71.499,
+          "q": "Q9055961"
+        },
+        { "airport": "MDCR", "action": "low-pass", "lat": 17.9289, "lon": -71.6444 }
+      ],
+      "briefing": {
+        "en": "**Letter 10 — Flamingos on the border.** South along the cliffs of the Barahona coast, where the mountains fall into turquoise water, to the dry south-western peninsula. Jaragua National Park is a land of cactus, limestone and empty beaches; in its salt lagoon of Oviedo, pink flamingos stand in the shallows, and Marie-Ange banks gently so as not to startle them. A low pass over the strip at Cabo Rojo for the school of Pedernales, and then the satchel crosses back into Haiti along the coast to Jacmel. Jacmel is the town of the carnival, famous for its papier-mâché masks, and its pupils have made one small mask to travel all the way to Jérémie.\n\n*Navigation:* depart Barahona south along the coast to Jaragua National Park and the Oviedo lagoon, then west to Cabo Rojo for a low pass, then follow the coast north-west past Pedernales into Haiti and east along the south coast to Jacmel. Cruise 2,500 ft. Jacmel's paved runway lies on the coast east of the town, between the sea and the hills.",
+        "uk": "**Лист 10 — Фламінго на кордоні.** На південь уздовж скель барахонського узбережжя, де гори падають у бірюзову воду, до сухого південно-західного півострова. Національний парк Харагуа — край кактусів, вапняку й безлюдних пляжів; у його солоній лагуні Ов'єдо на мілководді стоять рожеві фламінго, і Марі-Анж нахиляє крило обережно, щоб їх не сполохати. Низький прохід над смугою Кабо-Рохо для школи Педерналеса — і сумка знову перетинає кордон Гаїті, вздовж узбережжя до Жакмеля. Жакмель — місто карнавалу, славетне своїми масками з пап'є-маше, і його учні зробили одну маленьку маску, яка полетить аж до Жеремі.\n\n*Навігація:* з Барахони на південь уздовж берега до національного парку Харагуа й лагуни Ов'єдо, тоді на захід до Кабо-Рохо — низький прохід над смугою, далі вздовж узбережжя на північний захід повз Педерналес до Гаїті й на схід південним берегом до Жакмеля. Крейсерська висота 2500 футів. Бетонна смуга Жакмеля — на узбережжі на схід від міста, між морем і пагорбами."
+      }
+    },
+    {
+      "from": "MTJA",
+      "to": "MTCA",
+      "via": [
+        {
+          "name": { "en": "Lake Miragoâne", "uk": "Озеро Міраґоан" },
+          "lat": 18.4039,
+          "lon": -73.0497,
+          "q": "Q3207215"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 11 — The quiet lake.** West across the southern peninsula, over green ridges and coffee gardens, to the north shore and Lake Miragoâne, one of the largest natural freshwater lakes in the Caribbean, lying in a hollow just behind the town. The pupils of Miragoâne could not reach an airfield, so their teacher drove the bundle to Jacmel the day before, and Marie-Ange flies over their lake to dip her wings for them. Then west along the peninsula, with the Massif de la Hotte rising ahead, and south to the plain of Les Cayes, the rice fields and the bay with Île-à-Vache offshore.\n\n*Navigation:* depart Jacmel north-west over the hills of the peninsula to Lake Miragoâne, then turn west-south-west along the peninsula's spine and descend to the plain of Les Cayes. Cruise 5,500 ft across the ridges, at least 1,500 ft above the terrain. Les Cayes's paved runway lies just west of the town near the coast.",
+        "uk": "**Лист 11 — Тихе озеро.** На захід через південний півострів, над зеленими хребтами й кавовими садами, до північного берега й озера Міраґоан — одного з найбільших природних прісноводних озер Карибів, що лежить у западині одразу за містом. Учні Міраґоана не могли дістатися аеродрому, тож їхня вчителька напередодні відвезла пакунок до Жакмеля машиною, а Марі-Анж пролітає над їхнім озером і хитає для них крилами. Далі на захід уздовж півострова, де попереду встає масив Ла-От, і на південь до рівнини Ле-Ке, рисових полів і затоки з островом Іль-а-Ваш у морі.\n\n*Навігація:* з Жакмеля на північний захід над пагорбами півострова до озера Міраґоан, тоді на захід-південний захід уздовж хребта півострова й зниження до рівнини Ле-Ке. Крейсерська висота 5500 футів над хребтами, щонайменше 1500 футів над рельєфом. Бетонна смуга Ле-Ке — одразу на захід від міста біля узбережжя."
+      }
+    },
+    {
+      "from": "MTCA",
+      "to": "MTJE",
+      "via": [
+        {
+          "name": { "en": "Pic Macaya National Park", "uk": "Національний парк Пік Макайя" },
+          "lat": 18.3714,
+          "lon": -74.0203,
+          "q": "Q2540203"
+        }
+      ],
+      "briefing": {
+        "en": "**Letter 12 — Home over the cloud forest.** The last leg crosses the island's wild western end. Pic Macaya, 2,347 m, rises in the heart of the Massif de la Hotte, wrapped in one of the last cloud forests of Haiti, home to frogs and orchids found nowhere else on Earth. The pupils of Les Cayes have drawn its summit with a hat of cloud, which is exactly how Marie-Ange finds it. She passes beside the mountain, never over it, and descends towards the north coast, where the Grand'Anse river meets the sea at Jérémie. In the classroom the map is still on the wall; this afternoon the children will pin every letter to the town it came from.\n\n*Navigation:* depart Les Cayes north-west, climb over the foothills and pass east of the Pic Macaya massif, keeping the summit on your left, then descend north to the coast at Jérémie. Cruise 8,500 ft near the massif; if the peaks are in cloud, follow the lower pass along the road to the east. Jérémie's runway is short and unpaved; land carefully, it is often windy.",
+        "uk": "**Лист 12 — Додому над хмарним лісом.** Останній етап перетинає дикий західний край острова. Пік Макайя, 2347 метрів, височіє в серці масиву Ла-От, оповитий одним з останніх хмарних лісів Гаїті — домом жаб і орхідей, яких більше ніде на Землі немає. Учні Ле-Ке намалювали його вершину в хмарному капелюсі — саме такою Марі-Анж її й бачить. Вона минає гору збоку, ніколи не над нею, і знижується до північного узбережжя, де річка Гранд-Анс впадає в море біля Жеремі. У класі на стіні досі висить мапа; сьогодні по обіді діти пришпилять кожен лист до міста, з якого він прийшов.\n\n*Навігація:* з Ле-Ке на північний захід, наберіть висоту над передгір'ями й пройдіть на схід від масиву Пік Макайя, лишаючи вершину ліворуч, тоді знижуйтеся на північ до узбережжя біля Жеремі. Крейсерська висота 8500 футів біля масиву; якщо вершини в хмарах — ідіть нижчим перевалом уздовж дороги на сході. Ґрунтова смуга Жеремі коротка; сідайте обережно — тут часто вітряно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/La_Isabela",
+    "https://whc.unesco.org/en/tentativelists/6289"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "world-vfr-tc",
+  "countries": ["TC", "BS"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Turks and Caicos and the Southern Bahamas: The Whale, Flamingo and Iguana Survey",
+    "uk": "Теркс і Кайкос та Південні Багами: облік китів, фламінго та ігуан"
+  },
+  "summary": {
+    "en": "A marine biologist and a bush pilot have one winter to count the wildlife of the remote southern islands for a new field guide: humpback whales in the Turks Island Passage, iguanas on the Caicos cays, hutias, blue holes and the great flamingo colony of Inagua. Ten legs from Providenciales over Grand Turk and the far-flung islands of the southern Bahamas and back.",
+    "uk": "Морська біологиня й пілот місцевих авіаліній мають одну зиму, щоб порахувати живий світ віддалених південних островів для нового польового довідника: горбатих китів у протоці Теркс-Айленд, ігуан на острівцях Кайкосу, хутій, блакитні діри та велику колонію фламінго на Інагуа. Десять етапів із Провіденсьялесу над Гранд-Терком і далекими островами Південних Багамів — і назад."
+  },
+  "story": {
+    "en": "Dr Naomi Gardiner has studied the reefs and cays of the Turks and Caicos for fifteen years, mostly from the deck of a small research boat. This winter a natural history society has asked her to write a field guide to the wild animals of the southern islands, the ones on both sides of the border between the Turks and Caicos and the Bahamas, where the same birds, whales and reptiles live on islands that few visitors ever see. A boat would need a whole season. An aeroplane can do it in a few weeks.\n\nHer pilot is Kenroy Hall, who flies supplies and passengers between the Caicos islands and knows the short strips of the Bahamian Out Islands from years of charter work. He has taken a door off his high-wing four-seater so that Naomi can photograph straight down, and fitted a tray for her notebooks, binoculars and the hand counter she clicks every time she sees a whale's blow.\n\nThe survey is planned as a loop of transects, one leg per day. From Providenciales they fly to Grand Turk, where John Glenn was brought after his orbital flight in 1962, and down the Turks Island Passage, where humpback whales travel every winter. They hop along the Caicos cays to the rock iguanas, then cross into the Bahamas: Mayaguana, the Plana Cays, where a native rodent thought to be extinct was found alive in 1966, the lagoons of Acklins and Crooked Island, the blue holes of Long Island and the remote Ragged Island, before ending at Inagua, home of tens of thousands of flamingos.\n\nEvery leg is a transect in Naomi's notebook: what to look for, how many were counted, and what the islanders told her about their wild neighbours. Fly them in order and bring the counts home to Providenciales.",
+    "uk": "Доктор Наомі Гардінер п'ятнадцять років вивчає рифи й острівці Теркс і Кайкос, здебільшого з палуби маленького дослідницького човна. Цієї зими природниче товариство попросило її написати польовий довідник про диких тварин південних островів — тих, що лежать по обидва боки кордону між Теркс і Кайкос та Багамами, де ті самі птахи, кити й плазуни живуть на островах, які мало хто з мандрівників будь-коли бачив. Човнові знадобився б цілий сезон. Літак упорається за кілька тижнів.\n\nЇї пілот — Кенрой Голл, який возить вантажі й пасажирів між островами Кайкос і за роки чартерної роботи вивчив короткі смуги багамських Далеких островів. Він зняв двері зі свого чотиримісного високоплана, щоб Наомі могла фотографувати просто донизу, і приладнав лоток для її записників, бінокля й ручного лічильника, яким вона клацає щоразу, як бачить фонтан кита.\n\nОблік задуманий як коло трансект, по етапу на день. З Провіденсьялесу вони летять до Гранд-Терка, куди 1962 року доправили Джона Гленна після його орбітального польоту, і вздовж протоки Теркс-Айленд, де щозими пропливають горбаті кити. Вони перестрибують острівцями Кайкосу до скельних ігуан, а тоді перетинають кордон Багамів: Маягуана, острови Плана, де 1966 року знайшли живим місцевого гризуна, якого вважали вимерлим, лагуни Аклінсу й Крукед-Айленду, блакитні діри Лонг-Айленду і далекий Раґед-Айленд — а насамкінець Інагуа, дім десятків тисяч фламінго.\n\nКожен етап — трансекта в записнику Наомі: на що дивитися, скільки нарахували і що розповіли острів'яни про своїх диких сусідів. Пролетіть їх по черзі й привезіть підрахунки додому, на Провіденсьялес."
+  },
+  "legs": [
+    {
+      "from": "MBPV",
+      "to": "MBGT",
+      "via": [
+        {
+          "name": { "en": "North Caicos", "uk": "Північний Кайкос" },
+          "lat": 21.8914,
+          "lon": -71.9461,
+          "q": "Q174861"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 1 — The green islands and the astronaut's landing.** The survey begins with the greenest islands of the group. North Caicos and Middle Caicos get more rain than their neighbours; they have farms, woodland and inland ponds where flocks of flamingos feed in the shallows. Naomi makes her first count over the flamingo pond on North Caicos, then they cross the Turks Island Passage to Grand Turk, the old capital. On 20 February 1962 John Glenn, the first American to orbit the Earth, was brought to Grand Turk after his *Friendship 7* capsule splashed down in the Atlantic, and was debriefed there before flying home.\n\n*Navigation:* depart Providenciales east along the chain of cays to North Caicos, circle the ponds at 1,500 ft, then follow the north shore of Middle and East Caicos. Cross the deep Turks Island Passage, about 22 NM of open water, to Grand Turk. Cruise 2,500 ft. JAGS McCartney airport lies in the middle of the narrow island; watch for birds over the salt ponds beside it.",
+        "uk": "**Трансекта 1 — Зелені острови й посадка астронавта.** Облік починається з найзеленіших островів групи. На Північний і Середній Кайкос падає більше дощів, ніж на сусідів: тут ферми, ліси й внутрішні ставки, де на мілководді годуються зграї фламінго. Наомі робить перший підрахунок над Фламінговим ставком Північного Кайкосу, а тоді вони перетинають протоку Теркс-Айленд до Гранд-Терка, старої столиці. 20 лютого 1962 року сюди доправили Джона Гленна, першого американця на орбіті Землі, після того як його капсула «Френдшип-7» приводнилася в Атлантиці; на Гранд-Терку він звітував про політ, перш ніж полетіти додому.\n\n*Навігація:* із Провіденсьялесу на схід уздовж ланцюжка острівців до Північного Кайкосу, коло над ставками на 1500 футах, далі вздовж північного берега Середнього й Східного Кайкосу. Перетніть глибоку протоку Теркс-Айленд — близько 22 миль відкритої води — до Гранд-Терка. Крейсерська 2500 футів. Аеропорт імені Дж. А. Г. С. Маккартні — посередині вузького острова; стережіться птахів над соляними ставками поруч."
+      }
+    },
+    {
+      "from": "MBGT",
+      "to": "MBAC",
+      "via": [{ "airport": "MBSY", "action": "low-pass", "lat": 21.3346, "lon": -71.1996 }],
+      "briefing": {
+        "en": "**Transect 2 — The whale passage.** Every winter, from about January to April, North Atlantic humpback whales travel through the Turks Island Passage on their way to the Silver Bank and the warm breeding grounds to the south. The deep channel runs right past Salt Cay, a tiny island of old windmills and salt ponds where salt was raked for export for centuries. Naomi spends this leg glued to the open door with her hand counter, logging every blow, every tail and every breach. Kenroy flies slow lazy eights over the passage before turning west across the Caicos Bank to Ambergris Cay.\n\n*Navigation:* depart Grand Turk south to Salt Cay and fly a low pass along its short runway, then circle over the passage at 1,500 ft, staying at least 1,000 ft above any whales. Head west across the Turks Island Passage to Big Ambergris Cay at the south-eastern corner of the Caicos Bank. Cruise 2,000 ft. Ambergris Cay has a paved runway on a private island; plan for the trade wind across the strip.",
+        "uk": "**Трансекта 2 — Китова протока.** Щозими, приблизно із січня по квітень, горбаті кити Північної Атлантики пропливають протокою Теркс-Айленд дорогою до Срібної мілини й теплих південних місць розмноження. Глибокий канал пролягає просто повз Солт-Кей — крихітний острів старих вітряків і соляних ставків, де століттями згрібали сіль на продаж. Наомі весь етап не відходить від відчинених дверей із лічильником, записуючи кожен фонтан, кожен хвіст і кожен стрибок. Кенрой виписує над протокою повільні ліниві вісімки, а тоді повертає на захід через мілину Кайкос до Амбергріс-Кей.\n\n*Навігація:* із Гранд-Терка на південь до Солт-Кей, прохід на малій висоті над його короткою смугою, потім кружляйте над протокою на 1500 футах, тримаючись щонайменше на 1000 футів над китами. Далі на захід через протоку Теркс-Айленд до острова Біг-Амбергріс-Кей на південно-східному краю мілини Кайкос. Крейсерська 2000 футів. На Амбергріс-Кей бетонна смуга на приватному острові; зважайте на пасат упоперек смуги."
+      }
+    },
+    {
+      "from": "MBAC",
+      "to": "MBNC",
+      "via": [{ "airport": "MBSC", "action": "low-pass", "lat": 21.5158, "lon": -71.5286 }],
+      "briefing": {
+        "en": "**Transect 3 — The kingdom of the iguanas.** The small cays of the Caicos Bank are the last strongholds of the Turks and Caicos rock iguana, a stocky grey lizard that survives only where cats and dogs have never landed. Naomi counts basking iguanas on the limestone of the cays, then they pass South Caicos, the fishing island where much of the country's conch and spiny lobster is landed and where students of a marine field station study the reefs. Beyond, the bank shines in every shade of turquoise until the green shore of Middle and North Caicos rises again.\n\n*Navigation:* depart Ambergris Cay north along the eastern edge of the Caicos Bank to South Caicos and fly a low pass there. Then cross the bank north-west to the coast of Middle Caicos and follow it west to North Caicos. Cruise 1,500 ft over the cays, no lower, to avoid disturbing the reptiles and nesting birds. North Caicos has a paved runway near Bottle Creek; the approach crosses shallow lagoons.",
+        "uk": "**Трансекта 3 — Царство ігуан.** Маленькі острівці мілини Кайкос — останні твердині скельної ігуани Теркс і Кайкос, кремезної сірої ящірки, що вціліла лише там, куди ніколи не потрапили коти й собаки. Наомі рахує ігуан, що гріються на вапняку острівців, а тоді вони минають Південний Кайкос — рибальський острів, куди привозять більшу частину стромбусів і лангустів країни і де студенти морської польової станції вивчають рифи. Далі мілина сяє всіма відтінками бірюзи, аж поки знову не постає зелений берег Середнього й Північного Кайкосу.\n\n*Навігація:* з Амбергріс-Кей на північ уздовж східного краю мілини Кайкос до Південного Кайкосу, прохід на малій висоті. Далі через мілину на північний захід до узбережжя Середнього Кайкосу й уздовж нього на захід до Північного Кайкосу. Над острівцями 1500 футів, не нижче, щоб не турбувати плазунів і гніздових птахів. На Північному Кайкосі бетонна смуга біля Боттл-Кріка; захід пролягає над мілкими лагунами."
+      }
+    },
+    {
+      "from": "MBNC",
+      "to": "MYMM",
+      "via": [{ "airport": "MBPI", "action": "low-pass", "lat": 21.8751, "lon": -72.0926 }],
+      "briefing": {
+        "en": "**Transect 4 — Across the border.** Between North Caicos and Providenciales lies a string of small cays that Naomi knows best of all: Parrot Cay, Fort George Cay, Pine Cay and Little Water Cay, where visitors walk on boardwalks among the rock iguanas. Kenroy rocks his wings over the small strip at Pine Cay, and then turns north-west over the Caicos Passage into the Bahamas. Mayaguana is one of the least developed islands of the Bahamas, with three small settlements, wide salt flats and a long fringing reef. Naomi wants to know whether its iguanas and seabirds match the Caicos counts.\n\n*Navigation:* depart North Caicos west along the cays to a low pass at Pine Cay, then head north-west across the Caicos Passage, about 55 NM of open sea, to Mayaguana. Cruise 3,000 ft. Mayaguana's long paved runway lies at the western end of the island near Abraham's Bay; services are limited, so plan fuel carefully.",
+        "uk": "**Трансекта 4 — Через кордон.** Між Північним Кайкосом і Провіденсьялесом тягнеться низка острівців, які Наомі знає найкраще: Перрот-Кей, Форт-Джордж-Кей, Пайн-Кей і Літл-Вотер-Кей, де відвідувачі ходять дощатими стежками серед скельних ігуан. Кенрой гойдає крилами над маленькою смугою Пайн-Кей і повертає на північний захід через протоку Кайкос — на Багами. Маягуана — один із найменш освоєних островів Багамів: три невеликі селища, широкі солончаки й довгий окаймлювальний риф. Наомі хоче з'ясувати, чи збігаються тутешні ігуани й морські птахи з підрахунками на Кайкосі.\n\n*Навігація:* з Північного Кайкосу на захід уздовж острівців до проходу на малій висоті над Пайн-Кей, далі на північний захід через протоку Кайкос — близько 55 миль відкритого моря — до Маягуани. Крейсерська 3000 футів. Довга бетонна смуга Маягуани — на західному краю острова біля Абрахамс-Бею; послуг мало, тож ретельно плануйте пальне."
+      }
+    },
+    {
+      "from": "MYMM",
+      "to": "MYAP",
+      "via": [
+        {
+          "name": { "en": "Plana Cays", "uk": "Острови Плана" },
+          "lat": 22.6,
+          "lon": -73.573
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 5 — The animal that came back.** The Plana Cays are two small uninhabited islands between Mayaguana and Acklins, and for zoologists they are famous. The Bahamian hutia, a plump rodent the size of a rabbit that once lived throughout the islands, was thought to have been wiped out long ago. In 1966 the biologist Garrett Clough found a living population on East Plana Cay, and the islands have been protected ever since. Hutias come out at night, so Naomi will not see one from the air, but she photographs the scrub they live in and the reef around the cays. Then on to Acklins, an island of shallow lagoons, sponges and bonefish flats.\n\n*Navigation:* depart Mayaguana west-north-west across open sea to the Plana Cays; circle them at 1,500 ft, as they are a protected reserve. Continue west to the north end of Acklins and Spring Point. Cruise 2,500 ft. Spring Point has a paved runway near the shore of the Bight of Acklins, a vast shallow lagoon to the west.",
+        "uk": "**Трансекта 5 — Звір, що повернувся.** Острови Плана — два маленькі безлюдні острівці між Маягуаною та Аклінсом, і серед зоологів вони славетні. Багамську хутію, пухкого гризуна завбільшки з кролика, що колись жив по всіх островах, давно вважали винищеною. 1966 року біолог Гаррет Клаф знайшов живу популяцію на Іст-Плана-Кей, і відтоді острови охороняються. Хутії виходять уночі, тож згори Наомі жодної не побачить, але вона фотографує чагарники, де вони живуть, і риф довкола острівців. Далі — Аклінс, острів мілких лагун, губок і мілин, де полюють на альбулу.\n\n*Навігація:* із Маягуани на захід-північний захід над відкритим морем до островів Плана; коло на 1500 футах, бо це заповідник. Далі на захід до північного краю Аклінсу й Спрінг-Пойнта. Крейсерська 2500 футів. У Спрінг-Пойнті бетонна смуга біля берега затоки Байт-оф-Аклінс — безмежної мілкої лагуни на заході."
+      }
+    },
+    {
+      "from": "MYAP",
+      "to": "MYLD",
+      "via": [
+        {
+          "name": { "en": "Crooked Island", "uk": "Крукед-Айленд" },
+          "lat": 22.75,
+          "lon": -74.2,
+          "q": "Q1140993"
+        },
+        {
+          "name": { "en": "Long Island", "uk": "Лонг-Айленд" },
+          "lat": 23.25,
+          "lon": -75.1,
+          "q": "Q890879"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 6 — The ring of islands.** Acklins, Crooked Island and their small neighbours form a ring around the Bight of Acklins, a lagoon so shallow that much of it can be waded at low tide. From the air the bight is a painting of pale blue, cream and green, crossed by the dark channels of tidal creeks. Naomi counts herons, egrets and the flamingos that sometimes feed on its flats, then they follow the north coast of Crooked Island and cross the Crooked Island Passage, an old shipping lane between the Atlantic and the Caribbean, to Long Island.\n\n*Navigation:* depart Spring Point north across the Bight of Acklins to Crooked Island and follow its north coast west. Cross the Crooked Island Passage, about 45 NM of deep water, to the east coast of Long Island, then turn south to Deadman's Cay. Cruise 3,000 ft over the passage, 1,500 ft over the bight. Deadman's Cay has a paved runway in the middle of the island, with Long Island's cliffs on the Atlantic side.",
+        "uk": "**Трансекта 6 — Кільце островів.** Аклінс, Крукед-Айленд та їхні маленькі сусіди утворюють кільце довкола затоки Байт-оф-Аклінс — лагуни такої мілкої, що під час відпливу більшу її частину можна перейти вбрід. Згори затока — картина з блідо-блакитного, кремового й зеленого, перетнута темними руслами припливних проток. Наомі рахує чапель і білих чапель та фламінго, що часом годуються на її мілинах, а тоді вони летять уздовж північного берега Крукед-Айленду й перетинають протоку Крукед-Айленд — давній морський шлях між Атлантикою й Карибами — до Лонг-Айленду.\n\n*Навігація:* зі Спрінг-Пойнта на північ через Байт-оф-Аклінс до Крукед-Айленду й уздовж його північного берега на захід. Перетніть протоку Крукед-Айленд — близько 45 миль глибокої води — до східного берега Лонг-Айленду, потім на південь до Деджменс-Кей. Над протокою 3000 футів, над затокою 1500. У Деджменс-Кей бетонна смуга посередині острова; з атлантичного боку — скелясті береги Лонг-Айленду."
+      }
+    },
+    {
+      "from": "MYLD",
+      "to": "MYRD",
+      "via": [
+        {
+          "name": { "en": "Dean's Blue Hole", "uk": "Блакитна діра Діна" },
+          "lat": 23.1064,
+          "lon": -75.0086
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 7 — The deepest blue.** Just west of Clarence Town lies a circle of navy blue in a sandy bay: Dean's Blue Hole, at about 200 metres one of the deepest known blue holes in the world, a vertical shaft in the limestone that opens out under the sea floor. Freedivers from around the world come to dive it on a single breath. Naomi has come for the turtles and reef fish that shelter at its rim. Then Kenroy turns south-west over the Jumentos Cays, a long chain of empty islets, to Ragged Island and Duncan Town, its only settlement, where salt was once the islanders' living.\n\n*Navigation:* depart Deadman's Cay south-east along Long Island to Clarence Town and circle the blue hole at 1,500 ft. Then head south-west across open water along the line of the Jumentos Cays to Ragged Island. Cruise 2,500 ft. Duncan Town has a paved runway on a small island with few services; carry enough fuel for the next leg.",
+        "uk": "**Трансекта 7 — Найглибша синь.** Трохи на захід від Кларенс-Тауна в піщаній бухті темніє темно-синє коло: Блакитна діра Діна, завглибшки близько 200 метрів, — одна з найглибших відомих блакитних дір світу, прямовисна шахта у вапняку, що розширюється під морським дном. Фрідайвери з усього світу приїздять пірнати в неї на одному вдиху. Наомі прилетіла по черепах і рифових риб, що ховаються біля її краю. Тоді Кенрой повертає на південний захід над островами Джументос — довгим ланцюжком безлюдних острівців — до Раґед-Айленду й Данкан-Тауна, єдиного селища, чиї мешканці колись жили з солі.\n\n*Навігація:* з Деджменс-Кей на південний схід уздовж Лонг-Айленду до Кларенс-Тауна, коло над блакитною дірою на 1500 футах. Далі на південний захід над відкритою водою вздовж лінії островів Джументос до Раґед-Айленду. Крейсерська 2500 футів. У Данкан-Тауні бетонна смуга на маленькому острові з мінімумом послуг; майте досить пального на наступний етап."
+      }
+    },
+    {
+      "from": "MYRD",
+      "to": "MYCI",
+      "via": [{ "airport": "MYCP", "action": "low-pass", "lat": 22.8297, "lon": -74.344 }],
+      "briefing": {
+        "en": "**Transect 8 — The longest crossing.** This is the longest leg of the survey and the emptiest: open sea from Ragged Island almost all the way to Crooked Island, with the deep blue of the passage beneath and only the occasional sailing boat for company. Naomi uses it to count seabirds — boobies, tropicbirds and terns — and to type up her notes. Ahead the low green line of Crooked Island appears, and Kenroy makes a low pass at Pittstown Point on its north-western tip before following the coast to Colonel Hill, the island's main settlement.\n\n*Navigation:* depart Ragged Island north-east across about 85 NM of open water, passing south of Long Island, to Pittstown Point on Crooked Island. Fly a low pass along its short strip, then follow the north coast east to Colonel Hill. Cruise 3,500 ft; carry life jackets and file a flight plan. Colonel Hill has a paved runway on a low ridge above the settlement.",
+        "uk": "**Трансекта 8 — Найдовший переліт.** Це найдовший етап обліку і найпорожніший: відкрите море від Раґед-Айленду майже до самого Крукед-Айленду, під крилом темна синь протоки, а за компанію хіба що зрідка вітрильник. Наомі використовує його, щоб порахувати морських птахів — олуш, фаетонів і крячків — і передрукувати нотатки. Попереду з'являється низька зелена смуга Крукед-Айленду, і Кенрой проходить на малій висоті над Піттстаун-Пойнтом на його північно-західному краю, а тоді летить уздовж берега до Колонел-Гілла, головного селища острова.\n\n*Навігація:* з Раґед-Айленду на північний схід — близько 85 миль відкритої води, південніше Лонг-Айленду — до Піттстаун-Пойнта на Крукед-Айленді. Пройдіть на малій висоті над його короткою смугою, далі вздовж північного берега на схід до Колонел-Гілла. Крейсерська 3500 футів; візьміть рятувальні жилети й подайте план польоту. У Колонел-Гіллі бетонна смуга на низькому пагорбі над селищем."
+      }
+    },
+    {
+      "from": "MYCI",
+      "to": "MYIG",
+      "via": [
+        {
+          "name": { "en": "Acklins", "uk": "Аклінс" },
+          "lat": 22.45,
+          "lon": -73.95,
+          "q": "Q341919"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 9 — Towards the pink lake.** The last Bahamian leg runs south down the length of Acklins and then across a long stretch of open water to Great Inagua, the southernmost island of the Bahamas and one of the largest. Its interior is a world of shallow lakes and salt pans. The salt works at Matthew Town have produced sea salt for generations, and the brine ponds turn pink and red in the sun. Naomi spots the first flamingos flying in long lines over the water before the island is even under the wing. Tomorrow, the great count.\n\n*Navigation:* depart Colonel Hill south-east across the Bight of Acklins and follow the island south along its west coast. From the southern tip, cross about 85 NM of open water south to Great Inagua. Cruise 3,500 ft; carry life jackets. Matthew Town's long paved runway lies near the south-west coast of Inagua, close to the salt works.",
+        "uk": "**Трансекта 9 — До рожевого озера.** Останній багамський етап веде на південь уздовж усього Аклінсу, а далі — довгою смугою відкритої води до Великого Інагуа, найпівденнішого й одного з найбільших островів Багамів. Його нутро — світ мілких озер і соляних басейнів. Соляний промисел у Метью-Тауні поколіннями видобуває морську сіль, і басейни з ропою на сонці стають рожевими й червоними. Наомі помічає перших фламінго, що летять довгими низками над водою, ще до того, як острів опиняється під крилом. Завтра — великий підрахунок.\n\n*Навігація:* з Колонел-Гілла на південний схід через Байт-оф-Аклінс і вздовж західного берега острова на південь. Від південного краю — близько 85 миль відкритої води на південь до Великого Інагуа. Крейсерська 3500 футів; візьміть рятувальні жилети. Довга бетонна смуга Метью-Тауна — біля південно-західного берега Інагуа, поруч із соляним промислом."
+      }
+    },
+    {
+      "from": "MYIG",
+      "to": "MBPV",
+      "via": [
+        {
+          "name": { "en": "Inagua National Park", "uk": "Національний парк Інагуа" },
+          "lat": 21.0768,
+          "lon": -73.287,
+          "q": "Q1353668"
+        },
+        {
+          "name": { "en": "Little Inagua", "uk": "Малий Інагуа" },
+          "lat": 21.5065,
+          "lon": -73.0051,
+          "q": "Q1143658"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 10 — Ten thousand pink wings.** The survey ends with its greatest sight. Inagua National Park, around Lake Windsor in the heart of the island, holds the largest breeding colony of Caribbean flamingos in the world, tens of thousands of birds whose numbers recovered after the park was protected. Bahama parrots live in its woods too. Naomi photographs the colony from high above, and the counting software will need a full night to add up the pink dots. Then Kenroy flies past uninhabited Little Inagua and sets course for home across the open sea. The field guide has its numbers.\n\n*Navigation:* depart Matthew Town north-east over the lakes of Inagua National Park; stay at or above 2,000 ft over the colony, as low aircraft make the birds abandon their nests. Pass Little Inagua, then cross about 45 NM of open water north-east to West Caicos and Providenciales. Cruise 3,000 ft. Providenciales International is busy with jets; contact the tower early and expect to be sequenced.",
+        "uk": "**Трансекта 10 — Десять тисяч рожевих крил.** Облік завершується найвеличнішим видовищем. У Національному парку Інагуа, довкола озера Віндзор у серці острова, гніздиться найбільша у світі колонія карибських фламінго — десятки тисяч птахів, чия чисельність відновилася після того, як парк узяли під охорону. У його лісах живуть і багамські амазони. Наомі фотографує колонію з великої висоти, і програмі для підрахунку знадобиться ціла ніч, щоб додати всі рожеві цятки. Тоді Кенрой пролітає повз безлюдний Малий Інагуа й бере курс додому через відкрите море. Довідник має свої числа.\n\n*Навігація:* з Метью-Тауна на північний схід над озерами Національного парку Інагуа; над колонією не нижче 2000 футів, бо від низьких літаків птахи кидають гнізда. Пройдіть повз Малий Інагуа, далі близько 45 миль відкритої води на північний схід до Вест-Кайкосу й Провіденсьялесу. Крейсерська 3000 футів. Міжнародний аеропорт Провіденсьялес жвавий, із реактивними літаками; виходьте на зв'язок із вежею заздалегідь і будьте готові до черги."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Plana_Cays",
+    "https://en.wikipedia.org/wiki/Dean%27s_Blue_Hole"
+  ]
+}

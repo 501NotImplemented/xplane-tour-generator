@@ -1,0 +1,131 @@
+{
+  "id": "world-vfr-bz",
+  "countries": ["BZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "title": {
+    "en": "Belize: The Reef and the Jaguar Survey",
+    "uk": "Беліз: Облік рифу та ягуара"
+  },
+  "summary": {
+    "en": "A wildlife biologist and her bush pilot fly an aerial census of Belize, from the manatee lagoons of the north to the jungle of the Maya Mountains and out to the Great Blue Hole. Eight transects over Maya cities, rainforest and the second-longest barrier reef on Earth.",
+    "uk": "Біологиня-зоологиня та її пілот із бушу облітають Беліз, ведучи повітряний облік природи: від ламантинових лагун півночі до джунглів гір Майя і далі в море, до Великої Блакитної діри. Вісім маршрутів над містами майя, тропічним лісом і другим за довжиною бар'єрним рифом на Землі."
+  },
+  "story": {
+    "en": "Dr. Marisol Chan has spent twenty years counting animals on foot: jaguar tracks in the mud of the Cockscomb, manatee snouts at dawn in the river mouths, nesting boobies on a far-off caye. This year her conservation trust has found the money for something she has wanted for a long time — a full aerial census of Belize in one season, the whole country seen from above in a single sweep.\n\nThe pilot is Tomás Reyes, who grew up in Orange Walk and learned to fly on crop-dusting strips among the sugar cane. His high-wing four-seater has a camera port cut into the floor and a clipboard taped to the dashboard. Marisol calls the legs *transects*, as a field biologist would: straight lines across a landscape, along which everything seen is written down.\n\nThe plan is simple and the country is small, but it holds a great deal. In the north lie mangrove bays and lagoons, Mennonite farms and the old Maya ports. In the west the forest climbs to pine ridges and limestone hills where Caracol once rivalled Tikal. To the south the Maya Mountains carry the cloud forest, and the Cockscomb Basin, often called the world's first reserve made for the jaguar. Offshore runs the Belize Barrier Reef, a World Heritage Site since 1996, with its atolls and the dark circle of the Great Blue Hole.\n\nEight transects, from Corozal on the Mexican border to Punta Gorda in the far south and back to Belize City over the reef. Count the manatees, mark the ruins, watch the weather building over the mountains in the afternoon — and bring the clipboard home full.",
+    "uk": "Доктор Марісоль Чан двадцять років рахувала тварин пішки: сліди ягуара в багнюці Кокскомбу, носи ламантинів на світанку в гирлах річок, гнізда олуш на далекому острівці. Цього року її природоохоронний фонд нарешті знайшов гроші на те, про що вона давно мріяла, — повний повітряний облік Белізу за один сезон, усю країну згори одним заходом.\n\nПілот — Томас Рейес, який виріс в Орандж-Волку і вчився літати з ґрунтових смужок аграрної авіації серед цукрової тростини. У його високоплані-чотиримісці в підлозі прорізано віконце для камери, а до приладової дошки приклеєно планшет. Етапи Марісоль називає *трансектами*, як годиться польовій біологині: прямі лінії через місцевість, уздовж яких записують усе побачене.\n\nПлан простий, і країна невелика, але вміщує вона чимало. На півночі — мангрові затоки й лагуни, менонітські ферми та старі порти майя. На заході ліс піднімається до соснових хребтів і вапнякових пагорбів, де колись Каракол суперничав із Тікалем. На півдні гори Майя тримають хмарний ліс і басейн Кокскомб, який часто називають першим у світі заповідником, створеним для ягуара. А вздовж узбережжя тягнеться Белізький бар'єрний риф — об'єкт Світової спадщини з 1996 року, з атолами й темним колом Великої Блакитної діри.\n\nВісім трансект: від Коросаля на мексиканському кордоні до Пунта-Горди на крайньому півдні й назад до Беліз-Сіті над рифом. Порахувати ламантинів, позначити руїни, стежити, як по обіді над горами збирається гроза, — і привезти додому повний планшет."
+  },
+  "legs": [
+    {
+      "from": "MZCZ",
+      "to": "MZ10",
+      "via": [
+        {
+          "name": { "en": "Cerros Maya site", "uk": "Руїни майя Серрос" },
+          "lat": 18.357,
+          "lon": -88.352
+        },
+        { "airport": "XMZ13", "action": "low-pass", "lat": 18.356, "lon": -88.131 }
+      ],
+      "briefing": {
+        "en": "**Transect 1 — Manatees in the bay.** The census begins in the shallow brown water of Corozal Bay, where West Indian manatees graze on sea grass. Marisol lies with her face to the floor port and counts grey shapes; Tomás holds the aircraft steady at a speed that would bore any other pilot. Across the bay stand the mounds of Cerros, a Maya trading port that thrived two thousand years ago, when canoes carried salt and jade along this coast. Beyond the fishing village of Sarteneja the mangroves and lagoons of the Shipstern peninsula slide by, and then the open water leads to Ambergris Caye.\n\n*Navigation:* depart Corozal south-east across Corozal Bay to the Cerros headland, then east along the coast to Sarteneja and make a low pass over its airstrip. Cross Chetumal Bay's southern waters to Ambergris Caye. Cruise 1,500 ft over the water, higher over villages. San Pedro's runway lies right in the town, close to the beach; expect busy island traffic and a crosswind off the sea.",
+        "uk": "**Трансекта 1 — Ламантини в затоці.** Облік починається на мілкій бурій воді затоки Коросаль, де вест-індські ламантини пасуться на морській траві. Марісоль лежить обличчям до віконця в підлозі й рахує сірі тіні; Томас тримає літак рівно на швидкості, від якої будь-який інший пілот занудьгував би. По той бік затоки здіймаються пагорби Серроса — торгового порту майя, що процвітав дві тисячі років тому, коли каное возили цим узбережжям сіль і нефрит. За рибальським селищем Сартенеха пропливають мангри й лагуни півострова Шипстерн, а далі відкрита вода веде до острова Амбергріс-Кей.\n\n*Навігація:* вилітайте з Коросаля на південний схід через затоку до мису Серрос, тоді на схід уздовж берега до Сартенехи — пройдіть низько над її смугою. Перетніть південну частину затоки Четумаль до Амбергріс-Кей. Крейсерська висота 1500 футів над водою, вище над селищами. Смуга Сан-Педро лежить просто в містечку, поруч із пляжем; чекайте жвавого острівного руху й бокового вітру з моря."
+      }
+    },
+    {
+      "from": "MZ10",
+      "to": "MZTH",
+      "via": [{ "name": { "en": "Altun Ha", "uk": "Алтун-Ха" }, "lat": 17.7636, "lon": -88.3472 }],
+      "briefing": {
+        "en": "**Transect 2 — The jade head.** From the reef back to the mainland, over a coast of mangroves where Marisol marks the roosts of herons and wood storks. Inland, rising out of the bush, are the temples of Altun Ha. In 1968 archaeologists found here a carved jade head of the Maya sun god, the largest jade object known from the Maya world; its image is printed on Belize's banknotes. Tomás circles the Temple of the Masonry Altars while Marisol counts the vultures riding the morning thermals above it. Then the land opens into cane fields and the New River winds north towards Orange Walk, Tomás's home town, where every strip of grass is an old friend.\n\n*Navigation:* leave Ambergris Caye westbound across the lagoon and the coast, pick up Altun Ha in the forest some 10 NM inland, circle it, then fly north-west over sugar cane to the New River and Orange Walk. Cruise 2,000 ft. Orange Walk's paved strip is short and narrow; watch for crop-dusters working the fields around it.",
+        "uk": "**Трансекта 2 — Нефритова голова.** Від рифу назад на материк, над мангровим узбережжям, де Марісоль позначає ночівлі чапель і лелек-тантал. Углиб суходолу, над чагарниками, підносяться храми Алтун-Ха. 1968 року археологи знайшли тут різьблену нефритову голову бога сонця майя — найбільший відомий нефритовий виріб цивілізації майя; її зображення надруковано на белізьких банкнотах. Томас кружляє над Храмом мурованих вівтарів, а Марісоль рахує грифів, що ширяють у ранкових висхідних потоках. Далі земля розстеляється полями тростини, і Нью-Рівер звивається на північ до Орандж-Волка — рідного міста Томаса, де кожна трав'яна смужка йому давня знайома.\n\n*Навігація:* з Амбергріс-Кей курс на захід через лагуну й узбережжя; знайдіть Алтун-Ха в лісі приблизно за 10 миль від берега, зробіть коло й летіть на північний захід над тростиною до Нью-Рівер і Орандж-Волка. Крейсерська висота 2000 футів. Бетонна смуга Орандж-Волка коротка й вузька; пильнуйте сільськогосподарські літаки над полями довкола."
+      }
+    },
+    {
+      "from": "MZTH",
+      "to": "MZMF",
+      "via": [
+        { "name": { "en": "Lamanai", "uk": "Ламанай" }, "lat": 17.7525, "lon": -88.6547 },
+        { "airport": "MZGJ", "action": "low-pass", "lat": 17.5664, "lon": -89.0468 },
+        { "name": { "en": "Xunantunich", "uk": "Шунантуніч" }, "lat": 17.0889, "lon": -89.1419 }
+      ],
+      "briefing": {
+        "en": "**Transect 3 — The crocodile and the castle.** Up the New River to its long lagoon, where the temples of Lamanai stand above the water. The name is usually translated as *submerged crocodile*, and the city was lived in for some three thousand years, far longer than most Maya centres. Marisol counts crocodiles on the banks — real ones. West of the lagoon the Mennonite farms of Blue Creek give way to unbroken forest, and the strip at Chan Chich is a small cut in a green sea. Then south over the hills to the Mopan River, where the great pyramid of Xunantunich, *El Castillo*, about 40 m tall, looks across the border.\n\n*Navigation:* follow the New River south-west to the Lamanai lagoon, then west over the Blue Creek escarpment to Chan Chich for a low pass. Turn south over forest to the Mopan valley and Xunantunich, then 3 NM east to San Ignacio. Cruise 3,000 ft. Stay inside Belize: the Guatemalan border runs just west of Chan Chich and Xunantunich. Maya Flats is a short strip on a hilltop.",
+        "uk": "**Трансекта 3 — Крокодил і замок.** Угору Нью-Рівер до її довгої лагуни, де над водою стоять храми Ламаная. Назву зазвичай перекладають як «занурений крокодил», а в місті жили близько трьох тисяч років — значно довше, ніж у більшості центрів майя. Марісоль рахує крокодилів на берегах — справжніх. На захід від лагуни менонітські ферми Блу-Крік поступаються суцільному лісу, і смужка в Чан-Чич — лише маленький проріз у зеленому морі. Далі на південь над пагорбами до річки Мопан, де велика піраміда Шунантуніча, *Ель-Кастільйо*, заввишки близько 40 метрів, дивиться через кордон.\n\n*Навігація:* ідіть уздовж Нью-Рівер на південний захід до лагуни Ламанай, тоді на захід над уступом Блу-Крік до Чан-Чич — низький прохід над смугою. Поверніть на південь над лісом до долини Мопан і Шунантуніча, а звідти 3 милі на схід до Сан-Ігнасіо. Крейсерська висота 3000 футів. Тримайтеся в Белізі: гватемальський кордон проходить одразу на захід від Чан-Чич і Шунантуніча. Мая-Флетс — коротка смуга на вершині пагорба."
+      }
+    },
+    {
+      "from": "MZMF",
+      "to": "MZPL",
+      "via": [
+        { "name": { "en": "Caracol", "uk": "Каракол" }, "lat": 16.7633, "lon": -89.1175 },
+        {
+          "name": { "en": "Victoria Peak", "uk": "Пік Вікторія" },
+          "lat": 16.8,
+          "lon": -88.6,
+          "q": "Q765910"
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 4 — Jaguar country.** The longest and wildest transect. South of San Ignacio the forest turns to the open pines of the Mountain Pine Ridge, and beyond it, in the jungle, lies Caracol. Its main pyramid, Caana, is still the tallest building in Belize, and inscriptions record that in 562 Caracol defeated mighty Tikal. Then east over the Maya Mountains to the Cockscomb Basin, the sanctuary set aside for the jaguar, with Victoria Peak rising at its edge — at about 1,120 m the second-highest summit in the country. Marisol knows no jaguar will show itself from the air; she maps the forest edge instead, because the cats need the forest to stay whole. Then down to the coast and the long sandy finger of Placencia.\n\n*Navigation:* fly south from San Ignacio over the pine ridge to Caracol, then turn east across the Maya Mountains, passing Victoria Peak on your left, and descend to the coast at Placencia. Cruise 5,500 ft, at least 1,500 ft above the ridges; afternoon cloud often caps the peaks. Placencia's strip sits at the base of the peninsula, beside the lagoon.",
+        "uk": "**Трансекта 4 — Край ягуара.** Найдовша й найдикіша трансекта. На південь від Сан-Ігнасіо ліс переходить у світлі сосняки хребта Маунтін-Пайн-Рідж, а за ним, у джунглях, лежить Каракол. Його головна піраміда, Каана, досі найвища споруда Белізу, а написи свідчать, що 562 року Каракол переміг могутній Тікаль. Далі на схід над горами Майя до басейну Кокскомб — заповідника, відведеного для ягуара, на краю якого височіє пік Вікторія, близько 1120 метрів, друга за висотою вершина країни. Марісоль знає, що з повітря жоден ягуар не покажеться; натомість вона картографує узлісся, бо цим кішкам потрібен цілісний ліс. А тоді вниз, до узбережжя й довгого піщаного пальця Пласенсії.\n\n*Навігація:* від Сан-Ігнасіо на південь над сосновим хребтом до Каракола, тоді поверніть на схід через гори Майя, лишаючи пік Вікторія ліворуч, і знижуйтеся до узбережжя біля Пласенсії. Крейсерська висота 5500 футів, щонайменше 1500 футів над хребтами; по обіді вершини часто ховаються в хмарах. Смуга Пласенсії лежить біля основи півострова, поруч із лагуною."
+      }
+    },
+    {
+      "from": "MZPL",
+      "to": "MZPG",
+      "via": [
+        { "name": { "en": "Nim Li Punit", "uk": "Нім-Лі-Пуніт" }, "lat": 16.3167, "lon": -88.8 }
+      ],
+      "briefing": {
+        "en": "**Transect 5 — The big hat.** Into Toledo, the far south, where rain falls more than anywhere else in Belize and the forest is taller and darker. Marisol counts scarlet macaws over the river valleys. On a ridge above the village of Indian Creek lies Nim Li Punit, whose name means *big hat* in the Q'eqchi' language, after the tall headdress of a figure carved on one of its stelae. Below it the Southern Highway runs through orange groves and cacao plots towards the coast. Punta Gorda is the end of the road: a quiet town on the Gulf of Honduras, with the mountains of Guatemala and Honduras on the horizon across the water.\n\n*Navigation:* leave Placencia south-west across the lagoon and the coastal savannah, join the Southern Highway and follow it to Nim Li Punit on its ridge west of the road, then continue south along the highway to Punta Gorda. Cruise 2,500 ft; the hills inland rise quickly. Punta Gorda's strip lies inside the town near the sea; expect showers and gusts in the afternoon.",
+        "uk": "**Трансекта 5 — Великий капелюх.** У Толедо, на крайній південь, де дощів випадає більше, ніж будь-де в Белізі, а ліс вищий і темніший. Марісоль рахує червоних ара над річковими долинами. На хребті над селом Індіан-Крік лежить Нім-Лі-Пуніт; мовою кекчі ця назва означає «великий капелюх» — через високий головний убір постаті, вирізьбленої на одній зі стел. Нижче Південне шосе біжить повз апельсинові гаї та ділянки какао до узбережжя. Пунта-Горда — кінець дороги: тихе містечко на Гондураській затоці, а за водою на обрії — гори Гватемали й Гондурасу.\n\n*Навігація:* з Пласенсії на південний захід через лагуну й прибережну савану, вийдіть на Південне шосе й ідіть уздовж нього до Нім-Лі-Пуніта на хребті на захід від дороги, далі на південь уздовж шосе до Пунта-Горди. Крейсерська висота 2500 футів; пагорби вглиб суходолу здіймаються швидко. Смуга Пунта-Горди — у самому місті біля моря; по обіді чекайте злив і поривів вітру."
+      }
+    },
+    {
+      "from": "MZPG",
+      "to": "MZPB",
+      "via": [{ "airport": "MZKT", "action": "low-pass", "lat": 16.729, "lon": -88.3732 }],
+      "briefing": {
+        "en": "**Transect 6 — Drums at Dangriga.** North along the coast, the reverse of the road south, but now Marisol watches the sea side: the mouths of the Monkey River and the Sittee, where manatees hide in the mangroves, and the line of white surf on the reef far offshore. Near the coastal strip of Kanantik, Tomás drops for a low pass while she photographs a heron colony. Ahead is Dangriga, the heart of Garifuna Belize. Every 19 November the town celebrates Garifuna Settlement Day, remembering the arrival of the Garifuna people on this coast in 1832, and the drums can be heard far into the night.\n\n*Navigation:* fly north-east along the coast from Punta Gorda, keeping the shoreline on your left, past Monkey River to Kanantik and a low pass over its strip, then continue north along the coast to Dangriga. Cruise 2,000 ft. The Maya Mountains and the Cockscomb ridge stand to the west all the way. Dangriga's strip lies on the shore north of the town; the sea breeze is usually steady from the east.",
+        "uk": "**Трансекта 6 — Барабани Дангриги.** На північ уздовж узбережжя — тим самим шляхом, що й на південь, але тепер Марісоль дивиться на морський бік: гирла Манкі-Рівер і Сітті, де ламантини ховаються в манграх, і біла смуга прибою на рифі далеко від берега. Біля прибережної смуги Канантік Томас знижується для низького проходу, поки вона фотографує колонію чапель. Попереду — Дангрига, серце гаріфунського Белізу. Щороку 19 листопада місто святкує День поселення гаріфуна, згадуючи прибуття народу гаріфуна на це узбережжя 1832 року, і барабани чутно до пізньої ночі.\n\n*Навігація:* від Пунта-Горди летіть на північний схід уздовж берега, тримаючи берегову лінію ліворуч, повз Манкі-Рівер до Канантіка — низький прохід над смугою, далі на північ уздовж узбережжя до Дангриги. Крейсерська висота 2000 футів. Гори Майя та хребет Кокскомб увесь час стоять на заході. Смуга Дангриги — на березі на північ від міста; морський бриз зазвичай рівний, зі сходу."
+      }
+    },
+    {
+      "from": "MZPB",
+      "to": "MZLH",
+      "via": [
+        {
+          "name": { "en": "Half Moon Caye", "uk": "Острів Гаф-Мун-Кей" },
+          "lat": 17.2061,
+          "lon": -87.5464
+        },
+        {
+          "name": { "en": "Great Blue Hole", "uk": "Велика Блакитна діра" },
+          "lat": 17.3158,
+          "lon": -87.5347
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 7 — The blue eye.** The open-sea transect. Out past the barrier reef the water turns from turquoise to deep navy, and after half an hour the ring of Lighthouse Reef appears. On Half Moon Caye at its southern tip, a protected natural monument, red-footed boobies nest in the trees by the hundreds; Marisol's count of them is the reason this trip was funded. A few miles north lies the Great Blue Hole, a near-perfect circle of dark water about 300 m across and more than 120 m deep, a cave that the sea flooded at the end of the last ice age. Jacques Cousteau brought his ship *Calypso* here in 1971 and made it famous.\n\n*Navigation:* depart Dangriga east-north-east, cross the barrier reef and pass between Glover's Reef to the south and Turneffe to the north, then about 40 NM of open water to Half Moon Caye. Turn north along the atoll to the Blue Hole and circle it, then land at Northern Two Cayes. Cruise 3,000 ft over the water. The strip is short, 535 m, with sea at both ends; plan a precise approach.",
+        "uk": "**Трансекта 7 — Синє око.** Трансекта над відкритим морем. За бар'єрним рифом вода з бірюзової стає темно-синьою, і за пів години з'являється кільце рифу Лайтгаус. На острівці Гаф-Мун-Кей на його південному краї — охоронюваній пам'ятці природи — у кронах дерев сотнями гніздяться червононогі олуші; саме заради їхнього обліку фонд і дав гроші на цю подорож. За кілька миль на північ лежить Велика Блакитна діра — майже ідеальне коло темної води близько 300 метрів завширшки й понад 120 метрів завглибшки, печера, яку море затопило наприкінці останнього льодовикового періоду. 1971 року сюди привів свій корабель *Каліпсо* Жак-Ів Кусто і зробив її знаменитою.\n\n*Навігація:* з Дангриги курс на схід-північний схід, перетніть бар'єрний риф і пройдіть між рифом Гловерс на півдні та Турнеффе на півночі, далі близько 40 миль відкритого моря до Гаф-Мун-Кей. Поверніть на північ уздовж атола до Блакитної діри, зробіть над нею коло й сідайте на Нозерн-Ту-Кейс. Крейсерська висота 3000 футів над водою. Смуга коротка, 535 метрів, з морем з обох кінців; плануйте точний захід."
+      }
+    },
+    {
+      "from": "MZLH",
+      "to": "MZBE",
+      "via": [
+        {
+          "name": { "en": "Turneffe Atoll", "uk": "Атол Турнеффе" },
+          "lat": 17.3333,
+          "lon": -87.8333
+        }
+      ],
+      "briefing": {
+        "en": "**Transect 8 — The full clipboard.** The last line runs home across the reef. Turneffe, the largest atoll of Belize, is a maze of mangrove islands and channels where Marisol makes her final tally of the season: dolphins in the lagoon, a pair of ospreys, and one more manatee for luck. Then the barrier reef itself, a white line of breakers stretching north and south out of sight, and the green shallows towards the city. Belize City, the old capital, lost that role after Hurricane Hattie in 1961, and the government moved inland to the new town of Belmopan in 1970. Tomás puts the aircraft down on the little municipal strip by the sea; the clipboard is full, and the report can be written.\n\n*Navigation:* depart Northern Two Cayes westbound over open water to Turneffe Atoll, cross it, then continue west over the barrier reef and the shallow lagoon to Belize City. Cruise 2,500 ft. Belize City Municipal lies on the shore just north of the centre, inside the control zone of Philip Goldson International; call early and expect a short paved strip beside the water.",
+        "uk": "**Трансекта 8 — Повний планшет.** Остання лінія веде додому через риф. Турнеффе, найбільший атол Белізу, — це лабіринт мангрових острівців і проток, де Марісоль підбиває останні підсумки сезону: дельфіни в лагуні, пара скоп і ще один ламантин на щастя. Далі сам бар'єрний риф — біла смуга бурунів, що тягнеться на північ і південь за обрій, — і зелене мілководдя до міста. Беліз-Сіті, стара столиця, втратив цей статус після урагану «Хетті» 1961 року, і 1970 року уряд переїхав углиб країни, до нового міста Бельмопан. Томас саджає літак на маленьку муніципальну смугу біля моря; планшет повний, можна писати звіт.\n\n*Навігація:* з Нозерн-Ту-Кейс курс на захід над відкритим морем до атола Турнеффе, перетніть його й летіть далі на захід над бар'єрним рифом і мілкою лагуною до Беліз-Сіті. Крейсерська висота 2500 футів. Муніципальний аеродром Беліз-Сіті лежить на березі одразу на північ від центру, у контрольованій зоні міжнародного аеропорту імені Філіпа Голдсона; виходьте на зв'язок заздалегідь і чекайте короткої бетонної смуги біля самої води."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Nim_Li_Punit"]
+}

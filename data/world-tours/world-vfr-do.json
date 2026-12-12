@@ -1,0 +1,195 @@
+{
+  "id": "world-vfr-do",
+  "countries": ["DO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Dominican Republic: From the Lake to the Peak — An Aerial Film Shoot",
+    "uk": "Домініканська Республіка: Від озера до вершини — зйомки з повітря"
+  },
+  "summary": {
+    "en": "A small film crew has one dry-season month to shoot a documentary about the Dominican Republic from the air, from the salt lake below sea level to the highest summit of the Caribbean. Ten legs around the country, past the colonial heart of Santo Domingo, the mountains of the Cordillera Central, Columbus's first town and the whale bay of Samaná.",
+    "uk": "Невелика знімальна група має один місяць сухого сезону, щоб зняти з повітря документальний фільм про Домініканську Республіку — від солоного озера нижче рівня моря до найвищої вершини Карибів. Десять етапів довкола країни: колоніальне серце Санто-Домінго, гори Кордильєри-Сентраль, перше місто Колумба і китова затока Самана."
+  },
+  "story": {
+    "en": "Marisol Reyes learned to fly over the cane fields east of Santo Domingo and has spent ten years carrying surveyors, doctors and the occasional tourist to the corners of the island. This winter she has an unusual charter. A small documentary team wants to film the whole country from the air for a series called *From the Lake to the Peak*, and they need a pilot who knows where the mountains hide in the clouds.\n\nThe crew is just two people. Andrés, the cameraman, has rigged a stabilised camera in the right-hand door of Marisol's high-wing four-seater. Lucía, the director, carries a battered shooting script with one scene for every flight. Her idea is simple: the Dominican Republic holds more contrasts in a small space than almost anywhere — desert scrub and cloud forest, a hypersaline lake far below sea level and a summit above 3,000 metres, the oldest European city in the Americas and empty beaches where the only footprints are those of iguanas.\n\nThe script runs in a great loop. From Santo Domingo the crew heads west to the dry south-west and the turquoise bays of Jaragua, then north over Lake Enriquillo to the cool valley of Constanza beside Pico Duarte. They follow the Yaque del Norte down the Cibao valley to Montecristi, fly the Atlantic coast past the ruins of La Isabela, where Columbus founded a town in 1493, and cross to Samaná, where humpback whales gather every winter. The last scenes are the karst hills of Los Haitises, the palm coast of the east and the island of Saona.\n\nEvery leg is a scene of Lucía's script. Fly them in order, help Andrés get his shots, and bring the film home to Santo Domingo before the rains return.",
+    "uk": "Марісоль Рейєс навчилася літати над тростинними полями на схід від Санто-Домінго і вже десять років возить геодезистів, лікарів, а часом і туристів у найвіддаленіші куточки острова. Цієї зими в неї незвичайне замовлення. Невелика документальна група хоче зняти всю країну з повітря для серіалу «Від озера до вершини», і їм потрібен пілот, який знає, де в хмарах ховаються гори.\n\nУся група — двоє людей. Оператор Андрес закріпив стабілізовану камеру в правих дверцятах Марісолиного чотиримісного високоплана. Режисерка Лусія возить пошарпаний сценарій, де на кожен політ припадає одна сцена. Її задум простий: на такому невеликому клаптику землі, як Домініканська Республіка, контрастів більше, ніж майже деінде, — колюча посушлива рослинність і хмарні ліси, гіперсолоне озеро глибоко нижче рівня моря і вершина понад 3000 метрів, найстаріше європейське місто Америки й безлюдні пляжі, де єдині сліди на піску лишають ігуани.\n\nСценарій описує велике коло. Із Санто-Домінго група летить на захід, до посушливого південного заходу й бірюзових бухт Харагуа, далі на північ над озером Енрикільйо до прохолодної долини Констанси поруч із піком Дуарте. Вони спускаються долиною Сібао вздовж річки Яке-дель-Норте до Монтекристі, летять атлантичним узбережжям повз руїни Ла-Ісабели, де Колумб 1493 року заснував місто, і перетинають країну до Самани, куди щозими збираються горбаті кити. Останні сцени — карстові пагорби Лос-Хаїтісес, пальмове узбережжя сходу й острів Саона.\n\nКожен етап — сцена Лусіїного сценарію. Пролетіть їх по черзі, допоможіть Андресу зняти кадри і поверніть фільм додому, до Санто-Домінго, до того як повернуться дощі."
+  },
+  "legs": [
+    {
+      "from": "MDJB",
+      "to": "MDBH",
+      "via": [
+        {
+          "name": {
+            "en": "Colonial City of Santo Domingo",
+            "uk": "Колоніальне місто Санто-Домінго"
+          },
+          "lat": 18.473,
+          "lon": -69.884
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 1 — The first city.** Lucía wants the film to open where the European story of the Americas began. The Colonial City of Santo Domingo, a UNESCO World Heritage Site since 1990, holds the Cathedral of Santa María la Menor, the oldest cathedral in the Americas, and the Alcázar de Colón, the palace built for Columbus's son Diego above the Ozama river. Andrés films the stone grid of streets from the river mouth while Marisol holds a gentle orbit, then the crew turns west along the Caribbean shore towards the dry south-west.\n\n*Navigation:* depart La Isabela (Higüero) south across the city to the mouth of the Ozama, keeping at least 1,500 ft over the built-up area and talking to Santo Domingo approach. Follow the coast west past Haina, Baní and the dunes of Las Calderas, then the wide bay of Ocoa to Barahona. Cruise 2,500 ft. Barahona's long runway lies by the sea north of the town, with the Sierra de Bahoruco rising steeply to the west.",
+        "uk": "**Сцена 1 — Перше місто.** Лусія хоче почати фільм там, де почалася європейська історія Америки. Колоніальне місто Санто-Домінго, з 1990 року об'єкт Світової спадщини ЮНЕСКО, — це собор Санта-Марія-ла-Менор, найстаріший собор обох Америк, і Алькасар-де-Колон, палац, збудований для Колумбового сина Дієго над річкою Осама. Поки Марісоль кружляє плавним колом, Андрес знімає кам'яну сітку вулиць від гирла річки, а тоді група повертає на захід уздовж карибського берега, до посушливого південного заходу.\n\n*Навігація:* після зльоту з Ла-Ісабели (Іґуеро) на південь через місто до гирла Осами, над забудовою не нижче 1500 футів, на зв'язку з підходом Санто-Домінго. Далі на захід уздовж узбережжя повз Айну, Бані й дюни Лас-Кальдерас, через широку затоку Окоа до Барагони. Крейсерська 2500 футів. Довга смуга Барагони лежить біля моря на північ від міста; на заході круто здіймається Сьєрра-де-Баоруко."
+      }
+    },
+    {
+      "from": "MDBH",
+      "to": "MDCR",
+      "via": [
+        {
+          "name": { "en": "Jaragua National Park", "uk": "Національний парк Харагуа" },
+          "lat": 17.7892,
+          "lon": -71.499,
+          "q": "Q9055961"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 2 — Turquoise and thorn.** South of Barahona the mountains drop straight into the sea, and the road clings to the cliffs above beaches of white pebbles. Further on the land flattens into the dry limestone plain of Jaragua National Park: cactus, thorn scrub, salt lagoons with flamingos, and sea turtles nesting on lonely beaches. Lucía wants the Bahía de las Águilas, a long curve of white sand without a single building, filmed from low over the water with the scrub behind it. Andrés gets the shot on the second pass and they land at Cabo Rojo with the camera batteries empty.\n\n*Navigation:* follow the coast south-west past Paraíso and Enriquillo, then cut across the Jaragua plain towards the southern tip of the peninsula and turn north-west along the Bahía de las Águilas. Cruise 2,000 ft; stay high enough over the park not to disturb the birds. Cabo Rojo's paved runway is close to the shore by the old bauxite port; expect a crosswind off the sea in the afternoon.",
+        "uk": "**Сцена 2 — Бірюза і колючки.** На південь від Барагони гори обриваються просто в море, а дорога чіпляється за скелі над пляжами з білої гальки. Далі земля вирівнюється у посушливу вапнякову рівнину Національного парку Харагуа: кактуси, колючі чагарники, солоні лагуни з фламінго і морські черепахи, що відкладають яйця на безлюдних пляжах. Лусія хоче зняти Баїя-де-лас-Агілас — довгу дугу білого піску без жодної будівлі — низько з-над води, з чагарниками на задньому плані. Андрес бере кадр із другого заходу, і вони сідають у Кабо-Рохо з порожніми батареями камери.\n\n*Навігація:* уздовж узбережжя на південний захід повз Параїсо й Енрикільйо, потім напростець через рівнину Харагуа до південного краю півострова і на північний захід уздовж Баїя-де-лас-Агілас. Крейсерська 2000 футів; над парком тримайтеся досить високо, щоб не турбувати птахів. Бетонна смуга Кабо-Рохо — біля самого берега, поруч зі старим бокситовим портом; по обіді чекайте бокового вітру з моря."
+      }
+    },
+    {
+      "from": "MDCR",
+      "to": "MDCZ",
+      "via": [
+        {
+          "name": { "en": "Lake Enriquillo", "uk": "Озеро Енрикільйо" },
+          "lat": 18.5,
+          "lon": -71.58
+        },
+        {
+          "name": { "en": "Pico Duarte", "uk": "Пік Дуарте" },
+          "lat": 19.0331,
+          "lon": -71.0053,
+          "q": "Q783742"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 3 — From the bottom to the top.** This is the scene that gave the series its name. Lake Enriquillo lies in a rift valley some forty metres below sea level, the lowest point of the Caribbean, and its water is saltier than the sea. American crocodiles live along its shores and rhinoceros iguanas on its island, Isla Cabritos. From there Marisol climbs and climbs: across the Sierra de Neiba and the San Juan valley to the Cordillera Central, where Pico Duarte rises to just over 3,000 metres, the highest mountain of the Caribbean. Andrés films the lake and the summit in one long take.\n\n*Navigation:* fly north from Cabo Rojo over the Sierra de Bahoruco foothills to the lake (cross it at 2,000 ft above the water), then climb steadily over the Sierra de Neiba and the San Juan valley. Reach at least 10,500 ft before the Cordillera Central and pass Pico Duarte with the summit well off your left wing, then descend south-east into the Constanza valley. Constanza lies almost 4,000 ft high and is ringed by mountains; afternoon cloud often closes the passes, so fly this leg in the morning.",
+        "uk": "**Сцена 3 — Від дна до вершини.** Саме ця сцена дала назву серіалу. Озеро Енрикільйо лежить у рифтовій долині приблизно на сорок метрів нижче рівня моря — це найнижча точка Карибів, — і вода в ньому солоніша за морську. На його берегах живуть гострорилі крокодили, а на острові Кабрітос — рогаті ігуани. Звідти Марісоль набирає й набирає висоту: через Сьєрра-де-Нейба й долину Сан-Хуан до Кордильєри-Сентраль, де пік Дуарте здіймається трохи вище 3000 метрів — це найвища гора Карибів. Андрес знімає озеро й вершину одним довгим планом.\n\n*Навігація:* з Кабо-Рохо на північ над передгір'ями Сьєрра-де-Баоруко до озера (над водою 2000 футів), потім рівномірно набирайте висоту над Сьєрра-де-Нейба й долиною Сан-Хуан. До Кордильєри-Сентраль будьте щонайменше на 10 500 футах, пік Дуарте проходьте збоку, лишаючи вершину далеко ліворуч, і знижуйтеся на південний схід у долину Констанси. Констанса лежить майже на 4000 футах і оточена горами; по обіді хмари часто закривають перевали, тож летіть цей етап зранку."
+      }
+    },
+    {
+      "from": "MDCZ",
+      "to": "MDST",
+      "via": [
+        {
+          "name": { "en": "Jarabacoa", "uk": "Харабакоа" },
+          "lat": 19.117,
+          "lon": -70.637
+        },
+        {
+          "name": {
+            "en": "Monument to the Heroes of the Restoration, Santiago",
+            "uk": "Монумент героям Реставрації, Сантьяго"
+          },
+          "lat": 19.4507,
+          "lon": -70.6947
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 4 — The valley of springs.** Constanza is the coolest town of the country, a high green bowl of vegetable fields and strawberry farms where night frost is not unknown. Lucía films the farmers' patchwork at dawn, then the crew drops north over pine forest to Jarabacoa, the town of rivers and waterfalls where the Yaque del Norte begins its long run to the Atlantic. Beyond the last ridge opens the Cibao, the fertile heart of the country, and Santiago de los Caballeros with its white monument on the hill, the city of tobacco and cigars.\n\n*Navigation:* climb out of the Constanza valley to the north and cross the ridge at 7,500 ft or above, then descend over the pine forests to Jarabacoa and follow the Yaque del Norte gorge out into the Cibao valley. Pass east of the monument at 1,500 ft above the city and join Santiago's circuit. Cruise 7,500 ft, then 3,000 ft over the valley. Cibao International is a busy airport east of the city; keep in contact with the tower early.",
+        "uk": "**Сцена 4 — Долина джерел.** Констанса — найпрохолодніше місто країни, висока зелена чаша овочевих полів і полуничних ферм, де трапляються й нічні приморозки. На світанку Лусія знімає клаптикову ковдру фермерських ділянок, а тоді група спускається на північ над сосновим лісом до Харабакоа — міста річок і водоспадів, де починає свій довгий шлях до Атлантики Яке-дель-Норте. За останнім хребтом відкривається Сібао, родюче серце країни, і Сантьяго-де-лос-Кабальєрос із білим монументом на пагорбі — місто тютюну й сигар.\n\n*Навігація:* із долини Констанси набирайте висоту на північ і перетинайте хребет не нижче 7500 футів, потім знижуйтеся над сосновими лісами до Харабакоа й ідіть ущелиною Яке-дель-Норте в долину Сібао. Монумент проходьте зі сходу, 1500 футів над містом, і входьте в коло Сантьяго. Крейсерська 7500 футів, над долиною 3000. Аеропорт Сібао — жвавий, на схід від міста; виходьте на зв'язок із вежею заздалегідь."
+      }
+    },
+    {
+      "from": "MDST",
+      "to": "MDMC",
+      "via": [
+        {
+          "name": { "en": "Mao", "uk": "Мао" },
+          "lat": 19.552,
+          "lon": -71.078
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 5 — Down the green river.** Lucía calls this the easiest scene of the film: just follow the river. The Yaque del Norte, the longest river of the country, winds west through the Cibao between the Cordillera Central and the low Cordillera Septentrional, past rice paddies, banana plantations and the town of Mao. Towards the coast the land turns dry again, and at the river mouth stands El Morro, a flat-topped mesa above the sea at Montecristi. Andrés films the green ribbon of the river sliding into the salt flats and mangroves of the Atlantic coast.\n\n*Navigation:* depart Santiago westbound and follow the Yaque del Norte down the valley past Mao, with the mountains on both sides. Cruise 2,500 ft. Near the coast look for the salt pans and the mesa of El Morro north of the town. Montecristi's small paved runway lies close to the town; watch for strong trade winds and turbulence off El Morro.",
+        "uk": "**Сцена 5 — Униз зеленою річкою.** Лусія називає цю сцену найлегшою у фільмі: просто летіть за річкою. Яке-дель-Норте, найдовша річка країни, звивається на захід через Сібао між Кордильєрою-Сентраль і невисокою Кордильєрою-Сетентріональ — повз рисові чеки, бананові плантації й місто Мао. Ближче до узбережжя земля знову сохне, а біля гирла здіймається Ель-Морро — пласковерха столова гора над морем біля Монтекристі. Андрес знімає, як зелена стрічка річки впадає в солончаки й мангри атлантичного берега.\n\n*Навігація:* із Сантьяго курс на захід, уздовж Яке-дель-Норте долиною повз Мао, між горами з обох боків. Крейсерська 2500 футів. Біля узбережжя шукайте соляні басейни й столову гору Ель-Морро на північ від міста. Невелика бетонна смуга Монтекристі — поруч із містом; зважайте на сильний пасат і турбулентність від Ель-Морро."
+      }
+    },
+    {
+      "from": "MDMC",
+      "to": "MDPP",
+      "via": [
+        {
+          "name": {
+            "en": "La Isabela archaeological site",
+            "uk": "Археологічна пам'ятка Ла-Ісабела"
+          },
+          "lat": 19.8884,
+          "lon": -71.0809
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 6 — Columbus's first town.** On his second voyage in 1493 Christopher Columbus founded La Isabela on a low headland of this coast, named after Queen Isabella of Castile. It was the first European town in the Americas, and it was abandoned within a few years; today only the foundations of Columbus's house and the church remain beside the sea. Lucía wants the ruins filmed small against the empty bay, to show how fragile that beginning was. Then the coast grows green and steep towards Puerto Plata, where the cable car climbs Mount Isabel de Torres and amber from the northern hills is sold in the old town.\n\n*Navigation:* follow the Atlantic coast east from Montecristi, past the Cayos Siete Hermanos offshore, to the bay of La Isabela at the mouth of the Bajabonico river. Continue along the shore past Luperón to Puerto Plata. Cruise 2,000 ft. Puerto Plata's airport lies east of the city on the coast; Mount Isabel de Torres rises to about 2,600 ft just south of the town, so keep it to your right.",
+        "uk": "**Сцена 6 — Перше місто Колумба.** Під час другої подорожі 1493 року Христофор Колумб заснував на низькому мисі цього узбережжя Ла-Ісабелу, назвавши її на честь королеви Ізабелли Кастильської. Це було перше європейське місто в Америці, і за кілька років його покинули; сьогодні біля моря лишилися тільки фундаменти Колумбового будинку й церкви. Лусія хоче зняти руїни крихітними на тлі порожньої затоки — щоб показати, яким тендітним був той початок. Далі узбережжя стає зеленим і стрімким аж до Пуерто-Плати, де канатна дорога піднімається на гору Ісабель-де-Торрес, а в старому місті продають бурштин із північних пагорбів.\n\n*Навігація:* з Монтекристі на схід уздовж атлантичного берега, повз острівці Кайос-Сьєте-Ерманос у морі, до затоки Ла-Ісабела в гирлі річки Бахабоніко. Далі вздовж берега повз Луперон до Пуерто-Плати. Крейсерська 2000 футів. Аеропорт Пуерто-Плати — на схід від міста біля моря; гора Ісабель-де-Торрес висотою близько 2600 футів стоїть одразу на південь від міста — тримайте її праворуч."
+      }
+    },
+    {
+      "from": "MDPP",
+      "to": "MDAB",
+      "via": [{ "airport": "MDCY", "action": "low-pass", "lat": 19.27, "lon": -69.7375 }],
+      "briefing": {
+        "en": "**Scene 7 — The whale bay.** East of Puerto Plata the coast belongs to the wind: kite surfers at Cabarete, surf at the river mouths, cliffs and coves towards Río San Juan. Then the Samaná peninsula hooks out into the Atlantic and shelters a deep bay. Every winter, from about January to March, thousands of humpback whales come to these warm waters to mate and give birth, and Lucía has kept the whole morning free for them. Andrés films a mother and calf from high above, with the engine throttled back so as not to disturb them.\n\n*Navigation:* follow the north coast east past Sosúa, Cabarete and Río San Juan, then cut south-east across the coastal hills to fly a low pass at Samaná El Catey. Continue east along the north shore of Samaná Bay to Arroyo Barril. Cruise 2,000 ft; stay at least 1,000 ft above the whales. Arroyo Barril has a short paved runway right on the bay with hills behind it; expect gusty trade winds.",
+        "uk": "**Сцена 7 — Китова затока.** На схід від Пуерто-Плати узбережжя належить вітрові: кайтсерфери в Кабареті, хвилі біля гирл річок, скелі й бухти до Ріо-Сан-Хуана. Далі півострів Самана гаком вигинається в Атлантику й прикриває глибоку затоку. Щозими, приблизно із січня по березень, тисячі горбатих китів припливають у ці теплі води паруватися й народжувати, і Лусія залишила для них цілий ранок. Андрес знімає маму з дитинчам з великої висоти, а Марісоль прибирає газ, щоб їх не турбувати.\n\n*Навігація:* уздовж північного берега на схід повз Сосуа, Кабарете й Ріо-Сан-Хуан, далі напростець на південний схід через прибережні пагорби до проходу на малій висоті над аеропортом Самана Ель-Катей. Потім на схід уздовж північного берега затоки Самана до Арройо-Барріля. Крейсерська 2000 футів; над китами — не нижче 1000 футів. Коротка бетонна смуга Арройо-Барріля — над самою затокою, за нею пагорби; чекайте поривчастого пасату."
+      }
+    },
+    {
+      "from": "MDAB",
+      "to": "MDLR",
+      "via": [
+        {
+          "name": { "en": "Los Haitises National Park", "uk": "Національний парк Лос-Хаїтісес" },
+          "lat": 19.0258,
+          "lon": -69.63,
+          "q": "Q42090"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 8 — The hills of the Taíno.** Across Samaná Bay rise hundreds of steep, round limestone hills covered in rainforest, standing in the water like a herd of green haystacks. Los Haitises National Park is a karst landscape of caves, mangrove channels and sea cliffs where frigatebirds and pelicans nest; in its caves the Taíno people left drawings of faces, animals and canoes. Lucía wants the hills from above in the soft morning light, with mist still in the valleys between them. Then the crew turns south across the sugar-cane plains of the east to La Romana.\n\n*Navigation:* cross Samaná Bay south-west to the coast of Los Haitises and fly along it at 1,500 ft, then turn south over the inland hills and the cane fields towards La Romana on the Caribbean coast. Cruise 2,500 ft. La Romana International lies on the coast east of the town beside the Chavón river; it has a long runway and busy holiday traffic.",
+        "uk": "**Сцена 8 — Пагорби таїно.** На другому березі затоки Самана здіймаються сотні крутих круглих вапнякових пагорбів, порослих тропічним лісом, — вони стоять у воді, мов отара зелених копиць. Національний парк Лос-Хаїтісес — це карстовий край печер, мангрових проток і морських скель, де гніздяться фрегати й пелікани; у його печерах народ таїно лишив малюнки облич, тварин і каное. Лусія хоче зняти пагорби згори в м'якому ранковому світлі, поки між ними ще лежить туман. Далі група повертає на південь через тростинні рівнини сходу до Ла-Романи.\n\n*Навігація:* перетніть затоку Самана на південний захід до узбережжя Лос-Хаїтісес і пролетіть уздовж нього на 1500 футах, потім на південь над внутрішніми пагорбами й тростинними полями до Ла-Романи на карибському березі. Крейсерська 2500 футів. Міжнародний аеропорт Ла-Романа — на узбережжі на схід від міста, біля річки Чавон; довга смуга й жвавий курортний рух."
+      }
+    },
+    {
+      "from": "MDLR",
+      "to": "MDPC",
+      "via": [
+        {
+          "name": {
+            "en": "Basilica of Our Lady of Altagracia, Higüey",
+            "uk": "Базиліка Богоматері Альтаграсії, Ігуей"
+          },
+          "lat": 18.6161,
+          "lon": -68.7169,
+          "q": "Q4868422"
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 9 — The arch on the plain.** Lucía's script has one short scene on the way east. Above the flat cane country of Higüey stands the Basilica of Our Lady of Altagracia, a modern concrete church whose tall pointed arch can be seen from miles away. It is the most visited place of pilgrimage in the country, and every 21 January crowds gather here for the feast of the Virgin of Altagracia. Andrés frames the arch against the morning sun, and then the land runs out into the palm groves and white beaches of the far east.\n\n*Navigation:* depart La Romana north-east across the cane fields to Higüey; circle the basilica at 1,500 ft above the town. Then head east to the coast and Punta Cana. Cruise 2,000 ft. Punta Cana International is the busiest airport of the country, with heavy jet traffic: listen carefully to the controller and expect to be sequenced.",
+        "uk": "**Сцена 9 — Арка над рівниною.** У Лусіїному сценарії є одна коротка сцена по дорозі на схід. Над пласкою тростинною рівниною Ігуея стоїть базиліка Богоматері Альтаграсії — сучасний бетонний храм, чию високу загострену арку видно за багато миль. Це найвідвідуваніше місце паломництва в країні, і щороку 21 січня тут збираються натовпи на свято Діви Альтаграсії. Андрес бере арку в кадр проти ранкового сонця, а далі суходіл закінчується пальмовими гаями й білими пляжами крайнього сходу.\n\n*Навігація:* з Ла-Романи на північний схід над тростинними полями до Ігуея; зробіть коло над базилікою на 1500 футах над містом. Потім на схід до узбережжя й Пунта-Кани. Крейсерська 2000 футів. Міжнародний аеропорт Пунта-Кана — найжвавіший у країні, з великим потоком реактивних літаків: уважно слухайте диспетчера й будьте готові до черги на посадку."
+      }
+    },
+    {
+      "from": "MDPC",
+      "to": "MDJB",
+      "via": [
+        {
+          "name": { "en": "Saona Island", "uk": "Острів Саона" },
+          "lat": 18.15,
+          "lon": -68.68
+        }
+      ],
+      "briefing": {
+        "en": "**Scene 10 — The last reel.** The final shot of the film is an island. Saona, off the south-eastern corner of the country, lies inside a national park: a low green island fringed with coconut palms, shallow sandbars where starfish gather and a few fishermen's huts. Andrés films it with the last of his memory cards while Marisol flies a slow circle over the turquoise shallows. Then she turns west along the coast for home. Lucía already knows the closing line of the series: an island of contrasts, all within a day's flight of its old capital.\n\n*Navigation:* depart Punta Cana south along the coast to Saona Island; circle at 1,500 ft and avoid low passes over the beaches. Then follow the Caribbean coast west past La Romana, San Pedro de Macorís and Boca Chica, keeping clear of the Las Américas control zone, to La Isabela north of Santo Domingo. Cruise 2,500 ft. La Isabela (Higüero) is a busy general-aviation airport; join as instructed.",
+        "uk": "**Сцена 10 — Остання котушка.** Останній кадр фільму — острів. Саона, біля південно-східного краю країни, входить до національного парку: низький зелений острів в облямівці кокосових пальм, мілини, де збираються морські зірки, і кілька рибальських хиж. Андрес знімає його на останні карти пам'яті, поки Марісоль повільно кружляє над бірюзовим мілководдям. Тоді вона повертає на захід уздовж узбережжя — додому. Лусія вже знає заключну фразу серіалу: острів контрастів, і всі вони — за день льоту від старої столиці.\n\n*Навігація:* з Пунта-Кани на південь уздовж берега до острова Саона; коло на 1500 футах, без проходів на малій висоті над пляжами. Потім на захід уздовж карибського узбережжя повз Ла-Роману, Сан-Педро-де-Макоріс і Бока-Чику, оминаючи зону аеропорту Лас-Америкас, до Ла-Ісабели на північ від Санто-Домінго. Крейсерська 2500 футів. Ла-Ісабела (Іґуеро) — жвавий аеродром загальної авіації; заходьте за вказівками диспетчера."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/tentativelists/6289",
+    "https://en.wikipedia.org/wiki/La_Isabela"
+  ]
+}

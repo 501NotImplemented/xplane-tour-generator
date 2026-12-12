@@ -1,0 +1,129 @@
+{
+  "id": "world-vfr-sv",
+  "countries": ["SV"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "El Salvador: The Volcano Watch",
+    "uk": "Сальвадор: Вартові вулканів"
+  },
+  "summary": {
+    "en": "A volcanologist and a bush pilot fly their yearly survey of El Salvador's volcanic chain, photographing craters and checking the lakes that fill the old calderas. Six legs around the smallest country of Central America, from the cloud forests of the west to the Gulf of Fonseca.",
+    "uk": "Вулканологиня й пілот місцевих ліній здійснюють щорічний обліт вулканічного ланцюга Сальвадору: фотографують кратери й оглядають озера в давніх кальдерах. Шість етапів довкола найменшої країни Центральної Америки — від туманних лісів заходу до затоки Фонсека."
+  },
+  "story": {
+    "en": "El Salvador is small enough to cross in an hour, but it holds more than twenty volcanoes, and several of them are still awake. Every dry season Dr. Inés Duarte, a volcanologist at a university in San Salvador, leaves her laboratory for a week and goes looking at them from above. She takes a thermal camera, a gas sensor clamped to the wing strut, a notebook full of last year's photographs, and Rafael Mena.\n\nRafael learned to fly on the dirt strips of the coffee and sugar estates, and he can put his little high-wing aircraft down on almost anything. He calls the survey *la ronda de los volcanes*, the volcano round, and he treats the mountains with the respect of a man who has seen ash on his windscreen. \"We look at them,\" he says, \"we do not fly over them.\"\n\nThe round always follows the same loop. West from Ilopango past the capital's own volcano to Coatepeque, Santa Ana and Izalco, once called the Lighthouse of the Pacific; on to the cloud forest of El Imposible near the border. Then back along the Pacific coast, past San Vicente to the mangroves of the Bay of Jiquilisco, and east to San Miguel, the most restless of them all, and to the Gulf of Fonseca, which El Salvador shares with Honduras and Nicaragua. The last leg comes home across the hills to the great caldera lake of Ilopango.\n\nEach leg is a station of the survey. Fly them in the morning: by noon cumulus builds over the volcanoes and the summits disappear. Many strips are short or unpaved, so plan your landings with care.",
+    "uk": "Сальвадор такий маленький, що його можна перетнути за годину, але в ньому понад двадцять вулканів, і кілька з них досі не сплять. Щосухого сезону докторка Інес Дуарте, вулканологиня з університету в Сан-Сальвадорі, на тиждень покидає лабораторію, щоб подивитися на них згори. Вона бере тепловізор, газовий датчик, прикручений до підкоса крила, записник із торішніми знімками — і Рафаеля Мену.\n\nРафаель навчився літати на ґрунтових смугах кавових і цукрових маєтків і здатен посадити свій невеличкий високоплан майже будь-де. Обліт він називає «la ronda de los volcanes» — вулканним колом — і ставиться до гір із повагою людини, яка бачила попіл на лобовому склі. «Ми на них дивимося, — каже він, — а не літаємо над ними».\n\nКоло щоразу те саме. Із Ілопанго на захід повз власний вулкан столиці до Коатепеке, Санта-Ани й Ісалько, якого колись називали Маяком Тихого океану, і далі до туманного лісу Ель-Імпосібле біля кордону. Тоді назад уздовж тихоокеанського узбережжя, повз Сан-Вісенте до мангрових заростей затоки Хікіліско, і на схід — до Сан-Мігеля, найнеспокійнішого з усіх, і до затоки Фонсека, яку Сальвадор ділить із Гондурасом і Нікараґуа. Останній етап веде додому через пагорби до великого кальдерного озера Ілопанго.\n\nКожен етап — станція облітування. Літайте вранці: до полудня над вулканами виростають купчасті хмари, і вершини зникають. Багато смуг короткі або ґрунтові, тож плануйте посадки уважно."
+  },
+  "legs": [
+    {
+      "from": "MSSS",
+      "to": "XMS0003",
+      "via": [
+        {
+          "name": { "en": "San Salvador Volcano", "uk": "Вулкан Сан-Сальвадор" },
+          "lat": 13.7339,
+          "lon": -89.2939,
+          "q": "Q2577068"
+        },
+        {
+          "name": { "en": "Coatepeque Caldera", "uk": "Кальдера Коатепеке" },
+          "lat": 13.87,
+          "lon": -89.55,
+          "q": "Q3045228"
+        },
+        {
+          "name": { "en": "El Imposible National Park", "uk": "Національний парк Ель-Імпосібле" },
+          "lat": 13.8417,
+          "lon": -89.9575,
+          "q": "Q5351426"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 1 — The western giants.** Inés starts where the capital lives: under San Salvador Volcano, whose wide crater, *El Boquerón*, looks down on the city. Then the great western group comes into view. Coatepeque is a caldera filled with a deep blue lake, ringed by steep green walls. Beyond it rise Santa Ana, the highest volcano of the country at 2,381 m, and young Izalco, a bare black cone born in 1770 that glowed so steadily for almost two centuries that sailors called it the Lighthouse of the Pacific. Inés photographs Santa Ana's crater lake from a safe distance to compare its colour with last year's. The leg ends in the far west, past the steep forested gorges of El Imposible, named after a mountain path once deadly for mules and their drivers.\n\n*Navigation:* climb out of Ilopango westbound, pass north of the capital beside San Salvador Volcano, then continue west to the Coatepeque lake. Keep Santa Ana and Izalco on your left, beside you, never overhead: their summits exceed 7,800 ft. Cruise 6,500 ft, then descend south-west past El Imposible to El Zapote, a short unpaved strip near the coastal plain.",
+        "uk": "**Станція 1 — Західні велетні.** Інес починає там, де живе столиця: під вулканом Сан-Сальвадор, чий широкий кратер Ель-Бокерон дивиться згори на місто. Далі в полі зору постає велика західна група. Коатепеке — кальдера з глибоким синім озером у кільці стрімких зелених стін. За нею здіймаються Санта-Ана, найвищий вулкан країни заввишки 2381 м, і молодий Ісалько — голий чорний конус, що з'явився 1770 року й майже два століття світився так рівно, що моряки звали його Маяком Тихого океану. Інес здалеку фотографує кратерне озеро Санта-Ани, щоб порівняти його колір із торішнім. Етап закінчується на крайньому заході, за крутими лісистими ущелинами Ель-Імпосібле, названого на честь гірської стежки, колись смертельної для мулів і погоничів.\n\n*Навігація:* після зльоту з Ілопанго беріть на захід, пройдіть на північ від столиці повз вулкан Сан-Сальвадор і далі на захід до озера Коатепеке. Санта-Ану й Ісалько тримайте ліворуч, збоку, а не під собою: їхні вершини вищі за 7800 футів. Крейсерська висота 6500 футів, тоді знижуйтеся на південний захід повз Ель-Імпосібле до Ель-Сапоте — короткої ґрунтової смуги біля прибережної рівнини."
+      }
+    },
+    {
+      "from": "XMS0003",
+      "to": "XMS0004",
+      "via": [{ "airport": "XMS0005", "action": "touch-and-go", "lat": 13.58, "lon": -89.7339 }],
+      "briefing": {
+        "en": "**Station 2 — The Balsam Coast.** After the mountains, the sea. Rafael follows the Pacific shore east, where the hills of the Cordillera del Bálsamo fall steeply to black volcanic beaches and the long rollers that bring surfers from all over the world. The balsam tree gave this coast its name: its fragrant resin was shipped to Europe for centuries as a medicine, under the misleading name of Peruvian balsam. At El Jocotillo, a grass strip among the fields, Rafael makes a touch-and-go to check the surface for next year's survey. Inés reads her gas sensor: the sea air is clean, a good reference before the volcanoes of the east.\n\n*Navigation:* fly south-east from El Zapote to the coast and touch-and-go at El Jocotillo, then follow the shoreline east with the sea on your right, past the cliffs and coves of the Balsam coast and the port of La Libertad. Cruise 2,000 ft, keeping clear of the El Salvador International control zone to the east. Las Mesas is a short grass strip of about 700 m on the coastal plain: plan a precise approach.",
+        "uk": "**Станція 2 — Бальзамове узбережжя.** Після гір — море. Рафаель летить уздовж тихоокеанського берега на схід, де пагорби Кордильєри-дель-Бальсамо круто обриваються до чорних вулканічних пляжів і довгих хвиль, по які приїжджають серфери з усього світу. Бальзамове дерево дало цьому узбережжю назву: його запашну смолу століттями везли до Європи як ліки — під оманливою назвою перуанського бальзаму. На Ель-Хокотільйо, трав'яній смузі серед полів, Рафаель робить «дотик і зліт», щоб перевірити покриття на наступний рік. Інес дивиться на газовий датчик: морське повітря чисте — добра точка відліку перед вулканами сходу.\n\n*Навігація:* від Ель-Сапоте летіть на південний схід до узбережжя, зробіть «дотик і зліт» на Ель-Хокотільйо, тоді вздовж берега на схід, тримаючи море праворуч, повз скелі й бухти Бальзамового узбережжя та порт Ла-Лібертад. Крейсерська висота 2000 футів; оминайте контрольовану зону Міжнародного аеропорту Сальвадору на сході. Лас-Месас — коротка трав'яна смуга завдовжки близько 700 м на прибережній рівнині: заходьте точно."
+      }
+    },
+    {
+      "from": "XMS0004",
+      "to": "MSPB",
+      "via": [
+        {
+          "name": { "en": "San Vicente Volcano", "uk": "Вулкан Сан-Вісенте" },
+          "lat": 13.595,
+          "lon": -88.8369,
+          "q": "Q1072131"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 3 — The twin peaks and the mangroves.** East of the coastal plain stands San Vicente, which the old Nahua name calls Chichontepec: a volcano with two summits, 2,180 m high, its slopes covered with coffee farms. It has been quiet for a very long time, but its hot springs still steam, and Inés measures the gas from the fumaroles on its northern flank with a careful pass downwind. Then Rafael turns south to the sea and the Bay of Jiquilisco, the largest expanse of mangroves in El Salvador and a UNESCO biosphere reserve, where sea turtles nest on the sandbars and fishermen pole their canoes through the channels.\n\n*Navigation:* fly east over the plain, keeping San Vicente on your left and passing beside it at 5,500 ft, then turn south-east and descend towards the coast and the bay. Puerto Barillas is an unpaved strip at the edge of the mangroves: expect heat, humidity and birds on the approach.",
+        "uk": "**Станція 3 — Двоверха гора й мангри.** На схід від прибережної рівнини стоїть Сан-Вісенте, яку давня мова науа називає Чічонтепек: вулкан із двома вершинами заввишки 2180 м, схили якого вкриті кавовими плантаціями. Він дуже давно мовчить, але його гарячі джерела досі парують, і Інес обережним проходом за вітром вимірює гази з фумарол на північному схилі. Тоді Рафаель повертає на південь, до моря й затоки Хікіліско — найбільшого масиву мангрів у Сальвадорі й біосферного заповідника ЮНЕСКО, де на піщаних косах гніздяться морські черепахи, а рибалки штовхають жердинами каное протоками.\n\n*Навігація:* летіть на схід над рівниною, тримаючи Сан-Вісенте ліворуч, і пройдіть повз нього на 5500 футах, тоді поверніть на південний схід і знижуйтеся до узбережжя й затоки. Пуерто-Барільяс — ґрунтова смуга на краю мангрів: чекайте спеки, вологи й птахів на заході."
+      }
+    },
+    {
+      "from": "MSPB",
+      "to": "MSET",
+      "via": [
+        {
+          "name": { "en": "San Miguel Volcano", "uk": "Вулкан Сан-Мігель" },
+          "lat": 13.4339,
+          "lon": -88.2692,
+          "q": "Q1062664"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 4 — The restless one.** San Miguel, also called Chaparrastique, is the reason Inés comes every year. Its almost perfect cone, 2,130 m high, is among the most active volcanoes of the country, and its eruptions have sent ash over the city at its foot many times. Rafael circles it at a respectful distance, upwind, while Inés films the summit crater with the thermal camera and reads the sulphur dioxide drifting from it. A thin plume today, she notes: a quiet year. Then the flight runs east over dry hills to the Gulf of Fonseca, a wide bay full of islands, its shores shared by three countries.\n\n*Navigation:* fly north-east from Puerto Barillas and pass San Miguel on its southern side, staying upwind of any plume and at least 3 NM from the summit. Cruise 4,500 ft. Then continue east to El Tamarindo, a paved strip near the coast at the entrance to the Gulf of Fonseca, with the Conchagua volcano rising to the north-east.",
+        "uk": "**Станція 4 — Неспокійний.** Сан-Мігель, якого ще називають Чапаррастіке, — саме через нього Інес прилітає щороку. Його майже досконалий конус заввишки 2130 м — серед найактивніших вулканів країни, і його виверження не раз засипали попелом місто біля підніжжя. Рафаель кружляє довкола на шанобливій відстані, з навітряного боку, а Інес знімає вершинний кратер тепловізором і вимірює сірчистий газ, що тягнеться від нього. Сьогодні шлейф тонкий, нотує вона: спокійний рік. Далі маршрут веде на схід над сухими пагорбами до затоки Фонсека — широкої бухти, повної островів, береги якої ділять три країни.\n\n*Навігація:* від Пуерто-Барільяс летіть на північний схід і обійдіть Сан-Мігель із південного боку, тримаючись навітряного боку від будь-якого шлейфу й щонайменше за 3 милі від вершини. Крейсерська висота 4500 футів. Далі на схід до Ель-Тамаріндо — бетонної смуги біля узбережжя на вході в затоку Фонсека; на північному сході здіймається вулкан Кончаґуа."
+      }
+    },
+    {
+      "from": "MSET",
+      "to": "MSLD",
+      "via": [
+        {
+          "name": { "en": "Conchagua Volcano", "uk": "Вулкан Кончаґуа" },
+          "lat": 13.275,
+          "lon": -87.845,
+          "q": "Q2661919"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 5 — The balcony over the gulf.** Conchagua stands at the very edge of the country, a green, eroded volcano rising straight from the shore of the Gulf of Fonseca. From its slopes on a clear morning you can see the islands of the gulf and the coasts of Honduras and Nicaragua beyond. Inés has no instruments for Conchagua: it has been silent for so long that only its shape tells its story. She simply photographs it, for the beauty of it, and Rafael turns north into the hills of Morazán and La Unión, where the pine woods begin and the air is cooler. The station of the day is the small airfield of Los Comandos near San Francisco Gotera.\n\n*Navigation:* climb out of El Tamarindo and pass beside Conchagua on its western side, then head north over the hills, following the valley roads. Cruise 4,500 ft; the terrain rises to about 3,000 ft. Los Comandos is a short paved strip of about 1,000 m in hilly country: watch for turbulence on the approach.",
+        "uk": "**Станція 5 — Балкон над затокою.** Кончаґуа стоїть на самому краю країни: зелений, розмитий часом вулкан, що здіймається просто від берега затоки Фонсека. Ясного ранку з його схилів видно острови затоки, а за ними — узбережжя Гондурасу й Нікараґуа. Для Кончаґуа в Інес немає приладів: він мовчить так давно, що його історію розповідає тільки форма. Вона просто фотографує його — заради краси, — а Рафаель повертає на північ, у пагорби Морасану й Ла-Уніону, де починаються соснові ліси й повітря прохолодніше. Станція дня — маленький аеродром Лос-Командос біля Сан-Франсиско-Ґотери.\n\n*Навігація:* після зльоту з Ель-Тамаріндо пройдіть повз Кончаґуа з західного боку, тоді беріть на північ над пагорбами, тримаючись долинних доріг. Крейсерська висота 4500 футів; місцевість піднімається приблизно до 3000 футів. Лос-Командос — коротка бетонна смуга близько 1000 м серед пагорбів: на заході стережіться турбулентності."
+      }
+    },
+    {
+      "from": "MSLD",
+      "to": "MSSS",
+      "via": [
+        {
+          "name": { "en": "Tecapa Volcano", "uk": "Вулкан Текапа" },
+          "lat": 13.494,
+          "lon": -88.502,
+          "q": "Q3042754"
+        },
+        {
+          "name": { "en": "Lake Ilopango", "uk": "Озеро Ілопанго" },
+          "lat": 13.6667,
+          "lon": -89.05,
+          "q": "Q14638420"
+        }
+      ],
+      "briefing": {
+        "en": "**Station 6 — The lake that was a fire.** The last station is the biggest and the calmest. Rafael flies south-west past Tecapa, whose crater holds a small green lagoon, and then west across the hills to Lake Ilopango, just east of the capital. It looks peaceful, a wide lake in a ring of steep hills, but it fills a caldera left by one of the greatest eruptions in the Americas in the last few thousand years, about 1,500 years ago, which buried the Maya farms of the region under ash. In 1880 a new dome rose from the water in the middle of the lake, and its rocky islets are still there. Inés takes her last readings over the water, and Rafael lands at Ilopango, the old airport of San Salvador, where the round began.\n\n*Navigation:* fly south-west from Los Comandos to Tecapa and pass beside it, then turn west along the volcanic chain, keeping San Vicente well to your left, to the eastern shore of Lake Ilopango. Cruise 5,500 ft. Cross the lake and descend to Ilopango airport on its western shore, at about 2,000 ft elevation; join the circuit as instructed.",
+        "uk": "**Станція 6 — Озеро, що було вогнем.** Остання станція — найбільша й найспокійніша. Рафаель летить на південний захід повз Текапу, у кратері якої лежить маленька зелена лагуна, а тоді на захід через пагорби до озера Ілопанго, одразу на схід від столиці. Воно здається мирним — широке озеро в кільці стрімких пагорбів, — але заповнює кальдеру, що лишилася після одного з найпотужніших вивержень в Америці за останні кілька тисяч років. Сталося воно близько 1500 років тому й поховало під попелом селища майя довкола. 1880 року посеред озера з води піднявся новий купол, і його скелясті острівці досі там. Інес робить останні виміри над водою, а Рафаель сідає в Ілопанго — старому аеропорту Сан-Сальвадора, де почалося коло.\n\n*Навігація:* від Лос-Командос летіть на південний захід до Текапи й пройдіть повз неї, тоді беріть на захід уздовж вулканічного ланцюга, тримаючи Сан-Вісенте далеко ліворуч, до східного берега озера Ілопанго. Крейсерська висота 5500 футів. Перетніть озеро й знижуйтеся до аеропорту Ілопанго на його західному березі, на висоті близько 2000 футів над морем; входьте в коло за вказівками диспетчера."
+      }
+    }
+  ],
+  "sources": []
+}

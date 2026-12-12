@@ -1,0 +1,179 @@
+{
+  "id": "world-vfr-gl",
+  "countries": ["GL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "Greenland: The Arctic Air Route",
+    "uk": "Гренландія: Арктичний повітряний шлях"
+  },
+  "summary": {
+    "en": "In 1930 a young British expedition wintered in East Greenland to find out whether airliners could one day fly over the ice. A Greenlandic bush pilot and a historian set out in a Twin Otter to fly the route they dreamed of: ten long legs from the Norse farms of the south, up the west coast to Uummannaq, across the ice cap and north along the wild east coast.",
+    "uk": "1930 року молода британська експедиція зимувала у Східній Гренландії, щоб з'ясувати, чи зможуть колись над кригою літати авіалайнери. Гренландська пілотеса малої авіації та історик вирушають на «Твін Оттері» пролетіти шлях, про який ті мріяли: десять довгих етапів від норманських садиб на півдні вгору західним узбережжям до Уумманнака, через льодовиковий щит і на північ уздовж дикого східного узбережжя."
+  },
+  "story": {
+    "en": "Pipaluk Kristiansen has flown Twin Otters in Greenland for eleven years: supplies to settlements, scientists to the ice, patients to hospital. Her passenger this summer is different. Henry Ashworth, a historian from Cambridge, is writing a book about the British Arctic Air Route Expedition, and he wants to see Greenland the way its members imagined it — as a stepping stone for aircraft between Europe and America.\n\nIn 1930 the expedition, led by the 23-year-old Gino Watkins, sailed to Ammassalik on the east coast with two small Moth aircraft. They set up a weather station high on the ice cap, where Augustine Courtauld spent five winter months alone, and surveyed the coast and the mountains behind it. Their question was simple: could a regular air service cross Greenland? The ice answered slowly. Watkins himself drowned in a kayak in East Greenland in 1932, but the question did not die with him. A decade later American bases at Narsarsuaq and Kangerlussuaq carried thousands of wartime aircraft across the Atlantic, and afterwards airliners on the polar route stopped to refuel on the edge of the ice.\n\nHenry has brought copies of the expedition's sketch maps; Pipaluk has brought survival gear, spare fuel plans and a healthy respect for the weather. Greenland is the largest island in the world, four-fifths of it under ice, and its towns are joined by sea and air, not by roads. Distances are long, alternates are few, and the fjords can fill with fog in minutes.\n\nThe route runs from the Norse ruins of the south up the west coast past Nuuk and the icefjord of Ilulissat, then across the ice cap to the east coast and north, past the highest mountain in the Arctic, into the largest national park on Earth. Fly the legs in order, read the chapters of Henry's book in the briefings, and finish where the Danish explorers of 1906 wintered at Danmarkshavn.",
+    "uk": "Піпалук Крістіансен уже одинадцять років літає в Гренландії на «Твін Оттерах»: вантажі до селищ, науковці на кригу, хворі до лікарні. Цього літа пасажир у неї незвичайний. Генрі Ешворт, історик із Кембриджа, пише книжку про Британську експедицію арктичного повітряного шляху й хоче побачити Гренландію такою, якою її уявляли учасники експедиції, — сходинкою для літаків між Європою та Америкою.\n\n1930 року експедиція під проводом 23-річного Джино Воткінса припливла до Аммассаліка на східному узбережжі з двома маленькими літаками «Мот». Вони облаштували метеостанцію високо на льодовиковому щиті, де Огастін Корто п'ять зимових місяців провів на самоті, і склали карти узбережжя та гір за ним. Їхнє питання було простим: чи може регулярне повітряне сполучення перетинати Гренландію? Крига відповідала повільно. Сам Воткінс 1932 року потонув у каяку у Східній Гренландії, але питання не загинуло разом із ним. Через десять років американські бази в Нарсарсуаку й Кангерлуссуаку перекинули через Атлантику тисячі літаків воєнного часу, а потім авіалайнери полярних рейсів сідали тут на дозаправлення на краю криги.\n\nГенрі привіз копії ескізних карт експедиції; Піпалук — аварійне спорядження, запасні плани з пального й неабияку повагу до погоди. Гренландія — найбільший острів світу, чотири п'ятих якого вкриті кригою, а її містечка з'єднують море й повітря, не дороги. Відстані великі, запасних аеродромів мало, а фіорди можуть затягнутися туманом за лічені хвилини.\n\nМаршрут іде від норманських руїн півдня вгору західним узбережжям повз Нуук і крижаний фіорд Ілуліссата, далі через льодовиковий щит на східне узбережжя й на північ, повз найвищу гору Арктики, у найбільший національний парк Землі. Пролетіть етапи по черзі, читайте в брифінгах розділи Генрієвої книжки й завершіть там, де 1906 року зимували данські дослідники, — у Данмарксгавні."
+  },
+  "legs": [
+    {
+      "from": "XBG000T",
+      "to": "BGPT",
+      "via": [
+        { "airport": "BGBW", "action": "low-pass", "lat": 61.1607, "lon": -45.4257 },
+        {
+          "name": { "en": "Brattahlíð", "uk": "Браттаглід" },
+          "lat": 61.156,
+          "lon": -45.516,
+          "q": "Q798672"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 1 — The first stepping stone.** Henry's book begins a thousand years before aircraft. Around 985 Erik the Red sailed into this fjord from Iceland and built his farm at Brattahlíð; from here his son Leif set out for the coast of America. The Norse chose the south for its green slopes, and the stones of their church and halls still lie in the grass across the water from Narsarsuaq.\n\nNarsarsuaq itself is chapter two of the same story. In 1941 the Americans built an airfield here, code-named Bluie West One, and during the war it was a stop for aircraft ferried from America to Britain. Pipaluk flies a low pass along its runway, at the end of a fjord full of icebergs, before turning out to sea.\n\n*Navigation:* from Qaqortoq fly north-east up the fjord to Narsarsuaq for a low pass, look across the fjord at Brattahlíð (Qassiarsuk), then head back down the fjords and north-west along the coast to Paamiut. Cruise 4,500 ft in the fjords, keeping clear of the steep walls; 2,500 ft along the coast if the cloud allows. Paamiut has a short paved runway on a rocky point; fog is common.",
+        "uk": "**Розділ 1 — Перша сходинка.** Генрієва книжка починається за тисячу років до літаків. Близько 985 року Ерік Рудий припливув у цей фіорд з Ісландії й збудував свою садибу в Браттаглідові; звідси його син Лейф вирушив до берегів Америки. Нормани обрали південь за зелені схили, і каміння їхньої церкви й залів досі лежить у траві навпроти Нарсарсуака, по той бік води.\n\nСам Нарсарсуак — другий розділ тієї самої історії. 1941 року американці збудували тут аеродром під кодовою назвою Bluie West One, і під час війни на ньому зупинялися літаки, яких переганяли з Америки до Британії. Піпалук проходить на малій висоті вздовж його смуги в кінці фіорду, повного айсбергів, а тоді повертає до моря.\n\n*Навігація:* з Какортока на північний схід угору фіордом до Нарсарсуака, прохід над смугою, погляд через фіорд на Браттаглід (Кассіарсук), потім назад фіордами й на північний захід уздовж узбережжя до Пааміута. Крейсерська висота у фіордах 4500 футів, осторонь від крутих стін; уздовж узбережжя 2500 футів, якщо дозволяє хмарність. Пааміут має коротку смугу на скелястому мисі; часто бувають тумани."
+      }
+    },
+    {
+      "from": "BGPT",
+      "to": "BGGH",
+      "via": [
+        {
+          "name": { "en": "Sermitsiaq", "uk": "Серміціак" },
+          "lat": 64.3,
+          "lon": -51.5,
+          "q": "Q2038090"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 2 — The capital's mountain.** North of Paamiut the coast is a maze of islands and skerries, the ice cap a white line on the right horizon. Henry reads aloud from his notes: in 1728 the Danish-Norwegian missionary Hans Egede founded the colony that became Nuuk, today the capital of Greenland and the home of a third of its people.\n\nNuuk's landmark is not a building but a mountain. Sermitsiaq, a dark saddle-shaped peak on an island north of the city, can be seen from almost every window in town, and the national newspaper is named after it. Pipaluk flies up past the city to see it from the fjord side, then turns back for the approach.\n\n*Navigation:* follow the coast north from Paamiut, staying offshore of the islands, for about 140 NM. Pass Nuuk to the west, fly up to Sermitsiaq at the mouth of the Nuuk fjord, keeping the peak off your wing, then turn back south to land. Cruise 3,500 ft; the peak rises to about 1,200 m. Nuuk's runway lies north-east of the city; expect gusty winds off the mountains.",
+        "uk": "**Розділ 2 — Гора столиці.** На північ від Пааміута узбережжя — це лабіринт островів і шхер, а льодовиковий щит біліє смугою на правому обрії. Генрі читає вголос зі своїх нотаток: 1728 року дансько-норвезький місіонер Ганс Егеде заснував колонію, яка стала Нууком — нині столицею Гренландії, де живе третина її мешканців.\n\nОрієнтир Нуука — не будівля, а гора. Серміціак, темна сідлоподібна вершина на острові на північ від міста, видно майже з кожного вікна, і на її честь названо національну газету. Піпалук пролітає повз місто, щоб побачити гору з боку фіорду, а тоді повертає назад на посадку.\n\n*Навігація:* уздовж узбережжя на північ від Пааміута, мористіше від островів, близько 140 миль. Пройдіть Нуук на заході, долетіть до Серміціака біля входу в Нуук-фіорд, тримаючи вершину збоку, а тоді поверніть на південь на посадку. Крейсерська висота 3500 футів; вершина сягає близько 1200 м. Смуга Нуука — на північному сході від міста; очікуйте поривчастого вітру з гір."
+      }
+    },
+    {
+      "from": "BGGH",
+      "to": "BGSS",
+      "via": [{ "airport": "BGMQ", "action": "low-pass", "lat": 65.4125, "lon": -52.9394 }],
+      "briefing": {
+        "en": "**Chapter 3 — Towns without roads.** No road leaves any Greenlandic town for the next one. Henry finds this harder to believe than the ice: everything that is not carried by ship is carried by aircraft like theirs. Maniitsoq, on its rocky island halfway up the coast, is a town of brightly painted houses joined by stairs and bridges over the rock; Pipaluk has landed there in every kind of weather.\n\nNorth of it the coast crosses the Arctic Circle, and Sisimiut, the second town of Greenland, waits among bare hills. In winter a dog-sled trail and a long ski race link it to Kangerlussuaq across the land — the only overland route of any length in the country.\n\n*Navigation:* follow the coast north from Nuuk for about 80 NM to Maniitsoq for a low pass along its short runway, then continue north along the coast for 95 NM, crossing the Arctic Circle, to Sisimiut. Cruise 3,500 ft, lower only if the cloud forces you and the coast stays in sight. Sisimiut's runway sits on a hill above the town; watch for turbulence and quick changes in visibility.",
+        "uk": "**Розділ 3 — Містечка без доріг.** Жодна дорога не веде з одного гренландського містечка до іншого. Генрі в це повірити важче, ніж у кригу: усе, що не возять кораблі, возять літаки на кшталт їхнього. Маніітсок на скелястому острові посередині узбережжя — містечко яскраво пофарбованих будинків, з'єднаних сходами й місточками над скелями; Піпалук сідала тут за будь-якої погоди.\n\nНа північ від нього узбережжя перетинає Полярне коло, і серед голих пагорбів чекає Сісіміут, друге за величиною місто Гренландії. Узимку його з Кангерлуссуаком сполучає собача санна траса й довгі лижні перегони — єдиний скільки-небудь довгий сухопутний шлях у країні.\n\n*Навігація:* уздовж узбережжя на північ від Нуука близько 80 миль до Маніітсока, прохід над його короткою смугою, далі на північ уздовж узбережжя ще 95 миль, перетинаючи Полярне коло, до Сісіміута. Крейсерська висота 3500 футів, нижче — тільки якщо змушує хмарність і берег лишається в полі зору. Смуга Сісіміута — на пагорбі над містом; стежте за турбулентністю й швидкими змінами видимості."
+      }
+    },
+    {
+      "from": "BGSS",
+      "to": "BGJN",
+      "via": [{ "airport": "BGAA", "action": "low-pass", "lat": 68.7219, "lon": -52.7848 }],
+      "briefing": {
+        "en": "**Chapter 4 — The ice factory.** Disko Bay is where Greenland's ice comes to sea. Pipaluk passes over the low islands of Aasiaat, an archipelago town at the southern edge of the bay, then turns east to Ilulissat. Here Sermeq Kujalleq, one of the fastest-moving glaciers in the world, pushes ice down a fjord so packed with bergs that it looks like a frozen river; the Ilulissat Icefjord became a World Heritage Site in 2004. Some of these bergs drift for years and end their lives far south in the Atlantic.\n\nIlulissat is also where Knud Rasmussen, the great Greenlandic-Danish explorer of Inuit life, was born in 1879. Henry adds a line to his book: the air route ran past the birthplace of the man who knew the Arctic best on foot.\n\n*Navigation:* from Sisimiut follow the coast north for about 110 NM to Aasiaat for a low pass, then cross Disko Bay north-east to Ilulissat. Look south of the town for the mouth of the icefjord, but do not descend low over the ice. Cruise 3,500 ft. Ilulissat's runway is on the rocks north of the town; expect sea fog drifting off the bay.",
+        "uk": "**Розділ 4 — Фабрика криги.** Затока Диско — місце, де гренландська крига виходить у море. Піпалук проходить над низькими островами Аасіаата, архіпелажного містечка на південному краю затоки, і повертає на схід до Ілуліссата. Тут Сермек-Куялле, один із найшвидших льодовиків світу, виштовхує кригу у фіорд, настільки забитий айсбергами, що він скидається на замерзлу річку; 2004 року Крижаний фіорд Ілуліссат став об'єктом Світової спадщини. Деякі з цих айсбергів дрейфують роками й закінчують життя далеко на півдні Атлантики.\n\nВ Ілуліссаті 1879 року народився Кнуд Расмуссен, великий гренландсько-данський дослідник життя інуїтів. Генрі дописує в книжку рядок: повітряний шлях пролягав повз батьківщину людини, яка найкраще знала Арктику пішки.\n\n*Навігація:* із Сісіміута на північ уздовж узбережжя близько 110 миль до Аасіаата, прохід над смугою, потім через затоку Диско на північний схід до Ілуліссата. На південь від містечка шукайте гирло крижаного фіорду, але не знижуйтеся над кригою. Крейсерська висота 3500 футів. Смуга Ілуліссата — на скелях на північ від містечка; очікуйте морського туману із затоки."
+      }
+    },
+    {
+      "from": "BGJN",
+      "to": "BGUQ",
+      "via": [
+        {
+          "name": { "en": "Uummannaq Island", "uk": "Острів Уумманнак" },
+          "lat": 70.676,
+          "lon": -52.13
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 5 — The heart-shaped mountain.** The furthest north the book goes on the west side. Uummannaq means roughly \"heart-shaped\", and the name belongs to the red granite mountain that rises straight out of the sea behind the town on its small island. The houses cling to the rocks at its foot, and in winter the sea around freezes so hard that dog sleds and cars drive over it.\n\nThe town has no runway of its own: travellers land at Qaarsut on the Nuussuaq peninsula across the water and continue by helicopter. Pipaluk circles the mountain once for Henry's camera, then lands at Qaarsut, an exposed gravel strip under a long wall of basalt.\n\n*Navigation:* from Ilulissat fly north across the mouth of Disko Bay and over or around the Nuussuaq peninsula (mountains to about 2,000 m — go around by the coast if the tops are in cloud) to Uummannaq Island, about 90 NM. Circle the island at a safe distance from the mountain, then head west 12 NM to Qaarsut. Cruise 5,500 ft over the peninsula. Qaarsut has an unpaved runway; mind the crosswind and the rising terrain to the south.",
+        "uk": "**Розділ 5 — Гора у формі серця.** Найпівнічніша точка книжки на західному боці. Уумманнак означає приблизно «схожий на серце», і так звуть гору з червоного граніту, що здіймається просто з моря за містечком на маленькому острові. Будинки чіпляються за скелі біля її підніжжя, а взимку море довкола замерзає так міцно, що по ньому їздять собачі упряжки й автомобілі.\n\nВласної смуги містечко не має: мандрівники сідають у Каарсуті на півострові Нууссуак по той бік води й далі летять гелікоптером. Піпалук робить одне коло довкола гори для Генрієвої камери й сідає в Каарсуті — на відкритій ґрунтовій смузі під довгою базальтовою стіною.\n\n*Навігація:* з Ілуліссата на північ через вихід затоки Диско й над півостровом Нууссуак або навколо нього (гори до 2000 м — якщо вершини в хмарах, обходьте узбережжям) до острова Уумманнак, близько 90 миль. Облетіть острів на безпечній відстані від гори, потім 12 миль на захід до Каарсута. Крейсерська висота над півостровом 5500 футів. Каарсут має ґрунтову смугу; зважайте на бічний вітер і рельєф, що здіймається на півдні."
+      }
+    },
+    {
+      "from": "BGUQ",
+      "to": "BGSF",
+      "via": [
+        {
+          "name": { "en": "Disko Island", "uk": "Острів Диско" },
+          "lat": 69.75,
+          "lon": -53.5,
+          "q": "Q1228827"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 6 — The wartime crossroads.** Now the route turns south and inland, to the place where the air route finally became real. Disko Island slides past on the right, a great block of dark basalt with flat tops and hanging glaciers. Then the coast falls behind and the land opens into the wide dry valley of Kangerlussuaq at the head of a 170-km fjord.\n\nIn 1941 the Americans built an airfield here, Bluie West Eight, far enough inland for the stable, clear weather that the coast seldom gives. After the war it became Søndre Strømfjord, a stop for airliners on the polar route between Scandinavia and North America, and when the Americans left in 1992 it became Greenland's main airport. The ice cap begins a few miles to the east — tomorrow's road.\n\n*Navigation:* from Qaarsut fly south past the west side of Disko Island, then cross Disko Bay and the coastal hills south-east to Kangerlussuaq, about 235 NM in all. Cruise FL085, which keeps you above the hills and in radio contact. Kangerlussuaq has a long paved runway in a valley; terrain rises on both sides, so follow the published approach.",
+        "uk": "**Розділ 6 — Перехрестя воєнних років.** Тепер маршрут повертає на південь і вглиб суходолу — туди, де повітряний шлях нарешті став дійсністю. Праворуч пропливає острів Диско, величезна брила темного базальту з пласкими вершинами й висячими льодовиками. Потім узбережжя лишається позаду, і земля розкривається широкою сухою долиною Кангерлуссуака на краю 170-кілометрового фіорду.\n\n1941 року американці збудували тут аеродром Bluie West Eight — досить далеко від моря, щоб мати стабільну ясну погоду, якої узбережжя майже не дає. Після війни він став Сеннре-Стремфіордом, зупинкою авіалайнерів на полярному маршруті між Скандинавією та Північною Америкою, а коли 1992 року американці пішли, — головним аеропортом Гренландії. За кілька миль на схід починається льодовиковий щит — завтрашня дорога.\n\n*Навігація:* з Каарсута на південь уздовж західного берега острова Диско, потім через затоку Диско й прибережні пагорби на південний схід до Кангерлуссуака, загалом близько 235 миль. Крейсерський ешелон FL085 — над пагорбами й у зоні радіозв'язку. Кангерлуссуак має довгу бетонну смугу в долині; з обох боків рельєф здіймається, тож тримайтеся опублікованої схеми заходу."
+      }
+    },
+    {
+      "from": "BGSF",
+      "to": "BGKK",
+      "via": [
+        {
+          "name": { "en": "Mont Forel", "uk": "Гора Форель" },
+          "lat": 66.9333,
+          "lon": -36.7833,
+          "q": "Q947447"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 7 — Across the ice.** This is the leg the expedition dreamed of. For three hundred miles there is nothing below but the ice sheet, rising to well over 2,500 m in the middle, white to every horizon. Somewhere south of this track, at about 2,600 m, the expedition's Ice Cap Station stood in the winter of 1930–31; Augustine Courtauld was alone there for five months, his tent buried by snow, until his friends dug him out in May 1931.\n\nOn the far side the mountains of the east coast rise out of the ice, and Mont Forel, the second-highest summit in Greenland, stands like a gatepost. Beyond it lies Ammassalik, where the expedition had its base, and Kulusuk, whose airstrip is now the gateway to East Greenland.\n\n*Navigation:* climb out of Kangerlussuaq eastbound to FL130 or higher before the ice sheet rises beneath you; there are no landmarks and no alternates for about 300 NM, so plan fuel and weather carefully and beware of whiteout. Pass south of Mont Forel, then descend over the coastal mountains to Kulusuk, about 400 NM in all. Kulusuk has a gravel runway on a small island; icebergs and fog are common.",
+        "uk": "**Розділ 7 — Через кригу.** Саме про цей етап мріяла експедиція. Триста миль унизу немає нічого, крім льодовикового щита, що посередині здіймається далеко за 2500 м, білого до кожного обрію. Десь на південь від цього курсу, на висоті близько 2600 м, узимку 1930–1931 років стояла Льодовикова станція експедиції; Огастін Корто прожив там на самоті п'ять місяців, його намет засипав сніг, аж поки в травні 1931 року друзі його не відкопали.\n\nНа протилежному боці з криги здіймаються гори східного узбережжя, і гора Форель, друга за висотою вершина Гренландії, стоїть, мов стовп брами. За нею лежить Аммассалік, де була база експедиції, і Кулусук, чия злітна смуга тепер — ворота до Східної Гренландії.\n\n*Навігація:* після зльоту з Кангерлуссуака курс на схід і набір до FL130 або вище, перш ніж під вами підніметься щит; близько 300 миль немає ні орієнтирів, ні запасних аеродромів, тож ретельно плануйте пальне й погоду й стережіться білої мли. Пройдіть на південь від гори Форель, потім знижуйтеся над прибережними горами до Кулусука, загалом близько 400 миль. Кулусук має ґрунтову смугу на маленькому острові; часто бувають айсберги й тумани."
+      }
+    },
+    {
+      "from": "BGKK",
+      "to": "BGCO",
+      "via": [
+        {
+          "name": { "en": "Gunnbjørn Fjeld", "uk": "Гуннб'єрн-Ф'єль" },
+          "lat": 68.9195,
+          "lon": -29.8985,
+          "q": "Q825709"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 8 — The Arctic summit.** North of Ammassalik the east coast is the emptiest stretch of the whole route: no settlement for hundreds of miles, only glaciers calving into a sea that is choked with ice for much of the year. The expedition's boats and aircraft surveyed parts of this coast in 1930–31, mapping mountains no one had measured.\n\nThe highest of them is Gunnbjørn Fjeld, 3,694 m, the highest mountain in Greenland and in the whole Arctic, standing among the nunataks of the Watkins Range — named after the expedition's leader. Henry asks Pipaluk to fly close enough to photograph it. She flies as close as the fuel and the weather allow, and not one mile closer.\n\n*Navigation:* a long overwater leg of about 450 NM. Fly north-east along the coast, offshore of the glacier fronts, then pass seaward of Gunnbjørn Fjeld, which rises well inland of the coast. Cruise FL095; check the weather at Nerlerit Inaat before departure and carry a return plan. Nerlerit Inaat (Constable Pynt) has a gravel runway in a wide valley north of Scoresby Sund; the village of Ittoqqortoormiit is reached from here by helicopter.",
+        "uk": "**Розділ 8 — Вершина Арктики.** На північ від Аммассаліка східне узбережжя — найбезлюдніша ділянка всього маршруту: сотні миль без жодного селища, лише льодовики, що обвалюються в море, забите кригою більшу частину року. Човни й літаки експедиції в 1930–1931 роках знімали частини цього узбережжя, наносячи на карту гори, яких досі ніхто не міряв.\n\nНайвища з них — Гуннб'єрн-Ф'єль, 3694 м, найвища гора Гренландії й усієї Арктики, що стоїть серед нунатаків хребта Воткінса, названого на честь керівника експедиції. Генрі просить Піпалук підлетіти досить близько, щоб сфотографувати її. Вона підлітає так близько, як дозволяють пальне й погода, і ні на милю ближче.\n\n*Навігація:* довгий етап над водою, близько 450 миль. Летіть на північний схід уздовж узбережжя, мористіше від фронтів льодовиків, потім пройдіть з боку моря від Гуннб'єрн-Ф'єля, що здіймається далеко вглибині суходолу. Крейсерський ешелон FL095; перед вильотом перевірте погоду в Нерлеріт-Інаат і майте план повернення. Нерлеріт-Інаат (Констебл-Пінт) має ґрунтову смугу в широкій долині на північ від Скорсбі-Сунна; до селища Іттоккортоорміїт звідси летять гелікоптером."
+      }
+    },
+    {
+      "from": "BGCO",
+      "to": "BGMV",
+      "via": [
+        {
+          "name": { "en": "Uunartoq Qeqertaq", "uk": "Уунарток-Кекерток" },
+          "lat": 71.4833,
+          "lon": -21.85,
+          "q": "Q339295"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 9 — The island that appeared.** Scoresby Sund, the great fjord system Pipaluk crosses after take-off, is often called the largest in the world, its arms reaching more than 300 km into the land. The village of Ittoqqortoormiit at its mouth was founded in 1925 and is still one of the most isolated communities in Greenland.\n\nNorth of the sound the coast holds a newer surprise for Henry's book. Uunartoq Qeqertaq was long drawn as part of the mainland, joined by ice; in the early 2000s the ice melted away and it turned out to be an island. Maps of this coast, Henry notes, are still being written — just as they were in Watkins's time.\n\n*Navigation:* from Nerlerit Inaat fly north-east along Liverpool Land and the coast to Uunartoq Qeqertaq, then north-west across the fjords to Mestersvig, about 105 NM. Cruise 6,500 ft; the mountains of the coast reach 2,000 m. Mestersvig is a gravel runway built for a lead mine, now a small station on the shore of King Oscar Fjord; expect strong katabatic winds from the glaciers.",
+        "uk": "**Розділ 9 — Острів, що з'явився.** Скорсбі-Сунн, велетенську систему фіордів, яку Піпалук перетинає після зльоту, часто називають найбільшою у світі: її рукави сягають понад 300 км углиб суходолу. Селище Іттоккортоорміїт біля входу в неї засноване 1925 року й досі лишається однією з найвідрізаніших громад Гренландії.\n\nНа північ від затоки узбережжя приготувало для Генрієвої книжки новіший сюрприз. Уунарток-Кекерток довго малювали частиною материка, з'єднаною кригою; на початку 2000-х крига розтанула, і виявилося, що це острів. Карти цього узбережжя, занотовує Генрі, досі пишуться — так само, як за часів Воткінса.\n\n*Навігація:* з Нерлеріт-Інаат на північний схід уздовж Ліверпуль-Ленду й узбережжя до Уунарток-Кекертока, потім на північний захід через фіорди до Местерсвіга, близько 105 миль. Крейсерська висота 6500 футів; прибережні гори сягають 2000 м. Местерсвіг — ґрунтова смуга, збудована для свинцевої копальні, нині невелика станція на березі фіорду Короля Оскара; очікуйте сильних стокових вітрів із льодовиків."
+      }
+    },
+    {
+      "from": "BGMV",
+      "to": "XBG0006",
+      "via": [
+        {
+          "name": { "en": "Clavering Island", "uk": "Острів Клаверінг" },
+          "lat": 74.2667,
+          "lon": -21.0,
+          "q": "Q1099035"
+        },
+        {
+          "name": { "en": "Shannon Island", "uk": "Острів Шеннон" },
+          "lat": 75.2167,
+          "lon": -18.5,
+          "q": "Q766103"
+        }
+      ],
+      "briefing": {
+        "en": "**Chapter 10 — The national park.** The last chapter takes the Twin Otter into the Northeast Greenland National Park, the largest national park in the world, larger than most countries, where musk oxen and polar bears far outnumber people. Clavering Island and Shannon Island pass below, brown and white in the short summer, the sea between them dotted with floes.\n\nDanmarkshavn, a weather station on the edge of the frozen sea, is named after the ship of the Danmark Expedition of 1906–08, which wintered here to map this unknown coast. Its leader, Ludvig Mylius-Erichsen, died with two companions on the ice in 1907. Henry closes his notebook as the wheels touch the gravel: from Erik the Red to the Twin Otter, the route across Greenland was always made by people who went anyway.\n\n*Navigation:* from Mestersvig fly north along the coast past Clavering Island and Shannon Island to Danmarkshavn, about 295 NM, keeping over or near the coast. Cruise 4,500 ft. Danmarkshavn's strip is short, unpaved and seldom used; check the surface, land into wind, and remember that the nearest help is very far away.",
+        "uk": "**Розділ 10 — Національний парк.** Останній розділ веде «Твін Оттер» у Національний парк Північно-Східної Гренландії — найбільший національний парк світу, більший за більшість країн, де вівцебики й білі ведмеді значно переважають людей. Унизу пропливають острови Клаверінг і Шеннон, бурі й білі в коротке літо, а море між ними всіяне крижинами.\n\nДанмарксгавн, метеостанція на краю замерзлого моря, названа на честь корабля експедиції «Данмарк» 1906–1908 років, яка зимувала тут, щоб нанести на карту невідоме узбережжя. Її керівник Людвіг Мюліус-Еріксен разом із двома супутниками загинув на кризі 1907 року. Генрі закриває записник, коли колеса торкаються ґрунту: від Еріка Рудого до «Твін Оттера» шлях через Гренландію завжди прокладали ті, хто все одно вирушав у дорогу.\n\n*Навігація:* з Местерсвіга на північ уздовж узбережжя повз острови Клаверінг і Шеннон до Данмарксгавна, близько 295 миль, тримаючись над узбережжям або поблизу нього. Крейсерська висота 4500 футів. Смуга Данмарксгавна коротка, ґрунтова й рідко використовується; перевірте покриття, сідайте проти вітру й пам'ятайте, що найближча допомога дуже далеко."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/British_Arctic_Air_Route_Expedition",
+    "https://en.wikipedia.org/wiki/Augustine_Courtauld",
+    "https://en.wikipedia.org/wiki/Narsarsuaq_Airport",
+    "https://en.wikipedia.org/wiki/Danmark_expedition"
+  ]
+}

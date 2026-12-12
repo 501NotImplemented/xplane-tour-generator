@@ -1,0 +1,213 @@
+{
+  "id": "world-vfr-pm",
+  "countries": ["PM", "CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Newfoundland and Saint-Pierre: Ten Gifts for Mémé",
+    "uk": "Ньюфаундленд і Сен-П'єр: Десять подарунків для бабусі"
+  },
+  "summary": {
+    "en": "A young pilot born in Saint-Pierre flies across Newfoundland to her grandmother's ninetieth birthday, collecting one gift at every stop. Ten legs from the windy Codroy Valley past paper towns, iceberg harbours and the airfields where the Atlantic was first crossed, to the little French islands off the south coast.",
+    "uk": "Молода пілотеса, народжена в Сен-П'єрі, летить через увесь Ньюфаундленд на дев'яностий день народження бабусі й на кожній зупинці збирає по подарунку. Десять етапів — від вітряної долини Кодрой повз паперові містечка, гавані айсбергів і аеродроми, звідки вперше перелетіли Атлантику, до маленьких французьких островів біля південного берега."
+  },
+  "story": {
+    "en": "Élodie Briand grew up in Saint-Pierre, the small French town on a rock in the North Atlantic, where her grandmother Germaine ran a bakery for fifty years. At eighteen Élodie crossed the water to Newfoundland to learn to fly, and now she flies a high-wing four-seater for a charter company on the island's west coast. Next Sunday Mémé Germaine turns ninety, and the whole family is coming home.\n\nMémé has asked for nothing, which in Briand family language means she expects something special. So Élodie makes a plan: she will fly the long way, across the whole of Newfoundland, and bring her grandmother one small gift from every place she lands — a jar, a book, a stone, a story. Ten stops, ten gifts, and the last one handed over at the bakery door.\n\nThe route begins at the green, wind-blown Codroy Valley in the south-west corner of the island, where Élodie collects the aircraft after its annual check. It follows the paper-mill towns of the Humber and the Exploits, the harbours where icebergs drift in every spring and the flying-boat base of Botwood, to Gander, once the crossroads of the Atlantic. It visits the strip at Harbour Grace where Amelia Earhart took off alone for Europe, Signal Hill where Marconi heard the first radio signal across the ocean, and Cape Spear, the easternmost point of the continent. Then it turns south over the gannets of Cape St. Mary's and the Burin Peninsula to Miquelon and Saint-Pierre.\n\nNewfoundland weather is part of the story: fog rolling in from the Grand Banks, strong westerlies, low cloud on the hills. Read every briefing as one gift and the story behind it, keep a careful eye on the sky, and get Élodie home for the cake.",
+    "uk": "Елоді Бріан виросла в Сен-П'єрі — маленькому французькому містечку на скелі посеред Північної Атлантики, де її бабуся Жермен п'ятдесят років тримала пекарню. У вісімнадцять Елоді перепливла на Ньюфаундленд учитися літати, а тепер водить високоплан-чотиримісник для чартерної компанії на західному узбережжі острова. Наступної неділі бабусі Жермен виповнюється дев'яносто, і вся родина з'їжджається додому.\n\nБабуся нічого не просила, а мовою родини Бріан це означає, що вона чекає чогось особливого. Тож Елоді вигадує план: вона полетить довгим шляхом, через увесь Ньюфаундленд, і з кожного місця, де сяде, привезе бабусі маленький подарунок — слоїк, книжку, камінець, історію. Десять зупинок, десять подарунків, і останній — просто на порозі пекарні.\n\nМаршрут починається в зеленій, продутій вітрами долині Кодрой на південному заході острова, де Елоді забирає літак після щорічного техогляду. Він веде повз паперові містечка на річках Гамбер і Експлойтс, гавані, куди щовесни запливають айсберги, базу летючих човнів у Ботвуді — до Гандера, колись перехрестя Атлантики. Він проходить над смугою в Гарбор-Грейс, звідки Амелія Ергарт сама вирушила до Європи, над Сигнальним пагорбом, де Марконі почув перший радіосигнал через океан, і над мисом Спір — найсхіднішою точкою континенту. А тоді повертає на південь над олушами мису Сент-Мері та півостровом Бурин до Мікелона й Сен-П'єра.\n\nПогода Ньюфаундленду — теж частина історії: туман із Великої Ньюфаундлендської банки, сильні західні вітри, низькі хмари на пагорбах. Читайте кожен брифінг як один подарунок і історію за ним, пильно стежте за небом — і доправте Елоді додому вчасно до торта."
+  },
+  "legs": [
+    {
+      "from": "CDA5",
+      "to": "CYDF",
+      "via": [
+        {
+          "name": {
+            "en": "Corner Brook and the Bay of Islands",
+            "uk": "Корнер-Брук і затока Бей-оф-Айлендс"
+          },
+          "lat": 48.95,
+          "lon": -57.95
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 1 — A jar of wind.** Élodie's first gift is a joke: an empty jam jar with a label reading *Wreckhouse, 100 km/h*. The Codroy Valley lies under the Long Range Mountains, and at Wreckhouse, just to the south, the wind pours down the slopes so hard that it used to blow the cars of the old Newfoundland Railway off the tracks. Mémé will laugh. Then the route runs north-east along the coast to the Bay of Islands and the paper-mill city of Corner Brook on the Humber Arm. Captain James Cook charted this coast in the 1760s, years before his voyages to the Pacific, and his statue looks out over the bay.\n\n*Navigation:* depart Codroy Valley to the north-east, following the coast between the Long Range Mountains and the Gulf of St. Lawrence at 2,500 ft. Expect strong, gusty winds off the mountains. Cross the Bay of Islands, pass Corner Brook, then follow the Humber valley inland to Deer Lake. Deer Lake has a long paved runway at the head of the lake.",
+        "uk": "**Подарунок 1 — Слоїк вітру.** Перший подарунок Елоді — жарт: порожній слоїк з-під варення з етикеткою *«Рекгаус, 100 км/год»*. Долина Кодрой лежить під горами Лонг-Рейндж, і в Рекгаусі, трохи південніше, вітер скочується схилами так люто, що колись здував із рейок вагони старої Ньюфаундлендської залізниці. Бабуся посміється. Далі маршрут іде на північний схід уздовж берега до затоки Бей-оф-Айлендс і паперового міста Корнер-Брук на затоці Гамбер-Арм. Капітан Джеймс Кук наносив це узбережжя на карту в 1760-х, ще до своїх тихоокеанських подорожей, і його пам'ятник дивиться на затоку.\n\n*Навігація:* злітайте з Кодрой-Веллі на північний схід, ідіть уздовж берега між горами Лонг-Рейндж і затокою Святого Лаврентія на 2500 футах. Чекайте сильного поривчастого вітру з гір. Перетніть Бей-оф-Айлендс, минайте Корнер-Брук, тоді долиною Гамбера вглиб суходолу до Дір-Лейк. У Дір-Лейк довга тверда смуга біля верхів'я озера."
+      }
+    },
+    {
+      "from": "CYDF",
+      "to": "CCD2",
+      "via": [
+        {
+          "name": { "en": "Sandy Lake", "uk": "Озеро Сенді-Лейк" },
+          "lat": 49.28,
+          "lon": -56.99
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 2 — A postcard of the fjord.** Deer Lake is the gateway to Gros Morne National Park, a UNESCO World Heritage Site since 1987, where the rocks of the Earth's mantle lie open at the surface and freshwater fjords cut deep into the plateau. Élodie has no time for the detour today, so she buys a postcard of Western Brook Pond in the terminal and writes on the back: *Next summer, together.* Then she heads east over the wild interior: lakes, bog and black spruce, crossed only by the Trans-Canada Highway and the moose that wander along it.\n\n*Navigation:* depart Deer Lake to the north-east and follow the Trans-Canada Highway past Sandy Lake at 3,000 ft. There are few landing options over the interior, so stay near the road. Continue east to Halls Bay and Springdale. Springdale's paved strip is about 850 m long, west of the town; low cloud is common over the hills around it.",
+        "uk": "**Подарунок 2 — Листівка з фіордом.** Дір-Лейк — ворота до національного парку Грос-Морн, об'єкта Світової спадщини ЮНЕСКО з 1987 року, де породи земної мантії виходять просто на поверхню, а прісноводні фіорди глибоко врізаються в плато. Сьогодні на гак часу немає, тож Елоді купує в терміналі листівку із Вестерн-Брук-Понд і пише на звороті: *«Наступного літа — разом»*. Потім бере на схід над диким нутром острова: озера, болота й чорна ялина, яку перетинають лише Трансканадська траса та лосі, що бродять уздовж неї.\n\n*Навігація:* злітайте з Дір-Лейк на північний схід і йдіть уздовж Трансканадської траси повз Сенді-Лейк на 3000 футах. Над нутром острова майданчиків для вимушеної посадки мало, тож тримайтеся дороги. Далі на схід до затоки Голлс-Бей і Спрінгдейла. Тверда смуга Спрінгдейла завдовжки близько 850 м лежить на захід від містечка; над пагорбами довкола часто висить низька хмарність."
+      }
+    },
+    {
+      "from": "CCD2",
+      "to": "CCP2",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Falls-Windsor and the Exploits River",
+            "uk": "Ґранд-Фоллс-Віндзор і річка Експлойтс"
+          },
+          "lat": 48.95,
+          "lon": -55.66
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 3 — A notebook of good paper.** For almost a century Grand Falls lived from paper: a mill built beside the falls of the Exploits River, the longest river in Newfoundland, turned the island's forests into newsprint for the presses of London. The mill is closed now, but Élodie finds a little shop in town selling hand-bound notebooks, and buys one for Mémé's recipes, which until now have lived on the backs of envelopes. Then she follows the river down towards the sea, to Botwood at the head of the Bay of Exploits.\n\n*Navigation:* fly south-east from Springdale over the hills to the Exploits River at Grand Falls-Windsor, keeping 1,500 ft above the town, then follow the river north-east to Botwood. Cruise 2,500 ft. Exploits Valley (Botwood) has a paved runway of about 1,200 m on the hill south of the town.",
+        "uk": "**Подарунок 3 — Записник із доброго паперу.** Майже століття Ґранд-Фоллс жив із паперу: фабрика, збудована біля водоспаду на річці Експлойтс, найдовшій річці Ньюфаундленду, перетворювала ліси острова на газетний папір для лондонських друкарень. Нині фабрику закрито, але Елоді знаходить у містечку крамничку з записниками ручної палітурки й купує один для бабусиних рецептів, які досі жили на звороті конвертів. Потім вона йде вздовж річки вниз до моря, до Ботвуда у верхів'ї затоки Бей-оф-Експлойтс.\n\n*Навігація:* летіть зі Спрінгдейла на південний схід над пагорбами до річки Експлойтс біля Ґранд-Фоллс-Віндзора, тримаючись на 1500 футів вище міста, тоді вздовж річки на північний схід до Ботвуда. Крейсерська висота 2500 футів. В аеропорту Експлойтс-Веллі (Ботвуд) тверда смуга близько 1200 м на пагорбі на південь від містечка."
+      }
+    },
+    {
+      "from": "CCP2",
+      "to": "CDY3",
+      "via": [
+        {
+          "name": { "en": "Twillingate", "uk": "Твіллінгейт" },
+          "lat": 49.65,
+          "lon": -54.76
+        },
+        {
+          "name": { "en": "Fogo Island", "uk": "Острів Фого" },
+          "lat": 49.6636,
+          "lon": -54.1703,
+          "q": "Q1435159"
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 4 — A photograph of the clippers.** In the small museum at Botwood, Élodie finds an old print of great flying boats moored in the bay. In the late 1930s Botwood was a stop on the first transatlantic flying-boat routes, and the big boats of Imperial Airways and Pan American rode at anchor here between Ireland and America. The print goes into the bag for Mémé, who still talks about her first flight. Then out over the islands of Notre Dame Bay: Twillingate, the \"iceberg capital\", where the bergs of Iceberg Alley drift close to the cliffs in spring, and rocky Fogo Island with its little harbours.\n\n*Navigation:* fly north from Botwood down the Bay of Exploits to Twillingate at 2,000 ft, looking out for icebergs in season, then east along the coast to Fogo Island. Fog is common over the bay; do not press on if it closes in. Fogo's paved strip is about 900 m long, exposed to the wind from the sea.",
+        "uk": "**Подарунок 4 — Фотографія кліперів.** У маленькому музеї в Ботвуді Елоді знаходить старий знімок величезних летючих човнів, пришвартованих у затоці. Наприкінці 1930-х Ботвуд був зупинкою на перших трансатлантичних маршрутах летючих човнів, і великі машини Imperial Airways та Pan American стояли тут на якорі між Ірландією та Америкою. Знімок вирушає в торбу для бабусі, яка досі згадує свій перший політ. Далі — над островами затоки Нотр-Дам: Твіллінгейт, «столиця айсбергів», де навесні брили з Алеї айсбергів підпливають до самих скель, і скелястий острів Фого з маленькими гаванями.\n\n*Навігація:* летіть із Ботвуда на північ уздовж затоки Бей-оф-Експлойтс до Твіллінгейта на 2000 футах, у сезон виглядайте айсберги, тоді на схід уздовж берега до острова Фого. Над затокою часто туман; не пробивайтеся, якщо він згущується. Тверда смуга Фого завдовжки близько 900 м відкрита морським вітрам."
+      }
+    },
+    {
+      "from": "CDY3",
+      "to": "CYQX",
+      "via": [
+        {
+          "name": { "en": "Gander Lake", "uk": "Озеро Гандер" },
+          "lat": 48.9311,
+          "lon": -54.7342,
+          "q": "Q2345030"
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 5 — A pin from the crossroads.** Gander was built in the forest in the late 1930s for one reason: it was the last solid ground before Europe. During the Second World War thousands of bombers were ferried across the Atlantic from here, and for decades afterwards almost every airliner between Europe and America stopped at Gander to refuel. On 11 September 2001, when the skies over North America were closed, thirty-eight airliners landed here, and the town took in their thousands of passengers as guests; the story later became the musical *Come From Away*. At the airport Élodie buys a small enamel pin of the Gander control tower for Mémé's coat.\n\n*Navigation:* fly south-west from Fogo over the coast and forest to the western end of Gander Lake at 2,500 ft, then follow the lake east to the town. Call Gander early: it is a large airport with long runways, and transatlantic traffic still uses it.",
+        "uk": "**Подарунок 5 — Значок із перехрестя.** Гандер звели серед лісу наприкінці 1930-х з однієї причини: це був останній клаптик твердої землі перед Європою. Під час Другої світової звідси через Атлантику переганяли тисячі бомбардувальників, а десятиліттями потому майже кожен лайнер між Європою та Америкою сідав у Гандері на дозаправку. 11 вересня 2001 року, коли небо над Північною Америкою закрили, тут приземлилися тридцять вісім лайнерів, і містечко прийняло тисячі їхніх пасажирів як гостей; згодом ця історія стала мюзиклом «Come From Away». В аеропорту Елоді купує для бабусиного пальта маленький емальований значок із диспетчерською вежею Гандера.\n\n*Навігація:* летіть із Фого на південний захід над берегом і лісом до західного краю озера Гандер на 2500 футах, тоді вздовж озера на схід до міста. Виходьте на зв'язок із Гандером завчасно: це великий аеропорт із довгими смугами, і трансатлантичні рейси досі ним користуються."
+      }
+    },
+    {
+      "from": "CYQX",
+      "to": "CCZ3",
+      "via": [
+        {
+          "name": { "en": "Terra Nova National Park", "uk": "Національний парк Терра-Нова" },
+          "lat": 48.5306,
+          "lon": -53.9281,
+          "q": "Q1422693"
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 6 — Wild blueberries.** South-east of Gander the land breaks into the long fingers of Bonavista Bay. Terra Nova National Park protects this coast of sounds and forested hills, where moose walk the shores and whales come into the bays in summer. Late in the season the barrens are blue with wild berries, and at a roadside stand near Clarenville Élodie buys a jar of blueberry jam — the real gift this time, after the empty jar from Codroy. Clarenville sits at the head of Trinity Bay, the gateway to the Bonavista Peninsula.\n\n*Navigation:* fly south-east from Gander over the forest to Terra Nova National Park at 2,500 ft, follow the sounds of Bonavista Bay south, then cross the isthmus to Clarenville. Clarenville's paved strip is about 1,200 m long, among hills just north of the town; expect turbulence in a westerly.",
+        "uk": "**Подарунок 6 — Дикі чорниці.** На південний схід від Гандера суходіл розсипається довгими пальцями затоки Бонависта. Національний парк Терра-Нова береже це узбережжя проток і лісистих пагорбів, де берегами ходять лосі, а влітку в затоки запливають кити. Наприкінці сезону пустища синіють від диких ягід, і на придорожньому прилавку біля Кларенвілла Елоді купує слоїк чорничного варення — цього разу справжній подарунок, після порожнього слоїка з Кодрою. Кларенвілл лежить у верхів'ї затоки Триніті, біля воріт півострова Бонависта.\n\n*Навігація:* летіть із Гандера на південний схід над лісом до національного парку Терра-Нова на 2500 футах, ідіть уздовж проток затоки Бонависта на південь, тоді перетинайте перешийок до Кларенвілла. Тверда смуга Кларенвілла близько 1200 м серед пагорбів на північ від містечка; за західного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "CCZ3",
+      "to": "CYYT",
+      "via": [
+        {
+          "name": { "en": "Harbour Grace airstrip", "uk": "Злітна смуга Гарбор-Грейс" },
+          "lat": 47.6878,
+          "lon": -53.2471
+        },
+        {
+          "name": { "en": "Signal Hill", "uk": "Сигнальний пагорб" },
+          "lat": 47.5695,
+          "lon": -52.6817
+        },
+        {
+          "name": { "en": "Cape Spear", "uk": "Мис Спір" },
+          "lat": 47.5237,
+          "lon": -52.6195
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 7 — Three starting lines.** This is the leg Élodie has dreamed of. At Harbour Grace, on Conception Bay, the townspeople built a grass airstrip in 1927, and on 20 May 1932 Amelia Earhart took off from it alone and landed the next day in a pasture near Derry, the first woman to fly the Atlantic solo. Over St. John's stands Signal Hill, where Guglielmo Marconi received the first radio signal sent across the Atlantic on 12 December 1901. From a field in the city, John Alcock and Arthur Brown took off on 14 June 1919 in a Vickers Vimy and landed in Ireland the next morning after the first non-stop transatlantic flight. Last comes Cape Spear, the easternmost point of North America. For Mémé, Élodie buys a small book about all three flights.\n\n*Navigation:* fly south-east from Clarenville across Trinity Bay to Harbour Grace at 2,500 ft, then cross Conception Bay to St. John's. Pass Signal Hill and the harbour entrance at 1,500 ft and continue to Cape Spear before turning back to St. John's. Expect fog; call approach early.",
+        "uk": "**Подарунок 7 — Три лінії старту.** Про цей етап Елоді мріяла найдовше. У Гарбор-Грейс над затокою Консепшн городяни 1927 року збудували трав'яну злітну смугу, і 20 травня 1932 року Амелія Ергарт сама злетіла з неї, а наступного дня сіла на пасовищі біля Деррі — перша жінка, що сама перелетіла Атлантику. Над Сент-Джонсом височіє Сигнальний пагорб, де 12 грудня 1901 року Гульєльмо Марконі прийняв перший радіосигнал, переданий через Атлантику. А з поля в самому місті 14 червня 1919 року Джон Олкок і Артур Браун злетіли на «Віккерс Вімі» й наступного ранку сіли в Ірландії, здійснивши перший безпосадковий переліт через Атлантику. Наостанок — мис Спір, найсхідніша точка Північної Америки. Для бабусі Елоді купує невеличку книжку про всі три перельоти.\n\n*Навігація:* летіть із Кларенвілла на південний схід через затоку Триніті до Гарбор-Грейс на 2500 футах, тоді через затоку Консепшн до Сент-Джонса. Минайте Сигнальний пагорб і вхід до гавані на 1500 футах і продовжуйте до мису Спір, а тоді повертайте назад до Сент-Джонса. Чекайте туману; виходьте на зв'язок із диспетчером підходу завчасно."
+      }
+    },
+    {
+      "from": "CYYT",
+      "to": "CCC2",
+      "via": [
+        {
+          "name": { "en": "Cape St. Mary's", "uk": "Мис Сент-Мері" },
+          "lat": 46.8189,
+          "lon": -54.1786
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 8 — A feather from Bird Rock.** South-west of St. John's the Avalon Peninsula ends in high cliffs, and at Cape St. Mary's a sea stack called Bird Rock stands just off the headland, white with tens of thousands of northern gannets. The noise, Élodie says, you can almost hear through the headset. Mémé's father fished these waters in a schooner out of Saint-Pierre, and she has always loved the gannets diving like arrows into the sea. A visitor-centre guide gives Élodie a fallen gannet feather. Then the route crosses the wide mouth of Placentia Bay to the Burin Peninsula.\n\n*Navigation:* fly south-west from St. John's across the Avalon at 3,000 ft to Cape St. Mary's. Stay well offshore and above 1,500 ft around the bird colony so as not to disturb it. Then cross Placentia Bay, about 45 NM of open water: wear life jackets and turn back if fog lies on the bay. Winterland's 900 m paved strip lies inland of Marystown.",
+        "uk": "**Подарунок 8 — Перо з Пташиної скелі.** На південний захід від Сент-Джонса півострів Авалон закінчується високими кручами, а біля мису Сент-Мері просто перед урвищем стоїть морський стовп Пташина скеля, білий від десятків тисяч північних олуш. Гамір, каже Елоді, чути мало не крізь навушники. Батько бабусі рибалив у цих водах на шхуні із Сен-П'єра, і вона завжди любила олуш, що стрілами пірнають у море. Екскурсовод у візит-центрі дарує Елоді обронене олушине перо. Далі маршрут перетинає широке гирло затоки Плаценція до півострова Бурин.\n\n*Навігація:* летіть із Сент-Джонса на південний захід через Авалон на 3000 футах до мису Сент-Мері. Біля пташиної колонії тримайтеся далеко від берега й вище 1500 футів, щоб не турбувати птахів. Потім перетинайте затоку Плаценція — близько 45 миль відкритої води: вдягніть рятувальні жилети й повертайте, якщо на затоці лежить туман. Тверда смуга Вінтерленда завдовжки 900 м — углиб суходолу від Меристауна."
+      }
+    },
+    {
+      "from": "CCC2",
+      "to": "LFVM",
+      "via": [
+        {
+          "name": {
+            "en": "Miquelon-Langlade and the sand isthmus",
+            "uk": "Мікелон-Лангланд і піщаний перешийок"
+          },
+          "lat": 46.9664,
+          "lon": -56.3278,
+          "q": "Q1923969"
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 9 — A stone from the isthmus.** The Burin Peninsula still remembers November 1929, when an earthquake under the Grand Banks sent a tsunami into its harbours. Today it is a quiet land of fishing towns, and from its southern hills on a clear day you can see France: the islands of Saint-Pierre and Miquelon, just across the strait. Élodie crosses to Miquelon, the larger and emptier island, where the twin islands of Miquelon and Langlade are joined by a long dune of sand, wild horses graze, and seals lie on the beaches of the lagoon. She lands at Miquelon village and picks a smooth grey stone from the beach.\n\n*Navigation:* fly south-west from Winterland over the Burin Peninsula and cross the strait (about 20 NM of water) to the sand isthmus between Langlade and Miquelon at 2,000 ft. You are entering French airspace: file and call as required. Turn north along the dune to Miquelon, a 1,000 m paved strip by the village.",
+        "uk": "**Подарунок 9 — Камінець із перешийка.** Півострів Бурин досі пам'ятає листопад 1929 року, коли землетрус під Великою Ньюфаундлендською банкою погнав у його гавані цунамі. Нині це тихий край рибальських містечок, і з його південних пагорбів у ясний день видно Францію — острови Сен-П'єр і Мікелон зовсім поруч, через протоку. Елоді перелітає на Мікелон, більший і безлюдніший острів, де острови-близнюки Мікелон і Лангланд з'єднує довга піщана дюна, пасуться дикі коні, а на пляжах лагуни вилежуються тюлені. Вона сідає біля села Мікелон і підбирає на пляжі гладенький сірий камінець.\n\n*Навігація:* летіть із Вінтерленда на південний захід над півостровом Бурин і перетинайте протоку (близько 20 миль води) до піщаного перешийка між Лангландом і Мікелоном на 2000 футах. Ви входите у французький повітряний простір: подайте план і виходьте на зв'язок, як належить. Поверніть на північ уздовж дюни до Мікелона — твердої смуги 1000 м біля села."
+      }
+    },
+    {
+      "from": "LFVM",
+      "to": "LFVP",
+      "via": [
+        {
+          "name": { "en": "Morne de la Grande Montagne", "uk": "Морн-де-ла-Гранд-Монтань" },
+          "lat": 47.0469,
+          "lon": -56.3064,
+          "q": "Q3051597"
+        },
+        {
+          "name": { "en": "Grand Colombier", "uk": "Гран-Коломб'є" },
+          "lat": 46.8227,
+          "lon": -56.1654,
+          "q": "Q1995858"
+        },
+        {
+          "name": { "en": "L'Île-aux-Marins", "uk": "Іль-о-Марен" },
+          "lat": 46.7861,
+          "lon": -56.1486,
+          "q": "Q292246"
+        }
+      ],
+      "briefing": {
+        "en": "**Gift 10 — Herself.** The last leg is short, and Élodie flies it slowly. She passes the Morne de la Grande Montagne, the highest hill of Miquelon, and follows the coast of Langlade south across the channel to Saint-Pierre. Off its northern tip lies Grand Colombier, a steep green islet where puffins nest in summer. Then comes L'Île-aux-Marins, a fishing village on its own island in front of the harbour, empty since the 1960s and kept today as a museum, its painted houses and church still standing. The town of Saint-Pierre climbs the hill opposite, with its colourful wooden houses; during American Prohibition its warehouses were full of whisky bound for the coast of New England. Élodie lands, walks to the bakery and hands Mémé a bag of nine small gifts. The tenth, Mémé says, is the granddaughter who flew them home.\n\n*Navigation:* depart Miquelon to the south, pass the Morne de la Grande Montagne on your left at 2,000 ft, and follow the east coast of Langlade across the channel. Pass Grand Colombier and L'Île-aux-Marins at 1,500 ft and land at Saint-Pierre, on the south-east of the island. Expect fog and strong crosswinds.",
+        "uk": "**Подарунок 10 — Вона сама.** Останній етап короткий, і Елоді летить його повільно. Вона минає Морн-де-ла-Гранд-Монтань, найвищий пагорб Мікелона, і вздовж берега Лангланда на південь перетинає протоку до Сен-П'єра. Біля його північного краю лежить Гран-Коломб'є — крутий зелений острівець, де влітку гніздяться тупики. Далі Іль-о-Марен — рибальське село на окремому острові перед гаванню, безлюдне з 1960-х, а нині музей, де досі стоять фарбовані будиночки й церква. Навпроти на пагорб видирається місто Сен-П'єр із барвистими дерев'яними будинками; за часів американського сухого закону його склади були повні віскі для узбережжя Нової Англії. Елоді сідає, іде пішки до пекарні й вручає бабусі торбинку з дев'ятьма маленькими подарунками. Десятий, каже бабуся, — онука, що привезла їх додому.\n\n*Навігація:* злітайте з Мікелона на південь, минайте Морн-де-ла-Гранд-Монтань ліворуч на 2000 футах і йдіть уздовж східного берега Лангланда через протоку. Минайте Гран-Коломб'є та Іль-о-Марен на 1500 футах і сідайте в Сен-П'єрі, на південному сході острова. Чекайте туману й сильного бічного вітру."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Harbour_Grace_Airport"]
+}
