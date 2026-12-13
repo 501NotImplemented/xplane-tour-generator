@@ -8,13 +8,21 @@
  * cannot build (an airport X-Plane does not have) is tried again on the next
  * start.
  */
+import { createHash } from 'node:crypto';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { AircraftClassId, FlightRules, TourLimit, WaypointAction } from '@xtour/core';
 import type { LnmplnPlan, LnmplnPoint } from '@xtour/core';
-import { readMarker, writeMarker } from './built-in-grand-tours';
 import type { TourApi } from './tour-api';
+import {
+  readWorldMarker,
+  shippedUnchanged,
+  textFingerprint,
+  writeWorldMarker,
+  type PreviousTexts,
+  type WorldMarker,
+} from './world-tour-texts';
 
 /** The tags every World VFR tour carries, to find and filter them in the library. */
 export const WorldTourTag = {
@@ -177,8 +185,60 @@ export const worldTourTags = (tour: WorldTour): string[] =>
     ...tour.countries.map((code) => `country-${code.toLowerCase()}`),
   ].slice(0, TourLimit.maxTags);
 
+/** A fingerprint of a shipped tour's texts: changes when a new version rewrites them. */
+export const shippedFingerprint = (tour: WorldTour): string =>
+  createHash('sha256')
+    .update(
+      JSON.stringify([
+        tour.title,
+        tour.summary,
+        tour.story,
+        tour.legs.map((leg) => [leg.briefing, leg.via]),
+      ]),
+    )
+    .digest('hex');
+
+/** Writes a tour's words into a saved tour: name, description, story, legs' briefings and points. */
+async function writeTexts(
+  api: TourApi,
+  id: string,
+  tour: WorldTour,
+  language: string,
+): Promise<string> {
+  const { tour: written } = await api.updateTour({
+    id,
+    name: inLanguage(tour.title, language).slice(0, TourLimit.maxNameLength),
+    description: inLanguage(tour.summary, language).slice(0, TourLimit.maxDescriptionLength),
+    tags: worldTourTags(tour),
+    authorName: WorldTourAuthor,
+    briefings: Object.fromEntries(
+      Object.keys(tour.story).map((code) => [
+        code,
+        { title: inLanguage(tour.title, code), text: inLanguage(tour.story, code) },
+      ]),
+    ),
+    legs: tour.legs.map((leg, index) => ({
+      index,
+      waypoints: worldLegWaypoints(leg, language),
+      booklet: leg.briefing,
+    })),
+  });
+  return textFingerprint(written);
+}
+
+/** What the marker keeps of a tour just written. */
+const recordOf = (tourId: string, texts: string, tour: WorldTour) => ({
+  tourId,
+  texts,
+  shipped: shippedFingerprint(tour),
+});
+
 /** Saves one tour with its texts; on a failure, removes what was saved. */
-async function addOne(api: TourApi, tour: WorldTour, language: string): Promise<string> {
+async function addOne(
+  api: TourApi,
+  tour: WorldTour,
+  language: string,
+): Promise<{ id: string; texts: string }> {
   const name = inLanguage(tour.title, language).slice(0, TourLimit.maxNameLength);
   const { tour: saved } = await api.importPlans({
     name,
@@ -190,24 +250,8 @@ async function addOne(api: TourApi, tour: WorldTour, language: string): Promise<
     })),
   });
   try {
-    const languages = Object.keys(tour.story);
-    await api.updateTour({
-      id: saved.id,
-      tags: worldTourTags(tour),
-      authorName: WorldTourAuthor,
-      briefings: Object.fromEntries(
-        languages.map((code) => [
-          code,
-          { title: inLanguage(tour.title, code), text: inLanguage(tour.story, code) },
-        ]),
-      ),
-      legs: tour.legs.map((leg, index) => ({
-        index,
-        waypoints: worldLegWaypoints(leg, language),
-        booklet: leg.briefing,
-      })),
-    });
-    return saved.id;
+    const texts = await writeTexts(api, saved.id, tour, language);
+    return { id: saved.id, texts };
   } catch (error) {
     await api.removeTour({ id: saved.id }).catch(() => undefined);
     throw error;
@@ -245,7 +289,8 @@ export async function addBuiltInWorldTours(
   language: string,
   report?: WorldToursProgressReport,
 ): Promise<BuiltInWorldToursResult> {
-  const done = await readMarker(markerFile);
+  const marker = await readWorldMarker(markerFile);
+  const done = marker.added;
   const pending = tours.filter((tour) => !done.has(tour.id));
   const added: string[] = [];
   const failed: { id: string; reason: string }[] = [];
@@ -253,7 +298,7 @@ export async function addBuiltInWorldTours(
   // The marker is written batch by batch, so tours added before the app is
   // closed half way are not added twice at the next start.
   const flush = async (handled: number, finished: boolean): Promise<void> => {
-    if (batch.length > 0) await writeMarker(markerFile, done);
+    if (batch.length > 0) await writeWorldMarker(markerFile, marker);
     report?.({ done: handled, total: pending.length, added: batch, finished });
     batch = [];
   };
@@ -261,8 +306,9 @@ export async function addBuiltInWorldTours(
   report?.({ done: 0, total: pending.length, added: [], finished: false });
   for (const [index, tour] of pending.entries()) {
     try {
-      await addOne(api, tour, language);
+      const saved = await addOne(api, tour, language);
       done.add(tour.id);
+      marker.tours.set(tour.id, recordOf(saved.id, saved.texts, tour));
       added.push(tour.id);
       batch.push(tour.id);
     } catch (error) {
@@ -273,4 +319,75 @@ export async function addBuiltInWorldTours(
     else if (handled % WorldToursBatch === 0) await flush(handled, false);
   }
   return { added, failed };
+}
+
+export interface WorldTextsRefreshed {
+  /** The tours given the texts of this version. */
+  readonly updated: readonly string[];
+  /** Those the pilot has edited: their words are kept. */
+  readonly edited: readonly string[];
+}
+
+/** The airports of a tour, in order, as one key. */
+const routeKey = (idents: readonly (string | undefined)[]): string => idents.join(' ');
+
+/** The library's World VFR tours by their airports: how tours added by 0.9.6–0.9.7 are found. */
+async function addedByRoute(api: TourApi): Promise<Map<string, string>> {
+  const byRoute = new Map<string, string>();
+  const { tours } = await api.listTours({ tag: WorldTourTag.series });
+  for (const summary of tours) {
+    const { tour: saved } = await api.getTour({ id: summary.id });
+    byRoute.set(routeKey(saved.stops.map((stop) => stop.ident)), saved.id);
+  }
+  return byRoute;
+}
+
+/**
+ * Gives the World VFR tours in the library the texts of this version, where
+ * they changed and the pilot has not edited the tour's words.
+ */
+export async function refreshWorldTourTexts(
+  api: TourApi,
+  tours: readonly WorldTour[],
+  markerFile: string,
+  language: string,
+  previous: ReadonlyMap<string, PreviousTexts>,
+): Promise<WorldTextsRefreshed> {
+  const marker: WorldMarker = await readWorldMarker(markerFile);
+  const updated: string[] = [];
+  const edited: string[] = [];
+  let changed = false;
+  let byRoute: Map<string, string> | undefined;
+  for (const tour of tours) {
+    if (!marker.added.has(tour.id)) continue;
+    const record = marker.tours.get(tour.id);
+    if (record?.shipped === shippedFingerprint(tour)) continue;
+    byRoute ??= record === undefined ? await addedByRoute(api) : undefined;
+    const tourId =
+      record?.tourId ??
+      byRoute?.get(routeKey([tour.legs[0]?.from, ...tour.legs.map((leg) => leg.to)]));
+    if (tourId === undefined) continue;
+    let saved;
+    try {
+      saved = (await api.getTour({ id: tourId })).tour;
+    } catch {
+      continue; // Deleted by the pilot.
+    }
+    const untouched =
+      record === undefined
+        ? shippedUnchanged(saved, previous.get(tour.id))
+        : record.texts === textFingerprint(saved);
+    if (!untouched) {
+      edited.push(tour.id);
+      marker.tours.set(tour.id, { ...recordOf(tourId, textFingerprint(saved), tour), texts: '' });
+      changed = true;
+      continue;
+    }
+    const texts = await writeTexts(api, tourId, tour, language);
+    marker.tours.set(tour.id, recordOf(tourId, texts, tour));
+    updated.push(tour.id);
+    changed = true;
+  }
+  if (changed) await writeWorldMarker(markerFile, marker);
+  return { updated, edited };
 }

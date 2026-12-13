@@ -61,6 +61,8 @@ import {
   addTestTours,
   addBuiltInGrandTours,
   addBuiltInWorldTours,
+  readPreviousTexts,
+  refreshWorldTourTexts,
   readWorldTours,
   localizeTestTours,
   airportAboutLookup,
@@ -445,6 +447,23 @@ async function main(): Promise<void> {
         }
         if (world.added.length > 0) {
           logger.info({ added: world.added.length }, 'world tours added');
+        }
+        // Better texts in a new version reach the tours the pilot has not edited.
+        const refreshed = await refreshWorldTourTexts(
+          testTourApi,
+          worldTours,
+          path.join(directories.data, FileName.builtInWorldTours),
+          settings.ui.language,
+          await readPreviousTexts(path.join(assets.worldTours, 'previous', '0.9.6.json')),
+        );
+        if (refreshed.updated.length > 0 || refreshed.edited.length > 0) {
+          logger.info(
+            { updated: refreshed.updated.length, kept: refreshed.edited },
+            'world tour texts refreshed',
+          );
+        }
+        if (refreshed.updated.length > 0) {
+          events.broadcast(ServerEvent.toursChanged, { changed: refreshed.updated });
         }
       } catch (error) {
         logger.error({ err: error }, 'world tours could not be added');
