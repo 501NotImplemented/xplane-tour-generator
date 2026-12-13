@@ -91,6 +91,7 @@ import {
   TourFormat,
   routeContext,
   tourFms,
+  type IcaoCodeOf,
   tourFromCandidate,
   tourLnmpln,
   parsePlanFile,
@@ -1870,7 +1871,7 @@ export class TourApi {
     await mkdir(folder, { recursive: true });
     const files: string[] = [];
     // FMS files are made from the tour each time: writing one again is safe.
-    for (const plan of tourFms(tour, fileSlug(tour.name), this.now())) {
+    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), this.icaoOf)) {
       const file = path.join(folder, plan.name);
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
@@ -5050,6 +5051,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       bytes: writePackage(tour, {
         now,
         cycleAt: now,
+        icaoOf: this.icaoOf,
         ...(tour.cover
           ? await this.library()
               .readCover(tour.id, tour.cover.mediaType)
@@ -5312,6 +5314,9 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     });
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
   }
+
+  /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
+  private readonly icaoOf: IcaoCodeOf = (ident) => this.options.airports.airport(ident)?.icaoCode;
 
   /** Where a tour's Little Navmap plans go: a folder per tour. */
   private async plansFolder(tour: Tour, folder?: string): Promise<string> {

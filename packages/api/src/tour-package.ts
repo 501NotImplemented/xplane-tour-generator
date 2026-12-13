@@ -18,6 +18,7 @@ import {
   CoverFormat,
   fileSlug,
   tourFms,
+  type IcaoCodeOf,
   tourLnmpln,
   withoutTestFlight,
   type CoverMediaType,
@@ -116,6 +117,8 @@ export interface PackageOptions {
   readonly now: Date;
   /** Date the FMS plans take their AIRAC cycle from. */
   readonly cycleAt: Date;
+  /** Airports' ICAO codes, for the FMS plans of fields without an ICAO ident. */
+  readonly icaoOf?: IcaoCodeOf;
   /** The author's cover image, packed as `media/cover.<extension>`. */
   readonly cover?: { readonly mediaType: CoverMediaType; readonly bytes: Uint8Array };
 }
@@ -134,7 +137,7 @@ export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
   if (options.cover !== undefined) {
     files[coverPackageName(options.cover.mediaType)] = options.cover.bytes;
   }
-  for (const plan of tourFms(tour, slug, options.cycleAt)) {
+  for (const plan of tourFms(tour, slug, options.cycleAt, options.icaoOf)) {
     files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
   }
   for (const plan of tourLnmpln(tour, slug, options.now)) {

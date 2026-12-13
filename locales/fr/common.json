@@ -813,6 +813,12 @@
     "fly": "Démarrer le vol",
     "loading": "Lecture de l'aéroport…",
     "waiting": "X-Plane charge le vol…",
+    "active": {
+      "taxi-out": "L'avion roule : un vol est en cours. Commencer l'étape y met fin, et il est enregistré comme interrompu.",
+      "airborne": "L'avion est en l'air : un vol est en cours. Commencer l'étape y met fin, et il est enregistré comme interrompu, non comme effectué.",
+      "landing-roll": "L'avion vient d'atterrir et roule encore. Laissez-le s'arrêter d'abord pour que le vol soit enregistré comme effectué ; commencer l'étape maintenant le termine comme interrompu."
+    },
+    "activeConfirm": "Mettre fin au vol en cours et commencer l'étape",
     "started": "Nouveau vol à {{from}}, {{start}}. {{from}} → {{to}} est dans le FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane n'a pas accepté le vol. Son Log.txt en donne la raison, dans les lignes commençant par « XTourGenerator ».",
@@ -850,7 +856,8 @@
     "bad-series": "Impossible de créer la série : il faut un pays, une base avec un rayon, ou des aéroports de départ.",
     "no-navdata": "Les données de navigation d'X-Plane (earth_awy.dat, CIFP) sont introuvables : indiquez le dossier d'X-Plane dans Paramètres.",
     "no-airline-routes": "Les données ouvertes n’ont aucune route pour cette compagnie : aucun de ses vols n’a encore été enregistré. Choisissez une autre compagnie, ou indiquez vous-même ses routes dans « Vos propres routes » sous la liste.",
-    "no-schedules": "Ces fichiers ne contiennent pas d'horaires : choisissez l'archive de Random Flight Database (Random Flight Database.zip) ou sa Database.db, ou un dossier de listes de vols OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Ces fichiers ne contiennent pas d'horaires : choisissez l'archive de Random Flight Database (Random Flight Database.zip) ou sa Database.db, ou un dossier de listes de vols OpenSky (flightlist_….csv.gz).",
+    "active-flight": "Un vol est en cours dans X-Plane. Terminez-le d'abord, ou confirmez qu'il doit prendre fin."
   },
   "testTours": {
     "alaska": "Une boucle d'étapes courtes depuis Merrill Field, Anchorage, en monomoteur à pistons à la mi-janvier. Les aérodromes sont très éloignés, beaucoup ont des pistes en gravier, et certaines étapes n'ont aucun aérodrome de dégagement à portée : vérifiez le carburant avant chaque étape. Le jour ne dure qu'environ six heures, alors partez tôt à chaque étape.",
