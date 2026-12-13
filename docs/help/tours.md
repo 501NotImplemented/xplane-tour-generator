@@ -61,6 +61,11 @@ list.
 - **Overview** has the route, the aircraft class, the legs with distance,
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.
+  An opened leg draws the ground along it against the planned altitude
+  and warns when that altitude clears the highest ground by less than
+  1,000 ft, or lies below it, with the lowest altitude that clears it.
+  The suggested VFR altitude knows only the two airports: in the hills,
+  check it here and on the chart.
 - **Edit** changes stops, legs, the aircraft and the tour's rules, and
   adds a briefing, a cover photo and recommended scenery for others. The
   details save by themselves a moment after you stop typing; **Saved**

@@ -1548,6 +1548,7 @@ export const CommonKey = {
   terrainHighest: 'terrain.highest',
   terrainPlanned: 'terrain.planned',
   terrainLow: 'terrain.low',
+  terrainBelow: 'terrain.below',
   terrainSource: 'terrain.source',
   terrainFailed: 'terrain.failed',
   logbookLandingStars: 'logbook.landingStars',

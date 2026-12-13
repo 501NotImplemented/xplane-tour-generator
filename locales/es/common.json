@@ -2328,7 +2328,8 @@
     "title": "Terreno a lo largo del tramo",
     "highest": "Terreno más alto: {{feet, number}} ft, a {{distance}} NM de {{from}}.",
     "planned": "Altitud prevista: {{feet, number}} ft.",
-    "low": "La altitud prevista está a menos de 1000 ft sobre el terreno más alto del recorrido.",
+    "low": "La altitud prevista está a menos de 1000 ft sobre el terreno más alto del recorrido: vuele al menos a {{feet, number}} ft.",
+    "below": "La altitud prevista está por debajo del terreno más alto del recorrido: suba al menos a {{feet, number}} ft o rodee el terreno elevado.",
     "source": "Alturas:",
     "failed": "No se pudo cargar el terreno a lo largo del tramo."
   },

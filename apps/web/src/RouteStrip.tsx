@@ -3,7 +3,7 @@
  * ground under an opened leg from the departure to the destination, the
  * planned altitude, and the leg's sights as ticks where they are passed,
  * with the highest ground named and a warning when the planned altitude
- * clears it by less than 1,000 ft.
+ * clears it by less than 1,000 ft, or does not clear it at all.
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -11,6 +11,24 @@ import { CommonKey, TerrainSource, type RouteStrip as Strip, type Sight } from '
 import { api } from './api-client';
 import { StripSize } from './route-strip.constants';
 import type { Loading } from './LegSights';
+
+const RoundUpFeet = 100;
+
+/**
+ * How the planned altitude stands against the highest ground: below it (a
+ * leg into the hills), less than `StripSize.clearanceFeet` over it, or
+ * clear. `minimumFeet` is the lowest altitude that clears it, rounded up to
+ * a hundred feet.
+ */
+export function terrainClearance(
+  plannedFeet: number | undefined,
+  highestFeet: number,
+): { kind: 'below' | 'low'; minimumFeet: number } | { kind: 'clear' } {
+  const minimumFeet =
+    Math.ceil((highestFeet + StripSize.clearanceFeet) / RoundUpFeet) * RoundUpFeet;
+  if (plannedFeet === undefined || plannedFeet >= minimumFeet) return { kind: 'clear' };
+  return { kind: plannedFeet <= highestFeet ? 'below' : 'low', minimumFeet };
+}
 
 /** The ground as a closed outline, and where a height lies in the drawing. */
 export function stripShape(strip: Strip, plannedFeet: number | undefined) {
@@ -85,9 +103,8 @@ export function RouteStripView({
   if (strip === 'loading' || strip === null) return null;
   if (strip === 'failed') return <p className="muted small">{t(CommonKey.terrainFailed)}</p>;
   const { path, x, y } = stripShape(strip, plannedFeet);
-  const low =
-    plannedFeet !== undefined &&
-    plannedFeet < strip.highest.elevationFeet + StripSize.clearanceFeet;
+  const clearance = terrainClearance(plannedFeet, strip.highest.elevationFeet);
+  const low = clearance.kind !== 'clear';
   return (
     <section className="route-strip">
       {heading}
@@ -137,7 +154,13 @@ export function RouteStripView({
         })}
         {plannedFeet !== undefined && ` ${t(CommonKey.terrainPlanned, { feet: plannedFeet })}`}
       </p>
-      {low && <p className="warning-text small">{t(CommonKey.terrainLow)}</p>}
+      {clearance.kind !== 'clear' && (
+        <p className="warning-text small" role="alert">
+          {t(clearance.kind === 'below' ? CommonKey.terrainBelow : CommonKey.terrainLow, {
+            feet: clearance.minimumFeet,
+          })}
+        </p>
+      )}
       <p className="muted small">
         {t(CommonKey.terrainSource)}{' '}
         <a href={TerrainSource.url} target="_blank" rel="noreferrer">

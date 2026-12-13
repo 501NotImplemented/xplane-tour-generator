@@ -2381,7 +2381,8 @@
     "title": "Teren wzdłuż etapu",
     "highest": "Najwyższy teren: {{feet, number}} ft, {{distance}} NM od {{from}}.",
     "planned": "Planowana wysokość: {{feet, number}} ft.",
-    "low": "Planowana wysokość jest mniej niż 1000 ft nad najwyższym terenem na trasie.",
+    "low": "Planowana wysokość jest mniej niż 1000 ft nad najwyższym terenem na trasie: leć co najmniej na {{feet, number}} ft.",
+    "below": "Planowana wysokość jest poniżej najwyższego terenu na trasie: wznieś się co najmniej na {{feet, number}} ft albo omiń wysoki teren.",
     "source": "Wysokości:",
     "failed": "Nie udało się wczytać terenu wzdłuż etapu."
   },

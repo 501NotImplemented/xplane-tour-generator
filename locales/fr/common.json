@@ -2328,7 +2328,8 @@
     "title": "Relief le long de l’étape",
     "highest": "Point le plus haut : {{feet, number}} ft, à {{distance}} NM de {{from}}.",
     "planned": "Altitude prévue : {{feet, number}} ft.",
-    "low": "L’altitude prévue est inférieure à 1 000 ft au-dessus du point le plus haut du trajet.",
+    "low": "L’altitude prévue est inférieure à 1 000 ft au-dessus du point le plus haut du trajet : volez à au moins {{feet, number}} ft.",
+    "below": "L’altitude prévue est sous le point le plus haut du trajet : montez à au moins {{feet, number}} ft ou contournez le relief.",
     "source": "Altitudes :",
     "failed": "Impossible de charger le relief le long de l’étape."
   },

@@ -2328,7 +2328,8 @@
     "title": "Terreno lungo la tratta",
     "highest": "Terreno più alto: {{feet, number}} ft, a {{distance}} NM da {{from}}.",
     "planned": "Quota pianificata: {{feet, number}} ft.",
-    "low": "La quota pianificata è a meno di 1.000 ft sopra il terreno più alto lungo il percorso.",
+    "low": "La quota pianificata è a meno di 1.000 ft sopra il terreno più alto lungo il percorso: volate ad almeno {{feet, number}} ft.",
+    "below": "La quota pianificata è sotto il terreno più alto lungo il percorso: salite ad almeno {{feet, number}} ft o aggirate i rilievi.",
     "source": "Altezze:",
     "failed": "Impossibile caricare il terreno lungo la tratta."
   },

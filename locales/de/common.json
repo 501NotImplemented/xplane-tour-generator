@@ -2277,7 +2277,8 @@
     "title": "Gelände entlang der Etappe",
     "highest": "Höchstes Gelände: {{feet, number}} ft, {{distance}} NM von {{from}}.",
     "planned": "Geplante Höhe: {{feet, number}} ft.",
-    "low": "Die geplante Höhe liegt weniger als 1.000 ft über dem höchsten Gelände auf der Strecke.",
+    "low": "Die geplante Höhe liegt weniger als 1.000 ft über dem höchsten Gelände auf der Strecke: fliegen Sie mindestens {{feet, number}} ft.",
+    "below": "Die geplante Höhe liegt unter dem höchsten Gelände auf der Strecke: steigen Sie auf mindestens {{feet, number}} ft oder umfliegen Sie das hohe Gelände.",
     "source": "Höhen:",
     "failed": "Das Gelände entlang der Etappe konnte nicht geladen werden."
   },
