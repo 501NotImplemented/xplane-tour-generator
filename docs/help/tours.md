@@ -12,6 +12,9 @@ tours** and **Catalog**.
 
 ![Tours: the list with its filters](images/tabs/tours-tours.jpg)
 
+- When the app starts, a line with a spinner shows while the library is
+  being read; in a library of a few thousand tours that takes a few
+  seconds the first time.
 - **Search** by name, ICAO code, airport, author or description.
   **Favorites only**, **For my aircraft** and **Only on the map** narrow
   the list down.

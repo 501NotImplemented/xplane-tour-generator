@@ -6,6 +6,10 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.8
 
+- The tour list opens faster in a large library: the app remembers what it
+  read of each tour and reads a file again only after it changed. Until
+  the list is in, a line with a spinner says it is being read, instead of
+  counts of 0.
 - The tray icon's helper, XTourTray.exe, now comes in the archive beside
   XTourGenerator.exe instead of inside it: the program no longer writes a
   program to disk and starts it, which ESET took for a trojan
