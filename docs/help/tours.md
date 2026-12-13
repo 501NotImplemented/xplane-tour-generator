@@ -12,16 +12,28 @@ tours** and **Catalog**.
 
 ![Tours: the list with its filters](images/tabs/tours-tours.jpg)
 
+- When the app starts, a line with a spinner shows while the library is
+  being read; in a library of a few thousand tours that takes a few
+  seconds the first time.
 - **Search** by name, ICAO code, airport, author or description.
   **Favorites only**, **For my aircraft** and **Only on the map** narrow
   the list down.
 - **All**, **Mine**, **Community**, **Examples** and **World VFR** say
   whose tours to show. Examples are the test tours the app adds by itself
-  once the airports are read. World VFR are the 193 VFR tours that come
-  with the app, at least one for every country X-Plane has an airfield
-  in: each a story told leg by leg, with sights on the way and briefings
-  in English and Ukrainian. They are added once; a deleted one does not
-  come back.
+  once the airports are read. World VFR are the 238 VFR tours that come
+  with the app: at least one for every country X-Plane has an airfield
+  in, and themed tours along a route or of a subject (Route 66, coast to
+  coast, the Aéropostale line, the Danube, castles of the Loire or of
+  Podillia), some of them 20 to 50 legs long. Most are loops that come
+  back to the airfield they start from by another way. Each has a briefing
+  for every leg in English and Ukrainian: the sights below, the real
+  aviation history of the places, and where to fly. A newer version of the
+  app brings newer texts and routes to the tours you have not changed (a
+  tour whose route changed is replaced; the old one goes to the trash); a
+  tour you edited, or have begun to fly, stays as it is. They are added once, at the first start after
+  an update, which takes a minute: a line above the list shows how many
+  are in, and the list fills as they come. A deleted one does not come
+  back.
 - Filters by continent, country, route type, aircraft type, status,
   legs, days and total distance. Each filter shows how many tours it
   keeps.

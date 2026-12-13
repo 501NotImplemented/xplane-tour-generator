@@ -1,0 +1,277 @@
+{
+  "id": "world-vfr-cl-carretera-austral",
+  "countries": ["CL", "AR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "Chile: The Carretera Austral and Patagonia to the Beagle Channel",
+    "uk": "Чилі: Карретера-Аустраль і Патагонія до протоки Бігл"
+  },
+  "summary": {
+    "en": "Thirteen legs from Puerto Montt to Puerto Williams: the whole Carretera Austral by bush strips past Hornopirén, Chaitén, Laguna San Rafael, Tortel and Villa O'Higgins, then Fitz Roy, the Perito Moreno glacier, Torres del Paine, Punta Arenas and Tierra del Fuego.",
+    "uk": "Тринадцять етапів від Пуерто-Монта до Пуерто-Вільямса: уся Карретера-Аустраль ґрунтовими смугами повз Орнопірен, Чайтен, лагуну Сан-Рафаель, Тортель і Вілья-О’Хіґґінс, а далі Фіцрой, льодовик Періто-Морено, Торрес-дель-Пайне, Пунта-Аренас і Вогняна Земля."
+  },
+  "story": {
+    "en": "The Carretera Austral, Chile's Route 7, runs for more than 1,200 km from Puerto Montt to Villa O'Higgins through a land of fjords, rainforest, volcanoes and ice. Construction began in 1976, and the road reached Villa O'Higgins only some twenty years later; even now three of its sections are linked by ferries. Before it was built, many settlements of Aysén could be reached only by sea or by small aircraft, and the short strips beside farms and fishing villages along this route are still in use.\n\nThis tour follows the road from end to end, landing on those strips: past the volcanoes of Hornopirén and Chaitén, whose eruption in 2008 forced the town to be evacuated, through La Junta and Puyuhuapi to Puerto Aysén, out to the tidewater glacier of Laguna San Rafael and back across the Andes by the Exploradores valley. Further south it follows the Río Baker to Caleta Tortel, a village of wooden boardwalks without streets, and ends the road at Villa O'Higgins.\n\nSouth of there no road crosses the Southern Patagonian Ice Field, so the tour does the same as travellers do: it crosses into Argentina past Fitz Roy to El Calafate and returns to Chile at Puerto Natales. Over the Brazo Rico near the Perito Moreno glacier the German aviator Gunther Plüschow, who in 1928–29 made some of the first flights over the Cordillera Darwin and the Torres del Paine from his base at Punta Arenas, was killed with his engineer Ernst Dreblow in January 1931.\n\nThe last legs pass the Torres del Paine and the Cueva del Milodón, reach Punta Arenas on the Strait of Magellan, cross Tierra del Fuego and the Cordillera Darwin, and end on the Beagle Channel at Puerto Williams, one of the southernmost towns in the world.\n\nMost strips are short and unpaved, the weather changes fast and the wind can be very strong. Fly with good reserves and turn back early when cloud lowers in the fjords.",
+    "uk": "Карретера-Аустраль, чилійська траса 7, тягнеться понад 1200 км від Пуерто-Монта до Вілья-О’Хіґґінса краєм фіордів, дощових лісів, вулканів і криги. Її почали будувати 1976 року, а до Вілья-О’Хіґґінса вона дійшла лише років через двадцять; навіть тепер три її ділянки з’єднують пороми. До її появи до багатьох поселень Айсену можна було дістатися лише морем або невеликим літаком, і короткі смуги біля ферм і рибальських сіл уздовж цього маршруту досі діють.\n\nЦей тур проходить дорогу від краю до краю, сідаючи на тих смугах: повз вулкани Орнопірен і Чайтен, виверження якого 2008 року змусило евакуювати місто, через Ла-Хунту й Пуюуапі до Пуерто-Айсена, до льодовика лагуни Сан-Рафаель, що сповзає в море, і назад через Анди долиною Есплорадорес. Далі на південь він іде вздовж річки Бейкер до Калета-Тортеля — села дерев’яних помостів без вулиць — і закінчує дорогу у Вілья-О’Хіґґінсі.\n\nПівденніше жодна дорога не перетинає Південне Патагонське крижане поле, тож тур робить те саме, що й мандрівники: перетинає кордон з Аргентиною повз Фіцрой до Ель-Калафате й повертається до Чилі в Пуерто-Наталесі. Над затокою Брасо-Ріко біля льодовика Періто-Морено в січні 1931 року разом із механіком Ернстом Дребловом загинув німецький льотчик Гюнтер Плюшов, який у 1928–1929 роках із бази в Пунта-Аренасі здійснив одні з перших польотів над Кордильєрою Дарвіна й Торрес-дель-Пайне.\n\nОстанні етапи проходять повз Торрес-дель-Пайне й печеру Мілодона, досягають Пунта-Аренаса на Магеллановій протоці, перетинають Вогняну Землю й Кордильєру Дарвіна і закінчуються на протоці Бігл у Пуерто-Вільямсі — одному з найпівденніших міст світу.\n\nБільшість смуг короткі й ґрунтові, погода змінюється швидко, а вітер буває дуже сильним. Летіть із добрим запасом пального й повертайте завчасно, коли у фіордах опускаються хмари."
+  },
+  "legs": [
+    {
+      "from": "SCPF",
+      "to": "SCRN",
+      "via": [
+        {
+          "name": { "en": "Yate volcano", "uk": "Вулкан Яте" },
+          "lat": -41.759,
+          "lon": -72.4,
+          "q": "Q1586649"
+        },
+        {
+          "name": { "en": "Hornopirén volcano", "uk": "Вулкан Орнопірен" },
+          "lat": -41.874,
+          "lon": -72.431,
+          "q": "Q1628555"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Reloncaví Sound to Hornopirén.** The Carretera Austral begins in Puerto Montt and runs south-east along the shore of the Reloncaví Sound to the first ferry at La Arena. The flight crosses the sound and the mouth of the Reloncaví estuary, a long fjord reaching into the mountains, then passes beside two volcanoes covered in rainforest and snow: the Yate, with its hanging glaciers, and the neat cone of Hornopirén. Below lies the village of Hornopirén at the head of a bay, where the road waits for the ferry south to Caleta Gonzalo.\n\n*Navigation:* depart Marcel Marchant to the south-east, staying clear of the Puerto Montt control zone. Cross the sound at 3,500 ft and keep the volcanoes on your left, well clear of their slopes. Río Negro strip, at Hornopirén, is 717 m paved with hills close by; rain and low cloud are common.",
+        "uk": "**Етап 1 — Затока Релонкаві до Орнопірена.** Карретера-Аустраль починається в Пуерто-Монті й іде на південний схід берегом затоки Релонкаві до першого порому в Ла-Арені. Політ перетинає затоку й гирло естуарію Релонкаві — довгого фіорду, що врізається в гори, — і минає два вулкани, вкриті дощовим лісом і снігом: Яте з висячими льодовиками та рівний конус Орнопірена. Внизу на краю бухти лежить село Орнопірен, де дорога чекає порому на південь до Калета-Гонсало.\n\n*Навігація:* вилітайте з Марсель-Маршана на південний схід, оминаючи контрольовану зону Пуерто-Монта. Перетинайте затоку на 3500 футах, тримаючи вулкани ліворуч і далеко від їхніх схилів. Смуга Ріо-Негро в Орнопірені — 717 м із твердим покриттям, поруч пагорби; дощ і низька хмарність тут звичні."
+      }
+    },
+    {
+      "from": "SCRN",
+      "to": "SCUI",
+      "via": [
+        {
+          "name": { "en": "Huequi volcano", "uk": "Вулкан Уекі" },
+          "lat": -42.377,
+          "lon": -72.578,
+          "q": "Q3066185"
+        },
+        {
+          "name": { "en": "Caleta Gonzalo", "uk": "Калета-Гонсало" },
+          "lat": -42.56,
+          "lon": -72.6
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Comau fjord and Pumalín.** South of Hornopirén there is no road along the coast: cars take a ferry through the fjords to Caleta Gonzalo. The flight follows the same water south, past the Huequi peninsula and its volcano, over the deep Comau fjord with waterfalls dropping from its walls. Caleta Gonzalo lies at the head of the Reñihué fjord, the entrance to Pumalín Park, a large protected area of temperate rainforest with ancient alerce trees. From here the Carretera Austral runs south through the forest to Chaitén.\n\n*Navigation:* fly south at 3,500 ft over the water, keeping the fjord walls on both sides in sight; the peaks reach 2,000 m. Pass the Huequi volcano on your left, then Caleta Gonzalo, and follow the road south to the Pumalín strip: 658 m unpaved, so plan a short-field landing.",
+        "uk": "**Етап 2 — Фіорд Комау й Пумалін.** На південь від Орнопірена вздовж узбережжя доріг немає: машини пливуть поромом фіордами до Калета-Гонсало. Політ іде на південь тією ж водою повз півострів Уекі з його вулканом, над глибоким фіордом Комау, з урвищ якого спадають водоспади. Калета-Гонсало лежить на краю фіорду Реньїуе біля входу в парк Пумалін — великий заповідник помірного дощового лісу з давніми деревами алерсе. Звідси Карретера-Аустраль іде лісом на південь до Чайтена.\n\n*Навігація:* летіть на південь на 3500 футах над водою, не втрачаючи з поля зору стіни фіорду обабіч: вершини сягають 2000 м. Обійдіть вулкан Уекі ліворуч, тоді Калета-Гонсало, і йдіть дорогою на південь до смуги Пумалін: ґрунтова, 658 м, тож плануйте посадку на коротку смугу."
+      }
+    },
+    {
+      "from": "SCUI",
+      "to": "SCLJ",
+      "via": [
+        {
+          "name": { "en": "Chaitén volcano", "uk": "Вулкан Чайтен" },
+          "lat": -42.833,
+          "lon": -72.646,
+          "q": "Q152380"
+        },
+        {
+          "name": { "en": "Corcovado volcano", "uk": "Вулкан Корковадо" },
+          "lat": -43.193,
+          "lon": -72.793,
+          "q": "Q248276"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Chaitén and the Corcovado to La Junta.** The Chaitén volcano, low and inconspicuous, erupted without warning in May 2008 after thousands of years of quiet; the town of Chaitén was evacuated and partly buried by mud carried down the river, and its grey dome and dead forest are still clear from the air. South of it rises the sharp cone of the Corcovado, in a national park of forest and lakes. The Carretera Austral runs inland past Lake Yelcho and Villa Santa Lucía, and reaches La Junta, where the Río Palena meets the Río Rosselot.\n\n*Navigation:* pass the volcano at 4,500 ft, at least a mile from the dome. Continue south, keeping the Corcovado on your right, then turn south-east up the Palena valley to La Junta. The strip is 895 m unpaved, beside the village and the river; peaks of 2,000 m rise close around.",
+        "uk": "**Етап 3 — Чайтен і Корковадо до Ла-Хунти.** Невисокий і непримітний вулкан Чайтен у травні 2008 року після тисячоліть спокою вибухнув без попередження; місто Чайтен евакуювали, і його частково засипало грязюкою, яку принесла річка, а сірий купол і мертвий ліс добре видно з повітря й досі. На південь від нього здіймається гострий конус Корковадо в національному парку лісів і озер. Карретера-Аустраль іде вглиб суходолу повз озеро Єльчо й Вілья-Санта-Лусію і доходить до Ла-Хунти, де річка Палена зливається з Росселотом.\n\n*Навігація:* обійдіть вулкан на 4500 футах щонайменше за милю від купола. Летіть далі на південь, тримаючи Корковадо праворуч, тоді повертайте на південний схід долиною Палени до Ла-Хунти. Ґрунтова смуга 895 м біля села й річки; довкола близько стоять вершини до 2000 м."
+      }
+    },
+    {
+      "from": "SCLJ",
+      "to": "SCAS",
+      "via": [
+        { "airport": "SCPH", "action": "low-pass", "lat": -44.3833, "lon": -72.5936 },
+        { "airport": "SCPK", "action": "low-pass", "lat": -44.7586, "lon": -72.6981 }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Puyuhuapi and Puerto Cisnes to Puerto Aysén.** From La Junta the Carretera Austral follows the Puyuhuapi fjord, where German-speaking settlers founded the village of Puyuhuapi in 1935; hot springs lie across the water. East of the road the Queulat National Park climbs to glaciers. The flight then follows the Puyuhuapi channel to Puerto Cisnes, a fishing village at the mouth of the Río Cisnes, and crosses the forested ranges towards the Aysén fjord. Puerto Aysén, on its river, was the main port of the region until silting moved the shipping to Puerto Chacabuco.\n\n*Navigation:* follow the valley south at 3,500 ft to Puyuhuapi and make a low pass; then follow the channel south-west to Puerto Cisnes for a second low pass. Climb to 5,500 ft and head south across the ranges to Puerto Aysén: 1,301 m paved runway, close to the town.",
+        "uk": "**Етап 4 — Пуюуапі й Пуерто-Сіснес до Пуерто-Айсена.** Від Ла-Хунти Карретера-Аустраль іде вздовж фіорду Пуюуапі, де 1935 року німецькомовні поселенці заснували село Пуюуапі; на тому боці води б’ють гарячі джерела. На схід від дороги до льодовиків піднімається національний парк Кеулат. Далі політ іде протокою Пуюуапі до Пуерто-Сіснеса — рибальського села в гирлі річки Сіснес — і перетинає лісисті хребти до фіорду Айсен. Пуерто-Айсен на однойменній річці був головним портом краю, доки замулення не перенесло судноплавство до Пуерто-Чакабуко.\n\n*Навігація:* ідіть долиною на південь на 3500 футах до Пуюуапі й зробіть низький прохід; тоді протокою на південний захід до Пуерто-Сіснеса для другого низького проходу. Наберіть 5500 футів і беріть на південь через хребти до Пуерто-Айсена: смуга 1301 м із твердим покриттям біля міста."
+      }
+    },
+    {
+      "from": "SCAS",
+      "to": "SCRF",
+      "via": [
+        {
+          "name": { "en": "Puerto Chacabuco", "uk": "Пуерто-Чакабуко" },
+          "lat": -45.467,
+          "lon": -72.82
+        },
+        {
+          "name": { "en": "Elefantes Gulf", "uk": "Затока Елефантес" },
+          "lat": -46.15,
+          "lon": -73.55
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Aysén fjord to Laguna San Rafael.** This leg leaves the road and follows the sea route that ships take to the glacier. Puerto Chacabuco, the port of the region, lies at the head of the Aysén fjord; the route runs out along it and south down the Moraleda channel and the Elefantes Gulf, with the Mount Hudson massif to the east, whose eruption in 1991 spread ash far across Patagonia. At the end of the gulf the San Rafael glacier, flowing from the Northern Patagonian Ice Field, breaks into a lagoon full of icebergs. The San Rafael strip lies on its shore inside the national park.\n\n*Navigation:* follow the fjord west at 3,500 ft, then turn south down the channels over water, keeping the mountains on your left. There are no airfields en route. Laguna San Rafael strip: 901 m paved, beside the lagoon; weather changes quickly near the ice.",
+        "uk": "**Етап 5 — Фіорд Айсен до лагуни Сан-Рафаель.** Цей етап полишає дорогу й іде морським шляхом, яким до льодовика ходять кораблі. Пуерто-Чакабуко, порт краю, лежить на краю фіорду Айсен; маршрут іде фіордом до моря й на південь протокою Мораледа й затокою Елефантес, а на сході стоїть масив вулкана Гудзон, виверження якого 1991 року розсіяло попіл далеко над Патагонією. Наприкінці затоки льодовик Сан-Рафаель, що сповзає з Північного Патагонського крижаного поля, обвалюється в лагуну, повну айсбергів. Смуга Сан-Рафаель лежить на її березі в національному парку.\n\n*Навігація:* ідіть фіордом на захід на 3500 футах, тоді повертайте на південь протоками над водою, тримаючи гори ліворуч. Аеродромів дорогою немає. Смуга Лагуна-Сан-Рафаель: 901 м із твердим покриттям біля лагуни; біля криги погода змінюється швидко."
+      }
+    },
+    {
+      "from": "SCRF",
+      "to": "SCRU",
+      "via": [
+        {
+          "name": { "en": "San Rafael Lagoon", "uk": "Лагуна Сан-Рафаель" },
+          "lat": -46.667,
+          "lon": -73.933,
+          "q": "Q2917558"
+        },
+        {
+          "name": { "en": "Exploradores Glacier", "uk": "Льодовик Есплорадорес" },
+          "lat": -46.52,
+          "lon": -73.18
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — San Rafael Glacier and the Exploradores valley.** First a turn over the lagoon: the San Rafael glacier ends in a wall of blue ice, and is one of the glaciers nearest to the equator that reach the sea. Then the route crosses the Andes by the Exploradores valley, along the northern edge of the ice field, under Monte San Valentín, at 4,058 m the highest summit of the Northern Patagonian Ice Field. The Exploradores Glacier fills the head of the valley, and a gravel road runs down it to Puerto Río Tranquilo. Río Murta is a small village on the northern arm of Lake General Carrera.\n\n*Navigation:* orbit the lagoon at 2,000 ft, at least 1,000 ft above the ice front. Head east up the valley at 5,500 ft, keeping San Valentín on your right; turn back if cloud closes the valley. Río Murta strip: 759 m unpaved, near the lake.",
+        "uk": "**Етап 6 — Льодовик Сан-Рафаель і долина Есплорадорес.** Спершу коло над лагуною: льодовик Сан-Рафаель закінчується стіною блакитної криги й належить до найближчих до екватора льодовиків, що доходять до моря. Далі маршрут перетинає Анди долиною Есплорадорес уздовж північного краю крижаного поля під горою Сан-Валентин, яка з висотою 4058 м є найвищою вершиною Північного Патагонського крижаного поля. Льодовик Есплорадорес заповнює верхів’я долини, а ґрунтова дорога спускається нею до Пуерто-Ріо-Транкіло. Ріо-Мурта — невелике село на північному рукаві озера Хенераль-Каррера.\n\n*Навігація:* обійдіть лагуну на 2000 футах, щонайменше на 1000 футів вище від фронту криги. Беріть на схід угору долиною на 5500 футах, тримаючи Сан-Валентин праворуч; повертайте назад, якщо хмари закривають долину. Смуга Ріо-Мурта: 759 м, ґрунтова, біля озера."
+      }
+    },
+    {
+      "from": "SCRU",
+      "to": "SCCR",
+      "via": [
+        {
+          "name": { "en": "Bertrand Lake", "uk": "Озеро Бертран" },
+          "lat": -46.917,
+          "lon": -72.833,
+          "q": "Q576862"
+        },
+        { "airport": "SCND", "action": "low-pass", "lat": -47.4731, "lon": -72.9519 }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Río Baker to Caleta Tortel.** South of Lake General Carrera, Lake Bertrand drains into the Río Baker, one of the largest rivers of Chile by volume, whose milky blue water runs south through a deep forested valley past Cochrane to the sea. The Carretera Austral follows it, and a branch road leads down to Caleta Tortel at the mouth. Tortel was built on the steep shore without streets: its houses are joined by kilometres of boardwalks and stairs of cypress wood. Ñadis, on the way, is a scattered farming settlement on the lower Baker.\n\n*Navigation:* fly south at 4,500 ft over Lake Bertrand and follow the Baker valley south-west, peaks to 2,500 m beside it. Make a low pass at Ñadis, then follow the river to its mouth. The Tortel strip is 601 m unpaved: a short-field landing, often with crosswind from the fjord.",
+        "uk": "**Етап 7 — Річка Бейкер до Калета-Тортеля.** На південь від озера Хенераль-Каррера озеро Бертран дає початок річці Бейкер — одній із найповноводніших річок Чилі, чия молочно-блакитна вода тече на південь глибокою лісистою долиною повз Кокрейн до моря. Карретера-Аустраль іде вздовж неї, а бічна дорога спускається до Калета-Тортеля в гирлі. Тортель збудовано на крутому березі без вулиць: його будинки з’єднують кілометри помостів і сходів із кипарисового дерева. Ньядіс дорогою — розкидане фермерське поселення на нижній течії Бейкера.\n\n*Навігація:* летіть на південь на 4500 футах над озером Бертран і йдіть долиною Бейкера на південний захід, обабіч вершини до 2500 м. Зробіть низький прохід у Ньядісі, тоді вздовж річки до гирла. Смуга Тортеля — 601 м, ґрунтова: посадка на коротку смугу, часто з бічним вітром із фіорду."
+      }
+    },
+    {
+      "from": "SCCR",
+      "to": "SCOH",
+      "via": [{ "airport": "SCRB", "action": "low-pass", "lat": -47.9858, "lon": -73.1389 }],
+      "briefing": {
+        "en": "**Leg 8 — Río Bravo to Villa O'Higgins, the end of the road.** South of Tortel the Carretera Austral crosses the Mitchell fjord by a short ferry from Puerto Yungay to Río Bravo and then climbs through forest, lakes and passes for its last hundred kilometres. Ice tongues of the Southern Patagonian Ice Field hang above the valleys to the west. The road ends at Villa O'Higgins, a small village on the northern end of Lake O'Higgins, named after Chile's first head of state; beyond it travellers cross the lake by boat and continue on foot into Argentina.\n\n*Navigation:* fly south-east at 4,500 ft to the ferry landing at Río Bravo for a low pass, then follow the road through the valleys to Villa O'Higgins, mountains to 2,000 m on both sides. Villa O'Higgins has a 1,301 m paved runway beside the village; watch for strong gusty wind off the ice field.",
+        "uk": "**Етап 8 — Ріо-Браво до Вілья-О’Хіґґінса, кінця дороги.** На південь від Тортеля Карретера-Аустраль перетинає фіорд Мітчелл коротким поромом із Пуерто-Юнгая до Ріо-Браво, а тоді останню сотню кілометрів піднімається лісами, повз озера й через перевали. На заході над долинами нависають язики Південного Патагонського крижаного поля. Дорога закінчується у Вілья-О’Хіґґінсі — невеликому селі на північному краю озера О’Хіґґінс, названому на честь першого глави чилійської держави; далі мандрівники перепливають озеро човном і йдуть пішки до Аргентини.\n\n*Навігація:* летіть на південний схід на 4500 футах до поромної пристані в Ріо-Браво для низького проходу, тоді вздовж дороги долинами до Вілья-О’Хіґґінса, обабіч гори до 2000 м. У Вілья-О’Хіґґінсі смуга 1301 м із твердим покриттям біля села; зважайте на сильний поривчастий вітер із крижаного поля."
+      }
+    },
+    {
+      "from": "SCOH",
+      "to": "SAWC",
+      "via": [
+        {
+          "name": { "en": "Lake O'Higgins/San Martín", "uk": "Озеро О’Хіґґінс/Сан-Мартін" },
+          "lat": -48.8333,
+          "lon": -72.6,
+          "q": "Q2005708"
+        },
+        {
+          "name": { "en": "Lago del Desierto", "uk": "Озеро Дель-Дес’єрто" },
+          "lat": -49.034,
+          "lon": -72.863,
+          "q": "Q3215648"
+        },
+        {
+          "name": { "en": "El Chaltén and Fitz Roy", "uk": "Ель-Чальтен і Фіцрой" },
+          "lat": -49.331,
+          "lon": -72.886
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Lake O'Higgins and Fitz Roy to El Calafate.** No road crosses the ice field, so the tour follows the travellers' way into Argentina. Lake O'Higgins, called San Martín on the Argentine side, branches into long turquoise arms between the mountains. South of it the forested Lago del Desierto leads to the village of El Chaltén, founded in 1985 at the foot of Fitz Roy, 3,405 m, and Cerro Torre, granite towers famous among climbers. Then the route crosses Lake Viedma and the steppe to El Calafate on Lake Argentino.\n\n*Navigation:* this leg crosses the border: file a flight plan and clear customs at El Calafate. Fly south at 6,500 ft over the lake and the valley of Lago del Desierto, and pass east of Fitz Roy, well clear of the towers: wind over them causes severe turbulence. El Calafate: 2,541 m paved runway, scheduled traffic.",
+        "uk": "**Етап 9 — Озеро О’Хіґґінс і Фіцрой до Ель-Калафате.** Крижане поле не перетинає жодна дорога, тож тур іде шляхом мандрівників до Аргентини. Озеро О’Хіґґінс, яке на аргентинському боці звуть Сан-Мартін, розгалужується довгими бірюзовими рукавами між горами. На південь від нього лісисте озеро Дель-Дес’єрто веде до селища Ель-Чальтен, заснованого 1985 року біля підніжжя Фіцроя (3405 м) і Серро-Торре — гранітних веж, відомих серед альпіністів. Далі маршрут перетинає озеро В’єдма й степ до Ель-Калафате на озері Архентіно.\n\n*Навігація:* етап перетинає кордон: подайте план польоту й пройдіть митницю в Ель-Калафате. Летіть на південь на 6500 футах над озером і долиною Дель-Дес’єрто й обійдіть Фіцрой зі сходу, далеко від веж: вітер над ними дає сильну турбулентність. Ель-Калафате: смуга 2541 м із твердим покриттям, регулярні рейси."
+      }
+    },
+    {
+      "from": "SAWC",
+      "to": "SCNT",
+      "via": [
+        {
+          "name": { "en": "Perito Moreno Glacier", "uk": "Льодовик Періто-Морено" },
+          "lat": -50.48,
+          "lon": -72.98
+        },
+        {
+          "name": {
+            "en": "Torres del Paine National Park",
+            "uk": "Національний парк Торрес-дель-Пайне"
+          },
+          "lat": -50.983,
+          "lon": -72.966,
+          "q": "Q901646"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Perito Moreno and the Torres del Paine.** West of El Calafate the Perito Moreno Glacier pushes its front across Lake Argentino to the shore of the Magallanes peninsula, damming the Brazo Rico. Over that arm of the lake Gunther Plüschow and Ernst Dreblow died in the crash of their Heinkel HD 24 seaplane in January 1931. South of the glacier the route recrosses into Chile and reaches the Paine massif: the granite Torres and the dark-capped Cuernos rise above Lakes Nordenskjöld and Pehoé in Torres del Paine National Park. Puerto Natales lies on the Última Esperanza sound.\n\n*Navigation:* fly west at 5,500 ft to the glacier, staying at least 1,500 ft above the ice, then turn south over the hills and across the border. Pass east of the Paine massif, never downwind of it in strong westerlies. Puerto Natales: 1,797 m paved runway, customs on arrival.",
+        "uk": "**Етап 10 — Періто-Морено й Торрес-дель-Пайне.** На захід від Ель-Калафате льодовик Періто-Морено висуває свій фронт через озеро Архентіно до берега півострова Магальянес і перегороджує затоку Брасо-Ріко. Над цим рукавом озера в січні 1931 року загинули Гюнтер Плюшов і Ернст Дреблов, коли розбився їхній гідролітак «Хейнкель HD 24». На південь від льодовика маршрут повертається до Чилі й досягає масиву Пайне: гранітні Торрес і темноверхі Куернос здіймаються над озерами Норденшельд і Пеое в національному парку Торрес-дель-Пайне. Пуерто-Наталес лежить на затоці Ультіма-Есперанса.\n\n*Навігація:* летіть на захід на 5500 футах до льодовика, тримаючись щонайменше на 1500 футів над кригою, тоді повертайте на південь над пагорбами й через кордон. Обходьте масив Пайне зі сходу й ніколи не з підвітряного боку при сильному західному вітрі. Пуерто-Наталес: смуга 1797 м із твердим покриттям, митниця після посадки."
+      }
+    },
+    {
+      "from": "SCNT",
+      "to": "SCCI",
+      "via": [
+        {
+          "name": { "en": "Cueva del Milodón", "uk": "Печера Мілодона" },
+          "lat": -51.567,
+          "lon": -72.617
+        },
+        {
+          "name": { "en": "Otway Sound", "uk": "Затока Отвей" },
+          "lat": -52.9,
+          "lon": -71.45
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Cueva del Milodón to Punta Arenas.** North of Puerto Natales lies the Cueva del Milodón, a huge cave where at the end of the 19th century remains of the mylodon, an extinct giant ground sloth, were found. The route then turns south-east across the sheep country of Magallanes to the Otway Sound, an inland sea with a colony of Magellanic penguins on its shore, and reaches Punta Arenas on the Strait of Magellan, which Ferdinand Magellan sailed through in 1520. Founded in 1848, the city grew rich on wool and shipping before the Panama Canal opened; Plüschow's flights of 1928–29 started from here.\n\n*Navigation:* circle the cave hill, then fly south-east at 3,500 ft over the steppe to the Otway Sound. Turn east to Punta Arenas, inside its control zone: 2,786 m paved runway, scheduled traffic. The westerly wind here is often very strong and gusty.",
+        "uk": "**Етап 11 — Печера Мілодона до Пунта-Аренаса.** На північ від Пуерто-Наталеса лежить печера Мілодона — величезний грот, де наприкінці XIX століття знайшли рештки мілодона, вимерлого гігантського наземного лінивця. Далі маршрут повертає на південний схід через вівчарський край Магальянес до затоки Отвей — внутрішнього моря з колонією магелланових пінгвінів на березі — і досягає Пунта-Аренаса на Магеллановій протоці, якою 1520 року пройшов Фернан Магеллан. Засноване 1848 року, місто розбагатіло на вовні й судноплавстві до відкриття Панамського каналу; звідси починалися польоти Плюшова 1928–1929 років.\n\n*Навігація:* зробіть коло над пагорбом із печерою, тоді летіть на південний схід на 3500 футах над степом до затоки Отвей. Поверніть на схід до Пунта-Аренаса в його контрольованій зоні: смуга 2786 м із твердим покриттям, регулярні рейси. Західний вітер тут часто дуже сильний і поривчастий."
+      }
+    },
+    {
+      "from": "SCCI",
+      "to": "SCBI",
+      "via": [
+        { "airport": "SCFM", "action": "low-pass", "lat": -53.2536, "lon": -70.3192 },
+        {
+          "name": { "en": "Bahía Inútil", "uk": "Затока Інутіль" },
+          "lat": -53.5,
+          "lon": -69.9
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Across the Strait to Porvenir and Tierra del Fuego.** The flight crosses the Strait of Magellan, here less than 20 NM wide, to Porvenir, the main town of Chilean Tierra del Fuego, founded during the gold rush of the 1880s; its painted wooden houses face a sheltered bay. South of it lies the wide Bahía Inútil, the Useless Bay, so named by sailors because it offered no anchorage. Beyond, the island rises from open sheep pasture to forest and lakes, and the strip of Pampa Guanaco lies near Lake Blanco in the hills of the south.\n\n*Navigation:* leave Punta Arenas eastbound and cross the strait at 3,500 ft, less than 20 NM over water. Make a low pass at Porvenir, then fly south-east across the Bahía Inútil and the steppe. Pampa Guanaco strip: 801 m paved, in rising forested terrain; watch for low cloud.",
+        "uk": "**Етап 12 — Через протоку до Порвеніра й Вогняної Землі.** Політ перетинає Магелланову протоку, тут завширшки менш як 20 миль, до Порвеніра — головного міста чилійської частини Вогняної Землі, заснованого під час золотої лихоманки 1880-х років; його фарбовані дерев’яні будинки дивляться на захищену бухту. На південь від нього лежить широка затока Інутіль — «Непотрібна», як назвали її моряки, бо вона не давала якірної стоянки. Далі острів піднімається від відкритих пасовищ до лісів і озер, і смуга Пампа-Гуанако лежить біля озера Бланко в пагорбах півдня.\n\n*Навігація:* вилітайте з Пунта-Аренаса на схід і перетинайте протоку на 3500 футах — менш як 20 миль над водою. Зробіть низький прохід над Порвеніром, тоді летіть на південний схід через затоку Інутіль і степ. Смуга Пампа-Гуанако: 801 м із твердим покриттям серед лісистих пагорбів; зважайте на низьку хмарність."
+      }
+    },
+    {
+      "from": "SCBI",
+      "to": "SCGZ",
+      "via": [
+        {
+          "name": { "en": "Yendegaia Bay", "uk": "Бухта Єндеґая" },
+          "lat": -54.85,
+          "lon": -68.8
+        },
+        {
+          "name": { "en": "Beagle Channel", "uk": "Протока Бігл" },
+          "lat": -54.9,
+          "lon": -68.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Cordillera Darwin and the Beagle Channel to Puerto Williams.** The last leg crosses the eastern end of the Cordillera Darwin, a range of glaciers and peaks that runs along the south of Tierra del Fuego, and descends to Yendegaia Bay on the Beagle Channel, named after the ship of the survey on which Charles Darwin sailed in the 1830s. The route then follows the channel east, between the mountains of Argentine Tierra del Fuego to the north and Navarino Island to the south, to Puerto Williams, one of the southernmost towns in the world and the starting point for trips to Cape Horn.\n\n*Navigation:* climb to 6,500 ft before crossing the range, peaks to 2,000 m beside the route; cross only with a clear view to the channel. Descend over Yendegaia and follow the Beagle Channel east at 2,500 ft, staying over the Chilean side. Puerto Williams: 1,441 m paved runway on the shore; strong, gusty wind is common.",
+        "uk": "**Етап 13 — Кордильєра Дарвіна й протока Бігл до Пуерто-Вільямса.** Останній етап перетинає східний край Кордильєри Дарвіна — хребта льодовиків і вершин уздовж півдня Вогняної Землі — і спускається до бухти Єндеґая на протоці Бігл, названій на честь корабля експедиції, якою в 1830-х роках плив Чарлз Дарвін. Далі маршрут іде протокою на схід між горами аргентинської частини Вогняної Землі на півночі й островом Наваріно на півдні до Пуерто-Вільямса — одного з найпівденніших міст світу, звідки вирушають до мису Горн.\n\n*Навігація:* наберіть 6500 футів перед хребтом, обабіч маршруту вершини до 2000 м; перетинайте його лише тоді, коли ясно видно протоку. Знижуйтеся над Єндеґаєю й ідіть протокою Бігл на схід на 2500 футах, тримаючись чилійського боку. Пуерто-Вільямс: смуга 1441 м із твердим покриттям на березі; сильний поривчастий вітер тут звичайний."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Carretera_Austral",
+    "https://en.wikipedia.org/wiki/Gunther_Pl%C3%BCschow",
+    "https://en.wikipedia.org/wiki/Chait%C3%A9n_(volcano)"
+  ]
+}

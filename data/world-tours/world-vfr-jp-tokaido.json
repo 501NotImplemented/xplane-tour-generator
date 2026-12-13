@@ -1,0 +1,167 @@
+{
+  "id": "world-vfr-jp-tokaido",
+  "countries": ["JP"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Japan: The Tōkaidō from Tokyo to Kyoto",
+    "uk": "Японія: дорога Токайдо від Токіо до Кіото"
+  },
+  "summary": {
+    "en": "Six legs along the old Eastern Sea Road from Nihonbashi in Tokyo to the Sanjō bridge in Kyoto: Odawara and the Hakone pass, Mount Fuji, Sunpu, the Ōi River, Lake Hamana, Okazaki, Atsuta, the Suzuka pass and Lake Biwa.",
+    "uk": "Шість етапів уздовж старої Дороги Східного моря від мосту Ніхомбасі в Токіо до мосту Сандзьо в Кіото: Одавара й перевал Хаконе, Фудзі, Сумпу, річка Ої, озеро Хамана, Окадзакі, Ацута, перевал Судзука й озеро Біва."
+  },
+  "story": {
+    "en": "The Tōkaidō, the Eastern Sea Road, was the main highway of Edo-period Japan. Tokugawa Ieyasu organised its post stations from 1601, and for two and a half centuries lords, officials, merchants and pilgrims walked its fifty-three stations between Nihonbashi in Edo and the Sanjō bridge in Kyoto, about 490 km. Utagawa Hiroshige made the road famous in the 1830s with his woodblock series *The Fifty-three Stations of the Tōkaidō*, and since 1964 the Tōkaidō Shinkansen has followed the same corridor.\n\nThis tour flies the road from east to west in six legs, keeping the old stations in order: Shinagawa on Tokyo Bay, the coast at Enoshima, Odawara castle and the Hakone checkpoint, then Mount Fuji off the right wing as you descend to Suruga Bay. Beyond Sunpu, where Ieyasu spent his last years, you cross the Ōi River, which the shogunate left without a bridge, pass Kakegawa and the Arai checkpoint on Lake Hamana, and reach Okazaki, Ieyasu's birthplace, and the Atsuta shrine at Nagoya. From there travellers took the boat across the bay to Kuwana; you follow them, climb over the Suzuka pass and come down past Lake Biwa into Kyoto.\n\nThe road is also a line through Japanese aviation history. The first powered flights in Japan were made at the Yoyogi parade ground in Tokyo on 19 December 1910, and the country's first airfield opened at Tokorozawa, close to the start, in 1911. At Kakamigahara, beside Gifu, the prototype of the Mitsubishi A6M Zero first flew on 1 April 1939, after being carried there from the Nagoya factory by ox cart, and the YS-11 airliner first flew from Nagoya airport in 1962. Hamamatsu is where the Blue Impulse display team was formed in 1960.\n\nJapan has few general aviation fields, so several stops are military airfields: treat them as simulator stops. Expect busy controlled airspace around Tokyo, Nagoya and Osaka, mountains at Hakone and Suzuka, and turbulence downwind of Fuji.",
+    "uk": "Токайдо, Дорога Східного моря, була головним шляхом Японії доби Едо. Токуґава Ієясу впорядкував її поштові станції з 1601 року, і два з половиною століття князі, урядовці, купці й прочани проходили її п’ятдесят три станції між мостом Ніхомбасі в Едо й мостом Сандзьо в Кіото — близько 490 км. Утаґава Хіросіґе прославив дорогу в 1830-х роках серією гравюр «П’ятдесят три станції Токайдо», а від 1964 року тим самим коридором іде швидкісна залізниця Токайдо-сінкансен.\n\nЦей тур пролітає дорогу зі сходу на захід за шість етапів, зберігаючи порядок старих станцій: Сінаґава на березі Токійської затоки, узбережжя біля Еносіми, замок Одавара й застава Хаконе, а далі Фудзі праворуч, поки ви знижуєтеся до затоки Суруґа. За Сумпу, де Ієясу провів останні роки, ви перетнете річку Ої, на якій сьоґунат навмисно не будував мосту, минете Какеґаву й заставу Араї на озері Хамана та долетите до Окадзакі, де народився Ієясу, і святилища Ацута в Наґої. Звідти мандрівники пливли човном через затоку до Кувани; ви летите за ними, перетинаєте перевал Судзука й спускаєтеся повз озеро Біва до Кіото.\n\nЦя дорога — ще й лінія японської історії авіації. Перші польоти з двигуном у Японії відбулися на плацу Йойоґі в Токіо 19 грудня 1910 року, а перший аеродром країни відкрили 1911 року в Токоросаві, неподалік від старту. У Какаміґахарі біля Ґіфу 1 квітня 1939 року вперше злетів прототип винищувача Mitsubishi A6M «Зеро», якого привезли туди з наґойського заводу на волових возах, а 1962 року з аеропорту Наґої вперше піднявся авіалайнер YS-11. У Хамамацу 1960 року створили пілотажну групу Blue Impulse.\n\nАеродромів загальної авіації в Японії мало, тож кілька зупинок — військові аеродроми: сприймайте їх як зупинки в симуляторі. Готуйтеся до щільного контрольованого простору біля Токіо, Наґої й Осаки, гір на Хаконе й Судзуці та турбулентності з підвітряного боку Фудзі."
+  },
+  "legs": [
+    {
+      "from": "RJT1",
+      "to": "RJTA",
+      "via": [
+        {
+          "name": { "en": "Nihonbashi, Tokyo", "uk": "Міст Ніхомбасі, Токіо" },
+          "lat": 35.684,
+          "lon": 139.7745
+        },
+        {
+          "name": { "en": "Shinagawa", "uk": "Сінаґава" },
+          "lat": 35.617,
+          "lon": 139.74
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Nihonbashi and Shinagawa.** Honda airfield lies on the bank of the Arakawa river north of Tokyo; Tokorozawa, where Japan's first airfield opened in 1911, is a few miles to the south-west. The route runs south over the endless city to Nihonbashi, the bridge from which all distances on the Edo highways were measured and where the Tōkaidō began. The first station, Shinagawa, stood on the shore of Tokyo Bay; today the shore is reclaimed land, and Haneda, opened as Tokyo Airport in 1931, lies a few miles further south. The leg ends west of Yokohama at Atsugi.\n\n*Navigation:* follow the Arakawa south-east to central Tokyo, find the Imperial Palace and Nihonbashi just east of it, then turn south along the bay shore to Shinagawa and south-west to Atsugi. Cruise 2,500 ft, at least 1,500 ft above the city, and stay clear of the Haneda terminal area. Atsugi is a military airfield with a 2,443 m paved runway.",
+        "uk": "**Етап 1 — Ніхомбасі й Сінаґава.** Аеродром Хонда лежить на березі річки Аракава на північ від Токіо; за кілька миль на південний захід — Токоросава, де 1911 року відкрили перший аеродром Японії. Маршрут іде на південь над безкраїм містом до Ніхомбасі — мосту, від якого відміряли всі відстані на дорогах Едо і де починалася Токайдо. Перша станція, Сінаґава, стояла на березі Токійської затоки; тепер берег — намита земля, а трохи південніше лежить Ханеда, відкрита 1931 року як Токійський аеропорт. Етап закінчується на захід від Йокогами, в Ацуґі.\n\n*Навігація:* ідіть уздовж Аракави на південний схід до центру Токіо, знайдіть Імператорський палац і Ніхомбасі одразу на схід від нього, тоді беріть на південь уздовж затоки до Сінаґави й на південний захід до Ацуґі. Крейсерська висота 2500 футів, щонайменше 1500 футів над містом; тримайтеся осторонь термінального району Ханеди. Ацуґі — військовий аеродром, смуга 2443 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "RJTA",
+      "to": "RJT2",
+      "via": [
+        {
+          "name": { "en": "Enoshima", "uk": "Острів Еносіма" },
+          "lat": 35.2994,
+          "lon": 139.4806
+        },
+        {
+          "name": { "en": "Odawara Castle", "uk": "Замок Одавара" },
+          "lat": 35.2508,
+          "lon": 139.1536
+        },
+        {
+          "name": { "en": "Hakone Checkpoint, Lake Ashi", "uk": "Застава Хаконе, озеро Асі" },
+          "lat": 35.1917,
+          "lon": 139.0258
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Odawara, Hakone and Mount Fuji.** South of Atsugi the road reached the sea at Fujisawa, beside the small island of Enoshima, and followed Sagami Bay to Odawara, whose castle was the seat of the Hōjō family. Then came the hardest climb of the Tōkaidō, over the Hakone pass. On the shore of the crater lake Ashi stood the Hakone checkpoint, set up in 1619, where travellers' papers were inspected; it has been rebuilt on its old site. West of the pass Mount Fuji, 3,776 m, fills the view to the north as you descend past Mishima to Suruga Bay.\n\n*Navigation:* fly south to the coast at Enoshima and west along the shore to Odawara at 2,500 ft. Climb to 5,500 ft before Hakone: the caldera rim rises above 1,000 m. Cross Lake Ashi, keep Fuji well to the north, and descend over Numazu to the Miho peninsula. Miho is a short strip of 506 m: plan a careful approach.",
+        "uk": "**Етап 2 — Одавара, Хаконе й Фудзі.** На південь від Ацуґі дорога виходила до моря у Фудзісаві, біля острівця Еносіма, і йшла берегом затоки Саґамі до Одавари, чий замок був резиденцією роду Ходзьо. Далі починався найважчий підйом Токайдо — перевал Хаконе. На березі кратерного озера Асі стояла застава Хаконе, заснована 1619 року, де перевіряли документи мандрівників; її відбудували на старому місці. За перевалом на півночі весь обрій заповнює Фудзі заввишки 3776 м, поки ви знижуєтеся повз Місіму до затоки Суруґа.\n\n*Навігація:* летіть на південь до узбережжя біля Еносіми і на захід уздовж берега до Одавари на 2500 футах. Перед Хаконе наберіть 5500 футів: край кальдери вищий за 1000 м. Перетніть озеро Асі, тримайте Фудзі далеко на півночі й знижуйтеся над Нумадзу до півострова Міхо. Міхо — коротка смуга 506 м: плануйте захід уважно."
+      }
+    },
+    {
+      "from": "RJT2",
+      "to": "RJNH",
+      "via": [
+        {
+          "name": { "en": "Sunpu Castle, Shizuoka", "uk": "Замок Сумпу, Сідзуока" },
+          "lat": 34.9783,
+          "lon": 138.3828
+        },
+        {
+          "name": { "en": "Ōi River at Shimada", "uk": "Річка Ої біля Сімади" },
+          "lat": 34.83,
+          "lon": 138.165
+        },
+        {
+          "name": { "en": "Kakegawa Castle", "uk": "Замок Какеґава" },
+          "lat": 34.7753,
+          "lon": 138.0139
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Sunpu, the Ōi River and Kakegawa.** The Miho pine grove looks across the bay to Fuji, a view Hiroshige and many others painted. Westward lies Shizuoka, the old Sunpu, where Ieyasu lived in retirement in the castle whose moats still frame the city centre; on the coast east of it is Kunōzan, where he was first buried in 1616. Past the tunnels of the Utsunoya pass the road reached the wide gravel bed of the Ōi River. The shogunate allowed no bridge here: porters carried travellers across on their shoulders or on litters, and high water could stop traffic for days. Beyond the tea hills of Makinohara stands the rebuilt keep of Kakegawa castle.\n\n*Navigation:* fly west over Shizuoka at 2,000 ft or above, cross the Ōi River at Shimada and follow the railway and Route 1 to Kakegawa and Hamamatsu. Hamamatsu is an air force base with a 2,568 m runway and the JASDF museum.",
+        "uk": "**Етап 3 — Сумпу, річка Ої й Какеґава.** Із соснового гаю Міхо видно через затоку Фудзі — краєвид, який малювали Хіросіґе й багато інших. На захід лежить Сідзуока, давнє Сумпу, де Ієясу жив на спочинку в замку, чиї рови й досі обрамлюють центр міста; на узбережжі на схід від нього — Кунодзан, де його першим поховали 1616 року. За тунелями перевалу Уцуноя дорога виходила до широкого гравійного русла річки Ої. Сьоґунат не дозволяв тут мосту: носії переносили мандрівників на плечах або на ношах, а велика вода могла зупинити рух на кілька днів. За чайними пагорбами Макінохари стоїть відбудована вежа замку Какеґава.\n\n*Навігація:* летіть на захід над Сідзуокою не нижче 2000 футів, перетніть Ої біля Сімади й ідіть уздовж залізниці та шосе №1 до Какеґави й Хамамацу. Хамамацу — база повітряних сил зі смугою 2568 м і музеєм авіації JASDF."
+      }
+    },
+    {
+      "from": "RJNH",
+      "to": "RJNG",
+      "via": [
+        {
+          "name": { "en": "Arai Checkpoint, Lake Hamana", "uk": "Застава Араї, озеро Хамана" },
+          "lat": 34.6928,
+          "lon": 137.5614
+        },
+        {
+          "name": { "en": "Okazaki Castle", "uk": "Замок Окадзакі" },
+          "lat": 34.9561,
+          "lon": 137.1594
+        },
+        {
+          "name": { "en": "Atsuta Shrine, Nagoya", "uk": "Святилище Ацута, Наґоя" },
+          "lat": 35.1281,
+          "lon": 136.9086
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Lake Hamana, Okazaki and Atsuta.** Hamamatsu air base is where the Blue Impulse team was formed in 1960. West of the city the road crossed the mouth of Lake Hamana to Arai, whose checkpoint building survives as one of the few original ones from the Edo period. The route continues past Toyohashi to Okazaki, where Tokugawa Ieyasu was born in the castle in 1543. At Miya, beside the great Atsuta shrine in Nagoya, the land road ended and travellers boarded boats for Kuwana. Instead you turn north past Nagoya airport, where the YS-11 first flew in 1962, to Gifu, the old Kakamigahara airfield, where the Zero prototype first flew in 1939.\n\n*Navigation:* follow the coast to Lake Hamana at 2,000 ft, then Route 1 and the Tōkaidō line west to Okazaki and Atsuta. Contact Nagoya approach, pass Nagoya airfield on its west side and land at Gifu, a military field with a 2,684 m runway and the aerospace museum beside it.",
+        "uk": "**Етап 4 — озеро Хамана, Окадзакі й Ацута.** На авіабазі Хамамацу 1960 року створили групу Blue Impulse. На захід від міста дорога перетинала гирло озера Хамана до Араї, чия будівля застави — одна з небагатьох уцілілих справжніх застав доби Едо. Маршрут іде далі повз Тойохасі до Окадзакі, де 1543 року в замку народився Токуґава Ієясу. У Мія, біля великого святилища Ацута в Наґої, сухопутна дорога закінчувалася, і мандрівники сідали в човни до Кувани. Ви ж повертаєте на північ повз аеропорт Наґої, звідки 1962 року вперше злетів YS-11, до Ґіфу — давнього аеродрому Какаміґахара, де 1939 року вперше піднявся прототип «Зеро».\n\n*Навігація:* ідіть уздовж узбережжя до озера Хамана на 2000 футах, тоді шосе №1 і залізницею Токайдо на захід до Окадзакі й Ацути. Зв’яжіться з підходом Наґої, обійдіть аеродром Наґоя із заходу й сідайте в Ґіфу — військовому аеродромі зі смугою 2684 м і аерокосмічним музеєм поруч."
+      }
+    },
+    {
+      "from": "RJNG",
+      "to": "RJOE",
+      "via": [
+        {
+          "name": { "en": "Kuwana, the Seven-ri Crossing", "uk": "Кувана, переправа Сітірі" },
+          "lat": 35.065,
+          "lon": 136.699
+        },
+        {
+          "name": { "en": "Yokkaichi", "uk": "Йоккаїчі" },
+          "lat": 34.965,
+          "lon": 136.624
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Kuwana and the Ise Bay shore.** From Gifu the route runs south across the Nōbi plain, where the Kiso, Nagara and Ibi rivers meet the sea. At Kuwana, at the mouth of the rivers, the boats from Miya landed after the Seven-ri Crossing, about 28 km across the head of Ise Bay, the only sea stage of the Tōkaidō; the landing place by the castle moat has been restored. The road went on along the shore to Yokkaichi, named after its market held on the fourth day of the month, now an industrial port. From here the Tōkaidō turned inland towards the Suzuka mountains, while the leg continues down the coast to Akeno.\n\n*Navigation:* fly south down the Kiso river to Kuwana at 2,000 ft, then along the western shore of Ise Bay past Yokkaichi, keeping outside the Chūbu Centrair airspace over the bay. Akeno is an army helicopter school with a short 780 m runway; expect helicopter traffic.",
+        "uk": "**Етап 5 — Кувана й берег затоки Ісе.** Від Ґіфу маршрут іде на південь через рівнину Нобі, де до моря виходять річки Кісо, Наґара й Ібі. У Кувані, в гирлі цих річок, причалювали човни з Мія після переправи Сітірі — близько 28 км через вершину затоки Ісе, єдиного морського етапу Токайдо; пристань біля замкового рову відновили. Далі дорога йшла берегом до Йоккаїчі, названого за ринком четвертого дня місяця, — тепер це промисловий порт. Звідси Токайдо повертала вглиб суходолу до гір Судзука, а етап іде далі узбережжям до Акено.\n\n*Навігація:* летіть на південь уздовж Кісо до Кувани на 2000 футах, тоді західним берегом затоки Ісе повз Йоккаїчі, тримаючись поза простором аеропорту Тюбу Сентрейр над затокою. Акено — школа армійських гелікоптерів із короткою смугою 780 м; зважайте на гелікоптери."
+      }
+    },
+    {
+      "from": "RJOE",
+      "to": "RJOO",
+      "via": [
+        {
+          "name": { "en": "Seki post town", "uk": "Поштова станція Секі" },
+          "lat": 34.8525,
+          "lon": 136.3917
+        },
+        {
+          "name": { "en": "Seta Bridge, Lake Biwa", "uk": "Міст Сета, озеро Біва" },
+          "lat": 34.9711,
+          "lon": 135.9064
+        },
+        {
+          "name": { "en": "Sanjō Ōhashi, Kyoto", "uk": "Міст Сандзьо, Кіото" },
+          "lat": 35.0091,
+          "lon": 135.7717,
+          "q": "Q3087620"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Suzuka pass and Kyoto.** Seki, at the foot of the Suzuka mountains, is the best preserved post town of the Tōkaidō: its street of old inns and merchant houses runs for nearly two kilometres. Above it the road climbed the Suzuka pass and came down through Minakuchi and Kusatsu to Lake Biwa, Japan's largest lake, crossing its outflow by the long Seta bridge. A last climb over the hills at Ōtsu led to Kyoto and the Sanjō Ōhashi over the Kamo River, the end of the fifty-three stations. The leg then turns south-west down the Yodo valley to Osaka.\n\n*Navigation:* fly north-west to Seki at 2,500 ft, then climb to 4,500 ft to cross the Suzuka range by the pass; the peaks to the north top 1,000 m. Descend over Kusatsu to the Seta bridge, cross the Higashiyama hills to the Sanjō bridge at 2,500 ft, then contact Osaka. Itami is a busy airport with a 3,004 m runway.",
+        "uk": "**Етап 6 — перевал Судзука й Кіото.** Секі біля підніжжя гір Судзука — найкраще збережена поштова станція Токайдо: її вулиця старих заїздів і купецьких будинків тягнеться майже на два кілометри. Вище дорога піднімалася на перевал Судзука й спускалася через Мінакуті й Кусацу до озера Біва, найбільшого в Японії, перетинаючи річку, що з нього витікає, довгим мостом Сета. Останній підйом через пагорби біля Оцу вів до Кіото й мосту Сандзьо через річку Камо, кінця п’ятдесяти трьох станцій. Далі етап повертає на південний захід долиною Йодо до Осаки.\n\n*Навігація:* летіть на північний захід до Секі на 2500 футах, тоді наберіть 4500 футів, щоб перетнути хребет Судзука перевалом; вершини на північ від нього вищі за 1000 м. Знижуйтеся над Кусацу до мосту Сета, перетніть пагорби Хіґасіяма до мосту Сандзьо на 2500 футах і зв’яжіться з Осакою. Ітамі — завантажений аеропорт зі смугою 3004 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_(road)",
+    "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+    "https://en.wikipedia.org/wiki/Tokorozawa_Aviation_Museum"
+  ]
+}

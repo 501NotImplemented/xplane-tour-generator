@@ -36,7 +36,10 @@ feature/<name>        one feature, branched from the release branch
 The release carries:
 
 - `XTourGenerator-<version>-windows.zip`: `XTourGenerator.exe` with the
-  Windows plugin, `README.txt`, `THIRD-PARTY-NOTICES.txt`.
+  Windows plugin, `XTourTray.exe` (the tray icon, started by the program
+  from beside it, not embedded: antivirus behaviour checks flag a program
+  that writes another one to disk and starts it), `README.txt`,
+  `THIRD-PARTY-NOTICES.txt`.
 - `XTourGenerator-<version>-linux.tar.gz`: a folder
   `XTourGenerator-<version>/` with `xtour-generator` (x86-64, the Linux
   plugin inside), `README.txt`, `THIRD-PARTY-NOTICES.txt`.

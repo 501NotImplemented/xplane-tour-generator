@@ -1,0 +1,605 @@
+{
+  "id": "world-vfr-danube",
+  "countries": ["DE", "AT", "SK", "HU", "HR", "RS", "RO", "BG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Down the Danube: From the Black Forest to the Black Sea",
+    "uk": "Униз Дунаєм: від Шварцвальду до Чорного моря"
+  },
+  "summary": {
+    "en": "Twenty legs along the Danube from Donaueschingen to the Black Sea coast: Ulm, Regensburg, Passau, the Wachau, Vienna, Bratislava, the Danube Bend and Budapest, Novi Sad and Belgrade, the Iron Gates, the Bulgarian–Romanian river and the delta.",
+    "uk": "Двадцять етапів уздовж Дунаю від Донауешінгена до чорноморського узбережжя: Ульм, Реґенсбурґ, Пассау, Вахау, Відень, Братислава, Дунайський закрут і Будапешт, Нові Сад і Белград, Залізні Ворота, болгарсько-румунська ділянка ріки й дельта."
+  },
+  "story": {
+    "en": "The Danube is Europe's second-longest river, and from a light aircraft it is the easiest guide there is: it rises in the Black Forest, crosses or borders ten countries and reaches the Black Sea through one of the largest deltas in Europe. This tour follows it from the spring at Donaueschingen to the delta in twenty legs, landing in eight of those countries.\n\nThe river has watched aviation from the very start. At Ulm in 1811 the tailor Albrecht Berblinger tried to glide across the Danube on home-made wings and fell into it. Near Vienna, Wilhelm Kress tested his *Drachenflieger* on a reservoir in 1901, one of the first powered aeroplanes tried in Europe. Further down, Regensburg built Messerschmitt fighters in the Second World War, Donauwörth and Manching still build and test aircraft, and the airport of Bratislava carries the name of Milan Rastislav Štefánik, astronomer and airman, who died in an air crash near the city in 1919.\n\nIn the 1920s the river valley was also an airline route. The Franco-Romanian company CFRNA, later CIDNA, flew from Paris through Strasbourg, Prague, Vienna and Budapest to Bucharest from 1922, and in 1923 it opened a night service between Belgrade and Bucharest, credited as one of the first international passenger flights by night.\n\nOn the way you see the gorge of the upper Danube, the cathedrals of Ulm and Passau, the abbeys and vineyards of the Wachau, three capitals on the water in one morning, the Danube Bend, the wide Pannonian plain, the fortresses of Petrovaradin, Belgrade, Smederevo and Golubac, and the Iron Gates gorge. Below it the river forms the long border between Romania and Bulgaria before it turns north into Dobruja and divides into its delta.\n\nExpect controlled airspace around Vienna, Bratislava, Budapest and Belgrade, high ground beside the gorges, and many international borders: file flight plans for every border crossing.",
+    "uk": "Дунай — друга за довжиною ріка Європи, і для легкомоторного літака кращого орієнтира не знайти: він бере початок у Шварцвальді, перетинає десять країн або тече по їхніх кордонах і впадає в Чорне море однією з найбільших дельт Європи. Цей тур іде ним від джерела в Донауешінгені до дельти за двадцять етапів із посадками у восьми з цих країн.\n\nРіка бачила авіацію від самого початку. В Ульмі 1811 року кравець Альбрехт Берблінґер спробував перелетіти Дунай на саморобних крилах і впав у воду. Біля Відня Вільгельм Кресс 1901 року випробовував на водосховищі свій *Drachenflieger* — один із перших моторних літаків, випробуваних у Європі. Нижче за течією в Реґенсбурзі під час Другої світової будували винищувачі «Мессершмітт», у Донаувертi й Манхінґу досі будують і випробовують літаки, а аеропорт Братислави носить ім’я Мілана Растислава Штефаника — астронома й льотчика, який загинув в авіакатастрофі біля міста 1919 року.\n\nУ 1920-х долина ріки була й авіалінією. Франко-румунська компанія CFRNA, згодом CIDNA, з 1922 року літала з Парижа через Страсбург, Прагу, Відень і Будапешт до Бухареста, а 1923 року відкрила нічне сполучення між Белградом і Бухарестом, яке вважають одним із перших міжнародних нічних пасажирських рейсів.\n\nДорогою ви побачите ущелину верхнього Дунаю, собори Ульма й Пассау, абатства й виноградники Вахау, три столиці на воді за один ранок, Дунайський закрут, широку Паннонську рівнину, фортеці Петроварадина, Белграда, Смедерева й Голубаца та ущелину Залізні Ворота. Нижче ріка тягнеться довгим кордоном між Румунією й Болгарією, а тоді повертає на північ у Добруджу й розгалужується на дельту.\n\nГотуйтеся до контрольованого повітряного простору довкола Відня, Братислави, Будапешта й Белграда, високого рельєфу обабіч ущелин і багатьох державних кордонів: на кожен перетин кордону подавайте план польоту."
+  },
+  "legs": [
+    {
+      "from": "EDTD",
+      "to": "EDNE",
+      "via": [
+        {
+          "name": {
+            "en": "Danube spring, Donaueschingen",
+            "uk": "Джерело Дунаю в Донауешінгені"
+          },
+          "lat": 47.9515,
+          "lon": 8.5038
+        },
+        {
+          "name": {
+            "en": "Beuron Archabbey",
+            "uk": "Архіабатство Бойрон"
+          },
+          "lat": 48.0507,
+          "lon": 8.9693,
+          "q": "Q450038"
+        },
+        {
+          "name": {
+            "en": "Sigmaringen Castle",
+            "uk": "Зігмарінгенський замок"
+          },
+          "lat": 48.0878,
+          "lon": 9.2169,
+          "q": "Q569546"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The source, the gorge and Sigmaringen.** At Donaueschingen the Brigach and the Breg meet, and the park of the Fürstenberg palace holds the spring that has long been called the source of the Danube. East of the town the young river cuts into the limestone of the Swabian Jura: between Tuttlingen and Sigmaringen it winds through a narrow wooded gorge of white cliffs, with the Benedictine abbey of Beuron in a bend of the valley. At Sigmaringen the Hohenzollern castle rises on a rock straight out of the river. Below the gorge the Danube widens into the plain of Upper Swabia towards Ulm.\n\n*Navigation:* depart Donaueschingen east and follow the river at 3,500 ft; the plateau each side reaches 3,000 ft, so stay above the rim rather than inside the gorge. Pass Sigmaringen at 1,500 ft above the town, then follow the Danube north-east past Riedlingen and Ehingen. Erbach lies just south-west of Ulm on the river plain; grass runway of about 660 m.",
+        "uk": "**Етап 1 — джерело, ущелина й Зігмарінген.** У Донауешінгені зливаються Бриґах і Бреґ, а в парку палацу Фюрстенберґів б’є джерело, яке здавна називають початком Дунаю. На схід від міста молода ріка врізається у вапняки Швабського Юри: між Тутлінґеном і Зігмарінгеном вона петляє вузькою лісистою ущелиною з білими скелями, а в закруті долини стоїть бенедиктинське абатство Бойрон. У Зігмарінгені замок Гогенцоллернів здіймається на скелі просто з ріки. Нижче ущелини Дунай розливається по рівнині Верхньої Швабії до Ульма.\n\n*Навігація:* вилітайте з Донауешінгена на схід і йдіть уздовж ріки на 3500 футах; плато обабіч сягає 3000 футів, тож тримайтеся над краєм, а не в самій ущелині. Зігмарінген проходьте на 1500 футах над містом, далі за Дунаєм на північний схід повз Рідлінґен і Ехінґен. Ербах — трохи на південний захід від Ульма на рівнині біля ріки; трав’яна смуга близько 660 м."
+      }
+    },
+    {
+      "from": "EDNE",
+      "to": "EDMQ",
+      "via": [
+        {
+          "name": {
+            "en": "Ulm Minster",
+            "uk": "Ульмський собор"
+          },
+          "lat": 48.3985,
+          "lon": 9.9925
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Ulm and Donauwörth.** Ulm Minster has the tallest church spire in the world, at about 162 m, and it is the landmark of the whole valley. Here, on 31 May 1811, the tailor Albrecht Berblinger launched himself from the city walls on a hang glider of his own design in front of the King of Württemberg and a large crowd, and fell into the Danube; today he is remembered as one of the pioneers of gliding. Below Ulm the river runs through the wide Donauried, past Günzburg and Dillingen, to Donauwörth, where the Wörnitz joins it. Donauwörth is the main German plant of Airbus Helicopters.\n\n*Navigation:* from Erbach fly north-east to Ulm and pass the Minster at 1,500 ft above the city, keeping clear of the Laupheim military zone to the south. Then follow the Danube north-east at 2,500 ft past Günzburg and Dillingen. Donauwörth-Genderkingen lies on the river plain south-east of the town; paved runway of about 750 m. Watch for helicopter traffic around Donauwörth.",
+        "uk": "**Етап 2 — Ульм і Донаувертс.** Ульмський собор має найвищий церковний шпиль у світі, близько 162 м, — це орієнтир усієї долини. Тут 31 травня 1811 року кравець Альбрехт Берблінґер на очах короля Вюртемберґа й великого натовпу стрибнув із міського муру на дельтаплані власної конструкції й упав у Дунай; нині його згадують як одного з піонерів планеризму. Нижче Ульма ріка тече широким Донаурідом повз Ґюнцбурґ і Діллінґен до Донауверта, де в неї впадає Верніц. У Донауверті — головний німецький завод Airbus Helicopters.\n\n*Навігація:* від Ербаха летіть на північний схід до Ульма й пройдіть собор на 1500 футах над містом, тримаючись осторонь військової зони Лаупгайма на півдні. Далі за Дунаєм на північний схід на 2500 футах повз Ґюнцбурґ і Діллінґен. Донаувертс-Ґендеркінґен — на рівнині біля ріки на південний схід від міста; смуга з твердим покриттям близько 750 м. Зважайте на вертольотний рух біля Донауверта."
+      }
+    },
+    {
+      "from": "EDMQ",
+      "to": "EDMS",
+      "via": [
+        {
+          "name": {
+            "en": "Weltenburg Abbey",
+            "uk": "Абатство Вельтенбурґ"
+          },
+          "lat": 48.8992,
+          "lon": 11.8204,
+          "q": "Q260108"
+        },
+        {
+          "name": {
+            "en": "Stone Bridge, Regensburg",
+            "uk": "Кам’яний міст у Реґенсбурзі"
+          },
+          "lat": 49.0225,
+          "lon": 12.0975
+        },
+        {
+          "name": {
+            "en": "Walhalla",
+            "uk": "Вальгалла"
+          },
+          "lat": 49.0314,
+          "lon": 12.2236
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Ingolstadt, Weltenburg and Regensburg.** Past Neuburg and Ingolstadt, with the military airfield of Manching beside it, where Airbus and the German armed forces assemble and test aircraft, the river reaches its finest gorge in Bavaria: at Weltenburg Abbey it squeezes between limestone cliffs, and the Liberation Hall stands on the hill above Kelheim. Regensburg follows, with its 12th-century Stone Bridge, the twin spires of the cathedral and an old town on the World Heritage List. The city built Messerschmitt fighters in the Second World War, and its factory was the target of the American raid of 17 August 1943. Just downstream the white Greek-style temple of Walhalla looks over the valley.\n\n*Navigation:* follow the Danube east at 2,500 ft, keeping clear of the Neuburg and Manching military zones (ask Manching for transit). Pass Weltenburg and Kelheim above the cliff tops, then cross Regensburg along the river at 1,500 ft above the city. Straubing lies south of the Danube east of the town; paved runway of about 1,440 m.",
+        "uk": "**Етап 3 — Інґольштадт, Вельтенбурґ і Реґенсбурґ.** Повз Нойбурґ та Інґольштадт із військовим аеродромом Манхінґ поруч, де Airbus і Бундесвер збирають і випробовують літаки, ріка доходить до найкращої своєї ущелини в Баварії: біля абатства Вельтенбурґ вона протискається між вапняковими кручами, а на пагорбі над Кельгаймом стоїть Зал Визволення. Далі Реґенсбурґ із Кам’яним мостом XII століття, двома шпилями собору й старим містом зі Списку світової спадщини. Під час Другої світової тут будували винищувачі «Мессершмітт», і завод був ціллю американського нальоту 17 серпня 1943 року. Трохи нижче за течією над долиною стоїть білий храм у грецькому стилі — Вальгалла.\n\n*Навігація:* ідіть за Дунаєм на схід на 2500 футах, тримаючись осторонь військових зон Нойбурґа й Манхінґа (транзит запитуйте в Манхінґа). Вельтенбурґ і Кельгайм проходьте вище країв скель, а Реґенсбурґ перетніть уздовж ріки на 1500 футах над містом. Штраубінґ — на південь від Дунаю, на схід від міста; смуга з твердим покриттям близько 1440 м."
+      }
+    },
+    {
+      "from": "EDMS",
+      "to": "LOLO",
+      "via": [
+        {
+          "name": {
+            "en": "St. Stephen's Cathedral, Passau",
+            "uk": "Собор Святого Стефана в Пассау"
+          },
+          "lat": 48.5742,
+          "lon": 13.4655,
+          "q": "Q267182"
+        },
+        {
+          "name": {
+            "en": "Schlögen loop",
+            "uk": "Шльоґенська петля"
+          },
+          "lat": 48.4237,
+          "lon": 13.8694
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Passau, the Schlögen loop and Linz.** Below Straubing the Danube runs along the edge of the Bavarian Forest, past Deggendorf and Vilshofen, to Passau, the city of three rivers: the green Inn, the dark Ilz and the Danube meet at the tip of the old town, under the baroque cathedral of St Stephen and the Oberhaus fortress. Beyond Passau the river becomes the border, then enters Austria and cuts a deep wooded valley through the granite of the Mühlviertel; at Schlögen it turns back on itself in a tight double loop, one of the classic views of the river. The valley opens again at Linz, capital of Upper Austria.\n\n*Navigation:* follow the river south-east at 2,500 ft past Deggendorf and Vilshofen, cross Passau at 1,500 ft above the town and enter Austria. Stay above the rims of the valley, which reach about 2,500 ft, round the Schlögen loop and continue to Linz. Linz-Ost is a grass field by the river east of the city, under the Linz control zone; runway about 1,000 m. Call Linz early.",
+        "uk": "**Етап 4 — Пассау, Шльоґенська петля й Лінц.** Нижче Штраубінґа Дунай тече краєм Баварського лісу, повз Деґґендорф і Фільсгофен, до Пассау — міста трьох рік: зелений Інн, темний Ільц і Дунай зливаються на краю старого міста під бароковим собором Святого Стефана й фортецею Обергаус. За Пассау ріка стає кордоном, потім входить в Австрію й прорізає глибоку лісисту долину в гранітах Мюльфіртеля; біля Шльоґена вона розвертається назад тісною подвійною петлею — це один із класичних краєвидів ріки. Біля Лінца, столиці Верхньої Австрії, долина знову розширюється.\n\n*Навігація:* ідіть за рікою на південний схід на 2500 футах повз Деґґендорф і Фільсгофен, перетніть Пассау на 1500 футах над містом і увійдіть в Австрію. Тримайтеся над краями долини, які сягають близько 2500 футів, обійдіть Шльоґенську петлю й продовжуйте до Лінца. Лінц-Ост — трав’яний аеродром біля ріки на схід від міста, під контрольованою зоною Лінца; смуга близько 1000 м. Виходьте на зв’язок із Лінцом заздалегідь."
+      }
+    },
+    {
+      "from": "LOLO",
+      "to": "LOXT",
+      "via": [
+        {
+          "name": {
+            "en": "Melk Abbey",
+            "uk": "Мелькське абатство"
+          },
+          "lat": 48.2284,
+          "lon": 15.3312,
+          "q": "Q660082"
+        },
+        {
+          "name": {
+            "en": "Aggstein Castle",
+            "uk": "Замок Аґґштайн"
+          },
+          "lat": 48.3139,
+          "lon": 15.4217,
+          "q": "Q698689"
+        },
+        {
+          "name": {
+            "en": "Dürnstein Castle",
+            "uk": "Замок Дюрнштайн"
+          },
+          "lat": 48.3955,
+          "lon": 15.5205
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Strudengau and the Wachau.** East of Linz the Danube passes Mauthausen and enters the narrow Strudengau around Grein, once feared by boatmen for its rapids. At Melk the great yellow Benedictine abbey stands on a rock above the river. Here the Wachau begins, a valley of vineyards, apricot orchards and old villages on the World Heritage List: the ruin of Aggstein on its crag, Spitz and Weissenkirchen, and Dürnstein, whose castle held Richard the Lionheart prisoner in 1192–93, above the blue tower of the abbey church. At Krems the valley opens into the Tullnerfeld plain.\n\n*Navigation:* follow the river east at 2,500 ft; the hills each side of the Strudengau and the Wachau rise to about 3,000 ft, so stay above the valley rims in poor visibility. Pass Melk and Dürnstein at 1,500 ft above the towns. Tulln lies south of the Danube west of the town; paved runway of about 1,400 m. The Langenlebarn military field is close to the east: obey its zone.",
+        "uk": "**Етап 5 — Штруденґау й Вахау.** На схід від Лінца Дунай минає Маутгаузен і входить у вузький Штруденґау біля Ґрайна, якого колись боялися човнярі через пороги. У Мельку на скелі над рікою стоїть велике жовте бенедиктинське абатство. Тут починається Вахау — долина виноградників, абрикосових садів і старих сіл зі Списку світової спадщини: руїни Аґґштайна на скелі, Шпіц і Вайсенкірхен, а також Дюрнштайн, у замку якого 1192–1193 року тримали в полоні Річарда Левове Серце, над блакитною вежею монастирської церкви. Біля Кремса долина відкривається в рівнину Тулльнерфельд.\n\n*Навігація:* ідіть за рікою на схід на 2500 футах; пагорби обабіч Штруденґау й Вахау піднімаються приблизно до 3000 футів, тож за поганої видимості тримайтеся вище країв долини. Мельк і Дюрнштайн проходьте на 1500 футах над містечками. Тулльн — на південь від Дунаю, на захід від міста; смуга з твердим покриттям близько 1400 м. Військовий аеродром Ланґенлебарн зовсім поруч на схід — дотримуйтеся його зони."
+      }
+    },
+    {
+      "from": "LOXT",
+      "to": "XLZ0004",
+      "via": [
+        {
+          "name": {
+            "en": "Danube Island, Vienna",
+            "uk": "Дунайський острів у Відні"
+          },
+          "lat": 48.229,
+          "lon": 16.4088,
+          "q": "Q23249"
+        },
+        {
+          "name": {
+            "en": "Devín Castle",
+            "uk": "Замок Девін"
+          },
+          "lat": 48.1739,
+          "lon": 16.9781,
+          "q": "Q830976"
+        },
+        {
+          "name": {
+            "en": "Bratislava Castle",
+            "uk": "Братиславський Град"
+          },
+          "lat": 48.1422,
+          "lon": 17.1,
+          "q": "Q593311"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Vienna and Bratislava.** Past Klosterneuburg Abbey and the Kahlenberg the Danube enters Vienna, with the long Danube Island between the river and its flood channel. Vienna's aviation began here: in 1901 Wilhelm Kress tried his *Drachenflieger* on the Wienerwald reservoir west of the city, and from 1912 Aspern, on the north bank, was the city's airfield. Below Vienna the river runs through the floodplain forests of the Donau-Auen national park to the Devín Gate, where the castle ruin of Devín stands on a rock at the mouth of the Morava. Bratislava follows, with its square castle above the river; its airport is named after Milan Rastislav Štefánik, who died in an air crash near the city in 1919.\n\n*Navigation:* follow the Danube corridor through Vienna at the altitude Vienna gives you, usually 1,500 ft, and keep clear of the Schwechat zone. Then cross into Slovakia, pass Devín and Bratislava under Bratislava's instructions, and continue south-east along the river. Kvetoslavov is a grass field on Žitný ostrov south-east of the city; runway about 620 m.",
+        "uk": "**Етап 6 — Відень і Братислава.** Повз абатство Клостернойбурґ і Каленберґ Дунай входить у Відень; між рікою і її паводковим каналом тягнеться довгий Дунайський острів. Віденська авіація починалася тут: 1901 року Вільгельм Кресс випробовував свій *Drachenflieger* на Віденськолісовому водосховищі на захід від міста, а з 1912 року міським аеродромом був Асперн на лівому березі. Нижче Відня ріка тече заплавними лісами національного парку Донау-Ауен до Девінської брами, де на скелі біля гирла Морави стоять руїни замку Девін. Далі — Братислава зі своїм квадратним замком над рікою; її аеропорт носить ім’я Мілана Растислава Штефаника, який загинув в авіакатастрофі біля міста 1919 року.\n\n*Навігація:* проходьте Відень дунайським коридором на висоті, яку дасть диспетчер, зазвичай 1500 футів, і тримайтеся осторонь зони Швехата. Далі перетніть кордон зі Словаччиною, пройдіть Девін і Братиславу за вказівками Братислави й продовжуйте вздовж ріки на південний схід. Квєтославов — трав’яний аеродром на Житньому острові на південний схід від міста; смуга близько 620 м."
+      }
+    },
+    {
+      "from": "XLZ0004",
+      "to": "LHEM",
+      "via": [
+        {
+          "name": {
+            "en": "Gabčíkovo dam",
+            "uk": "Гребля Габчиково"
+          },
+          "lat": 47.8786,
+          "lon": 17.5397
+        },
+        {
+          "name": {
+            "en": "Komárno",
+            "uk": "Комарно"
+          },
+          "lat": 47.76,
+          "lon": 18.13
+        },
+        {
+          "name": {
+            "en": "Esztergom Basilica",
+            "uk": "Естерґомська базиліка"
+          },
+          "lat": 47.7989,
+          "lon": 18.7364,
+          "q": "Q991832"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Žitný ostrov, Komárno and Esztergom.** Below Bratislava the Danube divides around Žitný ostrov, the largest river island in Europe, a flat land of fields and villages. A long straight canal carries most of the water to the hydroelectric dam at Gabčíkovo, while the old riverbed winds through the wetlands of Szigetköz on the Hungarian side. From there the river forms the border between Slovakia and Hungary. At Komárno and Komárom, two towns facing each other across the water, the Váh joins it beside a ring of large 19th-century fortresses. Downstream, the green dome of Esztergom Basilica, the largest church in Hungary, crowns the hill above the river.\n\n*Navigation:* follow the canal and the river south-east at 2,000 ft, staying clear of Győr's zone to the south. Pass Komárno at 1,500 ft above the towns and continue along the border river to Esztergom. The airfield lies south of the city; grass runway of about 1,030 m, with the Pilis hills to the south-east.",
+        "uk": "**Етап 7 — Житній острів, Комарно й Естерґом.** Нижче Братислави Дунай розходиться довкола Житнього острова — найбільшого річкового острова Європи, пласкої землі полів і сіл. Довгий прямий канал несе більшу частину води до гідроелектростанції Габчиково, а старе русло петляє болотами Сіґеткезу на угорському боці. Звідси ріка стає кордоном між Словаччиною та Угорщиною. Біля Комарно й Комарома — двох міст одне навпроти одного через воду — у Дунай впадає Ваг, поруч із поясом великих фортець XIX століття. Нижче за течією зелений купол Естерґомської базиліки, найбільшого храму Угорщини, вінчає пагорб над рікою.\n\n*Навігація:* ідіть за каналом і рікою на південний схід на 2000 футах, тримаючись осторонь зони Дьора на півдні. Комарно проходьте на 1500 футах над містами й продовжуйте вздовж прикордонної ріки до Естерґома. Аеродром — на південь від міста; трав’яна смуга близько 1030 м, на південному сході пагорби Пиліш."
+      }
+    },
+    {
+      "from": "LHEM",
+      "to": "LHDV",
+      "via": [
+        {
+          "name": {
+            "en": "Visegrád Castle",
+            "uk": "Вишеградський замок"
+          },
+          "lat": 47.7936,
+          "lon": 18.98
+        },
+        {
+          "name": {
+            "en": "Hungarian Parliament Building",
+            "uk": "Будівля угорського парламенту"
+          },
+          "lat": 47.5071,
+          "lon": 19.0456
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Danube Bend and Budapest.** East of Esztergom the river breaks through between the volcanic Börzsöny and Visegrád hills and turns sharply south: this is the Danube Bend, with the medieval citadel of Visegrád on the ridge above it. The river then divides around Szentendre Island and enters Budapest, passing Margaret Island, the neo-Gothic Parliament on the Pest bank, Buda Castle and the Chain Bridge. On the hills to the west lies Budaörs, opened in 1937 as Budapest's airport, with its modernist terminal still in use. South of the city the river runs past Csepel Island into the open plain.\n\n*Navigation:* follow the river east and then south at 2,000 ft round the Danube Bend, staying above the ridges. Before Budapest, contact Budapest and follow the river through the city at the altitude given, usually 1,500 ft, keeping clear of the Ferenc Liszt zone to the east. Continue south along the Danube. Dunaújváros lies on the high west bank; grass runway of about 950 m.",
+        "uk": "**Етап 8 — Дунайський закрут і Будапешт.** На схід від Естерґома ріка проривається між вулканічними горами Берженьош і Вишеградськими пагорбами й круто повертає на південь — це Дунайський закрут із середньовічною цитаделлю Вишеграда на хребті над ним. Далі ріка розходиться довкола острова Сентендре й входить у Будапешт, минаючи острів Маргіт, неоготичний Парламент на пештському березі, Будайську фортецю й Ланцюговий міст. На пагорбах на захід лежить Будаерш, відкритий 1937 року як аеропорт Будапешта; його модерністський термінал досі діє. На південь від міста ріка тече повз острів Чепель у відкриту рівнину.\n\n*Навігація:* ідіть за рікою на схід, а потім на південь довкола Дунайського закруту на 2000 футах, тримаючись вище хребтів. Перед Будапештом вийдіть на зв’язок із Будапештом і пройдіть місто вздовж ріки на заданій висоті, зазвичай 1500 футів, осторонь зони аеропорту Ференца Ліста на сході. Далі на південь уздовж Дунаю. Дунауйварош — на високому західному березі; трав’яна смуга близько 950 м."
+      }
+    },
+    {
+      "from": "LHDV",
+      "to": "LHBO",
+      "via": [
+        {
+          "name": {
+            "en": "Paks Nuclear Power Plant",
+            "uk": "АЕС Пакш"
+          },
+          "lat": 46.5725,
+          "lon": 18.8542,
+          "q": "Q1188635"
+        },
+        {
+          "airport": "LHKA",
+          "action": "low-pass",
+          "lat": 46.5522,
+          "lon": 18.9421
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Paks, Kalocsa and Baja.** From Dunaújváros, a steel town planned in the 1950s on the high loess bank, the Danube flows due south across the Great Hungarian Plain. On the right bank stands Paks, with the cooling stacks of Hungary's only nuclear power plant beside the river; on the left, the flat land of the Kalocsa region, known for paprika and embroidered folk dress, with the long concrete runway of the former military airfield. Further south the river meanders through floodplain forests and oxbow lakes to Baja, a market town on the Sugovica side arm.\n\n*Navigation:* follow the Danube south at 2,000 ft. Pass the Paks plant to the side, without circling it, then cross to the east for a low pass over Kalocsa, and return to the river. Baja airfield lies on the plain east of the town; grass runway of about 850 m.",
+        "uk": "**Етап 9 — Пакш, Калоча й Байя.** Від Дунауйвароша, міста металургів, спланованого в 1950-х на високому лесовому березі, Дунай тече просто на південь через Велику Угорську рівнину. На правому березі — Пакш із градирнями єдиної в Угорщині атомної електростанції біля ріки; на лівому — пласка земля краю Калоча, відомого паприкою й вишитим народним убранням, із довгою бетонною смугою колишнього військового аеродрому. Далі на південь ріка петляє заплавними лісами й старицями до Байї — торгового містечка на рукаві Шуґовіца.\n\n*Навігація:* ідіть за Дунаєм на південь на 2000 футах. АЕС Пакш проходьте збоку, не кружляючи над нею, тоді відхиліться на схід для низького проходу над Калочею й поверніться до ріки. Аеродром Байї — на рівнині на схід від міста; трав’яна смуга близько 850 м."
+      }
+    },
+    {
+      "from": "LHBO",
+      "to": "XLD0003",
+      "via": [
+        {
+          "name": {
+            "en": "Mohács",
+            "uk": "Мохач"
+          },
+          "lat": 45.99,
+          "lon": 18.68
+        },
+        {
+          "name": {
+            "en": "Kopački Rit",
+            "uk": "Копачкі Рит"
+          },
+          "lat": 45.6,
+          "lon": 18.88
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Mohács and Kopački Rit.** South of Baja the Danube passes Mohács, where the Ottoman army defeated the Hungarian kingdom in 1526; the memorial park of the battlefield lies south of the town. Below it the river leaves Hungary and becomes the border between Croatia and Serbia. On the Croatian side, where the Drava flows in, spreads Kopački Rit, a vast floodplain of reed beds, lakes and willow forest, one of the largest inland wetlands in Europe and a nature park rich in birds. The route continues past Aljmaš to Vukovar, a baroque town on the high right bank at the mouth of the Vuka.\n\n*Navigation:* follow the river south at 2,000 ft past Mohács and cross into Croatia. Stay on the Croatian side of the river, which is the border with Serbia. Keep at least 1,500 ft over the Kopački Rit park so as not to disturb the birds, then continue along the river to Vukovar. The Borovo airfield lies north-west of the town; grass runway of about 920 m.",
+        "uk": "**Етап 10 — Мохач і Копачкі Рит.** На південь від Байї Дунай минає Мохач, де 1526 року османське військо розбило Угорське королівство; меморіальний парк на місці битви лежить на південь від міста. Нижче ріка покидає Угорщину й стає кордоном між Хорватією і Сербією. На хорватському боці, де впадає Драва, розкинувся Копачкі Рит — величезна заплава з очеретами, озерами й вербовими лісами, одне з найбільших внутрішніх водно-болотних угідь Європи й природний парк, багатий на птахів. Маршрут іде далі повз Альмаш до Вуковара — барокового міста на високому правому березі в гирлі Вуки.\n\n*Навігація:* ідіть за рікою на південь на 2000 футах повз Мохач і перетніть кордон Хорватії. Тримайтеся хорватського боку ріки, яка тут є кордоном із Сербією. Над парком Копачкі Рит тримайте щонайменше 1500 футів, щоб не турбувати птахів, а далі вздовж ріки до Вуковара. Аеродром Борово — на північний захід від міста; трав’яна смуга близько 920 м."
+      }
+    },
+    {
+      "from": "XLD0003",
+      "to": "XLY000B",
+      "via": [
+        {
+          "name": {
+            "en": "Ilok",
+            "uk": "Ілок"
+          },
+          "lat": 45.2225,
+          "lon": 19.3758
+        },
+        {
+          "name": {
+            "en": "Petrovaradin Fortress",
+            "uk": "Петроварадинська фортеця"
+          },
+          "lat": 45.2525,
+          "lon": 19.8633
+        },
+        {
+          "name": {
+            "en": "Victor monument, Belgrade Fortress",
+            "uk": "Пам’ятник Переможцю, Белградська фортеця"
+          },
+          "lat": 44.823,
+          "lon": 20.4477,
+          "q": "Q1287997"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Ilok, Novi Sad and Belgrade.** Ilok, the easternmost town of Croatia, keeps its medieval walls on a ridge above the river among vineyards. The Danube then enters Serbia and runs along the northern foot of Fruška Gora, a wooded ridge dotted with monasteries, to Novi Sad, where the great 18th-century Petrovaradin fortress faces the city across the water. Past Sremski Karlovci and Zemun the river meets the Sava at Belgrade, below the Kalemegdan fortress and the Victor monument. Belgrade's Museum of Aviation, in a round glass building at Nikola Tesla airport, keeps one of the largest aircraft collections in the region. In 1923 the Franco-Romanian company flew a night passenger service from Belgrade to Bucharest, one of the first international night airline flights.\n\n*Navigation:* follow the river east at 2,000 ft past Ilok and cross into Serbia; keep Fruška Gora, about 1,800 ft high, to the right. Pass Novi Sad at 1,500 ft above the city, then call Belgrade and follow its instructions past the fortress, keeping clear of the Batajnica and Belgrade airport zones. Lisičji Jarak is a grass field on the flat land north-east of the city; runway about 1,000 m.",
+        "uk": "**Етап 11 — Ілок, Нові Сад і Белград.** Ілок, найсхідніше місто Хорватії, зберігає середньовічні мури на гребені над рікою серед виноградників. Далі Дунай входить у Сербію й тече вздовж північного підніжжя Фрушка-Гори — лісистого хребта з багатьма монастирями — до Нового Сада, де велика Петроварадинська фортеця XVIII століття дивиться на місто через воду. Повз Сремські Карловці й Земун ріка зустрічається із Савою в Белграді, під фортецею Калемеґдан і пам’ятником Переможцю. Музей авіації Белграда в круглій скляній будівлі в аеропорту імені Ніколи Тесли має одну з найбільших колекцій літаків у регіоні. 1923 року франко-румунська компанія відкрила звідси нічний пасажирський рейс до Бухареста — один із перших міжнародних нічних авіарейсів.\n\n*Навігація:* ідіть за рікою на схід на 2000 футах повз Ілок і перетніть кордон Сербії; Фрушка-Гору заввишки близько 1800 футів лишайте праворуч. Нові Сад проходьте на 1500 футах над містом, тоді викличте Белград і пройдіть повз фортецю за його вказівками, осторонь зон Батайниці й белградського аеропорту. Лисичий Ярак — трав’яний аеродром на рівнині на північний схід від міста; смуга близько 1000 м."
+      }
+    },
+    {
+      "from": "XLY000B",
+      "to": "XLY000S",
+      "via": [
+        {
+          "name": {
+            "en": "Smederevo Fortress",
+            "uk": "Смедеревська фортеця"
+          },
+          "lat": 44.6686,
+          "lon": 20.9292,
+          "q": "Q2588696"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Pančevo and Smederevo.** Below Belgrade the Danube widens into a broad, slow river between the flat Banat on the left bank and the hills of Šumadija on the right. Past Pančevo, where the Tamiš flows in, the route reaches Smederevo. Its fortress, built in the 1430s as the capital of the Serbian Despotate, is one of the largest lowland fortresses in Europe: a triangle of walls and twenty-five towers on the bank where the Jezava meets the Danube. Further east, near Veliko Gradište, an old arm of the river has been closed off to form Silver Lake, with beaches and a resort along its shore.\n\n*Navigation:* follow the river south-east at 2,000 ft past Pančevo, keeping clear of the industrial area. Pass Smederevo at 1,500 ft above the town, then continue east along the Danube past Kostolac. The Srebrno jezero airfield lies by the lake west of Veliko Gradište; grass runway of about 870 m.",
+        "uk": "**Етап 12 — Панчево й Смедерево.** Нижче Белграда Дунай розливається широкою повільною рікою між пласким Банатом на лівому березі й пагорбами Шумадії на правому. Повз Панчево, де впадає Тиміш, маршрут доходить до Смедерева. Його фортеця, збудована в 1430-х як столиця Сербського деспотату, — одна з найбільших рівнинних фортець Європи: трикутник мурів із двадцятьма п’ятьма вежами на березі, де Єзава впадає в Дунай. Далі на схід, біля Велико-Ґрадіште, старий рукав ріки відгородили, і так постало Срібне озеро з пляжами й курортом на березі.\n\n*Навігація:* ідіть за рікою на південний схід на 2000 футах повз Панчево, тримаючись осторонь промзони. Смедерево проходьте на 1500 футах над містом, далі на схід уздовж Дунаю повз Костолац. Аеродром Сребрно єзеро — біля озера на захід від Велико-Ґрадіште; трав’яна смуга близько 870 м."
+      }
+    },
+    {
+      "from": "XLY000S",
+      "to": "XLRDROB",
+      "via": [
+        {
+          "name": {
+            "en": "Golubac Fortress",
+            "uk": "Фортеця Голубац"
+          },
+          "lat": 44.6612,
+          "lon": 21.6785,
+          "q": "Q2625461"
+        },
+        {
+          "name": {
+            "en": "Ada Kaleh",
+            "uk": "Ада-Кале"
+          },
+          "lat": 44.7167,
+          "lon": 22.45,
+          "q": "Q346141"
+        },
+        {
+          "name": {
+            "en": "Iron Gate I dam",
+            "uk": "Гребля Джердап I"
+          },
+          "lat": 44.6708,
+          "lon": 22.5292,
+          "q": "Q1289417"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Golubac and the Iron Gates.** At Golubac the Danube enters the Iron Gates, the gorge it has cut through the Carpathians and the Balkan mountains, and the border between Serbia and Romania. The medieval fortress of Golubac climbs the rock at the entrance with its ten towers. Inside, the river narrows between cliffs several hundred metres high, and at the Kazan gorge it is only about 150 m wide; on the Romanian side a huge portrait of the Dacian king Decebalus is carved into the rock. The Iron Gate I dam, completed in 1972, raised the water and drowned the island of Ada Kaleh with its Ottoman town. Below the dam lies Drobeta-Turnu Severin, where the piers of Trajan's bridge of AD 105 still stand on the bank.\n\n*Navigation:* follow the river east at 3,500 ft; the mountains each side rise to more than 2,500 ft, so stay above the rims and keep out of the narrowest parts in poor weather. The river is the border: do not stray from it. Pass the dam to the side and descend to Drobeta-Turnu Severin. The airfield lies by the city; grass runway of about 1,480 m.",
+        "uk": "**Етап 13 — Голубац і Залізні Ворота.** Біля Голубаца Дунай входить у Залізні Ворота — ущелину, яку він пропиляв між Карпатами й Балканськими горами, — і на кордон між Сербією та Румунією. Середньовічна фортеця Голубац десятьма вежами здіймається скелею біля входу. Усередині ріка звужується між кручами заввишки кілька сотень метрів, а в ущелині Казан вона має лише близько 150 м завширшки; на румунському боці в скелі вирізано величезний портрет дакійського царя Децебала. Гребля Джердап I, завершена 1972 року, підняла воду й затопила острів Ада-Кале з його османським містечком. Нижче греблі — Дробета-Турну-Северин, де на березі досі стоять опори Траянового мосту 105 року.\n\n*Навігація:* ідіть за рікою на схід на 3500 футах; гори обабіч піднімаються понад 2500 футів, тож тримайтеся над краями й за поганої погоди не заходьте в найвужчі місця. Ріка — кордон, не відхиляйтеся від неї. Греблю проходьте збоку й знижуйтеся до Дробета-Турну-Северина. Аеродром — біля міста; трав’яна смуга близько 1480 м."
+      }
+    },
+    {
+      "from": "XLRDROB",
+      "to": "LB40",
+      "via": [
+        {
+          "name": {
+            "en": "Iron Gate II dam",
+            "uk": "ГЕС Залізні Ворота II"
+          },
+          "lat": 44.3044,
+          "lon": 22.565,
+          "q": "Q1136390"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Iron Gate II and Vidin.** Below Drobeta-Turnu Severin the Danube leaves the mountains and loops south across the plain, still the border between Serbia and Romania, to the second dam, Iron Gate II. Soon after, the Timok flows in from the south and the river becomes the border between Romania and Bulgaria, which it remains for most of the way to the Black Sea. Vidin, the first Bulgarian town on the river, keeps the medieval fortress of Baba Vida on the bank, its walls and towers rising straight from the water, and the Danube Bridge 2 links it with Calafat on the Romanian side.\n\n*Navigation:* follow the river south at 2,500 ft, staying over it as it is the border. Pass the dam to the side, then the Baba Vida fortress at 1,500 ft above Vidin. Vidin Smurdan lies on the plain west of the town; paved runway of about 2,080 m. It is a former military field; check its status before flying.",
+        "uk": "**Етап 14 — Залізні Ворота II і Відин.** Нижче Дробета-Турну-Северина Дунай покидає гори й петлею тече на південь рівниною, усе ще кордоном між Сербією та Румунією, до другої греблі — Залізні Ворота II. Невдовзі з півдня впадає Тимок, і ріка стає кордоном між Румунією та Болгарією — таким вона лишається майже до Чорного моря. Відин, перше болгарське місто на ріці, зберігає середньовічну фортецю Баба Віда на березі, мури й вежі якої піднімаються просто з води, а Дунайський міст 2 з’єднує його з Калафатом на румунському боці.\n\n*Навігація:* ідіть за рікою на південь на 2500 футах, тримаючись над нею, бо це кордон. Греблю проходьте збоку, потім фортецю Баба Віда на 1500 футах над Відином. Відин-Смурдан — на рівнині на захід від міста; смуга з твердим покриттям близько 2080 м. Це колишній військовий аеродром, тож перед вильотом перевірте його статус."
+      }
+    },
+    {
+      "from": "LB40",
+      "to": "LB41",
+      "via": [
+        {
+          "name": {
+            "en": "Lom",
+            "uk": "Лом"
+          },
+          "lat": 43.8236,
+          "lon": 23.2375
+        },
+        {
+          "name": {
+            "en": "Kozloduy Nuclear Power Plant",
+            "uk": "АЕС Козлодуй"
+          },
+          "lat": 43.7461,
+          "lon": 23.7705,
+          "q": "Q1032792"
+        },
+        {
+          "name": {
+            "en": "Oryahovo",
+            "uk": "Оряхово"
+          },
+          "lat": 43.7333,
+          "lon": 23.9667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Lom, Kozloduy and Oryahovo.** East of Vidin the Danube runs between the low Romanian plain of Oltenia to the north and the Bulgarian bank, which rises in loess bluffs to the Danubian Plain. The route passes the river port of Lom, then Kozloduy, where the Bulgarian national hero Hristo Botev landed from a Danube steamer in 1876, and where today the country's nuclear power plant stands by the river. Beyond, the wine town of Oryahovo sits on the bluff opposite the mouth of the Jiu. Here the route turns inland to Dolna Mitropoliya near Pleven, a military airfield long used for training Bulgarian air force pilots.\n\n*Navigation:* follow the river east at 2,500 ft, staying on the Bulgarian bank. Pass the Kozloduy plant to the side, without circling it, then from Oryahovo fly south-east over the plain for about 25 NM. Dolna Mitropoliya has a paved runway of about 2,200 m; it is a military field, so check that it is available.",
+        "uk": "**Етап 15 — Лом, Козлодуй і Оряхово.** На схід від Відина Дунай тече між низькою румунською рівниною Олтенії на півночі й болгарським берегом, що лесовими кручами піднімається до Придунайської рівнини. Маршрут минає річковий порт Лом, далі Козлодуй, де 1876 року болгарський національний герой Христо Ботев зійшов на берег із дунайського пароплава і де нині біля ріки стоїть атомна електростанція країни. Далі винне містечко Оряхово на кручі навпроти гирла Жиу. Тут маршрут повертає вглиб суходолу до Долної Митрополії біля Плевена — військового аеродрому, де здавна навчають льотчиків болгарських ВПС.\n\n*Навігація:* ідіть за рікою на схід на 2500 футах, тримаючись болгарського берега. АЕС Козлодуй проходьте збоку, не кружляючи над нею, а від Оряхова летіть на південний схід над рівниною близько 25 морських миль. Долна Митрополія має смугу з твердим покриттям близько 2200 м; це військовий аеродром, тож перевірте, чи він доступний."
+      }
+    },
+    {
+      "from": "LB41",
+      "to": "LB24",
+      "via": [
+        {
+          "name": {
+            "en": "Nikopol",
+            "uk": "Нікопол"
+          },
+          "lat": 43.705,
+          "lon": 24.895
+        },
+        {
+          "name": {
+            "en": "Svishtov",
+            "uk": "Свіштов"
+          },
+          "lat": 43.6167,
+          "lon": 25.35
+        },
+        {
+          "name": {
+            "en": "Monument of Liberty, Ruse",
+            "uk": "Пам’ятник Свободи в Русе"
+          },
+          "lat": 43.8486,
+          "lon": 25.9533,
+          "q": "Q3441867"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Nikopol, Svishtov and Ruse.** Back on the river at Nikopol, where the Osam flows in below an old fortress hill, the route follows the Danube to Svishtov, at the southernmost point of the whole river, with the Romanian town of Zimnicea opposite. The Danube then bends north-east to Ruse, the largest Bulgarian port on the river, whose 19th-century centre, built in the style of Central European cities, gathers round the Monument of Liberty. Just downstream the Friendship Bridge, opened in 1954, was for decades the only bridge between Bulgaria and Romania; Giurgiu lies on the far bank.\n\n*Navigation:* fly north-east from Dolna Mitropoliya to Nikopol, then follow the river east at 2,500 ft, staying on the Bulgarian bank. Pass Ruse at 1,500 ft above the city, then turn south-east to the airfield. Shtruklovo lies in the hills south-east of Ruse; paved runway of about 2,500 m. It is a former military field; check its status before flying.",
+        "uk": "**Етап 16 — Нікопол, Свіштов і Русе.** Повернувшись до ріки біля Нікопола, де під старим фортечним пагорбом впадає Осам, маршрут іде Дунаєм до Свіштова — найпівденнішої точки всієї ріки, навпроти якої лежить румунська Зимніча. Далі Дунай вигинається на північний схід до Русе, найбільшого болгарського порту на ріці; його центр XIX століття, збудований у стилі середньоєвропейських міст, зібраний довкола Пам’ятника Свободи. Трохи нижче за течією Міст Дружби, відкритий 1954 року, десятиліттями був єдиним мостом між Болгарією і Румунією; на тому березі — Джурджу.\n\n*Навігація:* від Долної Митрополії летіть на північний схід до Нікопола, далі за рікою на схід на 2500 футах, тримаючись болгарського берега. Русе проходьте на 1500 футах над містом, а тоді поверніть на південний схід до аеродрому. Штруклово — серед пагорбів на південний схід від Русе; смуга з твердим покриттям близько 2500 м. Це колишній військовий аеродром, тож перед вильотом перевірте його статус."
+      }
+    },
+    {
+      "from": "LB24",
+      "to": "LR80",
+      "via": [
+        {
+          "name": {
+            "en": "Tutrakan",
+            "uk": "Тутракан"
+          },
+          "lat": 44.05,
+          "lon": 26.62
+        },
+        {
+          "name": {
+            "en": "Silistra",
+            "uk": "Сілістра"
+          },
+          "lat": 44.12,
+          "lon": 27.26
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Tutrakan, Silistra and Fetești.** Below Ruse the river runs between wide wetlands and islands on the Romanian side and the high Bulgarian bank of the Ludogorie. Tutrakan, a fishing town, climbs the bluff in terraces. At Silistra, the last Bulgarian town, the Danube leaves the border and turns north into Romania; just west of the town lies Srebarna, a reed-fringed lake on the World Heritage List for its pelicans and other water birds. Here the river divides around the Balta Ialomiței, and the route follows the Borcea arm north to Fetești, a Romanian air force base.\n\n*Navigation:* from Shtruklovo fly north to the river, then follow it east at 2,500 ft on the Bulgarian side. Keep at least 1,500 ft over Srebarna. At Silistra cross into Romania, follow the Borcea arm north and call Fetești early. Fetești has a paved runway of about 2,500 m; it is a military base, so check that it is available.",
+        "uk": "**Етап 17 — Тутракан, Сілістра й Фетешть.** Нижче Русе ріка тече між широкими плавнями й островами на румунському боці та високим болгарським берегом Лудогорія. Тутракан, рибальське містечко, терасами піднімається кручею. Біля Сілістри, останнього болгарського міста, Дунай покидає кордон і повертає на північ у Румунію; трохи на захід від міста лежить Сребирна — облямоване очеретом озеро, внесене до Списку світової спадщини завдяки пеліканам та іншим водоплавним птахам. Тут ріка розходиться довкола Балта-Яломіцей, і маршрут іде рукавом Борча на північ до Фетешть — бази румунських ВПС.\n\n*Навігація:* від Штруклова летіть на північ до ріки, далі за нею на схід на 2500 футах із болгарського боку. Над Сребирною тримайте щонайменше 1500 футів. Біля Сілістри перетніть кордон Румунії, ідіть рукавом Борча на північ і заздалегідь викличте Фетешть. Фетешть має смугу з твердим покриттям близько 2500 м; це військова база, тож перевірте, чи вона доступна."
+      }
+    },
+    {
+      "from": "LR80",
+      "to": "XLRVDNI",
+      "via": [
+        {
+          "name": {
+            "en": "Anghel Saligny Bridge, Cernavodă",
+            "uk": "Міст Анґела Салігні в Чорноводі"
+          },
+          "lat": 44.335,
+          "lon": 28.02
+        },
+        {
+          "name": {
+            "en": "Hârșova",
+            "uk": "Хиршова"
+          },
+          "lat": 44.685,
+          "lon": 27.95
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Cernavodă and Brăila.** East of Fetești the railway crosses the Danube to Cernavodă on the bridge designed by Anghel Saligny and opened in 1895, at the time one of the longest bridges in Europe. Beside it stand the reactors of the Cernavodă nuclear plant, and here the Danube–Black Sea Canal leaves the river for Constanța. The Danube itself turns north along the edge of the low, dry hills of Dobruja, past Hârșova on its rocky bank, with the wide Brăila marshes on the left. At Brăila, an old grain port with a 19th-century centre, the river turns east towards Galați.\n\n*Navigation:* fly east from Fetești to Cernavodă at 2,500 ft, pass the nuclear plant to the side, then follow the Danube north past Hârșova. Vădeni is a grass field just west of Brăila; runway about 550 m, short, so plan the approach carefully.",
+        "uk": "**Етап 18 — Чорновода й Бреїла.** На схід від Фетешть залізниця перетинає Дунай до Чорноводи мостом за проєктом Анґела Салігні, відкритим 1895 року, — тоді одним із найдовших мостів Європи. Поруч стоять реактори Чорноводської АЕС, і тут від ріки відходить канал Дунай — Чорне море до Констанци. Сам Дунай повертає на північ уздовж низьких сухих пагорбів Добруджі, повз Хиршову на скелястому березі, із широкими Бреїльськими плавнями ліворуч. Біля Бреїли, старого зернового порту з центром XIX століття, ріка повертає на схід до Галаца.\n\n*Навігація:* летіть від Фетешть на схід до Чорноводи на 2500 футах, АЕС проходьте збоку, тоді за Дунаєм на північ повз Хиршову. Вадень — трав’яний аеродром трохи на захід від Бреїли; смуга близько 550 м, коротка, тож ретельно плануйте захід."
+      }
+    },
+    {
+      "from": "XLRVDNI",
+      "to": "LRTC",
+      "via": [
+        {
+          "name": {
+            "en": "Galați",
+            "uk": "Галац"
+          },
+          "lat": 45.435,
+          "lon": 28.05
+        },
+        {
+          "name": {
+            "en": "Isaccea",
+            "uk": "Ісакча"
+          },
+          "lat": 45.27,
+          "lon": 28.46
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Galați, Isaccea and Tulcea.** From Brăila the river runs to Galați, Romania's largest Danube port, with its shipyard on the bank; just beyond, the Siret and the Prut flow in, and the far bank of the river belongs to Ukraine. The Danube turns east and passes Isaccea, the site of a Roman fort, between the green Măcin hills and the Ukrainian shore. At Tulcea, a port town on the hills above the water, the river starts to divide into its delta arms; the town is the gateway to the delta, with the Danube Delta Museum and the boats that run to Sulina.\n\n*Navigation:* follow the river east at 2,000 ft past Galați and Isaccea, staying on the Romanian side, as the river is the border with Ukraine. Pass Tulcea at 1,500 ft. Tulcea airport lies south-east of the city near Cataloi; paved runway of about 2,060 m.",
+        "uk": "**Етап 19 — Галац, Ісакча й Тулча.** Від Бреїли ріка тече до Галаца, найбільшого дунайського порту Румунії з верф’ю на березі; трохи далі впадають Серет і Прут, а протилежний берег належить Україні. Дунай повертає на схід і минає Ісакчу, де колись стояв римський форт, між зеленими горами Мечин і українським берегом. Біля Тулчі, портового міста на пагорбах над водою, ріка починає розходитися на рукави дельти; місто — ворота дельти, з Музеєм дельти Дунаю й човнами до Суліни.\n\n*Навігація:* ідіть за рікою на схід на 2000 футах повз Галац та Ісакчу, тримаючись румунського боку, бо ріка тут — кордон з Україною. Тулчу проходьте на 1500 футах. Аеропорт Тулчі — на південний схід від міста біля Каталою; смуга з твердим покриттям близько 2060 м."
+      }
+    },
+    {
+      "from": "LRTC",
+      "to": "LRTZ",
+      "via": [
+        {
+          "name": {
+            "en": "Sfântu Gheorghe",
+            "uk": "Сфинту-Георге"
+          },
+          "lat": 44.896,
+          "lon": 29.593
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — The delta and the Black Sea.** Below Tulcea the Danube splits into three arms: the Chilia to the north, the straight, dredged Sulina channel in the middle and the winding Sfântu Gheorghe arm to the south. Between them lies the delta, a World Heritage Site and biosphere reserve of reed beds, channels, lakes and floating islands, with large colonies of pelicans and cormorants. The route follows the Sfântu Gheorghe arm to the fishing village at its mouth, where the Danube finally reaches the Black Sea, then turns south along the coast past the lagoons of Razim and Sinoe to the shore near Constanța.\n\n*Navigation:* follow the Sfântu Gheorghe arm east at 1,500 ft or above, the minimum over the reserve, to the mouth. Then turn south-west along the coast and the lagoon barrier at 2,000 ft, keeping clear of the Mihail Kogălniceanu military zone and the Constanța area as instructed. Tuzla lies on the coast south of Constanța; paved runway of about 900 m, often with a sea breeze across it.",
+        "uk": "**Етап 20 — дельта й Чорне море.** Нижче Тулчі Дунай розходиться на три рукави: Кілійський на півночі, прямий поглиблений Сулинський посередині й звивистий Георгіївський на півдні. Між ними лежить дельта — пам’ятка світової спадщини й біосферний заповідник з очеретами, протоками, озерами й плавучими островами, з великими колоніями пеліканів і бакланів. Маршрут іде Георгіївським рукавом до рибальського села в його гирлі, де Дунай нарешті доходить до Чорного моря, а тоді повертає на південь уздовж узбережжя повз лагуни Разім і Сіное до берега біля Констанци.\n\n*Навігація:* ідіть Георгіївським рукавом на схід не нижче 1500 футів — це мінімум над заповідником — до гирла. Далі поверніть на південний захід уздовж берега й піщаної коси лагун на 2000 футах, тримаючись осторонь військової зони Міхаїл-Когелнічану й району Констанци, як вкажуть. Тузла — на узбережжі на південь від Констанци; смуга з твердим покриттям близько 900 м, часто з морським бризом поперек."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/CFRNA",
+    "https://www.academiedephilatelie.fr/uploads/conferences/conf_frj_2310.pdf",
+    "https://en.wikipedia.org/wiki/Albrecht_Berblinger",
+    "https://en.wikipedia.org/wiki/Wilhelm_Kress",
+    "https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik"
+  ]
+}

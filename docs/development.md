@@ -12,17 +12,17 @@ application does for a pilot is in the [README](../README.md).
 
 ## Commands
 
-| Command                  | What it does                                                      |
-| ------------------------ | ----------------------------------------------------------------- |
-| `npm install`            | Install dependencies                                              |
-| `npm run dev`            | Build the UI and run the application from source                  |
-| `npm run dev:personal`   | The same, with the author's personal features (never released)    |
-| `npm run dev:web`        | UI with hot reload (next to a running `npm run dev`)              |
-| `npm run check`          | Typecheck, lint, formatting and tests (what CI runs)              |
-| `npm run build:sea`      | Build `dist/XTourGenerator.exe` (`dist/xtour-generator` on Linux) |
-| `npm run package`        | Build it and the release archive in `dist/release`                |
-| `npm run plugin:build`   | Build the X-Plane plugin                                          |
-| `npm run plugin:install` | Install the plugin into X-Plane (the application can do it too)   |
+| Command                  | What it does                                                                                         |
+| ------------------------ | ---------------------------------------------------------------------------------------------------- |
+| `npm install`            | Install dependencies                                                                                 |
+| `npm run dev`            | Build the UI and run the application from source                                                     |
+| `npm run dev:personal`   | The same, with the author's personal features (never released)                                       |
+| `npm run dev:web`        | UI with hot reload (next to a running `npm run dev`)                                                 |
+| `npm run check`          | Typecheck, lint, formatting and tests (what CI runs)                                                 |
+| `npm run build:sea`      | Build `dist/XTourGenerator.exe` and `dist/XTourTray.exe` beside it (`dist/xtour-generator` on Linux) |
+| `npm run package`        | Build it and the release archive in `dist/release`                                                   |
+| `npm run plugin:build`   | Build the X-Plane plugin                                                                             |
+| `npm run plugin:install` | Install the plugin into X-Plane (the application can do it too)                                      |
 
 The executable takes `--no-window`, `--no-tray` and `--log-to-console`.
 

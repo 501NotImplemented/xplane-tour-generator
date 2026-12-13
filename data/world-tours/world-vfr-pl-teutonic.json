@@ -1,0 +1,468 @@
+{
+  "id": "world-vfr-pl-teutonic",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Poland: A Loop of Teutonic Castles, the Baltic and the Masurian Lakes",
+    "uk": "Польща: коло тевтонських замків, Балтика й Мазурські озера"
+  },
+  "summary": {
+    "en": "Fourteen legs, a loop from Debrzno in Pomerania along the brick castles of the Teutonic Order: Człuchów and Bytów, Gniew and Kwidzyn on the Vistula, Toruń, the field of Grunwald, Malbork, Gdańsk, Frombork and the Great Masurian Lakes, then back by Olsztyn, Nidzica, Radzyń Chełmiński, Świecie and the Tuchola Forest.",
+    "uk": "Чотирнадцять етапів, коло від Дебжна на Помор’ї вздовж цегляних замків Тевтонського ордену: Члухув і Битув, Гнев і Квідзин над Віслою, Торунь, поле Грюнвальду, Мальборк, Гданськ, Фромборк і Великі Мазурські озера, а назад — через Ольштин, Нідзицю, Радзинь-Хелмінський, Свеце й Тухольські бори."
+  },
+  "story": {
+    "en": "In 1226 Duke Konrad of Masovia invited the Teutonic Knights to the Chełmno Land on the lower Vistula. Within a century the Order had built a state of its own between Pomerania and the Neman, ruled from brick castles that still stand above the rivers and lakes of northern Poland. This tour flies a loop through them in fourteen legs.\n\nIt starts at Debrzno in the Pomeranian lake country, passes the commanderies of Człuchów and Bytów and crosses Kashubia to the Vistula at Pelplin, Gniew and Kwidzyn. Grudziądz is also a chapter of Polish aviation history: from 1920 the Polish Air Force trained its officer pilots here, before the school moved to Dęblin in 1927. Then come Chełmno and Toruń, both founded by the Order in 1233; Toruń is where Nicolaus Copernicus was born in 1473.\n\nEast of Toruń the route reaches the fields of Grunwald, where on 15 July 1410 the Polish and Lithuanian army defeated the Order in one of the largest battles of medieval Europe, then turns north to Malbork, from 1309 the seat of the Grand Masters, and to Gdańsk. On 5 September 1922 the first regular Polish airline, Aerolloyd, opened its Gdańsk–Warsaw–Lwów service here with Junkers F 13 monoplanes. Warmia follows, where Copernicus lived at Lidzbark and Frombork, and the Great Masurian Lakes from Ryn and Śniardwy to Ełk, Węgorzewo and Kętrzyn.\n\nThe way back runs along the southern edge of the Order's state: Olsztyn, whose castle Copernicus defended in 1521, the frontier castles of Nidzica and Działdowo, the ruins of Radzyń Chełmiński, Świecie at the mouth of the Wda, and the pine woods of the Tuchola Forest and Chojnice back to Debrzno.\n\nThe terrain is low and gentle, but grass fields, lakes and forest dominate; watch for gliders and summer seaplane and sailing traffic over the lakes, and the military zones around Malbork.",
+    "uk": "1226 року князь Конрад Мазовецький запросив Тевтонський орден до Хелмінської землі на нижній Віслі. Менш ніж за століття орден збудував власну державу між Помор’ям і Німаном, якою правив із цегляних замків, що й досі стоять над річками й озерами північної Польщі. Цей тур облітає їх колом за чотирнадцять етапів.\n\nВін починається в Дебжні серед озер Помор’я, минає комтурства Члухув і Битув і через Кашуби виходить до Вісли біля Пелпліна, Гнева й Квідзина. Грудзьондз — ще й сторінка історії польської авіації: від 1920 року тут навчалися пілоти-офіцери польських ВПС, доки 1927 року школу не перевели до Дембліна. Далі Хелмно й Торунь, обидва засновані орденом 1233 року; у Торуні 1473 року народився Миколай Коперник.\n\nНа схід від Торуня маршрут виходить до полів Грюнвальду, де 15 липня 1410 року польсько-литовське військо розбило орден в одній із найбільших битв середньовічної Європи, потім повертає на північ до Мальборка, з 1309 року резиденції великих магістрів, і до Гданська. 5 вересня 1922 року перша регулярна польська авіакомпанія Aerolloyd відкрила тут лінію Гданськ — Варшава — Львів на монопланах Junkers F 13. Далі Вармія, де Коперник жив у Лідзбарку й Фромборку, і Великі Мазурські озера від Риня й Снярдв до Елка, Венгожева й Кентшина.\n\nДорога назад іде південним краєм орденської держави: Ольштин, замок якого Коперник обороняв 1521 року, прикордонні замки Нідзиці й Дзялдова, руїни Радзиня-Хелмінського, Свеце в гирлі Вди, соснові Тухольські бори й Хойніце — і знову Дебжно.\n\nРельєф низький і спокійний, але переважають трав’яні аеродроми, озера й ліси; зважайте на планери, літній рух гідролітаків і яхт над озерами та військові зони біля Мальборка."
+  },
+  "legs": [
+    {
+      "from": "EPDB",
+      "to": "EPKO",
+      "via": [
+        {
+          "name": {
+            "en": "Człuchów Castle",
+            "uk": "Замок у Члухуві"
+          },
+          "lat": 53.6656,
+          "lon": 17.3606
+        },
+        {
+          "name": {
+            "en": "Bytów Castle",
+            "uk": "Замок у Битуві"
+          },
+          "lat": 54.1703,
+          "lon": 17.495
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Człuchów and Bytów.** Debrzno is a long paved former military field in the forests of western Pomerania. A few miles north, Człuchów lies between two lakes; of the Teutonic commandery built here in the 14th century, the tall tower and part of the walls survive above the water. The route then runs north over the woods and lakes of the Pomeranian lake district to Bytów, where the Order raised one of its last castles around 1400, a square brick fortress with round corner towers above the town. East of Bytów begins Kashubia, a hilly land of lakes with its own language and traditions.\n\n*Navigation:* from Debrzno head north to Człuchów, recognisable by its two lakes and the castle tower between them. Continue north over forest to Bytów, then turn east to Korne. Cruise 2,000 ft, at least 1,500 ft above the towns. Korne is a short grass strip near Kościerzyna among lakes and woods; check the wind and plan a careful approach.",
+        "uk": "**Етап 1 — Члухув і Битув.** Дебжно — довгий бетонний колишній військовий аеродром серед лісів західного Помор’я. Кілька миль на північ між двома озерами лежить Члухув; від комтурства ордену XIV століття тут уціліли висока вежа й частина мурів над водою. Далі маршрут іде на північ над лісами й озерами Поморського поозер’я до Битува, де орден близько 1400 року звів один зі своїх останніх замків — квадратну цегляну фортецю з круглими кутовими вежами над містом. На схід від Битува починаються Кашуби — горбистий озерний край із власною мовою й традиціями.\n\n*Навігація:* з Дебжна курс на північ до Члухува, який легко впізнати за двома озерами й замковою вежею між ними. Далі на північ над лісом до Битува, тоді поворот на схід до Корне. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Корне — коротка трав’яна смуга біля Косцежини серед озер і лісів; перевірте вітер і плануйте обережний захід."
+      }
+    },
+    {
+      "from": "EPKO",
+      "to": "EPGI",
+      "via": [
+        {
+          "name": {
+            "en": "Pelplin Cathedral",
+            "uk": "Пелплінський собор"
+          },
+          "lat": 53.9275,
+          "lon": 18.6943,
+          "q": "Q641751"
+        },
+        {
+          "name": {
+            "en": "Gniew Castle",
+            "uk": "Замок у Гневі"
+          },
+          "lat": 53.8343,
+          "lon": 18.828,
+          "q": "Q5574254"
+        },
+        {
+          "name": {
+            "en": "Kwidzyn Castle",
+            "uk": "Замок у Квідзині"
+          },
+          "lat": 53.7319,
+          "lon": 18.9286
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Pelplin, Gniew and Kwidzyn.** East of Kashubia the land falls to the wide valley of the Vistula. The great brick church of the Cistercian abbey at Pelplin, now a cathedral, keeps a Gutenberg Bible in its diocesan museum. A few miles on, Gniew castle stands on the high left bank, the first the Order built west of the Vistula. Across the river, Kwidzyn joins a castle and a cathedral in one block; its dansker, a latrine and defence tower on a long arcade, is one of the longest the Order built. Below, the Vistula flows between dykes and water meadows.\n\n*Navigation:* fly east from Korne over the Kociewie farmland to Pelplin, then south-east to the Vistula at Gniew. Cross the river to Kwidzyn and follow the right bank south to Grudziądz. Cruise 2,000 ft, at least 1,500 ft above the towns. Lisie Kąty is a grass field north-east of Grudziądz.",
+        "uk": "**Етап 2 — Пелплін, Гнев і Квідзин.** На схід від Кашубів земля спускається до широкої долини Вісли. У великому цегляному храмі цистерціанського абатства в Пелпліні, нині соборі, дієцезіальний музей зберігає Біблію Гутенберга. За кілька миль на високому лівому березі стоїть замок Гнев — перший, що орден збудував на захід від Вісли. За річкою Квідзин поєднує замок і собор в одному комплексі; його данскер, вежа-вбиральня й оборонна вежа на довгій аркаді, — один із найдовших у державі ордену. Унизу Вісла тече між дамбами й заплавними луками.\n\n*Навігація:* зі сходу від Корне над полями Кочев’я до Пелпліна, потім на південний схід до Вісли біля Гнева. Перетніть річку до Квідзина й ідіть правим берегом на південь до Грудзьондза. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Лісє-Конти — трав’яний аеродром на північний схід від Грудзьондза."
+      }
+    },
+    {
+      "from": "EPGI",
+      "to": "EPTO",
+      "via": [
+        {
+          "name": {
+            "en": "Grudziądz granaries",
+            "uk": "Комори Грудзьондза"
+          },
+          "lat": 53.4925,
+          "lon": 18.7525
+        },
+        {
+          "name": {
+            "en": "Chełmno",
+            "uk": "Хелмно"
+          },
+          "lat": 53.3486,
+          "lon": 18.425
+        },
+        {
+          "name": {
+            "en": "Toruń Castle",
+            "uk": "Торунський замок"
+          },
+          "lat": 53.0094,
+          "lon": 18.6108,
+          "q": "Q9386586"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Grudziądz, Chełmno and Toruń.** Grudziądz shows its long row of brick granaries along the Vistula escarpment. Its airfield trained Polish Air Force officer pilots from 1920 until the school moved to Dęblin in 1927, and from 1928 it housed the air force's gunnery and bombing school. Upstream, Chełmno sits on a hill ringed by walls and church towers; the town charter granted by the Order in 1233, the Chełmno law, became the model for many towns of the region. Toruń, founded the same year, keeps the ruins of the Order's castle, a Gothic old town on the UNESCO list and the house where Copernicus was born.\n\n*Navigation:* follow the Vistula south-west past Grudziądz and Świecie to Chełmno, then along the river to Toruń. Cruise 2,000 ft, at least 1,500 ft above the towns; Bydgoszcz controlled airspace lies to the west. Toruń airfield is east of the city with a paved runway.",
+        "uk": "**Етап 3 — Грудзьондз, Хелмно й Торунь.** Грудзьондз показує довгий ряд цегляних комор уздовж прибережного схилу Вісли. Його аеродром від 1920 року навчав пілотів-офіцерів польських ВПС, доки 1927 року школу не перевели до Дембліна, а з 1928 року тут працювала школа повітряної стрільби й бомбометання. Вище за течією на пагорбі в кільці мурів і церковних веж стоїть Хелмно; міське право, яке орден надав йому 1233 року, — хелмінське право — стало зразком для багатьох міст краю. Торунь, заснований того ж року, зберіг руїни замку ордену, готичне Старе місто зі списку ЮНЕСКО й будинок, де народився Коперник.\n\n*Навігація:* ідіть уздовж Вісли на південний захід повз Грудзьондз і Свеце до Хелмна, далі річкою до Торуня. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; на заході — контрольований простір Бидгощі. Аеродром Торунь — на сході від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "EPTO",
+      "to": "EPGR",
+      "via": [
+        {
+          "name": {
+            "en": "Golub Castle",
+            "uk": "Замок у Голубі"
+          },
+          "lat": 53.1103,
+          "lon": 19.0519
+        },
+        {
+          "name": {
+            "en": "Brodnica Castle",
+            "uk": "Замок у Бродниці"
+          },
+          "lat": 53.2578,
+          "lon": 19.3969
+        },
+        {
+          "name": {
+            "en": "Grunwald battlefield",
+            "uk": "Поле Грюнвальдської битви"
+          },
+          "lat": 53.4847,
+          "lon": 20.1253
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Golub, Brodnica and Grunwald.** East of Toruń the route follows the Drwęca, the old border river between the Order's state and Poland. Golub castle crowns a hill above the river; built by the Order in the 14th century, it later became the residence of Princess Anna Vasa. At Brodnica the tall octagonal tower of another commandery rises over the town. Then the land opens into fields and woods to Grunwald, where on 15 July 1410 King Władysław Jagiełło and Grand Duke Vytautas defeated the Teutonic army; Grand Master Ulrich von Jungingen fell in the battle. A monument and a museum mark the field.\n\n*Navigation:* follow the Drwęca east to Golub and Brodnica, then head north-east over forest and farmland to Grunwald, recognisable by the monument on the open field. Cruise 2,500 ft, at least 1,500 ft above the towns. Gryźliny is a grass field south of Olsztyn among woods and lakes.",
+        "uk": "**Етап 4 — Голуб, Бродниця й Грюнвальд.** На схід від Торуня маршрут іде над Дрвенцою, давньою прикордонною річкою між державою ордену й Польщею. Замок Голуб вінчає пагорб над річкою; збудований орденом у XIV столітті, він згодом став резиденцією королівни Анни Вази. У Бродниці над містом здіймається висока восьмигранна вежа ще одного комтурства. Далі поля й ліси тягнуться до Грюнвальду, де 15 липня 1410 року король Владислав Ягайло й великий князь Вітовт розбили тевтонське військо; у битві загинув великий магістр Ульріх фон Юнгінген. Поле позначають пам’ятник і музей.\n\n*Навігація:* ідіть Дрвенцою на схід до Голуба й Бродниці, потім на північний схід над лісами й полями до Грюнвальду, який упізнаєте за пам’ятником на відкритому полі. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Гризліни — трав’яний аеродром на південь від Ольштина серед лісів і озер."
+      }
+    },
+    {
+      "from": "EPGR",
+      "to": "EPPR",
+      "via": [
+        {
+          "name": {
+            "en": "Ostróda Castle",
+            "uk": "Замок в Оструді"
+          },
+          "lat": 53.6967,
+          "lon": 19.9636
+        },
+        {
+          "name": {
+            "en": "Lake Jeziorak",
+            "uk": "Озеро Єзьорак"
+          },
+          "lat": 53.7389,
+          "lon": 19.595,
+          "q": "Q1688774"
+        },
+        {
+          "name": {
+            "en": "Malbork Castle",
+            "uk": "Замок у Мальборку"
+          },
+          "lat": 54.0397,
+          "lon": 19.0278,
+          "q": "Q71279"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Ostróda, Jeziorak and Malbork.** Ostróda castle, a Teutonic commandery by the lake, briefly housed Napoleon in 1807. To the west lies Jeziorak, the longest lake in Poland, a narrow ribbon among the woods. Then comes the climax of the tour: Malbork on the Nogat, the seat of the Grand Masters from 1309, a fortress of high, middle and low castles and the largest brick castle in the world by area, on the UNESCO list since 1997. North of the town is a Polish Air Force fighter base. Beyond, the flat polders of the Vistula delta stretch to Gdańsk.\n\n*Navigation:* fly north-west past Ostróda and along Lake Jeziorak, then over the Iława lake district to Malbork. Avoid the military zone of Malbork air base; contact the base or stay outside it as published. Cruise 2,000 ft, at least 1,500 ft above the towns. Pruszcz Gdański has a paved runway just south of Gdańsk.",
+        "uk": "**Етап 5 — Оструда, Єзьорак і Мальборк.** Замок в Оструді, комтурство ордену над озером, 1807 року ненадовго прихистив Наполеона. На заході лежить Єзьорак, найдовше озеро Польщі, вузька стрічка серед лісів. Далі — кульмінація туру: Мальборк над Ногатом, із 1309 року резиденція великих магістрів, фортеця з Високого, Середнього й Нижнього замків і найбільший за площею цегляний замок світу, у списку ЮНЕСКО з 1997 року. На північ від міста — база винищувачів польських ВПС. Далі до Гданська тягнуться пласкі польдери дельти Вісли.\n\n*Навігація:* курс на північний захід повз Оструду й уздовж Єзьорака, далі над Ілавським поозер’ям до Мальборка. Обходьте військову зону авіабази Мальборк або зв’яжіться з нею згідно з опублікованими правилами. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Пруще-Гданське — смуга з твердим покриттям одразу на південь від Гданська."
+      }
+    },
+    {
+      "from": "EPPR",
+      "to": "EPKI",
+      "via": [
+        {
+          "name": {
+            "en": "Gdańsk Main Town",
+            "uk": "Головне місто Гданська"
+          },
+          "lat": 54.3486,
+          "lon": 18.6536
+        },
+        {
+          "name": {
+            "en": "Frombork Cathedral",
+            "uk": "Фромборкський собор"
+          },
+          "lat": 54.3578,
+          "lon": 19.6811
+        },
+        {
+          "name": {
+            "en": "Lidzbark Warmiński Castle",
+            "uk": "Замок у Лідзбарку-Вармінському"
+          },
+          "lat": 54.1261,
+          "lon": 20.58
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Gdańsk, Frombork and Lidzbark.** The Order took Gdańsk in 1308; after the Thirteen Years' War the city returned to the Polish crown in 1466 and grew rich on the grain trade, as the gabled houses of the Main Town and its brick churches show. From the Wrzeszcz airfield in the north of the city Aerolloyd opened the first regular Polish air service, to Warsaw and Lwów, in September 1922. East of the city the route crosses the Vistula delta and the Vistula Lagoon to Frombork, whose cathedral hill was home to Copernicus, buried in the cathedral in 1543. Inland, Lidzbark Warmiński keeps the square castle of the Warmian bishops, where Copernicus served his uncle.\n\n*Navigation:* overfly the Main Town at a safe height outside the Gdańsk control zone as cleared, then head east across the delta and along the south shore of the Vistula Lagoon to Frombork. Turn south-east to Lidzbark and Kikity. Cruise 2,000 ft, at least 1,500 ft above the towns. Kikity is a grass field among the Warmian lakes.",
+        "uk": "**Етап 6 — Гданськ, Фромборк і Лідзбарк.** Орден захопив Гданськ 1308 року; після Тринадцятирічної війни 1466 року місто повернулося до польської корони й розбагатіло на торгівлі зерном, як свідчать фронтонні будинки Головного міста й цегляні храми. Зі старого аеродрому у Вжещі на півночі міста Aerolloyd у вересні 1922 року відкрив першу регулярну польську авіалінію — до Варшави й Львова. На схід від міста маршрут перетинає дельту Вісли й Віслинську затоку до Фромборка, чий соборний пагорб був домом Коперника; 1543 року його поховали в соборі. Углиб суходолу Лідзбарк-Вармінський зберіг квадратний замок вармінських єпископів, де Коперник служив своєму дядькові.\n\n*Навігація:* пройдіть над Головним містом на безпечній висоті поза контрольованою зоною Гданська або з дозволу диспетчера, далі курс на схід через дельту й уздовж південного берега Віслинської затоки до Фромборка. Поверніть на південний схід до Лідзбарка й Кікіт. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Кікіти — трав’яний аеродром серед вармінських озер."
+      }
+    },
+    {
+      "from": "EPKI",
+      "to": "EPGM",
+      "via": [
+        {
+          "name": {
+            "en": "Reszel Castle",
+            "uk": "Замок у Решелі"
+          },
+          "lat": 54.0508,
+          "lon": 21.1461
+        },
+        {
+          "name": {
+            "en": "Święta Lipka",
+            "uk": "Свента-Липка"
+          },
+          "lat": 54.0247,
+          "lon": 21.2183
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Reszel and Święta Lipka.** North-east of Kikity the hills of Warmia roll towards Masuria. Reszel is a small town crowned by a castle of the Warmian bishops, its brick walls rising straight above the valley. A few miles east, at the edge of a lake among the woods, stands Święta Lipka, a baroque pilgrimage church with two towers and a square of cloisters, one of the best known in Poland. Beyond it the first great lakes appear, and Giżycko lies on the isthmus between Niegocin and Kisajno, with the star-shaped Boyen fortress of the 19th century beside the town.\n\n*Navigation:* fly east from Kikity to Reszel, then to Święta Lipka on the lake shore. Continue east past Kętrzyn on your left to Giżycko. Cruise 2,000 ft, at least 1,500 ft above the towns. Giżycko is a grass field south of the town near Lake Niegocin; expect sailing and light-aircraft traffic in summer.",
+        "uk": "**Етап 7 — Решель і Свента-Липка.** На північний схід від Кікіт пагорби Вармії хвилями котяться до Мазур. Решель — невелике містечко, яке вінчає замок вармінських єпископів; його цегляні мури здіймаються просто над долиною. За кілька миль на схід, на березі озера серед лісів, стоїть Свента-Липка — барокова паломницька церква з двома вежами й квадратом галерей, одна з найвідоміших у Польщі. За нею з’являються перші великі озера, а Гіжицько лежить на перешийку між Негоціном і Кісайном, поруч із зіркоподібною фортецею Бойєн XIX століття.\n\n*Навігація:* з Кікіт курс на схід до Решеля, потім до Свенти-Липки на березі озера. Далі на схід, лишаючи Кентшин ліворуч, до Гіжицька. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Гіжицько — трав’яний аеродром на південь від міста біля озера Негоцін; улітку зважайте на яхти й легкі літаки."
+      }
+    },
+    {
+      "from": "EPGM",
+      "to": "EPSY",
+      "via": [
+        {
+          "name": {
+            "en": "Ryn Castle",
+            "uk": "Замок у Рині"
+          },
+          "lat": 53.9378,
+          "lon": 21.5447
+        },
+        {
+          "name": {
+            "en": "Lake Śniardwy",
+            "uk": "Озеро Снярдви"
+          },
+          "lat": 53.75,
+          "lon": 21.7167,
+          "q": "Q387256"
+        },
+        {
+          "name": {
+            "en": "Lake Nidzkie",
+            "uk": "Озеро Нідзьке"
+          },
+          "lat": 53.5774,
+          "lon": 21.5401,
+          "q": "Q612514"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Ryn, Mikołajki and Śniardwy.** This is the heart of the Great Masurian Lakes, a chain of lakes joined by channels and the most popular sailing country in Poland. Ryn's Teutonic castle, built in the 14th century, stands on the isthmus between two lakes. South of it Mikołajki sits on a narrow lake at the gate of Śniardwy, the largest lake in Poland, open water dotted with islands. Further south, Lake Nidzkie winds through the Pisz Forest, a large pine wilderness.\n\n*Navigation:* fly south from Giżycko over Lake Niegocin to Ryn, then down the lake chain past Mikołajki to Śniardwy. Cross the lake to its southern shore and follow Lake Nidzkie south-west over the forest to Szymany. Cruise 2,000 ft. Olsztyn-Mazury at Szymany is a former military field that now has airline flights, with a long paved runway; contact the tower before entering its zone.",
+        "uk": "**Етап 8 — Ринь, Миколайки й Снярдви.** Це серце Великих Мазурських озер — ланцюга озер, з’єднаних каналами, найпопулярнішого краю вітрильного спорту в Польщі. Замок ордену в Рині, збудований у XIV столітті, стоїть на перешийку між двома озерами. На південь від нього Миколайки лежать над вузьким озером біля входу до Снярдвів, найбільшого озера Польщі — відкритої води з острівцями. Ще південніше озеро Нідзьке в’ється крізь Піську пущу, великий сосновий ліс.\n\n*Навігація:* з Гіжицька курс на південь над озером Негоцін до Риня, потім уздовж ланцюга озер повз Миколайки до Снярдвів. Перетніть озеро до південного берега й ідіть уздовж Нідзького на південний захід над лісом до Шиман. Крейсерська висота 2000 футів. Ольштин-Мазури в Шиманах — колишній військовий аеродром, що тепер приймає рейсові літаки, з довгою смугою з твердим покриттям; зв’яжіться з вежею перед входом у її зону."
+      }
+    },
+    {
+      "from": "EPSY",
+      "to": "EPGE",
+      "via": [
+        {
+          "name": {
+            "en": "Pisz",
+            "uk": "Піш"
+          },
+          "lat": 53.6272,
+          "lon": 21.8122
+        },
+        {
+          "name": {
+            "en": "Ełk Castle",
+            "uk": "Замок в Елку"
+          },
+          "lat": 53.8233,
+          "lon": 22.3589
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Pisz and Ełk.** East of Szymany the Pisz Forest stretches to the town of Pisz on the river that drains Lake Roś, once the site of another Teutonic castle. The route then crosses the gentler eastern Masuria to Ełk, the largest town of the region, set on a long lake. On a small island close to the shore stand the walls of the castle the Order built here in the 14th century, linked to the town by a bridge. North-east of Ełk the land rises towards the hills around Olecko.\n\n*Navigation:* head east over the forest to Pisz, then north-east over farmland and small lakes to Ełk, where you can circle the castle island. Continue north-east to Giże. Cruise 2,000 ft, at least 1,500 ft above the towns. Giże is a short grass strip in rolling country; check the wind and the surface before landing.",
+        "uk": "**Етап 9 — Піш і Елк.** На схід від Шиман Піська пуща тягнеться до міста Піш на річці, що витікає з озера Рось, — колись тут теж стояв замок ордену. Далі маршрут перетинає лагідніші краєвиди східних Мазур до Елка, найбільшого міста краю, над довгим озером. На маленькому острові біля берега стоять мури замку, який орден збудував тут у XIV столітті, з’єднаного з містом мостом. На північний схід від Елка земля піднімається до пагорбів довкола Олецька.\n\n*Навігація:* курс на схід над лісом до Піша, потім на північний схід над полями й невеликими озерами до Елка, де можна зробити коло над замковим островом. Далі на північний схід до Гіже. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Гіже — коротка трав’яна смуга в горбистій місцевості; перед посадкою перевірте вітер і стан покриття."
+      }
+    },
+    {
+      "from": "EPGE",
+      "to": "EPKE",
+      "via": [
+        {
+          "name": {
+            "en": "Węgorzewo Castle",
+            "uk": "Замок у Венгожеві"
+          },
+          "lat": 54.2128,
+          "lon": 21.7397
+        },
+        {
+          "name": {
+            "en": "Lake Mamry",
+            "uk": "Озеро Мамри"
+          },
+          "lat": 54.1717,
+          "lon": 21.6889,
+          "q": "Q1330800"
+        },
+        {
+          "name": {
+            "en": "Kętrzyn Castle",
+            "uk": "Замок у Кентшині"
+          },
+          "lat": 54.0764,
+          "lon": 21.3753
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Węgorzewo, Mamry and Kętrzyn.** This leg crosses the northern Masurian lakes. Węgorzewo, at the northern tip of the lake chain, keeps a castle of the Order beside the river that flows out of Lake Mamry. Mamry itself, the second largest lake system in Poland, spreads south in bays and islands, with the Sztynort marina on its western shore. To the south-west lies Kętrzyn, a Teutonic castle town with a fortified church on the hill, where the leg ends at a grass field just outside the town and the way back to Pomerania begins.\n\n*Navigation:* fly west from Giże over rolling country to Węgorzewo, then follow the shores of Lake Mamry south-west and continue to Kętrzyn. Cruise 2,000 ft, at least 1,500 ft above the towns. Kętrzyn-Wilamowo is a grass field south-east of the town; watch for gliders and parachuting.",
+        "uk": "**Етап 10 — Венгожево, Мамри й Кентшин.** Цей етап перетинає північні Мазурські озера. Венгожево на північному краю озерного ланцюга зберегло замок ордену біля річки, що витікає з озера Мамри. Самі Мамри, друга за величиною озерна система Польщі, розкинулися на південь затоками й островами, а на західному березі — марина Штинорт. На південному заході лежить Кентшин, замкове місто ордену з укріпленим костелом на пагорбі; тут, на трав’яному аеродромі під містом, етап завершується і починається дорога назад до Помор’я.\n\n*Навігація:* з Гіже курс на захід над горбистою місцевістю до Венгожева, потім уздовж берегів Мамрів на південний захід і далі до Кентшина. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Кентшин-Віламово — трав’яний аеродром на південний схід від міста; зважайте на планери й парашутистів."
+      }
+    },
+    {
+      "from": "EPKE",
+      "to": "EPOD",
+      "via": [
+        {
+          "name": {
+            "en": "Mrągowo",
+            "uk": "Мронгово"
+          },
+          "lat": 53.8644,
+          "lon": 21.305
+        },
+        {
+          "name": {
+            "en": "Olsztyn Castle",
+            "uk": "Ольштинський замок"
+          },
+          "lat": 53.7778,
+          "lon": 20.4736
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Mrągowo and Olsztyn.** The way back begins over the western Masurian lakes. Mrągowo sits on a narrow neck of land between two lakes, a resort town among low wooded hills. West of it the lakes give way to the farmland and forest of Warmia, the land ruled not by the Order but by the bishops of Warmia and their cathedral chapter. Its capital, Olsztyn, grew around the chapter's 14th-century brick castle above the Łyna river. Nicolaus Copernicus lived here as the chapter's administrator from 1516, and in the winter of 1520–1521 he organised the defence of the castle against the Teutonic Knights; the astronomical table he drew on the wall of the cloister still survives.\n\n*Navigation:* from Kętrzyn head south to Mrągowo between its lakes, then west over forest and fields to Olsztyn; the castle stands by the river in the old town. Cruise 2,000 ft, at least 1,500 ft above the towns, and keep clear of the Olsztyn-Mazury airport zone to the south-east. Olsztyn-Dajtki has an 851 m paved runway on the western edge of the city, among lakes and woods.",
+        "uk": "**Етап 11 — Мронгово й Ольштин.** Дорога назад починається над західними Мазурськими озерами. Мронгово лежить на вузькому перешийку між двома озерами — курортне містечко серед невисоких лісистих пагорбів. На захід від нього озера змінюються полями й лісами Вармії — землі, якою правив не орден, а вармійські єпископи та їхня капітула. Її столиця Ольштин виросла довкола цегляного замку капітули XIV століття над річкою Лина. Миколай Коперник жив тут як адміністратор капітули від 1516 року, а взимку 1520–1521 років керував обороною замку від тевтонських лицарів; астрономічна таблиця, яку він накреслив на стіні галереї, збереглася донині.\n\n*Навігація:* з Кентшина курс на південь до Мронгова між озерами, потім на захід над лісами й полями до Ольштина; замок стоїть над річкою в старому місті. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; тримайтеся осторонь зони аеропорту Ольштин-Мазури на південному сході. Ольштин-Дайтки має бетонну смугу 851 м на західній околиці міста серед озер і лісів."
+      }
+    },
+    {
+      "from": "EPOD",
+      "to": "EPWT",
+      "via": [
+        {
+          "name": {
+            "en": "Nidzica Castle",
+            "uk": "Замок у Нідзиці"
+          },
+          "lat": 53.3603,
+          "lon": 20.425
+        },
+        {
+          "name": {
+            "en": "Działdowo Castle",
+            "uk": "Замок у Дзялдові"
+          },
+          "lat": 53.2369,
+          "lon": 20.1781
+        },
+        {
+          "name": {
+            "en": "Radzyń Chełmiński Castle",
+            "uk": "Замок у Радзині-Хелмінському"
+          },
+          "lat": 53.3839,
+          "lon": 18.9333
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Nidzica, Działdowo and Radzyń Chełmiński.** This leg follows the old southern frontier of the Order's state, where it bordered Masovia. Nidzica's castle, built by the Order in the late 14th century, stands on a hill above the small town, one of the best preserved in the region. A few miles south-west, the brick castle of Działdowo guarded the same border and now houses the town offices. The route then turns west over the farmland and lakes of the Chełmno Land, the first territory the Knights received, to Radzyń Chełmiński. Its castle, raised from the late 13th century, is a ruin today, but the tall corner tower and the walls of the south wing still dominate the village.\n\n*Navigation:* fly south from Olsztyn over forest to Nidzica, continue south-west to Działdowo, then head west over open country to the ruins of Radzyń and on to the Vistula. Cruise 2,000 ft, at least 1,500 ft above the towns. Wątorowo is a grass field with an 888 m runway just south of Chełmno, above the Vistula valley; watch for gliders.",
+        "uk": "**Етап 12 — Нідзиця, Дзялдово й Радзинь-Хелмінський.** Цей етап іде вздовж давнього південного кордону орденської держави з Мазовією. Замок у Нідзиці, збудований орденом наприкінці XIV століття, стоїть на пагорбі над невеликим містом і належить до найкраще збережених у краї. За кілька миль на південний захід цегляний замок Дзялдова стеріг той самий кордон, а тепер у ньому міська управа. Далі маршрут повертає на захід над полями й озерами Хелмінської землі — першої території, яку отримали лицарі, — до Радзиня-Хелмінського. Його замок, який будували з кінця XIII століття, нині в руїнах, але висока кутова вежа й мури південного крила досі панують над селищем.\n\n*Навігація:* з Ольштина курс на південь над лісом до Нідзиці, далі на південний захід до Дзялдова, тоді на захід над відкритою місцевістю до руїн Радзиня й далі до Вісли. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Вонторово — трав’яний аеродром зі смугою 888 м одразу на південь від Хелмна над долиною Вісли; зважайте на планери."
+      }
+    },
+    {
+      "from": "EPWT",
+      "to": "EPBO",
+      "via": [
+        {
+          "name": {
+            "en": "Świecie Castle",
+            "uk": "Замок у Свеці"
+          },
+          "lat": 53.4106,
+          "lon": 18.4544
+        },
+        {
+          "name": {
+            "en": "Tuchola",
+            "uk": "Тухоля"
+          },
+          "lat": 53.5886,
+          "lon": 17.8597
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Świecie and the Tuchola Forest.** Across the Vistula from Chełmno, where the Wda joins the great river, the Order built its castle at Świecie in the 14th century; its tall round tower still rises above the wet meadows of the floodplain. West of the river begins the Tuchola Forest, one of the largest pine forests in Poland and a UNESCO biosphere reserve, cut by the winding valleys of the Wda and the Brda. Tuchola, a small town in its middle, was the seat of a Teutonic commandery from the 14th century. Further north the forest gives way to the lakes of southern Kashubia.\n\n*Navigation:* cross the Vistula to Świecie at the mouth of the Wda, then head north-west over the forest to Tuchola and north to Borsk. Cruise 2,000 ft, at least 1,500 ft above the towns; few landmarks stand out over the forest, so keep the river valleys and roads in sight. Borsk has a long 2,290 m paved runway in the forest south of the Wdzydze lakes.",
+        "uk": "**Етап 13 — Свеце й Тухольські бори.** Навпроти Хелмна, де Вда впадає у Віслу, орден у XIV столітті звів замок у Свеці; його висока кругла вежа й досі здіймається над вологими луками заплави. На захід від річки починаються Тухольські бори — один із найбільших соснових лісів Польщі й біосферний резерват ЮНЕСКО, порізаний звивистими долинами Вди та Бриди. Невелике місто Тухоля посеред лісу з XIV століття було осідком тевтонського комтурства. Далі на північ ліс поступається озерам південних Кашубів.\n\n*Навігація:* перетніть Віслу до Свеця в гирлі Вди, далі на північний захід над лісом до Тухолі й на північ до Борська. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; над лісом орієнтирів мало, тож тримайте в полі зору долини річок і дороги. Борськ має довгу бетонну смугу 2290 м у лісі на південь від озер Вдзидзе."
+      }
+    },
+    {
+      "from": "EPBO",
+      "to": "EPDB",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Charzykowskie",
+            "uk": "Хажиковське озеро"
+          },
+          "lat": 53.7803,
+          "lon": 17.5106,
+          "q": "Q4973783"
+        },
+        {
+          "name": {
+            "en": "Chojnice",
+            "uk": "Хойніце"
+          },
+          "lat": 53.6967,
+          "lon": 17.5569
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Lake Charzykowskie, Chojnice and back to Debrzno.** The last leg closes the loop over the western edge of the Tuchola Forest. Lake Charzykowskie, long and narrow, is one of the larger lakes of Pomerania and a sailing centre; the Tuchola Forest National Park protects the woods and smaller lakes on its western side. At its southern end lies Chojnice, a walled town of the Order's time whose brick gate still stands; in 1454, early in the Thirteen Years' War, the Teutonic Knights won a battle against the Polish army outside its walls. From there it is a short hop south over fields and woods back to Debrzno, where the tour began.\n\n*Navigation:* fly south-west from Borsk to the northern end of Lake Charzykowskie, follow its shore south to Chojnice, then continue south-west to Debrzno. Cruise 2,000 ft, at least 1,500 ft above the towns. Debrzno has a long 2,486 m paved runway, a former military field in the forest beside the town.",
+        "uk": "**Етап 14 — Хажиковське озеро, Хойніце й назад до Дебжна.** Останній етап замикає коло над західним краєм Тухольських борів. Довге й вузьке Хажиковське озеро — одне з більших озер Помор’я й осередок вітрильного спорту; ліси й менші озера на його західному боці охороняє Національний парк «Тухольські бори». На його південному кінці лежить Хойніце — обнесене мурами місто орденських часів, де досі стоїть цегляна брама; 1454 року, на початку Тринадцятилітньої війни, тевтонські лицарі виграли під його стінами битву з польським військом. Звідти короткий переліт на південь над полями й лісами — і знову Дебжно, звідки тур починався.\n\n*Навігація:* з Борська курс на південний захід до північного кінця Хажиковського озера, уздовж його берега на південь до Хойніце, далі на південний захід до Дебжна. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Дебжно має довгу бетонну смугу 2486 м — колишній військовий аеродром у лісі біля міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.airport.gdansk.pl/airport/airport-history-p27.html",
+    "https://en.wikipedia.org/wiki/Aerolot",
+    "https://dlapilota.pl/wiadomosci/polska/grudziadzkie-poczatki-98-rocznica-utworzenia-szkoly-orlat",
+    "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+    "https://en.wikipedia.org/wiki/Malbork_Castle",
+    "https://en.wikipedia.org/wiki/Olsztyn_Castle",
+    "https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1454)",
+    "https://en.wikipedia.org/wiki/Tuchola_Forest"
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "world-vfr-de-coasts",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Germany: A Loop of the North Sea and Baltic Coasts from Borkum to Usedom",
+    "uk": "Німеччина: петля узбережжями Північного й Балтійського морів від Боркума до Узедома"
+  },
+  "summary": {
+    "en": "Fifteen legs in a loop from the East Frisian island of Borkum: along Germany's two coasts by the Wadden Sea, Sylt, the Kiel Fjord, the Hanseatic towns of Lübeck, Wismar and Rostock, Hiddensee and the chalk cliffs of Rügen to Usedom, then back inland over the Müritz and the Mecklenburg lakes, Schwerin, Lüneburg and its heath and the moors of Lower Saxony.",
+    "uk": "П'ятнадцять етапів петлею зі Східнофризького острова Боркум: уздовж обох узбереж Німеччини — Ваттове море, Зюльт, Кільська бухта, ганзейські міста Любек, Вісмар і Росток, Гіддензее та крейдяні скелі Рюгена — до Узедома, а назад углиб суходолу над Мюрицем і Мекленбурзькими озерами, Шверіном, Люнебургом з його пустищем і болотами Нижньої Саксонії."
+  },
+  "story": {
+    "en": "Germany has two coasts of very different character, and this tour flies both in fifteen legs, returning inland. The North Sea coast is low and tidal: a chain of sandy islands lies off the mainland, and behind them the Wadden Sea, a World Heritage site since 2009, dries out twice a day into a maze of channels and sandbanks. The Baltic coast has almost no tide; it is a coast of fjords, lagoons, beech woods, white chalk and the brick towns of the Hanseatic League.\n\nThe route starts on Borkum and hops along the East Frisian islands, which small island airlines link to the mainland with flights of a few minutes. Past the Weser and Elbe estuaries lies Nordholz, from 1914 the main airship base of the German Navy; its museum, the Aeronauticum, stands beside today's naval air station. Along the coast of North Frisia you pass lighthouses, the tiny Halligen islands and Föhr and Amrum to land on Sylt, joined to the mainland only by the railway causeway of 1927.\n\nFrom Flensburg the tour turns to the Baltic: the Schlei inlet, the Kiel Fjord at the mouth of the Kiel Canal, and the bridge to Fehmarn. Then come the Hanseatic towns: Lübeck, once the leading city of the Hanse, and Wismar, Rostock and Stralsund. At Rostock-Marienehe on 27 August 1939 the Heinkel He 178 made the world's first flight of a jet-powered aircraft. Past the Darß peninsula and the car-free island of Hiddensee you land on Rügen, the largest German island, and fly along the chalk cliffs of Jasmund to Usedom. The way back runs inland: past Anklam, birthplace of the gliding pioneer Otto Lilienthal, to the Müritz and Rechlin, the main test centre of German military aviation until 1945, over the Mecklenburg lakes to Schwerin, across the Elbe to Lüneburg and its heath, and over the moors of Worpswede and East Frisia back to Borkum.\n\nExpect wind, sea haze and long stretches over water and mudflats; carry life jackets, respect the national park areas over the Wadden Sea and keep the suggested altitudes.",
+    "uk": "Німеччина має два дуже різні узбережжя, і цей тур пролітає обидва за п'ятнадцять етапів, повертаючись углиб суходолу. Узбережжя Північного моря низьке й припливне: вздовж материка тягнеться ланцюг піщаних островів, а за ними лежить Ваттове море — об'єкт Світової спадщини з 2009 року, яке двічі на добу осушується в лабіринт проток і мілин. На Балтиці припливів майже немає; це узбережжя фіордів, лагун, букових лісів, білої крейди й цегляних міст Ганзейського союзу.\n\nМаршрут починається на Боркумі й перестрибує вздовж Східнофризьких островів, які невеликі острівні авіакомпанії сполучають із материком кількахвилинними рейсами. За гирлами Везеру й Ельби лежить Нордгольц — з 1914 року головна база дирижаблів німецького флоту; її музей Aeronauticum стоїть поряд із нинішньою базою морської авіації. Уздовж узбережжя Північної Фризії ви минаєте маяки, крихітні острови-галліги, Фьор і Амрум і сідаєте на Зюльті, з'єднаному з материком лише залізничною дамбою 1927 року.\n\nВід Фленсбурга тур повертає до Балтики: затока Шляй, Кільська бухта біля входу в Кільський канал і міст на Фемарн. Далі ганзейські міста: Любек, колись провідне місто Ганзи, а також Вісмар, Росток і Штральзунд. У Ростоку-Марієнее 27 серпня 1939 року Heinkel He 178 здійснив перший у світі політ літака з реактивним двигуном. За півостровом Дарс і островом Гіддензее, де не їздять автомобілі, ви сідаєте на Рюгені, найбільшому острові Німеччини, і летите вздовж крейдяних скель Ясмунда до Узедома. Дорога назад веде вглиб суходолу: повз Анклам, де народився піонер планеризму Отто Лілієнталь, до Мюрица й Рехліна — головного випробувального центру німецької військової авіації до 1945 року, — над Мекленбурзькими озерами до Шверіна, через Ельбу до Люнебурга та його пустища й над болотами Ворпсведе та Східної Фризії назад до Боркума.\n\nГотуйтеся до вітру, морського серпанку й довгих відрізків над водою та ваттами; майте рятувальні жилети, зважайте на зони національних парків над Ваттовим морем і тримайте рекомендовані висоти."
+  },
+  "legs": [
+    {
+      "from": "EDWR",
+      "to": "EDWG",
+      "via": [
+        {
+          "name": {
+            "en": "Juist",
+            "uk": "Юїст"
+          },
+          "lat": 53.678,
+          "lon": 6.995
+        },
+        {
+          "name": {
+            "en": "Norderney",
+            "uk": "Нордерней"
+          },
+          "lat": 53.708,
+          "lon": 7.15
+        },
+        {
+          "name": {
+            "en": "Spiekeroog",
+            "uk": "Шпікерог"
+          },
+          "lat": 53.772,
+          "lon": 7.7
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The East Frisian Islands.** Borkum, the largest and westernmost of the East Frisian islands, lies at the mouth of the Ems facing the Dutch coast. Eastward the islands follow one another like beads: long, narrow Juist; Norderney, whose spa dates from 1797 and is one of the oldest on the North Sea; Baltrum, Langeoog and green Spiekeroog. Each has dunes and a beach on the sea side and salt marsh and mudflats on the side of the mainland, and at low tide the Wadden Sea between them and the coast turns into shining sand crossed by channels. Wangerooge, the last inhabited island, has its own lighthouse and a small paved airfield.\n\n*Navigation:* fly east along the island chain on the seaward side of the mudflats, keeping clear of the Norderney and Juist circuits. Cruise 2,000 ft; the Wadden Sea national park asks for at least 2,000 ft over its protected areas. Wangerooge has a paved runway of about 850 m close to the beach; expect a crosswind off the sea.",
+        "uk": "**Етап 1 — Східнофризькі острови.** Боркум, найбільший і найзахідніший зі Східнофризьких островів, лежить у гирлі Емсу навпроти нідерландського берега. На схід острови йдуть один за одним, як намистини: довгий вузький Юїст; Нордерней, чий курорт засновано 1797 року — один із найстаріших на Північному морі; Бальтрум, Лангеог і зелений Шпікерог. На кожному з морського боку дюни й пляж, а з боку материка — солончаки й ватти, і під час відпливу Ваттове море між островами й берегом стає блискучим піском, порізаним протоками. Вангероге, останній заселений острів, має власний маяк і невеликий аеродром із твердим покриттям.\n\n*Навігація:* летіть на схід уздовж ланцюга островів з морського боку від ваттів, оминаючи кола аеродромів Нордернея й Юїста. Крейсерська висота 2000 футів; над заповідними ділянками національного парку Ваттове море просять триматися не нижче 2000 футів. На Вангероге смуга з твердим покриттям близько 850 м біля самого пляжу; чекайте бокового вітру з моря."
+      }
+    },
+    {
+      "from": "EDWG",
+      "to": "EDXB",
+      "via": [
+        {
+          "name": {
+            "en": "Roter Sand Lighthouse",
+            "uk": "Маяк Ротер-Занд"
+          },
+          "lat": 53.8536,
+          "lon": 8.0819
+        },
+        {
+          "name": {
+            "en": "Kugelbake, Cuxhaven",
+            "uk": "Кугельбаке, Куксгафен"
+          },
+          "lat": 53.8907,
+          "lon": 8.6914
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Weser and Elbe estuaries.** East of Wangerooge open water stretches across the mouths of the Jade and the Weser, the approaches to Wilhelmshaven and Bremerhaven, marked by buoys and lighthouses. Roter Sand, a red-and-white tower of 1885 standing in the sea, was one of the first lighthouses built offshore on a sandbank. Cuxhaven guards the mouth of the Elbe, the busy shipping lane to Hamburg, with the wooden Kugelbake beacon on its point. Just south of the town lies Nordholz, from 1914 the main airship base of the German Navy and today home of the Aeronauticum museum. North of the Elbe stretch the reclaimed marshes of Dithmarschen.\n\n*Navigation:* this leg crosses about 30 NM of open water: carry life jackets and keep enough height to glide towards land. Cruise 2,000 ft, staying clear of the Nordholz military zone and the shipping lane traffic. After Cuxhaven cross the Elbe mouth to Büsum. Heide-Büsum has a paved runway of about 720 m behind the dyke; expect a crosswind.",
+        "uk": "**Етап 2 — Гирла Везеру й Ельби.** На схід від Вангероге відкрита вода тягнеться через гирла Яде й Везеру — підходи до Вільгельмсгафена й Бремергафена, позначені буями й маяками. Ротер-Занд, червоно-біла вежа 1885 року посеред моря, — один із перших маяків, збудованих на мілині у відкритому морі. Куксгафен стереже гирло Ельби, жвавий судновий шлях до Гамбурга, а на його мисі стоїть дерев'яний знак Кугельбаке. Трохи на південь від міста лежить Нордгольц — з 1914 року головна база дирижаблів німецького флоту, а нині місце музею Aeronauticum. На північ від Ельби тягнуться осушені марші Дітмаршена.\n\n*Навігація:* етап перетинає близько 30 NM відкритої води: майте рятувальні жилети й тримайте висоту, з якої можна спланувати до берега. Крейсерська висота 2000 футів, осторонь військової зони Нордгольца й суден на фарватері. Після Куксгафена перетніть гирло Ельби до Бюзума. Гайде-Бюзум має смугу з твердим покриттям близько 720 м за дамбою; чекайте бокового вітру."
+      }
+    },
+    {
+      "from": "EDXB",
+      "to": "EDXW",
+      "via": [
+        {
+          "name": {
+            "en": "Westerheversand Lighthouse",
+            "uk": "Маяк Вестергеверзанд"
+          },
+          "lat": 54.3734,
+          "lon": 8.6399,
+          "q": "Q454681"
+        },
+        {
+          "name": {
+            "en": "Hallig Hooge",
+            "uk": "Галліг Гоге"
+          },
+          "lat": 54.57,
+          "lon": 8.55
+        },
+        {
+          "name": {
+            "en": "Amrum Lighthouse",
+            "uk": "Маяк Амрума"
+          },
+          "lat": 54.632,
+          "lon": 8.354
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — North Frisia and the Halligen.** North of Büsum the Eiderstedt peninsula pushes into the sea, with the wide sands of St. Peter-Ording on its tip and the red-and-white lighthouse of Westerheversand standing among salt meadows behind the dyke. Beyond lie Pellworm and the Halligen, tiny unprotected islands where farms stand on artificial mounds called warften and are surrounded by the sea at storm tides; Hooge is the largest of them. Then Amrum, with its broad white Kniepsand beach and tall lighthouse, and Föhr, the green island, to the east. Ahead lies the long, thin island of Sylt.\n\n*Navigation:* fly north along the outer coast at 2,000 ft over the Wadden Sea national park, keeping that minimum over the protected areas. Pass between Amrum and Föhr and approach Sylt from the south. Sylt airport has a paved runway of about 2,100 m and scheduled traffic; follow the controller's instructions and expect strong wind.",
+        "uk": "**Етап 3 — Північна Фризія і галліги.** На північ від Бюзума в море видається півострів Айдерштедт із широкими пісками Санкт-Петер-Ордінга на краю й червоно-білим маяком Вестергеверзанд серед солоних луків за дамбою. Далі лежать Пельворм і галліги — крихітні незахищені дамбами острови, де садиби стоять на насипних пагорбах-варфтах, а під час штормових припливів їх оточує море; Гоге — найбільший із них. Потім Амрум із широким білим пляжем Кніпзанд і високим маяком, а на схід — Фьор, зелений острів. Попереду — довгий вузький острів Зюльт.\n\n*Навігація:* летіть на північ уздовж зовнішнього берега на висоті 2000 футів над національним парком Ваттове море, не нижче цього мінімуму над заповідними ділянками. Пройдіть між Амрумом і Фьором і заходьте на Зюльт з півдня. Аеропорт Зюльта має смугу з твердим покриттям близько 2100 м і регулярні рейси; виконуйте вказівки диспетчера й чекайте сильного вітру."
+      }
+    },
+    {
+      "from": "EDXW",
+      "to": "EDXF",
+      "via": [
+        {
+          "name": {
+            "en": "Red Cliff, Kampen",
+            "uk": "Червона скеля, Кампен"
+          },
+          "lat": 54.955,
+          "lon": 8.336
+        },
+        {
+          "name": {
+            "en": "Ellenbogen, List",
+            "uk": "Елленбоген, Ліст"
+          },
+          "lat": 55.05,
+          "lon": 8.42
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Sylt and across to Flensburg.** Sylt is about 38 km long and in places only a few hundred metres wide: a sandy beach on the west, dunes, heath and mudflats on the east. North of Westerland the Red Cliff at Kampen rises steeply above the beach, and beyond List, the northernmost town in Germany, the hooked peninsula of the Ellenbogen ends with two lighthouses facing Denmark. The Hindenburgdamm, a railway causeway opened in 1927, carries trains across the mudflats to the mainland. East of the coast the land turns to marsh, then to the gentle farmland of Angeln, and Flensburg lies at the head of its fjord.\n\n*Navigation:* fly north along the west beach of Sylt to the Ellenbogen, staying south of the Danish border, then turn east across the mudflats and the mainland to Flensburg. Cruise 2,000 ft, at least 1,500 ft above the towns. Flensburg-Schäferhaus lies north-west of the city with a paved runway of about 1,570 m.",
+        "uk": "**Етап 4 — Зюльт і переліт до Фленсбурга.** Зюльт завдовжки близько 38 км, а подекуди завширшки лише кілька сотень метрів: піщаний пляж на заході, дюни, верес і ватти на сході. На північ від Вестерланда Червона скеля в Кампені круто здіймається над пляжем, а за Лістом, найпівнічнішим містечком Німеччини, гачкуватий півострів Елленбоген закінчується двома маяками навпроти Данії. Залізнична дамба Гінденбургдамм, відкрита 1927 року, веде потяги через ватти на материк. На схід від берега починаються марші, далі лагідні поля Ангельна, а Фленсбург лежить у глибині свого фіорду.\n\n*Навігація:* летіть на північ уздовж західного пляжу Зюльта до Елленбогена, не перетинаючи кордону з Данією, тоді поверніть на схід через ватти й материк до Фленсбурга. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Фленсбург-Шеферхаус лежить на північний захід від міста, смуга з твердим покриттям близько 1570 м."
+      }
+    },
+    {
+      "from": "EDXF",
+      "to": "EDHK",
+      "via": [
+        {
+          "name": {
+            "en": "Glücksburg Castle",
+            "uk": "Замок Глюксбург"
+          },
+          "lat": 54.835,
+          "lon": 9.548
+        },
+        {
+          "name": {
+            "en": "Schleimünde",
+            "uk": "Шляймюнде"
+          },
+          "lat": 54.672,
+          "lon": 10.035
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Flensburg Fjord, the Schlei and Kiel.** Flensburg is an old trading port with brick warehouses along its fjord. At its mouth the white water castle of Glücksburg, built in the 1580s, rises straight out of a lake. South-east lies Angeln, then the Schlei, a narrow inlet more than 40 km long winding inland to Schleswig, near the site of the Viking trading town of Hedeby; it meets the Baltic at Schleimünde. Further south opens the Kiel Fjord. Kiel-Holtenau airport lies right beside the Holtenau locks, the eastern entrance of the Kiel Canal, opened in 1895 and one of the busiest artificial waterways in the world.\n\n*Navigation:* fly east along the Flensburg Fjord to Glücksburg, then follow the coast south-east to Schleimünde and turn south across Eckernförde Bay to Kiel. Cruise 2,000 ft, at least 1,500 ft above the towns; watch for military activity near Eckernförde. Kiel-Holtenau has a paved runway of about 1,140 m above the canal locks.",
+        "uk": "**Етап 5 — Фленсбурзький фіорд, Шляй і Кіль.** Фленсбург — старий торговельний порт із цегляними складами вздовж фіорду. Біля виходу з нього просто з озера здіймається білий водяний замок Глюксбург, збудований у 1580-х роках. На південний схід лежить Ангельн, далі Шляй — вузька затока завдовжки понад 40 км, що звивається вглиб суходолу до Шлезвіга, біля місця вікінгського торговельного міста Хедебю; з Балтикою вона з'єднується біля Шляймюнде. Південніше відкривається Кільська бухта. Аеропорт Кіль-Гольтенау лежить поряд зі шлюзами Гольтенау — східним входом до Кільського каналу, відкритого 1895 року, одного з найжвавіших штучних водних шляхів світу.\n\n*Навігація:* летіть на схід уздовж Фленсбурзького фіорду до Глюксбурга, далі берегом на південний схід до Шляймюнде й поверніть на південь через Еккернфердську затоку до Кіля. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; біля Еккернферде можлива військова активність. Кіль-Гольтенау має смугу з твердим покриттям близько 1140 м над шлюзами каналу."
+      }
+    },
+    {
+      "from": "EDHK",
+      "to": "EDH1",
+      "via": [
+        {
+          "name": {
+            "en": "Laboe Naval Memorial",
+            "uk": "Морський меморіал Лабое"
+          },
+          "lat": 54.4122,
+          "lon": 10.2306,
+          "q": "Q538382"
+        },
+        {
+          "name": {
+            "en": "Fehmarn Sound Bridge",
+            "uk": "Міст через Фемарнзунд"
+          },
+          "lat": 54.398,
+          "lon": 11.108
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Kiel Bay and Fehmarn.** Across the Kiel Fjord the tall brick tower of the Laboe naval memorial stands above the beach. East of it the coast of Probstei and Hohwacht Bay is a line of beaches, lagoons and fields, with the wooded hills of Holstein Switzerland inland. At the eastern corner of Holstein a single arch of steel, the Fehmarn Sound Bridge of 1963, carries road and railway over to Fehmarn, a flat, windy island of farms and wind turbines. Ferries leave its northern tip for Denmark.\n\n*Navigation:* cross the Kiel Fjord to Laboe, then follow the coast east past Hohwacht Bay to the Fehmarn Sound. Cruise 2,000 ft, at least 1,500 ft above the towns; part of Hohwacht Bay is a naval firing area, so check its status before you fly. Neujellingsdorf is a grass field of about 620 m in the middle of Fehmarn; expect wind turbines nearby and a strong crosswind.",
+        "uk": "**Етап 6 — Кільська затока і Фемарн.** За Кільською бухтою над пляжем стоїть висока цегляна вежа морського меморіалу Лабое. На схід від неї берег Пробстая й затоки Говахт — це смуга пляжів, лагун і полів, а вглибині здіймаються лісисті пагорби Гольштейнської Швейцарії. У східному куті Гольштейна єдина сталева арка мосту через Фемарнзунд 1963 року переносить дорогу й залізницю на Фемарн — плаский вітряний острів ферм і вітряків. З його північного краю відходять пороми до Данії.\n\n*Навігація:* перетніть Кільську бухту до Лабое, далі берегом на схід повз затоку Говахт до протоки Фемарнзунд. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; частина затоки Говахт — морський полігон, тож перевірте його статус перед польотом. Нойєллінгсдорф — трав'яний аеродром близько 620 м посеред Фемарна; поряд вітряки, чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "EDH1",
+      "to": "EDHL",
+      "via": [
+        {
+          "name": {
+            "en": "Travemünde",
+            "uk": "Травемюнде"
+          },
+          "lat": 53.958,
+          "lon": 10.874
+        },
+        {
+          "name": {
+            "en": "Holstentor, Lübeck",
+            "uk": "Гольштинська брама, Любек"
+          },
+          "lat": 53.866,
+          "lon": 10.68
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Bay of Lübeck.** South of Fehmarn the coast curves into the Bay of Lübeck, lined with seaside resorts. At its head lies Travemünde at the mouth of the Trave, with ferry terminals for Scandinavia and the four-masted barque Passat moored by the Priwall peninsula; the Priwall was a seaplane station from the First World War until 1945. Upriver stands Lübeck, the leading city of the Hanseatic League in the Middle Ages. Its old town, an island ringed by water with seven church spires and the twin-towered Holstentor gate, has been a World Heritage site since 1987.\n\n*Navigation:* fly south across the bay to Travemünde, then follow the Trave upstream to Lübeck. Cruise 2,000 ft, at least 1,500 ft above the city. Lübeck-Blankensee lies just south of the city with a paved runway of about 2,100 m and a control zone; call in good time.",
+        "uk": "**Етап 7 — Любецька затока.** На південь від Фемарна берег вигинається в Любецьку затоку, облямовану морськими курортами. У її глибині, в гирлі Траве, лежить Травемюнде з поромними терміналами до Скандинавії та чотирищогловим барком «Пассат» біля півострова Прівал; на Прівалі від Першої світової війни до 1945 року діяла станція гідролітаків. Вище за течією стоїть Любек — у Середньовіччі провідне місто Ганзейського союзу. Його старе місто, острів в обіймах води із сімома церковними шпилями й двобаштовою Гольштинською брамою, з 1987 року належить до Світової спадщини.\n\n*Навігація:* летіть на південь через затоку до Травемюнде, далі вгору за Траве до Любека. Крейсерська висота 2000 футів, щонайменше 1500 футів над містом. Любек-Бланкензее лежить одразу на південь від міста, смуга з твердим покриттям близько 2100 м і контрольована зона; виходьте на зв'язок завчасно."
+      }
+    },
+    {
+      "from": "EDHL",
+      "to": "EDCX",
+      "via": [
+        {
+          "name": {
+            "en": "Wismar old town",
+            "uk": "Старе місто Вісмара"
+          },
+          "lat": 53.892,
+          "lon": 11.465
+        },
+        {
+          "name": {
+            "en": "Heiligendamm",
+            "uk": "Гайлігендамм"
+          },
+          "lat": 54.145,
+          "lon": 11.843
+        },
+        {
+          "name": {
+            "en": "Warnemünde Lighthouse",
+            "uk": "Маяк Варнемюнде"
+          },
+          "lat": 54.182,
+          "lon": 12.085
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Wismar, Heiligendamm and Rostock.** East of Lübeck lies Wismar, a Hanseatic port whose brick Gothic churches and market square form, together with Stralsund, a World Heritage site. Beyond the island of Poel and the Salzhaff lagoon the coast runs past Kühlungsborn to Heiligendamm, founded in 1793 as the first German seaside resort, its white villas set behind the beach. At Warnemünde the lighthouse marks the mouth of the Warnow and the harbour of Rostock, another Hanseatic city. Aviation history was made here: Arado built aircraft at Warnemünde, and at Heinkel's works in Rostock-Marienehe the He 178 made the world's first jet-powered flight on 27 August 1939.\n\n*Navigation:* fly north-east to Wismar, then follow the coast east past Heiligendamm to Warnemünde. Cruise 2,000 ft, at least 1,500 ft above the towns. Rostock-Purkshof lies north-east of the city with a grass runway of about 1,110 m.",
+        "uk": "**Етап 8 — Вісмар, Гайлігендамм і Росток.** На схід від Любека лежить Вісмар — ганзейський порт, чиї цегляні готичні церкви й ринкова площа разом зі Штральзундом належать до Світової спадщини. За островом Пель і лагуною Зальцгаф берег іде повз Кюлунгсборн до Гайлігендамма, заснованого 1793 року як перший німецький морський курорт, з білими віллами за пляжем. У Варнемюнде маяк позначає гирло Варнову й гавань Ростока, ще одного ганзейського міста. Тут творилася історія авіації: у Варнемюнде будувала літаки фірма «Арадо», а на заводі Хейнкеля в Ростоку-Марієнее 27 серпня 1939 року He 178 здійснив перший у світі політ із реактивним двигуном.\n\n*Навігація:* летіть на північний схід до Вісмара, далі берегом на схід повз Гайлігендамм до Варнемюнде. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Росток-Пуркшоф лежить на північний схід від міста, трав'яна смуга близько 1110 м."
+      }
+    },
+    {
+      "from": "EDCX",
+      "to": "EDCG",
+      "via": [
+        {
+          "name": {
+            "en": "Darßer Ort Lighthouse",
+            "uk": "Маяк Дарсер-Орт"
+          },
+          "lat": 54.473,
+          "lon": 12.505
+        },
+        {
+          "name": {
+            "en": "Hiddensee",
+            "uk": "Гіддензее"
+          },
+          "lat": 54.53,
+          "lon": 13.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Darß and Hiddensee.** North-east of Rostock the narrow strip of Fischland leads to the Darß, a peninsula of wild beech and pine forest, now part of the Western Pomerania Lagoon Area National Park. The lighthouse of Darßer Ort stands at its northern tip, where the coast keeps growing as sand drifts ashore. East of it lie Zingst and the shallow lagoons, the Bodden, where thousands of cranes rest in autumn. Hiddensee, a long, narrow island without cars, has the Dornbusch lighthouse on its hilly northern end. Away to the north-east you may see Cape Arkona, the northern tip of Rügen, and to the south-east the spires of Stralsund.\n\n*Navigation:* follow the coast north-east to Darßer Ort, then east along Zingst to Hiddensee, staying at 2,000 ft over the national park and its bird areas. Cross the Bodden to Rügen. Rügen-Güttin lies in the west of the island with a paved runway of about 990 m.",
+        "uk": "**Етап 9 — Дарс і Гіддензее.** На північний схід від Ростока вузька смуга Фішланду веде до Дарсу — півострова з диким буковим і сосновим лісом, нині частини національного парку «Передпомеранські лагуни». На його північному краю стоїть маяк Дарсер-Орт; там узбережжя й далі наростає, бо море намиває пісок. На схід лежать Цінгст і мілкі лагуни-боддени, де восени відпочивають тисячі журавлів. Гіддензее — довгий вузький острів без автомобілів, із маяком Дорнбуш на горбистому північному краю. Далеко на північному сході видно мис Аркона, північний край Рюгена, а на південному сході — шпилі Штральзунда.\n\n*Навігація:* ідіть берегом на північний схід до Дарсер-Орта, далі на схід уздовж Цінгста до Гіддензее, тримаючись 2000 футів над національним парком і пташиними угіддями. Перетніть боддени до Рюгена. Рюген-Гюттін лежить на заході острова, смуга з твердим покриттям близько 990 м."
+      }
+    },
+    {
+      "from": "EDCG",
+      "to": "EDAH",
+      "via": [
+        {
+          "name": {
+            "en": "Königsstuhl chalk cliffs",
+            "uk": "Крейдяні скелі Кенігсштуль"
+          },
+          "lat": 54.574,
+          "lon": 13.665
+        },
+        {
+          "airport": "EDCP",
+          "action": "low-pass",
+          "lat": 54.1578,
+          "lon": 13.7727
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The chalk cliffs of Rügen and Usedom.** Rügen is Germany's largest island, a maze of bays and peninsulas. On the Jasmund peninsula in the north-east, white chalk cliffs topped by beech forest drop into the sea; the Königsstuhl, about 118 m high, is the best known of them, and Jasmund National Park is a World Heritage beech forest site. South along the coast lie the resorts of Sassnitz, Binz and Sellin with its long pier. Across the Greifswald Bay, at the northern tip of Usedom, Peenemünde has a long runway and a museum of its history. The leg ends at Heringsdorf among the imperial seaside resorts; Anklam, where Otto Lilienthal was born in 1848, lies about 17 NM to the south-west.\n\n*Navigation:* fly north-east across Rügen to Jasmund and pass along the cliffs offshore, never below their tops. Then follow the coast south and cross the bay to Peenemünde for a low pass if permitted. Cruise 2,000 ft, at least 1,500 ft above the towns. Heringsdorf has a paved runway of about 2,300 m near the Polish border.",
+        "uk": "**Етап 10 — Крейдяні скелі Рюгена й Узедом.** Рюген — найбільший острів Німеччини, лабіринт заток і півостровів. На півострові Ясмунд на північному сході білі крейдяні скелі, увінчані буковим лісом, обриваються в море; найвідоміша з них — Кенігсштуль заввишки близько 118 м, а національний парк Ясмунд — частина Світової спадщини букових лісів. Південніше вздовж берега лежать курорти Засніц, Бінц і Зеллін із довгим пірсом. За Грайфсвальдською затокою, на північному краю Узедома, Пенемюнде має довгу смугу й музей своєї історії. Етап закінчується в Герінгсдорфі серед імператорських морських курортів; Анклам, де 1848 року народився Отто Лілієнталь, лежить приблизно за 17 NM на південний захід.\n\n*Навігація:* летіть на північний схід через Рюген до Ясмунда й ідіть уздовж скель над морем, ніколи не нижче їхніх верхівок. Далі берегом на південь і через затоку до Пенемюнде на прохід на малій висоті, якщо дозволять. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Герінгсдорф має смугу з твердим покриттям близько 2300 м біля кордону з Польщею."
+      }
+    },
+    {
+      "from": "EDAH",
+      "to": "EDAX",
+      "via": [
+        {
+          "name": {
+            "en": "Anklam",
+            "uk": "Анклам"
+          },
+          "lat": 53.856,
+          "lon": 13.69
+        },
+        {
+          "name": {
+            "en": "Tollensesee, Neubrandenburg",
+            "uk": "Озеро Толлензезее, Нойбранденбург"
+          },
+          "lat": 53.5072,
+          "lon": 13.2114,
+          "q": "Q324084"
+        },
+        {
+          "name": {
+            "en": "Müritz",
+            "uk": "Озеро Мюриц"
+          },
+          "lat": 53.4167,
+          "lon": 12.6833,
+          "q": "Q3369"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Anklam, Neubrandenburg and the Müritz.** Behind Usedom the Peene winds through a wide, marshy valley to Anklam, the town where Otto Lilienthal was born in 1848; a museum there tells the story of his gliding flights. South over farmland lies Neubrandenburg, still ringed by its medieval wall with four Gothic gates, at the northern end of the long Tollensesee. Further south-west opens the Müritz, the largest lake lying entirely within Germany, with the Müritz National Park of woods, bogs and smaller lakes on its eastern shore. At its southern end lies Rechlin, from the 1920s to 1945 the main test centre of German military aviation, where almost every new type was flown; a museum of aviation technology recalls it.\n\n*Navigation:* south-west from Heringsdorf across the Peenestrom to Anklam, then south over open farmland to Neubrandenburg, keeping clear of the Trollenhagen airfield, and along the Tollensesee. Turn south-west to the Müritz and follow its eastern shore south, respecting the national park. Cruise 2,500 ft, at least 1,500 ft above the towns. Müritz Airpark at Rechlin-Lärz has a long paved runway of about 2,370 m.",
+        "uk": "**Етап 11 — Анклам, Нойбранденбург і Мюриц.** За Узедомом Пене петляє широкою заболоченою долиною до Анклама — міста, де 1848 року народився Отто Лілієнталь; місцевий музей розповідає про його польоти на планерах. На південь серед полів лежить Нойбранденбург, досі оточений середньовічним муром із чотирма готичними брамами, на північному кінці довгого озера Толлензезее. Далі на південний захід відкривається Мюриц — найбільше озеро, що лежить повністю в межах Німеччини; на його східному березі — національний парк Мюриц із лісами, болотами й меншими озерами. На південному кінці озера лежить Рехлін — з 1920-х років до 1945-го головний випробувальний центр німецької військової авіації, де облітували майже кожен новий тип; про це нагадує музей авіаційної техніки.\n\n*Навігація:* з Герінгсдорфа на південний захід через Пенештром до Анклама, тоді на південь над відкритими полями до Нойбранденбурга, оминаючи аеродром Тролленгаген, і вздовж Толлензезее. Поверніть на південний захід до Мюрица й летіть уздовж його східного берега на південь, зважаючи на національний парк. Крейсерська висота 2500 футів, не нижче 1500 футів над містами. Мюриц-Ерпарк у Рехлін-Лерці має довгу смугу з твердим покриттям близько 2370 м."
+      }
+    },
+    {
+      "from": "EDAX",
+      "to": "EDBP",
+      "via": [
+        {
+          "name": {
+            "en": "Plauer See",
+            "uk": "Озеро Плауер-Зее"
+          },
+          "lat": 53.4658,
+          "lon": 12.3075,
+          "q": "Q704793"
+        },
+        {
+          "name": {
+            "en": "Schwerin Castle",
+            "uk": "Шверінський замок"
+          },
+          "lat": 53.624,
+          "lon": 11.418
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Mecklenburg lakes and Schwerin.** West of the Müritz the Mecklenburg Lake District continues as a chain of lakes joined by rivers and canals, the Kölpinsee, the Fleesensee and the Plauer See, with the small town of Plau at its western end. Beyond lie rolling fields, beech woods and quiet villages with brick churches. Schwerin, the capital of Mecklenburg-Vorpommern, stands among its own lakes; its castle, with gilded domes and towers, occupies an island between Lake Schwerin and the smaller Burgsee and took its present fairy-tale form when it was rebuilt in the mid-19th century for the grand dukes of Mecklenburg. Pinnow lies among woods and lakes just east of the city.\n\n*Navigation:* north-west from Rechlin over the Kölpinsee and the Fleesensee to the Plauer See, then west over farmland to Schwerin — cruise 2,500 ft. Pass the castle at 1,500 ft above the city or higher, then turn back east to Pinnow. Pinnow has a grass runway of about 800 m among woods; look out for gliders.",
+        "uk": "**Етап 12 — Мекленбурзькі озера й Шверін.** На захід від Мюрица Мекленбурзький озерний край тягнеться ланцюгом озер, з'єднаних річками й каналами, — Кельпінзее, Флезензее й Плауер-Зее з невеликим містом Плау на західному кінці. Далі — хвилясті поля, букові ліси й тихі села з цегляними церквами. Шверін, столиця землі Мекленбург — Передня Померанія, стоїть серед власних озер; його замок із позолоченими банями й вежами займає острів між Шверінським озером і меншим Бурґзее, а свого казкового вигляду набув, коли його перебудували в середині XIX століття для великих герцогів Мекленбурзьких. Піннов лежить серед лісів і озер просто на схід від міста.\n\n*Навігація:* з Рехліна на північний захід над Кельпінзее й Флезензее до Плауер-Зее, тоді на захід над полями до Шверіна — крейсерська висота 2500 футів. Замок проходьте не нижче 1500 футів над містом, тоді поверніть назад на схід до Піннова. Піннов має трав'яну смугу близько 800 м серед лісів; зважайте на планери."
+      }
+    },
+    {
+      "from": "EDBP",
+      "to": "EDHG",
+      "via": [
+        {
+          "name": {
+            "en": "Ludwigslust Palace",
+            "uk": "Палац Людвігслуст"
+          },
+          "lat": 53.329,
+          "lon": 11.497
+        },
+        {
+          "name": {
+            "en": "Lüneburg old town",
+            "uk": "Старе місто Люнебурга"
+          },
+          "lat": 53.2486,
+          "lon": 10.4114
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Ludwigslust, the Elbe and Lüneburg.** South of Schwerin lie the sandy pine woods of south-west Mecklenburg and Ludwigslust, a baroque residence of the dukes of Mecklenburg-Schwerin with a large landscape park crossed by canals. Further on comes the Elbe, here a broad lowland river winding between dykes and wide water meadows, protected as a UNESCO biosphere reserve. West of the river lies Lüneburg, a Hanseatic town that grew rich on the salt from springs beneath it; its streets of tall brick gabled houses survived the Second World War almost intact, though salt extraction made parts of the old town subside.\n\n*Navigation:* south from Pinnow to Ludwigslust, then south-west across the Elbe valley — cruise 2,500 ft, at least 1,500 ft above the towns. Continue west over the farmland and woods south of the river to Lüneburg, staying clear of the Hamburg terminal area to the north-west. Lüneburg has a grass runway of about 980 m just east of the town.",
+        "uk": "**Етап 13 — Людвігслуст, Ельба й Люнебург.** На південь від Шверіна лежать піщані соснові ліси південно-західного Мекленбургу й Людвігслуст — барокова резиденція герцогів Мекленбург-Шверінських із великим пейзажним парком, який перетинають канали. Далі Ельба — тут широка рівнинна ріка, що звивається між дамбами й широкими заплавними луками, які охороняються як біосферний резерват ЮНЕСКО. На захід від річки лежить Люнебург — ганзейське місто, що розбагатіло на солі з джерел під ним; його вулиці з високими цегляними будинками з фронтонами майже неушкодженими пережили Другу світову війну, хоча через видобуток солі частина старого міста осідає.\n\n*Навігація:* з Піннова на південь до Людвігслуста, тоді на південний захід через долину Ельби — крейсерська висота 2500 футів, не нижче 1500 футів над містами. Далі на захід над полями й лісами на південь від річки до Люнебурга, оминаючи термінальний район Гамбурга на північному заході. Люнебург має трав'яну смугу близько 980 м просто на схід від міста."
+      }
+    },
+    {
+      "from": "EDHG",
+      "to": "EDWH",
+      "via": [
+        {
+          "name": {
+            "en": "Wilseder Berg, Lüneburg Heath",
+            "uk": "Вільзедер-Берг, Люнебурзьке пустище"
+          },
+          "lat": 53.1653,
+          "lon": 9.9431
+        },
+        {
+          "name": {
+            "en": "Worpswede",
+            "uk": "Ворпсведе"
+          },
+          "lat": 53.216,
+          "lon": 8.929
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Lüneburg Heath and Worpswede.** West of Lüneburg the Lüneburg Heath spreads out, open heather moorland grazed by sheep among juniper and pine woods, purple when the heather blooms in late summer. Its highest point, the Wilseder Berg, is only 169 m, but gives wide views over the heath. About 17 NM to the south-east lies Faßberg, from which aircraft flew coal to Berlin during the airlift of 1948–1949. Further west the land drops to the peat bogs of the Teufelsmoor, and on its edge Worpswede, a village on a sandy hill where an artists' colony formed around 1890, painting the moor, its canals and its light. Beyond the Weser lies Oldenburg in a flat land of meadows and hedgerows.\n\n*Navigation:* west from Lüneburg over the heath to the Wilseder Berg — cruise 2,500 ft and respect the nature reserve. Continue west past Rotenburg to Worpswede, then south-west, passing north of Bremen outside its control zone or as cleared, across the Weser to Oldenburg–Hatten. Hatten has a grass runway of about 820 m south-east of Oldenburg.",
+        "uk": "**Етап 14 — Люнебурзьке пустище й Ворпсведе.** На захід від Люнебурга розкинулося Люнебурзьке пустище — відкриті верескові пустки, де серед ялівцю й соснових лісів пасуться вівці; наприкінці літа, коли цвіте верес, вони стають фіолетовими. Найвища точка, Вільзедер-Берг, має лише 169 м, але звідти широко видно пустище. Приблизно за 17 NM на південний схід лежить Фасберг, звідки під час повітряного мосту 1948–1949 років літаки возили вугілля до Берліна. Далі на захід земля опускається до торфових боліт Тойфельсмору, а на їхньому краю — Ворпсведе, село на піщаному пагорбі, де близько 1890 року склалася колонія художників, що малювали болото, його канали й світло. За Везером лежить Ольденбург серед пласкої землі лук і живоплотів.\n\n*Навігація:* з Люнебурга на захід над пустищем до Вільзедер-Берга — крейсерська висота 2500 футів, зважайте на заповідник. Далі на захід повз Ротенбург до Ворпсведе, тоді на південний захід, північніше Бремена поза його контрольованою зоною або з дозволу диспетчера, через Везер до Ольденбурга-Гаттена. Гаттен має трав'яну смугу близько 820 м на південний схід від Ольденбурга."
+      }
+    },
+    {
+      "from": "EDWH",
+      "to": "EDWR",
+      "via": [
+        {
+          "name": {
+            "en": "Zwischenahner Meer",
+            "uk": "Озеро Цвішенанер-Мер"
+          },
+          "lat": 53.1976,
+          "lon": 8.016,
+          "q": "Q59578"
+        },
+        {
+          "name": {
+            "en": "Papenburg shipyard",
+            "uk": "Верф у Папенбурзі"
+          },
+          "lat": 53.082,
+          "lon": 7.4
+        },
+        {
+          "name": {
+            "en": "Emden",
+            "uk": "Емден"
+          },
+          "lat": 53.367,
+          "lon": 7.206
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Ammerland, Papenburg and the Ems.** West of Oldenburg lies the Ammerland, a green land of tree nurseries and parks around the lake of the Zwischenahner Meer and the spa town of Bad Zwischenahn. Beyond the moors of the Ems valley, Papenburg stands out from far away: the huge covered building halls of its shipyard, where cruise ships are built and then taken down the narrow Ems to the sea. The river widens past Leer to Emden, a port at the mouth of the Ems on the Dollart bay, and beyond the estuary Borkum rises from the sea at the western end of the Wadden Sea, where the tour began.\n\n*Navigation:* west from Hatten past Oldenburg to the Zwischenahner Meer, then south-west over the moors to Papenburg — cruise 2,000 ft, at least 1,500 ft above the towns. Follow the Ems north past Leer to Emden, then cross the estuary north-west to Borkum, about 20 NM over water and mudflats: carry life jackets and keep 2,000 ft over the national park. Borkum has a paved runway of about 1,000 m; expect a crosswind off the sea.",
+        "uk": "**Етап 15 — Аммерланд, Папенбург і Емс.** На захід від Ольденбурга лежить Аммерланд — зелений край розсадників і парків довкола озера Цвішенанер-Мер і курортного міста Бад-Цвішенан. За болотами долини Емсу здалеку видно Папенбург: величезні криті цехи його верфі, де будують круїзні лайнери, а потім проводять їх вузьким Емсом до моря. За Леером ріка ширшає до Емдена — порту в гирлі Емсу на затоці Долларт, а за естуарієм із моря на західному краю Ваттового моря піднімається Боркум, де тур і почався.\n\n*Навігація:* з Гаттена на захід повз Ольденбург до Цвішенанер-Мер, тоді на південний захід над болотами до Папенбурга — крейсерська висота 2000 футів, не нижче 1500 футів над містами. Летіть уздовж Емсу на північ повз Леер до Емдена, тоді перетніть естуарій на північний захід до Боркума — близько 20 NM над водою й ваттами: майте рятувальні жилети й тримайте 2000 футів над національним парком. Боркум має смугу з твердим покриттям близько 1000 м; чекайте бокового вітру з моря."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nordholz_Naval_Airbase",
+    "https://en.wikipedia.org/wiki/Aeronauticum",
+    "https://en.wikipedia.org/wiki/Heinkel_He_178"
+  ]
+}

@@ -15,14 +15,15 @@
  * first time the library is read, and the draft files move to `history/`.
  */
 import { randomUUID } from 'node:crypto';
-import { mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   CoverExtension,
   CoverFormat,
+  searchTextMatches,
   summarizeTour,
   tourFromCandidate,
-  tourMatches,
+  tourSearchText,
   TourFormat,
   type GeneratorRequest,
   type RouteCandidate,
@@ -79,8 +80,48 @@ interface TourDraft {
   };
 }
 
+/**
+ * What the list needs of one tour file, kept while the file is unchanged:
+ * a library of a few thousand tours of up to a megabyte each would take
+ * seconds to read and check on every listing.
+ */
+interface ListEntry {
+  readonly mtimeMs: number;
+  readonly size: number;
+  readonly summary?: TourSummary;
+  readonly search?: string;
+  readonly tags?: readonly string[];
+  readonly favorite?: boolean;
+  readonly status?: TourStatus;
+  readonly updatedAt?: string;
+  readonly problem?: string;
+}
+
+function readEntry(text: string, mtimeMs: number, size: number): ListEntry {
+  try {
+    const parsed = TourSchema.safeParse(JSON.parse(text));
+    if (!parsed.success) {
+      return { mtimeMs, size, problem: parsed.error.issues[0]?.message ?? 'invalid' };
+    }
+    const tour = parsed.data;
+    return {
+      mtimeMs,
+      size,
+      summary: summarizeTour(tour),
+      search: tourSearchText(tour),
+      tags: tour.tags.map((tag) => tag.toLocaleLowerCase()),
+      favorite: tour.favorite,
+      status: tour.progress.status,
+      updatedAt: tour.updatedAt,
+    };
+  } catch (error) {
+    return { mtimeMs, size, problem: (error as Error).message };
+  }
+}
+
 export class TourLibrary {
   private migrated = false;
+  private readonly entries = new Map<string, ListEntry>();
 
   constructor(
     readonly directory: string,
@@ -93,22 +134,22 @@ export class TourLibrary {
   }
 
   async list(filter: TourFilter = {}): Promise<TourListing> {
-    const { tours, problems } = await this.readAll();
+    const { entries, problems } = await this.readEntries();
     const tag = filter.tag?.toLocaleLowerCase();
-    const kept = tours.filter(
-      (tour) =>
-        (filter.query === undefined || tourMatches(tour, filter.query)) &&
-        (tag === undefined || tour.tags.some((t) => t.toLocaleLowerCase() === tag)) &&
-        (filter.favorite === undefined || tour.favorite === filter.favorite) &&
-        (filter.status === undefined || tour.progress.status === filter.status),
+    const kept = entries.filter(
+      (entry) =>
+        (filter.query === undefined || searchTextMatches(entry.search, filter.query)) &&
+        (tag === undefined || entry.tags.includes(tag)) &&
+        (filter.favorite === undefined || entry.favorite === filter.favorite) &&
+        (filter.status === undefined || entry.status === filter.status),
     );
     kept.sort(
       (a, b) =>
         Number(b.favorite) - Number(a.favorite) ||
         b.updatedAt.localeCompare(a.updatedAt) ||
-        a.name.localeCompare(b.name),
+        a.summary.name.localeCompare(b.summary.name),
     );
-    return { tours: kept.map(summarizeTour), problems };
+    return { tours: kept.map((entry) => entry.summary), problems };
   }
 
   /** The tour, or undefined when the library has none with this id. */
@@ -132,6 +173,7 @@ export class TourLibrary {
       encoding: 'utf8',
       flag: 'wx',
     });
+    this.entries.delete(path.basename(this.file(tour.id)));
   }
 
   /** Replaces a tour, keeping the version it replaces in the history. */
@@ -151,6 +193,7 @@ export class TourLibrary {
     const temporary = `${file}.${randomUUID()}.tmp`;
     await writeFile(temporary, json(checked), 'utf8');
     await rename(temporary, file);
+    this.entries.delete(path.basename(file));
   }
 
   /** Moves the tour to the trash folder. */
@@ -228,22 +271,37 @@ export class TourLibrary {
     }
   }
 
-  private async readAll(): Promise<{ tours: Tour[]; problems: LibraryProblem[] }> {
+  /** Every tour file as the list needs it; a file is read again only once it changed. */
+  private async readEntries(): Promise<{
+    entries: Required<Omit<ListEntry, 'problem'>>[];
+    problems: LibraryProblem[];
+  }> {
     await this.migrateDrafts();
-    const tours: Tour[] = [];
+    const entries: Required<Omit<ListEntry, 'problem'>>[] = [];
     const problems: LibraryProblem[] = [];
-    for (const name of await this.jsonFiles()) {
-      try {
-        const parsed = TourSchema.safeParse(
-          JSON.parse(await readFile(path.join(this.directory, name), 'utf8')),
-        );
-        if (parsed.success) tours.push(parsed.data);
-        else problems.push({ file: name, message: parsed.error.issues[0]?.message ?? 'invalid' });
-      } catch (error) {
-        problems.push({ file: name, message: (error as Error).message });
-      }
+    const names = await this.jsonFiles();
+    const present = new Set(names);
+    for (const name of [...this.entries.keys()]) {
+      if (!present.has(name)) this.entries.delete(name);
     }
-    return { tours, problems };
+    for (const name of names) {
+      const file = path.join(this.directory, name);
+      let entry = this.entries.get(name);
+      try {
+        const info = await stat(file);
+        if (entry?.mtimeMs !== info.mtimeMs || entry.size !== info.size) {
+          entry = readEntry(await readFile(file, 'utf8'), info.mtimeMs, info.size);
+          this.entries.set(name, entry);
+        }
+      } catch (error) {
+        this.entries.delete(name);
+        problems.push({ file: name, message: (error as Error).message });
+        continue;
+      }
+      if (entry.problem !== undefined) problems.push({ file: name, message: entry.problem });
+      else entries.push(entry as Required<Omit<ListEntry, 'problem'>>);
+    }
+    return { entries, problems };
   }
 
   private async jsonFiles(): Promise<string[]> {

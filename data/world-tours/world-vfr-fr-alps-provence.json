@@ -1,0 +1,471 @@
+{
+  "id": "world-vfr-fr-alps-provence",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "France: A Loop of the Alps, Provence and the Rhône",
+    "uk": "Франція: коло Альпами, Провансом і долиною Рони"
+  },
+  "summary": {
+    "en": "Fifteen legs, a loop from Albertville: Mont Blanc seen from the Arve valley, Lake Annecy, the Chartreuse and the Vercors, Mont Ventoux and the Luberon, the Gorges du Verdon, the Esterel, the islands of Hyères, the Calanques and the lagoon of the first seaplane flight, then back by Les Baux, Arles, the Pont du Gard, the Ardèche gorges, Lyon and the Lac du Bourget.",
+    "uk": "П'ятнадцять етапів, коло від Альбервіля: Монблан із долини Арва, озеро Аннесі, Шартрез і Веркор, Мон-Ванту й Люберон, ущелина Вердон, Естерель, Єрські острови, Каланки й лагуна, де злетів перший гідролітак, а назад — через Ле-Бо, Арль, Пон-дю-Гар, ущелини Ардешу, Ліон і озеро Бурже."
+  },
+  "story": {
+    "en": "This tour is a loop of fifteen legs from the high Alps of Savoy to the Mediterranean and back, over mountains, lakes, lavender plateaus and limestone coast.\n\nIt starts at Albertville, host of the 1992 Winter Olympics, and runs north past Megève and Sallanches, where the whole Mont Blanc massif stands up at the end of the Arve valley. On 23 June 1960 the mountain pilot Henri Giraud landed a Piper Super Cub on the summit of Mont Blanc, at 4,807 m, the first landing of an aeroplane there. The route then turns south over the blue water of Lake Annecy to Chambéry, past the Chartreuse massif and Grenoble, and onto the Vercors. In July 1944 Allied aircraft dropped supplies to the Resistance on the plateau, and on 21 July German gliders landed around Vassieux-en-Vercors, where the Resistance had been preparing a landing ground; the village is now a memorial site. At the southern edge of the Vercors stands Mont Aiguille, the table mountain on which Giraud had landed in 1957.\n\nFurther south come the gliding country of the Buëch and the Durance, the bare summit of Mont Ventoux, the hill villages of the Luberon and the plateau of Valensole. The Verdon has cut a canyon some 700 m deep through the limestone, among the most impressive in Europe. From Cannes the route follows the red rocks of the Esterel, Fréjus, where Roland Garros began the first flight across the Mediterranean in 1913, and Saint-Tropez to the islands of Hyères and Toulon.\n\nThen come the Calanques. Antoine de Saint-Exupéry disappeared on 31 July 1944 on a reconnaissance flight in a P-38; the wreck of his aircraft was found in 2000 near the island of Riou and identified in 2004. Beyond them lies the Étang de Berre, where on 28 March 1910 Henri Fabre made the first take-off from water in a powered seaplane. The way back runs past Salon-de-Provence, home of the French Air Force academy, to Les Baux, Arles, the Pont du Gard and the Ardèche gorges, up the Rhône to Lyon, where Saint-Exupéry was born, and over the Lac du Bourget to Albertville.\n\nExpect high terrain, strong mountain winds, the mistral in Provence, and busy controlled airspace near Grenoble, Nice, Toulon, Marseille and Lyon.",
+    "uk": "Цей тур — коло з п'ятнадцяти етапів від високих Альп Савойї до Середземного моря й назад, над горами, озерами, лавандовими плато й вапняковим узбережжям.\n\nВін починається в Альбервілі, столиці зимових Олімпійських ігор 1992 року, і йде на північ повз Межев і Саланш, де в кінці долини Арва постає весь масив Монблану. 23 червня 1960 року гірський пілот Анрі Жиро посадив «Пайпер Супер Каб» на вершину Монблану на висоті 4807 м — це була перша посадка літака на ній. Далі маршрут повертає на південь над синьою водою озера Аннесі до Шамбері, повз масив Шартрез і Гренобль, і виходить на Веркор. У липні 1944 року літаки союзників скидали на плато вантажі для Руху Опору, а 21 липня німецькі планери сіли довкола Вассьє-ан-Веркор, де бійці Опору облаштовували посадковий майданчик; нині село — меморіальне місце. На південному краю Веркору стоїть Мон-Егюй, столова гора, на яку Жиро сідав ще 1957 року.\n\nДалі на південь — край планеризму в долинах Бюеша й Дюрансу, голу вершину Мон-Ванту, гірські села Люберону й плато Валансоль. Вердон прорізав у вапняку каньйон завглибшки близько 700 м, один із найвражаючих у Європі. Від Канн маршрут іде вздовж червоних скель Естерелю повз Фрежюс, звідки 1913 року Ролан Гаррос вирушив у перший переліт через Середземне море, і Сен-Тропе до Єрських островів і Тулона.\n\nДалі на захід — скелі Каланків. Антуан де Сент-Екзюпері зник 31 липня 1944 року в розвідувальному польоті на P-38; уламки його літака знайшли 2000 року біля острова Ріу й ідентифікували 2004 року. За ними лежить лагуна Берр, де 28 березня 1910 року Анрі Фабр уперше злетів із води на гідролітаку з двигуном. Назад маршрут іде повз Салон-де-Прованс, де стоїть Школа ВПС Франції, до Ле-Бо, Арля, Пон-дю-Гару й ущелин Ардешу, далі вгору долиною Рони до Ліона, де народився Сент-Екзюпері, і над озером Бурже до Альбервіля.\n\nГотуйтеся до високого рельєфу, сильних гірських вітрів, містралю в Провансі й завантаженого контрольованого простору біля Гренобля, Ніцци, Тулона, Марселя й Ліона."
+  },
+  "legs": [
+    {
+      "from": "LFKA",
+      "to": "LFLI",
+      "via": [
+        {
+          "name": {
+            "en": "Megève",
+            "uk": "Межев"
+          },
+          "lat": 45.857,
+          "lon": 6.617
+        },
+        {
+          "name": {
+            "en": "Sallanches, view of Mont Blanc",
+            "uk": "Саланш, краєвид на Монблан"
+          },
+          "lat": 45.936,
+          "lon": 6.632
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Megève and Mont Blanc.** Albertville lies where the Arly meets the Isère; it hosted the 1992 Winter Olympics. North of it the narrow Arly gorge climbs to the ski town of Megève, with its altiport on the slope above. From the col the land drops into the wide Arve valley at Sallanches, and here the Mont Blanc massif fills the windscreen: the white dome of Mont Blanc, at 4,806 m the highest summit of the Alps, the Aiguilles of Chamonix and the glaciers above Saint-Gervais. Giraud's landing on the summit in 1960 was made from this side. The Arve then leads north-west past Cluses and the Môle to Annemasse, on the edge of Geneva.\n\n*Navigation:* from Albertville follow the Arly valley north to Megève and over the low col to Sallanches; keep the massif well to your right and do not enter the Chamonix valley. Turn down the Arve valley to Annemasse. Cruise 7,500 ft, well above the valley floor; expect valley winds and turbulence in the afternoon. Annemasse lies right next to the Geneva zone; call before entering and stay on the French side.",
+        "uk": "**Етап 1 — Межев і Монблан.** Альбервіль лежить там, де Арлі впадає в Ізер; 1992 року тут пройшли зимові Олімпійські ігри. На північ від міста вузька ущелина Арлі піднімається до гірськолижного Межева з альтипортом на схилі. За перевалом земля опускається в широку долину Арва біля Саланша, і тут масив Монблану заповнює все лобове скло: білий купол Монблану, найвищої вершини Альп (4806 м), шамоніські Егюї й льодовики над Сен-Жерве. Саме з цього боку Жиро 1960 року сідав на вершину. Далі долина Арва веде на північний захід повз Клюз і гору Моль до Аннемаса на околиці Женеви.\n\n*Навігація:* з Альбервіля летіть долиною Арлі на північ до Межева й через низький перевал до Саланша; масив тримайте далеко праворуч і в долину Шамоні не заходьте. Поверніть униз долиною Арва до Аннемаса. Крейсерська висота 7500 футів, значно вище дна долини; по обіді чекайте долинних вітрів і турбулентності. Аннемас межує із зоною Женеви; викличте диспетчера, перш ніж увійти, і тримайтеся французького боку."
+      }
+    },
+    {
+      "from": "LFLI",
+      "to": "LFLE",
+      "via": [
+        {
+          "name": {
+            "en": "Château d'Annecy",
+            "uk": "Замок Аннесі"
+          },
+          "lat": 45.8975,
+          "lon": 6.1261,
+          "q": "Q2259452"
+        },
+        {
+          "name": {
+            "en": "Château de Menthon-Saint-Bernard",
+            "uk": "Замок Ментон-Сен-Бернар"
+          },
+          "lat": 45.8639,
+          "lon": 6.2035,
+          "q": "Q2700205"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Lake Annecy.** South of Annemasse the long ridge of the Salève overlooks Geneva, and beyond it the old town of Annecy sits at the northern end of its lake, with the castle of the Counts of Geneva above the canals. Lake Annecy, fed by mountain streams, is known for its clear turquoise water. On the eastern shore the towers of the Château de Menthon-Saint-Bernard stand on a wooded spur above Talloires, below the rock wall of La Tournette. From the southern end of the lake the route crosses the Bauges massif to the valley of Chambéry.\n\n*Navigation:* from Annemasse head south past the Salève to Annecy, staying clear of the Annecy-Meythet zone or calling it. Fly down the eastern shore of the lake past Menthon and Talloires, then south over the Bauges to Challes-les-Eaux. Cruise 6,500 ft over the Bauges, at least 1,500 ft above the towns; the summits of the Bauges reach about 7,200 ft, so pick the lower passes in poor visibility. Chambéry Challes-les-Eaux has a paved runway east of the city, close to the Chambéry airport zone.",
+        "uk": "**Етап 2 — озеро Аннесі.** На південь від Аннемаса довгий хребет Салев нависає над Женевою, а за ним старе місто Аннесі лежить на північному краю свого озера, із замком графів Женевських над каналами. Озеро Аннесі, яке живлять гірські потоки, славиться прозорою бірюзовою водою. На східному березі вежі замку Ментон-Сен-Бернар стоять на лісистому відрозі над Таллуаром, під скельною стіною Ла-Турнет. Від південного краю озера маршрут перетинає масив Бож до долини Шамбері.\n\n*Навігація:* з Аннемаса летіть на південь повз Салев до Аннесі, оминаючи зону Аннесі-Меті або викликаючи її. Ідіть уздовж східного берега озера повз Ментон і Таллуар, тоді на південь над Божем до Шаль-ле-О. Крейсерська висота 6500 футів над Божем, щонайменше 1500 футів над містами; вершини Божу сягають близько 7200 футів, тож за поганої видимості обирайте нижчі перевали. Шамбері Шаль-ле-О має смугу з твердим покриттям на схід від міста, поруч із зоною аеропорту Шамбері."
+      }
+    },
+    {
+      "from": "LFLE",
+      "to": "LFKE",
+      "via": [
+        {
+          "name": {
+            "en": "Grande Chartreuse Monastery",
+            "uk": "Монастир Гранд-Шартрез"
+          },
+          "lat": 45.3633,
+          "lon": 5.7936,
+          "q": "Q180709"
+        },
+        {
+          "name": {
+            "en": "Grenoble",
+            "uk": "Гренобль"
+          },
+          "lat": 45.198,
+          "lon": 5.725
+        },
+        {
+          "name": {
+            "en": "Villard-de-Lans",
+            "uk": "Віллар-де-Лан"
+          },
+          "lat": 45.071,
+          "lon": 5.553
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the Chartreuse and the northern Vercors.** South of Chambéry the limestone walls of the Chartreuse massif rise steeply. Deep in a forested valley lies the Grande Chartreuse, mother house of the Carthusian order, founded by Saint Bruno in 1084 and still a closed, silent monastery. Beyond the Dent de Crolles you descend to Grenoble, set where the Drac meets the Isère, with the Bastille fort and its cable car above the city. The route then climbs onto the Vercors, a high plateau of pasture and forest walled by cliffs, to the resort of Villard-de-Lans, and drops down its western edge to the Royans.\n\n*Navigation:* from Challes fly south-west over the Chartreuse, passing the monastery at a good height and without circling. Cross Grenoble with clearance from Grenoble Le Versoud or Isère information, then climb west onto the Vercors to Villard-de-Lans and descend through the Bourne gorge area to Saint-Jean-en-Royans. Cruise 7,500 ft over the massifs. Saint-Jean-en-Royans is a short grass strip under the Vercors cliffs; expect turbulence in wind.",
+        "uk": "**Етап 3 — Шартрез і північний Веркор.** На південь від Шамбері круто здіймаються вапнякові стіни масиву Шартрез. Глибоко в лісистій долині лежить Гранд-Шартрез, головна обитель картезіанського ордену, яку заснував святий Бруно 1084 року; це й досі закритий монастир, де панує тиша. За Дан-де-Кроль ви спуститеся до Гренобля, що стоїть при злитті Драку й Ізеру, з фортом Бастилія й канатною дорогою над містом. Далі маршрут піднімається на Веркор — високе плато пасовищ і лісів, оточене скелями, — до курорту Віллар-де-Лан і спускається його західним краєм до Руаяну.\n\n*Навігація:* із Шаль-ле-О летіть на південний захід над Шартрезом; монастир минайте на достатній висоті й не кружляйте над ним. Гренобль перетинайте з дозволу Гренобль Ле-Версу або служби інформації Ізеру, тоді наберіть висоту на захід над Веркором до Віллар-де-Лана й спускайтеся в районі ущелини Бурн до Сен-Жан-ан-Руаяна. Крейсерська висота 7500 футів над масивами. Сен-Жан-ан-Руаян — коротка трав'яна смуга під скелями Веркору; у вітер чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LFKE",
+      "to": "LFNJ",
+      "via": [
+        {
+          "name": {
+            "en": "Vassieux-en-Vercors",
+            "uk": "Вассьє-ан-Веркор"
+          },
+          "lat": 44.895,
+          "lon": 5.371
+        },
+        {
+          "name": {
+            "en": "Mont Aiguille",
+            "uk": "Мон-Егюй"
+          },
+          "lat": 44.8419,
+          "lon": 5.5525,
+          "q": "Q1337859"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Vassieux and Mont Aiguille.** From the Royans the route climbs back onto the southern Vercors to the open meadows of Vassieux-en-Vercors. In July 1944 the Resistance was preparing a landing ground here for Allied aircraft; on 21 July German gliders landed around the village instead, and the fighting that followed destroyed it. A national memorial and a cemetery of the Resistance now stand at the edge of the plateau. To the south-east the cliffs fall away to the Trièves, and Mont Aiguille stands alone like a stone tower, 2,087 m high; it was first climbed in 1492, and in 1957 Henri Giraud landed an aircraft on its summit meadow. The leg ends in the Buëch valley, gliding country.\n\n*Navigation:* from Saint-Jean climb east onto the plateau to Vassieux, then south-east past the Grand Veymont. Pass Mont Aiguille on its west or south side, not over it, and descend south over the Trièves and the Col de la Croix-Haute to Aspres-sur-Buëch. Cruise 8,000 ft. Aspres is a grass strip with busy glider traffic; keep a sharp lookout.",
+        "uk": "**Етап 4 — Вассьє й Мон-Егюй.** Від Руаяну маршрут знову піднімається на південний Веркор до відкритих луків Вассьє-ан-Веркор. У липні 1944 року бійці Опору облаштовували тут посадковий майданчик для літаків союзників; натомість 21 липня довкола села сіли німецькі планери, і бої, що спалахнули, зруйнували його. Тепер на краю плато стоять національний меморіал і цвинтар бійців Опору. На південному сході скелі обриваються до Трієву, а Мон-Егюй стоїть окремо, мов кам'яна вежа, заввишки 2087 м; на неї вперше піднялися 1492 року, а 1957 року Анрі Жиро посадив літак на луку на її вершині. Етап закінчується в долині Бюеша, краю планеристів.\n\n*Навігація:* із Сен-Жана наберіть висоту на схід над плато до Вассьє, тоді летіть на південний схід повз Гран-Веймон. Мон-Егюй обходьте із заходу чи півдня, не над ним, і знижуйтеся на південь над Трієвом і перевалом Круа-От до Аспр-сюр-Бюеш. Крейсерська висота 8000 футів. Аспр — трав'яна смуга з жвавим рухом планерів; пильно стежте за повітрям."
+      }
+    },
+    {
+      "from": "LFNJ",
+      "to": "LFNV",
+      "via": [
+        {
+          "name": {
+            "en": "Mont Ventoux",
+            "uk": "Мон-Ванту"
+          },
+          "lat": 44.1667,
+          "lon": 5.2833,
+          "q": "Q209064"
+        },
+        {
+          "name": {
+            "en": "Vaison-la-Romaine",
+            "uk": "Везон-ла-Ромен"
+          },
+          "lat": 44.241,
+          "lon": 5.075
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — the Baronnies and Mont Ventoux.** South-west of Aspres the Baronnies are a maze of dry limestone ridges, lavender fields and olive groves around small towns such as Buis-les-Baronnies. Ahead rises Mont Ventoux, 1,909 m, its upper slopes bare white scree that looks like snow from afar, with the weather station and mast on top; it is often called the Giant of Provence and is a famous climb of the Tour de France. North-west of it lies Vaison-la-Romaine, with a Roman bridge and the ruins of a Roman town below its medieval hilltop. The leg ends in the vineyards of the Enclave des Papes at Valréas.\n\n*Navigation:* from Aspres head south-west over the Baronnies towards Ventoux. Pass the summit on its north side with a wide margin; the mistral can make the lee very rough. Continue west to Vaison-la-Romaine, then north-west to Valréas. Cruise 6,500 ft until past Ventoux, then 3,000 ft, at least 1,500 ft above the towns. Valréas-Visan is a grass runway among vineyards.",
+        "uk": "**Етап 5 — Бароньї й Мон-Ванту.** На південний захід від Аспра Бароньї — це лабіринт сухих вапнякових хребтів, лавандових полів і оливкових гаїв довкола невеликих містечок на зразок Бюї-ле-Бароньї. Попереду здіймається Мон-Ванту (1909 м); його верхні схили вкриті голим білим камінням, яке здалеку схоже на сніг, а на вершині стоять метеостанція й щогла. Гору часто називають Велетом Провансу, і вона славиться як підйом «Тур де Франс». На північний захід від неї лежить Везон-ла-Ромен з римським мостом і руїнами римського міста під середньовічним пагорбом. Етап закінчується серед виноградників Анклаву пап у Вальреасі.\n\n*Навігація:* з Аспра летіть на південний захід над Бароньями до Ванту. Вершину обходьте з півночі з великим запасом: містраль може робити підвітряний бік дуже бурхливим. Далі на захід до Везон-ла-Ромена, тоді на північний захід до Вальреаса. Крейсерська висота 6500 футів до Ванту, далі 3000 футів, щонайменше 1500 футів над містами. Вальреас-Візан — трав'яна смуга серед виноградників."
+      }
+    },
+    {
+      "from": "LFNV",
+      "to": "LFNF",
+      "via": [
+        {
+          "name": {
+            "en": "Dentelles de Montmirail",
+            "uk": "Дантель-де-Монмірай"
+          },
+          "lat": 44.17,
+          "lon": 5
+        },
+        {
+          "name": {
+            "en": "Gordes",
+            "uk": "Горд"
+          },
+          "lat": 43.911,
+          "lon": 5.2
+        },
+        {
+          "name": {
+            "en": "Roussillon ochre cliffs",
+            "uk": "Охрові скелі Руссільйона"
+          },
+          "lat": 43.902,
+          "lon": 5.293
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — the Luberon villages.** South of Valréas the jagged limestone blades of the Dentelles de Montmirail stand above the vineyards of Gigondas and Beaumes-de-Venise. Crossing the plain of Carpentras you reach the Vaucluse plateau and Gordes, a village of stone houses piled up its hill around a Renaissance castle. A few miles east, Roussillon stands among old ochre quarries whose cliffs glow red, orange and yellow. South lies the long wooded ridge of the Luberon, and beyond it the Durance, which the route follows east past the villages of the Pays d'Aigues to Vinon, one of the main gliding centres of Provence.\n\n*Navigation:* from Valréas fly south to the Dentelles, then south over the Carpentras plain, staying east of the Avignon and Orange zones. Pass Gordes and Roussillon at a respectful height, then cross the Luberon east of its highest part and follow the Durance to Vinon. Cruise 3,500 ft, 4,500 ft over the Luberon. Vinon has a long grass runway with heavy glider traffic; stay clear of the Cadarache restricted area to the south.",
+        "uk": "**Етап 6 — села Люберону.** На південь від Вальреаса над виноградниками Жигонда й Бом-де-Веніза стоять зубчасті вапнякові леза Дантель-де-Монмірай. Перетнувши рівнину Карпантра, ви вийдете до плато Воклюз і Горда — села кам'яних будинків, що громадяться схилом пагорба довкола ренесансного замку. За кілька миль на схід лежить Руссільйон серед старих охрових кар'єрів, скелі яких сяють червоним, помаранчевим і жовтим. На півдні — довгий лісистий хребет Люберон, а за ним Дюранс, уздовж якого маршрут іде на схід повз села краю Пеї-д'Ег до Вінона, одного з головних центрів планеризму в Провансі.\n\n*Навігація:* із Вальреаса летіть на південь до Дантель, тоді на південь над рівниною Карпантра, тримаючись на схід від зон Авіньйона й Оранжа. Горд і Руссільйон минайте на шанобливій висоті, тоді перетніть Люберон на схід від його найвищої частини й ідіть уздовж Дюрансу до Вінона. Крейсерська висота 3500 футів, 4500 футів над Любероном. У Віноні довга трав'яна смуга з інтенсивним рухом планерів; тримайтеся осторонь забороненої зони Кадараш на півдні."
+      }
+    },
+    {
+      "from": "LFNF",
+      "to": "LFMD",
+      "via": [
+        {
+          "name": {
+            "en": "Moustiers-Sainte-Marie",
+            "uk": "Мустьє-Сент-Марі"
+          },
+          "lat": 43.846,
+          "lon": 6.221
+        },
+        {
+          "name": {
+            "en": "Point Sublime, Gorges du Verdon",
+            "uk": "Пуан-Сюблім, ущелина Вердон"
+          },
+          "lat": 43.795,
+          "lon": 6.398
+        },
+        {
+          "name": {
+            "en": "Castellane",
+            "uk": "Кастеллан"
+          },
+          "lat": 43.847,
+          "lon": 6.513
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — the Gorges du Verdon.** East of Vinon the plateau of Valensole is striped with lavender, at its best in early summer. At its edge Moustiers-Sainte-Marie clings to a cleft in the cliffs, with a golden star hung on a chain between the two rock walls above the village. Beyond the turquoise Lake of Sainte-Croix the Verdon has carved its grand canyon into the limestone, up to about 700 m deep, with sheer walls where climbers hang above the green river. At Point Sublime the gorge opens below the road, and upstream lies Castellane, under the chapel of Notre-Dame du Roc on its pillar of rock. From there the route crosses the hills of Grasse to the Riviera at Cannes.\n\n*Navigation:* from Vinon head east over the Valensole plateau to Moustiers, then follow the canyon from above to Point Sublime and Castellane, flying along the rim at a safe height and never inside the gorge. From Castellane turn south-east past Grasse to Cannes. Cruise 6,500 ft over the Verdon, then descend for the Cannes zone and the Nice terminal area. Cannes-Mandelieu is a busy controlled airport by the sea with a paved runway.",
+        "uk": "**Етап 7 — ущелина Вердон.** На схід від Вінона плато Валансоль розкреслене смугами лаванди — найкраще на початку літа. На його краю Мустьє-Сент-Марі тулиться в розколині скель, а над селом між двома скельними стінами на ланцюзі висить золота зірка. За бірюзовим озером Сент-Круа Вердон прорізав у вапняку свій великий каньйон глибиною до 700 м з прямовисними стінами, на яких над зеленою річкою висять скелелази. Біля Пуан-Сюблім ущелина відкривається під дорогою, а вище за течією лежить Кастеллан під каплицею Нотр-Дам-дю-Рок на кам'яному стовпі. Звідти маршрут перетинає пагорби Граса до Рив'єри в Каннах.\n\n*Навігація:* із Вінона летіть на схід над плато Валансоль до Мустьє, тоді йдіть уздовж каньйону згори до Пуан-Сюблім і Кастеллана, над краєм ущелини на безпечній висоті й ніколи всередині неї. Від Кастеллана поверніть на південний схід повз Грас до Канн. Крейсерська висота 6500 футів над Вердоном, далі знижуйтеся для зони Канн і району аеропорту Ніцци. Канни-Мандельє — завантажений контрольований аеропорт біля моря, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFMD",
+      "to": "LFTZ",
+      "via": [
+        {
+          "name": {
+            "en": "Cap Roux, Esterel",
+            "uk": "Мис Ру, Естерель"
+          },
+          "lat": 43.454,
+          "lon": 6.92
+        },
+        {
+          "name": {
+            "en": "Fréjus",
+            "uk": "Фрежюс"
+          },
+          "lat": 43.433,
+          "lon": 6.737
+        },
+        {
+          "name": {
+            "en": "Saint-Tropez",
+            "uk": "Сен-Тропе"
+          },
+          "lat": 43.272,
+          "lon": 6.645
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — the Esterel and Saint-Tropez.** West of Cannes the Esterel massif drops into the sea in cliffs and coves of red volcanic rock, with the peak of Cap Roux above the corniche road. Beyond it lie Saint-Raphaël and Fréjus, a Roman port town; on 23 September 1913 Roland Garros took off from Fréjus in a Morane-Saulnier monoplane and landed at Bizerte in Tunisia nearly eight hours later, the first flight across the Mediterranean. Across the gulf, Saint-Tropez spreads around its old harbour below the citadel, with the beaches of Pampelonne beyond. The leg ends inland at La Môle, in a narrow valley of the Maures hills.\n\n*Navigation:* from Cannes follow the coast south-west along the Esterel to Fréjus, then cross the gulf to Saint-Tropez. Cruise 2,000 ft along the coast, at least 1,500 ft over the towns; stay below the Nice terminal area. La Môle is a demanding airport: one runway in a valley with high ground close by and a published one-way procedure. Study it before the flight and fly the approach exactly as charted.",
+        "uk": "**Етап 8 — Естерель і Сен-Тропе.** На захід від Канн масив Естерель обривається в море скелями й бухтами червоної вулканічної породи, а над прибережною дорогою височіє вершина Кап-Ру. За ним лежать Сен-Рафаель і Фрежюс, давньоримське портове місто; 23 вересня 1913 року Ролан Гаррос злетів із Фрежюса на моноплані «Моран-Сольньє» й майже за вісім годин сів у Бізерті в Тунісі — це був перший переліт через Середземне море. По той бік затоки Сен-Тропе розкинувся довкола старої гавані під цитаделлю, а за ним — пляжі Пампелон. Етап закінчується вглибині суходолу в Ла-Молі, у вузькій долині пагорбів Мор.\n\n*Навігація:* із Канн летіть уздовж узбережжя на південний захід повз Естерель до Фрежюса, тоді перетніть затоку до Сен-Тропе. Крейсерська висота 2000 футів уздовж узбережжя, щонайменше 1500 футів над містами; тримайтеся нижче району аеропорту Ніцци. Ла-Моль — складний аеропорт: одна смуга в долині з високим рельєфом поруч і опублікована схема з польотами в одному напрямку. Вивчіть її перед польотом і виконуйте захід точно за картою."
+      }
+    },
+    {
+      "from": "LFTZ",
+      "to": "LFMQ",
+      "via": [
+        {
+          "name": {
+            "en": "Porquerolles",
+            "uk": "Поркероль"
+          },
+          "lat": 43,
+          "lon": 6.2167,
+          "q": "Q975080"
+        },
+        {
+          "name": {
+            "en": "Toulon harbour",
+            "uk": "Тулонська гавань"
+          },
+          "lat": 43.12,
+          "lon": 5.93
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — the islands of Hyères and Toulon.** South-west of La Môle the coast of the Maures leads to the Golden Isles of Hyères. Port-Cros is a national park, and Porquerolles, the largest of the islands, has pine woods, vineyards and white beaches facing the peninsula of Giens. Beyond the salt pans of Hyères lies Toulon, the main base of the French Navy, in a deep natural harbour guarded by forts and overlooked by Mont Faron. The route then turns inland over the vineyards of Bandol to the plateau of Le Castellet, beside the Paul Ricard motor-racing circuit.\n\n*Navigation:* from La Môle fly south-west to the coast and out to Porquerolles, staying clear of the Hyères naval air station zone. Pass south of the Giens peninsula, then follow the coast to Toulon with clearance or outside its restricted areas, and turn north-west to Le Castellet. Cruise 2,000 ft over the sea, 2,500 ft over the land. Le Castellet lies on a plateau at about 1,400 ft with a long paved runway; check its opening hours and prior-permission rules.",
+        "uk": "**Етап 9 — Єрські острови й Тулон.** На південний захід від Ла-Моля узбережжя Мор веде до Золотих островів Єра. Пор-Кро — національний парк, а Поркероль, найбільший з островів, має соснові ліси, виноградники й білі пляжі навпроти півострова Жьєн. За соляними промислами Єра лежить Тулон, головна база французького флоту, у глибокій природній гавані, яку стережуть форти й над якою височіє гора Фарон. Далі маршрут повертає вглиб суходолу над виноградниками Бандоля до плато Ле-Кастелле, поряд з автодромом Поля Рікара.\n\n*Навігація:* із Ла-Моля летіть на південний захід до узбережжя й далі до Поркероля, оминаючи зону морської авіабази Єр. Пройдіть на південь від півострова Жьєн, тоді вздовж узбережжя до Тулона з дозволом або поза його забороненими зонами, і поверніть на північний захід до Ле-Кастелле. Крейсерська висота 2000 футів над морем, 2500 футів над суходолом. Ле-Кастелле лежить на плато на висоті близько 1400 футів, довга смуга з твердим покриттям; перевірте години роботи й правила попереднього дозволу."
+      }
+    },
+    {
+      "from": "LFMQ",
+      "to": "LFNR",
+      "via": [
+        {
+          "name": {
+            "en": "Cap Canaille",
+            "uk": "Мис Канай"
+          },
+          "lat": 43.1947,
+          "lon": 5.5494,
+          "q": "Q1034137"
+        },
+        {
+          "name": {
+            "en": "The Calanques",
+            "uk": "Каланки"
+          },
+          "lat": 43.2094,
+          "lon": 5.4492,
+          "q": "Q2600427"
+        },
+        {
+          "name": {
+            "en": "Étang de Berre at La Mède",
+            "uk": "Лагуна Берр біля Ла-Меда"
+          },
+          "lat": 43.398,
+          "lon": 5.108
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — the Calanques and the Étang de Berre.** West of Le Castellet, Cap Canaille rises about 390 m above the sea, among the highest sea cliffs in France, over the port of Cassis. Beyond it the Calanques National Park is a coast of white limestone cut by narrow fjord-like inlets. To the south-west lies the island of Riou; the wreck of Saint-Exupéry's P-38, lost on 31 July 1944, was found on the seabed near it. The route then passes west of Marseille to the Étang de Berre, a large lagoon joined to the sea. Here, at La Mède, on 28 March 1910 Henri Fabre took off from the water in his *Hydravion* and made the first flight of a powered seaplane. The leg ends on the north shore at Berre-La Fare.\n\n*Navigation:* from Le Castellet fly west to Cassis, then along the Calanques above the cliffs; respect the national park's minimum heights. Turn north-west past Marseille outside its control zone or with clearance, and cross to La Mède and the lagoon. Cruise 2,000 ft. Stay clear of the Marseille-Provence and Istres zones unless cleared. Berre-La Fare is a grass strip above the north shore of the lagoon.",
+        "uk": "**Етап 10 — Каланки й лагуна Берр.** На захід від Ле-Кастелле мис Канай здіймається приблизно на 390 м над морем — це одна з найвищих морських скель Франції — над портом Кассі. За ним національний парк Каланки — узбережжя білого вапняку, порізане вузькими затоками, схожими на фіорди. На південному заході лежить острів Ріу; поблизу нього на морському дні знайшли уламки P-38 Сент-Екзюпері, що зник 31 липня 1944 року. Далі маршрут обходить Марсель із заходу до лагуни Берр, великого озера, з'єднаного з морем. Тут, біля Ла-Меда, 28 березня 1910 року Анрі Фабр злетів із води на своєму *Hydravion* і здійснив перший політ гідролітака з двигуном. Етап закінчується на північному березі в Берр-ла-Фарі.\n\n*Навігація:* з Ле-Кастелле летіть на захід до Кассі, тоді вздовж Каланків над скелями, дотримуючись мінімальних висот національного парку. Поверніть на північний захід повз Марсель поза його диспетчерською зоною або з дозволом і перетніть затоку до Ла-Меда й лагуни. Крейсерська висота 2000 футів. Без дозволу оминайте зони Марсель-Прованс та Істра. Берр-ла-Фар — трав'яна смуга над північним берегом лагуни."
+      }
+    },
+    {
+      "from": "LFNR",
+      "to": "LFME",
+      "via": [
+        {
+          "name": {
+            "en": "Château des Baux",
+            "uk": "Замок Ле-Бо"
+          },
+          "lat": 43.7444,
+          "lon": 4.7969,
+          "q": "Q2971472"
+        },
+        {
+          "name": {
+            "en": "Church of St. Trophime, Arles",
+            "uk": "Церква Святого Трофима, Арль"
+          },
+          "lat": 43.6767,
+          "lon": 4.6281,
+          "q": "Q1788518"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Salon, Les Baux and Arles.** North-west of the lagoon lies Salon-de-Provence, whose air base is home to the French Air Force academy and to the Patrouille de France aerobatic team. Beyond the plain of the Crau rise the Alpilles, a small, jagged limestone range among olive groves, and on one of its spurs stand the village and castle ruins of Les Baux-de-Provence; bauxite, the ore of aluminium, takes its name from the place, where it was first described in 1821. Arles, on the Rhône, keeps a Roman amphitheatre and the Romanesque church of St. Trophime, and Van Gogh painted here in 1888–89. To the south spreads the Camargue, the delta of the Rhône, with its lagoons, rice fields and flamingos.\n\n*Navigation:* fly north-west from Berre-La Fare, calling Salon for a transit of its zone or keeping clear as instructed, to Les Baux, then south-west to Arles and north-west across the Rhône to Nîmes. Cruise 2,500 ft, at least 1,500 ft over the towns, and stay clear of Istres to the south. Nîmes-Courbessac has a 944 m grass runway north-east of the city.",
+        "uk": "**Етап 11 — Салон, Ле-Бо й Арль.** На північний захід від лагуни лежить Салон-де-Прованс, де на авіабазі розташовані Школа ВПС Франції й пілотажна група «Патруй де Франс». За рівниною Кро здіймаються Альпії — невеликий зубчастий вапняковий хребет серед оливкових гаїв, а на одному з його відрогів стоять село й руїни замку Ле-Бо-де-Прованс; боксит, руда алюмінію, названий на честь цього місця, де його вперше описали 1821 року. Арль на Роні зберігає римський амфітеатр і романську церкву Святого Трофима, а 1888–1889 років тут малював Ван Гог. На півдні простягається Камарг — дельта Рони з лагунами, рисовими полями й фламінго.\n\n*Навігація:* летіть на північний захід від Берр-ла-Фара, запитавши в Салона транзит через його зону або оминаючи її за вказівками, до Ле-Бо, далі на південний захід до Арля й на північний захід через Рону до Німа. Крейсерська висота 2500 футів, над містами щонайменше 1500 футів; тримайтеся осторонь Істра на півдні. Нім-Курбессак має трав'яну смугу завдовжки 944 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "LFME",
+      "to": "LFHO",
+      "via": [
+        {
+          "name": {
+            "en": "Pont du Gard",
+            "uk": "Пон-дю-Гар"
+          },
+          "lat": 43.9475,
+          "lon": 4.5353
+        },
+        {
+          "name": {
+            "en": "Pont d'Arc, Gorges de l'Ardèche",
+            "uk": "Пон-д'Арк, ущелини Ардешу"
+          },
+          "lat": 44.3825,
+          "lon": 4.4161
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Pont du Gard and the Ardèche gorges.** North-east of Nîmes, whose Roman arena and Maison Carrée temple stand in the old town, the Pont du Gard crosses the river Gardon on three tiers of golden stone arches about 49 m high. It was built in the first century AD to carry an aqueduct to Nîmes and is a World Heritage Site. Beyond the garrigue and the town of Uzès the route reaches the Ardèche, which has cut winding gorges through the limestone plateau. At their upper end the river flows under the Pont d'Arc, a natural rock arch, and in the cliffs nearby lies the Chauvet Cave, with paintings of animals more than 30,000 years old. Aubenas stands on a hill above the valley.\n\n*Navigation:* fly north-east from Nîmes to the Pont du Gard, then north over Uzès to the Ardèche and follow the gorges upstream from above to the Pont d'Arc, never inside the canyon. Continue north to Aubenas. Cruise 3,000 ft, at least 1,500 ft above the towns. Aubenas Ardèche Méridionale has a 1,426 m paved runway south of the town.",
+        "uk": "**Етап 12 — Пон-дю-Гар і ущелини Ардешу.** На північний схід від Німа, де в старому місті стоять римська арена й храм Мезон-Карре, Пон-дю-Гар перетинає річку Гардон трьома ярусами арок із золотистого каменю заввишки близько 49 м. Його збудували в I столітті н. е. для акведука, що ніс воду до Німа, і він внесений до Світової спадщини. За гаригою й містечком Юзес маршрут виходить до Ардешу, що прорізав звивисті ущелини у вапняковому плато. У їхньому верхньому кінці річка тече під Пон-д'Арк — природною кам'яною аркою, а в скелях поблизу лежить печера Шове з малюнками тварин, яким понад 30 000 років. Обена стоїть на пагорбі над долиною.\n\n*Навігація:* летіть на північний схід від Німа до Пон-дю-Гару, далі на північ над Юзесом до Ардешу й ідіть уздовж ущелин угору за течією над ними до Пон-д'Арк, ніколи не залітаючи в каньйон. Далі на північ до Обена. Крейсерська висота 3000 футів, над містами щонайменше 1500 футів. Обена — Південний Ардеш має смугу з твердим покриттям завдовжки 1426 м на південь від міста."
+      }
+    },
+    {
+      "from": "LFHO",
+      "to": "LFLR",
+      "via": [
+        {
+          "name": {
+            "en": "Mont Gerbier de Jonc",
+            "uk": "Мон-Жербьє-де-Жонк"
+          },
+          "lat": 44.8446,
+          "lon": 4.2203,
+          "q": "Q626222"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Gerbier de Jonc and the Rhône valley.** North of Aubenas the route climbs over the wooded valleys of the Ardèche onto the high, open plateau of the Massif Central. Here stands the Mont Gerbier de Jonc, 1,551 m, a steep cone of old volcanic rock at whose foot rises the Loire, the longest river in France; the higher summit of Mont Mézenc lies just to the north-east. From the plateau the land falls away steeply east in long ridges and deep valleys to the Rhône, lined with orchards and vineyards, and the leg ends beside the river at Saint-Rambert-d'Albon.\n\n*Navigation:* fly north from Aubenas over the valleys to the plateau at 6,500 ft and pass the Gerbier de Jonc on its west side, keeping well clear of the summits, then turn north-east and descend over the ridges to the Rhône. Expect turbulence on the eastern slopes in a westerly wind. Saint-Rambert-d'Albon has a 901 m grass runway beside the river.",
+        "uk": "**Етап 13 — Жербьє-де-Жонк і долина Рони.** На північ від Обена маршрут піднімається над лісистими долинами Ардешу на високе відкрите плато Центрального масиву. Тут стоїть Мон-Жербьє-де-Жонк (1551 м) — крутий конус давньої вулканічної породи, біля підніжжя якого бере початок Луара, найдовша річка Франції; вища вершина Мон-Мезен лежить трохи на північний схід. З плато земля круто спадає на схід довгими хребтами й глибокими долинами до Рони, обрамленої садами й виноградниками, і етап закінчується біля річки в Сен-Рамбер-д'Альбоні.\n\n*Навігація:* летіть на північ від Обена над долинами до плато на 6500 футах і обійдіть Жербьє-де-Жонк із заходу, тримаючись далеко від вершин, далі поверніть на північний схід і знижуйтеся над хребтами до Рони. За західного вітру на східних схилах чекайте турбулентності. Сен-Рамбер-д'Альбон має трав'яну смугу завдовжки 901 м біля річки."
+      }
+    },
+    {
+      "from": "LFLR",
+      "to": "LFHC",
+      "via": [
+        {
+          "name": {
+            "en": "Temple of Augustus and Livia, Vienne",
+            "uk": "Храм Августа й Лівії, В'єнн"
+          },
+          "lat": 45.525,
+          "lon": 4.8742
+        },
+        {
+          "name": {
+            "en": "Basilica of Fourvière, Lyon",
+            "uk": "Базиліка Фурв'єр, Ліон"
+          },
+          "lat": 45.7623,
+          "lon": 4.8225
+        },
+        {
+          "name": {
+            "en": "Pérouges",
+            "uk": "Перуж"
+          },
+          "lat": 45.9036,
+          "lon": 5.1797
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Vienne, Lyon and Pérouges.** North along the Rhône lies Vienne, an important Roman city whose temple of Augustus and Livia still stands in its centre. Further north the Saône joins the Rhône at Lyon, France's third-largest city. The white basilica of Notre-Dame de Fourvière crowns the hill above the old town, and the historic centre between the two rivers is a World Heritage Site. Antoine de Saint-Exupéry was born in Lyon in 1900, and the city's main airport bears his name. North-east of the city, on a hill above the plain of the Ain, stands Pérouges, a small medieval walled town of stone houses and cobbled lanes.\n\n*Navigation:* fly north along the Rhône to Vienne, then on to Lyon. Lyon lies under the terminal areas of Saint-Exupéry and Bron: ask for a VFR transit, pass Fourvière at the height given (at least 1,500 ft over the city), then fly north-east to Pérouges. Cruise 2,500 ft. Pérouges-Meximieux has a 690 m grass runway just south of the village.",
+        "uk": "**Етап 14 — В'єнн, Ліон і Перуж.** На північ уздовж Рони лежить В'єнн — важливе римське місто, де в центрі досі стоїть храм Августа й Лівії. Далі на північ Сона впадає в Рону в Ліоні, третьому за величиною місті Франції. Біла базиліка Нотр-Дам-де-Фурв'єр вінчає пагорб над старим містом, а історичний центр між двома річками внесений до Світової спадщини. Антуан де Сент-Екзюпері народився в Ліоні 1900 року, і головний аеропорт міста носить його ім'я. На північний схід від міста, на пагорбі над рівниною Ену, стоїть Перуж — невелике середньовічне місто в мурах, з кам'яними будинками й бруківкою.\n\n*Навігація:* летіть на північ уздовж Рони до В'єнна, далі до Ліона. Ліон лежить під термінальними районами Сент-Екзюпері й Брона: запросіть транзит ПВП, пройдіть повз Фурв'єр на заданій висоті (над містом щонайменше 1500 футів), далі на північний схід до Перужа. Крейсерська висота 2500 футів. Перуж-Мексім'є має трав'яну смугу завдовжки 690 м одразу на південь від містечка."
+      }
+    },
+    {
+      "from": "LFHC",
+      "to": "LFKA",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Colombier",
+            "uk": "Гран-Коломб'є"
+          },
+          "lat": 45.8992,
+          "lon": 5.7611,
+          "q": "Q748241"
+        },
+        {
+          "name": {
+            "en": "Lac du Bourget and Hautecombe Abbey",
+            "uk": "Озеро Бурже й абатство Откомб"
+          },
+          "lat": 45.75,
+          "lon": 5.84
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Bugey, the Lac du Bourget and back to Albertville.** East of the Ain the route crosses the wooded ridges of the Bugey, the southern end of the Jura, to the Grand Colombier, 1,534 m, whose long grassy crest looks over the Rhône and the Alps. South of it lies the Lac du Bourget, the largest natural lake entirely within France. On its western shore stands the Abbey of Hautecombe, the burial place of many princes of the House of Savoy, and across the water lies the spa town of Aix-les-Bains. Beyond the Bauges massif the valley of the Isère leads to Albertville, where the tour began.\n\n*Navigation:* fly east from Pérouges over the Bugey, passing the Grand Colombier on its southern side, then south-east to the lake and Hautecombe, keeping clear of the Chambéry airport zone. Cross the southern Bauges at 7,500 ft, or in poor weather follow the Isère valley round their southern end. Albertville has an 800 m paved runway in the valley; expect valley winds in the afternoon.",
+        "uk": "**Етап 15 — Бюже, озеро Бурже й назад до Альбервіля.** На схід від Ену маршрут перетинає лісисті хребти Бюже, південного краю Юри, до Гран-Коломб'є (1534 м), чий довгий трав'янистий гребінь дивиться на Рону й Альпи. На південь від нього лежить озеро Бурже — найбільше природне озеро, що повністю розташоване у Франції. На його західному березі стоїть абатство Откомб — усипальниця багатьох князів Савойського дому, а за водою лежить курортне місто Екс-ле-Бен. За масивом Бож долина Ізера веде до Альбервіля, де тур почався.\n\n*Навігація:* летіть на схід від Перужа над Бюже, обходячи Гран-Коломб'є з півдня, далі на південний схід до озера й Откомба, оминаючи зону аеропорту Шамбері. Перетніть південну частину Божу на 7500 футах або в погану погоду обійдіть його з півдня долиною Ізера. Альбервіль має смугу з твердим покриттям завдовжки 800 м у долині; пополудні чекайте долинних вітрів."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.airhistory.net/registration/F-BAYP",
+    "https://theatrum-belli.com/in-memoriam-henri-giraud-aviateur-decede-le-19-novembre-1999/?pdf=358244",
+    "https://www.cheminsdememoire.gouv.fr/en/vassieux-en-vercors",
+    "https://archeologie.culture.gouv.fr/archeo-sous-marine/en/p38-flown-saint-exupery-bouches-du-rhone",
+    "https://en.wikipedia.org/wiki/Fabre_Hydravion",
+    "https://en.wikipedia.org/wiki/Roland_Garros_(aviator)"
+  ]
+}

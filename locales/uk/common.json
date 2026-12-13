@@ -350,6 +350,8 @@
     "sourceCommunity": "Спільнота",
     "sourceExamples": "Приклади",
     "sourceWorld": "VFR-тури світу",
+    "worldAdding": "Додаю VFR-тури світу, що йдуть із застосунком… {{done}} з {{total}}",
+    "loading": "Читаю бібліотеку турів…",
     "sourceLabel": "Чиї тури",
     "filterContinent": "Континент",
     "filterCountries": "Країни",

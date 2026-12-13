@@ -3760,3 +3760,12 @@ label.disabled {
   gap: 6px;
   align-items: center;
 }
+
+.world-tours-progress {
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--inset);
+  color: var(--ink-soft);
+  font-size: 0.9em;
+}

@@ -1,0 +1,418 @@
+{
+  "id": "world-vfr-us-route-66",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Route 66 from Chicago to Santa Monica",
+    "uk": "США: Шосе 66 від Чикаго до Санта-Моніки"
+  },
+  "summary": {
+    "en": "Twenty-four legs along the old Route 66 through eight states, from Chicago's lakefront to the pier at Santa Monica: the prairie towns of Illinois, the Ozarks, Oklahoma and the Texas Panhandle, the mesas of New Mexico, the Arizona high country and the Mojave Desert.",
+    "uk": "Двадцять чотири етапи вздовж старого Шосе 66 через вісім штатів, від чиказького узбережжя до пірсу в Санта-Моніці: прерійні містечка Іллінойсу, Озарк, Оклахома й Техаський виступ, столові гори Нью-Мексико, високогір’я Аризони й пустеля Мохаве."
+  },
+  "story": {
+    "en": "U.S. Highway 66 was commissioned in November 1926 and ran some 2,400 miles from Chicago to Los Angeles. It linked hundreds of small towns, carried the Dust Bowl migrants of the 1930s west to California and, after the war, became the road of the family holiday, with its motels, diners and neon signs. The interstates replaced it section by section, and it was removed from the federal highway system in 1985, but much of the old road survives and is signed today as Historic Route 66.\n\nThis tour follows the highway town by town in twenty-four legs. It starts north of Chicago, passes the lakefront where the road began, and crosses the farmland of Illinois to Springfield and St. Louis. It climbs over the Ozarks of Missouri, touches the corner of Kansas, and crosses Oklahoma and the Texas Panhandle, then rises onto the high plateaus of New Mexico and Arizona, past pueblos, painted deserts and a meteor crater, before the long descent through the Mojave Desert and the Cajon Pass to the Pacific.\n\nThe highway shares its corridor with a good deal of aviation history. Charles Lindbergh flew the air mail between St. Louis, Springfield and Chicago before his Atlantic flight, and the St. Louis businessmen who backed that flight gave the *Spirit of St. Louis* its name. Wiley Post, who flew alone around the world in 1933, was an Oklahoman. In 1929 Transcontinental Air Transport, Lindbergh's 'Lindbergh Line', flew Ford Trimotors from Clovis through Albuquerque, Winslow and Kingman to Los Angeles, and the airport at Winslow was laid out for it. The tour ends at Santa Monica, where Douglas built the World Cruisers of the first flight around the world and first flew the DC-3.\n\nThe east is low and flat; the west is high, hot and dry, with airfields above 6,000 ft. Plan for density altitude, mountain winds and the controlled airspace of Chicago, St. Louis, Albuquerque and Los Angeles.",
+    "uk": "Федеральне шосе 66 відкрили в листопаді 1926 року; воно простягалося приблизно на 2400 миль від Чикаго до Лос-Анджелеса. Шосе поєднувало сотні містечок, у 1930-х везло на захід, до Каліфорнії, переселенців із Пилової чаші, а після війни стало дорогою сімейних відпусток із мотелями, придорожніми закусочними й неоновими вивісками. Міжштатні автомагістралі витісняли його ділянку за ділянкою, і 1985 року його вилучили з федеральної мережі, але значна частина старої дороги вціліла й нині позначена як Історичне шосе 66.\n\nЦей тур іде за шосе від міста до міста за двадцять чотири етапи. Він починається на північ від Чикаго, минає узбережжя озера, де брала початок дорога, і перетинає поля Іллінойсу до Спрингфілда й Сент-Луїса. Далі — гори Озарк у Міссурі, куточок Канзасу, Оклахома й Техаський виступ, а тоді підйом на високі плато Нью-Мексико й Аризони повз пуебло, барвисті пустелі й метеоритний кратер — і довгий спуск через пустелю Мохаве й перевал Кахон до Тихого океану.\n\nУздовж шосе пролягає й чимало історії авіації. Чарлз Ліндберг возив авіапошту між Сент-Луїсом, Спрингфілдом і Чикаго ще до свого перельоту через Атлантику, а бізнесмени із Сент-Луїса, які фінансували той переліт, дали літаку назву *Spirit of St. Louis*. Вайлі Пост, який 1933 року сам облетів світ, був оклахомцем. 1929 року компанія Transcontinental Air Transport — «лінія Ліндберга» — возила пасажирів на «Фордах-Тримоторах» із Кловіса через Альбукерке, Вінслоу й Кінгман до Лос-Анджелеса, і аеропорт у Вінслоу спланували саме для неї. Тур закінчується в Санта-Моніці, де Douglas збудувала World Cruiser для першого навколосвітнього перельоту й де вперше злетів DC-3.\n\nСхід — низинний і рівний, захід — високий, спекотний і сухий, з аеродромами вище 6000 футів. Зважайте на висоту за густиною, гірські вітри й контрольований простір Чикаго, Сент-Луїса, Альбукерке й Лос-Анджелеса."
+  },
+  "legs": [
+    {
+      "from": "KPWK",
+      "to": "KPNT",
+      "via": [
+        {
+          "name": { "en": "Grant Park, start of Route 66", "uk": "Грант-парк, початок Шосе 66" },
+          "lat": 41.8756,
+          "lon": -87.6189
+        },
+        { "name": { "en": "Joliet", "uk": "Джолієт" }, "lat": 41.525, "lon": -88.0817 },
+        { "name": { "en": "Pontiac", "uk": "Понтіак" }, "lat": 40.8809, "lon": -88.6298 }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Chicago, Joliet and Pontiac.** Route 66 began on Adams Street at Grant Park, on the Chicago lakefront, and the brown 'Begin' sign still stands there. Just south of the park lies Northerly Island, once the site of Meigs Field, the downtown lakefront airport closed in 2003. Inland, Midway Airport opened in 1927 as Chicago Municipal and was for years the busiest airport in the country. The road then ran south-west along the Des Plaines River and the old Illinois and Michigan Canal to Joliet, and on across flat corn and soybean country to Pontiac, home of the Route 66 Association of Illinois Hall of Fame and Museum.\n\n*Navigation:* Chicago Executive lies under the O'Hare Class B; leave with flight following. A lakefront view of Grant Park needs a Class B clearance; without one, keep outside the Class B and see the skyline from the south-west. From Joliet follow Interstate 55, which runs beside the old road, south-west to Pontiac. Cruise 2,500 ft, at least 1,500 ft above the towns. Pontiac has a 1,525 m paved runway north of the town.",
+        "uk": "**Етап 1 — Чикаго, Джолієт і Понтіак.** Шосе 66 починалося на Адамс-стріт біля Грант-парку на чиказькому узбережжі, і коричневий знак «Begin» досі стоїть там. Одразу на південь від парку лежить острів Нортерлі, де колись був Мейгс-Філд — аеропорт у центрі міста на березі озера, закритий 2003 року. Углибині міста розташований аеропорт Мідвей: його відкрили 1927 року як Муніципальний аеропорт Чикаго, і він довгі роки був найзавантаженішим у країні. Далі дорога йшла на південний захід уздовж річки Дес-Плейнс і старого каналу Іллінойс — Мічиган до Джолієта, а тоді через рівнинні поля кукурудзи й сої до Понтіака, де працює Зала слави й музей Асоціації Шосе 66 Іллінойсу.\n\n*Навігація:* Чикаго-Екзекьютив лежить під простором класу B аеропорту О’Гара; вилітайте зі службою інформування. Щоб пройти над Грант-парком уздовж озера, потрібен дозвіл на вхід у клас B; без нього тримайтеся поза класом B і дивіться на хмарочоси з південного заходу. Від Джолієта йдіть уздовж міжштатної траси I-55, що тягнеться поруч зі старою дорогою, на південний захід до Понтіака. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Понтіак має смугу з твердим покриттям завдовжки 1525 м на північ від міста."
+      }
+    },
+    {
+      "from": "KPNT",
+      "to": "KSPI",
+      "via": [
+        {
+          "name": { "en": "Bloomington-Normal", "uk": "Блумінгтон — Нормал" },
+          "lat": 40.4842,
+          "lon": -88.9937
+        },
+        { "name": { "en": "Lincoln", "uk": "Лінкольн" }, "lat": 40.1484, "lon": -89.3648 }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Bloomington, Lincoln and Springfield.** The old highway runs straight across the Grand Prairie, past grain elevators that rise above every town. Bloomington and Normal are twin cities with a large university. Further south, the town of Lincoln was named after Abraham Lincoln in 1853, while he was still a local lawyer. Springfield, the capital of Illinois, was Lincoln's home: his house, his law office, the Old State Capitol and his tomb are all here. Springfield was also a stop on Contract Air Mail Route 2 between St. Louis and Chicago, flown from 1926 by Robertson Aircraft, whose chief pilot was Charles Lindbergh.\n\n*Navigation:* follow Interstate 55 and the railway south-west; the land is flat and the towns are easy to identify by their water towers. Cruise 2,500 ft. Springfield's Abraham Lincoln Capital Airport is towered and lies north-west of the city, with a 2,438 m main runway; call approach early.",
+        "uk": "**Етап 2 — Блумінгтон, Лінкольн і Спрингфілд.** Старе шосе тягнеться навпростець через Велику прерію, повз зерносховища, що здіймаються над кожним містечком. Блумінгтон і Нормал — міста-близнюки з великим університетом. Південніше місто Лінкольн 1853 року назвали на честь Авраама Лінкольна, коли той був ще місцевим адвокатом. Спрингфілд, столиця Іллінойсу, був домом Лінкольна: тут його будинок, його адвокатська контора, Стара будівля Капітолію штату й гробниця. Спрингфілд був і зупинкою поштової авіалінії № 2 між Сент-Луїсом і Чикаго, яку з 1926 року обслуговувала Robertson Aircraft; головним пілотом компанії був Чарлз Ліндберг.\n\n*Навігація:* ідіть уздовж траси I-55 і залізниці на південний захід; місцевість рівна, а містечка легко впізнати за водонапірними вежами. Крейсерська висота 2500 футів. Аеропорт Авраам-Лінкольн-Кепітал у Спрингфілді має диспетчерську вишку й лежить на північний захід від міста; основна смуга 2438 м. Виходьте на зв’язок із підходом заздалегідь."
+      }
+    },
+    {
+      "from": "KSPI",
+      "to": "KSUS",
+      "via": [
+        { "name": { "en": "Litchfield", "uk": "Лічфілд" }, "lat": 39.1753, "lon": -89.6537 },
+        {
+          "name": { "en": "Chain of Rocks Bridge", "uk": "Міст Чейн-оф-Рокс" },
+          "lat": 38.7603,
+          "lon": -90.1764
+        },
+        {
+          "name": { "en": "Gateway Arch", "uk": "Арка Гейтвей" },
+          "lat": 38.6246,
+          "lon": -90.185,
+          "q": "Q2027162"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Litchfield and the Mississippi.** South of Springfield the road passes Litchfield, where the Ariston Cafe has served travellers since the 1930s. At the Mississippi, Route 66 crossed for many years on the Chain of Rocks Bridge, a mile-long steel bridge with a sharp bend in the middle, now open to walkers and cyclists. Downstream rises the stainless-steel Gateway Arch, 192 m high, completed in 1965. St. Louis has a long aviation history: at Kinloch Field in October 1910 Theodore Roosevelt became the first U.S. president to fly, Lindbergh's backers were St. Louis men, and McDonnell built the Mercury and Gemini spacecraft here. The leg ends at Spirit of St. Louis Airport in the Missouri River bottoms at Chesterfield.\n\n*Navigation:* follow Interstate 55 south to Litchfield and on to the Mississippi at the Chain of Rocks. The St. Louis Class B covers the river and the city: get a clearance to pass the Arch at a safe height, or view it from below the Class B shelves, at least 1,500 ft above the city. Then head west to the Missouri. Cruise 2,500 ft. Spirit of St. Louis is towered, with a 2,277 m runway.",
+        "uk": "**Етап 3 — Лічфілд і Міссісіпі.** На південь від Спрингфілда дорога минає Лічфілд, де кафе «Аристон» годує мандрівників із 1930-х років. Міссісіпі Шосе 66 багато років перетинало мостом Чейн-оф-Рокс — сталевим мостом завдовжки близько милі з різким вигином посередині; тепер він відкритий для пішоходів і велосипедистів. Нижче за течією здіймається арка Гейтвей з нержавіючої сталі заввишки 192 м, завершена 1965 року. Сент-Луїс має довгу авіаційну історію: на летовищі Кінлок у жовтні 1910 року Теодор Рузвельт став першим президентом США, який піднявся в повітря, спонсори Ліндберга були з Сент-Луїса, а компанія McDonnell будувала тут космічні кораблі «Меркурій» і «Джеміні». Етап закінчується в аеропорту Спіріт-оф-Сент-Луїс у заплаві Міссурі біля Честерфілда.\n\n*Навігація:* ідіть уздовж траси I-55 на південь до Лічфілда й далі до Міссісіпі біля Чейн-оф-Рокс. Простір класу B Сент-Луїса накриває річку й місто: отримайте дозвіл, щоб пройти біля арки на безпечній висоті, або дивіться на неї з-під нижніх меж класу B, щонайменше 1500 футів над містом. Далі беріть на захід до Міссурі. Крейсерська висота 2500 футів. Спіріт-оф-Сент-Луїс має диспетчерську вишку й смугу завдовжки 2277 м."
+      }
+    },
+    {
+      "from": "KSUS",
+      "to": "K07",
+      "via": [
+        {
+          "name": { "en": "Meramec Caverns", "uk": "Печери Мерамек" },
+          "lat": 38.2433,
+          "lon": -91.0928
+        },
+        { "name": { "en": "Cuba", "uk": "К’юба" }, "lat": 38.0628, "lon": -91.4035 }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Into the Ozarks.** West of St. Louis the land rises into the wooded hills of the Ozark Plateau, cut by clear rivers. Near Stanton, the Meramec Caverns were advertised to generations of motorists on barn roofs painted along the highway. Cuba calls itself the Route 66 Mural City for the historical murals on its buildings, and further on lies Rolla, home of the Missouri University of Science and Technology, which keeps a half-size replica of Stonehenge on its campus. The old road and Interstate 44 run side by side over the ridges.\n\n*Navigation:* from Chesterfield follow Interstate 44 south-west over the Meramec valley to Stanton, Cuba and Rolla. The hills are low, but the valleys are wooded with few landing places. Cruise 3,500 ft. Rolla Downtown is a small field with a short 923 m paved runway close to the town; fly a careful approach and do not confuse it with Rolla National, 11 NM to the north.",
+        "uk": "**Етап 4 — В Озарк.** На захід від Сент-Луїса місцевість підіймається в лісисті пагорби плато Озарк, порізані прозорими річками. Біля Стентона розташовані печери Мерамек — їх поколіннями рекламували водіям на дахах стодол, розмальованих уздовж шосе. К’юба називає себе містом муралів Шосе 66 через історичні розписи на будинках, а далі лежить Ролла з Міссурійським університетом науки й технологій, який має на своєму кампусі копію Стоунхенджа в половину натуральної величини. Стара дорога й траса I-44 біжать поруч через гребені.\n\n*Навігація:* від Честерфілда йдіть уздовж траси I-44 на південний захід через долину Мерамек до Стентона, К’юби й Ролли. Пагорби невисокі, але долини лісисті й місць для посадки мало. Крейсерська висота 3500 футів. Ролла-Даунтаун — невеликий аеродром із короткою смугою з твердим покриттям завдовжки 923 м поблизу міста; заходьте уважно й не сплутайте його з Ролла-Нешнл за 11 миль на північ."
+      }
+    },
+    {
+      "from": "K07",
+      "to": "3DW",
+      "via": [
+        {
+          "name": { "en": "Devil's Elbow", "uk": "Девілс-Елбоу" },
+          "lat": 37.8478,
+          "lon": -92.0613
+        },
+        { "name": { "en": "Lebanon", "uk": "Лебанон" }, "lat": 37.6806, "lon": -92.6638 }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Devil's Elbow, Lebanon and Springfield.** West of Rolla the road drops to the Big Piney River at Devil's Elbow, a tight bend under wooded bluffs crossed by a steel bridge of 1923, one of the most photographed places on the Missouri section. Fort Leonard Wood, a large army post, lies just to the south. At Lebanon the Munger Moss Motel has kept its neon sign since the highway years. The leg ends at Springfield, which calls itself the birthplace of Route 66: it was from here, on 30 April 1926, that highway officials proposed the number 66 for the new Chicago–Los Angeles road.\n\n*Navigation:* follow Interstate 44 west. Stay north of the restricted airspace over Fort Leonard Wood; check its status before departure. Cruise 3,500 ft over the Ozark ridges. Springfield Downtown Airport lies north-east of the city with a 1,227 m paved runway, inside the Springfield Class C; contact approach in good time.",
+        "uk": "**Етап 5 — Девілс-Елбоу, Лебанон і Спрингфілд.** На захід від Ролли дорога спускається до річки Біг-Пайні біля Девілс-Елбоу («Чортового ліктя») — крутого вигину під лісистими кручами, через який перекинуто сталевий міст 1923 року; це одне з найфотографованіших місць міссурійської ділянки. Трохи на південь лежить велика армійська база Форт-Леонард-Вуд. У Лебаноні мотель «Мангер Мосс» зберігає неонову вивіску з часів шосе. Етап закінчується в Спрингфілді, який називає себе батьківщиною Шосе 66: саме звідси 30 квітня 1926 року дорожні чиновники запропонували номер 66 для нової дороги Чикаго — Лос-Анджелес.\n\n*Навігація:* ідіть уздовж траси I-44 на захід. Тримайтеся північніше від зони обмеження над Форт-Леонард-Вудом; перевірте її статус перед вильотом. Крейсерська висота 3500 футів над гребенями Озарку. Аеропорт Спрингфілд-Даунтаун лежить на північний схід від міста, смуга з твердим покриттям завдовжки 1227 м, у межах класу C Спрингфілда; виходьте на зв’язок із підходом вчасно."
+      }
+    },
+    {
+      "from": "3DW",
+      "to": "KJLN",
+      "via": [{ "name": { "en": "Carthage", "uk": "Картидж" }, "lat": 37.1764, "lon": -94.3102 }],
+      "briefing": {
+        "en": "**Leg 6 — Carthage and Joplin.** West of Springfield the Ozark hills flatten into open farmland and small towns. Carthage is built around the domed Jasper County Courthouse of the 1890s, made of local stone, and on its edge stands the Boots Court motel of 1939, restored to its original look. Beyond it lies Joplin, which grew on the lead and zinc mines of the Tri-State Mining District, where Missouri, Kansas and Oklahoma meet; spoil heaps and old mine ponds still mark the land around the city.\n\n*Navigation:* a short leg due west along the old road and Interstate 44, with Carthage halfway. Cruise 2,500 ft. Joplin Regional lies north of the city, towered, with a 1,988 m runway.",
+        "uk": "**Етап 6 — Картидж і Джоплін.** На захід від Спрингфілда пагорби Озарку переходять у відкриті поля й маленькі містечка. Картидж побудований довкола купольного будинку суду округу Джаспер 1890-х років із місцевого каменю, а на околиці стоїть мотель «Бутс-Корт» 1939 року, відновлений у первісному вигляді. Далі лежить Джоплін, що виріс на свинцевих і цинкових копальнях Тристейтського гірничого району, де сходяться Міссурі, Канзас і Оклахома; відвали й старі шахтні ставки досі позначають місцевість довкола міста.\n\n*Навігація:* короткий етап просто на захід уздовж старої дороги й траси I-44, Картидж посередині. Крейсерська висота 2500 футів. Регіональний аеропорт Джопліна лежить на північ від міста, з диспетчерською вишкою й смугою завдовжки 1988 м."
+      }
+    },
+    {
+      "from": "KJLN",
+      "to": "KRVS",
+      "via": [
+        {
+          "name": { "en": "Galena, Kansas", "uk": "Галіна, Канзас" },
+          "lat": 37.0759,
+          "lon": -94.6394
+        },
+        {
+          "name": { "en": "Miami, Oklahoma", "uk": "Маямі, Оклахома" },
+          "lat": 36.8745,
+          "lon": -94.8775
+        },
+        { "name": { "en": "Claremore", "uk": "Клермор" }, "lat": 36.3126, "lon": -95.6161 }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Kansas, Miami and Claremore.** Route 66 crosses only about thirteen miles of Kansas, through the mining town of Galena and Baxter Springs. In Oklahoma, Miami keeps the Coleman Theatre of 1929, and south of it a section of the original 1920s road only nine feet wide survives. Claremore is the home town of Will Rogers, the humorist, whose memorial museum stands on a hill above the town. Rogers died in August 1935 with his friend Wiley Post when their aircraft crashed near Point Barrow, Alaska. Tulsa, the oil city on the Arkansas River, was the home of Cyrus Avery, called the father of Route 66, and of the Spartan School of Aeronautics, founded in 1928.\n\n*Navigation:* fly west into Kansas, then south-west along the old road and the Will Rogers Turnpike past Miami, Vinita and Claremore. Cruise 2,500 ft. Pass north-west of the Tulsa International Class C. Riverside Airport lies on the west bank of the Arkansas River south of downtown, towered, with a 1,558 m runway.",
+        "uk": "**Етап 7 — Канзас, Маямі й Клермор.** Шосе 66 перетинає лише близько тринадцяти миль Канзасу — через гірниче містечко Галіна й Бакстер-Спрінгс. В Оклахомі Маямі зберігає театр «Колман» 1929 року, а на південь від нього вціліла ділянка первісної дороги 1920-х років завширшки лише дев’ять футів. Клермор — рідне місто гумориста Вілла Роджерса, чий меморіальний музей стоїть на пагорбі над містом. Роджерс загинув у серпні 1935 року разом зі своїм другом Вайлі Постом, коли їхній літак розбився біля мису Барроу на Алясці. Талса, нафтове місто на річці Арканзас, була домом Сайруса Евері, якого називають батьком Шосе 66, і Спартанської школи аеронавтики, заснованої 1928 року.\n\n*Навігація:* летіть на захід у Канзас, далі на південний захід уздовж старої дороги й платної траси імені Вілла Роджерса повз Маямі, Вініту й Клермор. Крейсерська висота 2500 футів. Обходьте клас C міжнародного аеропорту Талси з північного заходу. Аеропорт Ріверсайд лежить на західному березі Арканзасу на південь від центру, з вишкою й смугою завдовжки 1558 м."
+      }
+    },
+    {
+      "from": "KRVS",
+      "to": "KPWA",
+      "via": [
+        { "name": { "en": "Sapulpa", "uk": "Сапалпа" }, "lat": 35.9987, "lon": -96.1142 },
+        { "name": { "en": "Stroud", "uk": "Страуд" }, "lat": 35.7487, "lon": -96.6589 },
+        {
+          "name": { "en": "Arcadia Round Barn", "uk": "Кругла стодола в Аркадії" },
+          "lat": 35.6627,
+          "lon": -97.3264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Oklahoma towns to Wiley Post.** Between Tulsa and Oklahoma City the old road wanders through rolling country of oaks and pasture and a chain of small towns: Sapulpa, Bristow, Stroud with its Rock Cafe of 1939, and Chandler. At Arcadia stands a round red barn built in 1898. The leg ends at Wiley Post Airport, named after the Oklahoma pilot who, with navigator Harold Gatty, flew around the world in 1931 in the Lockheed Vega *Winnie Mae*, and repeated the flight alone in 1933. Post later made high-altitude flights in a pressure suit of his own design. Oklahoma City is also home to the FAA's Mike Monroney Aeronautical Center, where U.S. air traffic controllers are trained.\n\n*Navigation:* follow the old road and the Turner Turnpike south-west; the towns lie on it like beads. Cruise 2,500 ft. Wiley Post lies north-west of Oklahoma City, under the Oklahoma City Class C, towered, with a 2,200 m main runway. Keep well clear of Tinker AFB east of the city.",
+        "uk": "**Етап 8 — Містечка Оклахоми до аеропорту Вайлі Поста.** Між Талсою й Оклахома-Сіті стара дорога петляє горбистою місцевістю з дубами й пасовищами через низку містечок: Сапалпа, Брістоу, Страуд зі своїм «Рок-кафе» 1939 року й Чандлер. В Аркадії стоїть кругла червона стодола, збудована 1898 року. Етап закінчується в аеропорту імені Вайлі Поста — оклахомського льотчика, який 1931 року разом зі штурманом Гарольдом Гетті облетів світ на «Локгід Вега» *Winnie Mae*, а 1933 року повторив переліт сам. Згодом Пост виконував висотні польоти в скафандрі власної конструкції. В Оклахома-Сіті також працює Аеронавігаційний центр імені Майка Монроні Федерального управління авіації, де готують американських авіадиспетчерів.\n\n*Навігація:* ідіть уздовж старої дороги й платної траси Тернера на південний захід; містечка нанизані на неї, як намистини. Крейсерська висота 2500 футів. Вайлі-Пост лежить на північний захід від Оклахома-Сіті під класом C, з вишкою й основною смугою 2200 м. Тримайтеся далеко від бази Тінкер на схід від міста."
+      }
+    },
+    {
+      "from": "KPWA",
+      "to": "KCLK",
+      "via": [
+        { "name": { "en": "El Reno", "uk": "Ель-Ріно" }, "lat": 35.5323, "lon": -97.955 },
+        { "name": { "en": "Weatherford", "uk": "Везерфорд" }, "lat": 35.5262, "lon": -98.7076 }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — El Reno, Weatherford and Clinton.** West of Oklahoma City the forests give way to the open wheat and cattle country of the Great Plains. The road passes El Reno and the old cavalry post of Fort Reno, then crosses the Canadian River on a long pony-truss bridge of 1933. At Hydro, Lucille's service station of 1929 still stands by the roadside. Weatherford is the home town of astronaut Thomas P. Stafford, who flew on Gemini and Apollo missions and commanded Apollo 10 and the Apollo–Soyuz flight; the Stafford Air and Space Museum stands by the town's airport. Clinton has the Oklahoma Route 66 Museum.\n\n*Navigation:* follow Interstate 40 west; wind turbines stand on several ridges along the way. Cruise 3,500 ft. Clinton Regional lies north-east of the town, uncontrolled, with a 1,315 m paved runway. The very long runway of Clinton-Sherman, a former air force base, is 10 NM south-west of Elk City on the next leg.",
+        "uk": "**Етап 9 — Ель-Ріно, Везерфорд і Клінтон.** На захід від Оклахома-Сіті ліси поступаються відкритим пшеничним і скотарським краям Великих рівнин. Дорога минає Ель-Ріно й старий кавалерійський форт Ріно, а тоді перетинає річку Канейдіан довгим ферменим мостом 1933 року. У Гайдро біля дороги досі стоїть заправка «Люсіль» 1929 року. Везерфорд — рідне місто астронавта Томаса Стаффорда, який літав за програмами «Джеміні» й «Аполлон», командував «Аполлоном-10» і польотом «Аполлон — Союз»; біля міського аеродрому працює Музей авіації та космонавтики Стаффорда. У Клінтоні є Оклахомський музей Шосе 66.\n\n*Навігація:* ідіть уздовж траси I-40 на захід; на кількох гребенях обабіч стоять вітряки. Крейсерська висота 3500 футів. Регіональний аеропорт Клінтона лежить на північний схід від міста, неконтрольований, смуга з твердим покриттям 1315 м. Дуже довга смуга Клінтон-Шерман, колишньої бази ВПС, лежить за 10 миль на південний захід від Елк-Сіті, на наступному етапі."
+      }
+    },
+    {
+      "from": "KCLK",
+      "to": "2F1",
+      "via": [
+        { "name": { "en": "Elk City", "uk": "Елк-Сіті" }, "lat": 35.412, "lon": -99.4043 },
+        { "name": { "en": "Sayre", "uk": "Сейр" }, "lat": 35.2912, "lon": -99.64 },
+        { "name": { "en": "Erick", "uk": "Ерік" }, "lat": 35.2151, "lon": -99.8665 }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Western Oklahoma to Texas.** The plains open wider: red soil, wheat fields, oil pumps and the shallow valleys of creeks lined with cottonwoods. Elk City has the National Route 66 Museum, part of a small museum complex beside the road. Sayre's domed courthouse stands at the end of its main street, and Erick is the last town before Texas. Just beyond it the road crosses the 100th meridian and the state line into the Texas Panhandle. Shamrock is known for the U-Drop Inn, an Art Deco service station and café of 1936 with a tall tiled tower.\n\n*Navigation:* follow Interstate 40 west past Elk City, Sayre and Erick. Cruise 3,500 ft. Clinton-Sherman's 4,125 m runway south-east of Elk City is a useful landmark and alternate. Shamrock Municipal lies north-west of the town, with an 1,100 m paved runway and no tower; expect gusty crosswinds on the open plains.",
+        "uk": "**Етап 10 — Західна Оклахома до Техасу.** Рівнини стають ширшими: червона земля, пшеничні поля, нафтові качалки й неглибокі долини струмків, порослі тополями. В Елк-Сіті є Національний музей Шосе 66 — частина невеликого музейного комплексу біля дороги. Купольний будинок суду в Сейрі стоїть у кінці головної вулиці, а Ерік — останнє містечко перед Техасом. Одразу за ним дорога перетинає 100-й меридіан і межу штату й заходить у Техаський виступ. Шемрок відомий заправкою й кафе «Ю-Дроп-Інн» 1936 року в стилі ар-деко з високою облицьованою плиткою вежею.\n\n*Навігація:* ідіть уздовж траси I-40 на захід повз Елк-Сіті, Сейр і Ерік. Крейсерська висота 3500 футів. Смуга Клінтон-Шерман завдовжки 4125 м на південний схід від Елк-Сіті — зручний орієнтир і запасний аеродром. Муніципальний аеропорт Шемрока лежить на північний захід від міста, смуга з твердим покриттям 1100 м без вишки; на відкритих рівнинах чекайте поривчастого бокового вітру."
+      }
+    },
+    {
+      "from": "2F1",
+      "to": "KTDW",
+      "via": [
+        { "name": { "en": "McLean", "uk": "Маклін" }, "lat": 35.2326, "lon": -100.6007 },
+        { "name": { "en": "Groom", "uk": "Грум" }, "lat": 35.2034, "lon": -101.1077 }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — McLean, Groom and Amarillo.** West of Shamrock the road climbs onto the Llano Estacado, one of the flattest large plains in North America. McLean has the restored Phillips 66 station of 1929, the first the company opened in Texas, and a museum of barbed wire. At Groom a water tower leans on purpose beside the highway, and a cross about 58 m tall stands next to the interstate. Amarillo grew as a cattle and railway town and was long a centre of helium production. Its main airport is named after Rick Husband, the Amarillo-born astronaut who commanded Space Shuttle Columbia on its last flight in 2003.\n\n*Navigation:* follow Interstate 40 west across the open plain; landmarks are few, so keep the highway and railway in sight. Cruise 4,500 ft. Do not overfly the prohibited area over the Pantex plant north-east of Amarillo. Stay clear of the Amarillo Class C and land at Tradewind, a private-use field south-east of downtown with a 1,557 m paved runway.",
+        "uk": "**Етап 11 — Маклін, Грум і Амарилло.** На захід від Шемрока дорога виходить на Льяно-Естакадо — одну з найрівніших великих рівнин Північної Америки. У Макліні відновлено заправку Phillips 66 1929 року, першу, яку компанія відкрила в Техасі, і працює музей колючого дроту. У Грумі біля шосе навмисно похило стоїть водонапірна вежа, а поряд із міжштатною трасою здіймається хрест заввишки близько 58 м. Амарилло виросло як скотарське й залізничне місто й довго було центром видобутку гелію. Його головний аеропорт носить ім’я Ріка Гасбенда — уродженця Амарилло, астронавта, який командував шатлом «Колумбія» в його останньому польоті 2003 року.\n\n*Навігація:* ідіть уздовж траси I-40 на захід відкритою рівниною; орієнтирів мало, тож тримайте шосе й залізницю в полі зору. Крейсерська висота 4500 футів. Не пролітайте над забороненою зоною над заводом Пантекс на північний схід від Амарилло. Обходьте клас C Амарилло й сідайте в Трейдвінді — приватному аеродромі на південний схід від центру зі смугою з твердим покриттям 1557 м."
+      }
+    },
+    {
+      "from": "KTDW",
+      "to": "KTCC",
+      "via": [
+        {
+          "name": { "en": "Cadillac Ranch", "uk": "Ранчо «Кадилак»" },
+          "lat": 35.1872,
+          "lon": -101.9871
+        },
+        { "name": { "en": "Vega", "uk": "Вега" }, "lat": 35.2428, "lon": -102.4285 },
+        {
+          "name": { "en": "Adrian, the midpoint", "uk": "Едріан, середина шляху" },
+          "lat": 35.2742,
+          "lon": -102.6655
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Cadillac Ranch, the midpoint and Tucumcari.** Just west of Amarillo, ten old Cadillacs stand half-buried nose down in a wheat field: the Cadillac Ranch, an art installation of 1974, covered in layers of spray paint by visitors. Vega has a restored Magnolia service station, and at Adrian the road reaches the midpoint of Route 66, about 1,139 miles from both Chicago and Los Angeles. Beyond Glenrio, a near-empty town on the state line, the road comes down off the edge of the Llano Estacado into New Mexico and the valley of Tucumcari, below the flat-topped Tucumcari Mountain. The town is known for its neon-lit motels, among them the Blue Swallow.\n\n*Navigation:* follow Interstate 40 west across the plain to Glenrio, then descend with the terrain off the escarpment into New Mexico, which is on Mountain Time. Cruise 5,500 ft. Tucumcari Municipal lies east of the town at about 4,000 ft elevation, with a 2,165 m paved runway.",
+        "uk": "**Етап 12 — Ранчо «Кадилак», середина шляху й Тукумкарі.** Одразу на захід від Амарилло десять старих «Кадилаків» стоять напівзакопаними носом донизу в пшеничному полі: це Ранчо «Кадилак», мистецька інсталяція 1974 року, яку відвідувачі вкрили шарами фарби з балончиків. У Везі відновлено заправку Magnolia, а в Едріані дорога сягає середини Шосе 66 — приблизно 1139 миль і до Чикаго, і до Лос-Анджелеса. За Гленріо, майже безлюдним містечком на межі штатів, дорога спускається з краю Льяно-Естакадо в Нью-Мексико, у долину Тукумкарі під пласкою горою Тукумкарі. Містечко відоме неоновими вивісками мотелів, серед них «Блю-Своллоу».\n\n*Навігація:* ідіть уздовж траси I-40 на захід рівниною до Гленріо, тоді знижуйтеся разом із рельєфом з уступу в Нью-Мексико, що живе за гірським часом. Крейсерська висота 5500 футів. Муніципальний аеропорт Тукумкарі лежить на схід від міста на висоті близько 4000 футів, смуга з твердим покриттям 2165 м."
+      }
+    },
+    {
+      "from": "KTCC",
+      "to": "0E0",
+      "via": [
+        { "name": { "en": "Santa Rosa", "uk": "Санта-Роса" }, "lat": 34.9406, "lon": -104.6728 },
+        {
+          "name": { "en": "Clines Corners", "uk": "Клайнс-Корнерс" },
+          "lat": 35.0095,
+          "lon": -105.6684
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Santa Rosa and Clines Corners.** West of Tucumcari the road crosses mesas and dry grassland to Santa Rosa on the Pecos River, known for the Blue Hole, a deep spring-fed pool used by divers. Until 1937 Route 66 turned north here on a long loop through Santa Fe; the later alignment ran straight west across the high plateau, and Clines Corners, a roadside stop founded in the 1930s, grew up beside it. The land climbs steadily to the Estancia Valley and Moriarty, at about 6,200 ft. Moriarty is well known to glider pilots for the strong thermals over the surrounding desert.\n\n*Navigation:* follow Interstate 40 west; the terrain rises from about 4,000 ft to over 7,000 ft near Clines Corners. Cruise 8,500 ft. Moriarty has a 2,344 m paved runway; expect glider traffic and high density altitude on summer afternoons.",
+        "uk": "**Етап 13 — Санта-Роса й Клайнс-Корнерс.** На захід від Тукумкарі дорога перетинає столові гори й сухі пасовища до Санта-Роси на річці Пекос, відомої Блакитною ямою — глибоким озерцем, яке живлять джерела й де пірнають дайвери. До 1937 року Шосе 66 повертало тут на північ і робило довгу петлю через Санта-Фе; пізніша траса пішла навпростець на захід високим плато, і поряд із нею виросла придорожня зупинка Клайнс-Корнерс, заснована в 1930-х. Місцевість упевнено підіймається до долини Естансія й Моріарті на висоті близько 6200 футів. Моріарті добре знають планеристи завдяки потужним термікам над довколишньою пустелею.\n\n*Навігація:* ідіть уздовж траси I-40 на захід; рельєф підіймається від приблизно 4000 до понад 7000 футів біля Клайнс-Корнерс. Крейсерська висота 8500 футів. Моріарті має смугу з твердим покриттям 2344 м; зважайте на планери й велику висоту за густиною в літні пообідні години."
+      }
+    },
+    {
+      "from": "0E0",
+      "to": "KAEG",
+      "via": [
+        {
+          "name": { "en": "Tijeras Canyon", "uk": "Каньйон Тіхерас" },
+          "lat": 35.08,
+          "lon": -106.38
+        },
+        {
+          "name": { "en": "Old Town Albuquerque", "uk": "Старе місто Альбукерке" },
+          "lat": 35.0961,
+          "lon": -106.6697
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Tijeras Canyon and Albuquerque.** From Moriarty the road climbs into Tijeras Canyon, the gap between the Sandia Mountains to the north, rising to 10,678 ft, and the Manzano Mountains to the south. It then descends into the Rio Grande valley, where Central Avenue carried Route 66 right through Albuquerque, past the University of New Mexico and the plaza of Old Town, founded in 1706. Every October the city holds the Albuquerque International Balloon Fiesta, first flown in 1972. The leg ends at Double Eagle II Airport on the West Mesa, named after the balloon in which three Albuquerque men made the first balloon crossing of the Atlantic in August 1978.\n\n*Navigation:* enter Tijeras Canyon from the east along Interstate 40 at 8,500 ft, keeping the Sandia crest well to your right; expect turbulence and downdrafts in westerly wind. Albuquerque's Class C and Kirtland AFB lie south of the canyon exit; contact approach before descending into the valley. Cross the Rio Grande north of downtown. Double Eagle II, at about 5,800 ft, is towered, with a 2,254 m runway.",
+        "uk": "**Етап 14 — Каньйон Тіхерас і Альбукерке.** Від Моріарті дорога підіймається в каньйон Тіхерас — прохід між горами Сандія на півночі, що сягають 10 678 футів, і горами Мансано на півдні. Тоді вона спускається в долину Ріо-Гранде, де Центральна авеню вела Шосе 66 просто через Альбукерке, повз Університет Нью-Мексико й площу Старого міста, заснованого 1706 року. Щожовтня місто проводить Міжнародну повітроплавну фієсту Альбукерке, вперше влаштовану 1972 року. Етап закінчується в аеропорту Дабл-Ігл II на Західній месі, названому на честь аеростата, на якому троє чоловіків з Альбукерке в серпні 1978 року вперше перелетіли Атлантику на повітряній кулі.\n\n*Навігація:* входьте в каньйон Тіхерас зі сходу вздовж траси I-40 на 8500 футах, тримаючи гребінь Сандії далеко праворуч; за західного вітру чекайте турбулентності й низхідних потоків. Клас C Альбукерке й база Кіртланд лежать на південь від виходу з каньйону; виходьте на зв’язок із підходом до зниження в долину. Перетинайте Ріо-Гранде на північ від центру. Дабл-Ігл II лежить на висоті близько 5800 футів, з вишкою й смугою 2254 м."
+      }
+    },
+    {
+      "from": "KAEG",
+      "to": "KGNT",
+      "via": [
+        {
+          "name": { "en": "Laguna Pueblo", "uk": "Пуебло Лагуна" },
+          "lat": 35.0369,
+          "lon": -107.3878
+        },
+        {
+          "name": { "en": "Acoma Sky City", "uk": "Акома — Небесне місто" },
+          "lat": 34.8961,
+          "lon": -107.5817
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Laguna and Acoma.** West of Albuquerque the road crosses the Rio Puerco and climbs onto a landscape of mesas and lava flows. At Laguna Pueblo the white mission church of San José, built around 1699, stands above the village. South of the highway rises the mesa of Acoma, the 'Sky City', a pueblo on a rock about 110 m high that has been lived in for many centuries and is counted among the oldest continuously inhabited communities in the United States. Ahead lies Grants, a former uranium-mining town, under the bulk of Mount Taylor, 11,301 ft. In September 1929 a TAT Ford Trimotor on the new air–rail service was lost on Mount Taylor in bad weather.\n\n*Navigation:* follow Interstate 40 west, then turn south-west to view Acoma from a respectful distance and height; do not overfly the pueblos. Cruise 8,500 ft. Keep Mount Taylor well north of track. Grants–Milan lies west of Grants at about 6,500 ft, with a 2,188 m paved runway.",
+        "uk": "**Етап 15 — Лагуна й Акома.** На захід від Альбукерке дорога перетинає Ріо-Пуерко й підіймається в край столових гір і лавових полів. У пуебло Лагуна над селищем стоїть біла місійна церква Сан-Хосе, збудована близько 1699 року. На південь від шосе здіймається меса Акома — «Небесне місто», пуебло на скелі заввишки близько 110 м, заселене багато століть; його зараховують до найстаріших безперервно населених поселень США. Попереду лежить Грантс, колишнє місто уранових копалень, під масивом гори Тейлор (11 301 фут). У вересні 1929 року «Форд-Тримотор» TAT, що літав на новій авіазалізничній лінії, розбився на горі Тейлор у негоду.\n\n*Навігація:* ідіть уздовж траси I-40 на захід, тоді поверніть на південний захід, щоб оглянути Акому з шанобливої відстані й висоти; не пролітайте над пуебло. Крейсерська висота 8500 футів. Тримайте гору Тейлор далеко на північ від маршруту. Грантс-Мілан лежить на захід від Грантса на висоті близько 6500 футів, смуга з твердим покриттям 2188 м."
+      }
+    },
+    {
+      "from": "KGNT",
+      "to": "KGUP",
+      "via": [
+        {
+          "name": { "en": "Continental Divide", "uk": "Континентальний вододіл" },
+          "lat": 35.4392,
+          "lon": -108.2867
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The Continental Divide and Gallup.** West of Grants the road runs between lava beds and red sandstone cliffs and crosses the Continental Divide at about 7,250 ft: rain falling east of here drains to the Atlantic, west of it to the Pacific. The valley narrows past Fort Wingate under tall red bluffs to Gallup, the trading town of the Navajo Nation. Its El Rancho Hotel of 1937 housed many Hollywood film crews working in the region. Gallup also honours the Navajo Code Talkers, the Marines who carried radio messages in their language during the Second World War.\n\n*Navigation:* follow Interstate 40 and the railway north-west through the valley. Cruise 8,500 ft; the cliffs north of the valley rise well above the road. Gallup Municipal lies south-west of the town at about 6,500 ft, with a 2,225 m paved runway; mind density altitude on hot days.",
+        "uk": "**Етап 16 — Континентальний вододіл і Галлап.** На захід від Грантса дорога йде між лавовими полями й червоними пісковиковими скелями й перетинає Континентальний вододіл на висоті близько 7250 футів: дощ, що падає на схід звідси, стікає до Атлантики, на захід — до Тихого океану. Долина звужується повз Форт-Вінгейт під високими червоними кручами до Галлапа — торговельного міста народу навахо. Його готель «Ель-Ранчо» 1937 року приймав багато голлівудських знімальних груп, що працювали в цьому краї. Галлап також вшановує навахо-шифрувальників — морських піхотинців, які під час Другої світової війни передавали радіоповідомлення своєю мовою.\n\n*Навігація:* ідіть уздовж траси I-40 і залізниці на північний захід долиною. Крейсерська висота 8500 футів; скелі на північ від долини здіймаються значно вище дороги. Муніципальний аеропорт Галлапа лежить на південний захід від міста на висоті близько 6500 футів, смуга з твердим покриттям 2225 м; у спеку зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "KGUP",
+      "to": "KINW",
+      "via": [
+        {
+          "name": { "en": "Painted Desert Inn", "uk": "Painted Desert Inn" },
+          "lat": 35.0838,
+          "lon": -109.7871
+        },
+        { "name": { "en": "Holbrook", "uk": "Голбрук" }, "lat": 34.9022, "lon": -110.1582 }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — The Painted Desert and Winslow.** Across the Arizona line the land opens into the Painted Desert, bands of red, grey and lavender clay hills. Petrified Forest National Park is the only national park crossed by Route 66; the old alignment is marked there by a line of telephone poles, and the Painted Desert Inn stands on the rim of the badlands. Further south lie the fields of petrified logs. Holbrook has the Wigwam Motel, where guests sleep in concrete tepees. Winslow was a railway town with the La Posada hotel of 1930, and its airport was laid out in 1929 for Transcontinental Air Transport with the advice of Charles Lindbergh; it still carries his name.\n\n*Navigation:* follow Interstate 40 and the railway west; leave the highway to view the Painted Desert rim, keeping at least 2,000 ft above the park, then rejoin it at Holbrook and follow the Little Colorado valley to Winslow. Cruise 7,500 ft. Winslow-Lindbergh lies south-west of the town at about 4,900 ft, with a 2,283 m paved runway.",
+        "uk": "**Етап 17 — Барвиста пустеля й Вінслоу.** За межею Аризони відкривається Барвиста пустеля — смуги червоних, сірих і бузкових глинистих пагорбів. Національний парк Скам’янілий ліс — єдиний національний парк, через який проходить Шосе 66; стара траса позначена там рядом телеграфних стовпів, а на краю бедлендів стоїть будинок Painted Desert Inn. Південніше лежать поля скам’янілих стовбурів. У Голбруку є мотель «Вігвам», де гості ночують у бетонних тіпі. Вінслоу було залізничним містом із готелем «Ла-Посада» 1930 року, а його аеропорт 1929 року спланували для Transcontinental Air Transport за порадами Чарлза Ліндберга; він і досі носить його ім’я.\n\n*Навігація:* ідіть уздовж траси I-40 і залізниці на захід; відійдіть від шосе, щоб оглянути край Барвистої пустелі, тримаючись щонайменше 2000 футів над парком, тоді поверніться до траси в Голбруку й ідіть долиною Літл-Колорадо до Вінслоу. Крейсерська висота 7500 футів. Вінслоу-Ліндберг лежить на південний захід від міста на висоті близько 4900 футів, смуга з твердим покриттям 2283 м."
+      }
+    },
+    {
+      "from": "KINW",
+      "to": "KCMR",
+      "via": [
+        {
+          "name": { "en": "Meteor Crater", "uk": "Метеоритний кратер" },
+          "lat": 35.0272,
+          "lon": -111.0225
+        },
+        { "name": { "en": "Flagstaff", "uk": "Флагстафф" }, "lat": 35.1983, "lon": -111.6513 }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Meteor Crater, Flagstaff and Williams.** West of Winslow lies Meteor Crater, a bowl about 1.2 km across left by an impact some fifty thousand years ago, one of the best preserved on Earth. The Apollo astronauts trained in geology here and in the cinder fields near Flagstaff. The road climbs past the ruins of Two Guns and Canyon Diablo into the ponderosa forest of the Coconino Plateau. Flagstaff lies at the foot of the San Francisco Peaks, whose Humphreys Peak, 12,633 ft, is the highest point in Arizona; at the Lowell Observatory above the town, Clyde Tombaugh discovered Pluto in 1930. Williams, gateway to the Grand Canyon, was the last town on Route 66 to be bypassed by the interstate, in 1984.\n\n*Navigation:* follow Interstate 40 west; circle Meteor Crater from outside its rim, then climb with the terrain. Pass south of the San Francisco Peaks and of the Flagstaff Class D. Cruise 9,500 ft. H. A. Clark Memorial Field lies north of Williams at about 6,700 ft, with an 1,833 m runway; density altitude is high in summer.",
+        "uk": "**Етап 18 — Метеоритний кратер, Флагстафф і Вільямс.** На захід від Вінслоу лежить Метеоритний кратер — чаша діаметром близько 1,2 км, що лишилася від удару приблизно п’ятдесят тисяч років тому, один із найкраще збережених на Землі. Астронавти «Аполлона» вивчали тут геологію, а також на шлакових полях поблизу Флагстаффа. Дорога підіймається повз руїни Ту-Ганз і Каньйон-Діабло в сосновий ліс плато Коконіно. Флагстафф лежить біля підніжжя гір Сан-Франциско, чий пік Гамфріс (12 633 фути) — найвища точка Аризони; в обсерваторії Ловелла над містом Клайд Томбо 1930 року відкрив Плутон. Вільямс, ворота до Великого каньйону, був останнім містом на Шосе 66, яке 1984 року обійшла міжштатна траса.\n\n*Навігація:* ідіть уздовж траси I-40 на захід; облетіть Метеоритний кратер поза його краєм, тоді набирайте висоту разом із рельєфом. Проходьте на південь від гір Сан-Франциско й класу D Флагстаффа. Крейсерська висота 9500 футів. Аеродром Г. А. Кларк-Меморіал лежить на північ від Вільямса на висоті близько 6700 футів, смуга 1833 м; улітку висота за густиною велика."
+      }
+    },
+    {
+      "from": "KCMR",
+      "to": "KIGM",
+      "via": [
+        { "name": { "en": "Ash Fork", "uk": "Еш-Форк" }, "lat": 35.225, "lon": -112.484 },
+        { "name": { "en": "Seligman", "uk": "Селігман" }, "lat": 35.3256, "lon": -112.8738 },
+        { "name": { "en": "Peach Springs", "uk": "Піч-Спрінгс" }, "lat": 35.5292, "lon": -113.4255 }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The longest surviving stretch to Kingman.** Beyond Ash Fork, known for its flagstone quarries, the interstate turns away and the old road runs on alone for about 160 km through Seligman, Peach Springs on the Hualapai reservation and Hackberry: the longest unbroken stretch of Route 66 still in use. The revival of interest in the road began in Seligman in the late 1980s. The country is high grassland and juniper, crossed by the Santa Fe railway. Kingman, in the valley below, grew around the railway and mines. During the Second World War Kingman Army Airfield trained aerial gunners, and after the war thousands of surplus aircraft were flown there to be stored and scrapped. In 1929 Kingman was also a TAT stop.\n\n*Navigation:* follow Interstate 40 to Ash Fork, then the old road north-west through Seligman and Peach Springs, descending into the Hualapai Valley. Cruise 8,500 ft, then descend. Kingman lies north-east of the town at about 3,450 ft, with a 2,079 m paved runway; expect gusty afternoon winds.",
+        "uk": "**Етап 19 — Найдовша вціліла ділянка до Кінгмана.** За Еш-Форком, відомим каменоломнями плитняку, міжштатна траса відходить убік, і стара дорога близько 160 км біжить сама через Селігман, Піч-Спрінгс у резервації хуалапаї й Гекберрі — це найдовша безперервна ділянка Шосе 66, якою досі їздять. Відродження інтересу до шосе почалося в Селігмані наприкінці 1980-х. Край — високі пасовища з ялівцем, перетнуті залізницею Санта-Фе. Кінгман у долині внизу виріс довкола залізниці й копалень. Під час Другої світової війни армійське летовище Кінгмана готувало повітряних стрільців, а після війни туди перегнали тисячі списаних літаків на зберігання й на брухт. 1929 року Кінгман був і зупинкою TAT.\n\n*Навігація:* ідіть уздовж траси I-40 до Еш-Форка, далі старою дорогою на північний захід через Селігман і Піч-Спрінгс, знижуючись у долину Хуалапаї. Крейсерська висота 8500 футів, потім зниження. Аеропорт Кінгмана лежить на північний схід від міста на висоті близько 3450 футів, смуга з твердим покриттям 2079 м; по обіді чекайте поривчастого вітру."
+      }
+    },
+    {
+      "from": "KIGM",
+      "to": "KEED",
+      "via": [
+        {
+          "name": { "en": "Sitgreaves Pass", "uk": "Перевал Сітгрівз" },
+          "lat": 35.0353,
+          "lon": -114.2486
+        },
+        { "name": { "en": "Oatman", "uk": "Оутмен" }, "lat": 35.0264, "lon": -114.3833 },
+        {
+          "name": { "en": "Topock, Colorado River", "uk": "Топок, річка Колорадо" },
+          "lat": 34.7178,
+          "lon": -114.4886
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Oatman and the Colorado River.** The old road leaves Kingman south-west and climbs the Black Mountains in tight switchbacks to Sitgreaves Pass, about 3,550 ft, one of the steepest sections of the whole route; many travellers of the 1930s hired locals to tow their cars over it. On the far side lies Oatman, a gold-mining town where wild burros, descendants of the miners' animals, walk the main street. The road then drops to the Colorado River at Topock, where an old steel arch bridge of 1916 still spans the river, and enters California at Needles, one of the hottest towns in the country.\n\n*Navigation:* from Kingman fly south-west to the Black Mountains and cross them near Sitgreaves Pass at 6,500 ft, then descend over Oatman to the Colorado River and follow it south to Needles. Expect strong turbulence over the ridges on windy days and extreme heat in summer. Needles Airport lies south of the town at under 1,000 ft, with a 1,523 m paved runway.",
+        "uk": "**Етап 20 — Оутмен і річка Колорадо.** Стара дорога виходить із Кінгмана на південний захід і крутими серпантинами підіймається в Чорні гори до перевалу Сітгрівз (близько 3550 футів) — однієї з найкрутіших ділянок усього шляху; у 1930-х багато мандрівників наймали місцевих, щоб ті перетягли їхні авто через перевал. По той бік лежить Оутмен, містечко золотошукачів, де головною вулицею ходять дикі віслюки — нащадки тварин старателів. Тоді дорога спускається до річки Колорадо в Топоку, де досі стоїть старий сталевий арковий міст 1916 року, і входить у Каліфорнію в Нідлсі, одному з найспекотніших міст країни.\n\n*Навігація:* з Кінгмана летіть на південний захід до Чорних гір і перетинайте їх біля перевалу Сітгрівз на 6500 футах, тоді знижуйтеся над Оутменом до Колорадо й ідіть за річкою на південь до Нідлса. У вітряні дні чекайте сильної турбулентності над гребенями, а влітку — нестерпної спеки. Аеропорт Нідлса лежить на південь від міста на висоті менше 1000 футів, смуга з твердим покриттям 1523 м."
+      }
+    },
+    {
+      "from": "KEED",
+      "to": "XPA000E",
+      "via": [
+        { "name": { "en": "Goffs", "uk": "Гоффс" }, "lat": 34.92, "lon": -115.0644 },
+        { "name": { "en": "Essex", "uk": "Ессекс" }, "lat": 34.7336, "lon": -115.2444 }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The Mojave to Amboy.** West of Needles the old road leaves the interstate and loops north through the Mojave Desert, climbing a long alluvial slope to Goffs, where a schoolhouse of 1914 is kept as a museum, then running south-west past Essex and the edge of the Mojave National Preserve. This was the most feared stretch for travellers of the 1930s, crossed by night to escape the heat. At Amboy, a railway hamlet, the boomerang-shaped sign of Roy's Motel and Café, put up in 1959, still stands by the road, and west of it rises the black cone of Amboy Crater above its lava field.\n\n*Navigation:* follow the old road and the railway north-west from Needles to Goffs, then south-west to Amboy. The desert is empty, with no services between towns; carry water and plan fuel carefully. Cruise 4,500 ft. Amboy has a 1,196 m unpaved strip beside the hamlet, with no services; check the surface and expect very high temperatures and density altitude.",
+        "uk": "**Етап 21 — Мохаве до Амбоя.** На захід від Нідлса стара дорога відходить від міжштатної траси й робить петлю на північ через пустелю Мохаве: підіймається довгим схилом алювіального конуса до Гоффса, де шкільний будинок 1914 року став музеєм, а тоді біжить на південний захід повз Ессекс і край заповідника Мохаве. Для мандрівників 1930-х це була найстрашніша ділянка, її долали вночі, рятуючись від спеки. В Амбої, залізничному селищі, біля дороги досі стоїть вивіска у формі бумеранга мотелю й кафе «Рой», встановлена 1959 року, а на захід від нього над лавовим полем здіймається чорний конус кратера Амбой.\n\n*Навігація:* ідіть уздовж старої дороги й залізниці на північний захід від Нідлса до Гоффса, тоді на південний захід до Амбоя. Пустеля порожня, між селищами жодних служб; майте воду й ретельно плануйте пальне. Крейсерська висота 4500 футів. Амбой має ґрунтову смугу 1196 м біля селища без жодного обслуговування; перевірте покриття й чекайте дуже високої температури й висоти за густиною."
+      }
+    },
+    {
+      "from": "XPA000E",
+      "to": "KAPV",
+      "via": [
+        { "name": { "en": "Ludlow", "uk": "Ладлоу" }, "lat": 34.7211, "lon": -116.1622 },
+        { "name": { "en": "Barstow", "uk": "Барстоу" }, "lat": 34.8986, "lon": -117.0228 }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Ludlow, Barstow and Victorville.** West of Amboy the road passes the vanished railway stop of Bagdad and the hamlet of Ludlow, then follows the Mojave River past Newberry Springs and Daggett to Barstow, where the Harvey House railway hotel of 1911, the Casa del Desierto, houses a Route 66 museum. South-west of Barstow lies Victorville and the former George Air Force Base, now the Southern California Logistics Airport, where many retired airliners are parked in the dry desert air. The leg ends at Apple Valley across the Mojave River.\n\n*Navigation:* follow the old road and Interstate 40 west to Barstow, then Interstate 15 south-west towards Victorville. Stay south of the large military restricted areas of Fort Irwin and China Lake north of the route. Cruise 5,500 ft. Apple Valley lies east of the Mojave River at about 3,100 ft, with a 1,985 m paved runway.",
+        "uk": "**Етап 22 — Ладлоу, Барстоу й Викторвілл.** На захід від Амбоя дорога минає зниклу залізничну станцію Багдад і селище Ладлоу, а тоді йде вздовж річки Мохаве повз Ньюберрі-Спрінгс і Даггетт до Барстоу, де в залізничному готелі «Харві-Хаус» 1911 року — «Каса-дель-Десьєрто» — розміщено музей Шосе 66. На південний захід від Барстоу лежать Викторвілл і колишня база ВПС Джордж, нині Логістичний аеропорт Південної Каліфорнії, де в сухому пустельному повітрі стоять численні списані авіалайнери. Етап закінчується в Еппл-Веллі за річкою Мохаве.\n\n*Навігація:* ідіть уздовж старої дороги й траси I-40 на захід до Барстоу, тоді вздовж траси I-15 на південний захід до Викторвілла. Тримайтеся на південь від великих військових зон обмеження Форт-Ірвін і Чайна-Лейк на північ від маршруту. Крейсерська висота 5500 футів. Еппл-Веллі лежить на схід від річки Мохаве на висоті близько 3100 футів, смуга з твердим покриттям 1985 м."
+      }
+    },
+    {
+      "from": "KAPV",
+      "to": "KPOC",
+      "via": [
+        { "name": { "en": "Victorville", "uk": "Викторвілл" }, "lat": 34.536, "lon": -117.2911 },
+        { "name": { "en": "Cajon Pass", "uk": "Перевал Кахон" }, "lat": 34.3172, "lon": -117.4436 }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Victorville and the Cajon Pass.** Victorville keeps the California Route 66 Museum on its old main street. South of the town the road climbs the high desert to the Cajon Pass, about 4,200 ft, the gap between the San Gabriel and San Bernardino Mountains through which the railways, the highway and now Interstate 15 descend into Southern California. Below the pass lies San Bernardino, where the McDonald brothers opened their first restaurant on Route 66 in 1940. From there Route 66 ran west along Foothill Boulevard under the San Gabriel Mountains, with Mount San Antonio, 10,064 ft, above.\n\n*Navigation:* from Apple Valley pass Victorville and follow Interstate 15 into the Cajon Pass at 6,500 ft; expect strong turbulence and wind shear in the pass, especially in Santa Ana conditions. Over the basin descend below the Ontario Class C and follow the foothills west. Brackett Field lies at La Verne, towered, with a 1,472 m runway.",
+        "uk": "**Етап 23 — Викторвілл і перевал Кахон.** Викторвілл зберігає на своїй старій головній вулиці Каліфорнійський музей Шосе 66. На південь від міста дорога підіймається високою пустелею до перевалу Кахон (близько 4200 футів) — проходу між горами Сан-Габріель і Сан-Бернардино, яким залізниці, шосе, а тепер і траса I-15 спускаються в Південну Каліфорнію. Під перевалом лежить Сан-Бернардино, де брати Макдональди 1940 року відкрили свій перший ресторан на Шосе 66. Звідти Шосе 66 тягнулося на захід бульваром Футгілл під горами Сан-Габріель, над якими здіймається гора Сан-Антоніо (10 064 фути).\n\n*Навігація:* від Еппл-Веллі минайте Викторвілл і йдіть уздовж траси I-15 у перевал Кахон на 6500 футах; у перевалі чекайте сильної турбулентності й зсуву вітру, особливо за вітру санта-ана. Над долиною знижуйтеся під клас C Онтаріо й ідіть передгір’ям на захід. Бракетт-Філд лежить у Ла-Верні, з вишкою й смугою 1472 м."
+      }
+    },
+    {
+      "from": "KPOC",
+      "to": "KSMO",
+      "via": [
+        { "name": { "en": "Pasadena", "uk": "Пасадена" }, "lat": 34.1478, "lon": -118.1445 },
+        {
+          "name": { "en": "Downtown Los Angeles", "uk": "Центр Лос-Анджелеса" },
+          "lat": 34.0522,
+          "lon": -118.2437
+        },
+        {
+          "name": {
+            "en": "Santa Monica Pier, end of the trail",
+            "uk": "Пірс Санта-Моніки, кінець шляху"
+          },
+          "lat": 34.0094,
+          "lon": -118.4973
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Pasadena, Los Angeles and Santa Monica.** The last leg follows Route 66 along the foot of the San Gabriel Mountains to Pasadena, where it ran down Colorado Boulevard past the Rose Bowl stadium, then into downtown Los Angeles and west along Santa Monica Boulevard to the ocean. The highway officially ended at Ocean Avenue, and an 'End of the Trail' sign now stands on the Santa Monica Pier. Santa Monica Airport, once Clover Field, was the home of Douglas Aircraft: the Douglas World Cruisers that made the first flight around the world in 1924 were built here, and the first DC-3 flew from the field on 17 December 1935. The Museum of Flying stands beside the runway.\n\n*Navigation:* the Los Angeles Class B and the Burbank Class C cover the area: fly west along the foothills, below the Class B shelves or with flight following, at least 1,500 ft above the city. Pass downtown to the south of the Burbank airspace and follow the coast at the pier. Santa Monica is towered and lies under the LAX Class B, with a short 1,077 m runway, steep obstacles at both ends and strict noise rules.",
+        "uk": "**Етап 24 — Пасадена, Лос-Анджелес і Санта-Моніка.** Останній етап іде за Шосе 66 уздовж підніжжя гір Сан-Габріель до Пасадени, де дорога спускалася бульваром Колорадо повз стадіон «Роуз-Боул», а тоді в центр Лос-Анджелеса й на захід бульваром Санта-Моніка до океану. Офіційно шосе закінчувалося на Оушен-авеню, а на пірсі Санта-Моніки тепер стоїть знак «End of the Trail» — «Кінець шляху». Аеропорт Санта-Моніки, колись Кловер-Філд, був домом Douglas Aircraft: тут збудували літаки Douglas World Cruiser, які 1924 року здійснили перший переліт навколо світу, а 17 грудня 1935 року з цього летовища вперше злетів DC-3. Біля смуги працює Музей польотів.\n\n*Навігація:* район накривають клас B Лос-Анджелеса й клас C Бербанка: летіть на захід уздовж передгір’я під нижніми межами класу B або зі службою інформування, щонайменше 1500 футів над містом. Минайте центр на південь від простору Бербанка й виходьте до узбережжя біля пірсу. Санта-Моніка має вишку й лежить під класом B аеропорту LAX; смуга коротка, 1077 м, з перешкодами на обох кінцях і суворими правилами щодо шуму."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Route_66",
+    "https://en.wikipedia.org/wiki/Transcontinental_Air_Transport",
+    "https://www.waymarking.com/waymarks/wm19RBJ_TWA_Celebrates_40th_Anniversary_Of_Coast_to_Coast_Air_Rail_Service_Indianapolis_IN_USA",
+    "https://newmexicohistory.org/?p=2077",
+    "https://en.wikipedia.org/wiki/Wiley_Post",
+    "https://en.wikipedia.org/wiki/Double_Eagle_II"
+  ]
+}

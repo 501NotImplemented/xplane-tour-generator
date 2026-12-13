@@ -1,0 +1,223 @@
+{
+  "id": "world-vfr-mx-maya",
+  "countries": ["MX", "GT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Mexico: Cities of the Maya, from Uxmal and Palenque to Calakmul and Chichén Itzá",
+    "uk": "Мексика: міста мая — від Ушмаля й Паленке до Калакмуля й Чичен-Іци"
+  },
+  "summary": {
+    "en": "Ten legs round the Maya world from Mérida and back: Uxmal, Edzná, Palenque, Yaxchilán on the Usumacinta, a stop at Flores in Guatemala, Calakmul in the forest, Tulum on its cliff, Cobá, Ek Balam and Chichén Itzá.",
+    "uk": "Десять етапів колом світом мая від Мериди й назад: Ушмаль, Едзна, Паленке, Яшчилан на Усумасінті, зупинка у Флоресі в Гватемалі, Калакмуль серед лісу, Тулум на скелі, Коба, Ек-Балам і Чичен-Іца."
+  },
+  "story": {
+    "en": "The Maya built hundreds of cities across the Yucatán peninsula and the lowlands of Chiapas and Petén, and from the air they are still remarkable: white pyramids and palaces rising out of an unbroken green forest, linked once by raised white roads, the *sacbeob*. This tour circles that world in ten legs, starting and ending in Mérida, the colonial city built on the Maya town of T'hó.\n\nThe first legs pass Mayapán and the Puuc cities of Kabah and Uxmal, follow the Gulf coast past the walled port of Campeche and Edzná, and turn inland to Palenque, the city of K'inich Janaab' Pakal, whose tomb was found inside the Temple of the Inscriptions in 1952. From there the route follows the Usumacinta to Yaxchilán, crosses into Guatemala to Flores on Lake Petén Itzá, and returns north over Calakmul, the capital of the Snake kingdom, hidden in a biosphere reserve. The last legs run up the Caribbean side, from Bacalar to Tulum, Cobá and Ek Balam, to Chichén Itzá.\n\nAviation changed Maya archaeology. In February 1929, flying a Pan American route across the peninsula, Charles Lindbergh noticed overgrown mounds in the forest; in October that year he flew the archaeologists Alfred Kidder and Oliver Ricketson of the Carnegie Institution over British Honduras, the Petén and Yucatán in one of the first aerial archaeological surveys of the Maya region. In December 1930 an expedition of the University of Pennsylvania Museum photographed Chichén Itzá from the air. Calakmul itself was reported in 1931 by the botanist Cyrus Lundell, after chicle gatherers had come upon it. In recent years airborne laser scanning (lidar) has mapped thousands of structures hidden under the trees.\n\nThe land is low and flat, except for the hills of Chiapas, but airfields are few and far apart and the forest offers nowhere to land. Plan fuel generously, avoid the afternoon thunderstorms of the wet season, and carry your papers for the flights into and out of Guatemala.",
+    "uk": "Мая збудували сотні міст на півострові Юкатан і в низинах Чіапасу та Петену, і з повітря вони досі вражають: білі піраміди й палаци здіймаються з суцільного зеленого лісу, а колись їх поєднували підняті білі дороги — *сакбе*. Цей тур обводить цей світ колом за десять етапів, починаючи й закінчуючи в Мериді — колоніальному місті, збудованому на місці мейського міста Т'хо.\n\nПерші етапи минають Маяпан і міста пагорбів Пуук — Кабах та Ушмаль, ідуть узбережжям Мексиканської затоки повз обнесений мурами порт Кампече й Едзну й повертають углиб суходолу до Паленке — міста К'ініч Ханааб Пакаля, чию гробницю 1952 року знайшли в Храмі Написів. Звідти маршрут іде вздовж Усумасінти до Яшчилана, перетинає кордон із Гватемалою до Флореса на озері Петен-Іца й повертається на північ над Калакмулем — столицею царства Змії, схованою в біосферному заповіднику. Останні етапи пролягають карибським боком, від Бакалара до Тулума, Коби й Ек-Балама, і до Чичен-Іци.\n\nАвіація змінила археологію мая. У лютому 1929 року, летячи маршрутом Pan American через півострів, Чарлз Ліндберг помітив у лісі зарослі пагорби; у жовтні того ж року він провіз археологів Інституту Карнегі Альфреда Кіддера й Олівера Рікетсона над Британським Гондурасом, Петеном і Юкатаном — це було одне з перших археологічних обстежень краю мая з повітря. У грудні 1930 року експедиція Музею Пенсильванського університету сфотографувала Чичен-Іцу з повітря. Сам Калакмуль 1931 року описав ботанік Сайрус Ланделл, після того як на руїни натрапили збирачі чикле. Останніми роками повітряне лазерне сканування (лідар) виявило під деревами тисячі прихованих споруд.\n\nМісцевість низька й пласка, крім пагорбів Чіапасу, але аеродромів мало, вони далеко один від одного, а в лісі сісти ніде. Беріть пального з запасом, уникайте пообідніх гроз сезону дощів і майте документи для перельотів до Гватемали й назад."
+  },
+  "legs": [
+    {
+      "from": "MMMD",
+      "to": "MMCP",
+      "via": [
+        {
+          "name": { "en": "Mayapán", "uk": "Маяпан" },
+          "lat": 20.6297,
+          "lon": -89.4606
+        },
+        {
+          "name": { "en": "Kabah", "uk": "Кабах" },
+          "lat": 20.2486,
+          "lon": -89.6475
+        },
+        {
+          "name": { "en": "Uxmal", "uk": "Ушмаль" },
+          "lat": 20.3594,
+          "lon": -89.7714
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Mayapán, Kabah and Uxmal.** South-east of Mérida the flat limestone plain is dotted with henequen haciendas and round cenotes. Mayapán, a walled city with a smaller copy of the pyramid of Chichén Itzá, was the last great capital of northern Yucatán until the mid-15th century. Beyond it the low ridge of the Puuc hills begins. Kabah is known for the Codz Poop, a palace whose façade is covered with hundreds of stone masks of the rain god Chaac, and a raised road leads from its arch towards Uxmal. Uxmal, a UNESCO World Heritage site, is the masterpiece of the Puuc style: the oval Pyramid of the Magician and the long Governor's Palace stand out clearly.\n\n*Navigation:* leave Mérida's controlled airspace to the south-east, fly to Mayapán, then south to Kabah and north-west to Uxmal, passing the sites at a respectful height. From Uxmal fly south-west over the hills to the coast. Cruise 2,500 ft, at least 1,500 ft above the towns. Campeche has a 2,500 m paved runway east of the city.",
+        "uk": "**Етап 1 — Маяпан, Кабах і Ушмаль.** На південний схід від Мериди пласка вапнякова рівнина всіяна гасієндами хенекену й круглими сенотами. Маяпан — обнесене муром місто з меншою копією піраміди Чичен-Іци — був останньою великою столицею північного Юкатану до середини XV століття. За ним починається низький кряж пагорбів Пуук. Кабах відомий палацом Codz Poop, фасад якого вкривають сотні кам'яних масок бога дощу Чака, а від його арки до Ушмаля веде піднята дорога. Ушмаль, пам'ятка Світової спадщини ЮНЕСКО, — вершина стилю Пуук: овальна Піраміда Чарівника й довгий Палац Губернатора добре видно згори.\n\n*Навігація:* виходьте з контрольованого простору Мериди на південний схід, летіть до Маяпана, далі на південь до Кабаха й на північний захід до Ушмаля, проходячи пам'ятки на шанобливій висоті. Від Ушмаля летіть на південний захід над пагорбами до узбережжя. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Кампече має смугу з твердим покриттям 2500 м на схід від міста."
+      }
+    },
+    {
+      "from": "MMCP",
+      "to": "MMCE",
+      "via": [
+        {
+          "name": { "en": "Edzná", "uk": "Едзна" },
+          "lat": 19.5967,
+          "lon": -90.2292
+        },
+        {
+          "name": { "en": "Champotón", "uk": "Чампотон" },
+          "lat": 19.3533,
+          "lon": -90.7225
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Edzná and the Gulf coast.** Campeche, a UNESCO World Heritage city, keeps much of the hexagonal wall and the bastions built in the 17th and 18th centuries against pirates; the colourful old town lies between them and the sea. South-east, in a wide valley, Edzná is dominated by the Building of the Five Storeys, a pyramid of terraces crowned by a temple, and the remains of an ancient network of canals. The route then returns to the coast at Champotón, at the mouth of its river, and follows the long shore of the Gulf of Mexico to the Laguna de Términos and the island of Ciudad del Carmen.\n\n*Navigation:* fly south-east to Edzná, then south-west to the coast at Champotón and along the shore to Ciudad del Carmen. Expect helicopter traffic to the offshore oil platforms near Ciudad del Carmen and call its approach early. Cruise 2,500 ft, at least 1,500 ft above the towns. Ciudad del Carmen has a 2,200 m paved runway on the island.",
+        "uk": "**Етап 2 — Едзна й узбережжя затоки.** Кампече, місто зі списку Світової спадщини ЮНЕСКО, зберегло значну частину шестикутного муру й бастіонів, зведених у XVII–XVIII століттях від піратів; барвисте старе місто лежить між ними й морем. На південний схід, у широкій долині, над Едзною височіє Будівля П'яти Поверхів — терасова піраміда з храмом на вершині, а довкола видно рештки давньої мережі каналів. Далі маршрут повертається до узбережжя в Чампотоні, біля гирла його ріки, і йде довгим берегом Мексиканської затоки до лагуни Термінос і острова Сьюдад-дель-Кармен.\n\n*Навігація:* летіть на південний схід до Едзни, потім на південний захід до узбережжя в Чампотоні й берегом до Сьюдад-дель-Кармена. Біля Сьюдад-дель-Кармена зважайте на гелікоптери, що літають до морських нафтових платформ, і заздалегідь виходьте на зв'язок із підходом. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Сьюдад-дель-Кармен має смугу з твердим покриттям 2200 м на острові."
+      }
+    },
+    {
+      "from": "MMCE",
+      "to": "MMPQ",
+      "via": [
+        {
+          "name": { "en": "Palenque archaeological site", "uk": "Руїни Паленке" },
+          "lat": 17.4839,
+          "lon": -92.0464
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Usumacinta delta and Palenque.** South of the Laguna de Términos lie the wetlands and river channels of the Usumacinta and Grijalva delta, one of the largest wetland areas of Mexico, crossed by cattle ranches and lines of trees. Ahead, the first green ridges of the Chiapas hills rise from the plain. At their foot stands Palenque, among the most elegant of all Maya cities. Its Temple of the Inscriptions held the tomb of the 7th-century king K'inich Janaab' Pakal, found by Alberto Ruz Lhuillier in 1952, and the Palace with its square tower stands beside it on a terrace above the forest.\n\n*Navigation:* fly south-south-west over the delta to the hills, then to the ruins, which lie about 4 NM south-west of the airport at the edge of the forest; pass them at a respectful height without circling low. Cruise 2,500 ft; the hills behind the site rise above 1,000 ft. Palenque has a 2,500 m paved runway north of the town.",
+        "uk": "**Етап 3 — Дельта Усумасінти й Паленке.** На південь від лагуни Термінос лежать болота й протоки дельти Усумасінти й Грихальви — одного з найбільших водно-болотних угідь Мексики, поділених пасовищами й рядами дерев. Попереду з рівнини встають перші зелені кряжі пагорбів Чіапасу. Біля їхнього підніжжя стоїть Паленке — одне з найвитонченіших міст мая. Храм Написів приховував гробницю царя VII століття К'ініч Ханааб Пакаля, яку 1952 року знайшов Альберто Рус Луїльє, а поруч на терасі над лісом стоїть Палац із квадратною вежею.\n\n*Навігація:* летіть на південь-південний захід над дельтою до пагорбів, потім до руїн, що лежать приблизно за 4 милі на південний захід від аеропорту на краю лісу; проходьте їх на шанобливій висоті, не кружляючи низько. Крейсерська висота 2500 футів; пагорби за руїнами вищі за 1000 футів. Паленке має смугу з твердим покриттям 2500 м на північ від міста."
+      }
+    },
+    {
+      "from": "MMPQ",
+      "to": "MGTK",
+      "via": [
+        {
+          "name": { "en": "Yaxchilán", "uk": "Яшчилан" },
+          "lat": 16.8992,
+          "lon": -90.9644
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Yaxchilán and the Usumacinta.** South of Palenque, waterfalls such as Misol-Há drop through the forest, and the route continues south-east over the Lacandon forest to the Usumacinta, the great river that forms the border between Mexico and Guatemala. Yaxchilán stands on a wide horseshoe bend of the river and is still reached mainly by boat; its temples and palaces climb the hillside, and its carved stone lintels are among the finest of Maya art. The city of Bonampak, famous for its painted murals, lies some 13 NM to the south-south-west. Beyond the river the forests of the Petén lead east to Lake Petén Itzá.\n\n*Navigation:* fly south-east from Palenque over the forest to the river bend at Yaxchilán, then east across the border to Flores. This is an international flight: file a flight plan and clear customs at Flores. Cruise 5,500 ft over the hills of the Lacandon forest, which offer no place to land. Flores Mundo Maya has a 3,000 m paved runway beside the lake.",
+        "uk": "**Етап 4 — Яшчилан і Усумасінта.** На південь від Паленке крізь ліс спадають водоспади, як-от Місоль-Ха, а маршрут іде на південний схід над Лакандонським лісом до Усумасінти — великої ріки, якою проходить кордон між Мексикою й Гватемалою. Яшчилан стоїть на широкій підковоподібній закруті ріки, і дістатися туди досі можна переважно човном; його храми й палаци здіймаються схилом, а різьблені кам'яні перемички — серед найкращих зразків мистецтва мая. Місто Бонампак, відоме розписами, лежить приблизно за 13 миль на південь-південний захід. За рікою ліси Петену ведуть на схід до озера Петен-Іца.\n\n*Навігація:* летіть від Паленке на південний схід над лісом до закрути ріки в Яшчилані, далі на схід через кордон до Флореса. Це міжнародний переліт: подайте план польоту й пройдіть митницю у Флоресі. Крейсерська висота 5500 футів над пагорбами Лакандонського лісу, де сісти ніде. Флорес-Мундо-Мая має смугу з твердим покриттям 3000 м біля озера."
+      }
+    },
+    {
+      "from": "MGTK",
+      "to": "MMCM",
+      "via": [
+        {
+          "name": { "en": "Calakmul", "uk": "Калакмуль" },
+          "lat": 18.1053,
+          "lon": -89.8106
+        },
+        {
+          "name": { "en": "Becán", "uk": "Бекан" },
+          "lat": 18.5214,
+          "lon": -89.4647
+        },
+        {
+          "name": { "en": "Kohunlich", "uk": "Коунліч" },
+          "lat": 18.4197,
+          "lon": -88.7906
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Calakmul, Becán and Kohunlich.** Flores stands on an island in Lake Petén Itzá, on the site of Nojpetén, capital of the Itzá, the last independent Maya kingdom, taken by the Spanish in 1697. Tikal lies about 13 NM east of the track. Northward the forest is unbroken to Calakmul, capital of the Snake kingdom and the great rival of Tikal, now a UNESCO site inside a vast biosphere reserve; its Structure 2 is one of the largest Maya pyramids and rises well above the canopy. Becán, further north, is ringed by an ancient defensive ditch, and Kohunlich is known for the Temple of the Masks with its large stucco faces.\n\n*Navigation:* this is the longest leg, about 170 NM over forest with no airfield on the way: take full tanks and a reserve, file a flight plan and clear customs at Chetumal. Fly north to Calakmul, cross into Mexico, then north-east to Becán near Xpujil and east along the highway to Kohunlich and Chetumal. Cruise 4,500 ft. Chetumal has a 2,700 m paved runway beside the city and the bay.",
+        "uk": "**Етап 5 — Калакмуль, Бекан і Коунліч.** Флорес стоїть на острові в озері Петен-Іца, на місці Нохпетена — столиці іца, останнього незалежного царства мая, яке іспанці взяли 1697 року. Тікаль лежить приблизно за 13 миль на схід від маршруту. На північ ліс тягнеться без просвітів до Калакмуля — столиці царства Змії й великого суперника Тікаля, нині пам'ятки ЮНЕСКО посеред величезного біосферного заповідника; його Споруда 2 — одна з найбільших пірамід мая і височіє далеко над кронами. Бекан, далі на північ, оточений давнім оборонним ровом, а Коунліч відомий Храмом Масок із великими ліпними обличчями.\n\n*Навігація:* це найдовший етап, близько 170 миль над лісом без жодного аеродрому дорогою: заправте повні баки з резервом, подайте план польоту й пройдіть митницю в Четумалі. Летіть на північ до Калакмуля, перетніть кордон Мексики, далі на північний схід до Бекана біля Шпухіля й на схід уздовж шосе до Коунліча й Четумаля. Крейсерська висота 4500 футів. Четумаль має смугу з твердим покриттям 2700 м біля міста й затоки."
+      }
+    },
+    {
+      "from": "MMCM",
+      "to": "XMM0006",
+      "via": [
+        {
+          "name": { "en": "Bacalar Lagoon", "uk": "Лагуна Бакалар" },
+          "lat": 18.6772,
+          "lon": -88.3931
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Bacalar and the forest of Quintana Roo.** Chetumal, the capital of Quintana Roo, lies on a wide bay at the mouth of the Río Hondo, which marks the border with Belize. North of it the long Bacalar lagoon is famous for its bands of blue, from pale turquoise over the white sand to deep blue over the sinkholes; the small 18th-century fort of San Felipe guards the town on its shore. Beyond it the route crosses low forest and scattered villages to Felipe Carrillo Puerto, a town of Maya communities that grew from the 19th-century settlement of Chan Santa Cruz.\n\n*Navigation:* fly north along the Bacalar lagoon, then follow the highway north-east to Felipe Carrillo Puerto. Cruise 2,500 ft, at least 1,500 ft above the towns. Felipe Carrillo Puerto has a 980 m paved runway near the town; check its condition, as facilities are basic.",
+        "uk": "**Етап 6 — Бакалар і ліси Кінтана-Роо.** Четумаль, столиця штату Кінтана-Роо, лежить на широкій затоці в гирлі Ріо-Ондо, якою проходить кордон із Белізом. На північ від нього тягнеться довга лагуна Бакалар, відома смугами блакиті — від блідої бірюзи над білим піском до глибокої синяви над карстовими провалами; на березі місто стереже невеликий форт Сан-Феліпе XVIII століття. Далі маршрут іде над низьким лісом і поодинокими селами до Феліпе-Карільо-Пуерто — міста мейських громад, що виросло з поселення Чан-Санта-Крус XIX століття.\n\n*Навігація:* летіть на північ уздовж лагуни Бакалар, далі за шосе на північний схід до Феліпе-Карільо-Пуерто. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Феліпе-Карільо-Пуерто має смугу з твердим покриттям 980 м біля міста; перевірте її стан, обслуговування там мінімальне."
+      }
+    },
+    {
+      "from": "XMM0006",
+      "to": "MMPY",
+      "via": [
+        {
+          "name": { "en": "Muyil", "uk": "Муйїль" },
+          "lat": 20.0767,
+          "lon": -87.6108
+        },
+        {
+          "name": { "en": "Tulum", "uk": "Тулум" },
+          "lat": 20.2147,
+          "lon": -87.4289
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Sian Ka'an, Muyil and Tulum.** East of the route lies the Sian Ka'an Biosphere Reserve, a UNESCO site of lagoons, mangroves and reef along the Caribbean coast. On its edge, Muyil has a tall temple looking over the forest towards a lagoon linked to the sea by old canals. Tulum, a late Maya port, stands on a limestone cliff above a white beach, enclosed on three sides by a wall; its main temple, El Castillo, faces the sea, and from the air the turquoise water and the reef make one of the best-known views of the coast. North of it the Riviera Maya leads to Playa del Carmen.\n\n*Navigation:* fly north-east to Muyil, then to Tulum, passing the ruins offshore at a respectful height, and follow the coast north to Playa del Carmen. The coast is busy with sightseeing flights and lies close to Cancún and Cozumel controlled airspace: listen out and call early. Cruise 1,500 ft along the beach, higher over the towns. Playa del Carmen has a short 670 m paved runway in the town; plan a careful approach.",
+        "uk": "**Етап 7 — Сіан-Каан, Муйїль і Тулум.** На схід від маршруту лежить біосферний заповідник Сіан-Каан — пам'ятка ЮНЕСКО з лагунами, манграми й рифом уздовж карибського узбережжя. На його краю в Муйїлі високий храм дивиться понад лісом на лагуну, з'єднану з морем давніми каналами. Тулум, пізній мейський порт, стоїть на вапняковій скелі над білим пляжем і з трьох боків обнесений муром; його головний храм, Ель-Кастільйо, дивиться на море, а бірюзова вода й риф роблять цей вид з повітря одним із найвідоміших на узбережжі. На північ Рив'єра Мая веде до Плая-дель-Кармена.\n\n*Навігація:* летіть на північний схід до Муйїля, далі до Тулума, проходячи руїни над морем на шанобливій висоті, і за узбережжям на північ до Плая-дель-Кармена. Над узбережжям багато оглядових польотів, а поруч контрольований простір Канкуна й Косумеля: слухайте ефір і виходьте на зв'язок заздалегідь. Крейсерська висота 1500 футів над пляжем, вище над містами. Плая-дель-Кармен має коротку смугу з твердим покриттям 670 м у місті; плануйте захід уважно."
+      }
+    },
+    {
+      "from": "MMPY",
+      "to": "MM72",
+      "via": [
+        {
+          "name": { "en": "Cobá", "uk": "Коба" },
+          "lat": 20.495,
+          "lon": -87.7358
+        },
+        {
+          "name": { "en": "Ek Balam", "uk": "Ек-Балам" },
+          "lat": 20.8906,
+          "lon": -88.1364
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Cobá and Ek Balam.** Inland from the coast the forest is broken only by roads and cenotes. Cobá lies between shallow lakes, rare in Yucatán; its Nohoch Mul pyramid, about 42 m high, is one of the tallest in the north of the peninsula, and the city was the centre of a network of raised white roads, one of which ran about 100 km west towards Yaxuná. Further north-west, Ek Balam has a great acropolis whose stucco frieze and winged figures, around the tomb of the king Ukit Kan Le'k Tok', are among the best preserved in the Maya world. The route ends at Cupul, north of Valladolid.\n\n*Navigation:* fly west to Cobá, recognisable by its lakes, then north-west to Ek Balam and north to Cupul. Cruise 2,500 ft, at least 1,500 ft above the towns. Cupul has a 1,760 m paved runway in flat farmland; services are minimal.",
+        "uk": "**Етап 8 — Коба й Ек-Балам.** Углибині від узбережжя ліс розривають лише дороги й сеноти. Коба лежить між мілкими озерами, що на Юкатані рідкість; її піраміда Ночох-Муль заввишки близько 42 м — одна з найвищих на півночі півострова, а місто було центром мережі піднятих білих доріг, одна з яких тяглася приблизно на 100 км на захід до Яшуни. Далі на північний захід Ек-Балам має величезний акрополь, чий ліпний фриз і крилаті постаті, знайдені біля гробниці царя Укіт Кан Ле'к Ток', належать до найкраще збережених у світі мая. Етап закінчується в Купулі, на північ від Вальядоліда.\n\n*Навігація:* летіть на захід до Коби, яку легко впізнати за озерами, далі на північний захід до Ек-Балама й на північ до Купуля. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Купуль має смугу з твердим покриттям 1760 м серед пласких полів; обслуговування мінімальне."
+      }
+    },
+    {
+      "from": "MM72",
+      "to": "XMM74",
+      "via": [
+        {
+          "name": { "en": "Valladolid", "uk": "Вальядолід" },
+          "lat": 20.6897,
+          "lon": -88.2017
+        },
+        {
+          "name": { "en": "Chichén Itzá", "uk": "Чичен-Іца" },
+          "lat": 20.6829,
+          "lon": -88.5686
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Valladolid and Chichén Itzá.** Valladolid, a colonial town of the 16th century, has a large cenote, Zací, in the middle of its streets. West of it lies Chichén Itzá, the best-known Maya city and a UNESCO site since 1988. The stepped pyramid of El Castillo, the Temple of Kukulcán, stands in the middle of a great plaza; at the equinoxes the sun draws the shadow of a serpent down its northern stairway. Around it are the largest ball court of Mesoamerica, the Temple of the Warriors with its columns, and the Sacred Cenote, linked to the plaza by a raised road. In December 1930 a Pennsylvania museum expedition flew over the site and photographed it from the air.\n\n*Navigation:* fly south to Valladolid, then west along the highway to Chichén Itzá; pass the site at a respectful height without circling low. Cruise 2,500 ft, at least 1,500 ft above the towns. The old Chichén Itzá airstrip lies just north of the ruins, a 1,270 m unpaved runway; the paved Chichén Itzá International is a few miles east as an alternative.",
+        "uk": "**Етап 9 — Вальядолід і Чичен-Іца.** Вальядолід, колоніальне місто XVI століття, має великий сенот Сасі просто посеред вулиць. На захід від нього лежить Чичен-Іца — найвідоміше місто мая й пам'ятка ЮНЕСКО з 1988 року. Ступінчаста піраміда Ель-Кастільйо, Храм Кукулькана, стоїть посеред великої площі; у дні рівнодення сонце малює на її північних сходах тінь змії, що сповзає вниз. Довкола — найбільший стадіон для гри в м'яч у Мезоамериці, Храм Воїнів із колонадою та Священний сенот, з'єднаний із площею піднятою дорогою. У грудні 1930 року експедиція пенсильванського музею пролетіла над містом і сфотографувала його з повітря.\n\n*Навігація:* летіть на південь до Вальядоліда, далі на захід уздовж шосе до Чичен-Іци; проходьте руїни на шанобливій висоті, не кружляючи низько. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Стара злітна смуга Чичен-Іци лежить одразу на північ від руїн — ґрунтова смуга 1270 м; запасний варіант — міжнародний аеропорт Чичен-Іца з твердим покриттям за кілька миль на схід."
+      }
+    },
+    {
+      "from": "XMM74",
+      "to": "MMMD",
+      "via": [
+        {
+          "name": { "en": "Izamal", "uk": "Ісамаль" },
+          "lat": 20.9314,
+          "lon": -89.0178
+        },
+        {
+          "name": { "en": "Dzibilchaltún", "uk": "Дзібільчальтун" },
+          "lat": 21.0917,
+          "lon": -89.5925
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Izamal and Dzibilchaltún.** North-west of Chichén Itzá the plain is dotted with old haciendas and villages. Izamal, the yellow town, is built among the remains of great Maya platforms: the Franciscan convent of San Antonio de Padua, completed in the 1560s, stands on top of one of them, and the huge pyramid of Kinich Kak Moo rises a few streets away. Dzibilchaltún, north of Mérida, was settled for many centuries; its small Temple of the Seven Dolls stands at the end of a long raised road, and beside the plaza lies the deep, clear cenote Xlacah. The tour ends at Mérida, where it began.\n\n*Navigation:* fly west-north-west to Izamal, then west to Dzibilchaltún and south to Mérida, calling Mérida approach well before its controlled airspace. Cruise 2,500 ft, at least 1,500 ft above the towns. Mérida International has a 3,200 m paved runway south of the city; expect airline traffic.",
+        "uk": "**Етап 10 — Ісамаль і Дзібільчальтун.** На північний захід від Чичен-Іци рівнину всіяли старі гасієнди й села. Ісамаль, жовте місто, збудоване серед решток великих мейських платформ: францисканський монастир Сан-Антоніо-де-Падуя, завершений у 1560-х роках, стоїть на вершині однієї з них, а за кілька вулиць височіє величезна піраміда Кініч-Как-Мо. Дзібільчальтун на північ від Мериди був заселений багато століть; його невеликий Храм Семи Ляльок стоїть наприкінці довгої піднятої дороги, а біля площі лежить глибокий прозорий сенот Шлакаб. Тур закінчується в Мериді, звідки почався.\n\n*Навігація:* летіть на захід-північний захід до Ісамаля, далі на захід до Дзібільчальтуна й на південь до Мериди, заздалегідь викликавши підхід Мериди до входу в контрольований простір. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Міжнародний аеропорт Мериди має смугу з твердим покриттям 3200 м на південь від міста; зважайте на рейсові літаки."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.neh.gov/humanities/2015/januaryfebruary/statement/the-lindberghs-photographed-ruins-the-air",
+    "https://www.panam.org/images/TAKEOFF/The_Eyes_in_the_Sky_Hobson_Article/EyesintheSkybyEricHobsonPh.D._secure.pdf",
+    "https://penn.museum/sites/bulletin/?p=593",
+    "https://en.wikipedia.org/wiki/Cyrus_Longworth_Lundell",
+    "https://en.wikipedia.org/wiki/Calakmul"
+  ]
+}

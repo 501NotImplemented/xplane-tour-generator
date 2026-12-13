@@ -1,8 +1,12 @@
 // Turns dist/ into one executable with Node's single executable application
 // (SEA) feature (plan, section 2):
 //
-// 1. Every file under dist/web, dist/locales, dist/tray, dist/ourairports and dist/areas becomes a SEA
-//    asset; a manifest asset lists them so the server can extract them.
+// 1. Every file under dist/web, dist/locales, dist/ourairports, dist/areas,
+//    dist/world-tours and dist/plugin becomes a SEA asset; a manifest asset
+//    lists them so the server can extract them. The tray helper is not
+//    embedded: it is copied beside the executable (dist/XTourTray.exe) and
+//    ships beside it, as a program that writes another one to disk and
+//    starts it hidden trips antivirus behaviour checks.
 // 2. `node --experimental-sea-config` produces the preparation blob.
 // 3. A copy of the running node binary receives the blob (postject). On
 //    Windows it then gets the application's icon and version information
@@ -12,6 +16,8 @@
 import { execFileSync } from 'node:child_process';
 import {
   copyFileSync,
+  existsSync,
+  rmSync,
   openSync,
   readFileSync,
   readSync,
@@ -29,7 +35,9 @@ const isWindows = process.platform === 'win32';
 const executable = path.join(dist, isWindows ? 'XTourGenerator.exe' : 'xtour-generator');
 
 // Keep in step with AssetLayout in apps/server/src/assets.ts.
-const AssetFolders = ['web', 'locales', 'tray', 'ourairports', 'areas', 'world-tours', 'plugin'];
+const AssetFolders = ['web', 'locales', 'ourairports', 'areas', 'world-tours', 'plugin'];
+const TrayHelper = path.join(dist, 'tray', 'XTourTray.exe');
+const TrayHelperBeside = path.join(dist, 'XTourTray.exe');
 const ManifestKey = 'asset-manifest.json';
 const SeaFuse = 'NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2';
 
@@ -73,6 +81,11 @@ execFileSync(
 // After the injection: postject cannot read the file resedit rewrites.
 if (isWindows) brandWindowsExecutable(executable);
 if (isWindows) setWindowsGuiSubsystem(executable);
+if (isWindows) {
+  rmSync(TrayHelperBeside, { force: true });
+  if (existsSync(TrayHelper)) copyFileSync(TrayHelper, TrayHelperBeside);
+  else console.warn('No tray helper built (npm run build:tray): the program runs without one.');
+}
 console.log(`Single executable written to ${executable}`);
 
 /**

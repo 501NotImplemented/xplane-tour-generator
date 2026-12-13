@@ -36,6 +36,7 @@ import {
   FmsFormat,
   I18nNamespace,
   ServerEvent,
+  type WorldToursProgress,
   TestPresetId,
   GrandTourFormat,
   SeriesFormat,
@@ -60,6 +61,9 @@ import {
   addTestTours,
   addBuiltInGrandTours,
   addBuiltInWorldTours,
+  readPreviousTexts,
+  refreshWorldTourTexts,
+  type WorldToursProgressReport,
   readWorldTours,
   localizeTestTours,
   airportAboutLookup,
@@ -373,6 +377,8 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
   });
   let testTours: Promise<void> = Promise.resolve();
+  /** How far adding the World VFR tours got; undefined when not adding. */
+  let worldToursProgress: WorldToursProgress | undefined;
   const addTheTestTours = (): void => {
     testTours = testTours.then(async () => {
       try {
@@ -417,19 +423,53 @@ async function main(): Promise<void> {
       // The World VFR tours: one or more for every country (data/world-tours).
       try {
         const { tours: worldTours, broken } = await readWorldTours(assets.worldTours);
+        const showProgress: WorldToursProgressReport = (progress) => {
+          // The list fills batch by batch; the page shows how far it got.
+          if (progress.added.length > 0) {
+            events.broadcast(ServerEvent.toursChanged, { added: progress.added });
+          }
+          const state: WorldToursProgress = {
+            done: progress.done,
+            total: progress.total,
+            finished: progress.finished,
+          };
+          worldToursProgress = progress.finished ? undefined : state;
+          events.broadcast(ServerEvent.worldTours, state);
+        };
         if (broken.length > 0) logger.warn({ broken }, 'world tours not read');
         const world = await addBuiltInWorldTours(
           testTourApi,
           worldTours,
           path.join(directories.data, FileName.builtInWorldTours),
           settings.ui.language,
+          showProgress,
         );
         if (world.failed.length > 0) {
           logger.warn({ failed: world.failed }, 'world tours not added yet');
         }
         if (world.added.length > 0) {
           logger.info({ added: world.added.length }, 'world tours added');
-          events.broadcast(ServerEvent.toursChanged, { added: world.added });
+        }
+        // Better texts in a new version reach the tours the pilot has not edited.
+        const refreshed = await refreshWorldTourTexts(
+          testTourApi,
+          worldTours,
+          path.join(directories.data, FileName.builtInWorldTours),
+          settings.ui.language,
+          await readPreviousTexts(path.join(assets.worldTours, 'previous', '0.9.6.json')),
+          showProgress,
+        );
+        if (refreshed.failed.length > 0) {
+          logger.warn({ failed: refreshed.failed }, 'world tour texts not written yet');
+        }
+        if (refreshed.updated.length > 0 || refreshed.edited.length > 0) {
+          logger.info(
+            { updated: refreshed.updated.length, kept: refreshed.edited },
+            'world tour texts refreshed',
+          );
+        }
+        if (refreshed.updated.length > 0) {
+          events.broadcast(ServerEvent.toursChanged, { changed: refreshed.updated });
         }
       } catch (error) {
         logger.error({ err: error }, 'world tours could not be added');
@@ -622,6 +662,7 @@ async function main(): Promise<void> {
     locales,
     webRoot: assets.webRoot,
     startedAt: Date.now(),
+    worldTours: () => worldToursProgress,
     areaOutline: (code) => areaOutlines.outline(code),
     regionName: (code) => airports.regionName(code),
     uiLanguage: () => settings.ui.language,
@@ -894,7 +935,10 @@ function createTray(
     return new NoTrayIcon();
   }
   if (!existsSync(helperPath)) {
-    logger.warn({ helperPath }, 'tray helper not built; running without a tray icon');
+    logger.warn(
+      { helperPath },
+      'tray helper missing (XTourTray.exe beside the program); running without a tray icon',
+    );
     return new NoTrayIcon();
   }
   return new HelperProcessTrayIcon(helperPath, events, logger);

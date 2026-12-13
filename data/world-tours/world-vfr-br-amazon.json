@@ -1,0 +1,182 @@
+{
+  "id": "world-vfr-br-amazon",
+  "countries": ["BR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Brazil: Down the Amazon from Manaus to Belém",
+    "uk": "Бразилія: униз Амазонкою від Манауса до Белена"
+  },
+  "summary": {
+    "en": "Ten legs down the Amazon along the old Panair flying-boat line: the Meeting of the Waters at Manaus, Parintins, the Óbidos narrows, Henry Ford's Belterra, Santarém, the Xingu, the Breves channels, Marajó island and Belém.",
+    "uk": "Десять етапів униз Амазонкою вздовж давньої лінії гідролітаків «Панайр»: Зустріч вод біля Манауса, Парінтінс, вузина біля Обідуса, Белтерра Генрі Форда, Сантарен, Шінгу, протоки Бревеса, острів Маражо й Белен."
+  },
+  "story": {
+    "en": "The Amazon carries more water than any other river on Earth, and for most of its course through Brazil there is no road beside it. Towns stand on the banks, linked by boats and by aircraft. This tour flies down the river from Manaus to Belém in ten legs of 40 to 130 NM, landing at the small airfields of the river towns.\n\nThe route follows the line of the first regular air service along the river. In the early 1930s Panair do Brasil, then an affiliate of Pan American, opened a flying-boat service between Belém and Manaus with Sikorsky S-38 amphibians, alighting on the river at towns such as Breves, Gurupá, Prainha, Santarém, Óbidos, Parintins and Itacoatiara. After the Second World War Panair kept Consolidated Catalina amphibians on the Amazon routes, landing on the water where no runway existed, until the airline was closed in 1965. Most of those towns now have paved strips, and several of them are your stops.\n\nYou start at Manaus, the rubber-boom city with its domed opera house, and cross the Meeting of the Waters, where the dark Rio Negro and the pale Solimões flow side by side. Downstream come the island of Tupinambarana and Parintins, the narrows of Óbidos, and the clear Tapajós at Santarém. A short detour leads to Belterra, the rubber plantation that Henry Ford's company laid out in the 1930s after its first attempt at Fordlândia. Past the Xingu mouth the river splits around Marajó, and you thread the Breves channels, cross the island's savannas and finish over the bay at Belém, which in the Second World War was a stop on the Allied ferry route from the Americas to Africa.\n\nThe land is flat, but the distances between airfields are long and the weather is tropical: fly in the morning, before the afternoon thunderstorms build. Cruise 1,500 to 2,500 ft and keep the river in sight.",
+    "uk": "Амазонка несе більше води, ніж будь-яка інша річка Землі, і майже на всьому її шляху через Бразилію вздовж неї немає дороги. Міста стоять на берегах, і зв'язують їх човни й літаки. Цей тур іде вниз річкою від Манауса до Белена за десять етапів по 40–130 морських миль із посадками на невеликих аеродромах прибережних містечок.\n\nМаршрут повторює лінію першого регулярного авіасполучення вздовж річки. На початку 1930-х років Panair do Brasil, тоді дочірня компанія Pan American, відкрила рейси гідролітаків між Беленом і Манаусом на амфібіях Sikorsky S-38, які сідали на воду біля таких містечок, як Бревіс, Гурупа, Прайнья, Сантарен, Обідус, Парінтінс та Ітакоатіара. Після Другої світової війни «Панайр» літала над Амазонкою на амфібіях Consolidated Catalina, що сідали на річку там, де смуг не було, аж до закриття компанії 1965 року. Тепер у більшості цих міст є смуги з твердим покриттям, і кілька з них — ваші зупинки.\n\nТур починається в Манаусі, місті каучукового буму з театром під куполом, і перетинає Зустріч вод, де темна Ріу-Негру й світла Солімойнс течуть пліч-о-пліч. Нижче за течією — острів Тупінамбарана й Парінтінс, вузина біля Обідуса й прозора Тапажос біля Сантарена. Невеликий відступ веде до Белтерри — каучукової плантації, яку компанія Генрі Форда заклала в 1930-х після першої спроби у Фордландії. За гирлом Шінгу річка розходиться довкола Маражо: ви пройдете протоками Бревеса, перетнете савани острова й закінчите над затокою біля Белена, який у Другу світову був зупинкою на маршруті перегону літаків союзників з Америки до Африки.\n\nМісцевість рівна, але відстані між аеродромами великі, а погода тропічна: летіть зранку, доки не виросли пообідні грози. Крейсерська висота 1500–2500 футів, річку тримайте в полі зору."
+  },
+  "legs": [
+    {
+      "from": "SWFN",
+      "to": "SBIC",
+      "via": [
+        {
+          "name": { "en": "Amazon Theatre, Manaus", "uk": "Театр Амазонас, Манаус" },
+          "lat": -3.1303,
+          "lon": -60.0234
+        },
+        {
+          "name": { "en": "Meeting of the Waters", "uk": "Зустріч вод" },
+          "lat": -3.135,
+          "lon": -59.9
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Manaus and the Meeting of the Waters.** Manaus grew rich in the rubber boom of the late 19th century, and its opera house, the Teatro Amazonas with its tiled dome, opened in 1896. Just east of the city the black water of the Rio Negro meets the muddy Solimões; the two run side by side for kilometres before they mix, and from that point the river is called the Amazon. On the left bank you pass Ponta Pelada, the old Manaus airport, now an air force base. Downstream the river widens among islands and flooded forest.\n\n*Navigation:* depart Flores to the south, pass the theatre dome at 1,500 ft AGL or above, then turn east over the confluence. Keep clear of the Ponta Pelada and Eduardo Gomes zones. Follow the north bank east at 2,000 ft. Itacoatiara has a paved runway of about 1,500 m on the north bank.",
+        "uk": "**Етап 1 — Манаус і Зустріч вод.** Манаус розбагатів під час каучукового буму наприкінці XIX століття; його оперний театр Амазонас із кахляним куполом відкрили 1896 року. Одразу на схід від міста чорна вода Ріу-Негру зустрічається з каламутною Солімойнс; обидві течуть поруч кілька кілометрів, перш ніж змішатися, і звідси річка зветься Амазонкою. На лівому березі ви пройдете Понта-Пелада — старий аеропорт Манауса, тепер авіабазу. Нижче за течією річка ширшає серед островів і затопленого лісу.\n\n*Навігація:* вилітайте з Флореса на південь, пройдіть купол театру не нижче 1500 футів над землею, тоді поверніть на схід над злиттям. Тримайтеся осторонь зон Понта-Пелада й Едуарду Гоміса. Далі на схід уздовж північного берега на 2000 футах. В Ітакоатіарі смуга з твердим покриттям близько 1500 м на північному березі."
+      }
+    },
+    {
+      "from": "SBIC",
+      "to": "SWPI",
+      "via": [
+        {
+          "name": { "en": "Tupinambarana island", "uk": "Острів Тупінамбарана" },
+          "lat": -3.0,
+          "lon": -58.0,
+          "q": "Q1362330"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Tupinambarana and Parintins.** Itacoatiara is a river port where ocean-going ships can still reach, more than 1,000 km from the sea. Below it the Amazon braids into side channels, the *paranás*, around long low islands. Tupinambarana is one of them, an island of lakes, channels and floodplain between the main river and the Paraná do Ramos. Parintins, on its eastern end, is known across Brazil for its Boi-Bumbá festival held every June, when the rival groups Garantido and Caprichoso perform in a round arena, the Bumbódromo, which you can see from the air.\n\n*Navigation:* follow the main channel east-north-east over the islands at 2,000 ft. There are few landmarks besides the river itself, so track its banks carefully. Parintins has a paved runway of 1,800 m south of the town; the Bumbódromo is near the waterfront.",
+        "uk": "**Етап 2 — Тупінамбарана й Парінтінс.** Ітакоатіара — річковий порт, до якого досі доходять морські судна, хоч до моря понад 1000 км. Нижче Амазонка розгалужується на бічні протоки, *парани*, довкола довгих низьких островів. Тупінамбарана — один із них: острів озер, проток і заплави між головним руслом і протокою Парана-ду-Рамус. Парінтінс на його східному краї відомий на всю Бразилію фестивалем Бой-Бумба, що проходить щочервня: суперницькі групи Гарантіду й Капрішозу виступають на круглій арені Бумбодромі, яку видно з повітря.\n\n*Навігація:* ідіть головним руслом на схід-північний схід над островами на 2000 футах. Орієнтирів, крім самої річки, мало, тож уважно стежте за берегами. У Парінтінсі смуга з твердим покриттям 1800 м на південь від міста; Бумбодром — біля набережної."
+      }
+    },
+    {
+      "from": "SWPI",
+      "to": "SJOH",
+      "via": [
+        {
+          "name": { "en": "Amazon at the Pará state line", "uk": "Амазонка на межі штату Пара" },
+          "lat": -2.42,
+          "lon": -56.45
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Into Pará: Juruti.** East of Parintins the river leaves the state of Amazonas and enters Pará. The Amazon here is several kilometres wide, its main channel edged by floodplain lakes that change size with the seasons: the water rises by several metres between the dry months and the flood peak around May and June. Juruti is a small town on the south bank; in the forest south of it lies a large bauxite mine, which ships its ore from a port on the river.\n\n*Navigation:* follow the river east-north-east at 2,000 ft, keeping to the south bank after the state line. Juruti's runway is unpaved, about 1,050 m, on the edge of the town; check for soft ground in the rainy season and fly a careful circuit.",
+        "uk": "**Етап 3 — Пара: Журуті.** На схід від Парінтінса річка залишає штат Амазонас і входить у штат Пара. Амазонка тут завширшки кілька кілометрів, головне русло облямоване заплавними озерами, що міняють розмір із сезонами: між сухими місяцями й піком повені в травні–червні вода піднімається на кілька метрів. Журуті — невелике місто на південному березі; у лісі на південь від нього великий рудник бокситів, руду з якого вивозять через порт на річці.\n\n*Навігація:* ідіть уздовж річки на схід-північний схід на 2000 футах, після межі штатів тримайтеся південного берега. Смуга в Журуті ґрунтова, близько 1050 м, на краю міста; у сезон дощів зважайте на м'який ґрунт і виконайте акуратне коло."
+      }
+    },
+    {
+      "from": "SJOH",
+      "to": "SNTI",
+      "via": [
+        {
+          "name": { "en": "Óbidos narrows", "uk": "Вузина біля Обідуса" },
+          "lat": -1.925,
+          "lon": -55.52
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Óbidos narrows.** At Óbidos the Amazon, many kilometres wide elsewhere, squeezes into a single channel roughly two kilometres across, deep and fast. The town grew around a Portuguese fort of the late 17th century built to control this passage, and it was a passenger stop on Panair's flying-boat line. River gauges here are used to measure the flow of almost the whole Amazon basin. Across the river, on the north bank, the Trombetas joins from the north.\n\n*Navigation:* cross to the north bank and follow it east-north-east at 2,000 ft. The narrows and the old town on its bluff are easy to recognise. Óbidos airfield is just north of the town, a paved runway of about 1,500 m; there is rising ground to the north.",
+        "uk": "**Етап 4 — Вузина біля Обідуса.** Біля Обідуса Амазонка, яка деінде має багато кілометрів ушир, стискається в одне русло близько двох кілометрів завширшки, глибоке й швидке. Місто виросло довкола португальського форту кінця XVII століття, збудованого, щоб контролювати цей прохід, і було пасажирською зупинкою на лінії гідролітаків «Панайр». Тут вимірюють стік майже всього басейну Амазонки. На північному березі з півночі впадає Тромбетас.\n\n*Навігація:* перейдіть на північний берег і йдіть ним на схід-північний схід на 2000 футах. Вузину й старе місто на кручі легко впізнати. Аеродром Обідуса — одразу на північ від міста, смуга з твердим покриттям близько 1500 м; на півночі місцевість підвищується."
+      }
+    },
+    {
+      "from": "SNTI",
+      "to": "SNEL",
+      "via": [
+        {
+          "name": { "en": "Alter do Chão", "uk": "Алтер-ду-Шан" },
+          "lat": -2.503,
+          "lon": -54.955
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Tapajós and Henry Ford's Belterra.** South-east of Óbidos the clear, blue-green Tapajós comes in from the south. Its lower course is a broad lake with white sand beaches; Alter do Chão, a village on one of them, is a well-known riverside resort. On the plateau above the east bank lies Belterra, where the Ford Motor Company began a second rubber plantation in 1934 after the problems of its first one at Fordlândia further upriver. The streets of company houses, built in an American style, still stand. Ford sold both plantations to the Brazilian government in 1945.\n\n*Navigation:* cross the Amazon south-east at 2,000 ft, then follow the west shore of the Tapajós to Alter do Chão and turn east onto the plateau. Belterra has a long paved runway of 2,000 m; the plateau stands a few hundred feet above the river.",
+        "uk": "**Етап 5 — Тапажос і Белтерра Генрі Форда.** На південний схід від Обідуса з півдня впадає прозора синьо-зелена Тапажос. Її нижня течія — широке озеро з білими піщаними пляжами; село Алтер-ду-Шан на одному з них — відомий річковий курорт. На плато над східним берегом лежить Белтерра, де компанія Ford Motor 1934 року почала другу каучукову плантацію після невдач першої, у Фордландії вище за течією. Вулиці будинків компанії в американському стилі стоять досі. 1945 року Форд продав обидві плантації уряду Бразилії.\n\n*Навігація:* перетніть Амазонку на південний схід на 2000 футах, тоді йдіть західним берегом Тапажос до Алтер-ду-Шана й поверніть на схід на плато. У Белтеррі довга смуга з твердим покриттям, 2000 м; плато лежить на кількасот футів вище за річку."
+      }
+    },
+    {
+      "from": "SNEL",
+      "to": "SNIN",
+      "via": [
+        {
+          "name": {
+            "en": "Meeting of the Tapajós and the Amazon, Santarém",
+            "uk": "Злиття Тапажос і Амазонки, Сантарен"
+          },
+          "lat": -2.405,
+          "lon": -54.72
+        },
+        { "airport": "SNMA", "action": "low-pass", "lat": -1.9967, "lon": -54.0714 }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Santarém and Monte Alegre.** Santarém, founded as a Jesuit mission in 1661, stands where the Tapajós meets the Amazon; along the waterfront the clear and the muddy water run side by side, much as at Manaus. Downstream, on the north bank, the hills behind Monte Alegre hold rock paintings in caves and on cliffs, among the oldest known traces of people in the Amazon. Then the river runs straight and wide past forest and floodplain to Prainha, another of Panair's old stops.\n\n*Navigation:* fly north-north-east from Belterra to the Santarém waterfront, keeping clear of Santarém airport's zone to the west, then cross to the north bank and follow it east. Make a low pass at Monte Alegre at a safe height, then continue along the river at 2,000 ft. Prainha's runway is unpaved, about 1,200 m.",
+        "uk": "**Етап 6 — Сантарен і Монті-Алегрі.** Сантарен, заснований як єзуїтська місія 1661 року, стоїть там, де Тапажос впадає в Амазонку; уздовж набережної прозора й каламутна вода течуть поруч, як біля Манауса. Нижче за течією на північному березі пагорби за Монті-Алегрі зберігають наскельні малюнки в печерах і на скелях — одні з найдавніших відомих слідів людини в Амазонії. Далі річка тече прямо й широко повз ліс і заплави до Прайньї, ще однієї давньої зупинки «Панайр».\n\n*Навігація:* летіть на північ-північний схід від Белтерри до набережної Сантарена, тримаючись осторонь зони аеропорту Сантарена на заході, тоді перейдіть на північний берег і йдіть ним на схід. Над Монті-Алегрі пройдіть на безпечній висоті, далі вздовж річки на 2000 футах. Смуга в Прайньї ґрунтова, близько 1200 м."
+      }
+    },
+    {
+      "from": "SNIN",
+      "to": "SNMZ",
+      "via": [{ "airport": "SNYA", "action": "low-pass", "lat": -1.4796, "lon": -52.5784 }],
+      "briefing": {
+        "en": "**Leg 7 — Almeirim and the mouth of the Xingu.** Below Prainha low, flat-topped hills rise on the north bank around Almeirim, a rare break in the level forest. East of Almeirim the Jari river comes in from the north. On the south bank the Xingu, which rises far to the south in Mato Grosso, ends in a wide lake-like estuary before joining the Amazon; Porto de Moz is a small town on its eastern shore. From here on the tide of the Atlantic is felt in the river, even though the sea is still several hundred kilometres away.\n\n*Navigation:* follow the north bank east-north-east at 2,000 ft, staying clear of the table hills, and make a low pass at Almeirim. Then cross the river south-east to the Xingu estuary. Porto de Moz has a paved runway of about 1,250 m beside the town.",
+        "uk": "**Етап 7 — Алмейрін і гирло Шінгу.** Нижче Прайньї на північному березі довкола Алмейріна піднімаються низькі пагорби з пласкими вершинами — рідкісна переміна в рівному лісі. На схід від Алмейріна з півночі впадає Жарі. На південному березі Шінгу, що бере початок далеко на півдні в Мату-Гросу, закінчується широким, схожим на озеро лиманом, перш ніж злитися з Амазонкою; Порту-ді-Мос — невелике місто на його східному березі. Звідси в річці вже відчутні припливи Атлантики, хоч до моря ще кількасот кілометрів.\n\n*Навігація:* ідіть уздовж північного берега на схід-північний схід на 2000 футах, оминаючи столові пагорби, і пройдіть низько над Алмейріном. Тоді перетніть річку на південний схід до лиману Шінгу. У Порту-ді-Мосі смуга з твердим покриттям близько 1250 м біля міста."
+      }
+    },
+    {
+      "from": "SNMZ",
+      "to": "SNVS",
+      "via": [
+        {
+          "name": { "en": "Gurupá and its fort", "uk": "Гурупа і форт" },
+          "lat": -1.405,
+          "lon": -51.64
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Gurupá and the Breves channels.** Gurupá, on a bend of the main channel, grew around the fort of Santo Antônio, built by the Portuguese in the 1620s when they drove Dutch and English traders from the lower Amazon; it was a refuelling stop on the flying-boat line. Beyond it the river breaks up among the islands west of Marajó. Ships bound for Belém leave the main river here through the Breves narrows, a maze of winding channels in the forest, and the town of Breves stands at their western end.\n\n*Navigation:* cross north-east to Gurupá at 2,000 ft, then follow the channels south-east towards Breves. The channels all look alike, so keep a close check on heading and time. Breves has a paved runway of about 1,600 m.",
+        "uk": "**Етап 8 — Гурупа й протоки Бревеса.** Гурупа на закруті головного русла виросла довкола форту Санту-Антоніу, який португальці збудували в 1620-х, коли витіснили голландських та англійських торговців з нижньої Амазонки; тут була зупинка для дозаправлення на лінії гідролітаків. Далі річка розпадається серед островів на захід від Маражо. Судна до Белена залишають тут головне русло й ідуть протоками Бревеса — лабіринтом звивистих каналів у лісі; місто Бревіс стоїть на їхньому західному кінці.\n\n*Навігація:* перетніть на північний схід до Гурупи на 2000 футах, тоді йдіть протоками на південний схід до Бревеса. Протоки схожі одна на одну, тож пильно стежте за курсом і часом. У Бревесі смуга з твердим покриттям близько 1600 м."
+      }
+    },
+    {
+      "from": "SNVS",
+      "to": "SNSW",
+      "via": [
+        {
+          "name": { "en": "Cachoeira do Arari, Marajó", "uk": "Кашоейра-ду-Арарі, Маражо" },
+          "lat": -1.0106,
+          "lon": -48.9603
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Across Marajó.** Marajó, between the mouths of the Amazon and the Pará river, is often called the largest river island in the world. Its western half is forest and channels; the eastern half is open savanna that floods in the rainy season, grazed by herds of water buffalo. The island was home to the Marajoara culture, known for its painted pottery, and the Marajó Museum at Cachoeira do Arari keeps a collection of it. Soure, on the island's east coast, faces the wide bay of Marajó among mangroves and beaches.\n\n*Navigation:* fly east-north-east across the island at 2,000 ft; the transition from forest to open savanna is a good check of position. Pass Cachoeira do Arari on its river, then continue to the coast. Soure has a paved runway of about 1,100 m; expect a sea breeze.",
+        "uk": "**Етап 9 — Через Маражо.** Маражо між гирлами Амазонки й річки Пара часто називають найбільшим річковим островом світу. Його західна половина — ліс і протоки, східна — відкрита савана, яку в сезон дощів заливає вода; там пасуться стада буйволів. На острові жила культура маражоара, відома розписною керамікою; її збірку зберігає Музей Маражо в Кашоейра-ду-Арарі. Соуре на східному березі острова дивиться на широку затоку Маражо серед мангрів і пляжів.\n\n*Навігація:* летіть через острів на схід-північний схід на 2000 футах; перехід від лісу до відкритої савани — добра перевірка місця. Пройдіть Кашоейра-ду-Арарі на річці, далі до узбережжя. У Соуре смуга з твердим покриттям близько 1100 м; очікуйте морського бризу."
+      }
+    },
+    {
+      "from": "SNSW",
+      "to": "SBJC",
+      "via": [
+        {
+          "name": {
+            "en": "Forte do Presépio and Ver-o-Peso, Belém",
+            "uk": "Форт Презепіу й ринок Вер-у-Песу, Белен"
+          },
+          "lat": -1.4545,
+          "lon": -48.5049
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Belém.** The last leg follows the east coast of Marajó and crosses the bay of Marajó to Belém. The city was founded in 1616 with the Forte do Presépio on the shore of Guajará Bay; beside the fort stands the Ver-o-Peso market with its iron halls and turrets. Belém was the eastern end of Panair's Amazon line, and in the Second World War its Val-de-Cans airfield was a base on the Allied ferry route that took aircraft from the United States across the South Atlantic to Africa. It is now the city's international airport.\n\n*Navigation:* cross the bay south at 2,000 ft or higher so that you can glide to either shore, then pass the fort and the market at 1,500 ft AGL or above. Belém is controlled airspace: ask for clearance early. Júlio César airfield, north-east of the old town, has a paved runway of about 1,300 m.",
+        "uk": "**Етап 10 — Белен.** Останній етап іде вздовж східного берега Маражо й перетинає затоку Маражо до Белена. Місто заснували 1616 року разом із фортом Презепіу на березі затоки Гуажара; поруч із фортом — ринок Вер-у-Песу з чавунними залами й башточками. Белен був східним кінцем амазонської лінії «Панайр», а в Другу світову його аеродром Вал-ді-Канс був базою на маршруті, яким союзники переганяли літаки зі США через Південну Атлантику до Африки. Тепер це міжнародний аеропорт міста.\n\n*Навігація:* перетинайте затоку на південь на 2000 футах або вище, щоб мати змогу спланувати до будь-якого берега, тоді пройдіть форт і ринок не нижче 1500 футів над землею. Над Беленом контрольований простір: запитуйте дозвіл заздалегідь. Аеродром Жуліу-Сезар на північний схід від старого міста має смугу з твердим покриттям близько 1300 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Panair_do_Brasil",
+    "https://portalamazonia.com/historias-da-amazonia/catalina-o-passaro-de-aco-nos-ceus-da-amazonia/"
+  ]
+}

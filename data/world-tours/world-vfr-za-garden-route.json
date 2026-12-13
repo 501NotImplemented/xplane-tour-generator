@@ -1,0 +1,395 @@
+{
+  "id": "world-vfr-za-garden-route",
+  "countries": ["ZA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "South Africa: The Cape, the Garden Route and the Karoo",
+    "uk": "Південна Африка: Кап, Садова дорога й Кару"
+  },
+  "summary": {
+    "en": "Fifteen legs in a loop from Stellenbosch: along the coast past Saldanha Bay, Table Mountain, the Cape of Good Hope, Mossel Bay and the Garden Route to Port Elizabeth, the line of South Africa's first airmail flights, and back inland through Graaff-Reinet, the Great Karoo, the Swartberg Pass, the Little Karoo and Franschhoek.",
+    "uk": "П'ятнадцять етапів по колу від Стелленбоса: узбережжям повз затоку Салданья, Столову гору, мис Доброї Надії, Моссел-Бей і Садову дорогу до Порт-Елізабета — лінією перших авіапоштових рейсів Південної Африки — і назад углиб країни через Грааф-Рейнет, Велике Кару, перевал Свартберг, Мале Кару й Франсгук."
+  },
+  "story": {
+    "en": "This tour is a loop around the southern Cape: out along the coast from the winelands behind Cape Town to Algoa Bay, the line the first South African airmail flew more than a century ago, and back through the Karoo and the mountain passes.\n\nIt begins at Stellenbosch, swings north over Paarl to the lagoon of Langebaan and comes back down the Atlantic shore past Dassen and Robben Islands to Table Bay. In March 1920 Pierre van Ryneveld and Quintin Brand arrived at Cape Town at the end of the first flight from Britain to South Africa, having wrecked two Vickers Vimys on the way and finished in a DH.9 named *Voortrekker*; in February 1926 Alan Cobham landed here in his DH.50 at the end of his survey flight from London.\n\nThe route then rounds the Cape of Good Hope, which Bartolomeu Dias passed in 1488, crosses the Overberg to Mossel Bay, where Dias landed the same year, climbs over the Outeniqua Mountains to Oudtshoorn and flies the Garden Route proper: the Wilderness lakes, the Knysna Heads, Plettenberg Bay, the gorges of Tsitsikamma and the surf of Jeffreys Bay. Port Elizabeth is the other end of the country's first airmail route. In November 1917 Major Allister Miller flew a BE.2e there from Cape Town with copies of the *Cape Times*; his Union Airways, based in Port Elizabeth, opened regular service with a Cape Town–Port Elizabeth mail flight on 26 August 1929 and was taken over by the government in 1934 as South African Airways.\n\nThe return runs inland: up the Sundays River past Addo to Graaff-Reinet and the Valley of Desolation, across the Great Karoo to Beaufort West, birthplace of the heart surgeon Christiaan Barnard, and on to Prince Albert. From there it crosses the Swartberg Pass, flies west down the Little Karoo past Ladismith and Montagu to the Breede River valley, and comes home over Ceres, Bain's Kloof and Franschhoek.\n\nExpect strong south-easterly winds in summer, sea fog on the coast, heat over the Karoo and mountains close to most legs. Fly the mountain legs only in good weather.",
+    "uk": "Цей тур — коло довкола південного Капу: узбережжям від виноробних долин за Кейптауном до затоки Алгоа, лінією, якою понад століття тому пролетіла перша південноафриканська авіапошта, і назад через Кару та гірські перевали.\n\nВін починається в Стелленбосі, завертає на північ над Паарлом до лагуни Лангебан і повертається вниз атлантичним берегом повз острови Дассен і Роббен до Столової затоки. У березні 1920 року до Кейптауна прибули П'єр ван Райнвелд і Квінтін Бренд, завершивши перший переліт із Британії до Південної Африки: дорогою вони розбили два «Вікерси Вімі» й закінчили шлях на DH.9 з назвою *Voortrekker*; у лютому 1926 року тут приземлився Алан Кобем на своєму DH.50, завершивши розвідувальний переліт із Лондона.\n\nДалі маршрут огинає мис Доброї Надії, який 1488 року обігнув Бартоломеу Діаш, перетинає Оверберґ до Моссел-Бею, де Діаш висадився того ж року, піднімається над горами Аутеніква до Аудтсгорна й пролітає власне Садову дорогу: озера Вілдернес, скелі Найсни, Плеттенберг-Бей, ущелини Цицикамми та прибій Джефріс-Бею. Порт-Елізабет — другий кінець першого авіапоштового маршруту країни. У листопаді 1917 року майор Аллістер Міллер прилетів сюди з Кейптауна на BE.2e з примірниками газети *Cape Times*; його Union Airways зі штаб-квартирою в Порт-Елізабеті 26 серпня 1929 року відкрила регулярне сполучення поштовим рейсом Кейптаун — Порт-Елізабет, а 1934 року держава перебрала компанію як South African Airways.\n\nПовернення йде вглиб суходолу: долиною річки Сандейс повз Аддо до Грааф-Рейнета й Долини Безлюддя, через Велике Кару до Бофорт-Веста, батьківщини кардіохірурга Крістіана Барнарда, і далі до Принс-Альберта. Звідти маршрут перетинає перевал Свартберг, летить на захід Малим Кару повз Ледісміт і Монтегю до долини річки Бреде й повертається додому над Сересом, перевалом Бейнс-Клоф і Франсгуком.\n\nГотуйтеся до сильного південно-східного вітру влітку, морського туману на узбережжі, спеки над Кару й гір поруч на більшості етапів. Гірські етапи летіть лише в добру погоду."
+  },
+  "legs": [
+    {
+      "from": "FASH",
+      "to": "FASD",
+      "via": [
+        {
+          "name": {
+            "en": "Afrikaans Language Monument, Paarl",
+            "uk": "Пам'ятник мові африкаанс, Паарл"
+          },
+          "lat": -33.7656,
+          "lon": 18.9425,
+          "q": "Q385577"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Paarl and the Swartland.** Stellenbosch airfield lies among vineyards south-west of the old university town, with the Hottentots-Holland and Jonkershoek mountains to the east. The route runs north along the Berg River valley to Paarl, where the pale concrete spires of the Afrikaans Language Monument, inaugurated in 1975, stand on the slope of Paarl Mountain beside its great granite domes. Beyond Paarl the wine farms give way to the open wheat country of the Swartland around Malmesbury, and the land falls gently towards the Atlantic and the wide inlet of Saldanha Bay.\n\n*Navigation:* depart Stellenbosch to the north, staying east of the Cape Town terminal area, and follow the R44 and the Berg River to Paarl. Pass the monument on the eastern side of Paarl Mountain, then head north-west over Malmesbury to Saldanha. Cruise 3,000 ft, at least 1,500 ft above the towns. Saldanha Vredenburg has a 1,419 m paved runway close to the bay; expect a strong southerly wind in summer.",
+        "uk": "**Етап 1 — Паарл і Свартланд.** Аеродром Стелленбос лежить серед виноградників на південний захід від старого університетського міста, зі сходу підносяться гори Готтентотс-Голланд і Йонкерсгук. Маршрут іде на північ долиною річки Берг до Паарла, де на схилі гори Паарл поруч із її величезними гранітними куполами стоять світлі бетонні шпилі пам'ятника мові африкаанс, відкритого 1975 року. За Паарлом виноробні господарства поступаються відкритим пшеничним полям Свартланду довкола Малмсбері, а земля полого спускається до Атлантики й широкої затоки Салданья.\n\n*Навігація:* вилітайте зі Стелленбоса на північ, тримаючись східніше від термінального району Кейптауна, і йдіть уздовж траси R44 та річки Берг до Паарла. Пройдіть пам'ятник зі східного боку гори Паарл, тоді беріть на північний захід над Малмсбері до Салданьї. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами. Салданья-Вреденбург має смугу 1419 м із твердим покриттям біля самої затоки; влітку зважайте на сильний південний вітер."
+      }
+    },
+    {
+      "from": "FASD",
+      "to": "FAYP",
+      "via": [
+        {
+          "name": {
+            "en": "Langebaan Lagoon",
+            "uk": "Лагуна Лангебан"
+          },
+          "lat": -33.15,
+          "lon": 18.05
+        },
+        {
+          "name": {
+            "en": "Dassen Island",
+            "uk": "Острів Дассен"
+          },
+          "lat": -33.425,
+          "lon": 18.085
+        },
+        {
+          "name": {
+            "en": "Robben Island",
+            "uk": "Острів Роббен"
+          },
+          "lat": -33.8067,
+          "lon": 18.3664
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The West Coast and Table Bay.** Saldanha Bay is one of the largest natural harbours on the African coast, and its southern arm becomes the long turquoise Langebaan Lagoon, the heart of the West Coast National Park. South of it a low shore of dunes and fynbos runs past Yzerfontein to Dassen Island, a flat rock known for its colony of African penguins. Ahead, Table Mountain rises above the sea, and in Table Bay lies Robben Island, a former prison island and now a UNESCO World Heritage Site. On the mainland to the left you pass the domes of the Koeberg nuclear power station and the beach of Bloubergstrand.\n\n*Navigation:* follow the lagoon south, then the coast to Dassen Island and on to Robben Island, staying offshore. Cruise 2,000 ft over the water; contact Cape Town approach before entering Table Bay. Ysterplaat is an air force base on the shore of Table Bay with a 1,586 m paved runway inside the Cape Town control zone.",
+        "uk": "**Етап 2 — Західне узбережжя й Столова затока.** Салданья — одна з найбільших природних гаваней африканського узбережжя, а її південний рукав переходить у довгу бірюзову лагуну Лангебан, серце національного парку Західного узбережжя. На південь від неї низький берег дюн і фінбошу тягнеться повз Ейзерфонтейн до острова Дассен — пласкої скелі, відомої колонією африканських пінгвінів. Попереду над морем підноситься Столова гора, а в Столовій затоці лежить острів Роббен — колишній острів-в'язниця, нині об'єкт Світової спадщини ЮНЕСКО. На суходолі ліворуч ви минете куполи АЕС Коберг і пляж Блаубергстранд.\n\n*Навігація:* ідіть уздовж лагуни на південь, тоді берегом до острова Дассен і далі до Роббена, тримаючись над морем. Крейсерська висота 2000 футів над водою; перед входом у Столову затоку зв'яжіться з підходом Кейптауна. Істерплат — база ВПС на березі Столової затоки зі смугою 1586 м із твердим покриттям у контрольованій зоні Кейптауна."
+      }
+    },
+    {
+      "from": "FAYP",
+      "to": "FASX",
+      "via": [
+        {
+          "name": {
+            "en": "Cape of Good Hope",
+            "uk": "Мис Доброї Надії"
+          },
+          "lat": -34.3568,
+          "lon": 18.474
+        },
+        {
+          "name": {
+            "en": "Cape Hangklip",
+            "uk": "Мис Гангкліп"
+          },
+          "lat": -34.387,
+          "lon": 18.829
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Cape of Good Hope.** Table Mountain, Devil's Peak and Lion's Head stand right above the city, and the Twelve Apostles run south along the Atlantic shore to Hout Bay and the cliff road of Chapman's Peak. The peninsula ends in the Cape of Good Hope and Cape Point with its lighthouse, the cape that Bartolomeu Dias rounded in 1488 and Vasco da Gama passed on his way to India in 1497. From there the route crosses the mouth of False Bay to Cape Hangklip and heads east over the Overberg, a rolling country of wheat fields below the mountains, to Swellendam, one of the oldest towns in the country.\n\n*Navigation:* leave Table Bay to the south-west along the Atlantic side of the peninsula, keeping clear of Table Mountain's cloud and downdraughts. Round Cape Point, cross False Bay to Hangklip, then fly east-north-east along the Riviersonderend valley. Cruise 3,500 ft. Swellendam's paved runway is 1,004 m long; the Langeberg mountains rise just north of the field.",
+        "uk": "**Етап 3 — Мис Доброї Надії.** Столова гора, Диявольський пік і Лев'яча Голова стоять просто над містом, а гребінь Дванадцяти Апостолів тягнеться на південь атлантичним берегом до Гаут-Бею й скельної дороги Чепменс-Пік. Півострів закінчується мисом Доброї Надії та мисом Кейп-Пойнт із маяком — цей мис 1488 року обігнув Бартоломеу Діаш, а 1497 року минув Васко да Гама на шляху до Індії. Звідти маршрут перетинає гирло Фолс-Бею до мису Гангкліп і бере на схід над Оверберґом — хвилястим краєм пшеничних полів під горами — до Свеллендама, одного з найстаріших міст країни.\n\n*Навігація:* виходьте зі Столової затоки на південний захід уздовж атлантичного боку півострова, тримаючись подалі від хмари над Столовою горою та низхідних потоків. Обійдіть Кейп-Пойнт, перетніть Фолс-Бей до Гангкліпа, далі летіть на схід-північний схід долиною Рівірсондеренд. Крейсерська висота 3500 футів. Смуга Свеллендама має тверде покриття й довжину 1004 м; одразу на північ від аеродрому підносяться гори Лангеберг."
+      }
+    },
+    {
+      "from": "FASX",
+      "to": "XFA000T",
+      "via": [
+        {
+          "name": {
+            "en": "Mouth of the Breede River",
+            "uk": "Гирло річки Бреде"
+          },
+          "lat": -34.4,
+          "lon": 20.84
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Breede River.** From Swellendam the route follows the Breede River south through farmland and low hills to its mouth between the villages of Witsand and Port Beaufort, where the river widens into a broad estuary before meeting the Indian Ocean. Cape Agulhas, the southernmost point of Africa, lies about 30 NM to the south-west, out of sight beyond the coastal plain. East of the river mouth the shore becomes a long line of white dunes and limestone cliffs, with few roads, to the holiday town of Stilbaai at the mouth of the Goukou River.\n\n*Navigation:* follow the Breede River downstream to its mouth, then the coast east to Stilbaai. Cruise 2,000 ft along the shore, at least 1,500 ft above the villages. Stilbaai's runway is 888 m and unpaved, inland of the town; check the wind, which is often strong across the coast.",
+        "uk": "**Етап 4 — Річка Бреде.** Від Свеллендама маршрут іде вздовж річки Бреде на південь через угіддя й низькі пагорби до її гирла між селищами Вітсанд і Порт-Бофорт, де річка розливається широким лиманом, перш ніж зустрітися з Індійським океаном. Мис Агульяс, найпівденніша точка Африки, лежить приблизно за 30 морських миль на південний захід, за прибережною рівниною. На схід від гирла берег стає довгою смугою білих дюн і вапнякових круч майже без доріг — аж до курортного Стілбаю в гирлі річки Гаукау.\n\n*Навігація:* ідіть за течією Бреде до гирла, тоді берегом на схід до Стілбаю. Крейсерська висота 2000 футів уздовж берега, щонайменше 1500 футів над селищами. Смуга Стілбаю — 888 м без твердого покриття, у глибині суходолу від міста; перевірте вітер, який тут часто сильний і бічний."
+      }
+    },
+    {
+      "from": "XFA000T",
+      "to": "FAMO",
+      "via": [
+        {
+          "name": {
+            "en": "Pinnacle Point",
+            "uk": "Піннакл-Пойнт"
+          },
+          "lat": -34.207,
+          "lon": 22.09
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Mossel Bay.** The coast east of Stilbaai is a line of cliffs, sandy bays and the wide curve of Vleesbaai. Near Pinnacle Point, just west of Mossel Bay, caves in the sea cliffs have yielded some of the oldest evidence of modern human behaviour, from people who lived on shellfish here more than 100,000 years ago. Mossel Bay itself is where Bartolomeu Dias came ashore in 1488, the first known European landing on this coast; the Dias Museum keeps a full-size replica of his caravel, and the old milkwood known as the Post Office Tree recalls the sailors who left letters here for passing ships.\n\n*Navigation:* follow the coast east past Vleesbaai to Pinnacle Point and the Cape St Blaize lighthouse on the point of Mossel Bay. Cruise 2,000 ft, at least 1,500 ft above the town. The aerodrome lies north of the town with a 1,142 m paved runway; watch for the gas refinery and its stacks on the western side of the bay.",
+        "uk": "**Етап 5 — Моссел-Бей.** Узбережжя на схід від Стілбаю — це смуга круч, піщаних бухт і широкої дуги Флісбаю. Біля Піннакл-Пойнта, трохи на захід від Моссел-Бею, у печерах морських скель знайшли одні з найдавніших свідчень поведінки сучасної людини — від людей, які жили тут із молюсків понад 100 000 років тому. А в самому Моссел-Беї 1488 року зійшов на берег Бартоломеу Діаш — це перша відома висадка європейців на цьому узбережжі. Музей Діаша зберігає повнорозмірну копію його каравели, а старе молочне дерево, відоме як «Дерево-пошта», нагадує про моряків, що залишали тут листи для кораблів, які пропливали повз.\n\n*Навігація:* ідіть берегом на схід повз Флісбай до Піннакл-Пойнта й маяка Кейп-Сент-Блейз на мисі Моссел-Бею. Крейсерська висота 2000 футів, щонайменше 1500 футів над містом. Аеродром — на північ від міста, смуга 1142 м із твердим покриттям; зважайте на газовий завод і його труби на західному боці затоки."
+      }
+    },
+    {
+      "from": "FAMO",
+      "to": "FAOH",
+      "via": [
+        {
+          "name": {
+            "en": "Robinson Pass",
+            "uk": "Перевал Робінсона"
+          },
+          "lat": -33.88,
+          "lon": 22.03
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Over the Outeniqua to Oudtshoorn.** This short leg leaves the coast and climbs north over the Outeniqua Mountains, the first of the Cape Fold ranges, by the line of the Robinson Pass road. On the far side the green coastal belt gives way to the dry Little Karoo, a long valley between the Outeniqua and the Swartberg. Oudtshoorn in its centre grew rich in the ostrich-feather boom of the late 19th and early 20th centuries, and the sandstone \"feather palaces\" of the farmers still stand in the town; ostrich farms spread over the valley floor around it.\n\n*Navigation:* climb out of Mossel Bay to the north and follow the R328 over the Robinson Pass; the ridge reaches about 5,000 ft east and west of the road, so cross at 6,000 ft or more and only with the tops clear of cloud. Descend over the Little Karoo to Oudtshoorn. The aerodrome lies south of the town with a 1,708 m paved runway; expect heat and turbulence in summer afternoons.",
+        "uk": "**Етап 6 — Через Аутеніква до Аудтсгорна.** Цей короткий етап залишає узбережжя й піднімається на північ над горами Аутеніква, першим із пасм Капських складчастих гір, лінією дороги через перевал Робінсона. По той бік зелена прибережна смуга поступається сухому Малому Кару — довгій долині між Аутеніквою та Свартбергом. Аудтсгорн у її центрі розбагатів на страусовому пір'ї наприкінці XIX — на початку XX століття, і пісковикові «пір'яні палаци» фермерів досі стоять у місті, а страусині ферми вкривають дно долини довкола.\n\n*Навігація:* після зльоту з Моссел-Бею беріть на північ і йдіть уздовж траси R328 через перевал Робінсона; хребет на схід і на захід від дороги сягає близько 5000 футів, тож перетинайте його на 6000 футів або вище й лише тоді, коли вершини вільні від хмар. Знижуйтеся над Малим Кару до Аудтсгорна. Аеродром — на південь від міста, смуга 1708 м із твердим покриттям; улітку після полудня зважайте на спеку й турбулентність."
+      }
+    },
+    {
+      "from": "FAOH",
+      "to": "FAPG",
+      "via": [
+        {
+          "name": {
+            "en": "Outeniqua Pass",
+            "uk": "Перевал Аутеніква"
+          },
+          "lat": -33.885,
+          "lon": 22.41
+        },
+        {
+          "name": {
+            "en": "Wilderness",
+            "uk": "Вілдернес"
+          },
+          "lat": -33.995,
+          "lon": 22.58
+        },
+        {
+          "name": {
+            "en": "Knysna Heads",
+            "uk": "Скелі Найсна-Гедс"
+          },
+          "lat": -34.084,
+          "lon": 23.061
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Garden Route.** The route returns to the coast through the Outeniqua Pass, with the town of George spread below the mountains on the far side. Then the Garden Route proper begins: the beach and river lagoon of Wilderness, a chain of coastal lakes behind the dunes, and the forested hills that run east to Knysna. The Knysna lagoon opens to the sea through the Heads, two sandstone cliffs with a narrow and notoriously difficult channel between them. Behind the town lies the largest indigenous forest in South Africa, once worked for yellowwood and stinkwood. The leg ends at Plettenberg Bay, a wide sandy bay closed in the south by the Robberg peninsula.\n\n*Navigation:* follow the N12 south through the Outeniqua Pass at 5,500 ft or more, stay clear of George's control zone, then descend along the coast over Wilderness and the lakes to Knysna. Cruise 2,500 ft along the coast, at least 1,500 ft above the towns. Plettenberg Bay has a 1,244 m paved runway on a plateau west of the town.",
+        "uk": "**Етап 7 — Садова дорога.** Маршрут повертається до узбережжя через перевал Аутеніква, а по той бік під горами розкинулося місто Джордж. Тут починається власне Садова дорога: пляж і річкова лагуна Вілдернес, ланцюг прибережних озер за дюнами й лісисті пагорби, що тягнуться на схід до Найсни. Лагуна Найсни виходить до моря крізь Гедс — дві пісковикові скелі з вузьким і сумнозвісно складним проходом між ними. За містом лежить найбільший природний ліс Південної Африки, де колись рубали жовте дерево й смердюче дерево. Етап закінчується в Плеттенберг-Беї — широкій піщаній затоці, яку з півдня замикає півострів Робберг.\n\n*Навігація:* ідіть уздовж траси N12 на південь через перевал Аутеніква на 5500 футах або вище, оминіть контрольовану зону Джорджа, тоді знижуйтеся вздовж берега над Вілдернесом і озерами до Найсни. Крейсерська висота 2500 футів уздовж узбережжя, щонайменше 1500 футів над містами. Плеттенберг-Бей має смугу 1244 м із твердим покриттям на плато на захід від міста."
+      }
+    },
+    {
+      "from": "FAPG",
+      "to": "XFA000Z",
+      "via": [
+        {
+          "name": {
+            "en": "Robberg Peninsula",
+            "uk": "Півострів Робберг"
+          },
+          "lat": -34.103,
+          "lon": 23.399
+        },
+        {
+          "name": {
+            "en": "Bloukrans Bridge",
+            "uk": "Міст Блаукранс"
+          },
+          "lat": -33.9677,
+          "lon": 23.6467
+        },
+        {
+          "name": {
+            "en": "Storms River Mouth",
+            "uk": "Гирло річки Стормс"
+          },
+          "lat": -34.021,
+          "lon": 23.896
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Tsitsikamma.** The rocky finger of Robberg, a nature reserve with seal colonies and Stone Age caves, points out to sea south of Plettenberg Bay. Eastward the coastal plateau is cut by deep river gorges. The Bloukrans Bridge carries the N2 high over one of them in a single concrete arch, and its 216 m bungee jump is among the highest in the world. Beyond it the Tsitsikamma National Park protects the forest and the rocky shore; at Storms River Mouth a suspension bridge crosses the river where it leaves its gorge. Past the park the land flattens into farmland and dunes as far as the point of Cape St Francis.\n\n*Navigation:* round Robberg, then fly along the coast east, with the N2 and its bridges a little inland and the Tsitsikamma mountains beyond. Cruise 2,500 ft; the gorges can be turbulent in a strong wind. St Francis Field lies near the village of St Francis Bay with an 1,099 m unpaved runway.",
+        "uk": "**Етап 8 — Цицикамма.** Скелястий палець Робберга — заповідника з колоніями тюленів і печерами кам'яної доби — тягнеться в море на південь від Плеттенберг-Бею. Далі на схід прибережне плато розтинають глибокі річкові ущелини. Міст Блаукранс переносить трасу N2 високо над однією з них єдиною бетонною аркою, а його банджі-стрибок завглибшки 216 м — один із найвищих у світі. За ним національний парк Цицикамма охороняє ліс і скелястий берег; у гирлі річки Стормс підвісний міст перекинуто там, де річка виходить зі своєї ущелини. За парком земля вирівнюється в угіддя й дюни аж до мису Сент-Френсіс.\n\n*Навігація:* обійдіть Робберг, тоді летіть уздовж берега на схід; траса N2 з мостами — трохи вглиб суходолу, а за нею гори Цицикамма. Крейсерська висота 2500 футів; у сильний вітер над ущелинами може трясти. Аеродром Сент-Френсіс біля селища Сент-Френсіс-Бей має смугу 1099 м без твердого покриття."
+      }
+    },
+    {
+      "from": "XFA000Z",
+      "to": "FAPE",
+      "via": [
+        {
+          "name": {
+            "en": "Cape St Francis",
+            "uk": "Мис Сент-Френсіс"
+          },
+          "lat": -34.2125,
+          "lon": 24.836
+        },
+        {
+          "name": {
+            "en": "Jeffreys Bay",
+            "uk": "Джефріс-Бей"
+          },
+          "lat": -34.05,
+          "lon": 24.92
+        },
+        {
+          "name": {
+            "en": "Cape Recife",
+            "uk": "Мис Ресіфі"
+          },
+          "lat": -34.03,
+          "lon": 25.7
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Algoa Bay and Port Elizabeth.** The tall white lighthouse at Seal Point marks Cape St Francis. North of it the town of Jeffreys Bay is famous among surfers for the long right-hand waves of Supertubes. The route then follows the curve of St Francis Bay, past the dunes and the mouth of the Gamtoos River, to Cape Recife at the southern entrance of Algoa Bay. Port Elizabeth, officially Gqeberha since 2021, grew from the landing of the British settlers of 1820. It was the home of Union Airways, and the end of the first airmail flights from Cape Town in 1917 and 1929.\n\n*Navigation:* follow the coast north-east from Cape St Francis to Jeffreys Bay and on around St Francis Bay to Cape Recife, then turn north into Algoa Bay. Cruise 2,000 ft; contact Port Elizabeth approach in good time. Port Elizabeth airport lies south of the city centre with a 1,973 m paved runway; expect a strong crosswind on windy days.",
+        "uk": "**Етап 9 — Затока Алгоа й Порт-Елізабет.** Високий білий маяк на Сіл-Пойнті позначає мис Сент-Френсіс. На північ від нього місто Джефріс-Бей відоме серед серферів довгими правими хвилями Супертьюбс. Далі маршрут іде дугою затоки Сент-Френсіс повз дюни й гирло річки Гамтус до мису Ресіфі при південному вході до затоки Алгоа. Порт-Елізабет, офіційно Гкеберга з 2021 року, виріс із висадки британських поселенців 1820 року. Тут була домівка Union Airways і кінцева точка перших авіапоштових рейсів із Кейптауна 1917 і 1929 років.\n\n*Навігація:* ідіть берегом на північний схід від мису Сент-Френсіс до Джефріс-Бею й далі довкола затоки Сент-Френсіс до мису Ресіфі, тоді повертайте на північ у затоку Алгоа. Крейсерська висота 2000 футів; завчасно зв'яжіться з підходом Порт-Елізабета. Аеропорт — на південь від центру міста, смуга 1973 м із твердим покриттям; у вітряні дні зважайте на сильний бічний вітер."
+      }
+    },
+    {
+      "from": "FAPE",
+      "to": "FAGR",
+      "via": [
+        {
+          "name": {
+            "en": "Darlington Dam",
+            "uk": "Водосховище Дарлінгтон"
+          },
+          "lat": -33.2062,
+          "lon": 25.1487,
+          "q": "Q1166375"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Sundays River valley to Graaff-Reinet.** The return to the Cape turns inland. North of Port Elizabeth the route crosses the citrus orchards of the Sundays River valley; Addo Elephant National Park, founded in 1931 to protect the last elephants of the Eastern Cape, lies just to the east. Beyond the hills of the Zuurberg the river is held back by Darlington Dam, and the land opens into the dry plains of the Camdeboo. Graaff-Reinet, founded in 1786 and one of the oldest towns in South Africa, stands in a loop of the Sundays River below the Sneeuberg, surrounded by Camdeboo National Park.\n\n*Navigation:* head north-west from Port Elizabeth over the Sundays River valley to Darlington Dam, then follow the river upstream to Graaff-Reinet. Cruise 5,500 ft over the Zuurberg and the rising Karoo. The aerodrome lies at about 2,600 ft with a 1,500 m paved runway; the Sneeuberg rises steeply north of the town, so stay south of it in cloud.",
+        "uk": "**Етап 10 — Долиною Сандейс до Грааф-Рейнета.** Повернення до Капу йде вглиб суходолу. На північ від Порт-Елізабета маршрут перетинає цитрусові сади долини річки Сандейс; трохи на схід лежить Національний парк слонів Аддо, заснований 1931 року, щоб уберегти останніх слонів Східного Капу. За пагорбами Зюрберга річку перегороджує водосховище Дарлінгтон, і далі відкриваються сухі рівнини Камдебу. Грааф-Рейнет, заснований 1786 року й один із найстаріших міст Південної Африки, стоїть у петлі річки Сандейс під горами Снеуберг, оточений Національним парком Камдебу.\n\n*Навігація:* від Порт-Елізабета беріть на північний захід над долиною Сандейс до водосховища Дарлінгтон, тоді йдіть угору за течією до Грааф-Рейнета. Крейсерська висота 5500 футів над Зюрбергом і дедалі вищим Кару. Аеродром лежить на висоті близько 2600 футів, смуга 1500 м із твердим покриттям; на північ від міста круто здіймається Снеуберг, тож за хмарності тримайтеся південніше."
+      }
+    },
+    {
+      "from": "FAGR",
+      "to": "FABW",
+      "via": [
+        {
+          "name": {
+            "en": "Valley of Desolation",
+            "uk": "Долина Безлюддя"
+          },
+          "lat": -32.28,
+          "lon": 24.48
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Valley of Desolation and the Great Karoo.** Just west of Graaff-Reinet, in Camdeboo National Park, the Valley of Desolation is a cliff of tall dolerite columns high above the plains of the Camdeboo. From there the route crosses the Great Karoo, a semi-desert of flat-topped hills, dry riverbeds, wind pumps and sheep farms spread far apart, past the small town of Aberdeen. Beaufort West, founded in 1818, is the largest town of the Central Karoo. The heart surgeon Christiaan Barnard, who performed the world's first human heart transplant in Cape Town in 1967, was born here in 1922.\n\n*Navigation:* make a pass along the cliffs of the Valley of Desolation, keeping clear of the rock walls, then take up a heading west; the R61 leads past Aberdeen toward Beaufort West. Cruise 5,500 ft over the plain. Beaufort West lies at about 2,900 ft below the Nuweveld Mountains with a 1,473 m paved runway; expect heat and turbulence in summer afternoons.",
+        "uk": "**Етап 11 — Долина Безлюддя й Велике Кару.** Одразу на захід від Грааф-Рейнета, у Національному парку Камдебу, Долина Безлюддя — це урвище з високих стовпів долериту над рівнинами Камдебу. Звідти маршрут перетинає Велике Кару — напівпустелю зі столоподібних пагорбів, сухих річищ, вітряних насосів і далеко розкиданих овечих ферм — повз містечко Абердин. Бофорт-Вест, заснований 1818 року, — найбільше місто Центрального Кару. Тут 1922 року народився кардіохірург Крістіан Барнард, який 1967 року в Кейптауні провів першу у світі пересадку людського серця.\n\n*Навігація:* пройдіть уздовж урвищ Долини Безлюддя, тримаючись подалі від скельних стін, тоді беріть курс на захід; траса R61 веде повз Абердин до Бофорт-Веста. Крейсерська висота 5500 футів над рівниною. Бофорт-Вест лежить на висоті близько 2900 футів під горами Нювефелд, смуга 1473 м із твердим покриттям; улітку після полудня зважайте на спеку й турбулентність."
+      }
+    },
+    {
+      "from": "FABW",
+      "to": "FAPC",
+      "via": [
+        {
+          "name": {
+            "en": "Karoo National Park",
+            "uk": "Національний парк Кару"
+          },
+          "lat": -32.33,
+          "lon": 22.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Nuweveld Mountains to Prince Albert.** Out of Beaufort West the route first passes the Karoo National Park, where the Nuweveld Mountains rise in layered terraces of sandstone and dark dolerite above the plain, a protected sample of the Great Karoo with its plains game and hardy shrubs. Then it turns south-west across the open plain toward the long wall of the Swartberg. Prince Albert, a small town of whitewashed Karoo and Cape Dutch houses, lies in a green strip of orchards and gardens at the northern foot of the mountains, watered by streams from the Swartberg.\n\n*Navigation:* climb out to the west along the foot of the Nuweveld escarpment past the park, then turn south-west over the plain to Prince Albert. Cruise 5,500 ft. The Swartberg rises to more than 6,500 ft just south of the field, so approach from the north. Prince Albert has a 1,412 m unpaved runway.",
+        "uk": "**Етап 12 — Від гір Нювефелд до Принс-Альберта.** Після зльоту з Бофорт-Веста маршрут спершу минає Національний парк Кару, де гори Нювефелд здіймаються над рівниною терасами пісковику й темного долериту — заповідний куточок Великого Кару з його антилопами й витривалими чагарниками. Тоді він повертає на південний захід через відкриту рівнину до довгої стіни Свартберга. Принс-Альберт, невелике місто білених будинків у стилі Кару й капської голландської архітектури, лежить у зеленій смузі садів і городів біля північного підніжжя гір, яку напувають потоки зі Свартберга.\n\n*Навігація:* набирайте висоту на захід уздовж підніжжя уступу Нювефелд повз парк, тоді беріть на південний захід над рівниною до Принс-Альберта. Крейсерська висота 5500 футів. Одразу на південь від аеродрому Свартберг здіймається понад 6500 футів, тож заходьте з півночі. У Принс-Альберті смуга 1412 м без твердого покриття."
+      }
+    },
+    {
+      "from": "FAPC",
+      "to": "FARS",
+      "via": [
+        {
+          "name": {
+            "en": "Swartberg Pass",
+            "uk": "Перевал Свартберг"
+          },
+          "lat": -33.3497,
+          "lon": 22.0536
+        },
+        {
+          "name": {
+            "en": "Ladismith and Towerkop",
+            "uk": "Ледісміт і гора Тауеркоп"
+          },
+          "lat": -33.49,
+          "lon": 21.27
+        },
+        {
+          "name": {
+            "en": "Montagu",
+            "uk": "Монтегю"
+          },
+          "lat": -33.79,
+          "lon": 20.12
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Over the Swartberg and down the Little Karoo to Robertson.** Leaving Prince Albert, the route crosses the Swartberg by the line of the Swartberg Pass, a gravel road built by Thomas Bain with convict labour in the 1880s; the folded red and ochre rock of the range is part of the Cape Floral Region World Heritage Site. South of the pass it turns west down the Little Karoo, past Ladismith below the split summit of Towerkop, and over the vineyards and orchards of the Route 62 towns to Montagu at the head of the Cogmanskloof gorge. Robertson lies in the Breede River valley among vineyards.\n\n*Navigation:* climb before the Swartberg: the pass is at about 5,200 ft and the peaks beside it are higher, so cross at 7,500 ft and only with the tops clear. Then descend to 5,500 ft and fly west along the Little Karoo between the Klein Swartberg to the north and the Langeberg to the south, over Ladismith and Montagu. Robertson has a 1,501 m paved runway.",
+        "uk": "**Етап 13 — Через Свартберг і Малим Кару до Робертсона.** Після Принс-Альберта маршрут перетинає Свартберг лінією перевалу Свартберг — ґрунтової дороги, яку у 1880-х роках проклав Томас Бейн силами в'язнів; зім'яті в складки червоні й охристі скелі хребта входять до об'єкта Світової спадщини «Капський флористичний регіон». На південь від перевалу маршрут повертає на захід Малим Кару, повз Ледісміт під роздвоєною вершиною Тауеркопа, над виноградниками й садами містечок Дороги 62 до Монтегю біля входу в ущелину Когманс-Клоф. Робертсон лежить серед виноградників у долині річки Бреде.\n\n*Навігація:* наберіть висоту перед Свартбергом: перевал лежить на висоті близько 5200 футів, а вершини обабіч вищі, тож перетинайте його на 7500 футів і лише тоді, коли вершини вільні від хмар. Тоді знижуйтеся до 5500 футів і летіть на захід Малим Кару між Малим Свартбергом на півночі й Лангебергом на півдні, над Ледісмітом і Монтегю. У Робертсоні смуга 1501 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "FARS",
+      "to": "FACE",
+      "via": [
+        {
+          "name": {
+            "en": "Worcester",
+            "uk": "Вустер"
+          },
+          "lat": -33.646,
+          "lon": 19.448
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Breede River valley to Ceres.** Down the Breede River valley the route reaches Worcester, the largest town of the valley, founded in 1820 and home of the Karoo Desert National Botanical Garden. To the east the Hex River Mountains rise to the Matroosberg, one of the highest peaks of the Western Cape, often white with snow in winter. North of Worcester the route crosses into the high basin of the Warm Bokkeveld, where Ceres lies among orchards, ringed by mountains; the valley is one of South Africa's main fruit-growing districts, known above all for its apples and pears.\n\n*Navigation:* follow the Breede River and the R60 north-west to Worcester, then turn north toward Ceres. Cruise 6,000 ft and cross the ridge between Worcester and Ceres only with the tops clear. The Ceres valley floor lies at about 2,000 ft with mountains close on every side; the aerodrome has a 1,499 m unpaved runway.",
+        "uk": "**Етап 14 — Долиною Бреде до Сереса.** Униз долиною річки Бреде маршрут доходить до Вустера — найбільшого міста долини, заснованого 1820 року, де розташований Національний ботанічний сад пустелі Кару. На схід здіймаються гори Гекс-Рівер із вершиною Матрусберг, однією з найвищих у Західному Капі, узимку часто білою від снігу. На північ від Вустера маршрут перетинає гори до високої улоговини Варм-Боккевелд, де серед садів, в оточенні гір, лежить Серес; долина — один із головних плодових районів Південної Африки, відомий передусім яблуками й грушами.\n\n*Навігація:* ідіть уздовж річки Бреде й траси R60 на північний захід до Вустера, тоді повертайте на північ до Сереса. Крейсерська висота 6000 футів; хребет між Вустером і Сересом перетинайте лише тоді, коли вершини вільні від хмар. Дно долини Сереса лежить на висоті близько 2000 футів, гори підступають з усіх боків; на аеродромі смуга 1499 м без твердого покриття."
+      }
+    },
+    {
+      "from": "FACE",
+      "to": "FASH",
+      "via": [
+        {
+          "name": {
+            "en": "Bain's Kloof Pass",
+            "uk": "Перевал Бейнс-Клоф"
+          },
+          "lat": -33.585,
+          "lon": 19.14
+        },
+        {
+          "name": {
+            "en": "Huguenot Monument, Franschhoek",
+            "uk": "Пам'ятник гугенотам, Франсгук"
+          },
+          "lat": -33.9133,
+          "lon": 19.1222
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Bain's Kloof and Franschhoek back to Stellenbosch.** The last leg closes the loop. Out of the Ceres basin the route crosses the mountains by Bain's Kloof Pass, built by Andrew Geddes Bain, Thomas Bain's father, and opened in 1853; the road winds down a narrow gorge to Wellington. South across the Drakenstein valley lies Franschhoek, settled by French Huguenot refugees from 1688; their monument with its three arches stands at the head of the town below the Franschhoek Pass. The final miles cross the vineyards between the Simonsberg and the Jonkershoek peaks back to Stellenbosch, where the tour began.\n\n*Navigation:* fly south-west from Ceres to Bain's Kloof and follow the pass down toward Wellington, then turn south over the Drakenstein valley to Franschhoek. The mountains beside the pass reach about 5,000 ft, so cruise 5,500 ft and descend over the valley. Stellenbosch has a short 853 m paved runway with mountains to the east; Cape Town's controlled airspace begins just to the west.",
+        "uk": "**Етап 15 — Через Бейнс-Клоф і Франсгук назад до Стелленбоса.** Останній етап замикає коло. Із улоговини Сереса маршрут перетинає гори перевалом Бейнс-Клоф, який проклав Ендрю Геддес Бейн, батько Томаса Бейна; дорогу відкрили 1853 року, і вона в'ється вниз вузькою ущелиною до Веллінгтона. На південь через долину Дракенстейн лежить Франсгук, заселений французькими біженцями-гугенотами з 1688 року; їхній пам'ятник із трьома арками стоїть на краю міста під перевалом Франсгук. Останні милі пролягають над виноградниками між горою Сімонсберг і вершинами Йонкерсгук назад до Стелленбоса, де тур почався.\n\n*Навігація:* від Сереса летіть на південний захід до Бейнс-Клофа й ідіть перевалом униз до Веллінгтона, тоді повертайте на південь над долиною Дракенстейн до Франсгука. Гори обабіч перевалу сягають близько 5000 футів, тож крейсерська висота 5500 футів, зниження — над долиною. У Стелленбосі коротка смуга 853 м із твердим покриттям, на схід — гори; одразу на захід починається контрольований простір Кейптауна."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Union_Airways",
+    "https://en.wikipedia.org/wiki/Allister_Miller",
+    "https://en.wikipedia.org/wiki/Alan_Cobham",
+    "https://www.theheritageportal.co.za/plaque/first-trans-africa-flight-1920"
+  ]
+}

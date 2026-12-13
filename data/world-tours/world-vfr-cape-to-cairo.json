@@ -1,0 +1,1256 @@
+{
+  "id": "world-vfr-cape-to-cairo",
+  "countries": ["ZA", "BW", "ZW", "MZ", "MW", "ZM", "TZ", "KE", "UG", "ET", "SD", "EG"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Cape to Cairo: Along the Imperial Airways Route",
+    "uk": "Від Кейптауна до Каїра: маршрутом Imperial Airways"
+  },
+  "summary": {
+    "en": "Fifty-eight legs from the Cape Winelands to Cairo, following the 1930s Imperial Airways line where small airfields allow: the Karoo, Kimberley, Johannesburg, Bulawayo, Harare, Malawi, Mbeya, Dodoma, Kilimanjaro, Nairobi, Lake Victoria and the source of the Nile, the Ethiopian highlands, Khartoum, Nubia and the temples of the Nile to the pyramids.",
+    "uk": "П’ятдесят вісім етапів від винного краю Капу до Каїра вздовж лінії Imperial Airways 1930-х років, де дозволяють невеликі аеродроми: Кару, Кімберлі, Йоганнесбург, Булавайо, Хараре, Малаві, Мбея, Додома, Кіліманджаро, Найробі, озеро Вікторія й витік Нілу, Ефіопське нагір’я, Хартум, Нубія та храми Нілу аж до пірамід."
+  },
+  "story": {
+    "en": "For a generation of travellers, \"Cape to Cairo\" was the great dream of African flying. The first to fly the whole way between London and Cape Town were Pierre van Ryneveld and Quintin Brand, who set out in February 1920 in the Vickers Vimy *Silver Queen*; after two Vimys were wrecked on the way, the second at Bulawayo, they finished in a de Havilland DH.9 and reached Cape Town on 20 March 1920. In 1925–26 Alan Cobham flew a DH.50 from London to Cape Town and back to survey an air route.\n\nImperial Airways opened the regular service in stages: the line from Cairo to Kisumu on Lake Victoria in 1931, then the full London–Cape Town airmail on 20 January 1932, with passengers from April. Night stops included Aswan, Khartoum, Juba and Mbeya; Kisumu, Nairobi, Moshi, Dodoma, Broken Hill, Salisbury and Johannesburg lay on the way. Passengers changed aircraft at Kisumu, from the big Handley Page HP.42s and Armstrong Whitworth Argosies of the north to the DH.66 Hercules and, from 1933, the Armstrong Whitworth Atalantas of the south. From 1937 Short Empire flying boats alighted on the Nile at places such as Luxor, Wadi Halfa, Khartoum and Kosti, and on Lake Victoria at Port Bell and Kisumu.\n\nThis tour flies the route northbound in 58 legs, close to the old line where small airfields allow: across the Karoo to Kimberley and Johannesburg's Rand Airport, through Botswana to Bulawayo and Harare, then by way of Cahora Bassa, Malawi and Zambia's Luangwa valley to Mbeya, Dodoma, Kilimanjaro, Nairobi, Kisumu and the source of the Nile at Jinja. Where Imperial Airways followed the White Nile through what is now South Sudan, the tour turns through northern Kenya and the Ethiopian highlands and follows the Blue Nile to Khartoum, then the Nile through Nubia and Upper Egypt to the pyramids of Cairo.\n\nExpect long legs between remote fields, several over 130 NM; high airports in East Africa and Ethiopia; heat and dust in Sudan; and controlled airspace around the capitals. Plan fuel and border formalities with care.",
+    "uk": "Для цілого покоління мандрівників «від Кейптауна до Каїра» було великою мрією африканської авіації. Першими весь шлях між Лондоном і Кейптауном пролетіли Пірр ван Рейневелд і Квінтін Бренд: вони вирушили в лютому 1920 року на «Віккерсі Вімі» *Silver Queen*, а коли дорогою розбили дві «Вімі», другу — у Булавайо, завершили переліт на «Де Гевілленді DH.9» й 20 березня 1920 року прибули до Кейптауна. У 1925–1926 роках Алан Кобем пролетів на DH.50 з Лондона до Кейптауна й назад, щоб розвідати повітряний маршрут.\n\nImperial Airways відкривала регулярне сполучення поетапно: 1931 року — лінію з Каїра до Кісуму на озері Вікторія, а 20 січня 1932 року — повну авіапошту Лондон — Кейптаун, з квітня й для пасажирів. Ночували в Асуані, Хартумі, Джубі й Мбеї; дорогою були Кісуму, Найробі, Моші, Додома, Брокен-Гілл, Солсбері та Йоганнесбург. У Кісуму пасажири пересідали з великих «Гендлі Пейдж HP.42» і «Армстронг Вітворт Аргосі» північної ділянки на DH.66 «Геркулес», а з 1933 року — на «Армстронг Вітворт Аталанта» південної. Від 1937 року літаючі човни «Шорт Емпайр» сідали на Ніл у таких місцях, як Луксор, Ваді-Хальфа, Хартум і Кості, а на озеро Вікторія — у Порт-Беллі й Кісуму.\n\nЦей тур пролітає маршрут із півдня на північ за 58 етапів, тримаючись старої лінії там, де дозволяють невеликі аеродроми: через Кару до Кімберлі й йоганнесбурзького аеропорту Ренд, через Ботсвану до Булавайо й Хараре, а далі повз Кахора-Басу, через Малаві й замбійську долину Луангви до Мбеї, Додоми, Кіліманджаро, Найробі, Кісуму й витоку Нілу в Джинджі. Там, де Imperial Airways летіла вздовж Білого Нілу через теперішній Південний Судан, тур повертає через північ Кенії та Ефіопське нагір’я, іде вздовж Блакитного Нілу до Хартума, а потім Нілом через Нубію й Верхній Єгипет до пірамід Каїра.\n\nЧекайте довгих етапів між віддаленими аеродромами, кілька з них довші за 130 миль; високогірних аеропортів у Східній Африці та Ефіопії; спеки й пилу в Судані; контрольованого простору довкола столиць. Ретельно плануйте пальне й прикордонні формальності."
+  },
+  "legs": [
+    {
+      "from": "FASH",
+      "to": "FACE",
+      "via": [
+        {
+          "name": {
+            "en": "Afrikaans Language Monument",
+            "uk": "Пам’ятник мові африкаанс"
+          },
+          "lat": -33.7656,
+          "lon": 18.9425,
+          "q": "Q385577"
+        },
+        {
+          "name": {
+            "en": "Bain's Kloof Pass",
+            "uk": "Перевал Бейнс-Клоф"
+          },
+          "lat": -33.63,
+          "lon": 19.105
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Paarl and Bain's Kloof.** The tour starts in the Cape Winelands at Stellenbosch, a short paved strip among vineyards east of Cape Town, the city where the Imperial Airways line from London ended in 1932. North of the field the granite domes of Paarl Mountain rise above the town, with the tall concrete spire of the Afrikaans Language Monument on their slope. Beyond Wellington the road climbs over Bain's Kloof Pass, built in the 1850s by Andrew Geddes Bain, and drops into the Breede valley and the fruit orchards of Ceres, ringed by mountains.\n\n*Navigation:* depart north-east, keeping clear of the Cape Town terminal area to the west. Pass the monument and follow the R303 over Bain's Kloof; the peaks on either side reach about 5,000 ft, so cross at 6,500 ft, or go round through the Tulbagh valley if cloud sits on the ridges. Ceres has a 1,499 m unpaved runway in a basin surrounded by high ground.",
+        "uk": "**Етап 1 — Паарл і Бейнс-Клоф.** Тур починається у винному краї Капу, у Стелленбосі: коротка смуга з твердим покриттям серед виноградників на схід від Кейптауна — міста, де 1932 року закінчувалася лінія Imperial Airways з Лондона. На північ від аеродрому над містом Паарл здіймаються гранітні куполи гори Паарл, а на їхньому схилі видно високий бетонний шпиль Пам’ятника мові африкаанс. За Веллінгтоном дорога піднімається на перевал Бейнс-Клоф, прокладений у 1850-х роках Ендрю Геддесом Бейном, і спускається в долину Бреде, до фруктових садів Сереса в кільці гір.\n\n*Навігація:* вилітайте на північний схід, тримаючись подалі від термінального району Кейптауна на заході. Пройдіть повз пам’ятник і йдіть уздовж дороги R303 через Бейнс-Клоф; вершини обабіч сягають близько 5000 футів, тож перетинайте хребет на 6500 футах або обійдіть його долиною Тулбах, якщо на гребенях лежить хмара. У Сересі ґрунтова смуга 1499 м у котловині, оточеній горами."
+      }
+    },
+    {
+      "from": "FACE",
+      "to": "XFA000Y",
+      "via": [
+        {
+          "name": {
+            "en": "Matroosberg",
+            "uk": "Матросберг"
+          },
+          "lat": -33.383,
+          "lon": 19.667
+        },
+        {
+          "name": {
+            "en": "Southern African Large Telescope",
+            "uk": "Великий південноафриканський телескоп"
+          },
+          "lat": -32.376,
+          "lon": 20.811
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Matroosberg and the Roggeveld.** Leaving Ceres, the summit of Matroosberg, at 2,249 m one of the highest points of the Western Cape and often white with snow in winter, stands to the right. Beyond it the folded Cape mountains give way to the Karoo: a dry plateau of low shrubs, flat-topped hills and lonely sheep farms linked by gravel roads. The route climbs onto the Roggeveld escarpment to Sutherland, one of the coldest towns in South Africa, chosen for the South African Astronomical Observatory for its dark, dry skies. The white domes of the observatory, among them the Southern African Large Telescope, stand on a ridge east of the town.\n\n*Navigation:* climb out of the Ceres basin to the north-east and pass Matroosberg on its north side, well clear of the peak. Over the Tankwa and Roggeveld cruise at 7,500 ft; the escarpment rises to about 5,500 ft. Do not orbit low over the observatory. Sutherland has a 1,469 m paved runway at high elevation; expect cold air in winter and gusty winds.",
+        "uk": "**Етап 2 — Матросберг і Роггевелд.** Щойно ви залишите Серес, праворуч з’явиться вершина Матросберг — 2249 м, одна з найвищих точок Західного Капу, узимку часто вкрита снігом. За нею складчасті Капські гори змінюються Кару — сухим плато з низькими чагарниками, пласковерхими пагорбами й самотніми вівчарськими фермами, з’єднаними ґрунтовими дорогами. Маршрут піднімається на уступ Роггевелд до Сатерленда, одного з найхолодніших міст Південної Африки; саме тут через темне й сухе небо збудували Південноафриканську астрономічну обсерваторію. Її білі куполи, серед них Великий південноафриканський телескоп, стоять на хребті на схід від міста.\n\n*Навігація:* наберіть висоту над котловиною Сереса курсом на північний схід і обійдіть Матросберг з півночі, на безпечній відстані від вершини. Над Танквою й Роггевелдом тримайте 7500 футів; уступ піднімається приблизно до 5500 футів. Не кружляйте низько над обсерваторією. У Сатерленді смуга з твердим покриттям 1469 м на великій висоті; узимку чекайте холодного повітря, а також поривчастого вітру."
+      }
+    },
+    {
+      "from": "XFA000Y",
+      "to": "FABW",
+      "via": [
+        {
+          "name": {
+            "en": "Merweville",
+            "uk": "Мервевіль"
+          },
+          "lat": -32.664,
+          "lon": 21.516
+        },
+        {
+          "name": {
+            "en": "Karoo National Park",
+            "uk": "Національний парк Кару"
+          },
+          "lat": -32.33,
+          "lon": 22.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Great Karoo.** East of Sutherland the land falls from the Roggeveld into the Great Karoo, a vast semi-desert basin of dark dolerite ridges and dry riverbeds. The small town of Merweville lies alone on the plain, its church the only landmark for miles. Ahead rise the Nuweveld Mountains, whose escarpment shelters the Karoo National Park, a reserve for the plants and animals of the region just north-west of Beaufort West. The town grew up on the main road and railway from Cape Town to the interior; in the early days of flying, railway lines like this one were a favourite navigation aid across empty country.\n\n*Navigation:* descend gently off the escarpment and track east over Merweville. Cruise at 6,500 ft; the Nuweveld range ahead rises above 6,000 ft, so stay south of it and approach Beaufort West from the west along the N1. Beaufort West has a 1,473 m paved runway south of the town; expect heat and strong thermals in summer.",
+        "uk": "**Етап 3 — Велике Кару.** На схід від Сатерленда земля спускається з Роггевелду у Велике Кару — величезну напівпустельну западину з темними долеритовими гребенями й сухими руслами. Маленьке містечко Мервевіль самотньо лежить на рівнині, і його церква — єдиний орієнтир на багато миль довкола. Попереду здіймаються гори Ньївелд; під їхнім уступом, трохи на північний захід від Бофорт-Вест, розташований Національний парк Кару, що охороняє рослини й тварин цього краю. Саме місто виросло на головній дорозі й залізниці з Кейптауна вглиб країни; на зорі авіації такі залізниці були улюбленим орієнтиром льотчиків над порожньою місцевістю.\n\n*Навігація:* плавно знижуйтеся з уступу й тримайте курс на схід через Мервевіль. Крейсерська висота 6500 футів; хребет Ньївелд попереду вищий за 6000 футів, тож тримайтеся південніше від нього й заходьте на Бофорт-Вест із заходу вздовж траси N1. У Бофорт-Вест смуга з твердим покриттям 1473 м на південь від міста; улітку чекайте спеки й сильних термічних потоків."
+      }
+    },
+    {
+      "from": "FABW",
+      "to": "XFA0016",
+      "via": [
+        {
+          "name": {
+            "en": "Three Sisters",
+            "uk": "Три Сестри"
+          },
+          "lat": -31.89,
+          "lon": 23.09
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Three Sisters.** North of Beaufort West the route climbs over the Nuweveld escarpment onto the high plateau of the Upper Karoo. Halfway along stand the Three Sisters, three cone-shaped hills capped with dolerite, the well-known landmark where the N1 to Johannesburg and the N12 to Kimberley part. The tour follows the Kimberley road to Victoria West, a Karoo town of stone houses and wind pumps in a shallow valley. Around it lie huge sheep farms; the steel windmills that pump groundwater for the flocks are the commonest landmark on the plain.\n\n*Navigation:* climb north over the escarpment, which reaches about 5,500 ft, and pick up the N1. At the Three Sisters turn onto the N12 and follow it north-east. Cruise at 6,500 ft. Victoria West has a 1,781 m unpaved runway; check for livestock on it and for soft patches after rain.",
+        "uk": "**Етап 4 — Три Сестри.** На північ від Бофорт-Вест маршрут піднімається через уступ Ньївелд на високе плато Верхнього Кару. На півдорозі стоять Три Сестри — три конусоподібні пагорби з долеритовими шапками, відомий орієнтир у місці, де траса N1 на Йоганнесбург відходить від траси N12 на Кімберлі. Тур іде дорогою на Кімберлі до Вікторія-Вест — містечка Кару з кам’яними будинками й вітряними насосами в неглибокій долині. Довкола лежать величезні вівчарські ферми; сталеві вітряки, що качають ґрунтову воду для отар, — найпоширеніший орієнтир на цій рівнині.\n\n*Навігація:* наберіть висоту на північ над уступом, що сягає близько 5500 футів, і вийдіть на трасу N1. Біля Трьох Сестер поверніть на трасу N12 і йдіть уздовж неї на північний схід. Крейсерська висота 6500 футів. У Вікторія-Вест ґрунтова смуга 1781 м; перевірте, чи немає на ній худоби, а після дощу — розмоклих ділянок."
+      }
+    },
+    {
+      "from": "XFA0016",
+      "to": "XFA000S",
+      "via": [
+        {
+          "name": {
+            "en": "Britstown",
+            "uk": "Брітстаун"
+          },
+          "lat": -30.587,
+          "lon": 23.508
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Britstown and De Aar.** The plateau here is flat and wide, crossed by the straight lines of fences, roads and railways, with low flat-topped hills on the horizon. Britstown is a small farming town on the N12 at the edge of the Upper Karoo. To the east lies De Aar, one of the most important railway junctions in South Africa, where the lines from Cape Town, the Eastern Cape and the north meet; its name, Afrikaans for 'the artery', refers to an underground watercourse. Its long railway yards make it easy to recognise, and large solar and wind farms now spread over the plain around it.\n\n*Navigation:* follow the N12 north-east to Britstown, then turn east to De Aar. Cruise at 6,000 ft. De Aar's 2,285 m paved runway lies at the weather station south-west of the town; check services and fuel before you plan on them.",
+        "uk": "**Етап 5 — Брітстаун і Де-Ар.** Плато тут пласке й широке, його перетинають прямі лінії огорож, доріг і залізниць, а на обрії видніються низькі пласковерхі пагорби. Брітстаун — невелике фермерське містечко на трасі N12 на краю Верхнього Кару. На схід лежить Де-Ар, один із найважливіших залізничних вузлів Південної Африки, де сходяться лінії з Кейптауна, Східного Капу й півночі; його назва африкаанс означає «артерія» — так назвали підземний водотік. Місто легко впізнати за довгими залізничними коліями, а довкола на рівнині тепер розкинулися великі сонячні й вітрові електростанції.\n\n*Навігація:* ідіть уздовж траси N12 на північний схід до Брітстауна, тоді поверніть на схід до Де-Ара. Крейсерська висота 6000 футів. Смуга з твердим покриттям 2285 м у Де-Арі розташована біля метеостанції на південний захід від міста; заздалегідь з’ясуйте, чи є там обслуговування й пальне."
+      }
+    },
+    {
+      "from": "XFA000S",
+      "to": "FAKM",
+      "via": [
+        {
+          "name": {
+            "en": "Hopetown",
+            "uk": "Гоуптаун"
+          },
+          "lat": -29.623,
+          "lon": 24.086
+        },
+        {
+          "name": {
+            "en": "Big Hole, Kimberley",
+            "uk": "Велика Діра в Кімберлі"
+          },
+          "lat": -28.738,
+          "lon": 24.758
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Orange River and the Big Hole.** North of De Aar the route crosses the Orange River at Hopetown, where in 1867 a boy found the first diamond recognised in South Africa, later named the Eureka. The discovery led to the diamond rush on the plain to the north, and the town of Kimberley grew around the mines. Its Big Hole, dug largely by hand from 1871 until 1914, is one of the largest hand-dug excavations in the world. Kimberley also has a place in aviation history: in 1913 the flying school of the Paterson Aviation Syndicate at Alexandersfontein trained the first military pilots of South Africa.\n\n*Navigation:* follow the railway north to Hopetown and the Orange River, then on to Kimberley. Cruise at 5,500 ft. Kimberley is a controlled airport with a 3,012 m paved runway; call the tower in good time, and view the Big Hole from at least 1,500 ft above the city.",
+        "uk": "**Етап 6 — Оранжева річка й Велика Діра.** На північ від Де-Ара маршрут перетинає Оранжеву річку біля Гоуптауна, де 1867 року хлопчик знайшов перший визнаний діамант Південної Африки, згодом названий «Еврика». Знахідка спричинила алмазну лихоманку на рівнині на північ, і довкола копалень виросло місто Кімберлі. Його Велика Діра, яку від 1871 до 1914 року копали переважно вручну, — один із найбільших у світі кар’єрів, викопаних руками. Кімберлі має й своє місце в історії авіації: 1913 року льотна школа Paterson Aviation Syndicate в Александерсфонтейні підготувала перших військових льотчиків Південної Африки.\n\n*Навігація:* ідіть уздовж залізниці на північ до Гоуптауна й Оранжевої річки, а далі до Кімберлі. Крейсерська висота 5500 футів. Кімберлі — контрольований аеропорт зі смугою з твердим покриттям 3012 м; виходьте на зв’язок із диспетчерською вежею завчасно, а Велику Діру оглядайте щонайменше з 1500 футів над містом."
+      }
+    },
+    {
+      "from": "FAKM",
+      "to": "XFA001C",
+      "via": [
+        {
+          "name": {
+            "en": "Boshof",
+            "uk": "Босгоф"
+          },
+          "lat": -28.543,
+          "lon": 25.235
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Into the Free State.** East of Kimberley the route crosses into the Free State, a high grassland plateau of maize and sunflower fields that stretch to the horizon. Pans, shallow seasonal lakes, shine white or blue among the fields and attract flamingos after good rains. Boshof, a small town founded in the 1850s, lies on the way, with its church and tree-lined streets. Bultfontein, the destination, is a farming town on the open plain with an unpaved runway beside it; from here on the land slowly rises towards the Witwatersrand.\n\n*Navigation:* track east-north-east from Kimberley, leaving the control zone as cleared, and pass over Boshof. Cruise at 5,500 ft. Bultfontein has a 1,194 m unpaved runway; look out for farm machinery and for birds near the pans.",
+        "uk": "**Етап 7 — У Вільну Державу.** На схід від Кімберлі маршрут переходить у провінцію Фрі-Стейт (Вільна Держава) — високе трав’янисте плато з кукурудзяними й соняшниковими полями до самого обрію. Серед полів біліють або синіють пани — мілкі сезонні озера, куди після добрих дощів прилітають фламінго. На шляху лежить Босгоф, невелике містечко 1850-х років із церквою й обсадженими деревами вулицями. Бултфонтейн, пункт призначення, — фермерське містечко на відкритій рівнині з ґрунтовою смугою поруч; звідси земля поволі піднімається до Вітватерсранду.\n\n*Навігація:* вилітайте з Кімберлі на схід-північний схід, залишаючи контрольовану зону за вказівками диспетчера, і пройдіть над Босгофом. Крейсерська висота 5500 футів. У Бултфонтейні ґрунтова смуга 1194 м; зважайте на сільгосптехніку, а біля панів — на птахів."
+      }
+    },
+    {
+      "from": "XFA001C",
+      "to": "FAPS",
+      "via": [
+        {
+          "name": {
+            "en": "Bothaville",
+            "uk": "Ботавіль"
+          },
+          "lat": -27.386,
+          "lon": 26.617
+        },
+        {
+          "name": {
+            "en": "Klerksdorp",
+            "uk": "Клерксдорп"
+          },
+          "lat": -26.852,
+          "lon": 26.667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Vaal River and the gold fields.** North of Bultfontein lie the maize lands around Bothaville, in the heart of the country's grain belt. Beyond it the route crosses the Vaal River, the old border between the Free State and the Transvaal, and reaches Klerksdorp, where gold was found in the 1880s. Mine headgears and pale tailings dumps mark the gold fields from here towards Johannesburg. Potchefstroom, founded by the Voortrekkers in 1838, is the oldest town of the former Transvaal, with a university and broad streets lined with old trees.\n\n*Navigation:* fly north over Bothaville, cross the Vaal and continue to Klerksdorp, then turn north-east along the N12 to Potchefstroom. Cruise at 6,500 ft, at least 1,500 ft above the towns. Potchefstroom has a 1,810 m paved runway; it is a busy training field, so keep a good lookout.",
+        "uk": "**Етап 8 — Ваал і золоті поля.** На північ від Бултфонтейна лежать кукурудзяні поля довкола Ботавіля, у самому серці зернового поясу країни. Далі маршрут перетинає річку Ваал — колишній кордон між Вільною Державою й Трансваалем — і доходить до Клерксдорпа, де золото знайшли у 1880-х роках. Звідси до Йоганнесбурга золоті поля позначають шахтні копри й світлі відвали. Почефструм, заснований вуртрекерами 1838 року, — найстаріше місто колишнього Трансваалю, з університетом і широкими вулицями, обсадженими старими деревами.\n\n*Навігація:* летіть на північ над Ботавілем, перетніть Ваал і продовжуйте до Клерксдорпа, тоді поверніть на північний схід уздовж траси N12 до Почефструма. Крейсерська висота 6500 футів, щонайменше 1500 футів над містами. У Почефструмі смуга з твердим покриттям 1810 м; це жвавий навчальний аеродром, тож уважно стежте за повітрям."
+      }
+    },
+    {
+      "from": "FAPS",
+      "to": "FAGM",
+      "via": [
+        {
+          "name": {
+            "en": "Sterkfontein Caves",
+            "uk": "Печери Стеркфонтейн"
+          },
+          "lat": -26.016,
+          "lon": 27.734
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Cradle of Humankind to Rand Airport.** North-east of Potchefstroom the route crosses high grassland to the dolomite hills of the Cradle of Humankind, a World Heritage Site. The Sterkfontein caves there have yielded famous early hominin fossils, among them the skull known as 'Mrs Ples' and the skeleton 'Little Foot'. Then Johannesburg spreads across the Witwatersrand ridge, the city built on the gold reef found in 1886. Rand Airport at Germiston was Johannesburg's main airport from the early 1930s until 1948; South African Airways, formed in 1934, moved its head office here in 1935, and the Art Deco terminal area is now home to the South African Airways Museum.\n\n*Navigation:* track north-east to Sterkfontein, then turn east south of Johannesburg's built-up area, below and clear of the Johannesburg terminal area; use the published VFR routes. Cruise at 6,500 ft (the plateau is about 5,000 ft). Rand Airport has a 1,710 m paved runway at about 5,500 ft; calculate take-off performance for the thin air.",
+        "uk": "**Етап 9 — Колиска людства й аеропорт Ренд.** На північний схід від Почефструма маршрут перетинає високий степ до доломітових пагорбів Колиски людства — об’єкта Світової спадщини. Печери Стеркфонтейн дали знамениті скам’янілості ранніх гомінін, серед них череп, відомий як «місіс Плес», і скелет «Маленька ступня». Далі вздовж хребта Вітватерсранд розкинувся Йоганнесбург — місто, збудоване на золотоносній жилі, знайденій 1886 року. Аеропорт Ренд у Джермістоні був головним аеропортом Йоганнесбурга від початку 1930-х до 1948 року; South African Airways, створена 1934 року, перенесла сюди свою штаб-квартиру 1935-го, а в районі старого терміналу в стилі ар-деко тепер працює музей South African Airways.\n\n*Навігація:* ідіть на північний схід до Стеркфонтейна, тоді поверніть на схід південніше від забудови Йоганнесбурга, під термінальним районом і поза ним; користуйтеся опублікованими маршрутами ПВП. Крейсерська висота 6500 футів (плато лежить близько 5000 футів). В аеропорту Ренд смуга з твердим покриттям 1710 м на висоті близько 5500 футів; розрахуйте зліт з урахуванням розрідженого повітря."
+      }
+    },
+    {
+      "from": "FAGM",
+      "to": "FAWA",
+      "via": [
+        {
+          "name": {
+            "en": "Voortrekker Monument",
+            "uk": "Монумент вуртрекерам"
+          },
+          "lat": -25.776,
+          "lon": 28.176
+        },
+        {
+          "name": {
+            "en": "Union Buildings",
+            "uk": "Юніон-Білдінгс"
+          },
+          "lat": -25.74,
+          "lon": 28.212
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Pretoria and the bushveld.** North of Johannesburg the route passes Pretoria, the administrative capital. On a hill south of the city stands the granite Voortrekker Monument, inaugurated in 1949, and on Meintjieskop to the north-east the sandstone Union Buildings, designed by Herbert Baker and completed in 1913, with terraced gardens below. Beyond the Magaliesberg ridge the highveld drops to the bushveld, warm thorn-tree savanna dotted with game farms. Bela-Bela, the former Warmbaths, grew around hot springs that have drawn bathers since the nineteenth century.\n\n*Navigation:* leave Rand Airport to the north on the published VFR route and pass east of Johannesburg, then over Pretoria; the monuments lie in busy controlled airspace, so ask for a transit or view them from a distance. North of Wonderboom descend to 5,500 ft over the bushveld. Bela-Bela has a 1,227 m paved runway.",
+        "uk": "**Етап 10 — Преторія й бушвелд.** На північ від Йоганнесбурга маршрут проходить повз Преторію, адміністративну столицю. На пагорбі на південь від міста стоїть гранітний Монумент вуртрекерам, відкритий 1949 року, а на пагорбі Мейнтьєскоп на північному сході — пісковикові Юніон-Білдінгс за проєктом Герберта Бейкера, завершені 1913 року, з терасованими садами внизу. За хребтом Магалісберг високий вельд спускається до бушвелду — теплої савани з колючими акаціями й мисливськими фермами. Бела-Бела, колишній Вармбатс, виросла довкола гарячих джерел, до яких приїздять купатися ще з XIX століття.\n\n*Навігація:* вилітайте з Ренда на північ опублікованим маршрутом ПВП і пройдіть східніше від Йоганнесбурга, а тоді над Преторією; пам’ятки лежать у жвавому контрольованому просторі, тож запитайте дозвіл на транзит або оглядайте їх здалеку. На північ від Вондербума знизьтеся до 5500 футів над бушвелдом. У Бела-Белі смуга з твердим покриттям 1227 м."
+      }
+    },
+    {
+      "from": "FAWA",
+      "to": "FAPI",
+      "via": [
+        {
+          "name": {
+            "en": "Modimolle",
+            "uk": "Модімолле"
+          },
+          "lat": -24.7,
+          "lon": 28.41
+        },
+        {
+          "name": {
+            "en": "Mokopane",
+            "uk": "Мокопане"
+          },
+          "lat": -24.19,
+          "lon": 29.01
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Waterberg to Pietersburg.** The N1 leads north through Modimolle, the former Nylstroom, named by Voortrekkers who took the river here for a source of the Nile. To the west rise the cliffs and plateaus of the Waterberg, a UNESCO biosphere reserve of bush and sandstone gorges. Mokopane, once Potgietersrus, lies beneath the Strydpoort hills, with platinum mines spreading on the plain. Polokwane, formerly Pietersburg, is the capital of Limpopo province; it has two airports, the large Polokwane International, a former air force base, and the older Pietersburg field near the city, where this leg ends.\n\n*Navigation:* follow the N1 north over Modimolle and Mokopane, with the Waterberg to the left. Cruise at 6,500 ft. Pietersburg has a 2,260 m paved runway; Polokwane International lies close to the north, so coordinate with its controllers.",
+        "uk": "**Етап 11 — Ватерберг і Пітерсбург.** Траса N1 веде на північ через Модімолле, колишній Нілструм: вуртрекери назвали його так, бо вважали тутешню річку одним із витоків Нілу. На заході здіймаються скелі й плато Ватербергу — біосферного заповідника ЮНЕСКО з бушем і пісковиковими ущелинами. Мокопане, колишній Потгітерсрус, лежить під пагорбами Стрейдпоорт, а на рівнині довкола розкинулися платинові копальні. Полокване, колишній Пітерсбург, — столиця провінції Лімпопо; тут два аеропорти: великий Полокване-Інтернешнл, колишня авіабаза, і старіший аеродром Пітерсбург біля міста, де закінчується цей етап.\n\n*Навігація:* ідіть уздовж траси N1 на північ через Модімолле й Мокопане, залишаючи Ватерберг ліворуч. Крейсерська висота 6500 футів. У Пітерсбурзі смуга з твердим покриттям 2260 м; Полокване-Інтернешнл лежить зовсім поруч на півночі, тож узгоджуйте політ із його диспетчерами."
+      }
+    },
+    {
+      "from": "FAPI",
+      "to": "FAAL",
+      "via": [
+        {
+          "name": {
+            "en": "Blouberg",
+            "uk": "Блауберг"
+          },
+          "lat": -23.03,
+          "lon": 28.98
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Blouberg.** North-west of Polokwane the bushveld opens into a wide plain of mopane woodland and scattered baobabs. The isolated massif of the Blouberg rises steeply from the plain; it is a sacred mountain of the Hananwa people, and its nature reserve holds one of the largest breeding colonies of Cape vultures in southern Africa. To the east stretches the long ridge of the Soutpansberg. Alldays, the destination, is a small farming and hunting town near the Limpopo and the last stop in South Africa.\n\n*Navigation:* track north-west and pass the Blouberg on its east side, at least 2 NM from the cliffs; vultures circle on the updrafts there. Cruise at 7,500 ft. Alldays has a 1,446 m paved runway; game and livestock may wander near it.",
+        "uk": "**Етап 12 — Блауберг.** На північний захід від Полокване бушвелд розкривається в широку рівнину з мопановими лісами й поодинокими баобабами. Відокремлений масив Блауберг круто здіймається над рівниною; це священна гора народу ганава, а в його заповіднику гніздиться одна з найбільших колоній капських сипів у південній Африці. На сході тягнеться довгий хребет Саутпансберг. Олдейс, пункт призначення, — невелике фермерське й мисливське містечко біля Лімпопо, остання зупинка в Південній Африці.\n\n*Навігація:* ідіть на північний захід і обійдіть Блауберг зі сходу, щонайменше за 2 милі від скель: там на висхідних потоках кружляють грифи. Крейсерська висота 7500 футів. В Олдейсі смуга з твердим покриттям 1446 м; поблизу можуть бродити дикі тварини й худоба."
+      }
+    },
+    {
+      "from": "FAAL",
+      "to": "FBSP",
+      "via": [
+        {
+          "name": {
+            "en": "Limpopo River",
+            "uk": "Річка Лімпопо"
+          },
+          "lat": -22.42,
+          "lon": 28.7
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Across the Limpopo.** North-west of Alldays the route crosses the Limpopo, the border river between South Africa and Botswana, lined with tall fever trees and fig trees; for most of the year it is a wide bed of sand with a thin stream. On the far bank lies the Tuli Block, a strip of farms and game reserves along the river. Further north the bush rises gently to Selebi-Phikwe, a town built around a copper and nickel mine that opened in the 1970s, its smelter stack visible from afar.\n\n*Navigation:* fly north-west to the river and cross into Botswana as filed, then continue over the bush to Selebi-Phikwe. Cruise at 5,500 ft. Selebi-Phikwe has a 1,776 m paved runway; complete border formalities as your flight plan requires.",
+        "uk": "**Етап 13 — Через Лімпопо.** На північний захід від Олдейса маршрут перетинає Лімпопо — прикордонну річку між Південною Африкою та Ботсваною, обрамлену високими жовтокорими акаціями й фіговими деревами; більшу частину року це широке піщане русло з тоненьким струмком. На протилежному березі лежить Тулі-Блок — смуга ферм і заповідників уздовж річки. Далі на північ буш поволі піднімається до Селебі-Пхікве — міста, збудованого довкола мідно-нікелевого рудника, відкритого в 1970-х роках; труба його плавильного заводу видна здалеку.\n\n*Навігація:* летіть на північний захід до річки й перетніть кордон Ботсвани згідно з планом польоту, тоді продовжуйте над бушем до Селебі-Пхікве. Крейсерська висота 5500 футів. У Селебі-Пхікве смуга з твердим покриттям 1776 м; виконайте прикордонні формальності, яких вимагає ваш план польоту."
+      }
+    },
+    {
+      "from": "FBSP",
+      "to": "FBFT",
+      "via": [
+        {
+          "name": {
+            "en": "Tonota",
+            "uk": "Тонота"
+          },
+          "lat": -21.442,
+          "lon": 27.461
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Tonota and Francistown.** The short hop north-west crosses mopane woodland and the sandy valleys of the Shashe and Tati rivers. Tonota lies on the main road and on the railway that has run from Mafikeng to Bulawayo since 1897, the line that opened up this part of Africa. Francistown, Botswana's second city, grew from the Tati gold fields, where gold was found in the late 1860s in one of the earliest gold rushes of southern Africa. Old mine workings still dot the bush around the town.\n\n*Navigation:* follow the A1 road and the railway north over Tonota. Cruise at 5,000 ft. Francistown is a controlled airport with a 3,006 m paved runway; plan your exit formalities for Zimbabwe here.",
+        "uk": "**Етап 14 — Тонота й Франсистаун.** Короткий перехід на північний захід пролягає над мопановими лісами й піщаними долинами річок Шаше й Таті. Тонота стоїть на головній дорозі й на залізниці, що з 1897 року йде з Мафікенга до Булавайо, — лінії, яка відкрила цю частину Африки. Франсистаун, друге місто Ботсвани, виріс на золотих полях Таті, де золото знайшли наприкінці 1860-х років, — це була одна з найраніших золотих лихоманок на півдні Африки. Старі виробки досі трапляються в буші довкола міста.\n\n*Навігація:* ідіть уздовж дороги A1 і залізниці на північ через Тоноту. Крейсерська висота 5000 футів. Франсистаун — контрольований аеропорт зі смугою з твердим покриттям 3006 м; сплануйте тут формальності для вильоту в Зімбабве."
+      }
+    },
+    {
+      "from": "FBFT",
+      "to": "FVBU",
+      "via": [
+        {
+          "name": {
+            "en": "Matobo National Park",
+            "uk": "Національний парк Матобо"
+          },
+          "lat": -20.55,
+          "lon": 28.508,
+          "q": "Q1778838"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Matobo Hills to Bulawayo.** North-east of Francistown the route crosses the border into Zimbabwe and the granite country of Matabeleland. To the right lie the Matobo Hills, a World Heritage Site of balancing boulders, bare domes and rock shelters with San paintings. Bulawayo, Zimbabwe's second city, was reached by the railway from the south in 1897. In March 1920 Pierre van Ryneveld and Quintin Brand, on the first flight from London to Cape Town, wrecked their second Vickers Vimy on take-off here and completed the journey in a de Havilland DH.9.\n\n*Navigation:* track north-east along the railway to the border, then turn east to pass over the northern edge of the Matobo Hills. Cruise at 6,500 ft (Bulawayo lies at about 4,400 ft). Joshua Mqabuko Nkomo International has a 2,589 m paved runway; clear customs here.",
+        "uk": "**Етап 15 — Пагорби Матобо й Булавайо.** На північний схід від Франсистауна маршрут перетинає кордон Зімбабве й заходить у гранітний край Матабелеленд. Праворуч лежать пагорби Матобо — об’єкт Світової спадщини з балансувальними валунами, голими куполами й скельними навісами з малюнками санів. До Булавайо, другого міста Зімбабве, залізниця з півдня дійшла 1897 року. У березні 1920 року Пірр ван Рейневелд і Квінтін Бренд, які здійснювали перший переліт із Лондона до Кейптауна, розбили тут на зльоті свій другий «Віккерс Вімі» й завершили подорож на «Де Гевілленд DH.9».\n\n*Навігація:* ідіть на північний схід уздовж залізниці до кордону, тоді поверніть на схід і пройдіть над північним краєм пагорбів Матобо. Крейсерська висота 6500 футів (Булавайо лежить на висоті близько 4400 футів). В аеропорту імені Джошуа Мкабуко Нкомо смуга з твердим покриттям 2589 м; тут пройдіть митний контроль."
+      }
+    },
+    {
+      "from": "FVBU",
+      "to": "FV76",
+      "via": [
+        {
+          "name": {
+            "en": "Gweru",
+            "uk": "Гверу"
+          },
+          "lat": -19.45,
+          "lon": 29.82
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The Midlands.** From Bulawayo the route follows the railway and the main road north-east along the watershed of the central plateau, the Midlands, a land of open grassland, granite outcrops and old gold workings. Gweru, the provincial capital, is home to the Thornhill air base, a flying training station since the Second World War, when the Rhodesian Air Training Group trained thousands of pilots for the Royal Air Force here and at other airfields of the colony. Beyond lies Kwekwe, a mining and steel town on the road to Harare.\n\n*Navigation:* follow the A5 road and the railway north-east. Pass Gweru at a distance, clear of Thornhill's military zone. Cruise at 6,500 ft. Kwekwe East has a 1,689 m unpaved runway.",
+        "uk": "**Етап 16 — Мідлендс.** Від Булавайо маршрут іде вздовж залізниці й головної дороги на північний схід вододілом центрального плато — Мідлендсом, краєм відкритих пасовищ, гранітних останців і старих золотих виробок. У Гверу, центрі провінції, розташована авіабаза Торнгілл — льотна школа ще з часів Другої світової війни, коли Родезійська авіаційна навчальна група готувала тут і на інших аеродромах колонії тисячі льотчиків для Королівських ВПС. Далі лежить Квекве — гірниче й металургійне місто на дорозі до Хараре.\n\n*Навігація:* ідіть уздовж дороги A5 і залізниці на північний схід. Обійдіть Гверу на відстані, поза військовою зоною Торнгілла. Крейсерська висота 6500 футів. У Квекве-Іст ґрунтова смуга 1689 м."
+      }
+    },
+    {
+      "from": "FV76",
+      "to": "FVCP",
+      "via": [
+        {
+          "name": {
+            "en": "Kadoma",
+            "uk": "Кадома"
+          },
+          "lat": -18.333,
+          "lon": 29.915
+        },
+        {
+          "name": {
+            "en": "Lake Chivero",
+            "uk": "Озеро Чіверо"
+          },
+          "lat": -17.9003,
+          "lon": 30.7911,
+          "q": "Q4864496"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Lake Chivero to Harare.** North-east of Kwekwe the route passes Kadoma, a gold and cotton town, and crosses the farmlands of Mashonaland West. Lake Chivero, a reservoir on the Manyame River built in the 1950s as Lake McIlwaine, supplies Harare with water; its shores are a recreational park with granite hills and game. Salisbury, now Harare, was a stop on the Imperial Airways route between Johannesburg and Broken Hill. Charles Prince airport, north-west of the city at Mount Hampden, is its busy general aviation field.\n\n*Navigation:* follow the A5 north-east over Kadoma and Chegutu to Lake Chivero, then turn north to Charles Prince, staying west of the Harare control zone. Cruise at 6,500 ft (the plateau lies near 4,800 ft). Charles Prince has a 1,200 m paved runway.",
+        "uk": "**Етап 17 — Озеро Чіверо й Хараре.** На північний схід від Квекве маршрут проходить над Кадомою, містом золота й бавовни, і перетинає сільськогосподарські землі Західного Машоналенду. Озеро Чіверо — водосховище на річці Маньяме, збудоване в 1950-х роках під назвою озеро Макілвейн, — постачає воду в Хараре; на його берегах — парк відпочинку з гранітними пагорбами й дикими тваринами. Солсбері, нині Хараре, був зупинкою на маршруті Imperial Airways між Йоганнесбургом і Брокен-Гіллом. Аеропорт Чарльз-Принс на північний захід від міста, біля Маунт-Гемпдена, — жвавий аеродром авіації загального призначення.\n\n*Навігація:* ідіть уздовж дороги A5 на північний схід через Кадому й Чегуту до озера Чіверо, тоді поверніть на північ до Чарльз-Принс, тримаючись західніше від контрольованої зони Хараре. Крейсерська висота 6500 футів (плато лежить близько 4800 футів). У Чарльз-Принс смуга з твердим покриттям 1200 м."
+      }
+    },
+    {
+      "from": "FVCP",
+      "to": "FVOT",
+      "via": [
+        {
+          "name": {
+            "en": "Domboshawa",
+            "uk": "Домбошава"
+          },
+          "lat": -17.62,
+          "lon": 31.17
+        },
+        {
+          "name": {
+            "en": "Mutoko",
+            "uk": "Мутоко"
+          },
+          "lat": -17.4,
+          "lon": 32.22
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Domboshawa and the north-east.** Here the tour leaves the Imperial Airways line: the old route ran north-west to Broken Hill, today's Kabwe, and Mpika in Zambia, while this tour turns north-east to reach Zambia's Luangwa valley and Malawi by way of the Zambezi. North of Harare the granite dome of Domboshawa rises from the bush, its rock shelters painted by San hunter-gatherers. Further east, granite whalebacks and kopjes stand above the farmland around Mutoko. Kotwa, near the Mozambique border, is a small town on the road to Nyamapanda.\n\n*Navigation:* depart east, north of the Harare control zone, pass Domboshawa and follow the road to Mutoko. Cruise at 6,500 ft; granite hills rise several hundred feet above the plain. Kotwa has a 1,102 m paved runway; plan the border formalities for the next leg into Mozambique in advance.",
+        "uk": "**Етап 18 — Домбошава й північний схід.** Тут тур залишає лінію Imperial Airways: старий маршрут ішов на північний захід до Брокен-Гілла, нинішньої Кабве, і Мпіки в Замбії, а цей тур повертає на північний схід, щоб через Замбезі дістатися долини Луангви в Замбії та Малаві. На північ від Хараре з бушу здіймається гранітний купол Домбошава зі скельними навісами, розмальованими мисливцями-збирачами сан. Далі на схід над полями довкола Мутоко стоять гранітні горби й останці. Котва неподалік від кордону Мозамбіку — невелике містечко на дорозі до Ньямапанди.\n\n*Навігація:* вилітайте на схід, північніше від контрольованої зони Хараре, пройдіть над Домбошавою й ідіть уздовж дороги до Мутоко. Крейсерська висота 6500 футів; гранітні пагорби здіймаються на кількасот футів над рівниною. У Котві смуга з твердим покриттям 1102 м; заздалегідь сплануйте прикордонні формальності для наступного етапу в Мозамбік."
+      }
+    },
+    {
+      "from": "FVOT",
+      "to": "FQSG",
+      "via": [
+        {
+          "name": {
+            "en": "Cahora Bassa Dam",
+            "uk": "Гребля Кахора-Баса"
+          },
+          "lat": -15.586,
+          "lon": 32.704
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The Zambezi at Cahora Bassa.** North of Kotwa the plateau falls away into the hot, wooded lowlands of the Tete province of Mozambique. Ahead lies the Zambezi, dammed in the narrow Cahora Bassa gorge in the 1970s; the reservoir behind the concrete arch stretches for about 250 km to the west and is one of the largest artificial lakes in Africa. Power lines march away from the dam towards South Africa. Songo, on the hills above the gorge, was built as the town of the hydroelectric scheme.\n\n*Navigation:* track north over the escarpment and down into the valley. Cruise at 5,500 ft and descend over the lake; do not fly low over the dam. Songo has a short 905 m paved runway on high ground above the river; plan a careful approach, and expect heat and turbulence.",
+        "uk": "**Етап 19 — Замбезі біля Кахора-Баси.** На північ від Котви плато обривається в спекотні лісисті низини мозамбіцької провінції Тете. Попереду — Замбезі, перегороджена в 1970-х роках у вузькій ущелині Кахора-Баса; водосховище за бетонною арковою греблею тягнеться приблизно на 250 км на захід і є одним із найбільших штучних озер Африки. Від греблі в бік Південної Африки йдуть лінії електропередачі. Сонгу на пагорбах над ущелиною збудували як місто гідроелектростанції.\n\n*Навігація:* ідіть на північ над уступом і спускайтеся в долину. Крейсерська висота 5500 футів, над озером знижуйтеся; не летіть низько над греблею. У Сонгу коротка смуга з твердим покриттям 905 м на височині над річкою; плануйте захід уважно й чекайте спеки та турбулентності."
+      }
+    },
+    {
+      "from": "FQSG",
+      "to": "FWLE",
+      "via": [
+        {
+          "name": {
+            "en": "Dzalanyama Range",
+            "uk": "Хребет Дзаланьяма"
+          },
+          "lat": -14.27,
+          "lon": 33.47
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Into Malawi.** North of Songo the route climbs out of the Zambezi valley over the wooded hills of Tete province, scattered with villages and small fields of maize. Crossing into Malawi it reaches the Dzalanyama range, forested hills along the border with Mozambique that protect the catchment of Lilongwe's water supply. Lilongwe, which grew from a small trading post on the Lilongwe River, replaced Zomba as the capital of Malawi in 1975; its old airfield lies close to the city.\n\n*Navigation:* track north-north-east, climbing to 6,500 ft as the ground rises to the Malawi plateau, and pass the Dzalanyama hills on their east side. Lilongwe's old airfield has a 1,414 m unpaved runway; Kamuzu International lies to the north, so coordinate with Lilongwe control and complete your entry formalities as filed.",
+        "uk": "**Етап 20 — У Малаві.** На північ від Сонгу маршрут піднімається з долини Замбезі над лісистими пагорбами провінції Тете, всіяними селами й невеликими кукурудзяними полями. Перетнувши кордон Малаві, він доходить до хребта Дзаланьяма — лісистих пагорбів уздовж кордону з Мозамбіком, які оберігають водозбір Лілонгве. Лілонгве, що виросло з невеликої торговельної станції на річці Лілонгве, 1975 року замінило Зомбу як столиця Малаві; його старий аеродром лежить біля самого міста.\n\n*Навігація:* ідіть на північ-північний схід, набираючи 6500 футів, бо земля піднімається до плато Малаві, і обійдіть пагорби Дзаланьяма зі сходу. На старому аеродромі Лілонгве ґрунтова смуга 1414 м; на півночі лежить міжнародний аеропорт Камузу, тож узгоджуйте політ із диспетчерами Лілонгве й виконайте формальності в’їзду згідно з планом польоту."
+      }
+    },
+    {
+      "from": "FWLE",
+      "to": "FLMF",
+      "via": [
+        {
+          "name": {
+            "en": "Chipata",
+            "uk": "Чипата"
+          },
+          "lat": -13.633,
+          "lon": 32.646
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Chipata and the Luangwa valley.** West of Lilongwe the route crosses the plateau into Zambia at Chipata, the main town of Eastern Province, on the road from Lilongwe to Lusaka. Beyond it the land falls steeply into the Luangwa valley, a southern branch of the great East African rift system. The Luangwa River meanders here between oxbow lagoons and dense mopane woods, and South Luangwa National Park is known for its walking safaris and its many leopards, hippos and elephants. Mfuwe airport, on the edge of the park, serves the lodges.\n\n*Navigation:* track west over Chipata, then descend into the valley, which lies some 2,000 ft below the plateau. Cruise at 6,000 ft over the plateau and 3,500 ft over the valley. Mfuwe has a 2,189 m paved runway; clear Zambian customs here and watch for animals near the runway.",
+        "uk": "**Етап 21 — Чипата й долина Луангви.** На захід від Лілонгве маршрут перетинає плато й заходить у Замбію біля Чипати, головного міста Східної провінції, на дорозі з Лілонгве до Лусаки. За нею земля круто обривається в долину Луангви — південну гілку великої Східноафриканської рифтової системи. Річка Луангва петляє тут між стариками й густими мопановими лісами, а Національний парк Південна Луангва відомий пішими сафарі й численними леопардами, бегемотами та слонами. Аеропорт Мфуве на краю парку обслуговує туристичні табори.\n\n*Навігація:* ідіть на захід над Чипатою, тоді знижуйтеся в долину, що лежить приблизно на 2000 футів нижче від плато. Крейсерська висота 6000 футів над плато й 3500 футів над долиною. У Мфуве смуга з твердим покриттям 2189 м; пройдіть тут замбійську митницю й зважайте на тварин біля смуги."
+      }
+    },
+    {
+      "from": "FLMF",
+      "to": "FWKG",
+      "via": [
+        {
+          "name": {
+            "en": "Kasungu National Park",
+            "uk": "Національний парк Касунгу"
+          },
+          "lat": -13,
+          "lon": 33.1667,
+          "q": "Q1735508"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Back up to Kasungu.** From Mfuwe the route climbs east out of the Luangwa valley, over a rough escarpment of wooded hills, and returns to Malawi across Kasungu National Park, a large reserve of miombo woodland and grassy wetlands, called dambos, along the Zambian border. Kasungu, east of the park, is a market town at the centre of a tobacco-growing district; the flue-cured tobacco barns of the farms are a familiar sight from the air, and the leaf is sold at the auction floors of Lilongwe.\n\n*Navigation:* climb east out of the valley to 6,500 ft; the escarpment rises steeply, and the plateau beyond lies at about 3,500 ft. Cross the park at least 1,500 ft above the ground. Kasungu has a 1,197 m paved runway; complete your Malawi entry formalities as filed.",
+        "uk": "**Етап 22 — Знову вгору, до Касунгу.** Від Мфуве маршрут піднімається на схід із долини Луангви через нерівний уступ лісистих пагорбів і повертається в Малаві над Національним парком Касунгу — великим заповідником мьомбових лісів і трав’янистих заплав, які тут називають дамбо, уздовж кордону з Замбією. Касунгу на схід від парку — торговельне містечко в центрі тютюнового району; сушарні фермерських господарств добре видно з повітря, а лист продають на тютюнових аукціонах у Лілонгве.\n\n*Навігація:* набирайте висоту на схід із долини до 6500 футів; уступ підіймається круто, а плато за ним лежить на висоті близько 3500 футів. Перетинайте парк щонайменше на 1500 футах над землею. У Касунгу смуга з твердим покриттям 1197 м; виконайте формальності в’їзду в Малаві згідно з планом польоту."
+      }
+    },
+    {
+      "from": "FWKG",
+      "to": "FWUU",
+      "via": [
+        {
+          "name": {
+            "en": "Viphya Plateau",
+            "uk": "Плато Віфія"
+          },
+          "lat": -11.85,
+          "lon": 33.77
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — The Viphya Plateau.** North of Kasungu the route rises onto the Viphya Plateau, a long upland of rolling hills and grassland, where the Chikangawa forest is one of the largest planted pine forests in Africa. To the east the ground falls away in steep scarps towards Lake Malawi, whose blue surface can be seen on clear days. Mzuzu, the main city of northern Malawi, lies on the plateau among forest plantations and coffee, rubber and tea estates further afield.\n\n*Navigation:* follow the M1 road north over the plateau. Cruise at 7,500 ft; the hills rise to about 6,000 ft and are often covered by cloud in the rainy season and by morning mist in the cool months. Mzuzu has a 1,311 m paved runway at high elevation.",
+        "uk": "**Етап 23 — Плато Віфія.** На північ від Касунгу маршрут піднімається на плато Віфія — довгу височину з горбами й луками, де ліс Чіканґава є одним із найбільших насаджених соснових лісів Африки. На схід земля крутими уступами обривається до озера Малаві, синю гладінь якого в ясні дні видно здалеку. Мзузу, головне місто півночі Малаві, лежить на плато серед лісових насаджень, а далі довкола — кавові, каучукові й чайні плантації.\n\n*Навігація:* ідіть уздовж дороги M1 на північ через плато. Крейсерська висота 7500 футів; пагорби сягають близько 6000 футів і в сезон дощів часто вкриті хмарами, а в прохолодні місяці — ранковим туманом. У Мзузу смуга з твердим покриттям 1311 м на великій висоті."
+      }
+    },
+    {
+      "from": "FWUU",
+      "to": "FWKA",
+      "via": [
+        {
+          "name": {
+            "en": "Nyika National Park",
+            "uk": "Національний парк Ньїка"
+          },
+          "lat": -10.6667,
+          "lon": 33.8333,
+          "q": "Q1567460"
+        },
+        {
+          "name": {
+            "en": "Livingstonia",
+            "uk": "Лівінгстонія"
+          },
+          "lat": -10.606,
+          "lon": 34.107
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Nyika and Livingstonia.** North of Mzuzu the land rises to the Nyika Plateau, Malawi's largest national park, a high rolling grassland above 2,000 m with wild orchids, zebras and roan antelope. On the escarpment edge above the lake stands Livingstonia, a mission founded on this site in 1894 by Scottish missionaries and named after David Livingstone, with views over Lake Malawi far below. Karonga, on the lakeshore in the north, is known for its dinosaur fossils, among them Malawisaurus, shown in the town's museum.\n\n*Navigation:* track north between the Nyika on the left and the lake escarpment on the right. The plateau rises above 7,500 ft, so cruise at 9,500 ft, or descend to the lakeshore near Livingstonia and follow it north at 3,000 ft (the lake lies at about 1,550 ft). Karonga has a 1,683 m paved runway near the lake.",
+        "uk": "**Етап 24 — Ньїка й Лівінгстонія.** На північ від Мзузу земля піднімається до плато Ньїка — найбільшого національного парку Малаві, високих горбистих лук понад 2000 м із дикими орхідеями, зебрами й чалими антилопами. На краю уступу над озером стоїть Лівінгстонія — місія, яку шотландські місіонери заснували тут 1894 року й назвали на честь Девіда Лівінгстона; звідси відкривається вид на озеро Малаві далеко внизу. Каронга на північному березі озера відома скам’янілостями динозаврів, серед них малавізавр, якого показують у міському музеї.\n\n*Навігація:* ідіть на північ між Ньїкою ліворуч і уступом над озером праворуч. Плато здіймається понад 7500 футів, тож тримайте 9500 футів або знизьтеся до берега біля Лівінгстонії й ідіть уздовж нього на північ на 3000 футах (озеро лежить на висоті близько 1550 футів). У Каронзі смуга з твердим покриттям 1683 м біля озера."
+      }
+    },
+    {
+      "from": "FWKA",
+      "to": "HTMB",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Ngozi",
+            "uk": "Озеро Нгозі"
+          },
+          "lat": -9.0333,
+          "lon": 33.5333,
+          "q": "Q1984309"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — Rungwe to Mbeya.** Crossing into Tanzania over the Songwe River, the route climbs from the lakeshore into the Southern Highlands, a green country of tea gardens, bananas and volcanic hills. The massif of Mount Rungwe, a dormant volcano almost 3,000 m high, rises on the right, and Lake Ngozi, a deep crater lake hidden in forest, lies on the highlands west of it. Mbeya, beneath the Mbeya range, was a night stop on the Imperial Airways route in the early 1930s: passengers on the way between Cairo and the Cape stayed here before flying on over Northern Rhodesia.\n\n*Navigation:* climb north from the lake over the escarpment; the highlands rise to 7,000 ft and more, and cloud builds in the afternoon. Cruise at 9,500 ft and pass west of Rungwe, over Lake Ngozi. Mbeya's old airfield has a 1,379 m unpaved runway at high elevation in a valley; Songwe airport lies to the west.",
+        "uk": "**Етап 25 — Рунгве й Мбея.** Перетнувши кордон Танзанії над річкою Сонгве, маршрут піднімається від берега озера до Південних нагір’їв — зеленого краю чайних плантацій, бананів і вулканічних пагорбів. Праворуч здіймається масив гори Рунгве — сплячого вулкана заввишки майже 3000 м, а на нагір’ї на захід від нього серед лісу ховається Нгозі, глибоке кратерне озеро. Мбея під хребтом Мбея на початку 1930-х років була місцем нічлігу на маршруті Imperial Airways: пасажири, що летіли між Каїром і Кейптауном, ночували тут, перш ніж летіти далі над Північною Родезією.\n\n*Навігація:* набирайте висоту на північ від озера над уступом; нагір’я сягає 7000 футів і більше, а по обіді наростає хмарність. Тримайте 9500 футів і пройдіть на захід від Рунгве, над озером Нгозі. На старому аеродромі Мбеї ґрунтова смуга 1379 м на великій висоті в долині; аеропорт Сонгве лежить на заході."
+      }
+    },
+    {
+      "from": "HTMB",
+      "to": "XHT0002",
+      "via": [
+        {
+          "name": {
+            "en": "Ruaha National Park",
+            "uk": "Національний парк Руаха"
+          },
+          "lat": -7.5311,
+          "lon": 34.6369,
+          "q": "Q656363"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 26 — The Usangu plains to Ruaha.** North-east of Mbeya the route descends from the highlands to the Usangu plains, a wide basin of wetlands and rice fields that feeds the Great Ruaha River. The river leads north-east into Ruaha National Park, one of the largest in Tanzania: a land of baobabs, sand rivers and rocky hills with large herds of elephants and buffalo. Msembe, the park headquarters, has an airstrip on the banks of the Great Ruaha, where the river runs between granite outcrops.\n\n*Navigation:* descend north-east into the Usangu basin and follow the Great Ruaha into the park. Cruise at 6,500 ft; hills in the park reach about 5,000 ft. Keep at least 1,500 ft above the park except to land. Msembe has a 1,123 m unpaved runway; overfly it first to check for animals.",
+        "uk": "**Етап 26 — Рівнини Усангу й Руаха.** На північний схід від Мбеї маршрут спускається з нагір’я на рівнини Усангу — широку западину з болотами й рисовими полями, яка живить річку Велика Руаха. Річка веде на північний схід у Національний парк Руаха, один із найбільших у Танзанії: край баобабів, піщаних русел і скелястих пагорбів із великими стадами слонів і буйволів. Мсембе, де розташована адміністрація парку, має злітну смугу на березі Великої Руахи, яка тече тут між гранітними останцями.\n\n*Навігація:* знижуйтеся на північний схід у западину Усангу й ідіть уздовж Великої Руахи в парк. Крейсерська висота 6500 футів; пагорби в парку сягають близько 5000 футів. Над парком тримайтеся щонайменше 1500 футів над землею, крім посадки. У Мсембе ґрунтова смуга 1123 м; спершу пройдіть над нею, щоб перевірити, чи немає тварин."
+      }
+    },
+    {
+      "from": "XHT0002",
+      "to": "HTIR",
+      "via": [
+        {
+          "name": {
+            "en": "Isimila",
+            "uk": "Ісиміла"
+          },
+          "lat": -7.895,
+          "lon": 35.607
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 27 — Isimila and Iringa.** The short leg east climbs out of the Great Ruaha valley onto the Iringa plateau through a country of granite hills and miombo woodland. Just before Iringa lies Isimila, a gully of eroded sandstone pillars where archaeologists found one of the richest collections of Stone Age hand axes and other tools in East Africa. Iringa itself stands on a high bluff above the Little Ruaha River, a market town of the Southern Highlands with maize, tobacco and tea grown in the surrounding districts.\n\n*Navigation:* track east, climbing from the valley to the plateau at about 5,000 ft; cruise at 7,500 ft. Iringa (Nduli) airport has a 1,677 m paved runway north-east of the town; expect gusty winds off the escarpment.",
+        "uk": "**Етап 27 — Ісиміла й Іринга.** Короткий етап на схід піднімається з долини Великої Руахи на плато Іринга через край гранітних пагорбів і мьомбових лісів. Перед самою Ірингою лежить Ісиміла — яр із вивітреними пісковиковими стовпами, де археологи знайшли одну з найбагатших у Східній Африці колекцій ручних рубил та інших знарядь кам’яної доби. Сама Іринга стоїть на високому уступі над річкою Мала Руаха; це торговельне місто Південних нагір’їв, а довкола вирощують кукурудзу, тютюн і чай.\n\n*Навігація:* ідіть на схід, піднімаючись із долини на плато, що лежить на висоті близько 5000 футів; крейсерська висота 7500 футів. В аеропорту Іринга (Ндулі) смуга з твердим покриттям 1677 м на північний схід від міста; чекайте поривчастого вітру з уступу."
+      }
+    },
+    {
+      "from": "HTIR",
+      "to": "HTDO",
+      "via": [
+        {
+          "name": {
+            "en": "Mtera Dam",
+            "uk": "Гребля Мтера"
+          },
+          "lat": -7.1367,
+          "lon": 35.9878,
+          "q": "Q1131056"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 28 — Mtera to Dodoma.** North of Iringa the route drops from the highlands to the dry central plateau of Tanzania, a land of thorn bush, granite tors and seasonal rivers. The Mtera reservoir on the Great Ruaha, a long lake dotted with drowned trees, powers one of the country's main hydroelectric stations. Dodoma, chosen in the 1970s as the capital of Tanzania, lies in a wine-growing district. It was a stop on the Imperial Airways route between Mbeya and Moshi, used by the Armstrong Whitworth Atalanta airliners in the early 1930s.\n\n*Navigation:* track north over Mtera at 6,500 ft; the ground falls from about 5,000 ft to 3,700 ft. Dodoma airport lies close to the city centre with a 2,442 m paved runway; contact the tower in good time.",
+        "uk": "**Етап 28 — Мтера й Додома.** На північ від Іринги маршрут спускається з нагір’я на сухе центральне плато Танзанії — край колючих чагарників, гранітних скель і сезонних річок. Водосховище Мтера на Великій Руасі — довге озеро з затопленими деревами — живить одну з головних гідроелектростанцій країни. Додома, обрана в 1970-х роках столицею Танзанії, лежить у виноробному районі. Вона була зупинкою на маршруті Imperial Airways між Мбеєю й Моші, на якому на початку 1930-х років літали лайнери «Армстронг Вітворт Аталанта».\n\n*Навігація:* ідіть на північ над Мтерою на 6500 футах; земля знижується приблизно з 5000 до 3700 футів. Аеропорт Додоми лежить біля центру міста, смуга з твердим покриттям 2442 м; виходьте на зв’язок із вежею завчасно."
+      }
+    },
+    {
+      "from": "HTDO",
+      "to": "HTLM",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Babati",
+            "uk": "Озеро Бабаті"
+          },
+          "lat": -4.25,
+          "lon": 35.7333,
+          "q": "Q3625294"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 29 — Kondoa and the Rift escarpment.** This long leg crosses the heart of Tanzania to the north. The road leads past Kondoa, whose rock shelters, a World Heritage Site, hold paintings made over many centuries. Further north the solitary extinct volcano Mount Hanang rises on the left, and Lake Babati lies beside its town. The eastern wall of the Great Rift Valley then appears as a long escarpment, with Lake Manyara at its foot, a shallow soda lake known for its flamingos and for the lions of its park that rest in trees.\n\n*Navigation:* at about 170 NM this is one of the longest legs, with few places to land; carry ample fuel. Follow the road north via Kondoa and Babati at 7,500 ft; Hanang, over 11,000 ft, stays well to the west. Lake Manyara airstrip lies north of the lake on the rift; its 1,226 m runway is unpaved.",
+        "uk": "**Етап 29 — Кондоа й уступ рифту.** Цей довгий етап перетинає серце Танзанії з півдня на північ. Дорога веде повз Кондоа, у скельних навісах якої — об’єкті Світової спадщини — збереглися малюнки, створені впродовж багатьох століть. Далі на північ ліворуч здіймається самотній згаслий вулкан Ганан, а біля однойменного містечка лежить озеро Бабаті. Потім довгим уступом постає східна стіна Великої рифтової долини, а під нею — Маньяра, мілке содове озеро, відоме фламінго й левами свого парку, які відпочивають на деревах.\n\n*Навігація:* Близько 170 миль — один із найдовших етапів, і місць для посадки на ньому мало; візьміть достатньо пального. Ідіть уздовж дороги на північ через Кондоа й Бабаті на 7500 футах; Ганан, вищий за 11 000 футів, лишається далеко на заході. Аеродром Лейк-Маньяра лежить на північ від озера на рифті; його смуга 1226 м ґрунтова."
+      }
+    },
+    {
+      "from": "HTLM",
+      "to": "HKAM",
+      "via": [
+        {
+          "name": {
+            "en": "Longido",
+            "uk": "Лонгідо"
+          },
+          "lat": -2.733,
+          "lon": 36.7
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 30 — Between Meru and Kilimanjaro.** North-east of Manyara the route climbs over the rift wall and crosses the Maasai steppe to Longido, a small town beneath a lone forested mountain on the road from Arusha to Nairobi. To the east stand the two great volcanoes of northern Tanzania: Mount Meru, 4,566 m, above the safari town of Arusha, and beyond it Kilimanjaro, at 5,895 m the highest mountain in Africa. Moshi, at Kilimanjaro's southern foot, was a stop on the Imperial Airways route between Dodoma and Nairobi. North of Longido the route crosses into Kenya to Amboseli, where elephants graze in swamps fed by water from Kilimanjaro.\n\n*Navigation:* climb north-east over the escarpment and cruise at 8,500 ft across the steppe, keeping Meru and Kilimanjaro well to the east and clear of Kilimanjaro International's airspace. Turn north-east at Longido and cross the border as filed. Amboseli has a 1,185 m paved runway; keep at least 1,500 ft above the park except to land.",
+        "uk": "**Етап 30 — Між Меру й Кіліманджаро.** На північний схід від Маньяри маршрут піднімається над стіною рифту й перетинає масайський степ до Лонгідо — невеликого містечка під самотньою лісистою горою на дорозі з Аруші до Найробі. На сході стоять два великі вулкани північної Танзанії: гора Меру заввишки 4566 м над сафарі-містом Арушею, а за нею Кіліманджаро, 5895 м, найвища гора Африки. Моші біля південного підніжжя Кіліманджаро був зупинкою на маршруті Imperial Airways між Додомою й Найробі. На північ від Лонгідо маршрут перетинає кордон Кенії й доходить до Амбоселі, де слони пасуться на болотах, які живить вода з Кіліманджаро.\n\n*Навігація:* наберіть висоту на північний схід над уступом і тримайте 8500 футів над степом, залишаючи Меру й Кіліманджаро далеко на сході й не заходячи в простір міжнародного аеропорту Кіліманджаро. Біля Лонгідо поверніть на північний схід і перетніть кордон згідно з планом польоту. В Амбоселі смуга з твердим покриттям 1185 м; над парком тримайтеся щонайменше 1500 футів над землею, крім посадки."
+      }
+    },
+    {
+      "from": "HKAM",
+      "to": "HKNW",
+      "via": [
+        {
+          "name": {
+            "en": "Nairobi National Park",
+            "uk": "Національний парк Найробі"
+          },
+          "lat": -1.3733,
+          "lon": 36.8589,
+          "q": "Q739993"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 31 — The Athi plains to Nairobi.** North of Amboseli the route crosses the dry Kajiado plains, Maasai grazing land of acacias and open grass, rising gently to the Athi-Kapiti plains. Nairobi National Park, at the very edge of the city, keeps lions, rhinos and giraffes in sight of the skyline. Wilson Airport takes its name from Wilson Airways, founded here in 1929 by Florence Kerr Wilson with the pilot Tom Campbell Black, who in 1934 won the England–Australia MacRobertson Air Race. Wilson was Nairobi's main aerodrome in the Imperial Airways era and is still very busy with light aircraft and safari flights.\n\n*Navigation:* follow the Namanga road north at 7,500 ft. Enter by the published VFR reporting points and call Wilson tower early; Jomo Kenyatta International lies just to the east. Wilson has a 1,555 m paved runway at about 5,500 ft elevation; expect busy traffic.",
+        "uk": "**Етап 31 — Рівнини Аті й Найробі.** На північ від Амбоселі маршрут перетинає сухі рівнини Каджіадо — масайські пасовища з акаціями й відкритими травами, що поволі піднімаються до рівнин Аті-Капіті. Національний парк Найробі на самій околиці міста — тут леви, носороги й жирафи живуть на тлі хмарочосів. Аеропорт Вілсон названо на честь компанії Wilson Airways, яку 1929 року заснували тут Флоренс Керр Вілсон і льотчик Том Кемпбелл Блек, що 1934 року виграв авіаперегони Англія — Австралія на приз Макробертсона. За часів Imperial Airways Вілсон був головним аеродромом Найробі й досі дуже жвавий: тут літають легкомоторні літаки й сафарі-рейси.\n\n*Навігація:* ідіть уздовж дороги з Наманги на північ на 7500 футах. Заходьте через опубліковані пункти звітності ПВП і завчасно виходьте на зв’язок із вежею Вілсона; міжнародний аеропорт імені Джомо Кеніати лежить зовсім поруч на сході. У Вілсоні смуга з твердим покриттям 1555 м на висоті близько 5500 футів; чекайте інтенсивного руху."
+      }
+    },
+    {
+      "from": "HKNW",
+      "to": "HKKI",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Naivasha",
+            "uk": "Озеро Найваша"
+          },
+          "lat": -0.7685,
+          "lon": 36.3506,
+          "q": "Q1365115"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 32 — The Rift Valley to Kisumu.** West of Nairobi the land drops suddenly from the Kikuyu escarpment into the Great Rift Valley. The cone of Mount Longonot stands on the valley floor, and beyond it lies Lake Naivasha, a freshwater lake fringed by papyrus. North along the rift are Lake Elmenteita and Lake Nakuru; near Njoro, on the western side, Beryl Markham grew up, and in 1936 she became the first woman to fly solo across the Atlantic from east to west. The route then crosses the Mau escarpment and descends to Kisumu on the Winam Gulf of Lake Victoria, where Imperial Airways passengers changed aircraft between the northern section from Cairo and the southern section to Cape Town.\n\n*Navigation:* leave Wilson westbound, descend into the rift and pass Longonot on its north side. The Mau rises above 9,000 ft: cruise at 10,500 ft, or follow the lower ground through Nakuru in poor weather. Kisumu has a 3,302 m paved runway on the lakeshore; call the tower.",
+        "uk": "**Етап 32 — Рифтова долина й Кісуму.** На захід від Найробі земля раптово обривається з уступу Кікуйю у Велику рифтову долину. На дні долини стоїть конус гори Лонгонот, а за ним лежить Найваша — прісне озеро в облямівці папірусу. Далі на північ уздовж рифту — озера Елментейта й Накуру; біля Нджоро на західному боці виросла Берил Маркгем, яка 1936 року першою з жінок перелетіла Атлантику соло зі сходу на захід. Потім маршрут перетинає уступ Мау й спускається до Кісуму на затоці Вінам озера Вікторія, де пасажири Imperial Airways пересідали між північною ділянкою з Каїра та південною до Кейптауна.\n\n*Навігація:* вилітайте з Вілсона на захід, знижуйтеся в рифт і обійдіть Лонгонот з півночі. Мау здіймається понад 9000 футів: тримайте 10 500 футів або в погану погоду йдіть нижчою місцевістю через Накуру. У Кісуму смуга з твердим покриттям 3302 м на березі озера; виходьте на зв’язок із вежею."
+      }
+    },
+    {
+      "from": "HKKI",
+      "to": "HUJI",
+      "via": [
+        {
+          "name": {
+            "en": "Maboko Island",
+            "uk": "Острів Мабоко"
+          },
+          "lat": -0.1633,
+          "lon": 34.6097,
+          "q": "Q3085058"
+        },
+        {
+          "name": {
+            "en": "Ripon Falls",
+            "uk": "Водоспад Ріпон"
+          },
+          "lat": 0.4339,
+          "lon": 33.1935,
+          "q": "Q487912"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 33 — Across Lake Victoria to the Nile.** West of Kisumu the route follows the Winam Gulf past Maboko Island, a site of important Miocene fossil finds, then crosses into Uganda along the northern shore of Lake Victoria, the largest lake in Africa. From 1937 the Short Empire flying boats of Imperial Airways alighted on the lake at Kisumu and at Port Bell near Kampala. At Jinja the Nile leaves the lake: the Ripon Falls, which John Hanning Speke reached in 1862 and identified as the source of the Nile, were drowned when the Owen Falls Dam was built just downstream in the 1950s.\n\n*Navigation:* fly west along the gulf, then over the northern shore, staying within gliding distance of land. Cruise at 5,500 ft. Complete your Uganda entry formalities as filed. Jinja has a 1,715 m unpaved runway near the town; the dams and the source of the river lie just west of it.",
+        "uk": "**Етап 33 — Через озеро Вікторія до Нілу.** На захід від Кісуму маршрут іде затокою Вінам повз острів Мабоко, де знайдено важливі скам’янілості міоцену, а тоді переходить в Уганду вздовж північного берега Вікторії — найбільшого озера Африки. Від 1937 року літаючі човни «Шорт Емпайр» компанії Imperial Airways сідали на озеро біля Кісуму й у Порт-Беллі поблизу Кампали. У Джинджі Ніл витікає з озера: водоспад Ріпон, до якого 1862 року дійшов Джон Геннінг Спік і визнав його витоком Нілу, затопили, коли в 1950-х роках трохи нижче за течією збудували греблю Оуен-Фоллс.\n\n*Навігація:* летіть на захід уздовж затоки, а тоді над північним берегом, не віддаляючись від суходолу далі, ніж дозволяє планування. Крейсерська висота 5500 футів. Виконайте формальності в’їзду в Уганду згідно з планом польоту. У Джинджі ґрунтова смуга 1715 м біля міста; греблі й витік річки — трохи на захід від неї."
+      }
+    },
+    {
+      "from": "HUJI",
+      "to": "HUKJ",
+      "via": [
+        {
+          "name": {
+            "en": "Port Bell",
+            "uk": "Порт-Белл"
+          },
+          "lat": 0.288,
+          "lon": 32.652
+        },
+        {
+          "name": {
+            "en": "Kasubi Tombs",
+            "uk": "Гробниці Касубі"
+          },
+          "lat": 0.3292,
+          "lon": 32.5533,
+          "q": "Q309426"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 34 — Port Bell and Kampala.** West of Jinja the route follows the lakeshore past sugar estates and the Mabira forest to Port Bell, the lake port of Kampala, where the Empire flying boats alighted in the late 1930s on their way between the Nile and Kisumu. Kampala spreads over its green hills beyond. On Kasubi hill stand the Tombs of the Buganda Kings, a World Heritage Site built around a great thatched royal house. Kajjansi, south of the city towards Entebbe, is a small general aviation airfield close to the lake.\n\n*Navigation:* follow the shore west at 5,500 ft (the lake lies at about 3,700 ft), report Port Bell, then cross Kampala at least 1,500 ft above the city, staying clear of the Entebbe control zone to the south-west. Kajjansi has a 1,113 m unpaved runway.",
+        "uk": "**Етап 34 — Порт-Белл і Кампала.** На захід від Джинджі маршрут іде вздовж берега повз цукрові плантації й ліс Мабіра до Порт-Белла — озерного порту Кампали, де наприкінці 1930-х років сідали літаючі човни «Емпайр» на шляху між Нілом і Кісуму. За ним на зелених пагорбах розкинулася Кампала. На пагорбі Касубі стоять гробниці королів Буганди — об’єкт Світової спадщини довкола великого королівського будинку під солом’яним дахом. Каджансі на південь від міста, у бік Ентеббе, — невеликий аеродром авіації загального призначення поблизу озера.\n\n*Навігація:* ідіть уздовж берега на захід на 5500 футах (озеро лежить на висоті близько 3700 футів), доповідайте про Порт-Белл, тоді перетинайте Кампалу щонайменше на 1500 футах над містом, тримаючись поза контрольованою зоною Ентеббе на південному заході. У Каджансі ґрунтова смуга 1113 м."
+      }
+    },
+    {
+      "from": "HUKJ",
+      "to": "HUSO",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Kyoga",
+            "uk": "Озеро Кьога"
+          },
+          "lat": 1.5,
+          "lon": 33
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 35 — Lake Kyoga.** North-east of Kampala the route crosses the green farmlands of central Uganda, with banana groves and coffee gardens, to Lake Kyoga, a shallow lake of papyrus swamps and floating islands through which the Victoria Nile flows on its way to Lake Albert. Beyond lie the flat plains of Teso and Soroti, a town gathered around a granite outcrop, Soroti Rock. Soroti is home to the East African Civil Aviation Academy, a flying school founded in the early 1970s that has trained pilots and engineers from across the region.\n\n*Navigation:* track north-east at 5,500 ft and cross Lake Kyoga, where the swamps make a forced landing difficult. Soroti has a 1,863 m paved runway; it is a training airport, so expect circuit traffic.",
+        "uk": "**Етап 35 — Озеро Кьога.** На північний схід від Кампали маршрут перетинає зелені сільськогосподарські землі центральної Уганди з банановими гаями й кавовими садами до озера Кьога — мілкого озера з папірусовими болотами й плавучими острівцями, через яке Вікторія-Ніл тече до озера Альберт. Далі лежать пласкі рівнини Тесо й Сороті — містечко довкола гранітного останця, скелі Сороті. У Сороті розташована Східноафриканська академія цивільної авіації — льотна школа, заснована на початку 1970-х років, яка готує пілотів та інженерів з усього регіону.\n\n*Навігація:* ідіть на північний схід на 5500 футах і перетніть озеро Кьога, де болота ускладнюють вимушену посадку. У Сороті смуга з твердим покриттям 1863 м; це навчальний аеродром, тож чекайте польотів по колу."
+      }
+    },
+    {
+      "from": "HUSO",
+      "to": "HUMO",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Bisina",
+            "uk": "Озеро Бісіна"
+          },
+          "lat": 1.6078,
+          "lon": 33.9619,
+          "q": "Q6474983"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 36 — Lake Bisina to Karamoja.** East of Soroti the route passes Lake Bisina, a long swampy lake at the foot of Mount Elgon's northern plains, and climbs into Karamoja, a dry upland of grass plains crossed by seasonal rivers, home of pastoral peoples who move their cattle with the rains. Mount Moroto, a forested volcanic massif on the Kenyan border, rises above the town of Moroto, the destination, and its slopes are a forest reserve.\n\n*Navigation:* fly east over Lake Bisina at 6,500 ft, then north-east to Moroto. Mount Moroto rises to about 10,000 ft just east of the town, so approach from the west. Moroto has a 1,615 m unpaved runway.",
+        "uk": "**Етап 36 — Озеро Бісіна й Карамоджа.** На схід від Сороті маршрут проходить над Бісіною — довгим болотистим озером на північних рівнинах біля гори Елгон — і піднімається в Карамоджу, суху височину з трав’янистими рівнинами й сезонними річками, де живуть скотарські народи, що переганяють худобу слідом за дощами. Над містом Морото, пунктом призначення, здіймається гора Морото — лісистий вулканічний масив на кордоні з Кенією, схили якого є лісовим заповідником.\n\n*Навігація:* летіть на схід над озером Бісіна на 6500 футах, тоді на північний схід до Морото. Гора Морото сягає близько 10 000 футів одразу на схід від міста, тож заходьте із заходу. У Морото ґрунтова смуга 1615 м."
+      }
+    },
+    {
+      "from": "HUMO",
+      "to": "HKLO",
+      "via": [
+        {
+          "name": {
+            "en": "Turkwel River",
+            "uk": "Річка Турквел"
+          },
+          "lat": 3.1,
+          "lon": 35.55
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 37 — Down to Turkana.** From Moroto the route crosses the border into Kenya and drops over the escarpment from the Karamoja plateau to the hot lowlands of Turkana, one of the driest parts of East Africa. Below lie dry riverbeds, thorn scrub, lava hills and the scattered homesteads of Turkana herders. The Turkwel River, one of the few that carry water here for much of the year, brings a ribbon of green doum palms to Lodwar, the main town of the region, west of Lake Turkana.\n\n*Navigation:* climb to 9,500 ft to clear the Moroto massif on its north side, then descend over the escarpment, which drops some 4,000 ft to the plains. Follow the Turkwel to Lodwar. Lodwar has a 1,004 m paved runway; expect fierce heat and high density altitude in the afternoon.",
+        "uk": "**Етап 37 — Униз, до Туркани.** Від Морото маршрут перетинає кордон Кенії й спускається уступом із плато Карамоджа в спекотні низини Туркани — одного з найпосушливіших куточків Східної Африки. Унизу — сухі русла, колючі чагарники, лавові пагорби й розкидані садиби скотарів туркана. Річка Турквел, одна з небагатьох, що несуть воду більшу частину року, приводить зелену стрічку пальм дум до Лодвара — головного міста краю на захід від озера Туркана.\n\n*Навігація:* наберіть 9500 футів, щоб обійти масив Морото з півночі, тоді знижуйтеся над уступом, що обривається приблизно на 4000 футів до рівнин. Ідіть уздовж Турквела до Лодвара. У Лодварі смуга з твердим покриттям 1004 м; по обіді чекайте сильної спеки й великої густинної висоти."
+      }
+    },
+    {
+      "from": "HKLO",
+      "to": "HKLK",
+      "via": [
+        {
+          "name": {
+            "en": "Kakuma",
+            "uk": "Какума"
+          },
+          "lat": 3.717,
+          "lon": 34.867
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 38 — Kakuma to Lokichogio.** North-west of Lodwar the route follows the road through the semi-desert of north-western Kenya, between low volcanic hills and sandy luggas, the dry riverbeds that flood briefly after storms. Kakuma, on the Tarach river, is a large settlement whose camps have sheltered people from across the region since the early 1990s. Lokichogio, close to the borders of South Sudan and Ethiopia, was for many years the base of large humanitarian relief operations, and its long runway saw a steady stream of relief flights.\n\n*Navigation:* follow the road north-west at 5,500 ft; hills rise to about 4,000 ft beside it. Lokichogio has a 1,798 m paved runway; plan your Kenya exit formalities here.",
+        "uk": "**Етап 38 — Какума й Локічогіо.** На північний захід від Лодвара маршрут іде вздовж дороги через напівпустелю північно-західної Кенії, між низькими вулканічними пагорбами й лагами — сухими руслами, які ненадовго наповнюються після злив. Какума на річці Тарач — велике поселення, табори якого від початку 1990-х років дають притулок людям з усього регіону. Локічогіо поблизу кордонів Південного Судану й Ефіопії багато років був базою великих гуманітарних операцій, і на його довгу смугу безперервно прибували рейси з допомогою.\n\n*Навігація:* ідіть уздовж дороги на північний захід на 5500 футах; пагорби обабіч сягають близько 4000 футів. У Локічогіо смуга з твердим покриттям 1798 м; сплануйте тут формальності вильоту з Кенії."
+      }
+    },
+    {
+      "from": "HKLK",
+      "to": "HAMR",
+      "via": [
+        {
+          "name": {
+            "en": "Omo National Park",
+            "uk": "Національний парк Омо"
+          },
+          "lat": 6,
+          "lon": 35.8333,
+          "q": "Q1305538"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 39 — Into the Omo valley.** North-east of Lokichogio the route crosses remote dry plains into south-western Ethiopia and the lower valley of the Omo River, which flows south into Lake Turkana. Omo National Park, on the west bank, is a wild reserve of savanna and riverine forest with few roads. The lower Omo valley is a World Heritage Site for its fossils: the Omo Kibish finds are among the oldest known remains of Homo sapiens. Mui is the park's headquarters strip on the Mui River.\n\n*Navigation:* track north-east at 6,500 ft; the plains are almost empty, with few landmarks and nowhere prepared to land, so check fuel and navigation carefully. Mui has a 988 m unpaved runway; inspect it from overhead before landing. Arrange your Ethiopian entry formalities in advance.",
+        "uk": "**Етап 39 — У долину Омо.** На північний схід від Локічогіо маршрут перетинає віддалені сухі рівнини й заходить у південно-західну Ефіопію, у нижню долину річки Омо, що тече на південь до озера Туркана. Національний парк Омо на західному березі — дикий заповідник савани й прибережних лісів, де майже немає доріг. Нижня долина Омо — об’єкт Світової спадщини завдяки скам’янілостям: знахідки з Омо-Кібіш — одні з найдавніших відомих решток Homo sapiens. Муї — аеродром адміністрації парку на річці Муї.\n\n*Навігація:* ідіть на північний схід на 6500 футах; рівнини майже порожні, орієнтирів мало й підготовлених майданчиків немає, тож уважно стежте за пальним і навігацією. У Муї ґрунтова смуга 988 м; перед посадкою огляньте її згори. Формальності в’їзду в Ефіопію владнайте заздалегідь."
+      }
+    },
+    {
+      "from": "HAMR",
+      "to": "HABC",
+      "via": [
+        {
+          "name": {
+            "en": "Mago National Park",
+            "uk": "Національний парк Маго"
+          },
+          "lat": 5.6667,
+          "lon": 36.1667,
+          "q": "Q1651644"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 40 — Mago to Jinka.** East of the Omo the route crosses Mago National Park, savanna and riverine forest along the Mago River, then climbs into the green hills of South Omo. Jinka, the main market town of the zone, lies in a high valley; its airport is named Baco. The valleys around are home to many peoples, among them the Mursi, the Hamar and the Ari, and the weekly markets of the region draw people from far around.\n\n*Navigation:* climb east to 8,500 ft; the hills around Jinka reach about 7,500 ft and cloud forms early in the day. Approach Jinka through the valley from the south-west. Baco (Jinka) has a 2,502 m paved runway at high elevation.",
+        "uk": "**Етап 40 — Маго й Джинка.** На схід від Омо маршрут перетинає Національний парк Маго — савану й прибережні ліси вздовж річки Маго, — а тоді піднімається в зелені пагорби Південного Омо. Джинка, головне торговельне місто зони, лежить у високогірній долині; її аеропорт називається Бако. У навколишніх долинах живуть різні народи, серед них мурсі, хамар і арі, а щотижневі ринки краю збирають людей звідусіль.\n\n*Навігація:* наберіть висоту на схід до 8500 футів; пагорби довкола Джинки сягають близько 7500 футів, а хмари утворюються рано вдень. Заходьте на Джинку долиною з південного заходу. У Бако (Джинка) смуга з твердим покриттям 2502 м на великій висоті."
+      }
+    },
+    {
+      "from": "HABC",
+      "to": "HAAM",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Chamo",
+            "uk": "Озеро Чамо"
+          },
+          "lat": 5.8333,
+          "lon": 37.55,
+          "q": "Q1060962"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 41 — Lake Chamo and Arba Minch.** East of Jinka the route crosses the mountains to the Rift Valley and Lake Chamo, a lake known for its large Nile crocodiles and hippos. Between Chamo and Lake Abaya to the north lies the 'Bridge of God', a wooded isthmus in Nechisar National Park, with grassy plains east of the lakes. Arba Minch, 'forty springs', is named after the springs that rise in the groundwater forest below the town, on the escarpment between the two lakes.\n\n*Navigation:* climb east over the ridges at 9,500 ft, then descend into the rift and turn north over Lake Chamo. Arba Minch has a 2,806 m paved runway near the lakeshore; afternoon winds can be strong.",
+        "uk": "**Етап 41 — Озеро Чамо й Арба-Мінч.** На схід від Джинки маршрут перетинає гори до Рифтової долини й озера Чамо, відомого великими нільськими крокодилами й бегемотами. Між Чамо й озером Абая на півночі лежить «Божий міст» — лісистий перешийок у Національному парку Нечісар, а на схід від озер розкинулися трав’янисті рівнини. Арба-Мінч — «сорок джерел» — названий на честь джерел, що б’ють у лісі під містом, на уступі між двома озерами.\n\n*Навігація:* наберіть висоту на схід над хребтами до 9500 футів, тоді знижуйтеся в рифт і поверніть на північ над озером Чамо. В Арба-Мінчі смуга з твердим покриттям 2806 м біля берега озера; по обіді вітер буває сильним."
+      }
+    },
+    {
+      "from": "HAAM",
+      "to": "HALA",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Abaya",
+            "uk": "Озеро Абая"
+          },
+          "lat": 6.236,
+          "lon": 37.832,
+          "q": "Q304933"
+        },
+        {
+          "name": {
+            "en": "Lake Hawassa",
+            "uk": "Озеро Хавасса"
+          },
+          "lat": 7.05,
+          "lon": 38.4333,
+          "q": "Q791631"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 42 — Lake Abaya to Hawassa.** North of Arba Minch the route follows the floor of the Rift Valley along Lake Abaya, the largest lake of the Ethiopian rift, its water coloured reddish-brown by sediment. Beyond, the land rises through the coffee gardens and false-banana groves of Sidama and descends to Lake Hawassa, a freshwater lake beside the city of Hawassa, with fish markets on its shore and hills rising behind.\n\n*Navigation:* fly north along the western shore of Abaya at 7,500 ft, then over the hills to Hawassa. Hawassa has a 3,017 m paved runway at about 5,500 ft; in the rainy season expect afternoon thunderstorms.",
+        "uk": "**Етап 42 — Озеро Абая й Хавасса.** На північ від Арба-Мінча маршрут іде дном Рифтової долини вздовж Абаї — найбільшого озера ефіопського рифту, вода якого через намул має червонясто-бурий колір. Далі земля піднімається через кавові сади й гаї енсету (фальшивого банана) краю Сідама й спускається до озера Хавасса — прісного озера біля однойменного міста з рибними ринками на березі й пагорбами позаду.\n\n*Навігація:* летіть на північ уздовж західного берега Абаї на 7500 футах, а тоді над пагорбами до Хавасси. У Хавассі смуга з твердим покриттям 3017 м на висоті близько 5500 футів; у сезон дощів по обіді чекайте гроз."
+      }
+    },
+    {
+      "from": "HALA",
+      "to": "HAAL",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Abijatta",
+            "uk": "Озеро Абіятта"
+          },
+          "lat": 7.6167,
+          "lon": 38.6,
+          "q": "Q321193"
+        },
+        {
+          "name": {
+            "en": "Lake Zway",
+            "uk": "Озеро Звай"
+          },
+          "lat": 8,
+          "lon": 38.83,
+          "q": "Q231817"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 43 — The Rift lakes to Addis Ababa.** North of Hawassa the Rift Valley holds a chain of lakes: Shala, the deepest, and the shallow soda lake Abijatta with its flamingos, protected together in Abijatta-Shalla National Park; then Langano and Lake Zway with its island monasteries. The route then climbs out of the rift onto the highland plateau to Addis Ababa, founded in 1886. Ethiopian Airlines, founded in 1945, flew its first scheduled service from Addis Ababa to Cairo in April 1946 with a Douglas DC-3.\n\n*Navigation:* fly north along the lakes at 8,500 ft, then climb with the terrain onto the plateau; Addis Ababa lies at about 7,600 ft, ringed by mountains of 10,000 ft. Enter the Addis Ababa control zone as cleared; Bole International lies east of the city. Lideta, the older airfield west of the centre, has a 1,208 m paved runway; take-off performance in the thin air is critical.",
+        "uk": "**Етап 43 — Рифтові озера й Аддис-Абеба.** На північ від Хавасси в Рифтовій долині тягнеться ланцюг озер: Шала, найглибше, і мілке содове Абіятта з фламінго, які разом охороняє Національний парк Абіятта-Шала; далі Лангано й озеро Звай з острівними монастирями. Потім маршрут піднімається з рифту на високогірне плато до Аддис-Абеби, заснованої 1886 року. Ethiopian Airlines, створена 1945 року, у квітні 1946-го виконала свій перший регулярний рейс з Аддис-Абеби до Каїра на «Дугласі DC-3».\n\n*Навігація:* летіть на північ уздовж озер на 8500 футах, тоді піднімайтеся разом із рельєфом на плато; Аддис-Абеба лежить на висоті близько 7600 футів у кільці гір заввишки 10 000 футів. Заходьте в контрольовану зону Аддис-Абеби за дозволом; міжнародний аеропорт Боле — на схід від міста. На старішому аеродромі Лідета на захід від центру смуга з твердим покриттям 1208 м; у розрідженому повітрі розрахунок зльоту критично важливий."
+      }
+    },
+    {
+      "from": "HAAL",
+      "to": "HAFN",
+      "via": [
+        {
+          "name": {
+            "en": "Holeta",
+            "uk": "Холета"
+          },
+          "lat": 9.06,
+          "lon": 38.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 44 — Holeta and the western highlands.** West of Addis Ababa the route crosses the high plateau of Oromia, a patchwork of teff and barley fields, eucalyptus groves and round thatched houses, with Mount Entoto behind the city. Holeta lies at the foot of the forested Menagesha hills, among the oldest protected forests of the country. Further west the extinct volcano Mount Dendi, with crater lakes in its caldera, rises to the south. Fincha lies by a reservoir on a tributary of the Blue Nile, amid sugar-cane fields.\n\n*Navigation:* fly west-north-west at 10,500 ft (the plateau lies at 7,500–8,500 ft) and pass Mount Dendi on its north side. Fincha has a 1,346 m unpaved runway high on the plateau; check its elevation and the density altitude before landing.",
+        "uk": "**Етап 44 — Холета й західне нагір’я.** На захід від Аддис-Абеби маршрут перетинає високе плато Оромії — клаптикову ковдру полів тефу й ячменю, евкаліптових гаїв і круглих хатин під солом’яними дахами, а за містом видніється гора Ентото. Холета лежить біля підніжжя лісистих пагорбів Менагеша — одного з найдавніших заповідних лісів країни. Далі на захід на півдні здіймається згаслий вулкан Денді з кратерними озерами в кальдері. Фінча стоїть біля водосховища на притоці Блакитного Нілу серед полів цукрової тростини.\n\n*Навігація:* летіть на захід-північний захід на 10 500 футах (плато лежить на висоті 7500–8500 футів) і обійдіть гору Денді з півночі. У Фінчі ґрунтова смуга 1346 м високо на плато; перед посадкою перевірте її висоту й густинну висоту."
+      }
+    },
+    {
+      "from": "HAFN",
+      "to": "HABD",
+      "via": [
+        {
+          "name": {
+            "en": "Blue Nile Falls",
+            "uk": "Водоспад Тіс-Иссат"
+          },
+          "lat": 11.4905,
+          "lon": 37.5878,
+          "q": "Q1266055"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 45 — The Blue Nile gorge and falls.** North of Fincha the route crosses the deep gorge of the Blue Nile, called the Abay in Ethiopia, which curves through a canyon more than 1,000 m deep on its way to Sudan. Beyond the gorge the plateau of Gojjam stretches north to Lake Tana. Shortly before the lake the Blue Nile Falls, Tis Issat, 'smoking water', plunge over a basalt ledge; much of the flow is now taken for hydroelectric power, so they are fullest in the rainy season. Bahir Dar stands where the river leaves Lake Tana, whose islands hold old monasteries.\n\n*Navigation:* climb to 10,500 ft to cross the gorge with good clearance, follow the road north over Gojjam to the falls, then turn north-west to Bahir Dar. Bahir Dar has a 3,699 m paved runway at about 6,000 ft.",
+        "uk": "**Етап 45 — Ущелина й водоспад Блакитного Нілу.** На північ від Фінчі маршрут перетинає глибоку ущелину Блакитного Нілу — в Ефіопії його називають Абай, — що звивається каньйоном завглибшки понад 1000 м на шляху до Судану. За ущелиною на північ до озера Тана тягнеться плато Годжам. Незадовго до озера водоспад Блакитного Нілу, Тіс-Иссат — «димна вода», — спадає з базальтового уступу; тепер значну частину води забирає гідроелектростанція, тож найповноводніший він у сезон дощів. Бахр-Дар стоїть там, де річка витікає з озера Тана, на островах якого збереглися давні монастирі.\n\n*Навігація:* наберіть 10 500 футів, щоб перетнути ущелину з достатнім запасом висоти, ідіть уздовж дороги на північ через Годжам до водоспаду, тоді поверніть на північний захід до Бахр-Дара. У Бахр-Дарі смуга з твердим покриттям 3699 м на висоті близько 6000 футів."
+      }
+    },
+    {
+      "from": "HABD",
+      "to": "HSDZ",
+      "via": [
+        {
+          "name": {
+            "en": "Roseires Dam",
+            "uk": "Гребля Росейрес"
+          },
+          "lat": 11.7997,
+          "lon": 34.3886,
+          "q": "Q1265064"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 46 — Down the Blue Nile to Sudan.** From Lake Tana the Blue Nile flows south and then west through its long gorge before it emerges on the plains of Sudan. The route leaves the highlands to the west over the farmlands of Gojjam and descends more than 4,000 ft into hot savanna of acacia and tall grass, then crosses into Sudan. At Ed Damazin the Roseires Dam, first built in the 1960s, holds back the Blue Nile in a long reservoir that feeds the irrigation schemes downstream.\n\n*Navigation:* at 176 NM this is one of the longest legs; carry ample reserves and complete your Sudan entry formalities as filed. Leave the plateau westbound at 9,500 ft and descend gradually over the escarpment to 5,500 ft over the plains, where the heat is intense. Ed Damazin has a 2,765 m paved runway beside the dam.",
+        "uk": "**Етап 46 — Блакитним Нілом до Судану.** Від озера Тана Блакитний Ніл тече на південь, а тоді на захід своєю довгою ущелиною, аж поки не виходить на рівнини Судану. Маршрут залишає нагір’я на захід над полями Годжаму й спускається більш ніж на 4000 футів у спекотну саванну з акаціями й високою травою, а тоді перетинає кордон Судану. В Ед-Дамазіні гребля Росейрес, уперше збудована в 1960-х роках, утримує Блакитний Ніл у довгому водосховищі, що живить зрошувальні системи нижче за течією.\n\n*Навігація:* 176 миль — один із найдовших етапів; візьміть достатній запас пального й виконайте формальності в’їзду в Судан згідно з планом польоту. Залишайте плато курсом на захід на 9500 футах і поступово знижуйтеся над уступом до 5500 футів над рівнинами, де стоїть сильна спека. В Ед-Дамазіні смуга з твердим покриттям 2765 м біля греблі."
+      }
+    },
+    {
+      "from": "HSDZ",
+      "to": "XHS000B",
+      "via": [
+        {
+          "name": {
+            "en": "Er Roseires",
+            "uk": "Ер-Росейрес"
+          },
+          "lat": 11.85,
+          "lon": 34.38
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 47 — From the Blue Nile to the White.** Leaving Ed Damazin and the neighbouring town of Er Roseires on the Blue Nile, the route turns north-west across the clay plains between the two Niles, a flat country of rain-fed sorghum fields and gum-arabic acacias with few villages. It reaches the White Nile at Kosti, a river port and railway town where a bridge crosses the wide, slow river. In the late 1930s the Empire flying boats alighted on the White Nile at Kosti, between Khartoum and Malakal; the old route continued south up the river through what is now South Sudan to Juba, while this tour heads north.\n\n*Navigation:* track north-west at 4,500 ft over the featureless plain, where landmarks are few; cross-check your navigation. Kosti has a 2,918 m paved runway near the river.",
+        "uk": "**Етап 47 — Від Блакитного Нілу до Білого.** Залишивши Ед-Дамазін і сусіднє місто Ер-Росейрес на Блакитному Нілі, маршрут повертає на північний захід і перетинає глинисті рівнини між двома Нілами — пласку країну багарних полів сорго й акацій, що дають гуміарабік, з нечисленними селами. Він виходить до Білого Нілу біля Кості — річкового порту й залізничного міста, де міст перетинає широку повільну річку. Наприкінці 1930-х років літаючі човни «Емпайр» сідали на Білий Ніл у Кості, між Хартумом і Малакалем; старий маршрут ішов далі на південь угору річкою через теперішній Південний Судан до Джуби, а цей тур повертає на північ.\n\n*Навігація:* ідіть на північний захід на 4500 футах над одноманітною рівниною, де орієнтирів мало; перевіряйте навігацію кількома способами. У Кості смуга з твердим покриттям 2918 м біля річки."
+      }
+    },
+    {
+      "from": "XHS000B",
+      "to": "HSSS",
+      "via": [
+        {
+          "name": {
+            "en": "Jebel Aulia Dam",
+            "uk": "Гребля Джебель-Аулія"
+          },
+          "lat": 15.2381,
+          "lon": 32.4883,
+          "q": "Q2885151"
+        },
+        {
+          "name": {
+            "en": "Confluence of the Niles (al-Mogran)",
+            "uk": "Злиття Нілів (аль-Могран)"
+          },
+          "lat": 15.62,
+          "lon": 32.51
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 48 — Down the White Nile to Khartoum.** From Kosti the route follows the White Nile north, a broad, slow river between low banks of farms and villages, with desert beginning beyond the fields. The Jebel Aulia Dam, completed in the late 1930s, holds back the river south of the capital. At Khartoum the White Nile meets the Blue Nile at al-Mogran, where the pale and the darker waters flow side by side for a while before they mix. Khartoum was a night stop on the Imperial Airways route; the landplanes used the aerodrome and the flying boats the river.\n\n*Navigation:* follow the river north at 3,500 ft. Khartoum is a large controlled airport with a 2,997 m paved runway in the city; follow the controllers' instructions closely and expect haze and dust.",
+        "uk": "**Етап 48 — Білим Нілом до Хартума.** Від Кості маршрут іде на північ уздовж Білого Нілу — широкої повільної річки між низькими берегами з полями й селами, за якими починається пустеля. Гребля Джебель-Аулія, завершена наприкінці 1930-х років, утримує річку на південь від столиці. У Хартумі Білий Ніл зустрічається з Блакитним біля аль-Мограну, де світліша й темніша вода якийсь час течуть поруч, перш ніж змішатися. Хартум був місцем нічлігу на маршруті Imperial Airways: сухопутні літаки сідали на аеродром, а літаючі човни — на річку.\n\n*Навігація:* ідіть уздовж річки на північ на 3500 футах. Хартум — великий контрольований аеропорт зі смугою з твердим покриттям 2997 м у місті; точно виконуйте вказівки диспетчерів і чекайте серпанку та пилу."
+      }
+    },
+    {
+      "from": "HSSS",
+      "to": "XHS0009",
+      "via": [
+        {
+          "name": {
+            "en": "Shendi",
+            "uk": "Шенді"
+          },
+          "lat": 16.69,
+          "lon": 33.43
+        },
+        {
+          "name": {
+            "en": "Pyramids of Meroë",
+            "uk": "Піраміди Мерое"
+          },
+          "lat": 16.938,
+          "lon": 33.749
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 49 — The pyramids of Meroë.** North of Khartoum the Nile passes through the Sixth Cataract in the Sabaloka gorge and flows on past the town of Shendi into the desert. East of the river the pyramids of Meroë, steep-sided royal tombs of the Kingdom of Kush, stand in rows on low ridges of sand; together with nearby temple sites they form a World Heritage Site. Atbara, where the Atbara River joins the Nile, grew up as the headquarters of the Sudanese railways and is still a railway town.\n\n*Navigation:* follow the Nile north-east at 3,500 ft; view the pyramids from at least 1,500 ft above the ground. Atbara has a 2,587 m paved runway. Expect heat, dust and poor visibility in haboobs.",
+        "uk": "**Етап 49 — Піраміди Мерое.** На північ від Хартума Ніл проходить Шостий поріг в ущелині Сабалока й тече далі повз місто Шенді в пустелю. На схід від річки рядами на низьких піщаних гребенях стоять піраміди Мерое — крутосхилі царські гробниці царства Куш; разом із сусідніми храмовими пам’ятками вони є об’єктом Світової спадщини. Атбара, де річка Атбара впадає в Ніл, виросла як управління суданських залізниць і досі залишається залізничним містом.\n\n*Навігація:* ідіть уздовж Нілу на північний схід на 3500 футах; піраміди оглядайте щонайменше з 1500 футів над землею. В Атбарі смуга з твердим покриттям 2587 м. Чекайте спеки, пилу й поганої видимості під час габубів — пилових бур."
+      }
+    },
+    {
+      "from": "XHS0009",
+      "to": "HSMN",
+      "via": [
+        {
+          "name": {
+            "en": "Jebel Barkal",
+            "uk": "Джебель-Баркал"
+          },
+          "lat": 18.5368,
+          "lon": 31.8276,
+          "q": "Q499019"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 50 — Across the Bayuda to Jebel Barkal.** From Atbara the route cuts across the great bend of the Nile over the Bayuda desert, a land of black volcanic cones, gravel plains and dry wadis. The river reappears at Karima, opposite Merowe, where the flat-topped sandstone hill of Jebel Barkal rises beside the Nile, with the temples and pyramids of ancient Napata at its foot. Kareima was one of the Nile stops of the Imperial Airways flying boats in the late 1930s. Upstream, the Merowe Dam, completed in 2009, holds back a long reservoir above the Fourth Cataract.\n\n*Navigation:* track west-north-west across the desert at 4,500 ft; there are no landmarks or airfields for most of the way, so check fuel and navigation carefully. Merowe has a 4,036 m paved runway.",
+        "uk": "**Етап 50 — Через Баюду до Джебель-Баркалу.** Від Атбари маршрут навпростець перетинає велику луку Нілу над пустелею Баюда — краєм чорних вулканічних конусів, кам’янистих рівнин і сухих ваді. Річка знову з’являється біля Каріми, навпроти Мерове, де над Нілом здіймається пласковерхий пісковиковий пагорб Джебель-Баркал, а біля його підніжжя — храми й піраміди давньої Напати. Наприкінці 1930-х років Карейма була однією з нільських зупинок літаючих човнів Imperial Airways. Вище за течією гребля Мерове, завершена 2009 року, утримує довге водосховище над Четвертим порогом.\n\n*Навігація:* ідіть на захід-північний захід через пустелю на 4500 футах; більшу частину шляху немає ні орієнтирів, ні аеродромів, тож ретельно стежте за пальним і навігацією. У Мерове смуга з твердим покриттям 4036 м."
+      }
+    },
+    {
+      "from": "HSMN",
+      "to": "HSDN",
+      "via": [
+        {
+          "name": {
+            "en": "Old Dongola",
+            "uk": "Старий Донгола"
+          },
+          "lat": 18.225,
+          "lon": 30.745
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 51 — Old Dongola.** Downstream of Merowe the Nile flows south-west through the Dongola Reach, its banks lined with date palms and irrigated fields between walls of sand. Old Dongola, on the east bank, was the capital of the Christian Nubian kingdom of Makuria; the ruins of its churches and of a two-storey throne hall, later turned into a mosque, stand on a rise above the river. The modern town of Dongola lies further downstream on the west bank, a market town for the date gardens of the reach.\n\n*Navigation:* follow the river south-west, then north at 3,500 ft. Dongola has a 3,014 m paved runway on the west bank; expect strong northerly winds in winter.",
+        "uk": "**Етап 51 — Старий Донгола.** Нижче від Мерове Ніл тече на південний захід Донгольським плесом; його береги облямовують фінікові пальми й зрошувані поля між стінами піску. Старий Донгола на східному березі був столицею християнського нубійського царства Мукурра; руїни його церков і двоповерхової тронної зали, згодом перетвореної на мечеть, стоять на підвищенні над річкою. Сучасне місто Донгола лежить нижче за течією на західному березі — це торговельне місто для фінікових садів плеса.\n\n*Навігація:* ідіть уздовж річки на південний захід, а тоді на північ на 3500 футах. У Донголі смуга з твердим покриттям 3014 м на західному березі; узимку чекайте сильних північних вітрів."
+      }
+    },
+    {
+      "from": "HSDN",
+      "to": "HSSW",
+      "via": [
+        {
+          "name": {
+            "en": "Kerma (Western Deffufa)",
+            "uk": "Керма (Західна Деффуфа)"
+          },
+          "lat": 19.601,
+          "lon": 30.409
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 52 — Kerma and Nubia.** North of Dongola lies Kerma, the centre of an early Kushite kingdom; its massive mud-brick temple, the Western Deffufa, still stands above the plain. The Nile then passes the Third Cataract and winds through the Batn el-Hajar, the 'belly of stones', a granite wilderness of rapids and rocky islands. Wadi Halfa, at the head of the lake behind the Aswan High Dam, was rebuilt after the old town was flooded in the 1960s. The Imperial Airways flying boats alighted at Wadi Halfa in the late 1930s.\n\n*Navigation:* at 173 NM this leg crosses empty desert; carry reserves. Follow the river north at 4,500 ft or track direct across the desert with good navigation. Wadi Halfa has a 2,057 m unpaved runway; expect wind and blowing dust.",
+        "uk": "**Етап 52 — Керма й Нубія.** На північ від Донголи лежить Керма, центр раннього кушитського царства; її масивний храм із сирцевої цегли, Західна Деффуфа, досі височіє над рівниною. Далі Ніл проходить Третій поріг і петляє через Батн-ель-Хаджар — «кам’яне черево», гранітне безлюддя з порогами й скелястими острівцями. Ваді-Хальфу на верхів’ї водосховища за Асуанською греблею відбудували після того, як старе місто затопили в 1960-х роках. Наприкінці 1930-х років тут сідали літаючі човни Imperial Airways.\n\n*Навігація:* 173 милі цього етапу пролягають над порожньою пустелею; візьміть запас пального. Ідіть уздовж річки на північ на 4500 футах або навпростець через пустелю з надійною навігацією. У Ваді-Хальфі ґрунтова смуга 2057 м; чекайте вітру й пилових заметів."
+      }
+    },
+    {
+      "from": "HSSW",
+      "to": "HEBL",
+      "via": [
+        {
+          "name": {
+            "en": "Faras",
+            "uk": "Фарас"
+          },
+          "lat": 22.1817,
+          "lon": 31.4969,
+          "q": "Q1227931"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 53 — Lake Nubia to Abu Simbel.** North of Wadi Halfa the route crosses the border into Egypt over the lake formed by the Aswan High Dam, called Lake Nubia in Sudan and Lake Nasser in Egypt. Beneath the water lies Faras, whose cathedral's wall paintings were rescued by archaeologists before the flooding. On the west bank stand the temples of Abu Simbel, cut into the rock for Ramesses II and moved, block by block, to higher ground in 1964–68 to save them from the rising water.\n\n*Navigation:* follow the lake north at 3,500 ft and complete your Egypt entry formalities as filed. Do not overfly the temples low. Abu Simbel has a 3,011 m paved runway.",
+        "uk": "**Етап 53 — Нубійське озеро й Абу-Сімбел.** На північ від Ваді-Хальфи маршрут перетинає кордон Єгипту над озером, яке утворила Асуанська гребля: у Судані його називають Нубійським, у Єгипті — озером Насера. Під водою лежить Фарас, настінні розписи собору якого археологи врятували перед затопленням. На західному березі стоять храми Абу-Сімбела, висічені в скелі для Рамсеса II і в 1964–1968 роках перенесені блок за блоком на вище місце, щоб уберегти їх від води.\n\n*Навігація:* ідіть уздовж озера на північ на 3500 футах і виконайте формальності в’їзду в Єгипет згідно з планом польоту. Не пролітайте низько над храмами. В Абу-Сімбелі смуга з твердим покриттям 3011 м."
+      }
+    },
+    {
+      "from": "HEBL",
+      "to": "HESN",
+      "via": [
+        {
+          "name": {
+            "en": "New Kalabsha",
+            "uk": "Нова Калабша"
+          },
+          "lat": 23.6374,
+          "lon": 32.8868,
+          "q": "Q1721920"
+        },
+        {
+          "name": {
+            "en": "Aswan High Dam",
+            "uk": "Асуанська гребля"
+          },
+          "lat": 23.97,
+          "lon": 32.878
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 54 — Lake Nasser to Aswan.** The route follows Lake Nasser north over a desert shore with almost no settlements, its bays reaching far into the sand. Near the dam stands New Kalabsha, where the temple of Kalabsha was moved in the 1960s. The Aswan High Dam, completed in 1970, closes the lake; below it lie the island temple of Philae, also relocated, and the granite islands of the First Cataract. Aswan was a night stop on the Imperial Airways service between Cairo and Khartoum in the early 1930s.\n\n*Navigation:* follow the lake at 3,500 ft and keep clear of the dam, where overflight is restricted. Aswan has a 3,402 m paved runway west of the Nile; contact the tower in good time.",
+        "uk": "**Етап 54 — Озеро Насера й Асуан.** Маршрут іде на північ уздовж озера Насера над пустельним берегом майже без поселень; його затоки глибоко врізаються в пісок. Біля греблі стоїть Нова Калабша, куди в 1960-х роках перенесли храм Калабші. Асуанська гребля, завершена 1970 року, замикає озеро; нижче від неї лежать острівний храм Філе, теж перенесений, і гранітні острови Першого порогу. На початку 1930-х років Асуан був місцем нічлігу на рейсі Imperial Airways між Каїром і Хартумом.\n\n*Навігація:* ідіть уздовж озера на 3500 футах і тримайтеся подалі від греблі, проліт над якою обмежений. В Асуані смуга з твердим покриттям 3402 м на захід від Нілу; виходьте на зв’язок із вежею завчасно."
+      }
+    },
+    {
+      "from": "HESN",
+      "to": "HELX",
+      "via": [
+        {
+          "name": {
+            "en": "Temple of Kom Ombo",
+            "uk": "Храм Ком-Омбо"
+          },
+          "lat": 24.4519,
+          "lon": 32.9281,
+          "q": "Q1243401"
+        },
+        {
+          "name": {
+            "en": "Temple of Edfu",
+            "uk": "Храм Едфу"
+          },
+          "lat": 24.9778,
+          "lon": 32.8733,
+          "q": "Q613037"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 55 — Kom Ombo and Edfu.** North of Aswan the Nile valley becomes a green strip of fields and palms between the deserts. Kom Ombo, on a bend of the river, has an unusual double temple dedicated to the gods Sobek and Horus. Further north Edfu holds one of the best-preserved temples of ancient Egypt, dedicated to Horus and built in the Ptolemaic period. Luxor, ancient Thebes, follows, with the temples of Karnak and Luxor on the east bank and the Valley of the Kings in the hills of the west; the Empire flying boats alighted on the Nile here in the late 1930s.\n\n*Navigation:* follow the Nile north at 3,500 ft. Luxor has a 3,008 m paved runway east of the city; avoid low flying over the monuments and watch for the hot-air balloons over the west bank at dawn.",
+        "uk": "**Етап 55 — Ком-Омбо й Едфу.** На північ від Асуана долина Нілу перетворюється на зелену смугу полів і пальм між пустелями. У Ком-Омбо, на вигині річки, стоїть незвичайний подвійний храм, присвячений богам Себеку й Гору. Далі на північ в Едфу — один із найкраще збережених храмів Стародавнього Єгипту, присвячений Гору й збудований за Птолемеїв. Потім Луксор, давні Фіви: храми Карнака й Луксора на східному березі й Долина царів у горах на заході; наприкінці 1930-х років тут сідали на Ніл літаючі човни «Емпайр».\n\n*Навігація:* ідіть уздовж Нілу на північ на 3500 футах. У Луксорі смуга з твердим покриттям 3008 м на схід від міста; не летіть низько над пам’ятками й на світанку зважайте на повітряні кулі над західним берегом."
+      }
+    },
+    {
+      "from": "HELX",
+      "to": "HEAT",
+      "via": [
+        {
+          "name": {
+            "en": "Abydos",
+            "uk": "Абідос"
+          },
+          "lat": 26.185,
+          "lon": 31.919
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 56 — Abydos and Assiut.** North of Luxor the Nile makes a great bend to the east at Qena, where the temple of Hathor at Dendera, with its famous zodiac ceiling, stands on the edge of the desert to the right. The route cuts across the bend to Abydos, one of the most sacred places of ancient Egypt, with the temple of Seti I and its list of kings carved in stone. Assiut, the largest city of Upper Egypt, lies on the west bank; a barrage built across the Nile here at the start of the twentieth century controls water for irrigation.\n\n*Navigation:* follow the valley at 3,500 ft and keep at least 1,500 ft above the towns. Assiut has a 3,021 m paved runway north-west of the city.",
+        "uk": "**Етап 56 — Абідос і Асьют.** На північ від Луксора Ніл робить великий вигин на схід біля Кени, де праворуч на краю пустелі стоїть храм Хатхор у Дендері з відомою зодіакальною стелею. Маршрут навпростець перетинає вигин до Абідоса — одного з найсвятіших місць Стародавнього Єгипту з храмом Сеті I і висіченим у камені списком царів. Асьют, найбільше місто Верхнього Єгипту, лежить на західному березі; загата, збудована тут через Ніл на початку XX століття, регулює воду для зрошення.\n\n*Навігація:* ідіть уздовж долини на 3500 футах, щонайменше 1500 футів над містами. В Асьюті смуга з твердим покриттям 3021 м на північний захід від міста."
+      }
+    },
+    {
+      "from": "HEAT",
+      "to": "HE25",
+      "via": [
+        {
+          "name": {
+            "en": "Tell el-Amarna",
+            "uk": "Телль-ель-Амарна"
+          },
+          "lat": 27.645,
+          "lon": 30.897
+        },
+        {
+          "name": {
+            "en": "Beni Hasan",
+            "uk": "Бені-Хасан"
+          },
+          "lat": 27.932,
+          "lon": 30.876
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 57 — Amarna and Beni Hasan.** North of Assiut, on the east bank, a wide semicircle of desert backed by cliffs holds the remains of Akhetaten, the city that the pharaoh Akhenaten built as his capital in the fourteenth century BC, today called Tell el-Amarna. Further north, rock-cut tombs of Middle Kingdom nobles line the cliffs at Beni Hasan, their walls painted with scenes of daily life, hunting and wrestling. Minya, on the west bank, is a provincial capital with a long riverside promenade.\n\n*Navigation:* follow the Nile north at 3,500 ft, with the eastern cliffs on your right. El Minya has a 3,006 m paved runway.",
+        "uk": "**Етап 57 — Амарна й Бені-Хасан.** На північ від Асьюта, на східному березі, широке півколо пустелі під скелями зберігає рештки Ахетатона — міста, яке фараон Ехнатон збудував як свою столицю в XIV столітті до н. е.; нині це місце називають Телль-ель-Амарна. Далі на північ у скелях Бені-Хасана висічені гробниці вельмож Середнього царства, стіни яких розписані сценами повсякденного життя, полювання й боротьби. Мінья на західному березі — центр провінції з довгою набережною.\n\n*Навігація:* ідіть уздовж Нілу на північ на 3500 футах, залишаючи східні скелі праворуч. В Ель-Міньї смуга з твердим покриттям 3006 м."
+      }
+    },
+    {
+      "from": "HE25",
+      "to": "HEOC",
+      "via": [
+        {
+          "name": {
+            "en": "Pyramid of Meidum",
+            "uk": "Піраміда в Медумі"
+          },
+          "lat": 29.388,
+          "lon": 31.157
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 58 — Meidum to Cairo.** The last leg follows the Nile valley north past Beni Suef, with the Faiyum oasis and Lake Qarun to the west. The collapsed pyramid of Meidum, an early step towards the true pyramid built around 2600 BC, stands alone on the desert edge. Beyond lie the pyramid fields of Dahshur, Saqqara and Giza above Cairo. The city's aviation history is long: at Heliopolis in February 1910 one of the first aviation meetings in Africa was held, and in 1932 Misr Airwork, the forerunner of EgyptAir, began flying from Almaza. The tour ends at October airport, west of the Nile, at the northern end of the old Cape-to-Cairo route.\n\n*Navigation:* follow the valley north at 3,500 ft and pass Meidum. The pyramid areas and Cairo lie in restricted and controlled airspace: do not overfly them and follow ATC instructions. October has a 2,006 m paved runway west of Giza.",
+        "uk": "**Етап 58 — Медум і Каїр.** Останній етап іде долиною Нілу на північ повз Бені-Суейф, а на заході лежать оаза Файюм і озеро Карун. Напівзруйнована піраміда в Медумі — ранній крок до справжньої піраміди, збудований близько 2600 року до н. е., — самотньо стоїть на краю пустелі. Далі над Каїром тягнуться пірамідні поля Дахшура, Саккари й Гізи. Авіаційна історія міста давня: у лютому 1910 року в Геліополісі відбувся один із перших в Африці авіаційних тижнів, а 1932 року з Алмази почала літати Misr Airwork — попередниця EgyptAir. Тур закінчується в аеропорту Жовтень на захід від Нілу, на північному кінці старого маршруту від Кейптауна до Каїра.\n\n*Навігація:* ідіть долиною на північ на 3500 футах і пройдіть повз Медум. Пірамідні поля й Каїр лежать в обмеженому й контрольованому просторі: не пролітайте над ними й виконуйте вказівки диспетчерів. В аеропорту Жовтень смуга з твердим покриттям 2006 м на захід від Гізи."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Imperial_Airways",
+    "https://paperspast.natlib.govt.nz/newspapers/STEP19310309.2.41",
+    "https://airhistory.net/airframe/114460/AW741",
+    "https://aussieairliners.org/shortfb/g-aduv/gaduv.html",
+    "https://bluegrassairlines.com/operations/imperial_airways/empire_schedule1.htm",
+    "https://en.wikipedia.org/wiki/Rand_Airport",
+    "https://en.wikipedia.org/wiki/Short_Empire"
+  ]
+}

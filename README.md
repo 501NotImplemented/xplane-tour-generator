@@ -62,9 +62,10 @@ and planning, the ferry planner and the tour list all use it.
 ## Plan
 
 - **World VFR tours, ready to fly:** at least one VFR tour for every
-  country X-Plane has an airfield in, 193 in all, each a story told leg by
-  leg past castles, volcanoes and the places of aviation history, with
-  briefings in English and Ukrainian.
+  country X-Plane has an airfield in, plus themed routes such as Route 66,
+  coast to coast or the Aéropostale line, 238 in all and most of them loops, leg by leg past
+  castles, volcanoes and the places of aviation history, with briefings in
+  English and Ukrainian.
 - **Kinds of trips:** loops from a home base, point to point, hub and
   spoke, or your own route built from the best pieces of several
   suggestions.
@@ -167,6 +168,7 @@ and library as the app. Nothing in the app needs an AI to work.
    the `-windows.zip` or the `-linux.tar.gz`, and unpack it.
 3. On Windows, run `XTourGenerator.exe`. The app lives in the tray, opens
    in its own window and offers to install its small X-Plane plugin.
+   Keep `XTourTray.exe` beside it: the app starts it for the tray icon.
 4. On Linux, run `./xtour-generator` from a terminal. There is no tray
    icon: the app runs while the terminal does, and Ctrl+C quits it.
 

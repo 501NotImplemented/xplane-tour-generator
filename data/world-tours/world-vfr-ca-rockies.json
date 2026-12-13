@@ -1,0 +1,384 @@
+{
+  "id": "world-vfr-ca-rockies",
+  "countries": ["CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Canada: A Loop through the Canadian Rockies, the Icefields Parkway and the Okanagan",
+    "uk": "Канада: Колом через Канадські Скелясті гори, Айсфілдс-Парквей і Оканаган"
+  },
+  "summary": {
+    "en": "Fifteen legs, a loop from Calgary Springbank: Banff, the Columbia Valley, the Icefields Parkway to Jasper, Mount Robson, Okanagan Lake, Kootenay Lake, the Crowsnest Pass and Waterton Lakes, then back north over the prairie and the ranching foothills by Lethbridge, Fort Macleod and the Head-Smashed-In Buffalo Jump.",
+    "uk": "П'ятнадцять етапів, коло від Калгарі-Спрінгбенка: Банф, долина Колумбії, Айсфілдс-Парквей до Джаспера, гора Робсон, озеро Оканаган, озеро Кутеней, перевал Кровснест і Вотертон-Лейкс, а тоді назад на північ над прерією й скотарськими передгір'ями через Летбрідж, Форт-Маклеод і урвище Гед-Смешд-Ін."
+  },
+  "story": {
+    "en": "The Canadian Rockies are among the most spectacular mountains on the continent, and much of their best scenery lies along valleys that a light aircraft can follow. This tour winds through the national parks of the Rockies and the ranges and lakes of south-eastern British Columbia, in a loop of fifteen legs.\n\nIt starts at Springbank in the foothills west of Calgary and enters the mountains by the Bow Valley to Banff, the town of Canada's first national park, created in 1885. It then crosses south past Mount Assiniboine into the Rocky Mountain Trench and follows the young Columbia River north through its wetlands to Golden. The longest leg follows the Icefields Parkway, completed in 1940, from Lake Louise past Bow and Peyto lakes and the Athabasca Glacier of the Columbia Icefield to Jasper, then the route crosses the Yellowhead Pass beside Mount Robson, the highest peak of the Canadian Rockies.\n\nSouth of the mountains lie the long lakes of the interior: Adams and Shuswap, then Okanagan Lake with its orchards and vineyards. The Okanagan has its own place in aviation history: in 1947 Okanagan Air Services began here with a single Bell 47 spraying orchards, and its chief pilot Carl Agar worked out how to fly helicopters safely among mountains, techniques he later taught to pilots from many countries. The company grew into one of the largest helicopter operators in the world.\n\nThe last part crosses the Boundary Country and Kootenay Lake to Cranbrook, follows the Elk Valley to the Crowsnest Pass and the Frank Slide of 1903, reaches Waterton Lakes, where the Rockies meet the prairie, and returns north over the plains and the ranching foothills: the railway viaduct at Lethbridge, Fort Macleod, the Head-Smashed-In Buffalo Jump and the Bar U Ranch. In the Second World War the British Commonwealth Air Training Plan trained pilots at Fort Macleod and Claresholm. Expect high density altitude in summer, valley winds and fast-changing mountain weather; the mountain legs need clear skies, and some airfields in the parks are restricted in the real world.",
+    "uk": "Канадські Скелясті гори — одні з найефектніших гір континенту, і чимало найкращих краєвидів лежить уздовж долин, якими може пройти легкомоторний літак. Цей тур в'ється національними парками Скелястих гір і хребтами та озерами південного сходу Британської Колумбії колом із п'ятнадцяти етапів.\n\nВін починається в Спрінгбенку в передгір'ях на захід від Калгарі й входить у гори долиною Боу до Банфа — містечка першого національного парку Канади, створеного 1885 року. Далі маршрут іде на південь повз гору Ассінібойн у Жолоб Скелястих гір і молодою Колумбією на північ, через її болотисті угіддя, до Голдена. Найдовший етап іде Айсфілдс-Парквеєм, завершеним 1940 року, від Лейк-Луїз повз озера Боу й Пейто та льодовик Атабаска на Колумбійському льодовому полі до Джаспера, а потім маршрут перетинає перевал Єллоугед біля гори Робсон, найвищої вершини Канадських Скелястих гір.\n\nНа південь від гір лежать довгі озера глибинки: Адамс і Шусвап, а далі озеро Оканаган із садами й виноградниками. Оканаган має своє місце в історії авіації: 1947 року тут почала роботу Okanagan Air Services з одним Bell 47, що обприскував сади, а її головний пілот Карл Агар відпрацював, як безпечно літати на гелікоптерах серед гір, і згодом навчав цього пілотів із багатьох країн. Компанія виросла в одного з найбільших гелікоптерних операторів світу.\n\nОстання частина перетинає Прикордоння й озеро Кутеней до Кранбрука, іде долиною Елк до перевалу Кровснест і обвалу Френк 1903 року доходить до Вотертон-Лейкс, де Скелясті гори зустрічаються з прерією, і повертається на північ над рівниною й скотарськими передгір'ями: залізничний віадук у Летбріджі, Форт-Маклеод, урвище Гед-Смешд-Ін і ранчо Бар-Ю. У Другу світову за Повітряною навчальною програмою Британської Співдружності у Форт-Маклеоді й Клерсгольмі готували пілотів. Готуйтеся до великої густинної висоти влітку, долинних вітрів і швидкозмінної гірської погоди; гірські етапи потребують ясного неба, а деякі аеродроми в парках у реальному світі мають обмеження."
+  },
+  "legs": [
+    {
+      "from": "CYBW",
+      "to": "CYCZ",
+      "via": [
+        {
+          "name": {
+            "en": "Banff and Mount Rundle",
+            "uk": "Банф і гора Рандл"
+          },
+          "lat": 51.178,
+          "lon": -115.571
+        },
+        {
+          "name": {
+            "en": "Mount Assiniboine",
+            "uk": "Гора Ассінібойн"
+          },
+          "lat": 50.87,
+          "lon": -115.62
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Bow Valley, Banff and Mount Assiniboine.** From the foothills west of Calgary the route enters the Rockies through the gap of the Bow Valley, past the Three Sisters above Canmore, to Banff. The town lies at the foot of the tilted slab of Mount Rundle, in Canada's first national park, created in 1885 around the hot springs of Sulphur Mountain. From Banff the route turns south over high meadows and ridges and passes Mount Assiniboine, a 3,618 m pyramid often called the Matterhorn of the Rockies. It then descends into the Rocky Mountain Trench, the long straight valley of the upper Columbia, at Fairmont Hot Springs.\n\n*Navigation:* fly west up the Bow Valley to Banff, then turn south, climbing to 10,500 ft, keep Mount Assiniboine well to your left and descend into the Columbia valley to Fairmont. Fly this leg only in clear weather with good visibility over the ridges. The Banff airstrip in the park is for emergencies and diversions only. Fairmont has an 1,800 m paved runway in the valley; watch for valley winds.",
+        "uk": "**Етап 1 — долина Боу, Банф і гора Ассінібойн.** Від передгір'їв на захід від Калгарі маршрут входить у Скелясті гори воротами долини Боу, повз Три Сестри над Канмором, до Банфа. Містечко лежить біля підніжжя похилої плити гори Рандл у першому національному парку Канади, створеному 1885 року довкола гарячих джерел гори Салфер. Від Банфа маршрут повертає на південь над високогірними луками й гребенями і минає гору Ассінібойн — піраміду заввишки 3618 м, яку часто називають Маттергорном Скелястих гір. Далі він спускається в Жолоб Скелястих гір, довгу пряму долину верхньої Колумбії, до Фермонт-Гот-Спрінгс.\n\n*Навігація:* летіть на захід долиною Боу до Банфа, тоді поверніть на південь, набираючи 10 500 футів, тримайте гору Ассінібойн далеко ліворуч і знижуйтеся в долину Колумбії до Фермонта. Летіть цей етап лише за ясної погоди й доброї видимості над гребенями. Злітна смуга Банфа в парку — лише для аварійних посадок і запасних. У Фермонті смуга з твердим покриттям завдовжки 1800 м у долині; зважайте на долинні вітри."
+      }
+    },
+    {
+      "from": "CYCZ",
+      "to": "CYGE",
+      "via": [
+        {
+          "name": {
+            "en": "Radium Hot Springs",
+            "uk": "Радіум-Гот-Спрінгс"
+          },
+          "lat": 50.62,
+          "lon": -116.07
+        },
+        {
+          "name": {
+            "en": "Columbia Wetlands",
+            "uk": "Водно-болотні угіддя Колумбії"
+          },
+          "lat": 50.9,
+          "lon": -116.4
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Columbia Valley to Golden.** North of Fairmont the young Columbia River flows north along the Rocky Mountain Trench, between the Rockies to the east and the Purcell Mountains to the west. At Radium Hot Springs the road to Kootenay National Park turns east through the narrow red walls of Sinclair Canyon. Beyond, the river meanders through the Columbia Wetlands, one of the largest wetlands in western North America, a maze of channels, oxbows and marsh. West of the valley rise the Purcells and the granite spires of the Bugaboos, where commercial helicopter skiing began in the 1960s.\n\n*Navigation:* follow the Columbia valley north-west past Windermere Lake and Radium Hot Springs, then along the wetlands to Golden. Cruise 6,500 ft in the middle of the valley. Golden has a 1,400 m paved runway beside the Columbia River, with mountains close on both sides.",
+        "uk": "**Етап 2 — долиною Колумбії до Голдена.** На північ від Фермонта молода річка Колумбія тече на північ Жолобом Скелястих гір, між Скелястими горами на сході й горами Пурселл на заході. У Радіум-Гот-Спрінгс дорога до національного парку Кутеней повертає на схід крізь вузькі червоні стіни каньйону Сінклер. Далі річка петляє водно-болотними угіддями Колумбії — одними з найбільших на заході Північної Америки, лабіринтом проток, стариць і боліт. На захід від долини здіймаються Пурселли й гранітні шпилі Бугабу, де в 1960-х почалося комерційне геліскі.\n\n*Навігація:* ідіть долиною Колумбії на північний захід повз озеро Віндермір і Радіум-Гот-Спрінгс, далі вздовж угідь до Голдена. Крейсерська висота 6500 футів посередині долини. У Голдені смуга з твердим покриттям завдовжки 1400 м біля річки Колумбія; гори близько з обох боків."
+      }
+    },
+    {
+      "from": "CYGE",
+      "to": "CYJA",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Louise",
+            "uk": "Лейк-Луїз"
+          },
+          "lat": 51.417,
+          "lon": -116.215
+        },
+        {
+          "name": {
+            "en": "Athabasca Glacier, Columbia Icefield",
+            "uk": "Льодовик Атабаска, Колумбійське льодове поле"
+          },
+          "lat": 52.21,
+          "lon": -117.23
+        },
+        {
+          "name": {
+            "en": "Athabasca Falls",
+            "uk": "Водоспад Атабаска"
+          },
+          "lat": 52.6644,
+          "lon": -117.8838,
+          "q": "Q739181"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Icefields Parkway.** The longest leg of the tour follows one of the great mountain roads of the world. From Golden the route climbs up the Kicking Horse valley to Lake Louise, then north along the Icefields Parkway, completed in 1940: past Bow Lake and the turquoise Peyto Lake, over Bow Summit, down to Saskatchewan Crossing and up again to Sunwapta Pass. There the Athabasca Glacier comes down from the Columbia Icefield almost to the road; the icefield's meltwater flows to three oceans. The Athabasca River then leads north past Athabasca Falls to Jasper, in the national park established in 1907.\n\n*Navigation:* fly east up the Kicking Horse valley to Lake Louise, then follow the Parkway north through Bow Summit and Sunwapta Pass, keeping the high peaks on both sides, and follow the Athabasca valley to Jasper. Cruise 9,500 ft, in the valley, and turn back if cloud closes the passes; about 150 NM. The Jasper airstrip, north-east of the town, is gravel and grass, about 1,200 m; in reality landing there needs a Parks Canada permit.",
+        "uk": "**Етап 3 — Айсфілдс-Парквей.** Найдовший етап туру йде однією з великих гірських доріг світу. Від Голдена маршрут піднімається долиною Кікінг-Горс до Лейк-Луїз, а далі на північ Айсфілдс-Парквеєм, завершеним 1940 року: повз озеро Боу й бірюзове озеро Пейто, через перевал Боу-Саміт, униз до Саскачеван-Кросинг і знову вгору до перевалу Санвапта. Там льодовик Атабаска спускається з Колумбійського льодового поля майже до дороги; талі води цього поля течуть до трьох океанів. Далі річка Атабаска веде на північ повз водоспад Атабаска до Джаспера в національному парку, заснованому 1907 року.\n\n*Навігація:* летіть на схід долиною Кікінг-Горс до Лейк-Луїз, далі Парквеєм на північ через Боу-Саміт і перевал Санвапта, тримаючи високі вершини з обох боків, і долиною Атабаски до Джаспера. Крейсерська висота 9500 футів, у долині; повертайте, якщо хмари закривають перевали; близько 150 миль. Злітна смуга Джаспера на північний схід від містечка — гравій і трава, близько 1200 м; у реальності посадка там потребує дозволу Parks Canada."
+      }
+    },
+    {
+      "from": "CYJA",
+      "to": "CAH4",
+      "via": [
+        {
+          "name": {
+            "en": "Yellowhead Pass",
+            "uk": "Перевал Єллоугед"
+          },
+          "lat": 52.89,
+          "lon": -118.46
+        },
+        {
+          "name": {
+            "en": "Kinney Lake below Mount Robson",
+            "uk": "Озеро Кінні під горою Робсон"
+          },
+          "lat": 53.0825,
+          "lon": -119.1928,
+          "q": "Q317376"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Yellowhead Pass and Mount Robson.** West of Jasper the road and two railway lines follow the Miette River up to the Yellowhead Pass, a low crossing of the Continental Divide on the Alberta–British Columbia border. Beyond lies Moose Lake and the upper Fraser River, and then Mount Robson appears: at 3,954 m the highest peak of the Canadian Rockies, rising some 3,000 m above Kinney Lake and the valley floor. The route turns south down the Rocky Mountain Trench to Valemount.\n\n*Navigation:* follow the Miette valley west over the Yellowhead Pass and along the upper Fraser past Moose Lake, keeping Mount Robson to your right, then turn south down the valley to Valemount. Cruise 6,500 ft; the summit is often in cloud. Valemount has a 1,200 m paved runway south of the village.",
+        "uk": "**Етап 4 — перевал Єллоугед і гора Робсон.** На захід від Джаспера дорога й дві залізниці йдуть річкою Мієтт угору до перевалу Єллоугед — низького переходу через Великий вододіл на межі Альберти й Британської Колумбії. За ним лежать озеро Мус-Лейк і верхів'я Фрейзера, а потім з'являється гора Робсон: заввишки 3954 м, найвища вершина Канадських Скелястих гір, вона здіймається приблизно на 3000 м над озером Кінні й дном долини. Маршрут повертає на південь Жолобом Скелястих гір до Валемаунта.\n\n*Навігація:* ідіть долиною Мієтт на захід через перевал Єллоугед і вздовж верхнього Фрейзера повз Мус-Лейк, тримаючи гору Робсон праворуч, далі на південь долиною до Валемаунта. Крейсерська висота 6500 футів; вершина часто в хмарах. У Валемаунті смуга з твердим покриттям завдовжки 1200 м на південь від селища."
+      }
+    },
+    {
+      "from": "CAH4",
+      "to": "CYCP",
+      "via": [
+        {
+          "name": {
+            "en": "Albreda River valley",
+            "uk": "Долина річки Альбреда"
+          },
+          "lat": 52.55,
+          "lon": -119.17
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Between the Monashees and the Cariboos to Blue River.** South of Valemount the route leaves the Rocky Mountain Trench and follows the Albreda valley over a low divide to the North Thompson River. On both sides rise the wet, heavily forested ranges of the Columbia Mountains, the Cariboos to the west and the Monashees to the east, with glaciers on their summits. These ranges receive deep snow, and Blue River, a small railway and highway village, is a base for helicopter skiing in winter.\n\n*Navigation:* follow the highway and the railway south from Valemount along the Albreda valley to the North Thompson and Blue River. Cruise 6,500 ft, in the valley. Blue River has a 1,500 m paved runway beside the village and the river.",
+        "uk": "**Етап 5 — між Монаші й Карібу до Блу-Рівера.** На південь від Валемаунта маршрут залишає Жолоб Скелястих гір і йде долиною Альбреди через низький вододіл до річки Північний Томпсон. З обох боків здіймаються вологі, густо залісені хребти гір Колумбія — Карібу на заході й Монаші на сході — з льодовиками на вершинах. Ці хребти отримують глибокий сніг, і Блу-Рівер, невелике селище при залізниці й шосе, взимку є базою геліскі.\n\n*Навігація:* ідіть шосе й залізницею на південь від Валемаунта долиною Альбреди до Північного Томпсона й Блу-Рівера. Крейсерська висота 6500 футів, у долині. У Блу-Рівері смуга з твердим покриттям завдовжки 1500 м біля селища й річки."
+      }
+    },
+    {
+      "from": "CYCP",
+      "to": "CYVK",
+      "via": [
+        {
+          "name": {
+            "en": "Adams Lake",
+            "uk": "Озеро Адамс"
+          },
+          "lat": 51.1694,
+          "lon": -119.5708,
+          "q": "Q304995"
+        },
+        {
+          "name": {
+            "en": "Shuswap Lake",
+            "uk": "Озеро Шусвап"
+          },
+          "lat": 50.95,
+          "lon": -119.27
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Adams Lake and Shuswap Lake to Vernon.** The route continues south over the forested Shuswap Highlands to Adams Lake, a long, deep lake between steep slopes, whose river is famous for its sockeye salmon runs. Beyond lies the main arm of Shuswap Lake, and then the land opens into the farmland and orchards of the North Okanagan. Vernon, the northernmost city of the Okanagan Valley, lies between Okanagan, Kalamalka and Swan lakes; Kalamalka is known for its changing shades of green and blue.\n\n*Navigation:* fly south from Blue River over the highlands to the northern end of Adams Lake, follow it south, cross Shuswap Lake and continue south to Vernon. Cruise 6,500 ft. Vernon has a 1,070 m paved runway at the edge of the city near Okanagan Lake.",
+        "uk": "**Етап 6 — озера Адамс і Шусвап до Вернона.** Маршрут іде далі на південь над лісистим нагір'ям Шусвап до озера Адамс — довгого глибокого озера між крутими схилами, чия річка славиться ходом нерки. За ним лежить головний рукав озера Шусвап, а далі земля відкривається полями й садами Північної Оканагани. Вернон, найпівнічніше місто долини Оканаган, лежить між озерами Оканаган, Каламалка й Свон; Каламалка відома мінливими відтінками зеленого й синього.\n\n*Навігація:* летіть на південь від Блу-Рівера над нагір'ям до північного краю озера Адамс, ідіть уздовж нього на південь, перетніть Шусвап і продовжуйте на південь до Вернона. Крейсерська висота 6500 футів. У Верноні смуга з твердим покриттям завдовжки 1070 м на краю міста біля озера Оканаган."
+      }
+    },
+    {
+      "from": "CYVK",
+      "to": "CYYF",
+      "via": [
+        {
+          "name": {
+            "en": "Okanagan Lake at Kelowna",
+            "uk": "Озеро Оканаган біля Келоуни"
+          },
+          "lat": 49.9208,
+          "lon": -119.5,
+          "q": "Q525072"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Okanagan Lake.** The Okanagan Valley is a long, dry trench filled by Okanagan Lake, about 135 km long, with orchards and vineyards on the benches above the water and pine forest on the hills. The route follows the lake south past Kelowna, the valley's largest city, and its floating bridge, then past Peachland and Summerland to Penticton between Okanagan and Skaha lakes. The valley is a cradle of Canadian commercial helicopter flying: in 1947 Okanagan Air Services, later Okanagan Helicopters, began here by spraying orchards with a Bell 47, and its chief pilot Carl Agar developed the techniques of flying helicopters in the mountains.\n\n*Navigation:* fly south from Vernon along Okanagan Lake, pass Kelowna over the water outside its control zone, and continue to Penticton. Cruise 4,500 ft over the lake. Penticton has an 1,800 m paved runway at the southern end of Okanagan Lake, with hills on both sides.",
+        "uk": "**Етап 7 — озеро Оканаган.** Долина Оканаган — довгий сухий жолоб, заповнений озером Оканаган завдовжки близько 135 км, із садами й виноградниками на терасах над водою та сосновим лісом на пагорбах. Маршрут іде озером на південь повз Келоуну, найбільше місто долини, і її понтонний міст, далі повз Пічленд і Саммерленд до Пентіктона між озерами Оканаган і Скаха. Долина — колиска канадської комерційної гелікоптерної авіації: 1947 року тут почала роботу Okanagan Air Services, згодом Okanagan Helicopters, обприскуючи сади з Bell 47, а її головний пілот Карл Агар розробив прийоми польотів на гелікоптерах у горах.\n\n*Навігація:* летіть на південь від Вернона вздовж озера Оканаган, пройдіть Келоуну над водою поза її контрольованою зоною і продовжуйте до Пентіктона. Крейсерська висота 4500 футів над озером. У Пентіктоні смуга з твердим покриттям завдовжки 1800 м на південному краю озера Оканаган; пагорби з обох боків."
+      }
+    },
+    {
+      "from": "CYYF",
+      "to": "CYCG",
+      "via": [
+        {
+          "name": {
+            "en": "Spotted Lake near Osoyoos",
+            "uk": "Плямисте озеро біля Осуюса"
+          },
+          "lat": 49.0781,
+          "lon": -119.5667,
+          "q": "Q3850429"
+        },
+        {
+          "name": {
+            "en": "Christina Lake",
+            "uk": "Озеро Крістіна"
+          },
+          "lat": 49.1,
+          "lon": -118.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The South Okanagan and the Boundary Country.** South of Penticton the valley becomes Canada's warmest and driest corner, with vineyards around Oliver and Osoyoos and patches of sagebrush near-desert. West of Osoyoos lies Spotted Lake, whose minerals form dozens of coloured pools in summer, a place sacred to the Okanagan (Syilx) people. The route then climbs east over Anarchist Mountain into the Boundary Country along the border, past Grand Forks and Christina Lake, and crosses the Monashees to Castlegar on the Columbia.\n\n*Navigation:* follow the valley south over Vaseux and Osoyoos lakes to Spotted Lake, then follow Highway 3 east past Grand Forks to Christina Lake, staying north of the border, and over the hills to Castlegar. Cruise 7,500 ft. Castlegar has a 1,600 m paved runway on a bench above the Columbia; it is known for difficult approaches in poor weather, so fly it in good conditions.",
+        "uk": "**Етап 8 — Південна Оканагана і Прикордоння.** На південь від Пентіктона долина стає найтеплішим і найсухішим куточком Канади з виноградниками довкола Олівера й Осуюса та клаптями напівпустелі з полином. На захід від Осуюса лежить Плямисте озеро: влітку його мінерали утворюють десятки кольорових плям; це місце священне для народу оканаган (сілкс). Далі маршрут піднімається на схід через гору Анархіст у Прикордоння вздовж державного кордону, повз Гранд-Форкс і озеро Крістіна, і перетинає Монаші до Каслгара на Колумбії.\n\n*Навігація:* ідіть долиною на південь над озерами Вейсо й Осуюс до Плямистого озера, далі шосе 3 на схід повз Гранд-Форкс до озера Крістіна, тримаючись північніше кордону, і через пагорби до Каслгара. Крейсерська висота 7500 футів. У Каслгарі смуга з твердим покриттям завдовжки 1600 м на терасі над Колумбією; аеропорт відомий складними заходами в погану погоду, тож летіть у добрих умовах."
+      }
+    },
+    {
+      "from": "CYCG",
+      "to": "CYXC",
+      "via": [
+        {
+          "name": {
+            "en": "Nelson",
+            "uk": "Нельсон"
+          },
+          "lat": 49.49,
+          "lon": -117.29
+        },
+        {
+          "name": {
+            "en": "Kootenay Lake",
+            "uk": "Озеро Кутеней"
+          },
+          "lat": 49.3,
+          "lon": -116.75,
+          "q": "Q1783875"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Nelson and Kootenay Lake.** From Castlegar the route follows the Kootenay River up to Nelson, a mining-boom town of the 1890s with many preserved heritage buildings, on the West Arm of Kootenay Lake. The lake itself is long and narrow, set deep between the Selkirk and Purcell mountains. The route crosses its main body and the southern Purcells to the Rocky Mountain Trench at Cranbrook, a railway town with the Canadian Museum of Rail Travel; the gold-rush town of Fort Steele, preserved as a heritage site, lies just to the north-east.\n\n*Navigation:* follow the Kootenay River north-east to Nelson, then the West Arm to the main lake, cross it and the southern Purcells east to Cranbrook. Cruise 9,500 ft over the Purcells. Canadian Rockies International at Cranbrook has a 2,400 m paved runway and scheduled traffic.",
+        "uk": "**Етап 9 — Нельсон і озеро Кутеней.** Від Каслгара маршрут іде річкою Кутеней угору до Нельсона — містечка гірничого буму 1890-х з багатьма збереженими старовинними будинками на Західному рукаві озера Кутеней. Саме озеро довге й вузьке, глибоко врізане між горами Селкерк і Пурселл. Маршрут перетинає його головну частину й південні Пурселли до Жолоба Скелястих гір у Кранбруку — залізничному місті з Канадським музеєм залізничних подорожей; на північний схід лежить містечко золотої лихоманки Форт-Стіл, збережене як музей просто неба.\n\n*Навігація:* ідіть річкою Кутеней на північний схід до Нельсона, далі Західним рукавом до головного озера, перетніть його й південні Пурселли на схід до Кранбрука. Крейсерська висота 9500 футів над Пурселлами. Аеропорт Канейдіан-Рокіз-Інтернешнл у Кранбруку має смугу з твердим покриттям завдовжки 2400 м і регулярні рейси."
+      }
+    },
+    {
+      "from": "CYXC",
+      "to": "CYSW",
+      "via": [
+        {
+          "name": {
+            "en": "Fernie",
+            "uk": "Ферні"
+          },
+          "lat": 49.504,
+          "lon": -115.063
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Elk Valley to Sparwood.** East of Cranbrook the route crosses the Kootenay River and follows the highway into the Elk Valley in the southern Rockies. Fernie, a coal-mining town rebuilt in brick after a great fire in 1908, lies below the jagged limestone peaks of the Lizard Range and is known today for its ski hill. Farther up the valley, Sparwood is the centre of the Elk Valley coal mines, whose terraced open pits are visible on the mountainsides.\n\n*Navigation:* fly east from Cranbrook over the Kootenay River, then follow Highway 3 and the Elk River up to Fernie and Sparwood. Cruise 7,500 ft, in the valley. Sparwood has a 1,200 m paved runway north of the town.",
+        "uk": "**Етап 10 — долиною Елк до Спарвуда.** На схід від Кранбрука маршрут перетинає річку Кутеней і йде шосе в долину Елк у південних Скелястих горах. Ферні — вугільне містечко, відбудоване в цеглі після великої пожежі 1908 року, — лежить під зубчастими вапняковими вершинами хребта Лізард і нині відоме гірськолижним курортом. Вище долиною Спарвуд — центр вугільних шахт долини Елк, чиї терасовані кар'єри видно на схилах гір.\n\n*Навігація:* летіть на схід від Кранбрука через річку Кутеней, далі шосе 3 і річкою Елк угору до Ферні й Спарвуда. Крейсерська висота 7500 футів, у долині. У Спарвуді смуга з твердим покриттям завдовжки 1200 м на північ від містечка."
+      }
+    },
+    {
+      "from": "CYSW",
+      "to": "CZPC",
+      "via": [
+        {
+          "name": {
+            "en": "Frank Slide",
+            "uk": "Обвал Френк"
+          },
+          "lat": 49.59,
+          "lon": -114.4
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Crowsnest Pass and the Frank Slide.** East of Sparwood the highway crosses the Continental Divide at the Crowsnest Pass, one of the lowest passes through the Canadian Rockies, and enters Alberta among old coal-mining villages. Early on 29 April 1903 a huge mass of limestone fell from Turtle Mountain and buried part of the town of Frank; the field of grey boulders across the valley is still clearly visible from the air. Beyond the mountains the land opens suddenly into the windswept foothills around Pincher Creek, where rows of wind turbines line the ridges.\n\n*Navigation:* follow Highway 3 east from Sparwood over the Crowsnest Pass and past the Frank Slide, then down into the foothills to Pincher Creek. Cruise 7,500 ft. Strong westerly winds and turbulence are common east of the pass. Pincher Creek has a 2,000 m paved runway north of the town.",
+        "uk": "**Етап 11 — перевал Кровснест і обвал Френк.** На схід від Спарвуда шосе перетинає Великий вододіл на перевалі Кровснест — одному з найнижчих перевалів Канадських Скелястих гір — і входить в Альберту серед старих шахтарських селищ. Рано вранці 29 квітня 1903 року з гори Тертл обвалилася величезна маса вапняку й поховала частину містечка Френк; поле сірих брил через долину й досі добре видно з повітря. За горами земля раптом відкривається вітряними передгір'ями довкола Пінчер-Кріка, де гребені вкриті рядами вітрових турбін.\n\n*Навігація:* ідіть шосе 3 на схід від Спарвуда через перевал Кровснест і повз обвал Френк, далі вниз у передгір'я до Пінчер-Кріка. Крейсерська висота 7500 футів. На схід від перевалу часті сильні західні вітри й турбулентність. У Пінчер-Кріку смуга з твердим покриттям завдовжки 2000 м на північ від містечка."
+      }
+    },
+    {
+      "from": "CZPC",
+      "to": "EW5",
+      "via": [
+        {
+          "name": {
+            "en": "Waterton Lakes National Park",
+            "uk": "Національний парк Вотертон-Лейкс"
+          },
+          "lat": 49.05,
+          "lon": -113.9333,
+          "q": "Q902778"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Waterton Lakes, where the mountains meet the prairie.** This leg runs south along the front of the Rockies to Waterton Lakes National Park, where the mountains rise abruptly from the prairie without foothills. The Prince of Wales Hotel stands on its knoll above Upper Waterton Lake, which reaches across the border into Glacier National Park in Montana; in 1932 the two parks were joined as the world's first International Peace Park. From Waterton the route turns east over the prairie past the Milk River Ridge, with the Sweetgrass Hills of Montana on the horizon, to the town of Milk River.\n\n*Navigation:* fly south from Pincher Creek along the mountain front to the Waterton lakes, staying north of the border, then turn east across the prairie to Milk River. Cruise 6,500 ft near the mountains, then 4,500 ft over the plain; expect strong westerly winds. Milk River has a 900 m paved runway; the sandstone hoodoos of Writing-on-Stone Provincial Park lie about 20 NM to the east.",
+        "uk": "**Етап 12 — Вотертон-Лейкс, де гори зустрічаються з прерією.** Цей етап іде на південь уздовж фронту Скелястих гір до національного парку Вотертон-Лейкс, де гори різко здіймаються з прерії без передгір'їв. Готель «Принц Уельський» стоїть на пагорбі над озером Аппер-Вотертон, яке тягнеться через кордон до національного парку Глейшер у Монтані; 1932 року обидва парки об'єднали в перший у світі Міжнародний парк миру. Від Вотертона маршрут повертає на схід над прерією повз гряду Мілк-Рівер-Рідж, із пагорбами Світграс-Гіллз у Монтані на обрії, до містечка Мілк-Рівер.\n\n*Навігація:* летіть на південь від Пінчер-Кріка вздовж фронту гір до озер Вотертон, тримаючись північніше кордону, далі поверніть на схід над прерією до Мілк-Рівера. Крейсерська висота 6500 футів біля гір, потім 4500 футів над рівниною; чекайте сильних західних вітрів. У Мілк-Рівері смуга з твердим покриттям завдовжки 900 м; пісковикові останці провінційного парку Райтинг-он-Стоун лежать приблизно за 20 миль на схід."
+      }
+    },
+    {
+      "from": "EW5",
+      "to": "CYQL",
+      "via": [
+        {
+          "name": {
+            "en": "Lethbridge Viaduct",
+            "uk": "Віадук Летбриджа"
+          },
+          "lat": 49.7036,
+          "lon": -112.8708
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Milk River Ridge to the Lethbridge Viaduct.** The way home turns north-west across open prairie: wheat and canola fields, irrigation circles and the low rise of the Milk River Ridge, with the Rockies a long blue wall on the left horizon. Lethbridge grew from coal mines in the deep coulees of the Oldman River. West of the city the Canadian Pacific Railway crosses the valley on the Lethbridge Viaduct, a steel trestle about 1.6 km long and 96 m high, completed in 1909 and still among the largest railway trestles in the world.\n\n*Navigation:* depart Milk River north-west over the prairie, cross the Milk River Ridge and continue to the Oldman River valley west of Lethbridge to see the viaduct, then turn south-east to the airport. Cruise 5,500 ft, at least 1,500 ft above the city. Lethbridge has a 1,983 m paved runway south of the city; expect strong westerly winds and gusts on final.",
+        "uk": "**Етап 13 — Гряда Мілк-Рівер і віадук Летбриджа.** Дорога додому повертає на північний захід над відкритою прерією: поля пшениці й ріпаку, кола зрошення й невисоке підвищення гряди Мілк-Рівер-Рідж, а Скелясті гори — довга синя стіна на лівому обрії. Летбрідж виріс із вугільних шахт у глибоких ярах річки Олдмен. На захід від міста Канадська тихоокеанська залізниця перетинає долину віадуком Летбриджа — сталевою естакадою завдовжки близько 1,6 км і заввишки 96 м, завершеною 1909 року; вона й досі серед найбільших залізничних естакад світу.\n\n*Навігація:* з Мілк-Рівера на північний захід над прерією, перетніть гряду Мілк-Рівер-Рідж і летіть до долини Олдмена на захід від Летбриджа, щоб побачити віадук, потім поверніть на південний схід до аеропорту. Крейсерська висота 5500 футів, щонайменше 1500 футів над містом. У Летбриджі смуга з твердим покриттям завдовжки 1983 м на південь від міста; чекайте сильного західного вітру й поривів на прямій."
+      }
+    },
+    {
+      "from": "CYQL",
+      "to": "EJ4",
+      "via": [
+        {
+          "airport": "EY3",
+          "action": "low-pass",
+          "lat": 49.6989,
+          "lon": -113.4228
+        },
+        {
+          "name": {
+            "en": "Head-Smashed-In Buffalo Jump",
+            "uk": "Урвище Гед-Смешд-Ін"
+          },
+          "lat": 49.7486,
+          "lon": -113.6247
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Fort Macleod and the Head-Smashed-In Buffalo Jump.** West of Lethbridge the route follows the Oldman River to Fort Macleod, where the North-West Mounted Police built their first fort in the west in 1874; its old main street is still lined with brick and sandstone buildings. A few miles beyond, the Porcupine Hills end in a sandstone cliff: the Head-Smashed-In Buffalo Jump, where for thousands of years the peoples of the plains drove bison herds over the edge. It is a UNESCO World Heritage Site. North of it lies Claresholm, among wide fields at the edge of the hills; in the Second World War it was a training station of the British Commonwealth Air Training Plan, as was Fort Macleod.\n\n*Navigation:* depart Lethbridge west along the Oldman River to Fort Macleod for a low pass, then north-west to the cliff of the buffalo jump, and north along the edge of the Porcupine Hills to Claresholm. Cruise 5,500 ft, at least 1,500 ft above the towns. Claresholm has a 945 m paved runway; crosswinds from the west are frequent.",
+        "uk": "**Етап 14 — Форт-Маклеод і урвище Гед-Смешд-Ін.** На захід від Летбриджа маршрут іде за річкою Олдмен до Форт-Маклеода, де Північно-Західна кінна поліція 1874 року збудувала свій перший форт на заході; його стара головна вулиця досі забудована цегляними й пісковиковими будинками. За кілька миль далі пагорби Поркюпайн уриваються пісковиковою кручею — урвищем Гед-Смешд-Ін, куди тисячі років народи прерій заганяли стада бізонів. Це об'єкт Світової спадщини ЮНЕСКО. На північ лежить Клерсгольм серед широких полів на краю пагорбів; у Другу світову тут, як і у Форт-Маклеоді, була навчальна станція Повітряної навчальної програми Британської Співдружності.\n\n*Навігація:* з Летбриджа на захід уздовж Олдмена до Форт-Маклеода, прохід над смугою, далі на північний захід до кручі урвища й на північ уздовж краю пагорбів Поркюпайн до Клерсгольма. Крейсерська висота 5500 футів, щонайменше 1500 футів над містечками. У Клерсгольмі смуга з твердим покриттям завдовжки 945 м; західний бічний вітер тут частий."
+      }
+    },
+    {
+      "from": "EJ4",
+      "to": "CYBW",
+      "via": [
+        {
+          "name": {
+            "en": "Bar U Ranch",
+            "uk": "Ранчо Бар-Ю"
+          },
+          "lat": 50.4189,
+          "lon": -114.2431
+        },
+        {
+          "airport": "FY6",
+          "action": "low-pass",
+          "lat": 50.6527,
+          "lon": -114.3398
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Cowboy Trail back to Springbank.** The last leg crosses the rolling grass of the Porcupine Hills to the foothills, the old ranching country along the front of the Rockies. The Bar U Ranch near Longview, founded in 1882, was one of the great cattle ranches of the West and is now a national historic site with its log and frame buildings in the valley of Pekisko Creek. Further north lies Turner Valley, where the Dingman No. 1 well struck gas and light oil in 1914 and began the oil industry of Alberta. Beyond the Elbow River the loop closes at Springbank, west of Calgary.\n\n*Navigation:* depart Claresholm north-west over the Porcupine Hills to the Bar U Ranch, then north along the foothills, with the Front Ranges on your left, to a low pass over the Turner Valley Ranch strip, and on north to Springbank. Cruise 6,500 ft; the terrain rises to the west. Springbank has a 1,523 m paved runway close to the Calgary control zone; call early.",
+        "uk": "**Етап 15 — Ковбойським шляхом назад до Спрінгбенка.** Останній етап перетинає хвилясті трави пагорбів Поркюпайн до передгір'їв — старого скотарського краю вздовж фронту Скелястих гір. Ранчо Бар-Ю біля Лонгв'ю, засноване 1882 року, було одним із великих скотарських ранчо Заходу, а тепер це національна історична пам'ятка з дерев'яними будинками в долині струмка Пекіско. Північніше лежить Тернер-Веллі, де 1914 року свердловина Дінгман № 1 дала газ і легку нафту й поклала початок нафтовій промисловості Альберти. За річкою Елбоу коло замикається в Спрінгбенку на захід від Калгарі.\n\n*Навігація:* з Клерсгольма на північний захід над пагорбами Поркюпайн до ранчо Бар-Ю, далі на північ уздовж передгір'їв, тримаючи Передові хребти ліворуч, до проходу над смугою Тернер-Веллі-Ранч і далі на північ до Спрінгбенка. Крейсерська висота 6500 футів; на захід рельєф підвищується. У Спрінгбенку смуга з твердим покриттям завдовжки 1523 м поруч із контрольованою зоною Калгарі; виходьте на зв'язок заздалегідь."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.verticalmag.com/features/the-little-company-that-could-html/",
+    "https://parks.canada.ca/pn-np/ab/jasper/visit/installations-facilities/piste-airstrip",
+    "https://laws.justice.gc.ca/eng/regulations/SOR-97-150/FullText.html",
+    "https://en.wikipedia.org/wiki/Lethbridge_Viaduct",
+    "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump",
+    "https://en.wikipedia.org/wiki/Bar_U_Ranch",
+    "https://en.wikipedia.org/wiki/Turner_Valley",
+    "https://en.wikipedia.org/wiki/Fort_Macleod"
+  ]
+}

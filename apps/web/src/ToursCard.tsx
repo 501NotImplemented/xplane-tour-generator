@@ -7,6 +7,7 @@
  */
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { LoaderCircle } from 'lucide-react';
 import {
   CommonKey,
   FlightRules,
@@ -559,6 +560,12 @@ export function ToursCard({
             setChanges((count) => count + 1);
           }}
         />
+      )}
+      {listShown && listing === undefined && (
+        <p className="world-tours-progress" role="status">
+          <LoaderCircle aria-hidden="true" className="spin busy-ring" />
+          {t(CommonKey.toursLoading)}
+        </p>
       )}
       {listShown && listing && shown === 0 && (
         <p className="muted">

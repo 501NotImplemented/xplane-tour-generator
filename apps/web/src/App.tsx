@@ -42,6 +42,7 @@ import { AirlineCard } from './AirlineCard';
 import { SettingsPanel } from './SettingsPanel';
 import { SimulatorCard } from './SimulatorCard';
 import { ToursCard } from './ToursCard';
+import { WorldToursProgressLine } from './WorldToursProgressLine';
 import { TopBar } from './TopBar';
 import type { AircraftPosition } from './map/AirportMap';
 import type { DrawnCorner } from './map/draw-layers';
@@ -394,6 +395,7 @@ export function App() {
                 />
                 <div id={ToursPageId} role="tabpanel">
                   <div hidden={toursView !== ToursView.tours}>
+                    <WorldToursProgressLine events={events} />
                     <ToursCard
                       openId={openTour}
                       onOpen={setOpenTour}

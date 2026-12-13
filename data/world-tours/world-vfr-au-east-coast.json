@@ -1,0 +1,774 @@
+{
+  "id": "world-vfr-au-east-coast",
+  "countries": ["AU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Australia: The East Coast and the Outback, a Loop from Cairns",
+    "uk": "Австралія: східне узбережжя й аутбек, коло від Кернса"
+  },
+  "summary": {
+    "en": "Thirty-four legs in a loop from Cairns: down the coast past the Great Barrier Reef, the Whitsundays, Bert Hinkler's Bundaberg, K'gari, the Gold Coast and Cape Byron to Sydney, then back inland over the Blue Mountains, the Warrumbungles, the outback towns of the first Qantas route, Winton and the Undara lava tubes.",
+    "uk": "Тридцять чотири етапи колом від Кернса: узбережжям повз Великий Бар'єрний риф, острови Вітсанді, Бандаберг Берта Гінклера, К'гарі, Золоте узбережжя й мис Байрон до Сіднея, а тоді назад углиб суходолу через Блакитні гори, Воррамбангли, міста аутбеку на першому маршруті Qantas, Вінтон і лавові тунелі Ундари."
+  },
+  "story": {
+    "en": "This tour makes a loop of about 2,900 nautical miles in thirty-four legs between country aerodromes: down Australia's east coast from the tropics of Far North Queensland to Sydney, then back north through the inland and the outback.\n\nIt starts in Cairns, the gateway to the Great Barrier Reef, the largest coral reef system on Earth and a World Heritage Area since 1981. The first legs pass coral cays, rainforest mountains and the Family and Palm islands, then Townsville, a major Allied air base in the Second World War, and the Whitsundays with Whitehaven Beach. South of the Tropic of Capricorn come the Town of 1770 and Bundaberg, the home town of Bert Hinkler, who flew his home-made glider on Mon Repos beach in 1912 and in February 1928 made the first solo flight from England to Australia. Further south lie K'gari, the largest sand island in the world, and Brisbane, where on 9 June 1928 Charles Kingsford Smith and his crew landed the Southern Cross after the first flight across the Pacific. In New South Wales the route passes Cape Byron and Evans Head, where an RAAF school trained thousands of aircrew in the Second World War, and follows the lighthouses of the mid-north coast to Sydney Harbour.\n\nThe return crosses the Blue Mountains to Bathurst, passes the Warrumbungles and the telescopes of Siding Spring and Narrabri, and runs north over the cotton plains to Roma. From Charleville it follows the line of the first scheduled Qantas service of 2 November 1922 through Tambo, Blackall, Barcaldine and Longreach, where the airline's first hangar is now a museum, to Winton, where its board first met in 1921. Beyond Hughenden it passes Porcupine Gorge, the Undara lava tubes and Chillagoe, and descends past the Barron Falls to Cairns.\n\nExpect controlled airspace around Cairns, Townsville, Brisbane, the Gold Coast, Williamtown and Sydney, military areas near Shoalwater Bay, tropical showers in the north, and heat, dust and long distances between fuel stops in the outback; carry life jackets for the island legs.",
+    "uk": "Цей тур — коло завдовжки близько 2900 морських миль за тридцять чотири етапи між сільськими аеродромами: східним узбережжям Австралії від тропіків Далекого Північного Квінсленду до Сіднея, а тоді назад на північ через внутрішні райони й аутбек.\n\nПочаток — у Кернсі, брамі до Великого Бар'єрного рифу, найбільшої системи коралових рифів на Землі й району Світової спадщини з 1981 року. Перші етапи минають коралові острівці, гори в тропічному лісі й острови Фемілі та Палм, потім Таунсвілл, велику авіабазу союзників у Другій світовій війні, та острови Вітсанді з пляжем Вайтгейвен. На південь від тропіка Козерога — Таун-оф-1770 і Бандаберг, рідне місто Берта Гінклера, який 1912 року літав на саморобному планері над пляжем Мон-Репо, а в лютому 1928 року першим самотужки перелетів з Англії до Австралії. Далі на півдні — К'гарі, найбільший піщаний острів світу, і Брисбен, де 9 червня 1928 року Чарлз Кінгсфорд Сміт з екіпажем посадив «Southern Cross» після першого перельоту через Тихий океан. У Новому Південному Уельсі маршрут минає мис Байрон і Еванс-Гед, де школа RAAF у Другу світову навчила тисячі льотчиків, і йде маяками середнього північного узбережжя до Сіднейської гавані.\n\nЗворотний шлях перетинає Блакитні гори до Батерста, минає Воррамбангли й телескопи Сайдинг-Спрінга та Нарребрі і йде на північ над бавовняними рівнинами до Роми. Від Чарлвілла він тримається лінії першого регулярного рейсу Qantas 2 листопада 1922 року через Тамбо, Блеколл, Баркалдайн і Лонгріч, де перший ангар авіакомпанії став музеєм, до Вінтона, де 1921 року вперше зібралося її правління. За Г'юенденом він минає ущелину Поркьюпайн, лавові тунелі Ундари й Чіллаго і повз водоспад Беррон спускається до Кернса.\n\nЧекайте контрольованого простору довкола Кернса, Таунсвілла, Брисбена, Золотого узбережжя, Вільямтауна й Сіднея, військових зон біля затоки Шоловотер, тропічних злив на півночі, а в аутбеку — спеки, пилу й великих відстаней між заправками; на острівних етапах майте рятувальні жилети."
+  },
+  "legs": [
+    {
+      "from": "YBCS",
+      "to": "YTUY",
+      "via": [
+        {
+          "name": {
+            "en": "Green Island",
+            "uk": "Острів Грін"
+          },
+          "lat": -16.7586,
+          "lon": 145.9711
+        },
+        {
+          "name": {
+            "en": "Frankland Islands",
+            "uk": "Острови Франкленд"
+          },
+          "lat": -17.21,
+          "lon": 146.08
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The reef off Cairns.** Cairns lies on Trinity Inlet between the sea and the rainforest of the Great Dividing Range. A few minutes east, Green Island is a coral cay covered in forest and ringed by reef, a national park and one of the closest parts of the Great Barrier Reef to the mainland. Southward the route passes the Frankland Islands, a small group of continental and coral islands, with the coast behind dominated by Mount Bartle Frere, at 1,622 m the highest mountain in Queensland, usually wrapped in cloud. Beyond Innisfail the sugar-cane country leads to Tully, one of the wettest towns in Australia.\n\n*Navigation:* depart Cairns, a busy controlled airport, by the published coastal departure, fly out to Green Island, then south along the reef edge to the Frankland Islands and back to the coast near Mourilyan. Cruise 1,500 ft over the sea, staying well east of Bartle Frere. Tully has a paved runway of about 940 m among the cane fields; expect showers and low cloud.",
+        "uk": "**Етап 1 — риф біля Кернса.** Кернс лежить на затоці Трініті між морем і дощовим лісом Великого Вододільного хребта. За кілька хвилин на схід — острів Грін, кораловий острівець, укритий лісом і оточений рифом, національний парк і одна з найближчих до материка частин Великого Бар'єрного рифу. На південь маршрут минає острови Франкленд, невелику групу материкових і коралових островів, а над узбережжям позаду височіє гора Бартл-Фрер — 1622 м, найвища в Квінсленді, зазвичай оповита хмарами. За Іннісфейлом край цукрової тростини веде до Таллі, одного з найдощовіших міст Австралії.\n\n*Навігація:* вилітайте з Кернса, жвавого контрольованого аеропорту, за опублікованою прибережною схемою, летіть до острова Грін, тоді на південь уздовж краю рифу до островів Франкленд і назад до берега біля Моурілієна. Крейсерська висота 1500 футів над морем, Бартл-Фрер тримайте далеко на заході. Таллі має смугу з твердим покриттям близько 940 м серед полів тростини; чекайте злив і низької хмарності."
+      }
+    },
+    {
+      "from": "YTUY",
+      "to": "YIGM",
+      "via": [
+        {
+          "name": {
+            "en": "Dunk Island",
+            "uk": "Острів Данк"
+          },
+          "lat": -17.94,
+          "lon": 146.14
+        },
+        {
+          "name": {
+            "en": "Hinchinbrook Channel",
+            "uk": "Протока Гінчінбрук"
+          },
+          "lat": -18.3,
+          "lon": 146.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Dunk and Hinchinbrook.** Off Mission Beach lies Dunk Island, the largest of the Family Islands, where the writer E. J. Banfield lived from 1897 and described island life in *The Confessions of a Beachcomber*. South of it the mountains of Hinchinbrook Island rise straight from the sea to over 1,100 m; the whole island is a national park, separated from the mainland by the Hinchinbrook Channel, a winding strait lined with mangroves. Beyond Cardwell the Herbert River delta spreads out in cane fields around Ingham.\n\n*Navigation:* leave Tully eastward to the coast, pass Dunk Island, then fly down the Hinchinbrook Channel, keeping the island's peaks to your left and staying low only over the water. Cruise 1,500 ft. Ingham has a paved runway of about 1,530 m south of the town; burning cane fields can reduce visibility in the harvest season.",
+        "uk": "**Етап 2 — Данк і Гінчінбрук.** Біля Мішн-Біч лежить острів Данк, найбільший з островів Фемілі, де з 1897 року жив письменник Е. Дж. Банфілд, що описав острівне життя в книжці «Сповідь мешканця узбережжя». На південь від нього гори острова Гінчінбрук здіймаються просто з моря понад 1100 м; увесь острів — національний парк, відділений від материка протокою Гінчінбрук, звивистою й облямованою манграми. За Кардвеллом дельта річки Герберт розкидається полями тростини довкола Інгема.\n\n*Навігація:* вилітайте з Таллі на схід до берега, пройдіть острів Данк, тоді летіть протокою Гінчінбрук, тримаючи вершини острова ліворуч і знижуючись лише над водою. Крейсерська висота 1500 футів. Інгем має смугу з твердим покриттям близько 1530 м на південь від міста; у сезон збору врожаю дим від підпалених полів тростини може погіршувати видимість."
+      }
+    },
+    {
+      "from": "YIGM",
+      "to": "YAYR",
+      "via": [
+        {
+          "name": {
+            "en": "Orpheus Island, Palm Islands",
+            "uk": "Острів Орфей, острови Палм"
+          },
+          "lat": -18.62,
+          "lon": 146.49
+        },
+        {
+          "name": {
+            "en": "Magnetic Island",
+            "uk": "Острів Магнетик"
+          },
+          "lat": -19.14,
+          "lon": 146.83
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Palm Islands and Townsville.** East of Ingham lie the Palm Islands; Orpheus Island has a marine research station on its fringing reef. The coast then curves into Halifax Bay towards Townsville, the largest city of northern Queensland, under the red granite of Castle Hill. In the Second World War its Garbutt airfield was a major Allied air base for the campaigns in New Guinea and the Coral Sea. Offshore lies Magnetic Island, named by James Cook in 1770 because he thought it disturbed his compass. Beyond Cape Cleveland the flat delta of the Burdekin River leads to Ayr.\n\n*Navigation:* fly east to the Palm Islands, then south-east along Halifax Bay. Townsville is a joint civil and military airport: request a clearance to transit its control zone along the coast past Magnetic Island, or stay outside it. Cruise 1,500 ft over the sea. Ayr has a paved runway of about 1,470 m in the cane fields of the Burdekin.",
+        "uk": "**Етап 3 — острови Палм і Таунсвілл.** На схід від Інгема лежать острови Палм; на окаймлювальному рифі острова Орфей працює морська дослідницька станція. Далі берег вигинається затокою Галіфакс до Таунсвілла — найбільшого міста Північного Квінсленду під червоним гранітом пагорба Касл-Гілл. У Другу світову війну його аеродром Гарбатт був великою авіабазою союзників для кампаній у Новій Гвінеї й Кораловому морі. У морі лежить острів Магнетик, який Джеймс Кук назвав так 1770 року, бо вважав, що острів збиває його компас. За мисом Клівленд пласка дельта річки Бердекін веде до Ейра.\n\n*Навігація:* летіть на схід до островів Палм, тоді на південний схід уздовж затоки Галіфакс. Таунсвілл — спільний цивільний і військовий аеропорт: запросіть дозвіл на транзит його контрольованої зони вздовж берега повз острів Магнетик або обійдіть її. Крейсерська висота 1500 футів над морем. Ейр має смугу з твердим покриттям близько 1470 м серед полів тростини Бердекіна."
+      }
+    },
+    {
+      "from": "YAYR",
+      "to": "YSHR",
+      "via": [
+        {
+          "airport": "YBWN",
+          "action": "low-pass",
+          "lat": -20.0178,
+          "lon": 148.2153
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Bowen to Shute Harbour.** South-east of the Burdekin the coast is a string of shallow bays, salt pans and headlands. Bowen, on Port Denison, is one of the oldest towns of northern Queensland, founded in 1861, and is known for its mangoes and tomatoes. Beyond Cape Gloucester the hills of the Conway Range come down to the sea, and the first of the Whitsunday Islands appear offshore. Shute Harbour, on the eastern side of Airlie Beach, is where boats leave for the islands; its small aerodrome sits in a valley just behind.\n\n*Navigation:* follow the coast south-east from Ayr past Abbot Point to Bowen and make a low pass at its paved runway, then continue past Cape Gloucester and over Edgecumbe Bay to Shute Harbour. Cruise 1,500 ft along the coast. Shute Harbour has a paved runway of about 1,220 m in hilly terrain; keep clear of the Proserpine and Hamilton Island traffic.",
+        "uk": "**Етап 4 — Боуен і Шут-Гарбор.** На південний схід від Бердекіна узбережжя — низка мілких заток, солончаків і мисів. Боуен на березі Порт-Денісона — одне з найстаріших міст Північного Квінсленду, засноване 1861 року, відоме манго й помідорами. За мисом Глостер до моря спускаються пагорби хребта Конвей, і в морі з'являються перші острови Вітсанді. Шут-Гарбор на схід від Ерлі-Біч — місце, звідки човни вирушають до островів; невеликий аеродром лежить у долині одразу позаду.\n\n*Навігація:* ідіть берегом на південний схід від Ейра повз мис Еббот до Боуена й пройдіть низько над його смугою з твердим покриттям, далі повз мис Глостер і над затокою Еджкамб до Шут-Гарбора. Крейсерська висота 1500 футів уздовж берега. Шут-Гарбор має смугу з твердим покриттям близько 1220 м серед пагорбів; не заважайте руху Прозерпайна й острова Гамільтон."
+      }
+    },
+    {
+      "from": "YSHR",
+      "to": "YBMK",
+      "via": [
+        {
+          "name": {
+            "en": "Whitehaven Beach and Hill Inlet",
+            "uk": "Пляж Вайтгейвен і затока Гілл"
+          },
+          "lat": -20.27,
+          "lon": 149.04
+        },
+        {
+          "name": {
+            "en": "Lindeman Island",
+            "uk": "Острів Ліндеман"
+          },
+          "lat": -20.45,
+          "lon": 149.04
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Whitsunday Islands.** The Whitsundays are a group of high, forested continental islands in the passage that James Cook named in June 1770, believing it to be Whit Sunday. On the eastern side of Whitsunday Island, the largest of them, Whitehaven Beach runs for about 7 km of almost pure white silica sand, and at Hill Inlet the tide swirls sand and turquoise water into ever-changing patterns. South of it pass Hamilton Island with its airport and Lindeman Island, then the route crosses open water to the sugar city of Mackay at the mouth of the Pioneer River.\n\n*Navigation:* from Shute Harbour fly east across the Whitsunday Passage to Hill Inlet and Whitehaven Beach, then south past Hamilton and Lindeman islands and over the sea to Mackay. Cruise 1,500 ft, with life jackets; listen on the local frequency for the many scenic flights and seaplanes. Mackay is a controlled airport with a paved runway of about 1,990 m by the coast.",
+        "uk": "**Етап 5 — острови Вітсанді.** Вітсанді — група високих лісистих материкових островів у протоці, яку Джеймс Кук назвав у червні 1770 року, вважаючи, що того дня була Трійця (Whit Sunday). На східному боці острова Вітсанді, найбільшого з них, близько 7 км тягнеться пляж Вайтгейвен майже з чистого білого кварцового піску, а в затоці Гілл приплив закручує пісок і бірюзову воду у візерунки, що постійно змінюються. На південь — острів Гамільтон з аеропортом і острів Ліндеман, а далі маршрут перетинає відкриту воду до цукрового міста Маккай у гирлі річки Піонір.\n\n*Навігація:* із Шут-Гарбора летіть на схід через протоку Вітсанді до затоки Гілл і пляжу Вайтгейвен, тоді на південь повз острови Гамільтон і Ліндеман і над морем до Маккая. Крейсерська висота 1500 футів, із рятувальними жилетами; слухайте місцеву частоту — тут багато екскурсійних літаків і гідролітаків. Маккай — контрольований аеропорт зі смугою з твердим покриттям близько 1990 м біля берега."
+      }
+    },
+    {
+      "from": "YBMK",
+      "to": "YSLW",
+      "via": [
+        {
+          "name": {
+            "en": "Cape Palmerston",
+            "uk": "Мис Палмерстон"
+          },
+          "lat": -21.53,
+          "lon": 149.47
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Cape Palmerston to St Lawrence.** South of Mackay the cane fields thin out past Sarina, and the coast becomes wilder: Cape Palmerston National Park is a headland of dunes, swamps and beaches with no sealed road. Beyond it the shore of Broad Sound is a maze of mangrove creeks and mud flats, with some of the largest tides on the east coast of Australia. The small town of St Lawrence, one of the oldest settlements of the district, lies on a creek near the head of the sound.\n\n*Navigation:* leave Mackay's control zone to the south, follow the coast past Sarina to Cape Palmerston, then turn south-south-west along the shore of Broad Sound to St Lawrence. Cruise 1,500 ft. St Lawrence has an unpaved runway of about 980 m; check its condition after rain and watch for cattle and wildlife.",
+        "uk": "**Етап 6 — мис Палмерстон і Сент-Лоренс.** На південь від Маккая поля тростини за Сариною рідшають, і узбережжя стає дикішим: національний парк Кейп-Палмерстон — мис із дюнами, болотами й пляжами без асфальтованих доріг. За ним береги затоки Брод-Саунд — лабіринт мангрових проток і мулистих мілин із одними з найбільших припливів на східному узбережжі Австралії. Невелике містечко Сент-Лоренс, одне з найстаріших поселень округу, лежить на струмку біля верхів'я затоки.\n\n*Навігація:* виходьте з контрольованої зони Маккая на південь, ідіть берегом повз Сарину до мису Палмерстон, тоді поверніть на південь-південний захід уздовж берега Брод-Саунду до Сент-Лоренса. Крейсерська висота 1500 футів. Сент-Лоренс має ґрунтову смугу близько 980 м; після дощу перевірте її стан і зважайте на худобу й диких тварин."
+      }
+    },
+    {
+      "from": "YSLW",
+      "to": "YHEW",
+      "via": [
+        {
+          "name": {
+            "en": "Marlborough",
+            "uk": "Марлборо"
+          },
+          "lat": -22.817,
+          "lon": 149.887
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Inland past Shoalwater Bay.** Between Broad Sound and Yeppoon the coast belongs to the Shoalwater Bay Training Area, a large military area closed to civil flying when active, so the route goes inland along the Bruce Highway through cattle country and eucalyptus woodland to the small town of Marlborough. Beyond it the Berserker Range and the volcanic peaks around Yeppoon appear to the east, and the coast returns at Keppel Bay. Hedlow aerodrome lies between Rockhampton and the sea, near the Tropic of Capricorn.\n\n*Navigation:* fly south-east from St Lawrence along the highway to Marlborough, check the status of the restricted areas to the east before you go, then turn east-south-east towards Yeppoon. Cruise 2,500 ft. Hedlow has a paved runway of about 1,080 m in hilly country; Rockhampton's control zone lies just to the south-west.",
+        "uk": "**Етап 7 — углиб суходолу повз затоку Шолвотер.** Між Брод-Саундом і Єппуном узбережжя належить військовому полігону Шолвотер-Бей — великій зоні, закритій для цивільних польотів, коли вона діє; тому маршрут іде вглиб суходолу вздовж шосе Брюса через скотарський край і евкаліптові рідколісся до містечка Марлборо. За ним на сході з'являються хребет Берсеркер і вулканічні вершини довкола Єппуна, а берег повертається біля затоки Кеппел. Аеродром Гедлоу лежить між Рокгемптоном і морем, неподалік тропіка Козерога.\n\n*Навігація:* летіть на південний схід від Сент-Лоренса вздовж шосе до Марлборо — перед вильотом перевірте статус заборонених зон на сході, — тоді поверніть на схід-південний схід до Єппуна. Крейсерська висота 2500 футів. Гедлоу має смугу з твердим покриттям близько 1080 м серед пагорбів; контрольована зона Рокгемптона лежить одразу на південний захід."
+      }
+    },
+    {
+      "from": "YHEW",
+      "to": "YAWT",
+      "via": [
+        {
+          "name": {
+            "en": "Great Keppel Island",
+            "uk": "Острів Грейт-Кеппел"
+          },
+          "lat": -23.18,
+          "lon": 150.95
+        },
+        {
+          "name": {
+            "en": "Gladstone Harbour",
+            "uk": "Гавань Гладстона"
+          },
+          "lat": -23.83,
+          "lon": 151.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Keppel Bay to the Town of 1770.** Off Yeppoon lies Great Keppel Island, with white beaches and fringing reef. The coast then runs south past the mouth of the Fitzroy River, the outlet of one of Australia's largest river basins, to Curtis Island and Gladstone, a major industrial port. South of Gladstone the land becomes forest and national park again down to Round Hill Head, where the twin settlements of Agnes Water and Seventeen Seventy stand on Bustard Bay. James Cook landed here on 24 May 1770, his second landing on the Australian continent; offshore begin the southern reefs and cays of the Great Barrier Reef.\n\n*Navigation:* fly east to Great Keppel Island, then follow the coast south past the Fitzroy mouth and Curtis Island. Gladstone has a control zone: request a transit along the harbour or pass east of it over the sea. Cruise 1,500 ft. Agnes Water has an unpaved runway of about 1,170 m in the bush behind the town.",
+        "uk": "**Етап 8 — затока Кеппел і містечко 1770.** Біля Єппуна лежить острів Грейт-Кеппел з білими пляжами й окаймлювальним рифом. Далі берег іде на південь повз гирло річки Фіцрой, що стікає з одного з найбільших річкових басейнів Австралії, до острова Кертіс і Гладстона — великого промислового порту. На південь від Гладстона суходіл знову стає лісом і національним парком аж до мису Раунд-Гілл, де на березі затоки Бастард стоять поселення-близнюки Агнес-Вотер і Сімнадцять Сімдесят. Джеймс Кук висадився тут 24 травня 1770 року — удруге на австралійському континенті; у морі починаються південні рифи й острівці Великого Бар'єрного рифу.\n\n*Навігація:* летіть на схід до острова Грейт-Кеппел, тоді берегом на південь повз гирло Фіцрою й острів Кертіс. Гладстон має контрольовану зону: запросіть транзит уздовж гавані або обійдіть її зі сходу над морем. Крейсерська висота 1500 футів. Агнес-Вотер має ґрунтову смугу близько 1170 м у заростях за містечком."
+      }
+    },
+    {
+      "from": "YAWT",
+      "to": "YBUD",
+      "via": [
+        {
+          "name": {
+            "en": "Mon Repos beach",
+            "uk": "Пляж Мон-Репо"
+          },
+          "lat": -24.8,
+          "lon": 152.44
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Bundaberg, Hinkler's home town.** South of Agnes Water the coast of Deepwater and Eurimbula national parks is empty bush and beach as far as Baffle Creek and the Burnett Heads. Mon Repos, a beach just north of Bundaberg, is the largest loggerhead turtle rookery on the east coast of Australia, and also the place where in 1912 the young Bert Hinkler flew a glider he had built himself. In February 1928 Hinkler made the first solo flight from England to Australia in an Avro Avian; the Hinkler Hall of Aviation in Bundaberg's botanic gardens tells his story and keeps his English house, moved here from Southampton.\n\n*Navigation:* follow the coast south-east from Agnes Water past Baffle Creek to Burnett Heads and Mon Repos, then turn inland over the cane fields to Bundaberg. Cruise 1,500 ft, at least 1,500 ft above the town. Bundaberg has a paved runway of about 2,000 m south-west of the city.",
+        "uk": "**Етап 9 — Бандаберг, рідне місто Гінклера.** На південь від Агнес-Вотер узбережжя національних парків Діпвотер і Юрімбула — порожні зарості й пляжі аж до струмка Баффл і мису Бернетт-Гедс. Мон-Репо, пляж трохи на північ від Бандаберга, — найбільше місце гніздування морських черепах-логерхедів на східному узбережжі Австралії, а також місце, де 1912 року молодий Берт Гінклер літав на власноруч збудованому планері. У лютому 1928 року Гінклер здійснив перший одиночний переліт з Англії до Австралії на Avro Avian; Зала авіації Гінклера в ботанічному саду Бандаберга розповідає його історію й зберігає його англійський будинок, перенесений сюди із Саутгемптона.\n\n*Навігація:* ідіть берегом на південний схід від Агнес-Вотер повз Баффл-Крік до Бернетт-Гедс і Мон-Репо, тоді поверніть углиб над полями тростини до Бандаберга. Крейсерська висота 1500 футів, щонайменше 1500 футів над містом. Бандаберг має смугу з твердим покриттям близько 2000 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "YBUD",
+      "to": "YRBB",
+      "via": [
+        {
+          "name": {
+            "en": "Wreck of the SS Maheno, K'gari",
+            "uk": "Залишки пароплава «Магено», К'гарі"
+          },
+          "lat": -25.2647,
+          "lon": 153.2367
+        },
+        {
+          "name": {
+            "en": "Lake McKenzie",
+            "uk": "Озеро Маккензі"
+          },
+          "lat": -25.4459,
+          "lon": 153.057,
+          "q": "Q3181150"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — K'gari.** From Bundaberg the route crosses Hervey Bay, where humpback whales rest on their migration in winter and spring, to K'gari, formerly Fraser Island, the largest sand island in the world and a World Heritage Area since 1992. Its ocean side is a single beach more than 100 km long, used as a road by four-wheel drives and in places as a landing ground; on it lies the rusting hull of the SS Maheno, a liner driven ashore by a cyclone in 1935. Inland, among rainforest growing on sand, Lake McKenzie is a perched lake of clear blue water over white sand. Across the Great Sandy Strait lies Rainbow Beach with its coloured sand cliffs.\n\n*Navigation:* fly east-south-east over Hervey Bay to the ocean beach of K'gari near the Maheno wreck, then turn south-west across the island to Lake McKenzie and on over the strait to Rainbow Beach. Cruise 1,500 ft, with life jackets for the bay crossing. Rainbow Beach has an unpaved runway of about 960 m in the forest behind the town.",
+        "uk": "**Етап 10 — К'гарі.** Від Бандаберга маршрут перетинає затоку Герві, де взимку й навесні під час міграції відпочивають горбаті кити, до К'гарі, колишнього острова Фрейзер, — найбільшого піщаного острова у світі й об'єкта Світової спадщини з 1992 року. Його океанський бік — один пляж завдовжки понад 100 км, яким їздять позашляховики, а подекуди й сідають літаки; на ньому лежить іржавий корпус пароплава «Магено», викинутого на берег циклоном 1935 року. Усередині острова, серед дощового лісу, що росте на піску, лежить озеро Маккензі — підвішене озеро з прозорою блакитною водою над білим піском. За протокою Грейт-Сенді — Рейнбоу-Біч із кольоровими піщаними кручами.\n\n*Навігація:* летіть на схід-південний схід над затокою Герві до океанського пляжу К'гарі біля залишків «Магено», тоді поверніть на південний захід через острів до озера Маккензі й далі над протокою до Рейнбоу-Біч. Крейсерська висота 1500 футів, із рятувальними жилетами для перельоту над затокою. Рейнбоу-Біч має ґрунтову смугу близько 960 м у лісі за містечком."
+      }
+    },
+    {
+      "from": "YRBB",
+      "to": "YCAB",
+      "via": [
+        {
+          "name": {
+            "en": "Noosa Heads",
+            "uk": "Нуса-Гедс"
+          },
+          "lat": -26.38,
+          "lon": 153.09
+        },
+        {
+          "name": {
+            "en": "Glass House Mountains",
+            "uk": "Гори Гласс-Гаус"
+          },
+          "lat": -26.8475,
+          "lon": 152.954,
+          "q": "Q457882"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Sunshine Coast and the Glass House Mountains.** South of Rainbow Beach the Cooloola sand mass, part of the Great Sandy National Park, runs down to the Noosa River and the headland of Noosa Heads. Beyond lies the Sunshine Coast, a chain of beach towns from Noosa to Caloundra. Inland rise the Glass House Mountains, a group of steep volcanic plugs named by James Cook in 1770 because they reminded him of the glass furnaces of his native Yorkshire. South of them, on the edge of Brisbane's northern suburbs, lies Caboolture, a busy general aviation and gliding field.\n\n*Navigation:* follow the Cooloola beach south to Noosa Heads, then fly south-south-west inland of the Sunshine Coast control zone to the Glass House Mountains, passing beside the peaks, not over them, and on to Caboolture. Cruise 2,000 ft, below Brisbane's controlled airspace steps. Caboolture has a grass runway of about 1,210 m; expect gliders, microlights and parachuting.",
+        "uk": "**Етап 11 — Сонячне узбережжя й гори Гласс-Гаус.** На південь від Рейнбоу-Біч піщаний масив Кулула, частина національного парку Грейт-Сенді, тягнеться до річки Нуса й мису Нуса-Гедс. Далі — Сонячне узбережжя, низка пляжних містечок від Нуси до Калаундри. Углиб суходолу здіймаються гори Гласс-Гаус — група крутих вулканічних некків, яких Джеймс Кук 1770 року назвав так, бо вони нагадали йому скловарні печі рідного Йоркширу. На південь від них, на краю північних передмість Брисбена, лежить Кабулчер — жвавий аеродром загальної авіації й планеризму.\n\n*Навігація:* ідіть пляжем Кулули на південь до Нуса-Гедс, тоді летіть на південь-південний захід, углиб від контрольованої зони Сонячного узбережжя, до гір Гласс-Гаус — повз вершини, а не над ними — і далі до Кабулчера. Крейсерська висота 2000 футів, під ступенями контрольованого простору Брисбена. Кабулчер має трав'яну смугу близько 1210 м; чекайте планерів, мікролайтів і парашутистів."
+      }
+    },
+    {
+      "from": "YCAB",
+      "to": "YSPT",
+      "via": [
+        {
+          "name": {
+            "en": "Tangalooma wrecks, Moreton Island",
+            "uk": "Затоплені судна Тангалуми, острів Моретон"
+          },
+          "lat": -27.165,
+          "lon": 153.37
+        },
+        {
+          "name": {
+            "en": "Point Lookout, North Stradbroke Island",
+            "uk": "Мис Пойнт-Лукаут, острів Норт-Страдброк"
+          },
+          "lat": -27.435,
+          "lon": 153.545
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Moreton Bay to the Gold Coast.** East of Caboolture lies Moreton Bay, sheltered by two of the largest sand islands in the world. Off Tangalooma on Moreton Island a line of old ships was sunk deliberately to form a breakwater. South-west across the bay is Brisbane: at Eagle Farm, now part of Brisbane Airport, Charles Kingsford Smith, Charles Ulm and their American crew landed the Southern Cross on 9 June 1928, completing the first flight across the Pacific, and the aircraft is preserved in a memorial at the airport. Point Lookout on North Stradbroke Island is a rocky headland where whales pass close in winter. South of it the Broadwater leads to Southport.\n\n*Navigation:* cross Moreton Bay to Tangalooma, then follow the islands south-east to Point Lookout and the Gold Coast seaway, staying east of and below Brisbane's controlled airspace. Cruise 1,500 ft, with life jackets. Southport has a paved runway of about 870 m beside the Broadwater; the Gold Coast control zone lies to the south.",
+        "uk": "**Етап 12 — затока Моретон і Золоте узбережжя.** На схід від Кабулчера лежить затока Моретон, захищена двома з найбільших піщаних островів у світі. Біля Тангалуми на острові Моретон низку старих суден навмисно затопили як хвилеріз. На південний захід через затоку — Брисбен: в Ігл-Фармі, нині частині аеропорту Брисбена, Чарлз Кінгсфорд Сміт, Чарлз Ульм і їхні американські члени екіпажу 9 червня 1928 року посадили «Південний Хрест», завершивши перший переліт через Тихий океан; літак зберігається в меморіалі в аеропорту. Пойнт-Лукаут на острові Норт-Страдброк — скелястий мис, повз який узимку близько пропливають кити. На південь від нього лагуна Бродвотер веде до Саутпорта.\n\n*Навігація:* перетніть затоку Моретон до Тангалуми, тоді вздовж островів на південний схід до Пойнт-Лукауту й каналу Золотого узбережжя, тримаючись на схід від контрольованого простору Брисбена й нижче від нього. Крейсерська висота 1500 футів, із рятувальними жилетами. Саутпорт має смугу з твердим покриттям близько 870 м біля Бродвотера; на південь лежить контрольована зона Золотого узбережжя."
+      }
+    },
+    {
+      "from": "YSPT",
+      "to": "YEVD",
+      "via": [
+        {
+          "name": {
+            "en": "Surfers Paradise",
+            "uk": "Серферс-Парадайз"
+          },
+          "lat": -28,
+          "lon": 153.43
+        },
+        {
+          "name": {
+            "en": "Point Danger",
+            "uk": "Мис Пойнт-Дейнджер"
+          },
+          "lat": -28.165,
+          "lon": 153.551
+        },
+        {
+          "name": {
+            "en": "Cape Byron Lighthouse",
+            "uk": "Маяк мису Байрон"
+          },
+          "lat": -28.6383,
+          "lon": 153.6367
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Gold Coast and Cape Byron.** The high-rise towers of Surfers Paradise line the beach for kilometres, with the canals of the Nerang River behind. At Point Danger, named by James Cook, the border between Queensland and New South Wales reaches the sea beside Coolangatta. Inland stands Wollumbin / Mount Warning, the central plug of an ancient shield volcano whose eroded caldera forms the Tweed valley. South past Byron Bay, the lighthouse on Cape Byron marks the easternmost point of the Australian mainland. Beyond it the coast runs straight past Ballina to Evans Head, where No. 1 Bombing and Gunnery School of the RAAF opened in 1940 and trained thousands of aircrew; the field is now a heritage-listed memorial aerodrome.\n\n*Navigation:* follow the beach south from Southport, request a coastal transit through the Gold Coast control zone at Point Danger, then continue along the coast past Cape Byron and Ballina's control zone to Evans Head. Cruise 1,500 ft, at least 1,500 ft above the towns. Evans Head has a paved runway of about 1,310 m near the coast.",
+        "uk": "**Етап 13 — Золоте узбережжя й мис Байрон.** Висотки Серферс-Парадайзу на кілометри вишикувалися вздовж пляжу, а за ними — канали річки Неранг. Біля мису Пойнт-Дейнджер, названого Джеймсом Куком, кордон між Квінслендом і Новим Південним Уельсом виходить до моря поруч із Кулангаттою. Углиб суходолу стоїть Воллумбін / гора Ворнінг — центральний некк давнього щитового вулкана, розмита кальдера якого утворює долину Твід. На південь за Байрон-Беєм маяк на мисі Байрон позначає найсхідніший пункт материкової Австралії. Далі берег тягнеться прямо повз Баллину до Еванс-Геда, де 1940 року відкрилася школа бомбометання й повітряної стрільби №1 RAAF, що підготувала тисячі членів екіпажів; нині це меморіальний аеродром, внесений до реєстру спадщини.\n\n*Навігація:* ідіть пляжем на південь від Саутпорта, запросіть прибережний транзит через контрольовану зону Золотого узбережжя біля Пойнт-Дейнджера, далі берегом повз мис Байрон і контрольовану зону Баллини до Еванс-Геда. Крейсерська висота 1500 футів, щонайменше 1500 футів над містами. Еванс-Гед має смугу з твердим покриттям близько 1310 м біля берега."
+      }
+    },
+    {
+      "from": "YEVD",
+      "to": "YNAA",
+      "via": [
+        {
+          "name": {
+            "en": "Yamba and the Clarence River mouth",
+            "uk": "Ямба й гирло річки Кларенс"
+          },
+          "lat": -29.43,
+          "lon": 153.36
+        },
+        {
+          "name": {
+            "en": "Muttonbird Island, Coffs Harbour",
+            "uk": "Острів Маттонберд, Коффс-Гарбор"
+          },
+          "lat": -30.304,
+          "lon": 153.152
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Clarence and Coffs Harbour.** South of Evans Head the Bundjalung National Park lines the shore to Yamba at the mouth of the Clarence, one of the largest rivers of the New South Wales coast, whose delta of cane fields and islands stretches inland towards Grafton. Below Yamba the Yuraygir coast is one of the longest undeveloped stretches of the state's shoreline, with the Solitary Islands offshore, now a marine park. At Coffs Harbour the Great Dividing Range comes close to the sea, banana plantations climb the slopes, and a breakwater joins Muttonbird Island to the shore. A little further south lies Nambucca Heads.\n\n*Navigation:* follow the coast south from Evans Head to Yamba, then along the Yuraygir beaches to Coffs Harbour; request a transit of its control zone along the coast. Cruise 1,500 ft. Nambucca has a short grass runway of about 660 m near the river; plan a careful approach and check the wind.",
+        "uk": "**Етап 14 — Кларенс і Коффс-Гарбор.** На південь від Еванс-Геда берег облямовує національний парк Банджалунг аж до Ямби в гирлі Кларенсу — однієї з найбільших річок узбережжя Нового Південного Уельсу, дельта якої з полями тростини й островами тягнеться вглиб до Графтона. Нижче Ямби узбережжя Юрейгір — одна з найдовших незабудованих ділянок берега штату, а в морі лежать острови Солітарі, нині морський парк. Біля Коффс-Гарбора Великий Вододільний хребет підходить близько до моря, бананові плантації видираються на схили, а хвилеріз з'єднує острів Маттонберд із берегом. Трохи далі на південь лежить Намбакка-Гедс.\n\n*Навігація:* ідіть берегом на південь від Еванс-Геда до Ямби, тоді вздовж пляжів Юрейгіру до Коффс-Гарбора; запросіть транзит його контрольованої зони вздовж берега. Крейсерська висота 1500 футів. Намбакка має коротку трав'яну смугу близько 660 м біля річки; плануйте захід ретельно й перевірте вітер."
+      }
+    },
+    {
+      "from": "YNAA",
+      "to": "YTRE",
+      "via": [
+        {
+          "name": {
+            "en": "Trial Bay Gaol",
+            "uk": "В'язниця Тріал-Бей"
+          },
+          "lat": -30.8833,
+          "lon": 153.0717
+        },
+        {
+          "name": {
+            "en": "Tacking Point Lighthouse, Port Macquarie",
+            "uk": "Маяк Текінг-Пойнт, Порт-Маккуорі"
+          },
+          "lat": -31.475,
+          "lon": 152.938
+        },
+        {
+          "name": {
+            "en": "Crowdy Head",
+            "uk": "Мис Крауді-Гед"
+          },
+          "lat": -31.843,
+          "lon": 152.745
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Trial Bay to the Manning River.** On the headland at South West Rocks stand the granite walls of Trial Bay Gaol, a nineteenth-century prison later used to intern German civilians in the First World War. South of the Macleay River lies Port Macquarie, founded in 1821 as a penal settlement and today a large coastal town, with the small Tacking Point lighthouse on its southern headland. Beyond the lakes of Camden Haven and the hill of North Brother, Crowdy Head and its lighthouse mark the northern end of the Manning valley, where the river winds inland to Taree.\n\n*Navigation:* follow the coast south from Nambucca past South West Rocks and Trial Bay, then past Port Macquarie, whose control zone needs a clearance or a route offshore, and on to Crowdy Head before turning inland along the Manning River. Cruise 1,500 ft. Taree has a paved runway of about 1,510 m north-east of the town.",
+        "uk": "**Етап 15 — від Тріал-Бей до річки Меннінг.** На мисі біля Саут-Вест-Рокс стоять гранітні мури в'язниці Тріал-Бей — тюрми XIX століття, де в Першу світову війну тримали інтернованих німецьких цивільних. На південь від річки Маклі лежить Порт-Маккуорі, заснований 1821 року як каторжне поселення, а нині велике прибережне місто, з невеликим маяком Текінг-Пойнт на південному мисі. За озерами Кемден-Гейвен і горою Норт-Бразер мис Крауді-Гед із маяком позначає північний край долини Меннінг, де річка звивається вглиб до Торі.\n\n*Навігація:* ідіть берегом на південь від Намбакки повз Саут-Вест-Рокс і Тріал-Бей, далі повз Порт-Маккуорі, контрольована зона якого потребує дозволу або обходу над морем, і до мису Крауді-Гед, а тоді поверніть углиб уздовж річки Меннінг. Крейсерська висота 1500 футів. Торі має смугу з твердим покриттям близько 1510 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "YTRE",
+      "to": "YLMQ",
+      "via": [
+        {
+          "name": {
+            "en": "Sugarloaf Point Lighthouse, Seal Rocks",
+            "uk": "Маяк Шугарлоф-Пойнт, Сіл-Рокс"
+          },
+          "lat": -32.44,
+          "lon": 152.539
+        },
+        {
+          "name": {
+            "en": "Port Stephens heads",
+            "uk": "Вхід до затоки Порт-Стівенс"
+          },
+          "lat": -32.71,
+          "lon": 152.2
+        },
+        {
+          "name": {
+            "en": "Nobbys Head, Newcastle",
+            "uk": "Мис Ноббіс, Ньюкасл"
+          },
+          "lat": -32.917,
+          "lon": 151.798
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Seal Rocks to Lake Macquarie.** South of the Manning the coast passes Forster and Wallis Lake to Seal Rocks, where the Sugarloaf Point lighthouse, first lit in 1875, stands above the rocky shore. Behind it lie the Myall Lakes, a national park of lakes, dunes and forest. Port Stephens is a large, sheltered bay with volcanic headlands at its entrance; beyond it the long Stockton Beach and its dunes lead to Newcastle, a major coal port, with Nobbys Head lighthouse at the harbour mouth. South of the city lies Lake Macquarie, one of the largest coastal lakes in Australia.\n\n*Navigation:* follow the coast from Taree past Forster to Seal Rocks and Port Stephens. RAAF Base Williamtown, a fighter base, controls the airspace from Port Stephens to Newcastle: request a coastal transit or follow the published lane, then pass Nobbys Head and turn south-west to Lake Macquarie. Cruise 1,500 ft. Lake Macquarie aerodrome has a paved runway of about 880 m near the lake shore.",
+        "uk": "**Етап 16 — від Сіл-Рокс до озера Маккуорі.** На південь від Меннінгу берег минає Форстер і озеро Волліс до Сіл-Рокс, де над скелястим берегом стоїть маяк Шугарлоф-Пойнт, уперше запалений 1875 року. За ним — озера Майелл, національний парк озер, дюн і лісів. Порт-Стівенс — велика захищена затока з вулканічними мисами при вході; далі довгий пляж Стоктон із дюнами веде до Ньюкасла — великого вугільного порту з маяком на мисі Ноббіс біля входу в гавань. На південь від міста лежить озеро Маккуорі, одне з найбільших прибережних озер Австралії.\n\n*Навігація:* ідіть берегом від Торі повз Форстер до Сіл-Рокс і Порт-Стівенса. База RAAF Вільямтаун, база винищувачів, контролює простір від Порт-Стівенса до Ньюкасла: запросіть прибережний транзит або летіть опублікованим коридором, тоді пройдіть мис Ноббіс і поверніть на південний захід до озера Маккуорі. Крейсерська висота 1500 футів. Аеродром Лейк-Маккуорі має смугу з твердим покриттям близько 880 м біля берега озера."
+      }
+    },
+    {
+      "from": "YLMQ",
+      "to": "YSBK",
+      "via": [
+        {
+          "name": {
+            "en": "Barrenjoey Lighthouse",
+            "uk": "Маяк Барренджой"
+          },
+          "lat": -33.58,
+          "lon": 151.329
+        },
+        {
+          "name": {
+            "en": "Sydney Harbour Bridge",
+            "uk": "Міст Сіднейської гавані"
+          },
+          "lat": -33.852,
+          "lon": 151.2108
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Sydney Harbour.** South of Lake Macquarie the Central Coast leads to Broken Bay, the mouth of the Hawkesbury River, guarded by Barrenjoey Head and its sandstone lighthouse above Palm Beach. The northern beaches run on to North Head and the entrance of Port Jackson, Sydney Harbour. Inside lie the Opera House, a World Heritage Site since 2007, and the Harbour Bridge, opened in 1932. Sydney's main airport at Mascot bears the name of Charles Kingsford Smith, and further south, at Stanwell Park, Lawrence Hargrave rose under his box kites in 1894. The leg ends at Bankstown, the city's main general aviation airport.\n\n*Navigation:* follow the coast south from Lake Macquarie past Broken Bay and the northern beaches. The harbour lies inside Sydney's controlled airspace: request the harbour scenic route with Sydney, fly it as cleared at the assigned altitude, then follow the published inbound route to Bankstown. Cruise 1,500 ft along the coast. Bankstown is a busy controlled aerodrome with parallel runways of about 1,420 m; expect heavy training traffic.",
+        "uk": "**Етап 17 — Сіднейська гавань.** На південь від озера Маккуорі Центральне узбережжя веде до затоки Брокен-Бей, гирла річки Гоксбері, яку стереже мис Барренджой із пісковиковим маяком над Палм-Біч. Північні пляжі тягнуться до мису Норт-Гед і входу до Порт-Джексону — Сіднейської гавані. Усередині — Оперний театр, об'єкт Світової спадщини з 2007 року, і міст Гавані, відкритий 1932 року. Головний аеропорт Сіднея в Маскоті носить ім'я Чарлза Кінгсфорда Сміта, а далі на південь, у Стенвелл-Парку, Лоренс Гаргрейв 1894 року піднявся під своїми коробчастими зміями. Етап закінчується в Бенкстауні — головному аеропорту загальної авіації міста.\n\n*Навігація:* ідіть берегом на південь від озера Маккуорі повз Брокен-Бей і північні пляжі. Гавань лежить у контрольованому просторі Сіднея: запросіть у Сіднея оглядовий маршрут над гаванню, летіть ним за дозволом на призначеній висоті, тоді за опублікованим маршрутом прибуття до Бенкстауна. Крейсерська висота 1500 футів уздовж берега. Бенкстаун — жвавий контрольований аеродром із паралельними смугами близько 1420 м; чекайте інтенсивного навчального руху."
+      }
+    },
+    {
+      "from": "YSBK",
+      "to": "YBTH",
+      "via": [
+        {
+          "name": {
+            "en": "Three Sisters, Blue Mountains",
+            "uk": "Три Сестри, Блакитні гори"
+          },
+          "lat": -33.732,
+          "lon": 150.312
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — The Blue Mountains to Bathurst.** The return turns inland. West of Sydney the plain ends at the Blue Mountains, a deeply cut sandstone plateau of eucalyptus forest whose haze gives the range its colour; it has been a World Heritage Area since 2000. At Echo Point above Katoomba the three sandstone pillars of the Three Sisters stand out from the cliff over the Jamison Valley. Beyond the plateau lie the rolling farmland of the central tablelands and Bathurst, founded in 1815 as one of the first inland towns of Australia and known for the Mount Panorama motor-racing circuit.\n\n*Navigation:* leave the Sydney basin by the published route from Bankstown, then fly west over the plateau to Katoomba and the Three Sisters, staying above the cliffs, and continue west to Bathurst. Cruise 5,500 ft; the plateau rises to over 3,000 ft and cloud often sits on it. Bathurst lies at about 2,400 ft; paved runway of 1,706 m.",
+        "uk": "**Етап 18 — Блакитні гори й Батерст.** Зворотний шлях повертає вглиб суходолу. На захід від Сіднея рівнина закінчується Блакитними горами — глибоко розчленованим пісковиковим плато в евкаліптовому лісі, серпанок над яким дає хребту його колір; з 2000 року це район Світової спадщини. На Еко-Пойнті над Катумбою з урвища над долиною Джеймісон виступають три пісковикові стовпи Трьох Сестер. За плато лежать горбисті угіддя центральних плоскогір'їв і Батерст, заснований 1815 року як одне з перших внутрішніх міст Австралії й відомий автотрасою Маунт-Панорама.\n\n*Навігація:* залиште Сіднейську низовину за опублікованим маршрутом від Бенкстауна, далі на захід над плато до Катумби й Трьох Сестер, тримаючись вище за урвища, і на захід до Батерста. Крейсерська висота 5500 футів; плато підіймається понад 3000 футів, і на ньому часто лежать хмари. Батерст лежить на висоті близько 2400 футів; смуга з твердим покриттям 1706 м."
+      }
+    },
+    {
+      "from": "YBTH",
+      "to": "YSDU",
+      "via": [
+        {
+          "name": {
+            "en": "Mount Panorama Circuit",
+            "uk": "Траса Маунт-Панорама"
+          },
+          "lat": -33.4475,
+          "lon": 149.5564
+        },
+        {
+          "airport": "YORG",
+          "action": "low-pass",
+          "lat": -33.3781,
+          "lon": 149.1256
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Mount Panorama, Orange and the Macquarie to Dubbo.** Just south-west of Bathurst the Mount Panorama circuit loops up and down the hill, a public road for most of the year and the scene of Australia's best-known touring-car race. West of it the route passes Orange, a city of orchards and vineyards below the extinct volcano of Mount Canobolas, then descends from the tablelands to the western slopes, where the farmland opens into wheat and sheep country along the Macquarie River. Dubbo, the main city of central western New South Wales, is known for its large open-range zoo.\n\n*Navigation:* fly a circuit above Mount Panorama at 1,500 ft AGL or above, then head west to Orange for a low pass, and north-west down the slopes to Dubbo. Cruise 4,500 ft and keep clear of Mount Canobolas, about 4,600 ft, south-west of Orange. Dubbo has a paved runway of 1,709 m; expect regional airline traffic.",
+        "uk": "**Етап 19 — Маунт-Панорама, Орандж і Маккуорі до Даббо.** Одразу на південний захід від Батерста траса Маунт-Панорама петляє вгору й униз пагорбом — більшу частину року це звичайна дорога й арена найвідомішої в Австралії гонки кузовних автомобілів. За нею маршрут минає Орандж — місто садів і виноградників під згаслим вулканом Маунт-Канобалас, — а тоді спускається з плоскогір'їв на західні схили, де угіддя переходять у пшеничний і вівчарський край уздовж річки Маккуорі. Даббо, головне місто центрального заходу Нового Південного Уельсу, відоме великим зоопарком просто неба.\n\n*Навігація:* коло над Маунт-Панорамою не нижче 1500 футів над землею, далі на захід до Оранджа на низький прохід і на північний захід униз схилами до Даббо. Крейсерська висота 4500 футів; тримайтеся подалі від Маунт-Канобаласу заввишки близько 4600 футів на південний захід від Оранджа. У Даббо смуга з твердим покриттям 1709 м; чекайте регіональних рейсів."
+      }
+    },
+    {
+      "from": "YSDU",
+      "to": "YCBB",
+      "via": [
+        {
+          "name": {
+            "en": "Siding Spring Observatory",
+            "uk": "Обсерваторія Сайдинг-Спрінг"
+          },
+          "lat": -31.2733,
+          "lon": 149.0644
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — The Warrumbungles and Siding Spring.** North of Dubbo the plains run to the Warrumbungle Range, the eroded remains of an ancient volcano: jagged spires, domes and dykes such as the Breadknife rise above the forest. The national park became Australia's first Dark Sky Park in 2016, and on Siding Spring Mountain at its eastern edge stand the white domes of the Siding Spring Observatory, among them the 3.9 m Anglo-Australian Telescope. Coonabarabran, the town east of the range, calls itself the astronomy capital of Australia.\n\n*Navigation:* fly north-north-east from Dubbo over the plains to the Warrumbungles, pass beside Siding Spring Mountain and its observatory, keeping clear of the summits, then turn east to Coonabarabran. Cruise 5,500 ft; the peaks reach about 4,000 ft. Coonabarabran has a paved runway of 1,519 m at about 2,100 ft.",
+        "uk": "**Етап 20 — Воррамбангли й Сайдинг-Спрінг.** На північ від Даббо рівнини тягнуться до хребта Воррамбангл — розмитих решток давнього вулкана: над лісом здіймаються зубчасті шпилі, куполи й дайки, як-от Брідніф. 2016 року національний парк став першим в Австралії парком темного неба, а на горі Сайдинг-Спрінг на його східному краю стоять білі куполи обсерваторії Сайдинг-Спрінг, серед них Англо-австралійський телескоп діаметром 3,9 м. Кунабарабран, містечко на схід від хребта, називає себе астрономічною столицею Австралії.\n\n*Навігація:* від Даббо на північ-північний схід над рівнинами до Воррамбанглів, минайте збоку гору Сайдинг-Спрінг з обсерваторією, тримаючись подалі від вершин, потім на схід до Кунабарабрана. Крейсерська висота 5500 футів; вершини сягають близько 4000 футів. У Кунабарабрані смуга з твердим покриттям 1519 м на висоті близько 2100 футів."
+      }
+    },
+    {
+      "from": "YCBB",
+      "to": "YNBR",
+      "via": [
+        {
+          "name": {
+            "en": "Australia Telescope Compact Array",
+            "uk": "Компактна антенна решітка «Австралійський телескоп»"
+          },
+          "lat": -30.3128,
+          "lon": 149.5644
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The Pilliga and the radio telescopes of Narrabri.** North-east of Coonabarabran the route crosses the Pilliga, one of the largest native forests left in inland New South Wales, a dark carpet of cypress pine and ironbark with sandstone outcrops and few roads. Beyond it the land opens into the black-soil cotton plains of the Namoi valley. West of Narrabri the Australia Telescope Compact Array lines up six 22 m radio dishes, most of which move along a rail track, operated by the national science agency CSIRO.\n\n*Navigation:* head north-north-east from Coonabarabran over the Pilliga forest to the telescope array west of Narrabri, then east to the airport. Cruise 4,500 ft; there are few landmarks over the forest. Narrabri has a paved runway of 1,769 m; the Nandewar Range and Mount Kaputar rise to the east.",
+        "uk": "**Етап 21 — Пілліга й радіотелескопи Нарребрі.** На північний схід від Кунабарабрана маршрут перетинає Пілліґу — один із найбільших природних лісів, що лишилися у внутрішніх районах Нового Південного Уельсу, темний килим кипарисової сосни й залізної кори з пісковиковими виходами й небагатьма дорогами. За ним відкриваються чорноземні бавовняні рівнини долини Намой. На захід від Нарребрі Компактна антенна решітка вишикувала шість 22-метрових радіотарілок, більшість яких рухається рейковою колією; нею керує національна наукова агенція CSIRO.\n\n*Навігація:* від Кунабарабрана на північ-північний схід над лісом Пілліга до решітки телескопів на захід від Нарребрі, потім на схід до аеропорту. Крейсерська висота 4500 футів; над лісом орієнтирів мало. У Нарребрі смуга з твердим покриттям 1769 м; на сході здіймаються хребет Нандевар і гора Капутар."
+      }
+    },
+    {
+      "from": "YNBR",
+      "to": "YGDI",
+      "via": [
+        {
+          "airport": "YMOR",
+          "action": "low-pass",
+          "lat": -29.4989,
+          "lon": 149.8447
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Moree and the border rivers to Goondiwindi.** North of Narrabri the route follows the flat cotton and grain country of the north-west plains, a patchwork of huge fields, irrigation channels and storage dams, to Moree, a town known for its hot artesian baths fed from the Great Artesian Basin. Further north the plain is crossed by the winding, tree-lined Macintyre River, which forms the border between New South Wales and Queensland. Goondiwindi, on its Queensland bank, is the centre of a large cotton and grain district.\n\n*Navigation:* fly north from Narrabri over the plains to Moree for a low pass, then continue north to the Macintyre River and Goondiwindi. Cruise 3,500 ft. Goondiwindi has a paved runway of 1,343 m beside the town; watch for agricultural aircraft working the fields.",
+        "uk": "**Етап 22 — Морі й прикордонні річки до Гандівінді.** На північ від Нарребрі маршрут іде рівним бавовняним і зерновим краєм північно-західних рівнин — клаптиковою ковдрою величезних полів, зрошувальних каналів і водосховищ — до Морі, містечка, відомого гарячими артезіанськими купальнями, що живляться з Великого артезіанського басейну. Далі на північ рівнину перетинає звивиста, обсаджена деревами річка Макінтайр, що є межею між Новим Південним Уельсом і Квінслендом. Гандівінді на її квінслендському березі — центр великого бавовняного й зернового району.\n\n*Навігація:* від Нарребрі на північ над рівнинами до Морі на низький прохід, далі на північ до річки Макінтайр і Гандівінді. Крейсерська висота 3500 футів. У Гандівінді смуга з твердим покриттям 1343 м біля міста; стежте за сільськогосподарськими літаками над полями."
+      }
+    },
+    {
+      "from": "YGDI",
+      "to": "YSGE",
+      "via": [
+        {
+          "airport": "YTWD",
+          "action": "low-pass",
+          "lat": -28.4943,
+          "lon": 149.4562
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Talwood to St George on the Balonne.** West of Goondiwindi the route crosses the flat grain country of the Queensland border district, with long straight roads, grain silos and patches of brigalow scrub, past a low pass over the small town of Talwood. St George lies on the Balonne River, which is held back by a weir to irrigate the cotton fields, vineyards and orchards that make a green island in the dry plain around the town.\n\n*Navigation:* fly west from Goondiwindi over the farmland to Talwood for a low pass, then continue west-north-west to the Balonne River and St George. Cruise 3,500 ft. St George has a paved runway of 1,524 m near the town; summer afternoons bring heat and the occasional thunderstorm.",
+        "uk": "**Етап 23 — Толвуд і Сент-Джордж на Балонні.** На захід від Гандівінді маршрут перетинає рівний зерновий край прикордонного Квінсленду з довгими прямими дорогами, силосними вежами й клаптями чагарнику бригалоу, з низьким проходом над невеликим містечком Толвуд. Сент-Джордж лежить на річці Балонн, яку перегороджує водозлив для зрошення бавовняних полів, виноградників і садів, що утворюють зелений острів посеред сухої рівнини довкола міста.\n\n*Навігація:* від Гандівінді на захід над угіддями до Толвуда на низький прохід, далі на захід-північний захід до річки Балонн і Сент-Джорджа. Крейсерська висота 3500 футів. У Сент-Джорджі смуга з твердим покриттям 1524 м біля міста; літніми пообіддями спекотно й часом бувають грози."
+      }
+    },
+    {
+      "from": "YSGE",
+      "to": "YROM",
+      "via": [
+        {
+          "airport": "YSRT",
+          "action": "low-pass",
+          "lat": -27.1594,
+          "lon": 149.0761
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Surat to Roma.** North of St George the route follows the Balonne upstream across grazing country of brigalow and box woodland to Surat, a small river town that was once a coach-change station on the Cobb & Co routes. Further north lies Roma, a pastoral town where in 1900 a bore drilled for water struck natural gas, the first discovery of natural gas in Australia; the oil and gas industry of the district is remembered in the town's Big Rig museum, and its streets are lined with old bottle trees.\n\n*Navigation:* fly north from St George along the Balonne valley to Surat for a low pass, then north-north-west to Roma. Cruise 3,500 ft. Roma has a paved runway of 1,509 m close to the town; expect gas-field charter traffic.",
+        "uk": "**Етап 24 — Сурат і Рома.** На північ від Сент-Джорджа маршрут іде вгору Балонном над пасовищами серед бригалоу й евкаліптових рідколісь до Сурата — невеликого річкового містечка, де колись міняли коней на диліжансних шляхах компанії Cobb & Co. Далі на північ лежить Рома — скотарське місто, де 1900 року свердловина, яку бурили на воду, натрапила на природний газ: це було перше відкриття природного газу в Австралії. Про нафтогазову галузь краю нагадує міський музей Big Rig, а вулиці обсаджені старими пляшковими деревами.\n\n*Навігація:* від Сент-Джорджа на північ долиною Балонна до Сурата на низький прохід, потім на північ-північний захід до Роми. Крейсерська висота 3500 футів. У Ромі смуга з твердим покриттям 1509 м біля міста; чекайте чартерних рейсів газових родовищ."
+      }
+    },
+    {
+      "from": "YROM",
+      "to": "YMIT",
+      "via": [
+        {
+          "name": {
+            "en": "Muckadilla",
+            "uk": "Мукаділла"
+          },
+          "lat": -26.5863,
+          "lon": 148.3866
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — Along the Warrego Highway to Mitchell.** West of Roma the route follows the Warrego Highway and the western railway line across open grazing country, past the small settlement of Muckadilla, once known for the warm water of its artesian bore baths. The land is flat, with lines of trees marking the creeks and the straight road and rail running side by side. Mitchell lies on the Maranoa River, where artesian water now fills the pools of the town's spa.\n\n*Navigation:* follow the highway and railway west from Roma past Muckadilla to the Maranoa River and Mitchell. Cruise 3,500 ft; the road and rail make an easy line to follow. Mitchell has a paved runway of 1,428 m south of the town.",
+        "uk": "**Етап 25 — Уздовж шосе Воррего до Мітчелла.** На захід від Роми маршрут іде вздовж шосе Воррего й західної залізниці над відкритими пасовищами, повз невелике селище Мукаділла, колись відоме теплою водою своїх артезіанських купалень. Земля рівна, рядки дерев позначають струмки, а пряма дорога й колія біжать поруч. Мітчелл лежить на річці Маранова, де артезіанська вода нині наповнює басейни міського спа.\n\n*Навігація:* від Роми на захід уздовж шосе й залізниці повз Мукаділлу до річки Маранова й Мітчелла. Крейсерська висота 3500 футів; дорога й колія — зручна лінія для польоту. У Мітчеллі смуга з твердим покриттям 1428 м на південь від міста."
+      }
+    },
+    {
+      "from": "YMIT",
+      "to": "YBCV",
+      "via": [
+        {
+          "airport": "YMVN",
+          "action": "low-pass",
+          "lat": -26.3976,
+          "lon": 147.1268
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 26 — Morven to Charleville.** The route continues west into the mulga country of south-west Queensland, red earth with grey-green mulga scrub and wide dry creek beds, past a low pass over Morven. Charleville, on the Warrego River, is a large outback town with a base of the Royal Flying Doctor Service and an observatory for the dark outback skies. It also holds a place in airline history: on 2 November 1922 the first scheduled Qantas service took off from here for Cloncurry, stopping at the towns the next legs of this tour visit.\n\n*Navigation:* fly west from Mitchell along the highway to Morven for a low pass, then continue west to the Warrego River and Charleville. Cruise 3,500 ft. Charleville has a paved runway of 1,525 m; expect heat, dust and the occasional flying-doctor aircraft.",
+        "uk": "**Етап 26 — Морвен і Чарлвілл.** Маршрут іде далі на захід у край мульги на південному заході Квінсленду — червону землю з сіро-зеленим чагарником мульги й широкими сухими руслами — з низьким проходом над Морвеном. Чарлвілл на річці Воррего — велике місто аутбеку з базою Королівської служби літаючих лікарів і обсерваторією під темним небом глибинки. Він має й своє місце в історії авіаліній: 2 листопада 1922 року звідси вилетів перший регулярний рейс Qantas до Клонкаррі із зупинками в містах, які відвідують наступні етапи цього туру.\n\n*Навігація:* від Мітчелла на захід уздовж шосе до Морвена на низький прохід, далі на захід до річки Воррего й Чарлвілла. Крейсерська висота 3500 футів. У Чарлвіллі смуга з твердим покриттям 1525 м; чекайте спеки, пилу й часом літаків літаючих лікарів."
+      }
+    },
+    {
+      "from": "YBCV",
+      "to": "YTMB",
+      "via": [
+        {
+          "airport": "YAUA",
+          "action": "low-pass",
+          "lat": -25.7523,
+          "lon": 146.5873
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 27 — Up the Warrego to Tambo.** North of Charleville the route follows the Warrego River upstream, a chain of waterholes and coolibah trees through the mulga, along the line of the first Qantas route. Augathella, a small town on the river, gets a low pass. Further north the land rises gently towards the Great Dividing Range, here no more than low ridges and stony downs. Tambo, founded in the 1860s, is one of the oldest towns of western Queensland, a pastoral centre on the Barcoo River.\n\n*Navigation:* follow the Warrego north from Charleville to Augathella for a low pass, then continue north over the low ridges to Tambo. Cruise 3,500 ft. Tambo has a paved runway of 1,303 m beside the town.",
+        "uk": "**Етап 27 — Угору Воррего до Тамбо.** На північ від Чарлвілла маршрут іде вгору річкою Воррего — ланцюжком водойм і дерев кулібі серед мульги — уздовж лінії першого маршруту Qantas. Над невеликим містечком Огателла на річці — низький прохід. Далі на північ земля поволі піднімається до Великого Вододільного хребта, тут лише низьких гряд і кам'янистих пагорбів. Тамбо, засноване в 1860-х, — одне з найстаріших міст західного Квінсленду, скотарський центр на річці Баркоо.\n\n*Навігація:* від Чарлвілла вздовж Воррего на північ до Огателли на низький прохід, далі на північ над низькими грядами до Тамбо. Крейсерська висота 3500 футів. У Тамбо смуга з твердим покриттям 1303 м біля містечка."
+      }
+    },
+    {
+      "from": "YTMB",
+      "to": "YBAR",
+      "via": [
+        {
+          "airport": "YBCK",
+          "action": "low-pass",
+          "lat": -24.4283,
+          "lon": 145.4283
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 28 — Blackall to Barcaldine.** North-west of Tambo the route crosses the Mitchell grass downs, wide open plains of tussock grass grazed by sheep and cattle, to Blackall, another stop of the first Qantas service. Near the town, in 1892, the shearer Jackie Howe set a record of 321 sheep shorn by hand in under eight hours that stood for many decades. Barcaldine, further north, is a railway and pastoral town on the Central Western line, where the bores of the Great Artesian Basin made settlement of this dry country possible.\n\n*Navigation:* fly north-west from Tambo over the downs to Blackall for a low pass, then north-north-west to Barcaldine. Cruise 3,500 ft. Barcaldine has a paved runway of 1,708 m beside the town.",
+        "uk": "**Етап 28 — Блеколл і Баркалдайн.** На північний захід від Тамбо маршрут перетинає луки мітчеллової трави — широкі відкриті рівнини купинястої трави, де пасуться вівці й худоба, — до Блеколла, ще однієї зупинки першого рейсу Qantas. Неподалік міста 1892 року стригаль Джекі Гау встановив рекорд — 321 вівця, обстрижена вручну менш ніж за вісім годин, — що протримався багато десятиліть. Баркалдайн далі на північ — залізничне й скотарське місто на Центральній західній лінії, де свердловини Великого артезіанського басейну зробили можливим заселення цього сухого краю.\n\n*Навігація:* від Тамбо на північний захід над луками до Блеколла на низький прохід, потім на північ-північний захід до Баркалдайна. Крейсерська висота 3500 футів. У Баркалдайні смуга з твердим покриттям 1708 м біля міста."
+      }
+    },
+    {
+      "from": "YBAR",
+      "to": "YLRE",
+      "via": [
+        {
+          "airport": "YILF",
+          "action": "low-pass",
+          "lat": -23.4717,
+          "lon": 144.5342
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 29 — Ilfracombe to Longreach.** West of Barcaldine the route follows the railway across the open downs to Ilfracombe, a small town whose old machinery lines the highway, and on to Longreach on the Thomson River. Longreach is where Qantas moved its headquarters in 1921, and its first hangar still stands at the airport as part of the Qantas Founders Museum, beside a retired Boeing 747 and 707. The town is also home to the Australian Stockman's Hall of Fame.\n\n*Navigation:* follow the railway and highway west from Barcaldine to Ilfracombe for a low pass, then continue west to Longreach. Cruise 3,500 ft. Longreach has a paved runway of 1,936 m; the museum's large aircraft beside the apron are easy to see.",
+        "uk": "**Етап 29 — Ілфракум і Лонгріч.** На захід від Баркалдайна маршрут іде вздовж залізниці через відкриті луки до Ілфракума — містечка, стара техніка якого вишикувалася вздовж шосе, — і далі до Лонгріча на річці Томсон. Саме сюди 1921 року Qantas перенесла свою штаб-квартиру, і її перший ангар досі стоїть в аеропорту як частина Музею засновників Qantas, поруч зі списаними Boeing 747 і 707. У місті також діє Австралійська зала слави скотарів.\n\n*Навігація:* від Баркалдайна вздовж залізниці й шосе на захід до Ілфракума на низький прохід, далі на захід до Лонгріча. Крейсерська висота 3500 футів. У Лонгрічі смуга з твердим покриттям 1936 м; великі літаки музею біля перону добре видно."
+      }
+    },
+    {
+      "from": "YLRE",
+      "to": "YWTN",
+      "via": [
+        {
+          "name": {
+            "en": "Qantas Founders Museum",
+            "uk": "Музей засновників Qantas"
+          },
+          "lat": -23.4399,
+          "lon": 144.2706
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 30 — From Longreach to Winton.** The leg begins over the museum hangars at Longreach and follows the line of the first Qantas route north-west across the Mitchell grass plains, flat and treeless to the horizon, with only the channels of the Thomson's tributaries and a few homesteads to break them. Winton is where the board of Qantas held its first meeting in 1921, and where the song Waltzing Matilda was first performed in 1895. On the mesas around the town, fossils of dinosaurs have been found, and the Australian Age of Dinosaurs museum stands on a jump-up above the plain.\n\n*Navigation:* depart Longreach over the museum, then fly north-west across the plains to Winton. Cruise 3,500 ft; there are few landmarks, so keep track of your heading. Winton has a paved runway of 1,407 m; the low flat-topped mesas south of the town are a good landmark.",
+        "uk": "**Етап 30 — Від Лонгріча до Вінтона.** Етап починається над ангарами музею в Лонгрічі й іде лінією першого маршруту Qantas на північний захід через рівнини мітчеллової трави — пласкі й безлісі до обрію, які перетинають лише русла приток Томсона та поодинокі садиби. У Вінтоні 1921 року відбулося перше засідання правління Qantas, і тут 1895 року вперше виконали пісню «Waltzing Matilda». На столових пагорбах довкола міста знайдено скам'янілості динозаврів, а музей «Австралійська доба динозаврів» стоїть на уступі над рівниною.\n\n*Навігація:* вилітайте з Лонгріча над музеєм, потім на північний захід через рівнини до Вінтона. Крейсерська висота 3500 футів; орієнтирів мало, тож стежте за курсом. У Вінтоні смуга з твердим покриттям 1407 м; невисокі столові пагорби на південь від міста — добрий орієнтир."
+      }
+    },
+    {
+      "from": "YWTN",
+      "to": "YHUG",
+      "via": [
+        {
+          "airport": "YCFE",
+          "action": "low-pass",
+          "lat": -21.7134,
+          "lon": 143.3837
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 31 — Corfield to Hughenden.** North-east of Winton the route crosses more of the Mitchell grass downs past a low pass over the tiny settlement of Corfield, then reaches the Flinders River, the longest river of Queensland, lined by a ribbon of trees across the open plain. Hughenden lies on its bank; like Winton it is a town of dinosaur country, and its museum shows a replica skeleton of Muttaburrasaurus, a dinosaur found in this part of Queensland.\n\n*Navigation:* fly north-north-east from Winton over the downs to Corfield for a low pass, then continue to the Flinders River and Hughenden. Cruise 3,500 ft. Hughenden has a paved runway of 1,644 m beside the town; the white sandstone ranges of the White Mountains rise to the north-east.",
+        "uk": "**Етап 31 — Корфілд і Г'юенден.** На північний схід від Вінтона маршрут знову перетинає луки мітчеллової трави з низьким проходом над крихітним селищем Корфілд, а тоді виходить до річки Фліндерс — найдовшої річки Квінсленду, яку облямовує стрічка дерев посеред відкритої рівнини. На її березі лежить Г'юенден; як і Вінтон, це місто краю динозаврів, і в його музеї показують копію скелета мутабуразавра — динозавра, знайденого в цій частині Квінсленду.\n\n*Навігація:* від Вінтона на північ-північний схід над луками до Корфілда на низький прохід, далі до річки Фліндерс і Г'юендена. Крейсерська висота 3500 футів. У Г'юендені смуга з твердим покриттям 1644 м біля міста; на північному сході здіймаються білі пісковикові гряди Вайт-Маунтінс."
+      }
+    },
+    {
+      "from": "YHUG",
+      "to": "YKID",
+      "via": [
+        {
+          "name": {
+            "en": "Porcupine Gorge",
+            "uk": "Ущелина Поркьюпайн"
+          },
+          "lat": -20.3992,
+          "lon": 144.4403
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 32 — Porcupine Gorge to Kidston.** North of Hughenden the plain is cut by Porcupine Gorge, a canyon carved by Porcupine Creek through layers of coloured sandstone, with a striking rock pyramid on its floor. Beyond it the route crosses the basalt country and the headwaters of the rivers that flow to the Gulf of Carpentaria, into dry savanna woodland with granite hills. Kidston is a former gold mine whose old open pits lie in the bush near the airstrip.\n\n*Navigation:* fly north from Hughenden to Porcupine Gorge and follow it for a while at 1,500 ft AGL or above, then continue north over the savanna to Kidston. Cruise 4,500 ft; the land rises to the north. Kidston has an unpaved runway of 1,223 m; check it for animals before landing.",
+        "uk": "**Етап 32 — Ущелина Поркьюпайн і Кідстон.** На північ від Г'юендена рівнину розтинає ущелина Поркьюпайн — каньйон, який струмок Поркьюпайн прорізав крізь шари кольорового пісковику, з помітною кам'яною пірамідою на дні. За нею маршрут перетинає базальтовий край і верхів'я річок, що течуть до затоки Карпентарія, у суху саванну з рідколіссям і гранітними пагорбами. Кідстон — колишній золотий рудник, чиї старі кар'єри лежать посеред бушу неподалік злітної смуги.\n\n*Навігація:* від Г'юендена на північ до ущелини Поркьюпайн і трохи вздовж неї не нижче 1500 футів над землею, далі на північ над саваною до Кідстона. Крейсерська висота 4500 футів; рельєф на північ підіймається. У Кідстоні ґрунтова смуга 1223 м; перед посадкою перевірте, чи немає на ній тварин."
+      }
+    },
+    {
+      "from": "YKID",
+      "to": "YCGO",
+      "via": [
+        {
+          "name": {
+            "en": "Undara Volcanic National Park",
+            "uk": "Вулканічний національний парк Ундара"
+          },
+          "lat": -18.2011,
+          "lon": 144.5961
+        },
+        {
+          "airport": "YMSP",
+          "action": "low-pass",
+          "lat": -18.1321,
+          "lon": 144.2875
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 33 — The Undara lava tubes to Chillagoe.** North of Kidston lies Undara, where a volcano erupted about 190,000 years ago and its lava flowed through tunnels, leaving one of the longest lava-tube systems on Earth; from the air the collapsed sections show as lines of dense green vine scrub winding through the dry woodland, with the low crater of the volcano at their head. The route then passes the small town of Mount Surprise and turns north over granite ranges to Chillagoe, where limestone bluffs full of caves rise from the bush beside the ruins of an early twentieth-century copper smelter.\n\n*Navigation:* fly north-east from Kidston to Undara and follow the green lines of the lava tubes, then west to Mount Surprise for a low pass and north to Chillagoe. Cruise 4,500 ft. Chillagoe has a paved runway of 985 m near the town; the grey limestone towers are a good landmark.",
+        "uk": "**Етап 33 — Лавові тунелі Ундари й Чіллаго.** На північ від Кідстона лежить Ундара, де близько 190 000 років тому вивергався вулкан і його лава текла тунелями, лишивши одну з найдовших систем лавових тунелів на Землі; з повітря обвалені ділянки видно як смуги густого зеленого ліанового чагарнику, що звиваються сухим рідколіссям, а на їхньому початку — низький кратер вулкана. Далі маршрут минає містечко Маунт-Сюрпрайз і повертає на північ над гранітними хребтами до Чіллаго, де з бушу поруч із руїнами мідеплавильного заводу початку XX століття здіймаються вапнякові скелі, повні печер.\n\n*Навігація:* від Кідстона на північний схід до Ундари й уздовж зелених смуг лавових тунелів, потім на захід до Маунт-Сюрпрайза на низький прохід і на північ до Чіллаго. Крейсерська висота 4500 футів. У Чіллаго смуга з твердим покриттям 985 м біля містечка; сірі вапнякові вежі — добрий орієнтир."
+      }
+    },
+    {
+      "from": "YCGO",
+      "to": "YBCS",
+      "via": [
+        {
+          "airport": "YMBA",
+          "action": "low-pass",
+          "lat": -17.0683,
+          "lon": 145.4183
+        },
+        {
+          "name": {
+            "en": "Barron Falls",
+            "uk": "Водоспад Беррон"
+          },
+          "lat": -16.8344,
+          "lon": 145.6436,
+          "q": "Q38531"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 34 — Mareeba, the Barron Gorge and back to Cairns.** East of Chillagoe the route crosses the dry country to the Atherton Tableland and Mareeba, a farming town of coffee, mangoes and sugar cane whose airfield was a major Allied bomber base in 1942. From there it follows the Barron River to Kuranda, where the river plunges off the edge of the tableland at the Barron Falls into a gorge of tropical rainforest, crossed by the Kuranda Scenic Railway and the Skyrail cable car. Below lies the coastal plain, and the loop closes at Cairns, where the tour began.\n\n*Navigation:* fly east from Chillagoe to Mareeba for a low pass, then follow the Barron River north-east to Kuranda and the falls, and descend through the gorge to the coast under Cairns approach control. Cruise 4,500 ft over the tableland; cloud often lies on the range above the falls. Cairns is a busy controlled international airport; paved runway of 3,207 m.",
+        "uk": "**Етап 34 — Маріба, ущелина Беррон і назад до Кернса.** На схід від Чіллаго маршрут перетинає сухий край до плоскогір'я Атертон і Маріби — хліборобського містечка кави, манго й цукрової тростини, чий аеродром 1942 року був великою базою бомбардувальників союзників. Звідти він іде річкою Беррон до Куранди, де річка обривається з краю плоскогір'я водоспадом Беррон в ущелину тропічного лісу, яку перетинають Мальовнича залізниця Куранди й канатна дорога Skyrail. Унизу лежить прибережна рівнина, і коло замикається в Кернсі, де тур почався.\n\n*Навігація:* від Чіллаго на схід до Маріби на низький прохід, далі вздовж річки Беррон на північний схід до Куранди й водоспаду, і зниження ущелиною до узбережжя під керуванням підходу Кернса. Крейсерська висота 4500 футів над плоскогір'ям; над хребтом біля водоспаду часто лежать хмари. Кернс — жвавий контрольований міжнародний аеропорт; смуга з твердим покриттям 3207 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bert_Hinkler",
+    "https://www.bundaberg.qld.gov.au/Community/Things-to-see-and-do/Hinkler-Hall-of-Aviation/History",
+    "https://en.wikipedia.org/wiki/Evans_Head_Memorial_Aerodrome",
+    "https://en.wikipedia.org/wiki/Southern_Cross_(aircraft)",
+    "https://en.wikipedia.org/wiki/Lawrence_Hargrave",
+    "https://en.wikipedia.org/wiki/Qantas_Founders_Museum",
+    "https://en.wikipedia.org/wiki/Undara_Volcanic_National_Park",
+    "https://en.wikipedia.org/wiki/Australia_Telescope_Compact_Array"
+  ]
+}

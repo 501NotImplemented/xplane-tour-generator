@@ -1073,6 +1073,321 @@
       "countries": ["US", "UM"],
       "oceanic": true,
       "hint": "Hawaii and the US minor outlying islands (Johnston, Midway, Wake) where X-Plane has them"
+    },
+    {
+      "id": "world-vfr-us-route-66",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Route 66 from Chicago to Santa Monica, coast-to-coast spirit, along the old highway towns"
+    },
+    {
+      "id": "world-vfr-us-transcon",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Atlantic to Pacific: Kitty Hawk (Wright brothers) → Dayton → Great Plains → Rockies → San Francisco; airmail route history"
+    },
+    {
+      "id": "world-vfr-us-pacific-coast",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Seattle to San Diego along the Pacific coast: Olympic, Oregon coast, Redwoods, Golden Gate, Big Sur"
+    },
+    {
+      "id": "world-vfr-us-yellowstone-rockies",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Northern Rockies: Yellowstone, Grand Teton, Glacier National Park, Devils Tower, Mount Rushmore (the Colorado Plateau parks are already the world-vfr-us tour)"
+    },
+    {
+      "id": "world-vfr-us-new-england",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "New England: Cape Cod, Boston, White Mountains, Maine coast, lighthouses"
+    },
+    {
+      "id": "world-vfr-us-alaska-bush",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Alaska bush flying: Anchorage, Denali, Talkeetna, Kenai, gravel strips"
+    },
+    {
+      "id": "world-vfr-us-florida-keys",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Florida: the St. Petersburg–Tampa Airboat Line of 1914 (first scheduled airline), Cape Canaveral, Everglades, the Keys to Key West"
+    },
+    {
+      "id": "world-vfr-us-mississippi",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Down the Mississippi from Minnesota to New Orleans"
+    },
+    {
+      "id": "world-vfr-ca-trans-canada",
+      "region": "north-america",
+      "countries": ["CA"],
+      "theme": true,
+      "hint": "Trans-Canada from Atlantic to Pacific along the Trans-Canada Highway, St John's/Halifax to Victoria; long tour"
+    },
+    {
+      "id": "world-vfr-ca-rockies",
+      "region": "north-america",
+      "countries": ["CA"],
+      "theme": true,
+      "hint": "Canadian Rockies: Banff, Jasper, Icefields Parkway, Okanagan"
+    },
+    {
+      "id": "world-vfr-mx-maya",
+      "region": "north-america",
+      "countries": ["MX"],
+      "theme": true,
+      "hint": "Maya sites of Yucatán and Chiapas: Chichén Itzá, Tulum, Palenque, Calakmul"
+    },
+    {
+      "id": "world-vfr-fr-loire-castles",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Châteaux of the Loire from Orléans to the Atlantic"
+    },
+    {
+      "id": "world-vfr-fr-normandy-brittany",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Normandy and Brittany: D-Day beaches, Mont-Saint-Michel, Pink Granite Coast, lighthouses"
+    },
+    {
+      "id": "world-vfr-fr-alps-provence",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "French Alps and Provence: Mont Blanc (beside), Annecy, Vercors, Gorges du Verdon"
+    },
+    {
+      "id": "world-vfr-fr-aeropostale",
+      "region": "europe",
+      "countries": ["FR", "ES", "MA", "EH", "MR", "SN"],
+      "theme": true,
+      "hint": "The Aéropostale line Toulouse → Barcelona → Alicante → Casablanca → Cape Juby → Saint-Louis → Dakar; long multi-country tour"
+    },
+    {
+      "id": "world-vfr-de-castles",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "Romantic Road and Bavarian castles: Würzburg, Rothenburg, Neuschwanstein, Hohenzollern"
+    },
+    {
+      "id": "world-vfr-de-rhine",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "The Rhine from Lake Constance to the Dutch border: castles of the Middle Rhine, Cologne"
+    },
+    {
+      "id": "world-vfr-de-coasts",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "North Sea and Baltic coasts: Frisian islands, Sylt, Rügen chalk cliffs, Hanseatic towns"
+    },
+    {
+      "id": "world-vfr-gb-castles",
+      "region": "europe",
+      "countries": ["GB"],
+      "theme": true,
+      "hint": "Castles of Wales and Scotland"
+    },
+    {
+      "id": "world-vfr-gb-battle-of-britain",
+      "region": "europe",
+      "countries": ["GB"],
+      "theme": true,
+      "hint": "Battle of Britain airfields: Duxford, Biggin Hill, Tangmere, Manston, white cliffs"
+    },
+    {
+      "id": "world-vfr-it-tuscany-umbria",
+      "region": "europe",
+      "countries": ["IT", "SM", "VA"],
+      "theme": true,
+      "hint": "Tuscany and Umbria hill towns, Florence, Siena, Assisi"
+    },
+    {
+      "id": "world-vfr-it-sicily",
+      "region": "europe",
+      "countries": ["IT", "MT"],
+      "theme": true,
+      "hint": "Around Sicily: Etna (beside), Greek temples, Aeolian islands"
+    },
+    {
+      "id": "world-vfr-es-camino",
+      "region": "europe",
+      "countries": ["ES", "FR"],
+      "theme": true,
+      "hint": "Camino de Santiago from the Pyrenees to Santiago de Compostela"
+    },
+    {
+      "id": "world-vfr-es-andalusia",
+      "region": "europe",
+      "countries": ["ES", "GI"],
+      "theme": true,
+      "hint": "Andalusia: Seville, Córdoba, Granada (Alhambra), white villages, Gibraltar"
+    },
+    {
+      "id": "world-vfr-no-fjords",
+      "region": "europe",
+      "countries": ["NO"],
+      "theme": true,
+      "hint": "Norwegian fjords from Bergen to Lofoten"
+    },
+    {
+      "id": "world-vfr-ua-castles",
+      "region": "europe",
+      "countries": ["UA"],
+      "theme": true,
+      "hint": "Castles of Podillia and Galicia: Kamianets, Khotyn, Zolochiv, Pidhirtsi, Olesko, Mezhybizh, Sataniv"
+    },
+    {
+      "id": "world-vfr-pl-teutonic",
+      "region": "europe",
+      "countries": ["PL"],
+      "theme": true,
+      "hint": "Teutonic castles and the Baltic: Malbork, Toruń, Gdańsk, Masurian lakes"
+    },
+    {
+      "id": "world-vfr-hr-adriatic",
+      "region": "europe",
+      "countries": ["HR", "ME"],
+      "theme": true,
+      "hint": "The Adriatic coast and islands from Istria to Dubrovnik and the Bay of Kotor"
+    },
+    {
+      "id": "world-vfr-gr-islands",
+      "region": "europe",
+      "countries": ["GR"],
+      "theme": true,
+      "hint": "Greek islands: Cyclades and Dodecanese hops"
+    },
+    {
+      "id": "world-vfr-danube",
+      "region": "europe",
+      "countries": ["DE", "AT", "SK", "HU", "HR", "RS", "RO", "BG"],
+      "theme": true,
+      "hint": "Down the Danube from Donaueschingen to the Black Sea delta; long tour"
+    },
+    {
+      "id": "world-vfr-alps-crossing",
+      "region": "europe",
+      "countries": ["FR", "CH", "IT", "AT", "DE", "SI"],
+      "theme": true,
+      "hint": "Across the Alps west to east, from Lake Geneva to Ljubljana"
+    },
+    {
+      "id": "world-vfr-au-stuart-highway",
+      "region": "oceania",
+      "countries": ["AU"],
+      "theme": true,
+      "hint": "Stuart Highway: Darwin to Adelaide through the Outback, Uluru (beside), Alice Springs; long tour"
+    },
+    {
+      "id": "world-vfr-au-east-coast",
+      "region": "oceania",
+      "countries": ["AU"],
+      "theme": true,
+      "hint": "East coast: Cairns, Great Barrier Reef, Whitsundays, Gold Coast, Sydney"
+    },
+    {
+      "id": "world-vfr-nz-south-island",
+      "region": "oceania",
+      "countries": ["NZ"],
+      "theme": true,
+      "hint": "South Island: Southern Alps, Milford Sound, Queenstown, Kaikōura"
+    },
+    {
+      "id": "world-vfr-ar-ruta-40",
+      "region": "south-america",
+      "countries": ["AR"],
+      "theme": true,
+      "hint": "Ruta 40 along the Andes from the Puna to Patagonia; long tour"
+    },
+    {
+      "id": "world-vfr-cl-carretera-austral",
+      "region": "south-america",
+      "countries": ["CL"],
+      "theme": true,
+      "hint": "Carretera Austral and Chilean Patagonia"
+    },
+    {
+      "id": "world-vfr-br-amazon",
+      "region": "south-america",
+      "countries": ["BR"],
+      "theme": true,
+      "hint": "Along the Amazon from Manaus to Belém"
+    },
+    {
+      "id": "world-vfr-br-coast",
+      "region": "south-america",
+      "countries": ["BR"],
+      "theme": true,
+      "hint": "Brazilian Atlantic coast: Rio, Paraty, Salvador, Recife"
+    },
+    {
+      "id": "world-vfr-pe-andes",
+      "region": "south-america",
+      "countries": ["PE", "BO"],
+      "theme": true,
+      "hint": "Andes of Peru and Bolivia: Cusco, Sacred Valley, Titicaca (high-altitude, turboprop or STOL as needed)"
+    },
+    {
+      "id": "world-vfr-in-golden-triangle",
+      "region": "asia",
+      "countries": ["IN"],
+      "theme": true,
+      "hint": "Golden Triangle and Rajasthan: Delhi, Agra, Jaipur, Udaipur, Jodhpur"
+    },
+    {
+      "id": "world-vfr-jp-tokaido",
+      "region": "asia",
+      "countries": ["JP"],
+      "theme": true,
+      "hint": "The Tōkaidō from Tokyo to Kyoto past Mount Fuji"
+    },
+    {
+      "id": "world-vfr-cn-silk-road",
+      "region": "asia",
+      "countries": ["CN", "KZ", "UZ", "KG", "TJ", "TM"],
+      "theme": true,
+      "hint": "Silk Road from Xi'an to Samarkand and Bukhara; long tour"
+    },
+    {
+      "id": "world-vfr-za-garden-route",
+      "region": "africa",
+      "countries": ["ZA"],
+      "theme": true,
+      "hint": "Garden Route and Cape: Cape Town, Cape of Good Hope, Garden Route to Port Elizabeth"
+    },
+    {
+      "id": "world-vfr-nile",
+      "region": "africa",
+      "countries": ["EG", "SD"],
+      "theme": true,
+      "hint": "Up the Nile from the Delta to Aswan, Abu Simbel and Khartoum; long tour"
+    },
+    {
+      "id": "world-vfr-cape-to-cairo",
+      "region": "africa",
+      "countries": ["ZA", "BW", "ZM", "TZ", "KE", "ET", "SD", "EG", "ZW", "MW", "UG"],
+      "theme": true,
+      "hint": "Cape to Cairo, following the 1920s Imperial Airways route; very long tour"
     }
   ]
 }

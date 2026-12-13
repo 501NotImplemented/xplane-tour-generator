@@ -1,0 +1,444 @@
+{
+  "id": "world-vfr-ar-ruta-40",
+  "countries": ["AR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Argentina: Ruta 40 from the Puna to Patagonia",
+    "uk": "Аргентина: Рута 40 від Пуни до Патагонії"
+  },
+  "summary": {
+    "en": "Twenty-three legs down the length of Argentina along the Ruta 40, from La Quiaca on the high Puna to Cabo Vírgenes and Tierra del Fuego: the Quebrada de Humahuaca, the Calchaquí valleys, Talampaya and Ischigualasto, Mendoza, the volcanoes of Neuquén, the Seven Lakes, the Cueva de las Manos and the glaciers of Santa Cruz.",
+    "uk": "Двадцять три етапи через усю Аргентину вздовж Рути 40, від Ла-Кіаки на високогірній Пуні до мису Вірхенес і Вогняної Землі: ущелина Умауака, долини Кальчакі, Талампая й Ісчігуаласто, Мендоса, вулкани Неукена, Сім озер, Печера рук і льодовики Санта-Крусу."
+  },
+  "story": {
+    "en": "The Ruta 40 is Argentina's longest road. It runs for more than 5,000 km along the eastern foot of the Andes, from La Quiaca on the Bolivian border to Cabo Vírgenes at the mouth of the Strait of Magellan, and since 2004 its kilometre count has started in the south. This tour flies it from north to south in twenty-three legs, landing at the small airfields of the towns it links.\n\nThe first legs cross the Puna, a high plateau above 3,500 m, and drop through the Quebrada de Humahuaca and the wine valleys of the Calchaquí, past cardón cactus, adobe villages and the ruins of Quilmes. Further south come the red canyons of Talampaya and the badlands of Ischigualasto, then the vineyards of San Juan and Mendoza under the highest summits of the Andes.\n\nThis stretch is full of aviation history. Jorge Newbery, the pioneer of Argentine aviation, was killed at Mendoza on 1 March 1914 while preparing to fly across the Andes. On 13 April 1918 Luis Candelaria took off from Zapala in a Morane-Saulnier Parasol and landed at Cunco in Chile, the first crossing of the Andes by air; Bariloche's airport now carries his name. In June 1930 the Aéropostale pilot Henri Guillaumet came down in a storm at the Laguna del Diamante and walked out of the mountains for days until a young herder found him near San Carlos.\n\nIn Patagonia the road follows the lakes of Neuquén and Chubut, the Welsh valley of Trevelin and the open steppe to the Cueva de las Manos and the glaciers of Los Glaciares. Aeroposta Argentina, whose technical chief was Antoine de Saint-Exupéry, opened its mail line along this coast in 1929 and reached Río Gallegos in 1930. The German aviator Gunther Plüschow, who flew over Patagonia and Tierra del Fuego with his seaplane, died at the Brazo Rico near the Perito Moreno glacier in January 1931.\n\nExpect high fields and thin air in the north, strong westerly winds in Patagonia and long distances between fuel stops. Fly the mountain legs only in good weather.",
+    "uk": "Рута 40 — найдовша дорога Аргентини. Вона тягнеться понад 5000 км уздовж східного підніжжя Анд, від Ла-Кіаки на кордоні з Болівією до мису Вірхенес біля входу в Магелланову протоку, а з 2004 року її кілометраж починається на півдні. Цей тур пролітає її з півночі на південь за двадцять три етапи, сідаючи на невеликих аеродромах міст, які вона з’єднує.\n\nПерші етапи перетинають Пуну — високе плато понад 3500 м — і спускаються ущелиною Умауака та виноробними долинами Кальчакі повз кактуси-кардони, глинобитні села й руїни Кільмеса. Далі на південь — червоні каньйони Талампаї й безплідні землі Ісчігуаласто, а тоді виноградники Сан-Хуана й Мендоси під найвищими вершинами Анд.\n\nЦя ділянка багата на історію авіації. Хорхе Ньюбері, піонер аргентинської авіації, загинув у Мендосі 1 березня 1914 року, готуючись перелетіти Анди. 13 квітня 1918 року Луїс Канделарія злетів із Сапали на моноплані «Моран-Сольньє Парасоль» і сів у Кунко в Чилі — це був перший переліт через Анди; аеропорт Барилоче тепер носить його ім’я. У червні 1930 року пілот «Аеропосталі» Анрі Гійоме здійснив вимушену посадку під час бурі біля лагуни Діаманте й кілька днів ішов з гір, доки молодий пастух не знайшов його біля Сан-Карлоса.\n\nУ Патагонії дорога йде повз озера Неукена й Чубута, валлійську долину Тревеліна й відкритим степом до Печери рук і льодовиків парку Лос-Гласьярес. «Аеропоста Архентина», технічним керівником якої був Антуан де Сент-Екзюпері, відкрила поштову лінію вздовж цього узбережжя 1929 року, а 1930-го дійшла до Ріо-Гальєгоса. Німецький льотчик Гюнтер Плюшов, який літав над Патагонією й Вогняною Землею на своєму гідролітаку, загинув у січні 1931 року над затокою Брасо-Ріко біля льодовика Періто-Морено.\n\nНа півночі чекайте високогірних аеродромів і розрідженого повітря, у Патагонії — сильних західних вітрів і великих відстаней між заправками. Гірські етапи летіть лише в добру погоду."
+  },
+  "legs": [
+    {
+      "from": "SASQ",
+      "to": "SA39",
+      "via": [
+        {
+          "name": { "en": "Humahuaca", "uk": "Умауака" },
+          "lat": -23.205,
+          "lon": -65.348
+        },
+        {
+          "name": {
+            "en": "Purmamarca and the Hill of Seven Colours",
+            "uk": "Пурмамарка й Пагорб семи кольорів"
+          },
+          "lat": -23.745,
+          "lon": -65.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — La Quiaca, the Puna and the Quebrada de Humahuaca.** La Quiaca, on the Bolivian border, is where the Ruta 40 ends in the north; from here the road winds west across the bare Puna, far from any airfield. This first leg turns south over the high plateau and enters the Quebrada de Humahuaca, a long valley of striped rock on the old road to Peru, listed by UNESCO for its villages and ten thousand years of travel along it. Past the town of Humahuaca the colours grow stronger, and at Purmamarca the Hill of Seven Colours stands above the adobe village before the valley opens towards San Salvador de Jujuy.\n\n*Navigation:* La Quiaca lies at about 3,460 m: expect a long take-off run on the 2,709 m paved runway and use oxygen. Follow the RN9 and the Río Grande down the Quebrada, ridges to 4,500 m on both sides; cruise 13,500 ft and stay in the valley. Descend past Purmamarca to the Jujuy aeroclub field north of the city, 1,234 m paved.",
+        "uk": "**Етап 1 — Ла-Кіака, Пуна й ущелина Умауака.** Ла-Кіака на кордоні з Болівією — північний кінець Рути 40; звідси дорога петляє на захід через голу Пуну, далеко від будь-якого аеродрому. Перший етап повертає на південь над високим плато й заходить в ущелину Умауака — довгу долину смугастих скель на старому шляху до Перу. ЮНЕСКО внесло її до списку спадщини за села й десять тисяч років подорожей нею. За містечком Умауака барви густішають, а в Пурмамарці над глинобитним селом стоїть Пагорб семи кольорів, після чого долина відкривається до Сан-Сальвадор-де-Жужуя.\n\n*Навігація:* Ла-Кіака лежить на висоті близько 3460 м: розбіг на смузі 2709 м із твердим покриттям буде довгим, користуйтеся киснем. Ідіть уздовж траси RN9 і Ріо-Гранде вниз ущелиною, обабіч хребти до 4500 м; крейсерська висота 13 500 футів, тримайтеся долини. За Пурмамаркою знижуйтеся до аероклубу Жужуя на північ від міста, смуга 1234 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "SA39",
+      "to": "SA01",
+      "via": [
+        {
+          "name": { "en": "Nevado de Chañi", "uk": "Невадо-де-Чаньї" },
+          "lat": -24.0633,
+          "lon": -65.7458,
+          "q": "Q6746083"
+        },
+        {
+          "name": { "en": "Los Cardones National Park", "uk": "Національний парк Лос-Кардонес" },
+          "lat": -25.1253,
+          "lon": -66.1817,
+          "q": "Q829474"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Nevado de Chañi and the Valle Calchaquí.** The route climbs back towards the Ruta 40 from the green valley of Jujuy. The snow-capped Nevado de Chañi, nearly 6,000 m, rises to the west; beyond it the Ruta 40 crosses the Abra del Acay, at almost 5,000 m its highest point. Southward you cross the dry ranges into the Valle Calchaquí, where the Los Cardones National Park protects forests of giant candelabra cactus on the slopes above the road. Cachi, with its white church and adobe houses, lies at the foot of the Nevado de Cachi.\n\n*Navigation:* climb out of Jujuy to the west and keep the Nevado de Chañi well off your right side. Cross the ranges at 14,000 ft or higher, then descend into the Calchaquí valley over Los Cardones. Cachi airfield lies at about 2,300 m with a 1,551 m paved runway; expect afternoon wind along the valley.",
+        "uk": "**Етап 2 — Невадо-де-Чаньї й долина Кальчакі.** З зеленої долини Жужуя маршрут знову піднімається до Рути 40. На заході височіє засніжений Невадо-де-Чаньї заввишки майже 6000 м; за ним Рута 40 перетинає перевал Абра-дель-Акай — її найвищу точку, майже 5000 м. Далі на південь ви перелітаєте сухі хребти в долину Кальчакі, де національний парк Лос-Кардонес охороняє на схилах над дорогою ліси велетенських кактусів-канделябрів. Качі з білою церквою й глинобитними будинками лежить біля підніжжя Невадо-де-Качі.\n\n*Навігація:* набирайте висоту з Жужуя на захід, тримаючи Невадо-де-Чаньї далеко праворуч. Хребти перетинайте на 14 000 футів або вище, тоді знижуйтеся в долину Кальчакі над Лос-Кардонес. Аеродром Качі — на висоті близько 2300 м, смуга 1551 м із твердим покриттям; по обіді вздовж долини дме вітер."
+      }
+    },
+    {
+      "from": "SA01",
+      "to": "SA42",
+      "via": [
+        {
+          "name": { "en": "Molinos", "uk": "Молінос" },
+          "lat": -25.443,
+          "lon": -66.308
+        },
+        {
+          "name": { "en": "Cafayate", "uk": "Кафайяте" },
+          "lat": -26.073,
+          "lon": -65.976
+        },
+        {
+          "name": { "en": "Ruins of Quilmes", "uk": "Руїни Кільмеса" },
+          "lat": -26.468,
+          "lon": -66.035
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Calchaquí valleys to Santa María.** This leg follows the Ruta 40 down the Calchaquí valley, here a gravel road beside the river. Molinos is an old adobe village with a colonial church; south of it the road winds through the rock formations of the Quebrada de las Flechas. Cafayate is the centre of the high-altitude vineyards known for the Torrontés grape, with green rows of vines in a desert valley. Just south of the provincial border the stone terraces of Quilmes climb a hillside: the town of the Quilmes people, who resisted the Spanish until the 1660s.\n\n*Navigation:* follow the river and the road south at 10,500 ft, ranges to 5,000 m on the right. Cafayate shows as a green patch with vineyards; keep 1,500 ft above the town. The ruins lie on the western slope after it. Santa María has a 1,722 m paved runway at about 1,900 m elevation.",
+        "uk": "**Етап 3 — Долини Кальчакі до Санта-Марії.** Цей етап іде Рутою 40 униз долиною Кальчакі, де вона — ґрунтова дорога вздовж річки. Молінос — старе глинобитне село з колоніальною церквою; на південь від нього дорога петляє серед скель ущелини Кебрада-де-лас-Флечас. Кафайяте — центр високогірних виноградників, відомих сортом торронтес: зелені ряди лози в пустельній долині. Одразу за межею провінції на схилі здіймаються кам’яні тераси Кільмеса — міста народу кільмес, який опирався іспанцям до 1660-х років.\n\n*Навігація:* ідіть уздовж річки й дороги на південь на 10 500 футах, праворуч хребти до 5000 м. Кафайяте видно як зелену пляму виноградників; тримайтеся на 1500 футів над містом. Руїни лежать за ним на західному схилі. Санта-Марія — смуга 1722 м із твердим покриттям на висоті близько 1900 м."
+      }
+    },
+    {
+      "from": "SA42",
+      "to": "SA44",
+      "via": [{ "airport": "SA11", "action": "low-pass", "lat": -27.0722, "lon": -66.5861 }],
+      "briefing": {
+        "en": "**Leg 4 — Campo del Arenal to Belén.** South of Santa María the Ruta 40 leaves the irrigated valley and crosses the Campo del Arenal, a wide sandy basin between bare ranges, almost empty apart from a few mines and the road itself. A paved strip in the middle of it, Campo Arenal, makes a good point for a low pass. Then the road descends through the oases of Hualfín towards Belén, a town known for its handwoven ponchos, with a large statue of the Virgin on the hill above it.\n\n*Navigation:* climb to 10,500 ft and head south-west across the basin; the road is easy to follow across the sand. Make a low pass over Campo Arenal, then continue south-west down the valley with the Sierra de Belén on the left. Belén has a 1,655 m paved runway on the edge of town; watch for strong afternoon gusts.",
+        "uk": "**Етап 4 — Кампо-дель-Ареналь до Белена.** На південь від Санта-Марії Рута 40 полишає зрошувану долину й перетинає Кампо-дель-Ареналь — широку піщану котловину між голими хребтами, майже порожню, якщо не рахувати кількох копалень і самої дороги. Посеред неї лежить смуга з твердим покриттям Кампо-Ареналь — зручна точка для низького проходу. Далі дорога спускається через оази Уальфіна до Белена — містечка, відомого тканими вручну пончо, з великою статуєю Богородиці на пагорбі над ним.\n\n*Навігація:* наберіть 10 500 футів і беріть на південний захід через котловину; дорогу на піску легко бачити. Зробіть низький прохід над Кампо-Ареналь, тоді продовжуйте на південний захід долиною, лишаючи Сьєрру-де-Белен ліворуч. У Белені смуга 1655 м із твердим покриттям на околиці; по обіді зважайте на сильні пориви."
+      }
+    },
+    {
+      "from": "SA44",
+      "to": "SANO",
+      "via": [
+        {
+          "name": { "en": "El Shincal de Quimivil", "uk": "Ель-Шинкаль-де-Кімівіль" },
+          "lat": -27.687,
+          "lon": -67.178
+        },
+        {
+          "name": { "en": "Famatina", "uk": "Фаматіна" },
+          "lat": -28.92,
+          "lon": -67.52
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — El Shincal and the Famatina range to Chilecito.** Just west of Belén, near the village of Londres, lie the ruins of El Shincal, an Inca administrative town with a ceremonial platform and terraced hills. The Ruta 40 then runs south down a long valley between the Sierra de Velasco and the Sierra de Famatina, whose highest summit passes 6,000 m. The range was mined for gold, silver and copper, and at Chilecito a cable car was built in the early 1900s to the La Mejicana mine high in the mountains, more than 30 km long; its towers still march up the slopes.\n\n*Navigation:* depart west past El Shincal, then turn south along the valley at 9,500 ft, keeping the Famatina range on your right. Over the village of Famatina look for the old cableway towers. Chilecito airfield lies east of the town: 2,101 m paved runway.",
+        "uk": "**Етап 5 — Ель-Шинкаль і хребет Фаматіна до Чилесіто.** Одразу на захід від Белена, біля села Лондрес, лежать руїни Ель-Шинкаля — адміністративного міста інків із церемоніальною платформою й терасованими пагорбами. Далі Рута 40 іде на південь довгою долиною між Сьєрра-де-Веласко й Сьєрра-де-Фаматіна, найвища вершина якої перевищує 6000 м. У цих горах добували золото, срібло й мідь, а в Чилесіто на початку XX століття збудували понад 30-кілометрову канатну дорогу до високогірної копальні Ла-Мехікана; її опори досі крокують схилами.\n\n*Навігація:* вилітайте на захід повз Ель-Шинкаль, тоді повертайте на південь уздовж долини на 9500 футах, тримаючи хребет Фаматіна праворуч. Над селом Фаматіна шукайте опори старої канатної дороги. Аеродром Чилесіто — на схід від міста, смуга 2101 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "SANO",
+      "to": "SA7T",
+      "via": [
+        {
+          "name": { "en": "Cuesta de Miranda", "uk": "Перевал Куеста-де-Міранда" },
+          "lat": -29.35,
+          "lon": -67.68
+        },
+        {
+          "name": { "en": "Talampaya National Park", "uk": "Національний парк Талампая" },
+          "lat": -29.8,
+          "lon": -67.83
+        },
+        {
+          "name": {
+            "en": "Ischigualasto (Valle de la Luna)",
+            "uk": "Ісчігуаласто (Долина Місяця)"
+          },
+          "lat": -30.15,
+          "lon": -67.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Cuesta de Miranda, Talampaya and Ischigualasto.** The Ruta 40 leaves Chilecito over the Cuesta de Miranda, a road cut into red cliffs, and goes on west through Villa Unión and Jáchal, where there is no airfield. The flight takes the more direct line south over two parks listed together by UNESCO. Talampaya has canyons with sheer red walls more than 100 m high. Ischigualasto, the Valle de la Luna, is a pale desert of eroded clay where some of the oldest known dinosaurs, from the Triassic period, have been found. Beyond, the land falls to the irrigated valley of San Juan.\n\n*Navigation:* this is the longest leg of the northern section. Cross the Cuesta de Miranda at 9,500 ft, then fly south over Talampaya and Ischigualasto at 7,500 ft; no flying below 1,500 ft AGL over the parks. Continue south-south-west to La Laja, north of San Juan: 1,155 m unpaved runway.",
+        "uk": "**Етап 6 — Куеста-де-Міранда, Талампая й Ісчігуаласто.** Рута 40 виходить із Чилесіто через Куеста-де-Міранда — дорогу, вирубану в червоних скелях, і йде далі на захід через Вілья-Уніон і Хачаль, де аеродромів немає. Політ іде прямішою лінією на південь над двома парками, які ЮНЕСКО внесло до списку разом. У Талампаї — каньйони з прямовисними червоними стінами понад 100 м заввишки. Ісчігуаласто, Долина Місяця, — бліда пустеля з вивітреної глини, де знайшли одних із найдавніших відомих динозаврів тріасового періоду. Далі земля знижується до зрошуваної долини Сан-Хуана.\n\n*Навігація:* це найдовший етап північної частини. Перевал Куеста-де-Міранда перетинайте на 9500 футах, далі летіть на південь над Талампаєю й Ісчігуаласто на 7500 футах; над парками не нижче 1500 футів над землею. Далі на південь-південний захід до Ла-Лахи на північ від Сан-Хуана: ґрунтова смуга 1155 м."
+      }
+    },
+    {
+      "from": "SA7T",
+      "to": "SAMQ",
+      "via": [
+        {
+          "name": { "en": "Quebrada de Ullum Dam", "uk": "Гребля Кебрада-де-Ульюм" },
+          "lat": -31.4667,
+          "lon": -68.6667,
+          "q": "Q3091391"
+        },
+        {
+          "name": { "en": "San Juan", "uk": "Сан-Хуан" },
+          "lat": -31.537,
+          "lon": -68.525
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — San Juan to Mendoza.** The Ullum reservoir lies in a gorge west of La Laja, where the Río San Juan leaves the mountains to water the vineyards and olive groves of the valley. San Juan, rebuilt with wide avenues after the earthquake of 1944, is the birthplace of Domingo Faustino Sarmiento. South of it the Ruta 40 runs straight across dry plains to Mendoza. On a clear day the snowfields of Aconcagua, at 6,961 m the highest mountain of the Americas, show far to the west. Mendoza is where Jorge Newbery died in 1914, preparing his flight across the Andes.\n\n*Navigation:* fly over the dam, then pass San Juan at 1,500 ft AGL or above, avoiding the controlled airspace of its airport. Follow the Ruta 40 south at 4,500 ft. Aeroparque Mendoza lies inside the Mendoza control zone, west of El Plumerillo: call early. Runway 1,701 m paved.",
+        "uk": "**Етап 7 — Сан-Хуан до Мендоси.** Водосховище Ульюм лежить в ущелині на захід від Ла-Лахи, де річка Сан-Хуан виходить із гір і напуває виноградники й оливкові гаї долини. Сан-Хуан, відбудований із широкими проспектами після землетрусу 1944 року, — батьківщина Домінго Фаустіно Сарм’єнто. На південь від нього Рута 40 іде навпростець сухими рівнинами до Мендоси. Ясного дня далеко на заході видно сніги Аконкагуа — найвищої гори Америк, 6961 м. У Мендосі 1914 року загинув Хорхе Ньюбері, готуючи переліт через Анди.\n\n*Навігація:* пройдіть над греблею, тоді обійдіть Сан-Хуан не нижче 1500 футів над землею, оминаючи контрольований простір його аеропорту. Ідіть уздовж Рути 40 на південь на 4500 футах. Аеропарк Мендоси — в контрольованій зоні Мендоси, на захід від Ель-Плумерільйо: виходьте на зв’язок заздалегідь. Смуга 1701 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "SAMQ",
+      "to": "SAMR",
+      "via": [
+        {
+          "name": { "en": "Valle de Uco near Tunuyán", "uk": "Долина Уко біля Тунуяна" },
+          "lat": -33.58,
+          "lon": -69.02
+        },
+        {
+          "name": { "en": "San Carlos", "uk": "Сан-Карлос" },
+          "lat": -33.77,
+          "lon": -69.04
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Valle de Uco and San Carlos.** South of Mendoza the Ruta 40 runs through the Valle de Uco, a high wine valley at the foot of the main range, with the Tupungato volcano rising behind the vineyards. West of San Carlos, hidden in the mountains below the Maipo volcano, lies the Laguna del Diamante. There, on 13 June 1930, the Aéropostale pilot Henri Guillaumet overturned his Potez 25 in a snowstorm on the Santiago–Mendoza mail run; he walked for days through the snow until a young local herder found him, and Saint-Exupéry flew him out. The route then crosses open country to the oasis of San Rafael.\n\n*Navigation:* fly south along the foot of the mountains at 6,500 ft, keeping 1,500 ft above Tunuyán and San Carlos. Do not go west into the high range. From San Carlos turn south-east to San Rafael: 2,354 m paved runway, scheduled traffic.",
+        "uk": "**Етап 8 — Долина Уко й Сан-Карлос.** На південь від Мендоси Рута 40 іде долиною Уко — високогірною виноробною долиною біля підніжжя головного хребта, де за виноградниками здіймається вулкан Тупунгато. На захід від Сан-Карлоса, в горах під вулканом Майпо, захована лагуна Діаманте. Там 13 червня 1930 року пілот «Аеропосталі» Анрі Гійоме під час сніговію перекинув свій «Потез 25» на поштовій лінії Сантьяго — Мендоса; кілька днів він ішов крізь сніг, доки його не знайшов молодий місцевий пастух, а Сент-Екзюпері вивіз його літаком. Далі маршрут перетинає відкриту місцевість до оази Сан-Рафаель.\n\n*Навігація:* летіть на південь уздовж підніжжя гір на 6500 футах, тримаючись на 1500 футів над Тунуяном і Сан-Карлосом. Не заходьте на захід у високий хребет. Від Сан-Карлоса повертайте на південний схід до Сан-Рафаеля: смуга 2354 м із твердим покриттям, регулярні рейси."
+      }
+    },
+    {
+      "from": "SAMR",
+      "to": "SAMM",
+      "via": [
+        {
+          "name": { "en": "El Sosneado", "uk": "Ель-Соснеадо" },
+          "lat": -35.08,
+          "lon": -69.58
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Atuel to Malargüe.** From the vineyards of San Rafael the route heads back west to rejoin the Ruta 40 where it crosses the Río Atuel at El Sosneado, a small settlement at the mouth of a valley leading into the high Andes. South of it the road crosses volcanic steppe to Malargüe, a town of oil, livestock and winter sport, and the base for the lava fields of La Payunia. On the plain outside Malargüe stand the detectors of the Pierre Auger Observatory, built to study cosmic rays, spread over some 3,000 km².\n\n*Navigation:* fly west-south-west over open country at 7,500 ft to the Atuel at El Sosneado, then follow the Ruta 40 south with the mountains on your right. Malargüe has a 2,650 m paved runway at about 1,400 m elevation; westerly winds can be strong.",
+        "uk": "**Етап 9 — Атуель до Маларгуе.** З виноградників Сан-Рафаеля маршрут повертає на захід, щоб знову вийти на Руту 40 там, де вона перетинає річку Атуель біля Ель-Соснеадо — невеликого поселення біля входу в долину, що веде у високі Анди. Звідти дорога перетинає вулканічний степ до Маларгуе — міста нафти, скотарства й зимового спорту, звідки їздять до лавових полів Ла-Паюнії. На рівнині під Маларгуе стоять детектори обсерваторії П’єра Оже для вивчення космічних променів, розкидані на площі близько 3000 км².\n\n*Навігація:* летіть на захід-південний захід над відкритою місцевістю на 7500 футах до Атуеля біля Ель-Соснеадо, тоді йдіть Рутою 40 на південь, тримаючи гори праворуч. У Маларгуе смуга 2650 м із твердим покриттям на висоті близько 1400 м; західні вітри можуть бути сильними."
+      }
+    },
+    {
+      "from": "SAMM",
+      "to": "SAHC",
+      "via": [
+        {
+          "name": { "en": "Bardas Blancas", "uk": "Бардас-Бланкас" },
+          "lat": -35.87,
+          "lon": -69.8
+        },
+        {
+          "name": { "en": "Barrancas and the Río Colorado", "uk": "Барранкас і річка Колорадо" },
+          "lat": -36.82,
+          "lon": -69.89
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — La Payunia and the Río Colorado.** South of Malargüe the Ruta 40 follows the Río Grande past Bardas Blancas through a landscape of black lava and volcanic cones. To the east lies La Payunia, one of the densest fields of volcanoes in the world, around the Payún Matrú; to the west the snow of the Domuyo, the highest peak of Patagonia, appears on the horizon. At Barrancas the road crosses the Río Colorado into Neuquén, and the Tromen volcano stands on the right as you descend towards Chos Malal, the first capital of the territory.\n\n*Navigation:* follow the road and the river south at 9,500 ft, with the lava fields on your left and the main range on your right. Cross the Río Colorado at Barrancas and pass the Tromen to the east. Chos Malal airfield lies beside the Río Neuquén: 1,501 m paved runway.",
+        "uk": "**Етап 10 — Ла-Паюнія й річка Колорадо.** На південь від Маларгуе Рута 40 іде вздовж Ріо-Гранде повз Бардас-Бланкас краєвидом чорної лави й вулканічних конусів. На сході лежить Ла-Паюнія навколо Паюн-Матру — одне з найщільніших вулканічних полів світу; на заході на обрії з’являються сніги Домуйо, найвищої вершини Патагонії. У Барранкасі дорога перетинає річку Колорадо й заходить у Неукен, а під час зниження до Чос-Малаля, першої столиці території, праворуч стоїть вулкан Тромен.\n\n*Навігація:* ідіть уздовж дороги й річки на південь на 9500 футах, лава ліворуч, головний хребет праворуч. Перетніть Колорадо в Барранкасі й обійдіть Тромен зі сходу. Аеродром Чос-Малаль — біля річки Неукен: смуга 1501 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "SAHC",
+      "to": "SAHZ",
+      "via": [{ "airport": "SA38", "action": "low-pass", "lat": -38.5383, "lon": -70.3368 }],
+      "briefing": {
+        "en": "**Leg 11 — Las Lajas to Zapala.** This leg crosses the dry uplands of central Neuquén, grazing land of goats and sheep, where herders still move their flocks between winter and summer pastures. Las Lajas lies on the Río Agrio at the road to the Pino Hachado pass into Chile. Zapala, at the end of the old railway, is a windy plateau town with a small aviation history of its own: on 13 April 1918 Luis Candelaria took off from here in a Morane-Saulnier Parasol and, after some two and a half hours, landed at Cunco in Chile, the first flight across the Andes.\n\n*Navigation:* fly south at 7,500 ft over the uplands to Las Lajas and make a low pass over its paved strip. Then turn south-east across the plateau to Zapala: 2,196 m paved runway. Expect strong westerly winds in the afternoon.",
+        "uk": "**Етап 11 — Лас-Лахас до Сапали.** Цей етап перетинає сухі височини центрального Неукена — пасовища кіз і овець, де пастухи досі переганяють отари між зимовими й літніми пасовищами. Лас-Лахас лежить на річці Аґріо біля дороги до перевалу Піно-Ачадо в Чилі. Сапала наприкінці старої залізниці — вітряне містечко на плато зі своєю сторінкою в історії авіації: 13 квітня 1918 року звідси на моноплані «Моран-Сольньє Парасоль» злетів Луїс Канделарія і приблизно через дві з половиною години сів у Кунко в Чилі — це був перший переліт через Анди.\n\n*Навігація:* летіть на південь над височинами на 7500 футах до Лас-Лахаса й зробіть низький прохід над його смугою з твердим покриттям. Тоді повертайте на південний схід через плато до Сапали: смуга 2196 м із твердим покриттям. По обіді чекайте сильного західного вітру."
+      }
+    },
+    {
+      "from": "SAHZ",
+      "to": "SAZY",
+      "via": [
+        {
+          "name": { "en": "Laguna Blanca National Park", "uk": "Національний парк Лагуна-Бланка" },
+          "lat": -39.0414,
+          "lon": -70.3583,
+          "q": "Q828531"
+        },
+        {
+          "name": { "en": "Junín de los Andes", "uk": "Хунін-де-лос-Андес" },
+          "lat": -39.95,
+          "lon": -71.07
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Laguna Blanca and the Lanín.** Just west of Zapala, the Laguna Blanca National Park protects a lake among basalt cliffs, home to the black-necked swan and many other water birds. The Ruta 40 then crosses the steppe south-west to Junín de los Andes on the Río Chimehuín, a town known for trout fishing. Ahead the perfect snow cone of the Lanín, 3,776 m, stands on the border with Chile, and the forests of the Lanín National Park begin. The leg ends in the valley of San Martín de los Andes.\n\n*Navigation:* fly over the lake at 6,500 ft, then follow the Ruta 40 south-west across the steppe to Junín, keeping 1,500 ft above the town. Keep the Lanín well to your right. Chapelco airport lies between Junín and San Martín: 2,496 m paved runway, scheduled traffic.",
+        "uk": "**Етап 12 — Лагуна-Бланка й Ланін.** Одразу на захід від Сапали національний парк Лагуна-Бланка охороняє озеро серед базальтових скель, де живуть чорношиї лебеді й безліч інших водоплавних птахів. Далі Рута 40 перетинає степ на південний захід до Хунін-де-лос-Андес на річці Чимеуїн — містечка, відомого ловом форелі. Попереду на кордоні з Чилі стоїть ідеальний сніговий конус Ланіна, 3776 м, і починаються ліси національного парку Ланін. Етап закінчується в долині Сан-Мартін-де-лос-Андес.\n\n*Навігація:* пройдіть над озером на 6500 футах, тоді йдіть Рутою 40 на південний захід через степ до Хуніна, тримаючись на 1500 футів над містом. Ланін лишайте далеко праворуч. Аеропорт Чапелько — між Хуніном і Сан-Мартіном: смуга 2496 м із твердим покриттям, регулярні рейси."
+      }
+    },
+    {
+      "from": "SAZY",
+      "to": "SA8B",
+      "via": [
+        {
+          "name": { "en": "Traful Lake", "uk": "Озеро Трафуль" },
+          "lat": -40.6347,
+          "lon": -71.4267,
+          "q": "Q3089300"
+        },
+        {
+          "name": { "en": "Los Arrayanes National Park", "uk": "Національний парк Лос-Арраянес" },
+          "lat": -40.8614,
+          "lon": -71.6194,
+          "q": "Q829012"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Road of the Seven Lakes.** Between San Martín de los Andes and Villa La Angostura the Ruta 40 follows the Camino de los Siete Lagos, one of the best-known drives in the country, past Lácar, Machónico, Falkner, Villarino, Espejo, Correntoso and Nahuel Huapi. The flight takes in Lake Traful, a long fjord-like lake in the forest, and the Quetrihué peninsula on Nahuel Huapi, where Los Arrayanes National Park protects a rare wood of cinnamon-barked myrtle trees. Then the route crosses the great lake towards Bariloche, its airport named after Luis Candelaria.\n\n*Navigation:* climb to 7,500 ft and follow the lakes and the road south, peaks to 2,500 m on both sides; watch for cloud on the ridges. Pass Traful, then the peninsula, and cross Nahuel Huapi to the airstrip on its southern shore east of Bariloche: 983 m unpaved runway, inside Bariloche's controlled airspace.",
+        "uk": "**Етап 13 — Дорога семи озер.** Між Сан-Мартін-де-лос-Андес і Вілья-Ла-Ангостурою Рута 40 іде Дорогою семи озер — одним із найвідоміших автошляхів країни — повз Лакар, Мачоніко, Фалькнер, Вільяріно, Еспехо, Корентосо й Науель-Уапі. Політ охоплює озеро Трафуль — довге, схоже на фіорд озеро в лісі — і півострів Кетріуе на Науель-Уапі, де національний парк Лос-Арраянес охороняє рідкісний гай миртових дерев із корою кольору кориці. Далі маршрут перетинає велике озеро до Барилоче, аеропорт якого названо на честь Луїса Канделарії.\n\n*Навігація:* наберіть 7500 футів і йдіть на південь уздовж озер і дороги, обабіч вершини до 2500 м; зважайте на хмари на хребтах. Пройдіть Трафуль, тоді півострів і перетніть Науель-Уапі до злітної смуги на південному березі на схід від Барилоче: ґрунтова смуга 983 м у контрольованому просторі Барилоче."
+      }
+    },
+    {
+      "from": "SA8B",
+      "to": "SAVB",
+      "via": [
+        {
+          "name": { "en": "Cerro Catedral", "uk": "Серро-Катедраль" },
+          "lat": -41.1833,
+          "lon": -71.45,
+          "q": "Q1055804"
+        },
+        {
+          "name": { "en": "Lake Mascardi", "uk": "Озеро Маскарді" },
+          "lat": -41.33,
+          "lon": -71.58
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Cerro Catedral and Lake Mascardi to El Bolsón.** South of Bariloche the Ruta 40 climbs past Lake Gutiérrez and the granite spires of Cerro Catedral, one of the largest ski areas in South America, and follows the long arms of Lake Mascardi, with the glaciers of Tronador on the Chilean border to the west. Beyond the pass the road descends into the green valley of El Bolsón, a town of hop farms, fruit and craftsmen between the high ranges, at the border of Río Negro and Chubut.\n\n*Navigation:* stay in Bariloche's control zone until clear, climb to 8,500 ft and pass east of Cerro Catedral, then follow the valley of Lake Mascardi and the road south. Keep the mountains on both sides in sight; low cloud closes the valley quickly. El Bolsón airfield lies in town: 1,301 m paved runway, surrounded by mountains.",
+        "uk": "**Етап 14 — Серро-Катедраль і озеро Маскарді до Ель-Больсона.** На південь від Барилоче Рута 40 піднімається повз озеро Гутьєррес і гранітні шпилі Серро-Катедраль — одного з найбільших гірськолижних районів Південної Америки — і йде вздовж довгих рукавів озера Маскарді, а на заході на кордоні з Чилі видніються льодовики Тронадора. За перевалом дорога спускається в зелену долину Ель-Больсона — містечка хмелярів, садівників і ремісників між високими хребтами на межі провінцій Ріо-Негро й Чубут.\n\n*Навігація:* лишайтеся в контрольованій зоні Барилоче до виходу з неї, наберіть 8500 футів і обійдіть Серро-Катедраль зі сходу, тоді йдіть долиною озера Маскарді й дорогою на південь. Не втрачайте з поля зору гори обабіч: низька хмарність швидко закриває долину. Аеродром Ель-Больсон — у місті, смуга 1301 м із твердим покриттям серед гір."
+      }
+    },
+    {
+      "from": "SAVB",
+      "to": "SA1M",
+      "via": [
+        {
+          "name": { "en": "Lago Puelo National Park", "uk": "Національний парк Лаго-Пуело" },
+          "lat": -42.1833,
+          "lon": -71.6833,
+          "q": "Q828353"
+        },
+        { "airport": "SA4C", "action": "low-pass", "lat": -42.4806, "lon": -71.457 },
+        {
+          "name": { "en": "Los Alerces National Park", "uk": "Національний парк Лос-Алерсес" },
+          "lat": -42.8075,
+          "lon": -71.8989,
+          "q": "Q828291"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Lago Puelo, Cholila and Los Alerces.** Lago Puelo is a turquoise lake reaching west towards Chile. The valley of Cholila is quiet farmland; around 1901–1905 Butch Cassidy and the Sundance Kid lived here on a ranch under false names, and their log cabin still stands. Further south the Los Alerces National Park, listed by UNESCO, protects forests of Patagonian cypress, or alerce, some of them more than 2,000 years old, along a chain of glacial lakes. The leg ends at Trevelin, founded by Welsh settlers who came west from the Chubut coast in the 1880s.\n\n*Navigation:* fly south from El Bolsón at 7,500 ft over Lago Puelo, then along the valley to Cholila for a low pass. Cross into the lake valleys of Los Alerces, peaks to 2,400 m around, and descend south-east to Trevelin: 853 m unpaved runway, close to the town.",
+        "uk": "**Етап 15 — Лаго-Пуело, Чоліла й Лос-Алерсес.** Лаго-Пуело — бірюзове озеро, що тягнеться на захід до Чилі. Долина Чоліли — тихі фермерські землі; приблизно в 1901–1905 роках тут на ранчо під чужими іменами жили Буч Кессіді й Санденс Кід, і їхня зрубна хата досі стоїть. Далі на південь національний парк Лос-Алерсес, внесений до списку ЮНЕСКО, охороняє вздовж ланцюжка льодовикових озер ліси патагонського кипариса — алерсе, деяким деревам понад 2000 років. Етап закінчується в Тревеліні, заснованому валлійськими поселенцями, які у 1880-х роках прийшли сюди з узбережжя Чубута.\n\n*Навігація:* летіть на південь від Ель-Больсона на 7500 футах над Лаго-Пуело, тоді долиною до Чоліли для низького проходу. Перейдіть до озерних долин Лос-Алерсес, довкола вершини до 2400 м, і знижуйтеся на південний схід до Тревеліна: ґрунтова смуга 853 м біля містечка."
+      }
+    },
+    {
+      "from": "SA1M",
+      "to": "SAWS",
+      "via": [
+        {
+          "name": { "en": "Tecka", "uk": "Тека" },
+          "lat": -43.49,
+          "lon": -70.81
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — From the forests to the steppe.** East of Esquel the forest ends almost at once, and the Ruta 40 turns south into the open Patagonian steppe of tussock grass, sheep and long straight gravel. Tecka is a small settlement on a river crossing, with the hills of the Sierra de Tecka beside it. From here the views widen and there are few landmarks besides the road, the occasional estancia with its poplar windbreak and the shine of shallow lagoons. José de San Martín, a farming village in the valley of the Río Genoa, lies near the road junction of Gobernador Costa.\n\n*Navigation:* climb out of Trevelin to the east, pass south of Esquel at 6,500 ft and pick up the Ruta 40 south to Tecka. Follow the road south-east across the steppe. José de San Martín has a 1,626 m unpaved runway; westerly winds are usually strong and gusty.",
+        "uk": "**Етап 16 — Від лісів до степу.** На схід від Ескеля ліс закінчується майже одразу, і Рута 40 повертає на південь у відкритий патагонський степ — кущисті трави, вівці й довгі прямі ґрунтові дороги. Тека — невелике поселення на переправі через річку поруч із пагорбами Сьєрра-де-Тека. Звідси краєвид розширюється, і орієнтирів, крім дороги, мало: зрідка естансія з тополевою вітрозахисною смугою та відблиски мілких лагун. Хосе-де-Сан-Мартін — хліборобське село в долині річки Хеноа поблизу перехрестя доріг у Гобернадор-Кості.\n\n*Навігація:* вилітайте з Тревеліна на схід, обійдіть Ескель із півдня на 6500 футах і виходьте на Руту 40 на південь до Теки. Далі йдіть дорогою на південний схід через степ. У Хосе-де-Сан-Мартіні ґрунтова смуга 1626 м; західні вітри зазвичай сильні й поривчасті."
+      }
+    },
+    {
+      "from": "SAWS",
+      "to": "SAWM",
+      "via": [{ "airport": "SAVR", "action": "low-pass", "lat": -45.0167, "lon": -70.8 }],
+      "briefing": {
+        "en": "**Leg 17 — The Río Senguer to Río Mayo.** South of the Río Genoa the steppe rises into low plateaus cut by wide valleys. Alto Río Senguer is a small town near the river that drains the lakes Fontana and La Plata in the foothills to the west; its airstrip makes a low pass on the way. Then the route rejoins the Ruta 40 and follows it across empty country to Río Mayo, a sheep-farming town on the river of the same name, which holds a national sheep-shearing festival each year.\n\n*Navigation:* fly south-south-west at 6,500 ft over the steppe to Alto Río Senguer and make a low pass over its paved strip. Then turn south-east, following the road to Río Mayo. The airfield lies at the edge of the town: 2,086 m unpaved runway. Expect strong crosswinds.",
+        "uk": "**Етап 17 — Річка Сенгер до Ріо-Майо.** На південь від річки Хеноа степ піднімається невисокими плато, порізаними широкими долинами. Альто-Ріо-Сенгер — містечко біля річки, що збирає воду з озер Фонтана й Ла-Плата в передгір’ях на заході; його злітна смуга — точка для низького проходу. Далі маршрут знову виходить на Руту 40 і йде нею безлюдною місцевістю до Ріо-Майо — вівчарського містечка на однойменній річці, де щороку проходить національне свято стрижки овець.\n\n*Навігація:* летіть на південь-південний захід на 6500 футах над степом до Альто-Ріо-Сенгер і зробіть низький прохід над його смугою з твердим покриттям. Тоді повертайте на південний схід уздовж дороги до Ріо-Майо. Аеродром — на краю містечка: ґрунтова смуга 2086 м. Чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "SAWM",
+      "to": "SAWP",
+      "via": [{ "airport": "SA7Z", "action": "low-pass", "lat": -46.5167, "lon": -71.1 }],
+      "briefing": {
+        "en": "**Leg 18 — Lake Buenos Aires.** The Ruta 40 continues south across the plateau to the town of Perito Moreno, named after the explorer Francisco Moreno. Just beyond it lies Lake Buenos Aires, called General Carrera on the Chilean side, one of the largest lakes in South America: its deep blue water reaches west into the Andes. The flight makes a low pass over the lakeside airstrip before landing. The fruit orchards of Los Antiguos, at the western end of the lake on the Argentine shore, enjoy a milder climate than the steppe around.\n\n*Navigation:* fly south-south-west at 6,500 ft, following the road over the plateau. Turn towards the lake for a low pass over the Lago Buenos Aires strip, then turn east to Perito Moreno airport, 1,692 m paved runway, just to the east. Strong westerly winds come off the lake.",
+        "uk": "**Етап 18 — Озеро Буенос-Айрес.** Рута 40 іде далі на південь через плато до містечка Періто-Морено, названого на честь дослідника Франсиско Морено. Одразу за ним лежить озеро Буенос-Айрес, яке на чилійському боці звуть Хенераль-Каррера, — одне з найбільших озер Південної Америки: його густо-синя вода тягнеться на захід в Анди. Перед посадкою політ робить низький прохід над злітною смугою на березі. Сади Лос-Антігуоса на західному краю озера, на аргентинському березі, мають м’якший клімат, ніж довколишній степ.\n\n*Навігація:* летіть на південь-південний захід на 6500 футах уздовж дороги над плато. Поверніть до озера для низького проходу над смугою Лаго-Буенос-Айрес, тоді на схід до аеропорту Періто-Морено, смуга 1692 м із твердим покриттям, зовсім поруч. З озера дме сильний західний вітер."
+      }
+    },
+    {
+      "from": "SAWP",
+      "to": "SAWR",
+      "via": [
+        {
+          "name": { "en": "Cueva de las Manos", "uk": "Печера рук (Куева-де-лас-Манос)" },
+          "lat": -47.15,
+          "lon": -70.667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The Cueva de las Manos and the empty steppe.** South of Perito Moreno the Ruta 40 crosses its loneliest stretch. In the canyon of the Río Pinturas lies the Cueva de las Manos, listed by UNESCO: on its walls hundreds of hand stencils and hunting scenes were painted by early peoples, the oldest some 9,000 years ago. The canyon shows as a sharp green cut in the plateau. Further south, the road passes Bajo Caracoles, a single fuel stop, and runs on for hours through grass, lagoons and mesas to Gobernador Gregores on the Río Chico.\n\n*Navigation:* this leg is long and has no airfields en route; carry full fuel. Fly south-east to the Pinturas canyon at 6,500 ft and orbit it at 1,500 ft AGL or above, then head south-south-east over the steppe. Gobernador Gregores has a 1,501 m unpaved runway; wind is usually strong from the west.",
+        "uk": "**Етап 19 — Печера рук і безлюдний степ.** На південь від Періто-Морено Рута 40 перетинає свою найсамотнішу ділянку. В каньйоні річки Пінтурас лежить Печера рук, внесена до списку ЮНЕСКО: на її стінах давні люди намалювали сотні відбитків долонь і сцени полювання, найстаріші — близько 9000 років тому. Каньйон видно як різкий зелений розріз у плато. Далі на південь дорога минає Бахо-Каракольєс, де є лише одна заправка, і годинами йде травами, лагунами й столовими горами до Гобернадор-Грегореса на річці Чико.\n\n*Навігація:* етап довгий, і аеродромів дорогою немає — візьміть повні баки. Летіть на південний схід до каньйону Пінтурас на 6500 футах і обійдіть його не нижче 1500 футів над землею, тоді беріть на південь-південний схід над степом. У Гобернадор-Грегоресі ґрунтова смуга 1501 м; вітер зазвичай сильний західний."
+      }
+    },
+    {
+      "from": "SAWR",
+      "to": "SAWC",
+      "via": [
+        {
+          "name": { "en": "Tres Lagos", "uk": "Трес-Лагос" },
+          "lat": -49.6,
+          "lon": -71.45
+        },
+        {
+          "name": { "en": "Río La Leona", "uk": "Річка Ла-Леона" },
+          "lat": -49.8,
+          "lon": -72.05
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Tres Lagos and the Río La Leona to El Calafate.** From Gobernador Gregores the Ruta 40 runs south-west past Lake Cardiel to Tres Lagos, a tiny settlement at a crossroads. On a clear day the granite towers of Fitz Roy and Cerro Torre stand on the western horizon above Lake Viedma. The road then follows the Río La Leona, which drains Lake Viedma into Lake Argentino, and comes to El Calafate on the southern shore of Lake Argentino, the gateway to the Los Glaciares National Park, listed by UNESCO.\n\n*Navigation:* fly south-west at 6,500 ft over the steppe to Tres Lagos, then follow the river valley south. Lake Argentino appears as a vast milky-turquoise sheet ahead. El Calafate airport lies east of the town by the lake: 2,541 m paved runway, scheduled traffic. Expect strong, gusty westerly winds.",
+        "uk": "**Етап 20 — Трес-Лагос і річка Ла-Леона до Ель-Калафате.** Від Гобернадор-Грегореса Рута 40 іде на південний захід повз озеро Кард’єль до Трес-Лагоса — крихітного поселення на перехресті. Ясного дня на західному обрії над озером В’єдма стоять гранітні вежі Фіцроя й Серро-Торре. Далі дорога йде вздовж річки Ла-Леона, що несе воду з озера В’єдма в озеро Архентіно, і приходить до Ель-Калафате на південному березі Архентіно — воріт до національного парку Лос-Гласьярес, внесеного до списку ЮНЕСКО.\n\n*Навігація:* летіть на південний захід на 6500 футах над степом до Трес-Лагоса, тоді вздовж долини річки на південь. Попереду з’являється величезна молочно-бірюзова гладь Архентіно. Аеропорт Ель-Калафате — на схід від містечка біля озера: смуга 2541 м із твердим покриттям, регулярні рейси. Чекайте сильного поривчастого західного вітру."
+      }
+    },
+    {
+      "from": "SAWC",
+      "to": "SAWT",
+      "via": [
+        {
+          "name": {
+            "en": "Perito Moreno Glacier and the Brazo Rico",
+            "uk": "Льодовик Періто-Морено й затока Брасо-Ріко"
+          },
+          "lat": -50.48,
+          "lon": -72.98
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The Perito Moreno Glacier to Río Turbio.** West of El Calafate the Perito Moreno Glacier flows down from the Southern Patagonian Ice Field into Lake Argentino; its front, some 5 km wide and about 60 m high above the water, often dams the Brazo Rico arm of the lake. Over the Brazo Rico the German aviator Gunther Plüschow and his engineer Ernst Dreblow were killed when their Heinkel HD 24 seaplane crashed in January 1931; a monument marks the place. The Ruta 40 itself runs south from El Calafate through the steppe to the coal town of Río Turbio at the Chilean border.\n\n*Navigation:* fly west along the southern shore at 5,500 ft to the glacier and stay at least 1,500 ft above the ice and the lake: the front calves without warning. Then turn south-south-east over the hills to Río Turbio: 1,626 m paved runway, near the border. Expect turbulence in westerly wind.",
+        "uk": "**Етап 21 — Льодовик Періто-Морено до Ріо-Турбіо.** На захід від Ель-Калафате льодовик Періто-Морено сповзає з Південного Патагонського крижаного поля в озеро Архентіно; його фронт завширшки близько 5 км і заввишки приблизно 60 м над водою часто перегороджує рукав озера Брасо-Ріко. Над Брасо-Ріко в січні 1931 року розбився гідролітак «Хейнкель HD 24», і загинули німецький льотчик Гюнтер Плюшов та його механік Ернст Дреблов; на місці стоїть пам’ятник. Сама Рута 40 іде від Ель-Калафате на південь степом до шахтарського містечка Ріо-Турбіо біля кордону з Чилі.\n\n*Навігація:* летіть на захід уздовж південного берега на 5500 футах до льодовика й тримайтеся щонайменше на 1500 футів над кригою й озером: фронт обвалюється без попередження. Тоді повертайте на південь-південний схід над пагорбами до Ріо-Турбіо: смуга 1626 м із твердим покриттям біля кордону. При західному вітрі чекайте турбулентності."
+      }
+    },
+    {
+      "from": "SAWT",
+      "to": "SAD4",
+      "via": [
+        {
+          "name": { "en": "Laguna Azul crater lake", "uk": "Кратерне озеро Лагуна-Асуль" },
+          "lat": -52.075,
+          "lon": -69.583
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Along the border to Río Gallegos.** From Río Turbio the Ruta 40 runs east along the Chilean border across the steppe and the valley of the Río Gallegos, past large sheep estancias. South of the river, in the volcanic field of Pali Aike that spans the border, lies the Laguna Azul, a deep blue lake in the crater of an extinct volcano. The leg ends at Río Gallegos, capital of Santa Cruz, which Aeroposta Argentina reached with its Patagonian mail line in 1930, flying from Bahía Blanca along the coast in Latécoère aircraft.\n\n*Navigation:* fly east at 4,500 ft, staying on the Argentine side of the border, which runs close to the south. Turn south-east to the crater, orbit it, then head north-east to Río Gallegos Río Chico, west of the city: 1,109 m paved runway. Keep clear of the main airport's airspace and expect strong westerly wind.",
+        "uk": "**Етап 22 — Уздовж кордону до Ріо-Гальєгоса.** Від Ріо-Турбіо Рута 40 іде на схід уздовж кордону з Чилі через степ і долину річки Гальєгос повз великі вівчарські естансії. На південь від річки, у вулканічному полі Палі-Айке, що лежить обабіч кордону, — Лагуна-Асуль, густо-синє озеро в кратері згаслого вулкана. Етап закінчується в Ріо-Гальєгосі, столиці Санта-Крусу, куди 1930 року дійшла патагонська поштова лінія «Аеропоста Архентина», що літала з Баїя-Бланки вздовж узбережжя на літаках «Латекоер».\n\n*Навігація:* летіть на схід на 4500 футах, тримаючись аргентинського боку кордону, що йде близько на півдні. Поверніть на південний схід до кратера, обійдіть його, тоді беріть на північний схід до Ріо-Гальєгос-Ріо-Чико на захід від міста: смуга 1109 м із твердим покриттям. Оминайте простір головного аеропорту й чекайте сильного західного вітру."
+      }
+    },
+    {
+      "from": "SAD4",
+      "to": "SAWE",
+      "via": [
+        {
+          "name": { "en": "Cabo Vírgenes lighthouse", "uk": "Маяк мису Вірхенес" },
+          "lat": -52.333,
+          "lon": -68.352
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Cabo Vírgenes, kilometre zero, and across to Tierra del Fuego.** The Ruta 40 ends, or by its kilometre count begins, at Cabo Vírgenes, a cape on the north side of the eastern entrance to the Strait of Magellan. A lighthouse stands on the cliff, and below it lies a large colony of Magellanic penguins. From here the flight leaves the road behind and crosses the open mouth of the strait to the Atlantic coast of Tierra del Fuego, landing at Río Grande, a town of sheep farming famous for sea-trout fishing.\n\n*Navigation:* fly south-east over the steppe at 3,500 ft to the cape and pass the lighthouse at 1,500 ft or above, leaving the penguins undisturbed. Cross the mouth of the strait south-south-east, about 30 NM over water, and follow the Atlantic coast of Tierra del Fuego to Río Grande: 1,992 m paved runway, scheduled traffic. Wind is often very strong.",
+        "uk": "**Етап 23 — Мис Вірхенес, кілометр нуль, і через протоку на Вогняну Землю.** Рута 40 закінчується — або, за її кілометражем, починається — біля мису Вірхенес на північному боці східного входу в Магелланову протоку. На скелі стоїть маяк, а під ним — велика колонія магелланових пінгвінів. Звідси політ полишає дорогу й перетинає відкрите гирло протоки до атлантичного узбережжя Вогняної Землі з посадкою в Ріо-Гранде — вівчарському містечку, славетному ловом морської форелі.\n\n*Навігація:* летіть на південний схід над степом на 3500 футах до мису й пройдіть маяк не нижче 1500 футів, не турбуючи пінгвінів. Перетніть гирло протоки на південь-південний схід — близько 30 миль над водою — і йдіть уздовж атлантичного узбережжя Вогняної Землі до Ріо-Гранде: смуга 1992 м із твердим покриттям, регулярні рейси. Вітер часто дуже сильний."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Route_40_(Argentina)",
+    "https://en.wikipedia.org/wiki/Luis_Candelaria",
+    "https://en.wikipedia.org/wiki/Henri_Guillaumet",
+    "https://www.mendoza.gov.ar/prensa/91-aniversario-del-accidente-aereo-de-henri-guillaumet-en-laguna-del-diamante/",
+    "https://en.wikipedia.org/wiki/Aeroposta_Argentina",
+    "https://en.wikipedia.org/wiki/Gunther_Pl%C3%BCschow"
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "id": "world-vfr-us-yellowstone-rockies",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: A Loop through Yellowstone, the Northern Rockies and the Oregon Trail",
+    "uk": "США: коло через Єллоустон, Північні Скелясті гори й Орегонський шлях"
+  },
+  "summary": {
+    "en": "Twenty-one legs, a loop from Missoula: Flathead Lake, Glacier National Park, the Missouri headwaters, Yellowstone, the Grand Teton, the Bighorn Mountains, Devils Tower and Mount Rushmore, then back along the Oregon Trail by Fort Laramie, Independence Rock and South Pass, over Craters of the Moon and down the Bitterroot valley.",
+    "uk": "Двадцять один етап, коло від Мізули: озеро Флетгед, національний парк Глейшер, витоки Міссурі, Єллоустон, Ґранд-Тітон, гори Бігхорн, Башта Диявола й гора Рашмор, а тоді назад Орегонським шляхом повз форт Ларамі, скелю Незалежності й Південний перевал, над Кратерами Місяця й униз долиною Біттеррут."
+  },
+  "story": {
+    "en": "The northern Rocky Mountains hold some of the oldest and best-known national parks in the United States. This tour links them in a loop of twenty-one legs: from western Montana across Wyoming to the Black Hills of South Dakota, and back along the Oregon Trail and through the mountains of Idaho.\n\nIt starts at Missoula, home of a large Forest Service smokejumper base; parachuting firefighters made their first operational jump on 12 July 1940. North of the city lie Flathead Lake and Glacier National Park, crossed by the Going-to-the-Sun Road over Logan Pass. East of the mountains the route follows the Missouri past the Gates of the Mountains, named by Meriwether Lewis in 1805, to the three rivers where it begins, then climbs to Yellowstone, the world's first national park, created in 1872, and the Teton Range above Jackson Hole, whose airport is the only commercial airport inside a US national park.\n\nBeyond the Absaroka Range come Cody, the Bighorn Mountains and Devils Tower, the first US national monument; in October 1941 a parachutist, George Hopkins, landed on its flat summit as a stunt and was stranded there for six days. In the Black Hills, near Mount Rushmore, lies the Stratobowl, from where the balloon *Explorer II* rose to about 72,000 ft in November 1935.\n\nThe return follows the Oregon Trail west past Fort Laramie, Independence Rock, where emigrants carved their names, and South Pass over the Continental Divide. Beyond Fossil Butte and Soda Springs it reaches the Snake River Plain, where the EBR-I reactor near Arco produced the first electricity from nuclear power in December 1951 and Craters of the Moon spreads its black lava. Then it climbs past Borah Peak, the highest in Idaho, to Salmon, homeland of Sacagawea's people, and crosses Lost Trail Pass, near the route of Lewis and Clark in 1805, into the Bitterroot valley and back to Missoula.\n\nThis is high-altitude flying: airfields up to about 7,300 ft, passes near 9,000 ft and afternoon thunderstorms in summer. Fly in the morning and mind density altitude.",
+    "uk": "Північні Скелясті гори мають одні з найстаріших і найвідоміших національних парків США. Цей тур поєднує їх колом за двадцять один етап: від західної Монтани через Вайомінг до Чорних пагорбів Південної Дакоти й назад Орегонським шляхом і горами Айдахо.\n\nВін починається в Мізулі, де діє велика база парашутистів-пожежників Лісової служби; свій перший бойовий стрибок вони здійснили 12 липня 1940 року. На північ від міста лежать озеро Флетгед і національний парк Глейшер, який перетинає дорога «До Сонця» через перевал Логан. На схід від гір маршрут іде вздовж Міссурі повз Ворота Гір, яким 1805 року дав назву Мерівезер Льюїс, до трьох річок, де вона починається, а далі піднімається до Єллоустону — першого у світі національного парку, створеного 1872 року, — і хребта Тітон над долиною Джексон-Гол, чий аеропорт — єдиний комерційний аеропорт усередині національного парку США.\n\nЗа хребтом Абсарока — Коді, гори Бігхорн і Башта Диявола, перша національна пам'ятка США; у жовтні 1941 року парашутист Джордж Гопкінс заради трюку приземлився на її пласку вершину й просидів там шість днів. У Чорних пагорбах, неподалік гори Рашмор, лежить Стратокотловина, звідки в листопаді 1935 року аеростат «Explorer II» піднявся приблизно на 72 000 футів.\n\nЗворотний шлях іде Орегонським шляхом на захід повз форт Ларамі, скелю Незалежності, на якій переселенці вирізали свої імена, і Південний перевал через Великий вододіл. За Фосил-Б'ютом і Сода-Спрінгс він виходить на рівнину Снейк, де в грудні 1951 року реактор EBR-I біля Арко вперше виробив електрику з ядерної енергії, а Кратери Місяця вкривають землю чорною лавою. Далі маршрут піднімається повз пік Бора, найвищий в Айдахо, до Салмона — батьківщини народу Сакагавеї — і через перевал Лост-Трейл, поблизу шляху Льюїса й Кларка 1805 року, спускається в долину Біттеррут і повертається до Мізули.\n\nЦе висотні польоти: аеродроми на висоті до 7300 футів, перевали близько 9000 футів і полуденні грози влітку. Літайте зранку й зважайте на висоту за густиною."
+  },
+  "legs": [
+    {
+      "from": "KMSO",
+      "to": "S27",
+      "via": [
+        {
+          "name": {
+            "en": "Flathead Lake",
+            "uk": "Озеро Флетгед"
+          },
+          "lat": 47.88,
+          "lon": -114.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Missoula and Flathead Lake.** Missoula lies where five valleys meet, below Mount Sentinel and Mount Jumbo; beside its airport stands the Forest Service Aerial Fire Depot with the smokejumper base and its visitor centre. North of the city the route crosses Evaro Hill into the Mission Valley of the Flathead Reservation, with the steep wall of the Mission Mountains on the right. At Polson the valley opens onto Flathead Lake, one of the largest natural freshwater lakes in the West, nearly 30 miles long, with Wild Horse Island in its western bay and cherry orchards on its eastern shore. At its northern end lie Kalispell and the wide Flathead valley.\n\n*Navigation:* depart Missoula north, following US 93 over Evaro Hill and through the Mission Valley, keeping the Mission Mountains to your right. Fly up the lake from Polson to its north shore, then on to Kalispell. Cruise 6,500 ft, 1,500 ft above the towns. Kalispell City has a 4,000 ft paved runway on the edge of the town; Glacier Park International lies a few miles north-east.",
+        "uk": "**Етап 1 — Мізула й озеро Флетгед.** Мізула лежить там, де сходяться п'ять долин, під горами Сентінел і Джамбо; біля її аеропорту — Авіаційне пожежне депо Лісової служби з базою парашутистів-пожежників і її відвідувацьким центром. На північ від міста маршрут перетинає пагорб Еваро й виходить у долину Мішн резервації Флетгед, з крутою стіною гір Мішн праворуч. Біля Полсона долина відкривається на озеро Флетгед, одне з найбільших природних прісних озер Заходу, майже 30 миль завдовжки, з островом Вайлд-Горс у західній затоці й вишневими садами на східному березі. На його північному кінці — Калиспел і широка долина Флетгед.\n\n*Навігація:* вилітайте з Мізули на північ уздовж шосе US 93 через пагорб Еваро й долиною Мішн, тримаючи гори Мішн праворуч. Від Полсона летіть уздовж озера до його північного берега, далі до Калиспела. Висота 6500 футів, 1500 футів над містами. Калиспел-Сіті має смугу 4000 футів із твердим покриттям на краю міста; аеропорт Глейшер-Парк лежить за кілька миль на північний схід."
+      }
+    },
+    {
+      "from": "S27",
+      "to": "KCTB",
+      "via": [
+        {
+          "name": {
+            "en": "Lake McDonald",
+            "uk": "Озеро Макдональд"
+          },
+          "lat": 48.5692,
+          "lon": -113.935,
+          "q": "Q3178685"
+        },
+        {
+          "name": {
+            "en": "Logan Pass",
+            "uk": "Перевал Логан"
+          },
+          "lat": 48.6964,
+          "lon": -113.7181
+        },
+        {
+          "name": {
+            "en": "Saint Mary Lake",
+            "uk": "Озеро Сент-Мері"
+          },
+          "lat": 48.6828,
+          "lon": -113.5456,
+          "q": "Q778037"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Glacier National Park.** Glacier National Park, created in 1910, protects the northern Rockies along the Canadian border: sharp peaks carved by ice, hanging valleys, waterfalls and more than 700 lakes. From West Glacier the route follows Lake McDonald, the largest lake in the park, up the valley of McDonald Creek. The Going-to-the-Sun Road, completed in 1932, climbs the Garden Wall to Logan Pass at 6,646 ft on the Continental Divide. East of the pass it descends past Saint Mary Lake, its Wild Goose Island in the middle, and the mountains end abruptly at the plains of the Blackfeet Reservation.\n\n*Navigation:* from Kalispell fly north-east to West Glacier and up Lake McDonald and McDonald Creek, then over Logan Pass and down along Saint Mary Lake. From Saint Mary fly east over the plains to Cut Bank. Cruise 9,500 ft, at least 2,000 ft above the park as the charts ask, and only in good weather; expect strong westerly winds and turbulence east of the divide. Cut Bank has a 5,300 ft paved runway at about 3,850 ft.",
+        "uk": "**Етап 2 — Національний парк Глейшер.** Національний парк Глейшер, створений 1910 року, охороняє Північні Скелясті гори вздовж кордону з Канадою: гострі вершини, вирізьблені льодом, висячі долини, водоспади й понад 700 озер. Від Вест-Глейшера маршрут іде вздовж озера Макдональд, найбільшого в парку, долиною струмка Макдональд. Дорога «До Сонця», завершена 1932 року, піднімається Садовою стіною до перевалу Логан на висоті 6646 футів на Великому вододілі. На схід від перевалу вона спускається повз озеро Сент-Мері з островом Дикої Гуски посередині, і гори різко обриваються до рівнин резервації блекфутів.\n\n*Навігація:* з Калиспела на північний схід до Вест-Глейшера, уздовж озера Макдональд і струмка Макдональд, далі через перевал Логан і вниз уздовж озера Сент-Мері. Від Сент-Мері на схід над рівнинами до Кат-Бенка. Висота 9500 футів, щонайменше 2000 футів над парком, як просять карти, і лише в добру погоду; на схід від вододілу чекайте сильного західного вітру й турбулентності. Кат-Бенк має смугу 5300 футів із твердим покриттям на висоті близько 3850 футів."
+      }
+    },
+    {
+      "from": "KCTB",
+      "to": "KHLN",
+      "via": [
+        {
+          "airport": "KCII",
+          "action": "low-pass",
+          "lat": 47.8283,
+          "lon": -112.1683
+        },
+        {
+          "name": {
+            "en": "Gates of the Mountains",
+            "uk": "Ворота Гір"
+          },
+          "lat": 46.83,
+          "lon": -111.94
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Rocky Mountain Front.** South of Cut Bank the plains run up against the Rocky Mountain Front, where the Rockies rise from the prairie in a single wall of limestone reefs, seen all along the right side of this leg. Choteau is a ranching town near the dinosaur nesting site of Egg Mountain, where fossil nests of the duck-billed *Maiasaura* were found in the late 1970s. Further south the Sun and Dearborn rivers come out of the mountains, and the Missouri cuts through a limestone canyon that Meriwether Lewis named the Gates of the Mountains in July 1805. Beyond it lies Helena, the state capital, founded as a gold camp at Last Chance Gulch in 1864.\n\n*Navigation:* fly south from Cut Bank over the plains, keeping the Front to your right, to Choteau for a low pass. Continue south past Augusta to the Missouri at the Gates of the Mountains, then to Helena. Cruise 6,500 ft, rising to 7,500 ft over the hills north of Helena. Helena Regional has a 9,000 ft paved runway and a control tower.",
+        "uk": "**Етап 3 — Скелястий фронт.** На південь від Кат-Бенка рівнини впираються в Скелястий фронт, де Скелясті гори піднімаються з прерії суцільною стіною вапнякових гребенів, видною праворуч упродовж усього етапу. Шото — скотарське містечко біля місця гніздування динозаврів Егг-Маунтін, де наприкінці 1970-х знайшли скам'янілі гнізда качкодзьобих маязаврів. Далі на південь із гір виходять річки Сан і Дірборн, а Міссурі прорізає вапняковий каньйон, який Мерівезер Льюїс у липні 1805 року назвав Воротами Гір. За ним лежить Гелена, столиця штату, що виросла 1864 року із золотокопального табору в ярі Ласт-Ченс.\n\n*Навігація:* на південь від Кат-Бенка над рівнинами, тримаючи фронт праворуч, до Шото на проліт над смугою. Далі на південь повз Огасту до Міссурі біля Воріт Гір, потім до Гелени. Висота 6500 футів, над пагорбами на північ від Гелени — 7500 футів. Аеропорт Гелени має смугу 9000 футів із твердим покриттям і диспетчерську вежу."
+      }
+    },
+    {
+      "from": "KHLN",
+      "to": "9S5",
+      "via": [
+        {
+          "name": {
+            "en": "Canyon Ferry Lake",
+            "uk": "Озеро Каньйон-Феррі"
+          },
+          "lat": 46.48,
+          "lon": -111.53
+        },
+        {
+          "name": {
+            "en": "Missouri Headwaters",
+            "uk": "Витоки Міссурі"
+          },
+          "lat": 45.9272,
+          "lon": -111.4978
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Canyon Ferry and the Missouri headwaters.** South-east of Helena the Missouri is held back by Canyon Ferry Dam into a reservoir some 25 miles long, between the Big Belt Mountains and the Elkhorns. South of Townsend the river winds through open ranch country to Three Forks, where the Jefferson, Madison and Gallatin rivers meet to form the Missouri. Lewis and Clark reached this confluence in July 1805 and named the three rivers after the President, the Secretary of State and the Secretary of the Treasury; it is now a state park. From the headwaters the Missouri flows more than 2,300 miles to the Mississippi.\n\n*Navigation:* fly south-east from Helena to Canyon Ferry Lake and follow it and the Missouri south past Townsend to the Missouri Headwaters, just north-east of the town of Three Forks. Cruise 6,500 ft, 1,500 ft above the towns, with the mountains on both sides. Three Forks has a 5,100 ft paved runway at about 4,100 ft, west of the town.",
+        "uk": "**Етап 4 — Каньйон-Феррі й витоки Міссурі.** На південний схід від Гелени гребля Каньйон-Феррі стримує Міссурі у водосховищі завдовжки близько 25 миль між горами Біг-Белт і Елкгорн. На південь від Таунсенда річка звивається відкритим скотарським краєм до Три-Форкс, де річки Джефферсон, Медісон і Галлатін зливаються в Міссурі. Льюїс і Кларк дісталися цього злиття в липні 1805 року й назвали три річки на честь президента, державного секретаря й міністра фінансів; тепер тут державний парк. Від витоків Міссурі тече понад 2300 миль до Міссісіпі.\n\n*Навігація:* на південний схід від Гелени до озера Каньйон-Феррі, далі вздовж нього й Міссурі на південь повз Таунсенд до витоків Міссурі, трохи на північний схід від містечка Три-Форкс. Висота 6500 футів, 1500 футів над містами, з горами по обидва боки. Три-Форкс має смугу 5100 футів із твердим покриттям на висоті близько 4100 футів, на захід від містечка."
+      }
+    },
+    {
+      "from": "9S5",
+      "to": "KWYS",
+      "via": [
+        {
+          "airport": "KEKS",
+          "action": "low-pass",
+          "lat": 45.2744,
+          "lon": -111.6489
+        },
+        {
+          "name": {
+            "en": "Quake Lake",
+            "uk": "Озеро Квейк"
+          },
+          "lat": 44.8528,
+          "lon": -111.3917,
+          "q": "Q3107167"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Madison valley and Quake Lake.** From Three Forks the route follows the Madison River upstream, south through a broad valley between the Tobacco Root Mountains and the Madison Range, one of the best-known trout rivers in the West. Ennis is a small ranching town in the middle of the valley. Further south the valley narrows into a canyon where, on the night of 17 August 1959, a strong earthquake brought down a whole mountainside. The landslide dammed the Madison and formed Quake Lake, where drowned trees still stand in the water; Hebgen Lake lies just above it. Beyond lies the town of West Yellowstone at the park's west entrance.\n\n*Navigation:* fly south from Three Forks up the Madison valley to Ennis for a low pass, then on up the valley to the canyon, Quake Lake and Hebgen Lake. Cruise 8,500 ft, keeping the Madison Range to your left. West Yellowstone is at about 6,650 ft with an 8,400 ft paved runway and is open in summer only; mind density altitude on take-off.",
+        "uk": "**Етап 5 — Долина Медісон і озеро Квейк.** Від Три-Форкс маршрут іде вгору річкою Медісон — однією з найвідоміших форелевих річок Заходу — на південь широкою долиною між горами Тобакко-Рут і хребтом Медісон. Енніс — невелике скотарське містечко посеред долини. Далі на південь долина звужується в каньйон, де в ніч на 17 серпня 1959 року сильний землетрус обвалив цілий схил гори. Зсув загатив Медісон і утворив озеро Квейк, у воді якого досі стоять затоплені дерева; трохи вище лежить озеро Гебген. За ним — містечко Вест-Єллоустон біля західного входу до парку.\n\n*Навігація:* на південь від Три-Форкс угору долиною Медісон до Енніса на проліт над смугою, далі вгору долиною до каньйону, озера Квейк і озера Гебген. Висота 8500 футів, хребет Медісон ліворуч. Вест-Єллоустон лежить на висоті близько 6650 футів, смуга 8400 футів із твердим покриттям, працює лише влітку; зважайте на висоту за густиною під час зльоту."
+      }
+    },
+    {
+      "from": "KWYS",
+      "to": "KJAC",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Prismatic Spring",
+            "uk": "Велике призматичне джерело"
+          },
+          "lat": 44.5251,
+          "lon": -110.8382
+        },
+        {
+          "name": {
+            "en": "Old Faithful",
+            "uk": "Гейзер Старий Служака"
+          },
+          "lat": 44.4605,
+          "lon": -110.8281
+        },
+        {
+          "name": {
+            "en": "Jackson Lake",
+            "uk": "Озеро Джексон"
+          },
+          "lat": 43.9006,
+          "lon": -110.6739,
+          "q": "Q1589175"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Yellowstone's geysers and the Grand Teton.** Yellowstone, the first national park in the world, created in 1872, lies on a volcanic plateau above a vast magma chamber, with more than half of the world's geysers. East of West Yellowstone the route follows the Firehole River to Midway Geyser Basin, where the Grand Prismatic Spring, the largest hot spring in the United States, shows rings of blue, green and orange, and on to the Upper Geyser Basin and Old Faithful. South of the plateau lies Grand Teton National Park: the Teton Range rises some 7,000 ft straight above Jackson Hole, with the Grand Teton at 13,775 ft, mirrored in Jackson Lake.\n\n*Navigation:* fly east from West Yellowstone along the Firehole River to Grand Prismatic and Old Faithful, then south over the plateau past Lewis Lake to Jackson Lake, keeping the Tetons to your right. Stay at least 2,000 ft above the parks' surface as the charts ask: cruise 10,500 ft. Jackson Hole has a 6,300 ft paved runway at about 6,450 ft inside the park, with a control tower and noise-abatement procedures.",
+        "uk": "**Етап 6 — Гейзери Єллоустону й Ґранд-Тітон.** Єллоустон, перший у світі національний парк, створений 1872 року, лежить на вулканічному плато над величезною магматичною камерою, і тут зосереджено понад половину гейзерів світу. На схід від Вест-Єллоустона маршрут іде вздовж річки Файргол до гейзерного басейну Мідвей, де Велике призматичне джерело, найбільше гаряче джерело США, сяє кільцями блакитного, зеленого й помаранчевого кольору, і далі до Верхнього гейзерного басейну й Старого Служаки. На південь від плато — національний парк Ґранд-Тітон: хребет Тітон здіймається приблизно на 7000 футів просто над долиною Джексон-Гол, а вершина Ґранд-Тітон заввишки 13 775 футів віддзеркалюється в озері Джексон.\n\n*Навігація:* на схід від Вест-Єллоустона вздовж річки Файргол до Великого призматичного джерела й Старого Служаки, далі на південь над плато повз озеро Льюїс до озера Джексон, тримаючи Тітон праворуч. Тримайтеся щонайменше 2000 футів над поверхнею парків, як просять карти: висота 10 500 футів. Аеропорт Джексон-Гол лежить усередині парку на висоті близько 6450 футів, смуга 6300 футів із твердим покриттям, диспетчерська вежа й процедури зниження шуму."
+      }
+    },
+    {
+      "from": "KJAC",
+      "to": "KCOD",
+      "via": [
+        {
+          "name": {
+            "en": "Yellowstone Lake",
+            "uk": "Озеро Єллоустон"
+          },
+          "lat": 44.4667,
+          "lon": -110.3667,
+          "q": "Q923693"
+        },
+        {
+          "name": {
+            "en": "Buffalo Bill Dam",
+            "uk": "Гребля Баффало Білла"
+          },
+          "lat": 44.5016,
+          "lon": -109.1832
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Yellowstone Lake and the Absaroka.** North of Jackson Hole the route passes the Oxbow Bend of the Snake River and climbs back onto the Yellowstone plateau to Yellowstone Lake, one of the largest high-altitude lakes in North America, at about 7,730 ft, with the geysers of West Thumb on its shore. East of the lake the road crosses the Absaroka Range by Sylvan Pass and descends the valley of the North Fork of the Shoshone. At its mouth the Buffalo Bill Dam, finished in 1910 and among the first high concrete dams in the country, holds back a reservoir below Rattlesnake Mountain. Cody, founded in 1896 by William F. \"Buffalo Bill\" Cody, lies just beyond.\n\n*Navigation:* fly north from Jackson along Jackson Lake and the Snake River to the south shore of Yellowstone Lake, then east across the Absaroka by Sylvan Pass (8,530 ft) and down the North Fork of the Shoshone to the dam and Cody. Cruise 11,500 ft, only in good weather. Cody has an 8,300 ft paved runway at about 5,100 ft; expect strong westerly winds off the mountains.",
+        "uk": "**Етап 7 — Озеро Єллоустон і хребет Абсарока.** На північ від Джексон-Гола маршрут минає вигин Оксбоу річки Снейк і знову піднімається на плато Єллоустону до озера Єллоустон — одного з найбільших високогірних озер Північної Америки, на висоті близько 7730 футів, з гейзерами Вест-Тамб на березі. На схід від озера дорога перетинає хребет Абсарока перевалом Сильван і спускається долиною Північного рукава річки Шошоні. Біля виходу з долини гребля Баффало Білла, завершена 1910 року й одна з перших високих бетонних гребель країни, стримує водосховище під горою Реттлснейк. Відразу за ним лежить Коді, засноване 1896 року Вільямом Ф. Коді — «Баффало Біллом».\n\n*Навігація:* на північ від Джексона вздовж озера Джексон і річки Снейк до південного берега озера Єллоустон, далі на схід через хребет Абсарока перевалом Сильван (8530 футів) і вниз Північним рукавом Шошоні до греблі й Коді. Висота 11 500 футів, лише в добру погоду. Коді має смугу 8300 футів із твердим покриттям на висоті близько 5100 футів; чекайте сильного західного вітру з гір."
+      }
+    },
+    {
+      "from": "KCOD",
+      "to": "KSHR",
+      "via": [
+        {
+          "airport": "KGEY",
+          "action": "low-pass",
+          "lat": 44.5179,
+          "lon": -108.083
+        },
+        {
+          "name": {
+            "en": "Medicine Wheel",
+            "uk": "Медичне колесо Бігхорн"
+          },
+          "lat": 44.8262,
+          "lon": -107.9216
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Bighorn Basin and the Bighorn Mountains.** East of Cody the route crosses the Bighorn Basin, a dry country of badlands, irrigated fields and oil wells ringed by mountains. Greybull, on the Bighorn River, has long been a base for aerial firefighting: large piston airtankers flew from its airport for decades. East of the basin the Bighorn Mountains rise to over 13,000 ft at Cloud Peak in the south. On a high ridge near the northern end, at about 9,640 ft, lies the Medicine Wheel, a circle of stones with 28 spokes built by Native peoples and still a sacred site. Beyond the crest the land drops steeply to the plains and the town of Sheridan.\n\n*Navigation:* fly east from Cody across the basin to Greybull for a low pass, then climb north-east over the Bighorns along US 14A past the Medicine Wheel, keeping Cloud Peak far to your right. Descend over the eastern slope to Sheridan. Cruise 11,500 ft over the range, only in good weather, and expect downdraughts in the lee. Sheridan County has an 8,300 ft paved runway at about 4,000 ft.",
+        "uk": "**Етап 8 — Басейн Бігхорн і гори Бігхорн.** На схід від Коді маршрут перетинає басейн Бігхорн — сухий край бедлендів, зрошуваних полів і нафтових свердловин, оточений горами. Грейбул на річці Бігхорн довго був базою авіаційного гасіння пожеж: великі поршневі літаки-танкери десятиліттями літали з його аеродрому. На схід від басейну гори Бігхорн піднімаються понад 13 000 футів на піку Клауд на півдні. На високому гребені біля їхнього північного краю, на висоті близько 9640 футів, лежить Медичне колесо — коло з каменів із 28 «спицями», викладене корінними народами й досі священне місце. За гребенем земля круто спадає до рівнин і міста Шерідан.\n\n*Навігація:* на схід від Коді через басейн до Грейбула на проліт над смугою, далі набирайте висоту на північний схід над Бігхорном уздовж шосе US 14A повз Медичне колесо, залишаючи пік Клауд далеко праворуч. Знижуйтеся над східним схилом до Шерідана. Висота 11 500 футів над хребтом, лише в добру погоду; із підвітряного боку чекайте низхідних потоків. Аеропорт округу Шерідан має смугу 8300 футів із твердим покриттям на висоті близько 4000 футів."
+      }
+    },
+    {
+      "from": "KSHR",
+      "to": "KGCC",
+      "via": [
+        {
+          "name": {
+            "en": "Fort Phil Kearny",
+            "uk": "Форт Філ-Карні"
+          },
+          "lat": 44.5297,
+          "lon": -106.8276
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Bozeman Trail and the Powder River country.** South of Sheridan, along the foot of the Bighorns, ran the Bozeman Trail to the Montana goldfields. Fort Phil Kearny was built beside it in 1866 and abandoned two years later, after the wars with the Lakota and their allies; its site is now a state historic site. East of the mountains the land opens into the Powder River Basin, a rolling grassland of cattle ranches, creeks lined with cottonwoods and, in recent decades, large open-pit coal mines. Gillette, in the middle of the basin, grew up as a coal and energy town.\n\n*Navigation:* fly south-east from Sheridan along the foot of the Bighorns to the site of Fort Phil Kearny near Story, then east across the Powder River Basin, crossing the Powder River, to Gillette. Cruise 6,500 ft, 1,500 ft above the towns. Gillette–Campbell County has a 7,500 ft paved runway at about 4,400 ft, north of the town.",
+        "uk": "**Етап 9 — Боузменська стежка й край Паудер-Рівер.** На південь від Шерідана, біля підніжжя Бігхорну, пролягала Боузменська стежка до золотих копалень Монтани. Форт Філ-Карні збудували біля неї 1866 року й покинули через два роки, після воєн із лакота та їхніми союзниками; тепер на його місці державна історична пам'ятка. На схід від гір відкривається басейн Паудер-Рівер — хвиляста прерія скотарських ранчо, струмків, обсаджених тополями, а в останні десятиліття й великих вугільних кар'єрів. Джиллет посеред басейну виріс як місто вугілля й енергетики.\n\n*Навігація:* на південний схід від Шерідана вздовж підніжжя Бігхорну до місця форту Філ-Карні біля селища Сторі, далі на схід через басейн Паудер-Рівер, перетинаючи саму річку, до Джиллета. Висота 6500 футів, 1500 футів над містами. Аеропорт Джиллет–округ Кемпбелл має смугу 7500 футів із твердим покриттям на висоті близько 4400 футів, на північ від міста."
+      }
+    },
+    {
+      "from": "KGCC",
+      "to": "KSPF",
+      "via": [
+        {
+          "name": {
+            "en": "Devils Tower",
+            "uk": "Башта Диявола"
+          },
+          "lat": 44.5903,
+          "lon": -104.7153,
+          "q": "Q306201"
+        },
+        {
+          "airport": "W43",
+          "action": "low-pass",
+          "lat": 44.6629,
+          "lon": -104.5678
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Devils Tower.** East of Gillette the plains rise into the forested hills of north-eastern Wyoming, and above the Belle Fourche River stands Devils Tower, a column of igneous rock with fluted sides that rises about 867 ft from its base. Sacred to many Plains peoples, it became the first US national monument in 1906. In October 1941 the parachutist George Hopkins jumped onto its summit as a stunt; the rope dropped for his descent landed out of reach, and he spent six days on top before climbers reached him. The small airfield at Hulett lies just north-east of the tower. Beyond it the route crosses into South Dakota at the northern edge of the Black Hills.\n\n*Navigation:* fly north-east from Gillette to Devils Tower, circling it at a respectful distance, then to Hulett for a low pass. Continue east over the hills to Spearfish. Cruise 6,500 ft, at least 2,000 ft above the monument. Black Hills Airport–Clyde Ice Field, named after a South Dakota pioneer pilot, has a 6,400 ft paved runway at about 3,900 ft, east of Spearfish.",
+        "uk": "**Етап 10 — Башта Диявола.** На схід від Джиллета рівнини піднімаються в лісисті пагорби північно-східного Вайомінгу, і над річкою Белл-Фурш постає Башта Диявола — колона магматичної породи з рифленими боками, що здіймається приблизно на 867 футів над своєю основою. Священна для багатьох народів Великих рівнин, 1906 року вона стала першою національною пам'яткою США. У жовтні 1941 року парашутист Джордж Гопкінс заради трюку стрибнув на її вершину; скинута для спуску мотузка впала поза його досяжністю, і він провів нагорі шість днів, доки до нього не дісталися альпіністи. Невеликий аеродром Г'юлетт лежить трохи на північний схід від башти. За ним маршрут перетинає кордон Південної Дакоти на північному краю Чорних пагорбів.\n\n*Навігація:* на північний схід від Джиллета до Башти Диявола, обійдіть її на шанобливій відстані, далі до Г'юлетта на проліт над смугою. Потім на схід над пагорбами до Спірфіша. Висота 6500 футів, щонайменше 2000 футів над пам'яткою. Аеропорт Блек-Гіллс–Клайд-Айс-Філд, названий на честь піонера авіації Південної Дакоти, має смугу 6400 футів із твердим покриттям на висоті близько 3900 футів, на схід від Спірфіша."
+      }
+    },
+    {
+      "from": "KSPF",
+      "to": "KCUT",
+      "via": [
+        {
+          "name": {
+            "en": "Deadwood",
+            "uk": "Дедвуд"
+          },
+          "lat": 44.3767,
+          "lon": -103.7296
+        },
+        {
+          "name": {
+            "en": "Mount Rushmore",
+            "uk": "Гора Рашмор"
+          },
+          "lat": 43.8789,
+          "lon": -103.4592,
+          "q": "Q83497"
+        },
+        {
+          "name": {
+            "en": "Crazy Horse Memorial",
+            "uk": "Меморіал Шаленого Коня"
+          },
+          "lat": 43.8366,
+          "lon": -103.6236
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Black Hills and Mount Rushmore.** South of Spearfish the route enters the Black Hills, a dome of granite and pine forest rising from the plains. Deadwood, in a narrow gulch, began as a gold-rush camp in 1876. Further south the hills climb to Black Elk Peak, at 7,244 ft the highest point in South Dakota, and beside it Mount Rushmore, where the 60-ft faces of four presidents were carved into the granite between 1927 and 1941. A few miles west, the Crazy Horse Memorial, begun in 1948, is still being carved out of a mountain. East of here, near Rapid City, lies the Stratobowl, from where the balloon *Explorer II* rose to a record altitude in 1935.\n\n*Navigation:* fly south-east from Spearfish to Deadwood, then south over the hills, keeping Black Elk Peak to your right, to Mount Rushmore and the Crazy Horse Memorial. Stay at least 2,000 ft above the memorials and the forest. Cruise 8,500 ft. Custer County has a 5,500 ft paved runway at about 5,600 ft among the pines south-east of Custer; mind density altitude on warm days.",
+        "uk": "**Етап 11 — Чорні пагорби й гора Рашмор.** На південь від Спірфіша маршрут входить у Чорні пагорби — гранітний купол, вкритий сосновим лісом, що піднімається з рівнин. Дедвуд у вузькому яру виник як табір золотої лихоманки 1876 року. Далі на південь пагорби піднімаються до піку Блек-Елк, 7244 фути, найвищої точки Південної Дакоти, а поруч — гора Рашмор, де між 1927 і 1941 роками в граніті вирізьбили 60-футові обличчя чотирьох президентів. За кілька миль на захід із гори досі вирізьблюють Меморіал Шаленого Коня, розпочатий 1948 року. Східніше, біля Рапід-Сіті, лежить Стратокотловина, звідки 1935 року аеростат «Explorer II» піднявся на рекордну висоту.\n\n*Навігація:* на південний схід від Спірфіша до Дедвуда, далі на південь над пагорбами, залишаючи пік Блек-Елк праворуч, до гори Рашмор і Меморіалу Шаленого Коня. Тримайтеся щонайменше 2000 футів над меморіалами й лісом. Висота 8500 футів. Аеропорт округу Кастер має смугу 5500 футів із твердим покриттям на висоті близько 5600 футів серед сосен на південний схід від Кастера; у теплі дні зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "KCUT",
+      "to": "KLSK",
+      "via": [
+        {
+          "name": {
+            "en": "Wind Cave National Park",
+            "uk": "Національний парк Вінд-Кейв"
+          },
+          "lat": 43.556,
+          "lon": -103.478
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Wind Cave and the southern Black Hills.** South of Custer the pine hills give way to rolling prairie in Wind Cave National Park, created in 1903 as the first national park anywhere to protect a cave. Beneath it runs one of the longest caves in the world, known for its delicate boxwork formations; above it bison, elk and prairie dogs live on the grassland. Further south lies the town of Hot Springs, where the bones of dozens of mammoths were found in an ancient sinkhole in 1974. Then the hills end, and the route crosses the Cheyenne River and the open plains into Wyoming to Lusk, a ranching town near the old stage road from Cheyenne to the Deadwood goldfields.\n\n*Navigation:* depart Custer to the south-east over Wind Cave National Park, at least 2,000 ft above the park, then turn south-west over the plains to Lusk. Cruise 7,500 ft over the hills and 6,500 ft over the plains. Lusk has a paved runway of about 5,050 ft at an elevation near 5,000 ft.",
+        "uk": "**Етап 12 — Вінд-Кейв і південь Чорних пагорбів.** На південь від Кастера соснові пагорби поступаються хвилястим преріям національного парку Вінд-Кейв, створеного 1903 року, — першого у світі національного парку, що охороняє печеру. Під ним тягнеться одна з найдовших печер світу, відома тонкими сітчастими натічними утвореннями, а нагорі на луках живуть бізони, олені вапіті й лучні собачки. Далі на південь лежить містечко Гот-Спрінгс, де 1974 року в давній карстовій лійці знайшли кістки десятків мамонтів. Потім пагорби закінчуються, і маршрут перетинає річку Шайєнн і відкриті рівнини Вайомінгу до Ласка — скотарського містечка біля старої поштової дороги від Шайєнна до золотих копалень Дедвуда.\n\n*Навігація:* вилітайте з Кастера на південний схід над національним парком Вінд-Кейв, щонайменше на 2000 футів над парком, тоді поверніть на південний захід над рівнинами до Ласка. Над пагорбами — 7500 футів, над рівнинами — 6500. Ласк має смугу з твердим покриттям близько 5050 футів на висоті близько 5000 футів."
+      }
+    },
+    {
+      "from": "KLSK",
+      "to": "KEAN",
+      "via": [
+        {
+          "name": {
+            "en": "Fort Laramie",
+            "uk": "Форт Ларамі"
+          },
+          "lat": 42.2128,
+          "lon": -104.5578
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Fort Laramie and the North Platte.** South of Lusk open grassland and low buttes lead to the valley of the North Platte, the highway of the emigrant trails. Fort Laramie began as a fur-trading post in 1834 and became an army post in 1849, the most important stop on the Oregon Trail between the Missouri and the mountains; many of its buildings have been restored. Upstream, near Guernsey, the wagon wheels cut ruts several feet deep into the soft sandstone, and emigrants carved their names into the face of Register Cliff. Wheatland, the destination, lies among irrigated farms at the foot of the Laramie Mountains.\n\n*Navigation:* fly south from Lusk to the North Platte at Fort Laramie, then west up the valley past Guernsey and south-west to Wheatland. Cruise 6,500 ft; check for active military airspace around Camp Guernsey. Wheatland's Phifer Airfield has a paved runway of about 5,900 ft at an elevation near 4,800 ft.",
+        "uk": "**Етап 13 — Форт Ларамі й Норт-Платт.** На південь від Ласка відкриті луки й невисокі останці ведуть до долини Норт-Платт — головної дороги переселенських шляхів. Форт Ларамі виник 1834 року як факторія торгівців хутром, а 1849 року став армійським постом і найважливішою зупинкою Орегонського шляху між Міссурі й горами; багато його будівель відновлено. Вище за течією, біля Гернзі, колеса возів вибили в м'якому пісковику колії завглибшки кілька футів, а переселенці вирізали свої імена на скелі Реджистер-Кліфф. Вітленд, куди ви летите, лежить серед зрошуваних ферм біля підніжжя гір Ларамі.\n\n*Навігація:* летіть на південь від Ласка до Норт-Платт біля форту Ларамі, тоді на захід долиною повз Гернзі й на південний захід до Вітленда. Крейсерська висота 6500 футів; перевірте, чи не діють військові зони довкола Кемп-Гернзі. Летовище Файфер у Вітленді має смугу з твердим покриттям близько 5900 футів на висоті близько 4800 футів."
+      }
+    },
+    {
+      "from": "KEAN",
+      "to": "KCPR",
+      "via": [
+        {
+          "name": {
+            "en": "Laramie Peak",
+            "uk": "Пік Ларамі"
+          },
+          "lat": 42.2697,
+          "lon": -105.4436
+        },
+        {
+          "airport": "KDGW",
+          "action": "low-pass",
+          "lat": 42.7972,
+          "lon": -105.3858
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Laramie Peak and Casper.** West of Wheatland rise the Laramie Mountains, crowned by Laramie Peak, 10,272 ft, the first high summit of the Rockies the emigrants saw on the trail; it stayed in view for days as their wagons followed the river. North of the range the route returns to the North Platte at Douglas, a ranching town that hosts the Wyoming State Fair, and follows the river west to Casper. The city grew up where the emigrant trails crossed the North Platte by ferry and later by bridge; Fort Caspar, rebuilt on the site of the old bridge station, recalls those years, and the oil fields to the north made Casper a centre of Wyoming's oil industry.\n\n*Navigation:* fly north-west from Wheatland with Laramie Peak off your left wing, then north to a low pass over Douglas and west along the North Platte to Casper. Cruise 10,500 ft near the peak and 7,500 ft afterwards. Casper/Natrona County has long paved runways, the main one about 10,200 ft, at an elevation near 5,350 ft; call the tower early.",
+        "uk": "**Етап 14 — Пік Ларамі й Каспер.** На захід від Вітленда здіймаються гори Ларамі, увінчані піком Ларамі заввишки 10 272 фути, — першою високою вершиною Скелястих гір, яку переселенці бачили на шляху; вона днями стояла перед очима, поки фургони йшли вздовж річки. На північ від хребта маршрут повертається до Норт-Платт біля Дугласа — скотарського містечка, де проходить ярмарок штату Вайомінг, — і йде річкою на захід до Каспера. Місто виросло там, де переселенські шляхи перетинали Норт-Платт поромом, а згодом мостом; про ті роки нагадує форт Каспар, відбудований на місці старої мостової станції, а нафтові родовища на півночі зробили Каспер центром нафтової промисловості Вайомінгу.\n\n*Навігація:* летіть на північний захід від Вітленда, лишаючи пік Ларамі ліворуч, тоді на північ — низько над Дугласом — і на захід уздовж Норт-Платт до Каспера. Біля піку — 10 500 футів, далі 7500. Аеропорт Каспера має довгі смуги з твердим покриттям, головна — близько 10 200 футів, на висоті близько 5350 футів; виходьте на зв'язок із вежею заздалегідь."
+      }
+    },
+    {
+      "from": "KCPR",
+      "to": "KLND",
+      "via": [
+        {
+          "name": {
+            "en": "Independence Rock",
+            "uk": "Скеля Незалежності"
+          },
+          "lat": 42.4936,
+          "lon": -107.1317
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Independence Rock and the Sweetwater.** South-west of Casper the trail left the North Platte and crossed dry sagebrush country to the Sweetwater River. Independence Rock, a granite dome standing alone in the valley, was reached by many wagon trains around the Fourth of July, which gave it its name; thousands of emigrants carved or painted their names on it, and it became known as the Register of the Desert. A few miles west the Sweetwater cuts through a granite ridge in the narrow gorge of Devil's Gate. The route follows the river west past Split Rock towards the Wind River Range, whose snowy peaks fill the horizon, to Lander at the foot of the mountains.\n\n*Navigation:* depart Casper to the south-west over the sagebrush to Independence Rock and Devil's Gate, then west along the Sweetwater and north-west to Lander. Cruise 8,500 ft. Lander's Hunt Field has a paved runway of about 5,100 ft at an elevation near 5,600 ft; expect gusty winds off the Wind River Range in the afternoon.",
+        "uk": "**Етап 15 — Скеля Незалежності й Світвотер.** На південний захід від Каспера шлях залишав Норт-Платт і перетинав суху полинову рівнину до річки Світвотер. Скелі Незалежності — самотнього гранітного купола посеред долини — багато валок досягали близько Четвертого липня, звідси й назва; тисячі переселенців вирізали або намалювали на ній свої імена, і її прозвали Реєстром пустелі. За кілька миль на захід Світвотер прорізає гранітний гребінь вузькою ущелиною Девілз-Гейт. Маршрут іде річкою на захід повз Спліт-Рок до хребта Вінд-Рівер, чиї засніжені вершини заповнюють обрій, і до Лендера біля підніжжя гір.\n\n*Навігація:* вилітайте з Каспера на південний захід над полиновою рівниною до скелі Незалежності й Девілз-Гейт, тоді на захід уздовж Світвотер і на північний захід до Лендера. Крейсерська висота 8500 футів. Летовище Гант-Філд у Лендері має смугу з твердим покриттям близько 5100 футів на висоті близько 5600 футів; по обіді чекайте поривчастого вітру з хребта Вінд-Рівер."
+      }
+    },
+    {
+      "from": "KLND",
+      "to": "KEMM",
+      "via": [
+        {
+          "name": {
+            "en": "South Pass",
+            "uk": "Південний перевал"
+          },
+          "lat": 42.36,
+          "lon": -108.92
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — South Pass and the Green River country.** South of Lander the route climbs to South Pass, a broad, almost flat sagebrush saddle at the southern end of the Wind River Range, where the Oregon, California and Mormon trails crossed the Continental Divide; hundreds of thousands of emigrants passed here in the middle of the 19th century. Nearby lie the old gold-mining towns of South Pass City and Atlantic City. West of the pass the land drains to the Green River, a wide, empty basin of buttes and badlands crossed by the trail cut-offs. Kemmerer, a coal-mining town in the hills to the south-west, is where James Cash Penney opened his first store in 1902.\n\n*Navigation:* fly south from Lander with the Wind River Range on your right, cross South Pass at 9,500 ft and continue south-west over the Green River basin to Kemmerer. There are few landmarks, so follow your heading carefully. Kemmerer has a paved runway of about 8,200 ft at an elevation near 7,300 ft: work out the density altitude before landing and especially before take-off.",
+        "uk": "**Етап 16 — Південний перевал і край Грін-Рівер.** На південь від Лендера маршрут піднімається до Південного перевалу — широкої, майже пласкої полинової сідловини на південному краю хребта Вінд-Рівер, де Орегонський, Каліфорнійський і Мормонський шляхи перетинали Великий вододіл; у середині XIX століття тут пройшли сотні тисяч переселенців. Поруч лежать старі золотокопські містечка Саут-Пасс-Сіті й Атлантик-Сіті. На захід від перевалу земля спадає до Грін-Рівер — широкого безлюдного басейну останців і бедлендів, який перетинали скорочені відгалуження шляху. Кеммерер — вугільне містечко в пагорбах на південному заході, де 1902 року Джеймс Кеш Пенні відкрив свою першу крамницю.\n\n*Навігація:* летіть на південь від Лендера, тримаючи хребет Вінд-Рівер праворуч, перетніть Південний перевал на 9500 футах і летіть далі на південний захід над басейном Грін-Рівер до Кеммерера. Орієнтирів мало, тож уважно тримайте курс. Кеммерер має смугу з твердим покриттям близько 8200 футів на висоті близько 7300 футів: розрахуйте висоту за густиною перед посадкою, а надто перед зльотом."
+      }
+    },
+    {
+      "from": "KEMM",
+      "to": "KPIH",
+      "via": [
+        {
+          "name": {
+            "en": "Fossil Butte National Monument",
+            "uk": "Національна пам'ятка Фосил-Б'ют"
+          },
+          "lat": 41.8556,
+          "lon": -110.7636
+        },
+        {
+          "name": {
+            "en": "Soda Springs",
+            "uk": "Сода-Спрінгс"
+          },
+          "lat": 42.654,
+          "lon": -111.604
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Fossil Butte, the Bear River and Soda Springs.** Just west of Kemmerer stands Fossil Butte, whose layered cliffs hold the beds of an ancient lake with some of the best-preserved fossil fish in the world; it has been a national monument since 1972. The route crosses the Bear River valley near Cokeville into Idaho. At Soda Springs carbonated springs bubble from the ground; the emigrants stopped here to drink from what they called Beer Springs, and today a geyser, released by drilling in 1937, erupts on a timer in the middle of town. Beyond the hills lies Pocatello on the Portneuf River; Fort Hall, founded in 1834 and a major stop on the Oregon Trail, stood on the Snake River to the north.\n\n*Navigation:* fly west past Fossil Butte, cross the Bear River and fly north-west to Soda Springs, then west over the hills to Pocatello. Cruise 9,500 ft; the ridges on the way reach about 9,000 ft. Pocatello Regional has a paved runway of about 9,050 ft at an elevation near 4,450 ft, with a tower.",
+        "uk": "**Етап 17 — Фосил-Б'ют, Беар-Рівер і Сода-Спрінгс.** Одразу на захід від Кеммерера стоїть Фосил-Б'ют, чиї шаруваті урвища зберігають відклади давнього озера з одними з найкраще збережених викопних риб у світі; з 1972 року це національна пам'ятка. Маршрут перетинає долину річки Беар біля Коквілла й входить в Айдахо. У Сода-Спрінгс із землі б'ють газовані джерела; переселенці зупинялися тут пити з того, що вони назвали Пивними джерелами, а нині посеред міста за таймером вивергається гейзер, що вирвався назовні під час буріння 1937 року. За пагорбами лежить Покателло на річці Портньоф; на північ від нього, на річці Снейк, стояв форт Голл, заснований 1834 року, — важлива зупинка Орегонського шляху.\n\n*Навігація:* летіть на захід повз Фосил-Б'ют, перетніть річку Беар і летіть на північний захід до Сода-Спрінгс, тоді на захід над пагорбами до Покателло. Крейсерська висота 9500 футів: гребені на шляху сягають близько 9000 футів. Аеропорт Покателло має смугу з твердим покриттям близько 9050 футів на висоті близько 4450 футів і вежу."
+      }
+    },
+    {
+      "from": "KPIH",
+      "to": "KAOC",
+      "via": [
+        {
+          "name": {
+            "en": "Big Southern Butte",
+            "uk": "Біг-Саутерн-Б'ют"
+          },
+          "lat": 43.396,
+          "lon": -113.025
+        },
+        {
+          "name": {
+            "en": "Craters of the Moon",
+            "uk": "Кратери Місяця"
+          },
+          "lat": 43.4167,
+          "lon": -113.5167
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — The Snake River Plain and Craters of the Moon.** North-west of Pocatello the route crosses the Snake River and the wide lava plain beyond it. Big Southern Butte, a volcanic dome rising some 2,500 ft above the plain, was a landmark for the emigrants on Goodale's Cutoff. Across the plain to the east spreads the Idaho National Laboratory, where the EBR-I reactor produced the first electricity from nuclear power on 20 December 1951; in 1955 nearby Arco became the first town lit by nuclear power. West of Arco lies Craters of the Moon, a field of black lava flows, cinder cones and lava tubes, a national monument since 1924, where Apollo astronauts came to study volcanic geology in 1969.\n\n*Navigation:* fly north-west from Pocatello over the Snake River and the plain, pass Big Southern Butte, then fly west to Craters of the Moon and north-east to Arco. Cruise 7,500 ft, and check the airspace over the Idaho National Laboratory before departure. Arco-Butte County has a paved runway of about 6,600 ft at an elevation near 5,300 ft.",
+        "uk": "**Етап 18 — Рівнина Снейк і Кратери Місяця.** На північний захід від Покателло маршрут перетинає річку Снейк і широку лавову рівнину за нею. Біг-Саутерн-Б'ют — вулканічний купол, що здіймається приблизно на 2500 футів над рівниною, — був орієнтиром для переселенців на відгалуженні Ґудейла. На схід через рівнину розкинулася Національна лабораторія Айдахо, де 20 грудня 1951 року реактор EBR-I вперше виробив електрику з ядерної енергії; 1955 року сусіднє Арко стало першим містом, яке освітлювала атомна енергія. На захід від Арко лежать Кратери Місяця — поле чорних лавових потоків, шлакових конусів і лавових тунелів, національна пам'ятка з 1924 року, куди 1969 року приїздили вивчати вулканічну геологію астронавти «Аполлона».\n\n*Навігація:* летіть на північний захід від Покателло над річкою Снейк і рівниною, минайте Біг-Саутерн-Б'ют, тоді на захід до Кратерів Місяця й на північний схід до Арко. Крейсерська висота 7500 футів; перед вильотом перевірте повітряний простір над Національною лабораторією Айдахо. Аеропорт Арко має смугу з твердим покриттям близько 6600 футів на висоті близько 5300 футів."
+      }
+    },
+    {
+      "from": "KAOC",
+      "to": "KSMN",
+      "via": [
+        {
+          "airport": "U62",
+          "action": "low-pass",
+          "lat": 43.91,
+          "lon": -113.6024
+        },
+        {
+          "name": {
+            "en": "Borah Peak",
+            "uk": "Пік Бора"
+          },
+          "lat": 44.1374,
+          "lon": -113.7811
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Borah Peak and the Pahsimeroi.** North of Arco the route enters the valley of the Big Lost River between the Lost River Range and the White Knob Mountains. Mackay is a small old copper-mining town; above it the Lost River Range rises steeply to Borah Peak, 12,662 ft, the highest mountain in Idaho. In October 1983 a strong earthquake here raised the range and left a fresh fault scarp several feet high along its foot, still clearly visible from the air. Beyond Borah the route crosses the low northern end of the range into the Pahsimeroi valley and follows it north to the Salmon River and the town of Salmon in the Lemhi valley, the homeland of the Lemhi Shoshone, Sacagawea's people.\n\n*Navigation:* fly north up the Big Lost River valley to a low pass over Mackay, keeping Borah Peak on your right, then cross into the Pahsimeroi near Doublespring Pass and follow the valley north to Salmon. Cruise 10,500 ft: the ridges on both sides rise above 11,000 ft, so stay over the valleys and turn back in cloud. Lemhi County Airport has a paved runway of about 5,500 ft at an elevation near 4,000 ft, with mountains all around.",
+        "uk": "**Етап 19 — Пік Бора й Пасімероі.** На північ від Арко маршрут входить у долину річки Біг-Лост між хребтом Лост-Рівер і горами Вайт-Ноб. Маккей — невелике старе містечко мідних копалень; над ним хребет Лост-Рівер круто здіймається до піку Бора заввишки 12 662 фути — найвищої гори Айдахо. У жовтні 1983 року сильний землетрус підняв тут хребет і залишив уздовж його підніжжя свіжий уступ розлому заввишки кілька футів, який і досі добре видно з повітря. За Борою маршрут перетинає низький північний край хребта в долину Пасімероі й іде нею на північ до річки Салмон і містечка Салмон у долині Лемгай — батьківщині лемгайських шошонів, народу Сакагавеї.\n\n*Навігація:* летіть на північ долиною Біг-Лост і пройдіть низько над Маккеєм, тримаючи пік Бора праворуч, тоді перейдіть у долину Пасімероі біля перевалу Даблспрінг і летіть нею на північ до Салмона. Крейсерська висота 10 500 футів: гребені обабіч вищі за 11 000 футів, тож тримайтеся над долинами, а в хмарах повертайте назад. Аеропорт округу Лемгай має смугу з твердим покриттям близько 5500 футів на висоті близько 4000 футів, з горами довкола."
+      }
+    },
+    {
+      "from": "KSMN",
+      "to": "6S5",
+      "via": [
+        {
+          "name": {
+            "en": "Lost Trail Pass",
+            "uk": "Перевал Лост-Трейл"
+          },
+          "lat": 45.6936,
+          "lon": -113.9386
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Lost Trail Pass and the Bitterroot.** North of Salmon the river winds through a narrowing valley to North Fork, where it turns west into its deep canyon, the River of No Return. The route climbs on north to Lost Trail Pass on the Idaho–Montana border. In September 1805 the Lewis and Clark expedition struggled over the mountains near here and came down into the Bitterroot valley, where they met the Salish people. The valley below is long and green, with the jagged Bitterroot Range to the west and the rounded Sapphire Mountains to the east. Hamilton, its main town, is home to the Rocky Mountain Laboratories, founded to fight Rocky Mountain spotted fever, and to the mansion of the copper magnate Marcus Daly.\n\n*Navigation:* follow the Salmon River north to North Fork, then climb along US 93 to Lost Trail Pass, crossing at 9,500 ft, and descend the Bitterroot valley to Hamilton. Keep clear of the high ridges and their downdrafts on either side of the pass. Ravalli County Airport has a paved runway of about 4,200 ft at an elevation near 3,650 ft.",
+        "uk": "**Етап 20 — Перевал Лост-Трейл і Біттеррут.** На північ від Салмона річка в'ється звужуваною долиною до Норт-Форку, де повертає на захід у свій глибокий каньйон — Ріку, з якої не повертаються. Маршрут піднімається далі на північ до перевалу Лост-Трейл на межі Айдахо й Монтани. У вересні 1805 року експедиція Льюїса й Кларка насилу перебралася через гори неподалік і спустилася в долину Біттеррут, де зустріла народ селіш. Долина внизу довга й зелена, із зубчастим хребтом Біттеррут на заході й округлими горами Сапфір на сході. У Гамільтоні, її головному місті, працюють Лабораторії Скелястих гір, засновані для боротьби з плямистою гарячкою Скелястих гір, і стоїть маєток мідного магната Маркуса Дейлі.\n\n*Навігація:* ідіть уздовж річки Салмон на північ до Норт-Форку, тоді набирайте висоту вздовж траси US 93 до перевалу Лост-Трейл, перетинайте його на 9500 футах і знижуйтеся долиною Біттеррут до Гамільтона. Тримайтеся далі від високих гребенів обабіч перевалу та їхніх низхідних потоків. Аеропорт округу Раваллі має смугу з твердим покриттям близько 4200 футів на висоті близько 3650 футів."
+      }
+    },
+    {
+      "from": "6S5",
+      "to": "KMSO",
+      "via": [
+        {
+          "airport": "32S",
+          "action": "low-pass",
+          "lat": 46.5251,
+          "lon": -114.0528
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Stevensville and back to Missoula.** A short last leg down the Bitterroot valley. Stevensville grew up around St. Mary's Mission, founded by Jesuit missionaries among the Salish in 1841 and often called the first permanent settlement in Montana; the trading post of Fort Owen stood nearby. The Bitterroot Range rises sharply to the west, cut by deep glacial canyons, the Sapphire Mountains roll to the east, and the valley floor is a patchwork of hay fields and ranches along the winding river. At its northern end the valley opens into the Missoula basin, where the loop closes at the home airport of the smokejumpers.\n\n*Navigation:* fly north along the Bitterroot River to a low pass over Stevensville, then on down the valley to Missoula, calling Missoula tower early. Cruise 5,500 ft, at least 1,500 ft above the towns. Missoula International has a paved runway of about 9,500 ft; watch for firefighting aircraft in summer.",
+        "uk": "**Етап 21 — Стівенсвілл і назад до Мізули.** Короткий останній етап униз долиною Біттеррут. Стівенсвілл виріс довкола місії Святої Марії, яку єзуїтські місіонери заснували серед народу селіш 1841 року і яку часто називають першим постійним поселенням Монтани; неподалік стояла факторія форт Оуен. На заході круто здіймається хребет Біттеррут, порізаний глибокими льодовиковими каньйонами, на сході хвилями лежать гори Сапфір, а дно долини — мозаїка сінокосів і ранчо вздовж звивистої річки. На північному краю долина відкривається в котловину Мізули, де коло замикається на рідному аеродромі парашутистів-пожежників.\n\n*Навігація:* летіть на північ уздовж річки Біттеррут і пройдіть низько над Стівенсвіллом, тоді далі долиною до Мізули, заздалегідь викликавши вежу Мізули. Крейсерська висота 5500 футів, над містечками — не нижче 1500. Міжнародний аеропорт Мізули має смугу з твердим покриттям близько 9500 футів; улітку зважайте на пожежні літаки."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smokejumper",
+    "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road",
+    "https://en.wikipedia.org/wiki/Gates_of_the_Mountains_Wilderness",
+    "https://en.wikipedia.org/wiki/1959_Hebgen_Lake_earthquake",
+    "https://en.wikipedia.org/wiki/Jackson_Hole_Airport",
+    "https://en.wikipedia.org/wiki/Buffalo_Bill_Dam",
+    "https://en.wikipedia.org/wiki/Bighorn_Medicine_Wheel",
+    "https://en.wikipedia.org/wiki/Devils_Tower",
+    "https://www.nps.gov/deto/learn/historyculture/first-fifty-years-george-hopkins.htm",
+    "https://en.wikipedia.org/wiki/Explorer_II",
+    "https://en.wikipedia.org/wiki/Mount_Rushmore",
+    "https://en.wikipedia.org/wiki/Wind_Cave_National_Park",
+    "https://en.wikipedia.org/wiki/Fort_Laramie_National_Historic_Site",
+    "https://en.wikipedia.org/wiki/Independence_Rock_(Wyoming)",
+    "https://en.wikipedia.org/wiki/South_Pass",
+    "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+    "https://en.wikipedia.org/wiki/1983_Borah_Peak_earthquake",
+    "https://en.wikipedia.org/wiki/St._Mary%27s_Mission_(Montana)"
+  ]
+}

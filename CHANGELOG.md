@@ -4,6 +4,48 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.8
+
+- The tour list opens faster in a large library: the app remembers what it
+  read of each tour and reads a file again only after it changed. Until
+  the list is in, a line with a spinner says it is being read, instead of
+  counts of 0.
+- The tray icon's helper, XTourTray.exe, now comes in the archive beside
+  XTourGenerator.exe instead of inside it: the program no longer writes a
+  program to disk and starts it, which ESET took for a trojan
+  (Win32/Beh.A5, Win32/Beh.A6). Keep both files in the same folder; you
+  still start only XTourGenerator.exe.
+- While the World VFR tours are being added (the first start after an
+  update, about a minute), a line above the tour list shows how many are
+  in, and the list fills as they come instead of all at the end.
+- The World VFR tours are told as plain briefings now: the invented pilots,
+  crews and plots are gone. Each tour describes its route, the sights on
+  the way and the real aviation history of the places it passes, and every
+  fact was checked again (over 1,600 corrections: wrong sides of towns,
+  heights, distances, dates). Tours you have not changed get the new texts
+  at the next start; a tour you edited keeps your words.
+- Most World VFR tours are loops now: they come back to the airfield they
+  start from by another way, past other airfields and sights, with more
+  legs (3,440 in all, from 2,609). 198 of the 238 are loops; the rest
+  stay one way where X-Plane has no airfields for another way back (a
+  chain of islands, a valley with one way out) or where the route itself
+  is the theme (Route 66, the Danube, Cape to Cairo). A tour in your
+  library that you have not edited or begun to fly is replaced by its
+  loop at the next start; the old one goes to the trash, and a favorite
+  stays a favorite.
+- A route that flies the same two airfields more than once (Cyprus:
+  Larnaca to Paphos and back, twice) kept each leg's own briefing and
+  waypoints only for the first time: the later legs showed those of the
+  first ones. Each leg now keeps its own, also after the route is
+  changed, and the Cyprus World VFR tour gets the right texts at the
+  next start.
+- 45 themed World VFR tours are added, 238 in all: long routes such as
+  Route 66, coast to coast across the United States and Canada, the
+  Aéropostale line from Toulouse to Dakar, the Danube, the Silk Road and
+  Cape to Cairo, and shorter ones of castles, coasts and parks (the Loire,
+  Bavaria, Wales and Scotland, Podillia and Galicia, the Battle of Britain
+  airfields and more). A tour may now have up to 60 legs.
+
 ## 0.9.7
 
 - **World VFR tours** are now added to the library: in 0.9.6 they were

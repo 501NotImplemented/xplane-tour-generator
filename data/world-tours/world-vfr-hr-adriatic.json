@@ -1,0 +1,395 @@
+{
+  "id": "world-vfr-hr-adriatic",
+  "countries": ["HR", "ME", "BA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Adriatic Coast and Its Karst: A Loop from Istria to Kotor",
+    "uk": "Адріатичне узбережжя та карст: коло від Істрії до Котора"
+  },
+  "summary": {
+    "en": "Thirteen legs in a loop from Vrsar: down the eastern Adriatic past Poreč, Rovinj and Brijuni, Krk, Cres and Pag, Zadar and the Kornati, Trogir, Hvar and Brač, Ston and Dubrovnik to the Bay of Kotor, and back inland by Ostrog, Mostar, Imotski, Knin, the Plitvice Lakes, Senj and Motovun.",
+    "uk": "Тринадцять етапів по колу від Врсара: уздовж східної Адріатики повз Пореч, Ровінь і Бріуни, Крк, Црес і Паг, Задар і Корнати, Трогір, Хвар і Брач, Стон і Дубровник до Которської затоки, а назад — углиб суходолу через Острог, Мостар, Імотський, Кнін, Плітвицькі озера, Сень і Мотовун."
+  },
+  "story": {
+    "en": "The eastern shore of the Adriatic is one of the most broken coastlines in Europe: more than a thousand islands lie off Croatia, and the limestone ranges of Učka, Velebit and Biokovo rise straight from the sea. This tour follows that coast from Istria to the Bay of Kotor in Montenegro, mostly over water or along the shore, and returns to Istria through the karst hinterland in a loop of thirteen legs.\n\nIt begins on the west coast of Istria, past the Euphrasian Basilica of Poreč and the old town of Rovinj, to the Brijuni Islands off Pula. Pula was the main base of the Austro-Hungarian navy, and at the turn of 1911 and 1912 the navy set up its first naval air station here; by 1913 it had a flying-boat school on a nearby island, the beginning of naval aviation on the Adriatic. The route then rounds Istria into the Kvarner Gulf, crosses Krk and Cres to Lošinj, and passes Pag and Nin to Zadar. Since 1961 the airfield at Zemunik near Zadar has trained military pilots, first for the Yugoslav air force academy and today for the Croatian Air Force.\n\nSouth of Zadar the Kornati archipelago lies off the coast. On the small island of Prvić, near Šibenik, is the grave of Faust Vrančić, whose book *Machinae Novae*, printed in Venice around 1615, shows the *Homo Volans*, one of the first designs for a parachute. Beyond Trogir and Split come Hvar and Brač, the Makarska coast, the delta of the Neretva and the walls of Ston. Dubrovnik saw its first airline service in 1936, when Aeroput flew seaplanes to Belgrade via Sarajevo; an airfield at Gruda served the city until the present airport at Čilipi opened in 1962. The last leg enters the Bay of Kotor, passes Perast and Kotor and reaches the plain of Podgorica after Sveti Stefan. The way back runs inland past the cliff monastery of Ostrog, the Old Bridge of Mostar, the lakes of Imotski, Knin, the Plitvice Lakes, Senj and Motovun.\n\nExpect busy controlled airspace around Pula, Rijeka, Zadar, Split and Dubrovnik, strong bora winds in the north and high mountains close to the shore and on the inland legs; stay within gliding distance of land where you can.",
+    "uk": "Східний берег Адріатики — одне з найбільш порізаних узбереж Європи: біля Хорватії лежить понад тисячу островів, а вапнякові хребти Учки, Велебіту й Біокова здіймаються просто з моря. Цей тур проходить узбережжям від Істрії до Которської затоки в Чорногорії, переважно над водою або вздовж берега, і за тринадцять етапів по колу повертається до Істрії через карстові гори в глибині суходолу.\n\nВін починається на західному березі Істрії, повз Евфразієву базиліку в Поречі й старе місто Ровінь, до Бріунських островів біля Пули. Пула була головною базою австро-угорського флоту, і на зламі 1911 і 1912 років флот створив тут свою першу морську авіастанцію; до 1913 року на сусідньому острові вже діяла школа льотчиків летючих човнів — так почалася морська авіація на Адріатиці. Далі маршрут огинає Істрію до Кварнерської затоки, перетинає Крк і Црес до Лошиня й повз Паг і Нін виходить до Задара. Від 1961 року аеродром Земунік біля Задара навчає військових пілотів — спершу для югославської військово-повітряної академії, нині для ВПС Хорватії.\n\nНа південь від Задара біля берега лежить архіпелаг Корнати. На маленькому острові Првич біля Шибеника — могила Фауста Вранчича, чия книга *Machinae Novae*, видана у Венеції близько 1615 року, містить *Homo Volans* — один із перших проєктів парашута. За Трогіром і Сплітом — Хвар і Брач, Макарське узбережжя, дельта Неретви й мури Стона. Перше авіасполучення Дубровник отримав 1936 року, коли Aeroput відкрив рейси гідролітаків до Белграда через Сараєво; аеродром у Груді служив місту, доки 1962 року не відкрився нинішній аеропорт у Чилипах. Останній етап заходить у Которську затоку, минає Пераст і Котор і після Светі-Стефана виходить на рівнину Подгориці. Дорога назад іде вглиб суходолу повз скельний монастир Острог, Старий міст у Мостарі, озера Імотського, Кнін, Плітвицькі озера, Сень і Мотовун.\n\nГотуйтеся до жвавого контрольованого простору біля Пули, Рієки, Задара, Спліта й Дубровника, сильної бури на півночі й високих гір біля самого берега та на етапах углибині суходолу; де можливо, тримайтеся в межах планерування до суходолу."
+  },
+  "legs": [
+    {
+      "from": "LDPV",
+      "to": "LDPM",
+      "via": [
+        {
+          "name": {
+            "en": "Euphrasian Basilica, Poreč",
+            "uk": "Евфразієва базиліка, Пореч"
+          },
+          "lat": 45.2286,
+          "lon": 13.5936
+        },
+        {
+          "name": {
+            "en": "Rovinj",
+            "uk": "Ровінь"
+          },
+          "lat": 45.0833,
+          "lon": 13.6306
+        },
+        {
+          "name": {
+            "en": "Brijuni Islands",
+            "uk": "Бріунські острови"
+          },
+          "lat": 44.915,
+          "lon": 13.765
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Poreč, Rovinj and Brijuni.** Vrsar lies above the mouth of the Lim, a narrow drowned valley that cuts deep into the limestone of western Istria. A few miles north, the old town of Poreč fills a small peninsula; its Euphrasian Basilica of the 6th century, with gold mosaics in the apse, is on the UNESCO list. Turning south, you cross the Lim again to Rovinj, whose houses crowd a hill crowned by the tall bell tower of St Euphemia. Further south, the Brijuni Islands lie in front of Pula, a national park of parkland and Roman ruins, and the harbour of Pula, once the base of the Austro-Hungarian navy and its first seaplanes.\n\n*Navigation:* depart Vrsar north to Poreč, then follow the coast south past the Lim and Rovinj to Brijuni. Cruise 1,500 ft over the sea, at least 1,500 ft above the towns; Pula approach controls the airspace around the islands. Medulin is a short grass strip south-east of Pula.",
+        "uk": "**Етап 1 — Пореч, Ровінь і Бріуни.** Врсар лежить над гирлом Ліма — вузької затопленої долини, що глибоко врізається у вапняки західної Істрії. За кілька миль на північ старе місто Пореч займає невеликий півострів; його Евфразієва базиліка VI століття із золотими мозаїками в апсиді внесена до списку ЮНЕСКО. Повернувши на південь, ви знову перетинаєте Лім до Ровіня, чиї будинки тісняться на пагорбі під високою дзвіницею святої Євфемії. Південніше перед Пулою лежать Бріунські острови — національний парк із парками й римськими руїнами, а за ними гавань Пули, колишня база австро-угорського флоту і його перших гідролітаків.\n\n*Навігація:* з Врсара на північ до Пореча, потім уздовж берега на південь повз Лім і Ровінь до Бріунів. Крейсерська висота 1500 футів над морем, щонайменше 1500 футів над містами; повітряний простір довкола островів контролює підхід Пули. Медулін — коротка трав’яна смуга на південний схід від Пули."
+      }
+    },
+    {
+      "from": "LDPM",
+      "to": "LDRG",
+      "via": [
+        {
+          "name": {
+            "en": "Labin",
+            "uk": "Лабін"
+          },
+          "lat": 45.095,
+          "lon": 14.1206
+        },
+        {
+          "name": {
+            "en": "Opatija",
+            "uk": "Опатія"
+          },
+          "lat": 45.3377,
+          "lon": 14.3055
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Labin and the Opatija Riviera.** From the southern tip of Istria the route turns north-east along the east coast of the peninsula. Labin, an old hill town, looks down on the bay of Rabac and the deep inlet of Plomin. North of it the ridge of Učka rises to about 1,400 m straight above the sea, with the Kvarner Gulf and the island of Cres on the other side. Under its slopes lies Opatija, a seaside resort of 19th-century villas and hotels that grew up when the railway reached the coast, and beyond it the port city of Rijeka.\n\n*Navigation:* follow the east coast of Istria north past Labin and Plomin, staying over the water and keeping Učka on your left. At Opatija turn north-east over Rijeka to Grobnik. Cruise 2,000 ft, at least 1,500 ft above the towns; contact Rijeka for the transit. Grobnik lies on a plateau north of Rijeka with a paved runway; expect turbulence with bora.",
+        "uk": "**Етап 2 — Лабін і Опатійська рив’єра.** Від південного краю Істрії маршрут повертає на північний схід уздовж східного берега півострова. Лабін, старе місто на пагорбі, дивиться згори на затоку Рабаца й глибоку затоку Пломін. На північ від нього хребет Учки здіймається близько 1400 м просто над морем, а по той бік лежать Кварнерська затока й острів Црес. Під його схилами — Опатія, курорт із вілл і готелів XIX століття, що виріс, коли до узбережжя дійшла залізниця, а за нею — портове місто Рієка.\n\n*Навігація:* ідіть східним берегом Істрії на північ повз Лабін і Пломін, над водою, лишаючи Учку ліворуч. Біля Опатії поверніть на північний схід через Рієку до Гробника. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; для транзиту зв’яжіться з Рієкою. Гробник лежить на плато на північ від Рієки, смуга з твердим покриттям; за бури чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LDRG",
+      "to": "LDLO",
+      "via": [
+        {
+          "name": {
+            "en": "Krk town",
+            "uk": "Місто Крк"
+          },
+          "lat": 45.027,
+          "lon": 14.575
+        },
+        {
+          "name": {
+            "en": "Cres",
+            "uk": "Црес"
+          },
+          "lat": 44.9603,
+          "lon": 14.4081,
+          "q": "Q13280"
+        },
+        {
+          "name": {
+            "en": "Osor",
+            "uk": "Осор"
+          },
+          "lat": 44.693,
+          "lon": 14.392
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Krk, Cres and Osor.** South of Rijeka the bridge to Krk crosses the narrow strait beside Rijeka airport, built on the island. Krk town, on the south-west coast, keeps its walls and a Romanesque cathedral. Across the Kvarner channel lies Cres, a long, bare limestone island with the small town of Cres in a sheltered bay and the freshwater Lake Vrana hidden in its middle. At its southern end, Osor stands on the narrow channel that separates Cres from Lošinj, an ancient town reduced to a quiet village of stone.\n\n*Navigation:* from Grobnik descend south over Rijeka bay, staying clear of Rijeka airport on Krk, to Krk town. Cross the channel west to Cres and follow the island south past Lake Vrana to Osor. Cruise 2,500 ft; the bora can be violent over the channels. Lošinj airport is on the island ridge with a paved runway; expect gusts.",
+        "uk": "**Етап 3 — Крк, Црес і Осор.** На південь від Рієки міст на острів Крк перетинає вузьку протоку біля аеропорту Рієки, збудованого на острові. Місто Крк на південно-західному березі зберегло мури й романський собор. За Кварнерською протокою лежить Црес — довгий голий вапняковий острів із містечком Црес у захищеній затоці й прісним озером Врана, захованим посередині. На південному краю острова Осор стоїть над вузьким каналом, що відділяє Црес від Лошиня, — давнє місто, яке стало тихим кам’яним селом.\n\n*Навігація:* з Гробника знижуйтеся на південь над затокою Рієки, тримаючись осторонь аеропорту Рієки на Крку, до міста Крк. Перетніть протоку на захід до Цреса й ідіть уздовж острова на південь повз озеро Врана до Осора. Крейсерська висота 2500 футів; над протоками бура буває дуже сильною. Аеропорт Лошинь — на хребті острова, смуга з твердим покриттям; чекайте поривів."
+      }
+    },
+    {
+      "from": "LDLO",
+      "to": "LDZD",
+      "via": [
+        {
+          "name": {
+            "en": "Pag town",
+            "uk": "Місто Паг"
+          },
+          "lat": 44.444,
+          "lon": 15.059
+        },
+        {
+          "name": {
+            "en": "Nin",
+            "uk": "Нін"
+          },
+          "lat": 44.242,
+          "lon": 15.179
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Pag and Nin.** East of Lošinj the route crosses the open Kvarnerić past the small islands of Olib and Silba to Pag, a long island so scoured by the bora that its eastern side is almost bare white stone. Pag town lies on a salt-pan lagoon in the middle of the island. South of the Pag bridge, Nin occupies a tiny island in a lagoon, an early seat of Croatian rulers, with the small church of the Holy Cross. Beyond it the low coast leads to Zadar, its old town on a peninsula, and the Velebit range rises in the east.\n\n*Navigation:* fly south-east over the sea past Olib to Pag town, then along the island to the Pag bridge and Nin. Turn south to Zadar. Cruise 2,000 ft, at least 1,500 ft above the towns; Velebit on your left is high and gusty in a bora. Zadar is a civil airport and a Croatian Air Force training base with a long paved runway; follow the tower's instructions.",
+        "uk": "**Етап 4 — Паг і Нін.** На схід від Лошиня маршрут перетинає відкритий Кварнерич повз острівці Олиб і Сілба до Пагу — довгого острова, так вичищеного бурою, що його східний бік майже суцільно білий камінь. Місто Паг лежить біля лагуни із солеварнями посередині острова. На південь від Пазького мосту Нін займає крихітний острів у лагуні — одну з ранніх резиденцій хорватських правителів, із маленькою церквою Святого Хреста. За ним низький берег веде до Задара зі старим містом на півострові, а на сході здіймається Велебіт.\n\n*Навігація:* курс на південний схід над морем повз Олиб до міста Паг, потім уздовж острова до Пазького мосту й Ніна. Поверніть на південь до Задара. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; Велебіт ліворуч високий і за бури поривчастий. Задар — цивільний аеропорт і навчальна база ВПС Хорватії з довгою смугою з твердим покриттям; виконуйте вказівки вежі."
+      }
+    },
+    {
+      "from": "LDZD",
+      "to": "LDSP",
+      "via": [
+        {
+          "name": {
+            "en": "Kornati Islands",
+            "uk": "Острови Корнати"
+          },
+          "lat": 43.82,
+          "lon": 15.3
+        },
+        {
+          "name": {
+            "en": "Prvić Luka",
+            "uk": "Првич-Лука"
+          },
+          "lat": 43.724,
+          "lon": 15.794
+        },
+        {
+          "name": {
+            "en": "Trogir",
+            "uk": "Трогір"
+          },
+          "lat": 43.517,
+          "lon": 16.251
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Kornati, Prvić and Trogir.** South-west of Zadar, past the islands of Ugljan and Pašman, the Kornati spread over the sea: about 150 bare islands and reefs, most of them a national park, with dry-stone walls running over their slopes. The route then turns east to the Šibenik archipelago and the small island of Prvić, where Faust Vrančić is buried in the church of Prvić Luka; his *Homo Volans* is one of the earliest parachute designs. Beyond Šibenik the coast leads to Trogir, a medieval town on a small island, on the UNESCO list.\n\n*Navigation:* depart Zadar south-west over Pašman to the Kornati, then east past Žirje to Prvić at the mouth of the Šibenik channel. Follow the coast south-east to Trogir and Split. Cruise 2,000 ft; the Kornati leg is over open water, so keep enough height to reach an island. Split airport lies just west of Trogir with a long paved runway; contact Split approach early.",
+        "uk": "**Етап 5 — Корнати, Првич і Трогір.** На південний захід від Задара, за островами Углян і Пашман, по морю розсипалися Корнати — близько 150 голих островів і рифів, здебільшого національний парк, із сухими кам’яними мурами на схилах. Далі маршрут повертає на схід до Шибеницького архіпелагу й маленького острова Првич, де в церкві Првич-Луки похований Фауст Вранчич; його *Homo Volans* — один із найраніших проєктів парашута. За Шибеником берег веде до Трогіра, середньовічного міста на маленькому острові зі списку ЮНЕСКО.\n\n*Навігація:* із Задара на південний захід над Пашманом до Корнатів, потім на схід повз Жирє до Првича біля входу в Шибеницький канал. Далі вздовж берега на південний схід до Трогіра й Спліта. Крейсерська висота 2000 футів; над Корнатами відкрите море, тож тримайте висоту, достатню, щоб дотягнути до острова. Аеропорт Спліт лежить одразу на захід від Трогіра, довга смуга з твердим покриттям; заздалегідь зв’яжіться з підходом Спліта."
+      }
+    },
+    {
+      "from": "LDSP",
+      "to": "LDSB",
+      "via": [
+        {
+          "name": {
+            "en": "Hvar town",
+            "uk": "Місто Хвар"
+          },
+          "lat": 43.1725,
+          "lon": 16.441
+        },
+        {
+          "name": {
+            "en": "Zlatni Rat, Bol",
+            "uk": "Златні-Рат, Бол"
+          },
+          "lat": 43.256,
+          "lon": 16.634
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Hvar and Zlatni Rat.** South of Split the route crosses the channel between Šolta and Brač to Hvar, a long island of lavender fields, vineyards and stone villages. Hvar town, at its western end, faces the wooded Pakleni islands, with a Venetian fortress above the harbour and one of the oldest public theatres in Europe on the main square. Turning east along the Hvar channel, you reach Bol on the south coast of Brač, where the Zlatni Rat spit of pebbles reaches into the sea and shifts its tip with the wind and currents. Above it rises Vidova gora, the highest summit of the Adriatic islands.\n\n*Navigation:* leave the Split control zone to the south through the Split Gate between Šolta and Brač, then cross the channel to Hvar town, then follow the Hvar channel east to Bol. Cruise 2,000 ft, at least 1,500 ft above the towns; Vidova gora is about 780 m. Brač airport is on the plateau above Bol with a paved runway; watch for downdrafts on the approach.",
+        "uk": "**Етап 6 — Хвар і Златні-Рат.** На південь від Спліта маршрут перетинає протоку між Шолтою й Брачем до Хвара — довгого острова лавандових полів, виноградників і кам’яних сіл. Місто Хвар на його західному краю дивиться на лісисті острови Паклені; над гаванню стоїть венеційська фортеця, а на головній площі — один із найстаріших громадських театрів Європи. Повернувши на схід уздовж Хварської протоки, ви досягаєте Бола на південному березі Брача, де галькова коса Златні-Рат тягнеться в море й змінює обриси кінчика з вітром і течіями. Над нею височіє Відова гора, найвища вершина адріатичних островів.\n\n*Навігація:* вийдіть із зони Спліта на південь через Сплітські ворота між Шолтою й Брачем, потім перетніть протоку до міста Хвар, далі Хварською протокою на схід до Бола. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами; Відова гора має близько 780 м. Аеропорт Брач — на плато над Болом, смуга з твердим покриттям; на заході на посадку зважайте на низхідні потоки."
+      }
+    },
+    {
+      "from": "LDSB",
+      "to": "LDDU",
+      "via": [
+        {
+          "name": {
+            "en": "Neretva delta",
+            "uk": "Дельта Неретви"
+          },
+          "lat": 43.02,
+          "lon": 17.52
+        },
+        {
+          "name": {
+            "en": "Walls of Ston",
+            "uk": "Мури Стона"
+          },
+          "lat": 42.838,
+          "lon": 17.697
+        },
+        {
+          "name": {
+            "en": "Dubrovnik old town",
+            "uk": "Старе місто Дубровника"
+          },
+          "lat": 42.641,
+          "lon": 18.11
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Makarska, the Neretva and Ston.** East of Brač the Makarska Riviera runs under the wall of Biokovo, which rises to about 1,760 m within a few miles of the beaches. The Neretva then spreads into a flat green delta of channels, orchards and reed beds. On the neck of the Pelješac peninsula, Ston keeps the long walls the Republic of Ragusa built to guard its salt pans, climbing over the hill to Mali Ston. The coast then leads past the Elafiti islands to Dubrovnik, its walled old town on the UNESCO list. The city's first air service came in 1936 with Aeroput seaplanes; the present airport at Čilipi opened in 1962.\n\n*Navigation:* fly east along the Makarska coast over the water, keeping Biokovo on your left, then cross the Neretva delta to Ston. Follow the coast south-east past the Elafiti to Dubrovnik, with clearance from Dubrovnik approach. Cruise 2,000 ft, at least 1,500 ft above the towns. Dubrovnik airport is south-east of the city above Cavtat with a long paved runway.",
+        "uk": "**Етап 7 — Макарска, Неретва й Стон.** На схід від Брача Макарська рив’єра тягнеться під стіною Біокова, що за кілька миль від пляжів здіймається приблизно на 1760 м. Далі Неретва розливається пласкою зеленою дельтою з каналів, садів і очеретів. На перешийку півострова Пелєшац Стон зберіг довгі мури, які Дубровницька республіка збудувала для захисту своїх солеварень; вони піднімаються через пагорб до Малого Стона. Далі берег веде повз Елафітські острови до Дубровника, чиє обнесене мурами старе місто внесене до списку ЮНЕСКО. Перше авіасполучення місто отримало 1936 року з гідролітаками Aeroput; нинішній аеропорт у Чилипах відкрився 1962 року.\n\n*Навігація:* летіть на схід уздовж Макарського узбережжя над водою, лишаючи Біоково ліворуч, потім перетніть дельту Неретви до Стона. Далі вздовж берега на південний схід повз Елафіти до Дубровника з дозволу підходу Дубровника. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Аеропорт Дубровник — на південний схід від міста над Цавтатом, довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LDDU",
+      "to": "XLY000T",
+      "via": [
+        {
+          "name": {
+            "en": "Our Lady of the Rocks",
+            "uk": "Богородиця на Скелі"
+          },
+          "lat": 42.4867,
+          "lon": 18.6889,
+          "q": "Q1538617"
+        },
+        {
+          "name": {
+            "en": "Fortifications of Kotor",
+            "uk": "Оборонні споруди Котора"
+          },
+          "lat": 42.4249,
+          "lon": 18.771,
+          "q": "Q12907852"
+        },
+        {
+          "name": {
+            "en": "Sveti Stefan",
+            "uk": "Светі-Стефан"
+          },
+          "lat": 42.2561,
+          "lon": 18.8914,
+          "q": "Q844192"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Bay of Kotor and Sveti Stefan.** Past Cavtat and the Prevlaka peninsula the route enters the Bay of Kotor at Herceg Novi. The bay winds inland between mountains in a series of basins. Off Perast lie two small islands, St George with its monastery and Our Lady of the Rocks, an artificial islet built up with stones and old ships around a reef. At the head of the bay, Kotor's walls climb the mountainside high above the old town; town and bay are on the UNESCO list. Leaving the bay past Tivat, the route follows the coast past Budva to Sveti Stefan, a fishing village on an islet joined to the shore, then crosses to the plain of Podgorica.\n\n*Navigation:* enter the bay at Herceg Novi and stay over the water past Perast to Kotor, keeping clear of Tivat airport. Leave through the low Grbalj valley to Budva and follow the coast to Sveti Stefan. Climb to 5,500 ft to cross the coastal mountains to Lake Skadar and Podgorica, staying well clear of Lovćen. Ćemovsko Polje is a grass field south-east of Podgorica.",
+        "uk": "**Етап 8 — Которська затока й Светі-Стефан.** За Цавтатом і півостровом Превлака маршрут заходить у Которську затоку біля Герцег-Нові. Затока в’ється вглиб суходолу між горами низкою басейнів. Біля Пераста лежать два острівці — Святого Юрія з монастирем і Богородиця на Скелі, штучний острів, насипаний камінням і старими кораблями довкола рифу. У глибині затоки мури Котора піднімаються схилом гори високо над старим містом; місто й затока внесені до списку ЮНЕСКО. Вийшовши із затоки повз Тиват, маршрут іде берегом повз Будву до Светі-Стефана — рибальського села на острівці, з’єднаному з берегом, а потім перетинає гори до рівнини Подгориці.\n\n*Навігація:* увійдіть у затоку біля Герцег-Нові й тримайтеся над водою повз Пераст до Котора, обходячи аеропорт Тиват. Вийдіть низькою долиною Грбаль до Будви й ідіть берегом до Светі-Стефана. Наберіть 5500 футів, щоб перетнути прибережні гори до Скадарського озера й Подгориці, тримаючись подалі від Ловчена. Чемовсько-Полє — трав’яний аеродром на південний схід від Подгориці."
+      }
+    },
+    {
+      "from": "XLY000T",
+      "to": "LQMO",
+      "via": [
+        {
+          "name": {
+            "en": "Ostrog Monastery",
+            "uk": "Монастир Острог"
+          },
+          "lat": 42.675,
+          "lon": 19.0294
+        },
+        {
+          "name": {
+            "en": "Trebinje",
+            "uk": "Требинє"
+          },
+          "lat": 42.7114,
+          "lon": 18.3437
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Ostrog, Trebinje and Mostar.** North-west of Podgorica the route climbs into the karst mountains of Montenegro. High on a vertical cliff above the Bjelopavlići valley, the white Ostrog Monastery is built into the rock face; founded in the 17th century, it is a major place of pilgrimage in the Balkans. Beyond lie the high karst plateaus south of Nikšić and the border of Bosnia and Herzegovina. Trebinje stands on the Trebišnjica river, with its old town and the 16th-century Arslanagić bridge. The last part crosses bare ridges to the Neretva valley and Mostar, whose Old Bridge, built in 1566, was destroyed in 1993 and rebuilt in 2004; the bridge and old town are a World Heritage Site.\n\n*Navigation:* from Ćemovsko Polje fly north-west up the Zeta valley past Danilovgrad at 3,500 ft and pass Ostrog well clear of the cliff, then climb to 6,500 ft over the plateau south of Nikšić, with mountains of up to about 1,900 m nearby. Turn west to Trebinje and cross the ridges of Herzegovina to the Neretva valley. Mostar has controlled airspace: call early, pass the old town 1,500 ft above it and land at Mostar airport south of the city, paved runway of about 2,400 m.",
+        "uk": "**Етап 9 — Острог, Требинє й Мостар.** На північний захід від Подгориці маршрут піднімається в карстові гори Чорногорії. Високо на прямовисній скелі над долиною Б'єлопавлічі в кам'яну стіну вбудований білий монастир Острог; заснований у XVII столітті, він є одним із головних місць паломництва на Балканах. Далі — високі карстові плато на південь від Нікшича й кордон Боснії і Герцеговини. Требинє стоїть на річці Требішниця, зі старим містом і мостом Арсланагича XVI століття. Остання частина перетинає голі хребти до долини Неретви й Мостара, чий Старий міст, збудований 1566 року, було зруйновано 1993-го й відбудовано 2004 року; міст і старе місто — об'єкт Світової спадщини.\n\n*Навігація:* з Чемовського Поля летіть на північний захід долиною Зети повз Даниловград на 3500 футах і пройдіть Острог на безпечній відстані від скелі, далі наберіть 6500 футів над плато на південь від Нікшича, де поруч гори до 1900 м. Поверніть на захід до Требинє й перетніть хребти Герцеговини до долини Неретви. Довкола Мостара — контрольований простір: вийдіть на зв'язок заздалегідь, пройдіть старе місто на 1500 футах над ним і сідайте в аеропорту Мостара на південь від міста — смуга з твердим покриттям близько 2400 м."
+      }
+    },
+    {
+      "from": "LQMO",
+      "to": "XLD000A",
+      "via": [
+        {
+          "name": {
+            "en": "Red Lake, Imotski",
+            "uk": "Червоне озеро, Імотський"
+          },
+          "lat": 43.4553,
+          "lon": 17.2014
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Imotski and its lakes.** West of Mostar the route crosses the karst plateau of western Herzegovina, a land of stone walls, vineyards and small fields between bare ridges. On the border with Croatia lies Imotski, beside two of the most striking sinkhole lakes of the Dinaric karst: the Blue Lake below the town walls, and the Red Lake, named after its reddish cliffs, which drop several hundred metres to the water and make it one of the deepest sinkholes in Europe. Beyond the Imotski plain the route crosses into the valley of the Cetina to Sinj, the town of the Alka, a contest of horsemen held every summer since the 18th century in memory of the defence of the town against an Ottoman siege in 1715.\n\n*Navigation:* from Mostar fly west-north-west over the karst plateau at 4,500 ft, with higher ridges to the north, to Imotski, and circle the Red Lake well above its rim. Continue north-west over low hills into the Cetina valley to Sinj, with the Kamešnica range to the north-east and the Mosor to the south-west. Sinj airfield lies on the plain beside the town; grass runway of about 1,020 m.",
+        "uk": "**Етап 10 — Імотський і його озера.** На захід від Мостара маршрут перетинає карстове плато західної Герцеговини — край сухих кам'яних огорож, виноградників і маленьких полів у западинах між голими хребтами. На кордоні з Хорватією лежить Імотський, поруч із двома найвражаючими карстовими озерами Динарського нагір'я: Синім озером під міськими мурами й Червоним, названим за рудуваті кручі, які обриваються на кілька сотень метрів до води; воно належить до найглибших карстових провалів Європи. За Імотським полем маршрут переходить у долину Цетини до Синя — міста Алки, змагання вершників, яке щоліта проводять із XVIII століття на згадку про оборону міста від османської облоги 1715 року.\n\n*Навігація:* з Мостара летіть на захід-північний захід над карстовим плато на 4500 футах, з вищими хребтами на півночі, до Імотського й обійдіть Червоне озеро значно вище краю кручі. Далі на північний захід над низькими пагорбами в долину Цетини до Синя, з хребтом Камешниця на північному сході й Мосором на південному заході. Аеродром Синя — на рівнині біля міста; трав'яна смуга близько 1020 м."
+      }
+    },
+    {
+      "from": "XLD000A",
+      "to": "LDZU",
+      "via": [
+        {
+          "name": {
+            "en": "Knin Fortress",
+            "uk": "Кнінська фортеця"
+          },
+          "lat": 44.0414,
+          "lon": 16.1947
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Knin and Udbina.** North of Sinj the Cetina valley runs up past the Peruča reservoir below the Dinara, the long range on the border with Bosnia and Herzegovina whose summit is the highest point of Croatia. Near the source of the Krka stands Knin, its large fortress on a hill above the town, for centuries a key stronghold of the Dalmatian hinterland. North of Knin the route crosses the high karst fields of Lika, with the long wall of Velebit to the west, to Udbina on the wide Krbava field, where the Croatian nobility fought a battle against an Ottoman army in 1493.\n\n*Navigation:* from Sinj fly north along the Cetina valley past the Peruča reservoir at 4,500 ft, keeping the Dinara range on your right, to Knin, and pass the fortress 1,500 ft above the town. Continue north over the karst fields past Gračac at 5,500 ft, with Velebit (peaks up to about 1,750 m) to the west and the border to the east. Udbina is a former military airfield high on the Krbava field; paved runway of about 2,750 m.",
+        "uk": "**Етап 11 — Кнін і Удбина.** На північ від Синя долина Цетини піднімається повз водосховище Перуча під Динарою — довгим хребтом на кордоні з Боснією і Герцеговиною, вершина якого є найвищою точкою Хорватії. Біля витоку Крки стоїть Кнін із великою фортецею на пагорбі над містом, що століттями була ключовою твердинею далматинського запілля. На північ від Кніна маршрут перетинає високі карстові поля Ліки, з довгою стіною Велебіту на заході, до Удбини на широкому Крбавському полі, де 1493 року хорватська знать билася з османським військом.\n\n*Навігація:* із Синя летіть на північ долиною Цетини повз водосховище Перуча на 4500 футах, залишаючи хребет Динара праворуч, до Кніна й пройдіть фортецю на 1500 футах над містом. Далі на північ над карстовими полями повз Грачац на 5500 футах, з Велебітом (вершини до 1750 м) на заході й кордоном на сході. Удбина — колишній військовий аеродром високо на Крбавському полі; смуга з твердим покриттям близько 2750 м."
+      }
+    },
+    {
+      "from": "LDZU",
+      "to": "LDRO",
+      "via": [
+        {
+          "name": {
+            "en": "Plitvice Lakes",
+            "uk": "Плітвицькі озера"
+          },
+          "lat": 44.8806,
+          "lon": 15.6161
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Plitvice Lakes and Otočac.** North of Udbina the route crosses wooded uplands to the Plitvice Lakes, the oldest and best-known national park of Croatia and a World Heritage Site: sixteen terraced lakes linked by waterfalls over barriers of travertine, which grows as the water deposits lime, set in forests of beech and fir. West of the park the route crosses the wooded hills of Lika to the Gacka valley and Otočac, where the clear Gacka river winds through meadows on a karst plain below the Velebit.\n\n*Navigation:* from Udbina fly north at 4,500 ft over forested hills to Plitvice and pass along the lakes at least 1,500 ft above the terrain, without circling low over the park. Turn west over the hills of Lika (up to about 1,200 m) to the Gacka valley. Otočac airfield lies in the valley south-east of the town; grass runway of about 1,600 m.",
+        "uk": "**Етап 12 — Плітвицькі озера й Оточац.** На північ від Удбини маршрут перетинає лісисті височини до Плітвицьких озер — найстарішого й найвідомішого національного парку Хорватії та об'єкта Світової спадщини: шістнадцять терасових озер, з'єднаних водоспадами через бар'єри з травертину, який наростає, коли вода відкладає вапно, серед букових і ялицевих лісів. На захід від парку маршрут перетинає лісисті пагорби Ліки до долини Гацки й Оточця, де прозора річка Гацка в'ється луками карстового поля під Велебітом.\n\n*Навігація:* з Удбини летіть на північ на 4500 футах над лісистими пагорбами до Плітвиць і пройдіть уздовж озер щонайменше на 1500 футах над рельєфом, не кружляючи низько над парком. Поверніть на захід над пагорбами Ліки (до 1200 м) до долини Гацки. Аеродром Оточця — у долині на південний схід від міста; трав'яна смуга близько 1600 м."
+      }
+    },
+    {
+      "from": "LDRO",
+      "to": "LDPV",
+      "via": [
+        {
+          "name": {
+            "en": "Nehaj Fortress, Senj",
+            "uk": "Фортеця Нехай, Сень"
+          },
+          "lat": 44.9897,
+          "lon": 14.9047
+        },
+        {
+          "name": {
+            "en": "Krk Bridge",
+            "uk": "Крцький міст"
+          },
+          "lat": 45.2556,
+          "lon": 14.5667
+        },
+        {
+          "name": {
+            "en": "Motovun",
+            "uk": "Мотовун"
+          },
+          "lat": 45.336,
+          "lon": 13.829
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Senj, the Krk Bridge, Motovun and back to Vrsar.** From the Gacka valley the road climbs over the Vratnik pass to Senj on the coast below the Velebit, where the 16th-century Nehaj fortress stands on a hill above the town; it was the base of the Uskoks, who fought the Ottomans and raided Venetian shipping. Senj is also known for its fierce bora wind. Along the Vinodol coast follows the Krk Bridge, a pair of concrete arches opened in 1980 that links the island to the mainland. The route then crosses the Učka range into the green hills of inland Istria and passes Motovun, a medieval hill town above the Mirna valley and its oak forest, before descending to Vrsar near the Lim channel.\n\n*Navigation:* from Otočac fly north-west over the Vratnik pass (about 700 m) at 4,500 ft and descend to the coast at Senj; do not fly this leg in a bora. Follow the coast north-west past Crikvenica to the Krk Bridge, keeping clear of Rijeka airport on Krk, then cross Rijeka Bay and the Učka range at 5,500 ft near the Poklon pass, north of its highest summit Vojak (about 1,400 m). Descend over the Mirna valley to Motovun, pass 1,500 ft above the town and fly south-west to Vrsar: paved runway of about 700 m near the coast.",
+        "uk": "**Етап 13 — Сень, Крцький міст, Мотовун і назад до Врсара.** З долини Гацки дорога піднімається через перевал Вратник до Сеня на узбережжі під Велебітом, де на пагорбі над містом стоїть фортеця Нехай XVI століття; вона була базою ускоків, які воювали з османами й нападали на венеційські кораблі. Сень відомий і бурою, що спадає тут із гір із великою силою. Уздовж узбережжя Винодолу — Крцький міст, пара бетонних арок, відкрита 1980 року, що з'єднує острів із материком. Далі маршрут перетинає хребет Учка до зелених пагорбів внутрішньої Істрії й минає Мотовун — середньовічне містечко на пагорбі над долиною Мирни та її дубовим лісом, — а тоді знижується до Врсара біля Лимського каналу.\n\n*Навігація:* з Оточця летіть на північний захід через перевал Вратник (близько 700 м) на 4500 футах і знижуйтеся до узбережжя біля Сеня; у буру цей етап не летіть. Ідіть берегом на північний захід повз Црквеницю до Крцького мосту, оминаючи аеропорт Рієки на Крку, далі перетніть Рієцьку затоку й хребет Учка на 5500 футах біля перевалу Поклон, на північ від найвищої вершини Вояк (близько 1400 м). Знижуйтеся над долиною Мирни до Мотовуна, пройдіть на 1500 футах над містечком і летіть на південний захід до Врсара — смуга з твердим покриттям близько 700 м неподалік берега."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1911_in_aviation",
+    "https://militaryphs.org/articles/adriatic/web/index.html",
+    "https://en.wikipedia.org/wiki/Fausto_Veranzio",
+    "https://migflug.com/air-bases/zadar-zemunik/",
+    "https://en.wikipedia.org/wiki/Dubrovnik_Airport",
+    "https://www.dbv.hr/en/history/98"
+  ]
+}

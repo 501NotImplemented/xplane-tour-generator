@@ -11,6 +11,9 @@
  * - **single executable** (the `.exe`): embedded as SEA assets. They are
  *   extracted once per version into the data folder, after which the layout
  *   is the same as the bundle's, so everything downstream reads plain files.
+ *   The tray helper is the exception: it ships beside the executable, as a
+ *   program that writes another program to disk and starts it hidden looks
+ *   like malware to antivirus behaviour checks (ESET's Win32/Beh).
  */
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -22,6 +25,8 @@ export const AssetLayout = {
   web: 'web',
   locales: 'locales',
   trayHelper: path.join('tray', 'XTourTray.exe'),
+  /** The tray helper of the single executable: the file beside it. */
+  trayHelperBeside: 'XTourTray.exe',
   ourAirports: 'ourairports',
   /** Country and region outlines (data/areas). */
   areas: 'areas',
@@ -52,7 +57,10 @@ export async function resolveAssetPaths(dataDirectory: string): Promise<AssetPat
   if (sea.isSea()) {
     const root = path.join(dataDirectory, AssetLayout.extractedRoot, Application.version);
     await extractSeaAssets(root);
-    return pathsUnder(root);
+    return {
+      ...pathsUnder(root),
+      trayHelper: path.join(path.dirname(process.execPath), AssetLayout.trayHelperBeside),
+    };
   }
   if (typeof XTOUR_BUNDLED !== 'undefined' && XTOUR_BUNDLED) {
     return pathsUnder(import.meta.dirname);
