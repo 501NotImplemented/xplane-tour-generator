@@ -17,10 +17,15 @@ tours** and **Catalog**.
   the list down.
 - **All**, **Mine**, **Community**, **Examples** and **World VFR** say
   whose tours to show. Examples are the test tours the app adds by itself
-  once the airports are read. World VFR are the 193 VFR tours that come
-  with the app, at least one for every country X-Plane has an airfield
-  in: each a story told leg by leg, with sights on the way and briefings
-  in English and Ukrainian. They are added once, at the first start after
+  once the airports are read. World VFR are the 238 VFR tours that come
+  with the app: at least one for every country X-Plane has an airfield
+  in, and themed tours along a route or of a subject (Route 66, coast to
+  coast, the Aéropostale line, the Danube, castles of the Loire or of
+  Podillia), some of them 20 to 50 legs long. Each has a briefing for
+  every leg in English and Ukrainian: the sights below, the real aviation
+  history of the places, and where to fly. A newer version of the app
+  brings newer texts to the tours you have not changed; a tour you edited
+  keeps your words. They are added once, at the first start after
   an update, which takes a minute: a line above the list shows how many
   are in, and the list fills as they come. A deleted one does not come
   back.
