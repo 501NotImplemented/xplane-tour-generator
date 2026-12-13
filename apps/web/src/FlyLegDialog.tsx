@@ -57,6 +57,21 @@ export function startFromValue(value: string): FlightStart | undefined {
   return { kind, name };
 }
 
+/**
+ * The start chosen when the dialog opens: the server's suggestion, else
+ * the first parking spot, else the first runway. A select always shows an
+ * option as chosen; an empty choice would show the first one while the
+ * button stayed off, and picking the option already shown changes nothing.
+ */
+export function initialStart(answer: Pick<LegStartsResponse, 'starts' | 'suggested'>): string {
+  if (answer.suggested !== null) return startValue(answer.suggested);
+  const ramp = answer.starts.ramps[0];
+  if (ramp !== undefined) return startValue({ kind: FlightStartKind.ramp, name: ramp.name });
+  const runway = answer.starts.runways[0];
+  if (runway !== undefined) return startValue({ kind: FlightStartKind.runway, name: runway });
+  return '';
+}
+
 function aircraftFile(path: string): string {
   return (path.split(/[\\/]/).pop() ?? path).replace(/\.acf$/i, '');
 }
@@ -91,7 +106,7 @@ export function FlyLegDialog({
       (answer) => {
         if (!current) return;
         setOptions(answer);
-        setStart(answer.suggested === null ? '' : startValue(answer.suggested));
+        setStart(initialStart(answer));
       },
       (error: unknown) => {
         if (current) setProblem(errorText(error, t));

@@ -57,6 +57,10 @@ section becomes the notes of the GitHub release.
 - The MCP server no longer fails to start while the app reads the
   airports, and an airport database left by a newer version of the app
   is set aside and built again instead of failing later.
+- **Fly this leg** could not start a leg when the app had no start to
+  suggest: the list showed the first parking spot, but nothing was
+  chosen and **Start the flight** stayed off. The first parking spot (or
+  the first runway, at a field without parking) is now chosen.
 
 ## 0.9.8
 
