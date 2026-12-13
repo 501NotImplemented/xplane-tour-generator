@@ -7,6 +7,7 @@ import type { AirportSource } from '../airport-source';
 import {
   WorldTourAuthor,
   addBuiltInWorldTours,
+  WorldToursBatch,
   readWorldTours,
   worldTourTags,
   type WorldTour,
@@ -134,6 +135,30 @@ describe('addBuiltInWorldTours', () => {
     expect(result.added).toEqual([]);
     expect(result.failed.map((entry) => entry.id)).toEqual([Tour.id]);
     expect((await api.listTours({ tag: 'world-vfr' })).tours).toHaveLength(0);
+  });
+
+  it('reports progress batch by batch and keeps the marker up to date', async () => {
+    const { api, marker } = await setUp();
+    const count = WorldToursBatch + 1;
+    const tours = Array.from({ length: count }, (_, index) => ({
+      ...Tour,
+      id: `world-vfr-test-${String(index)}`,
+    }));
+    const reports: { done: number; total: number; added: number; finished: boolean }[] = [];
+    await addBuiltInWorldTours(api, tours, marker, 'en', (progress) => {
+      reports.push({ ...progress, added: progress.added.length });
+    });
+    expect(reports).toEqual([
+      { done: 0, total: count, added: 0, finished: false },
+      { done: WorldToursBatch, total: count, added: WorldToursBatch, finished: false },
+      { done: count, total: count, added: 1, finished: true },
+    ]);
+    const saved = JSON.parse(await readFile(marker, 'utf8')) as { added: string[] };
+    expect(saved.added).toHaveLength(count);
+
+    const again: unknown[] = [];
+    await addBuiltInWorldTours(api, tours, marker, 'en', (progress) => again.push(progress));
+    expect(again).toEqual([]);
   });
 
   it('tags oceanic tours and their countries', () => {

@@ -342,6 +342,7 @@
     "sourceCommunity": "Community",
     "sourceExamples": "Esempi",
     "sourceWorld": "Tour VFR del mondo",
+    "worldAdding": "Aggiunta dei tour VFR del mondo inclusi nell’app… {{done}} di {{total}}",
     "sourceLabel": "Di chi sono i tour",
     "filterContinent": "Continente",
     "filterCountries": "Paesi",

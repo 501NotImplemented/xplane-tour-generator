@@ -334,6 +334,7 @@
     "sourceCommunity": "Community",
     "sourceExamples": "Beispiele",
     "sourceWorld": "Welt-VFR-Touren",
+    "worldAdding": "Die mitgelieferten Welt-VFR-Touren werden hinzugefügt… {{done}} von {{total}}",
     "sourceLabel": "Wessen Touren",
     "filterContinent": "Kontinent",
     "filterCountries": "Länder",

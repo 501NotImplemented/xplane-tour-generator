@@ -342,6 +342,7 @@
     "sourceCommunity": "Communauté",
     "sourceExamples": "Exemples",
     "sourceWorld": "Tours VFR du monde",
+    "worldAdding": "Ajout des tours VFR du monde fournis avec l’application… {{done}} sur {{total}}",
     "sourceLabel": "Circuits de qui",
     "filterContinent": "Continent",
     "filterCountries": "Pays",

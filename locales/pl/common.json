@@ -350,6 +350,7 @@
     "sourceCommunity": "Społeczność",
     "sourceExamples": "Przykłady",
     "sourceWorld": "VFR po świecie",
+    "worldAdding": "Dodawanie tras VFR po świecie dołączonych do aplikacji… {{done}} z {{total}}",
     "sourceLabel": "Czyje trasy",
     "filterContinent": "Kontynent",
     "filterCountries": "Kraje",

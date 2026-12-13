@@ -330,6 +330,8 @@ export const ServerEvent = {
   toursChanged: 'tours-changed',
   /** How far reading the pilot's schedules got (ScheduleImportProgress). */
   scheduleImport: 'schedule-import',
+  /** How far adding the World VFR tours got (WorldToursProgress). */
+  worldTours: 'world-tours',
 } as const;
 export type ServerEvent = (typeof ServerEvent)[keyof typeof ServerEvent];
 
@@ -445,6 +447,16 @@ export const ScheduleImportStage = {
   done: 'done',
 } as const;
 export type ScheduleImportStage = (typeof ScheduleImportStage)[keyof typeof ScheduleImportStage];
+
+/** How far adding the World VFR tours that come with the app got. */
+export interface WorldToursProgress {
+  /** Tours handled so far, added or failed. */
+  readonly done: number;
+  /** Tours to add at this start. */
+  readonly total: number;
+  /** True with the last report. */
+  readonly finished: boolean;
+}
 
 /** How far reading the pilot's schedules got. */
 export interface ScheduleImportProgress {

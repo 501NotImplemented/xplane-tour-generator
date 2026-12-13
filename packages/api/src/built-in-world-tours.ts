@@ -226,25 +226,51 @@ export interface BuiltInWorldToursResult {
  * between starts; `language` is the interface language the names and
  * descriptions are written in.
  */
+/** After every this many tours the marker is written and a batch reported. */
+export const WorldToursBatch = 20;
+
+/** Called after each batch of tours handled, and once more at the end. */
+export type WorldToursProgressReport = (progress: {
+  readonly done: number;
+  readonly total: number;
+  /** The tours added since the last report. */
+  readonly added: readonly string[];
+  readonly finished: boolean;
+}) => void;
+
 export async function addBuiltInWorldTours(
   api: TourApi,
   tours: readonly WorldTour[],
   markerFile: string,
   language: string,
+  report?: WorldToursProgressReport,
 ): Promise<BuiltInWorldToursResult> {
   const done = await readMarker(markerFile);
+  const pending = tours.filter((tour) => !done.has(tour.id));
   const added: string[] = [];
   const failed: { id: string; reason: string }[] = [];
-  for (const tour of tours) {
-    if (done.has(tour.id)) continue;
+  let batch: string[] = [];
+  // The marker is written batch by batch, so tours added before the app is
+  // closed half way are not added twice at the next start.
+  const flush = async (handled: number, finished: boolean): Promise<void> => {
+    if (batch.length > 0) await writeMarker(markerFile, done);
+    report?.({ done: handled, total: pending.length, added: batch, finished });
+    batch = [];
+  };
+  if (pending.length === 0) return { added, failed };
+  report?.({ done: 0, total: pending.length, added: [], finished: false });
+  for (const [index, tour] of pending.entries()) {
     try {
       await addOne(api, tour, language);
       done.add(tour.id);
       added.push(tour.id);
+      batch.push(tour.id);
     } catch (error) {
       failed.push({ id: tour.id, reason: error instanceof Error ? error.message : String(error) });
     }
+    const handled = index + 1;
+    if (handled === pending.length) await flush(handled, true);
+    else if (handled % WorldToursBatch === 0) await flush(handled, false);
   }
-  if (added.length > 0) await writeMarker(markerFile, done);
   return { added, failed };
 }

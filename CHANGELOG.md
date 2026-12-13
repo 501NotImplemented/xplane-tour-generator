@@ -6,6 +6,10 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.8
 
+- While the World VFR tours are being added (the first start after an
+  update, about a minute), a line above the tour list shows how many are
+  in, and the list fills as they come instead of all at the end.
+
 ## 0.9.7
 
 - **World VFR tours** are now added to the library: in 0.9.6 they were

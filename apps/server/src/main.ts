@@ -36,6 +36,7 @@ import {
   FmsFormat,
   I18nNamespace,
   ServerEvent,
+  type WorldToursProgress,
   TestPresetId,
   GrandTourFormat,
   SeriesFormat,
@@ -373,6 +374,8 @@ async function main(): Promise<void> {
     grandTours: new GrandTourLibrary(path.join(directories.data, GrandTourFormat.folder)),
   });
   let testTours: Promise<void> = Promise.resolve();
+  /** How far adding the World VFR tours got; undefined when not adding. */
+  let worldToursProgress: WorldToursProgress | undefined;
   const addTheTestTours = (): void => {
     testTours = testTours.then(async () => {
       try {
@@ -423,13 +426,25 @@ async function main(): Promise<void> {
           worldTours,
           path.join(directories.data, FileName.builtInWorldTours),
           settings.ui.language,
+          (progress) => {
+            // The list fills batch by batch; the page shows how far it got.
+            if (progress.added.length > 0) {
+              events.broadcast(ServerEvent.toursChanged, { added: progress.added });
+            }
+            const state: WorldToursProgress = {
+              done: progress.done,
+              total: progress.total,
+              finished: progress.finished,
+            };
+            worldToursProgress = progress.finished ? undefined : state;
+            events.broadcast(ServerEvent.worldTours, state);
+          },
         );
         if (world.failed.length > 0) {
           logger.warn({ failed: world.failed }, 'world tours not added yet');
         }
         if (world.added.length > 0) {
           logger.info({ added: world.added.length }, 'world tours added');
-          events.broadcast(ServerEvent.toursChanged, { added: world.added });
         }
       } catch (error) {
         logger.error({ err: error }, 'world tours could not be added');
@@ -622,6 +637,7 @@ async function main(): Promise<void> {
     locales,
     webRoot: assets.webRoot,
     startedAt: Date.now(),
+    worldTours: () => worldToursProgress,
     areaOutline: (code) => areaOutlines.outline(code),
     regionName: (code) => airports.regionName(code),
     uiLanguage: () => settings.ui.language,
