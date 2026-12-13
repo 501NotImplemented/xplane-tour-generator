@@ -1,0 +1,180 @@
+{
+  "id": "world-vfr-us-alaska-bush",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Alaska Bush Flying from Kachemak Bay to Fairbanks",
+    "uk": "США: бушпілотами Аляски від затоки Качемак до Фербанкса"
+  },
+  "summary": {
+    "en": "Ten legs from Seldovia to Fairbanks: the volcanoes of Cook Inlet, the Kenai Peninsula, Turnagain Arm, Anchorage's Merrill Field, the gravel strip at Skwentna, Talkeetna of the glacier pilots, Broad Pass, the Kantishna strip in the heart of Denali National Park and the town where Alaska's airmail began.",
+    "uk": "Десять етапів від Селдовії до Фербанкса: вулкани затоки Кука, півострів Кенай, затока Тернаген-Арм, анкориджське летовище Меррілл-Філд, ґрунтова смуга в Сквентні, Талкітна льотчиків-гляціологів, перевал Брод-Пасс, смуга Кантішна в серці національного парку Деналі й місто, де почалася авіапошта Аляски."
+  },
+  "story": {
+    "en": "In Alaska the light aircraft is not a hobby but a way of life: many villages have no road, and since the 1920s bush pilots have carried mail, supplies, miners, hunters and climbers to gravel bars, lakes and glaciers. This tour flies the heart of that country in ten legs, from Kachemak Bay to Fairbanks, mostly to unpaved strips.\n\nIt begins at Seldovia, a village reached only by air or sea, and follows the Kenai Peninsula with the volcanoes of the Alaska Range across Cook Inlet. One of them, Redoubt, put a Boeing 747 into its ash cloud in December 1989; all four engines stopped and were restarted before the aircraft landed safely in Anchorage. Over the Kenai Mountains and down Turnagain Arm the route reaches Anchorage and Merrill Field, which since 1930 has carried the name of Russel Merrill, a pioneer pilot lost over Cook Inlet in 1929. From Anchorage, in July 1924, Noel Wien made the first flight to Fairbanks.\n\nNorth of the city lie the farms of the Matanuska Valley, the Susitna lowlands and the roadhouse strip at Skwentna. Talkeetna, the next stop, is the town of the glacier pilots: from here Don Sheldon landed on the Ruth Glacier and supported Bradford Washburn's mapping of Denali, and from here climbers still fly to the Kahiltna Glacier. The route then crosses the Alaska Range through Broad Pass into Denali National Park and follows the park road to the gravel strip at Kantishna, an old gold-mining camp at the foot of Denali, the highest peak in North America.\n\nThe last legs reach the Tanana valley. In February 1924 Carl Ben Eielson flew the first airmail in Alaska from Fairbanks to McGrath, and the visitor centre on the park road bears his name.\n\nThis is a tour for a slow, rugged aircraft. Expect short gravel runways, wildlife on strips, quickly changing mountain weather and long distances without help; carry survival gear and fly the mountain legs only in good weather.",
+    "uk": "На Алясці легкомоторний літак — не хобі, а спосіб життя: до багатьох сіл немає доріг, і з 1920-х років бушпілоти возять пошту, припаси, старателів, мисливців і альпіністів на галькові коси, озера й льодовики. Цей тур проходить серцем цього краю за десять етапів — від затоки Качемак до Фербанкса, здебільшого на ґрунтові смуги.\n\nВін починається в Селдовії — селищі, куди можна дістатися лише повітрям або морем, — і йде вздовж півострова Кенай, а за затокою Кука видно вулкани Аляскинського хребта. Один із них, Редаут, у грудні 1989 року затягнув у свою хмару попелу «Боїнг-747»: усі чотири двигуни зупинилися, їх вдалося перезапустити, і літак благополучно сів в Анкориджі. Над горами Кенай і вздовж затоки Тернаген-Арм маршрут виходить до Анкориджа й летовища Меррілл-Філд, яке з 1930 року носить ім’я Рассела Меррілла — піонера авіації, що зник над затокою Кука 1929 року. З Анкориджа в липні 1924 року Ноель Він здійснив перший переліт до Фербанкса.\n\nНа північ від міста лежать ферми долини Матануска, низовини Сускітни й смуга біля придорожнього заїзду в Сквентні. Наступна зупинка, Талкітна, — містечко льотчиків-гляціологів: звідси Дон Шелдон сідав на льодовик Рут і підтримував картографування Деналі Бредфордом Вошберном, і звідси альпіністи досі літають на льодовик Кахілтна. Далі маршрут перетинає Аляскинський хребет перевалом Брод-Пасс, входить у національний парк Деналі й іде вздовж паркової дороги до ґрунтової смуги Кантішна — старого золотокопського табору біля підніжжя Деналі, найвищої вершини Північної Америки.\n\nОстанні етапи виходять у долину Танани. У лютому 1924 року Карл Бен Ейелсон доставив першу авіапошту Аляски з Фербанкса до Макґрата, і центр для відвідувачів на парковій дорозі носить його ім’я.\n\nЦе тур для повільного, міцного літака. Готуйтеся до коротких ґрунтових смуг, звірів на смугах, швидкої зміни погоди в горах і великих відстаней без допомоги; майте з собою аварійне спорядження й летіть гірські етапи лише в добру погоду."
+  },
+  "legs": [
+    {
+      "from": "PASO",
+      "to": "PAEN",
+      "via": [
+        {
+          "name": { "en": "Homer Spit", "uk": "Коса Гомер" },
+          "lat": 59.602,
+          "lon": -151.41
+        },
+        {
+          "name": { "en": "Ninilchik", "uk": "Ніннілчік" },
+          "lat": 60.046,
+          "lon": -151.664
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Kachemak Bay and the Cook Inlet shore.** Seldovia is a small fishing village on the south side of Kachemak Bay with no road to the outside world; the gravel strip and the harbour are its links. Across the bay the Homer Spit runs about four and a half miles out into the water, lined with boats and canneries, with the glaciers of the Kenai Mountains behind. North of Homer the coast becomes a long line of bluffs above Cook Inlet; at Ninilchik an old Orthodox church stands on the bluff above the village. Across the inlet, on a clear day, rise the volcanoes Augustine, Iliamna and Redoubt; in December 1989 ash from Redoubt stopped all four engines of a Boeing 747, which glided and restarted them before landing in Anchorage.\n\n*Navigation:* depart Seldovia to the north, cross Kachemak Bay to the Homer Spit and follow the Cook Inlet bluffs past Anchor Point and Ninilchik to Kenai. Cruise 1,500–2,000 ft, staying near the shore. Seldovia's strip is only 562 m and unpaved; Kenai has a 2,391 m paved runway and a control tower.",
+        "uk": "**Етап 1 — Затока Качемак і берег затоки Кука.** Селдовія — невелике рибальське селище на південному березі затоки Качемак без дороги до зовнішнього світу; ґрунтова смуга й гавань — його єдині зв’язки. По той бік затоки коса Гомер тягнеться десь на сім кілометрів у воду, обставлена човнами й рибними заводами, а за нею — льодовики гір Кенай. На північ від Гомера берег стає довгою лінією урвищ над затокою Кука; у Ніннілчіку на кручі над селищем стоїть стара православна церква. За затокою в ясну днину видно вулкани Огастін, Ілямна й Редаут; у грудні 1989 року попіл Редаута зупинив усі чотири двигуни «Боїнга-747», який, планеруючи, перезапустив їх і сів в Анкориджі.\n\n*Навігація:* вилітайте із Селдовії на північ, перетніть затоку Качемак до коси Гомер і йдіть уздовж урвищ затоки Кука повз Енкор-Пойнт і Ніннілчік до Кеная. Крейсерська висота 1500–2000 футів, ближче до берега. Смуга в Селдовії лише 562 м і ґрунтова; у Кенаї смуга 2391 м з твердим покриттям і диспетчерська вежа."
+      }
+    },
+    {
+      "from": "PAEN",
+      "to": "PAWD",
+      "via": [
+        {
+          "name": { "en": "Skilak Lake", "uk": "Озеро Скілак" },
+          "lat": 60.4164,
+          "lon": -150.334,
+          "q": "Q2292328"
+        },
+        {
+          "name": { "en": "Kenai Lake", "uk": "Озеро Кенай" },
+          "lat": 60.4183,
+          "lon": -149.6667,
+          "q": "Q200967"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Kenai River, its lakes and Resurrection Bay.** Kenai stands where the Kenai River meets Cook Inlet; oil found in the Swanson River field north of here in 1957 began Alaska's oil industry. Upstream the river winds through spruce forest and moose country, famous for its salmon runs, to Skilak Lake and then to Kenai Lake, both coloured milky turquoise by glacial silt. To the south lies the Harding Icefield, from which the glaciers of Kenai Fjords National Park flow down to the sea. The route crosses the mountains by the valley of Moose Pass and comes down to Seward on Resurrection Bay, where the Alaska Railroad begins.\n\n*Navigation:* fly east up the Kenai River to Skilak Lake and on to Kenai Lake, then turn south down the valley along the Seward Highway to Seward. Cruise 3,500 ft, staying in the valleys with the peaks beside you; low cloud often fills the passes. Seward has a 1,292 m paved runway at the head of Resurrection Bay; expect strong gusty winds down the fjord.",
+        "uk": "**Етап 2 — Річка Кенай, її озера й затока Резуррекшн.** Кенай стоїть там, де річка Кенай впадає в затоку Кука; нафта, знайдена 1957 року на родовищі Свонсон-Рівер на північ звідси, започаткувала нафтову галузь Аляски. Угору за течією річка в’ється хвойним лісом, краєм лосів, відомим нерестом лосося, до озера Скілак і далі до озера Кенай — обидва молочно-бірюзові від льодовикового мулу. На півдні лежить льодове поле Гардінг, з якого до моря сповзають льодовики національного парку Кенай-Фіордс. Маршрут перетинає гори долиною Мус-Пасс і спускається до Сьюарда на затоці Резуррекшн, де починається Аляскинська залізниця.\n\n*Навігація:* летіть на схід угору річкою Кенай до озера Скілак і далі до озера Кенай, тоді поверніть на південь долиною вздовж траси Сьюард-Гайвей до Сьюарда. Крейсерська висота 3500 футів, тримайтеся долин, вершини — обабіч; низька хмарність часто заповнює перевали. У Сьюарді смуга 1292 м з твердим покриттям у кінці затоки Резуррекшн; чекайте сильного поривчастого вітру вздовж фіорду."
+      }
+    },
+    {
+      "from": "PAWD",
+      "to": "PAMR",
+      "via": [
+        {
+          "name": { "en": "Moose Pass", "uk": "Мус-Пасс" },
+          "lat": 60.488,
+          "lon": -149.368
+        },
+        { "airport": "AQY", "action": "low-pass", "lat": 60.969, "lon": -149.1193 }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Turnagain Pass and Turnagain Arm.** From Seward the route runs north past the village of Moose Pass and the Trail Lakes, then over Turnagain Pass between snowy peaks to the head of Turnagain Arm. Here the Good Friday earthquake of March 1964 lowered the land; the village of Portage sank below the tide and was abandoned, and dead trees still stand in the marshes. Turnagain Arm has some of the highest tides in North America and a tidal bore that runs up the inlet. Girdwood, on the north shore, has a gravel strip below the Alyeska ski slopes. The arm leads straight to Anchorage, where Merrill Field has served the city's light aircraft since 1930 and carries the name of the pioneer pilot Russel Merrill, lost over Cook Inlet in 1929.\n\n*Navigation:* follow the Seward Highway north through Moose Pass and Turnagain Pass, then west along Turnagain Arm with a low pass at Girdwood. Cruise 3,500 ft through the pass and 1,500 ft over the arm, following the published Anchorage VFR routes and calling Merrill tower early. Merrill Field has a 1,215 m paved runway and very busy traffic.",
+        "uk": "**Етап 3 — Перевал Тернаген і затока Тернаген-Арм.** Від Сьюарда маршрут іде на північ повз селище Мус-Пасс і озера Трейл, тоді через перевал Тернаген між засніженими вершинами до верхів’я затоки Тернаген-Арм. Тут Великоп’ятничний землетрус у березні 1964 року опустив землю; селище Портідж пішло під приплив і було покинуте, а мертві дерева досі стоять на болотах. Тернаген-Арм має одні з найвищих припливів у Північній Америці й приливну хвилю, що біжить угору затокою. У Гірдвуді на північному березі є ґрунтова смуга під гірськолижними схилами Аляски. Затока веде просто до Анкориджа, де Меррілл-Філд з 1930 року обслуговує легку авіацію міста й носить ім’я піонера авіації Рассела Меррілла, що зник над затокою Кука 1929 року.\n\n*Навігація:* ідіть трасою Сьюард-Гайвей на північ через Мус-Пасс і перевал Тернаген, тоді на захід уздовж Тернаген-Арм із проходом на малій висоті над Гірдвудом. Крейсерська висота 3500 футів над перевалом і 1500 футів над затокою; дотримуйтеся опублікованих ПВП-маршрутів Анкориджа й завчасно викликайте вежу Меррілла. У Меррілл-Філд смуга 1215 м з твердим покриттям і дуже щільний рух."
+      }
+    },
+    {
+      "from": "PAMR",
+      "to": "PAAQ",
+      "via": [{ "airport": "PABV", "action": "low-pass", "lat": 61.416, "lon": -149.5085 }],
+      "briefing": {
+        "en": "**Leg 4 — Knik Arm and the Matanuska Valley.** Anchorage spreads over the plain between the Chugach Mountains and the waters of Cook Inlet. Beside Merrill Field lie the military airfield of Joint Base Elmendorf-Richardson and, to the south-west, Lake Hood, one of the busiest seaplane bases in the world, next to the international airport, a major stop for cargo flights between Asia and North America. From Anchorage, in July 1924, Noel Wien made the first flight to Fairbanks. The route follows Knik Arm north-east past Eagle River and Birchwood into the Matanuska Valley, where farms were settled by the Matanuska Colony in 1935. Palmer lies beneath the steep face of Pioneer Peak, with the Knik Glacier to the east.\n\n*Navigation:* depart Merrill Field on the published VFR route to the north-east, stay below the Elmendorf Class D or call the tower, and follow Knik Arm past Birchwood with a low pass there. Continue across the Knik River flats to Palmer. Cruise 1,500–2,000 ft. Palmer has a 1,827 m paved runway; strong gap winds from the Knik and Matanuska valleys are common.",
+        "uk": "**Етап 4 — Затока Нік-Арм і долина Матануска.** Анкоридж розкинувся на рівнині між горами Чугач і водами затоки Кука. Поруч із Меррілл-Філд лежать військовий аеродром об’єднаної бази Елмендорф-Річардсон і на південному заході озеро Лейк-Гуд — одна з найзавантаженіших баз гідролітаків у світі — біля міжнародного аеропорту, великої зупинки вантажних рейсів між Азією й Північною Америкою. З Анкориджа в липні 1924 року Ноель Він здійснив перший переліт до Фербанкса. Маршрут іде вздовж затоки Нік-Арм на північний схід повз Ігл-Рівер і Берчвуд у долину Матануска, де ферми заснувала Матануська колонія 1935 року. Палмер лежить під стрімкою стіною піку Піонер, а на сході — льодовик Нік.\n\n*Навігація:* вилітайте з Меррілл-Філд опублікованим ПВП-маршрутом на північний схід, тримайтеся під зоною класу D Елмендорфа або викликайте вежу й ідіть уздовж Нік-Арм до Берчвуда з проходом на малій висоті. Далі через пласкі береги річки Нік до Палмера. Крейсерська висота 1500–2000 футів. У Палмері смуга 1827 м з твердим покриттям; часті сильні вітри з долин Нік і Матануска."
+      }
+    },
+    {
+      "from": "PAAQ",
+      "to": "PASW",
+      "via": [{ "airport": "PAGQ", "action": "low-pass", "lat": 61.5347, "lon": -149.8125 }],
+      "briefing": {
+        "en": "**Leg 5 — The Susitna lowlands to Skwentna.** West of Palmer and Wasilla the roads thin out and the land becomes a vast flat of forest, muskeg and lakes. Big Lake, a summer resort full of floatplane docks, is the last sizeable settlement. Beyond, the route crosses the braided channels of the Susitna River, with Mount Susitna, the low ridge known in Anchorage as the Sleeping Lady, to the south, and follows the Yentna River into true roadless country. Skwentna, on the Skwentna River, is a scattered community of cabins and lodges reached only by air, river or winter trail; its strip is a checkpoint of the Iditarod sled dog race each March.\n\n*Navigation:* fly west from Palmer past Wasilla to Big Lake, make a low pass there, then cross the Susitna and follow the Yentna and Skwentna rivers north-west to Skwentna. Cruise 2,000 ft. There are few landmarks over the flats, so keep track of the rivers. Skwentna has a 1,048 m gravel runway with no services; watch for moose and for snow or mud on the surface.",
+        "uk": "**Етап 5 — Низовини Сускітни до Сквентни.** На захід від Палмера й Васілли дороги рідшають, і земля стає безмежною рівниною лісу, торфових боліт і озер. Біг-Лейк, літній курорт з причалами для гідролітаків, — останнє велике поселення. Далі маршрут перетинає розгалужені рукави річки Сускітна, на півдні видно гору Сускітна — низький хребет, який в Анкориджі звуть «Сплячою леді», — і йде річкою Єнтна в справжній бездоріжний край. Сквентна на однойменній річці — розкидана громада хатин і мисливських будиночків, куди можна дістатися лише повітрям, річкою або зимовою стежкою; щороку в березні її смуга стає контрольним пунктом перегонів собачих упряжок «Ідітарод».\n\n*Навігація:* летіть на захід від Палмера повз Васіллу до Біг-Лейку, пройдіть над ним на малій висоті, тоді перетніть Сускітну й ідіть річками Єнтна та Сквентна на північний захід до Сквентни. Крейсерська висота 2000 футів. Над рівниною орієнтирів мало, тож стежте за річками. У Сквентні ґрунтова смуга 1048 м без обслуговування; зважайте на лосів і на сніг або багно на покритті."
+      }
+    },
+    {
+      "from": "PASW",
+      "to": "PATK",
+      "via": [
+        {
+          "name": {
+            "en": "Susitna River at Montana Creek",
+            "uk": "Річка Сускітна біля Монтана-Крік"
+          },
+          "lat": 62.09,
+          "lon": -150.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Across the Susitna to Talkeetna.** From Skwentna the route heads north-east over the lake-dotted lowlands, crossing the Kahiltna River and returning to the wide gravel bed of the Susitna. On a clear day the whole Alaska Range stands on the northern horizon, with Mount Foraker, Mount Hunter and the white mass of Denali above everything else. Talkeetna lies where the Talkeetna and Chulitna rivers join the Susitna. Since the middle of the 20th century it has been the base of the glacier pilots: Don Sheldon, who flew from here until his death in 1975, landed ski-planes on the Ruth Glacier and supported Bradford Washburn's survey of Denali, and climbers bound for the mountain still fly from Talkeetna to the Kahiltna Glacier.\n\n*Navigation:* fly north-east from Skwentna over the lowlands to the Susitna River near Montana Creek, then follow the river north to Talkeetna. Cruise 2,000 ft. Talkeetna has a 1,064 m paved runway east of the village, with heavy flightseeing traffic in summer; the old village strip in town is for local aircraft only.",
+        "uk": "**Етап 6 — Через Сускітну до Талкітни.** Від Сквентни маршрут іде на північний схід над усіяною озерами низовиною, перетинає річку Кахілтна й знову виходить на широке галькове русло Сускітни. У ясну днину на північному обрії стоїть увесь Аляскинський хребет — гори Форакер і Гантер, а над усім біла громада Деналі. Талкітна лежить там, де річки Талкітна й Чулітна впадають у Сускітну. Із середини XX століття це база льотчиків-гляціологів: Дон Шелдон, який літав звідси до своєї смерті 1975 року, садив літаки на лижах на льодовик Рут і підтримував геодезичні роботи Бредфорда Вошберна на Деналі, а альпіністи, що йдуть на гору, досі вилітають з Талкітни на льодовик Кахілтна.\n\n*Навігація:* летіть на північний схід від Сквентни над низовиною до річки Сускітна біля Монтана-Крік, тоді вздовж річки на північ до Талкітни. Крейсерська висота 2000 футів. У Талкітні смуга 1064 м з твердим покриттям на схід від селища; улітку тут дуже багато оглядових польотів, а стара смуга в самому селищі — лише для місцевих літаків."
+      }
+    },
+    {
+      "from": "PATK",
+      "to": "PAIN",
+      "via": [{ "airport": "PAST", "action": "low-pass", "lat": 63.331, "lon": -149.1288 }],
+      "briefing": {
+        "en": "**Leg 7 — The Chulitna valley and Broad Pass.** North of Talkeetna the route follows the Chulitna River, the Parks Highway and the Alaska Railroad up a long valley along the south flank of the Alaska Range. To the west the glaciers of the Denali massif come down almost to the valley floor, and the summit of Denali, 20,310 ft, stands about forty miles away. The valley climbs gently to Broad Pass, at about 2,400 ft one of the lowest crossings of the range, a wide open tundra with the small Summit airstrip beside the railway. Beyond Cantwell the Nenana River cuts north through a canyon to the entrance of Denali National Park, created in 1917 as Mount McKinley National Park.\n\n*Navigation:* follow the Chulitna River and the Parks Highway north from Talkeetna to Broad Pass, make a low pass at Summit, then follow the Nenana River and the highway north past Cantwell to the park entrance. Cruise 4,500 ft, keeping the mountains beside you; the pass often has low cloud and strong winds. The McKinley National Park strip has a 923 m unpaved runway.",
+        "uk": "**Етап 7 — Долина Чулітни й перевал Брод-Пасс.** На північ від Талкітни маршрут іде вздовж річки Чулітна, траси Паркс-Гайвей і Аляскинської залізниці довгою долиною вздовж південного схилу Аляскинського хребта. На заході льодовики масиву Деналі сповзають майже до дна долини, а вершина Деналі, 20 310 футів, стоїть приблизно за шістдесят кілометрів. Долина плавно піднімається до перевалу Брод-Пасс — одного з найнижчих переходів через хребет, близько 2400 футів, — широкої відкритої тундри з маленькою смугою Саміт біля залізниці. За Кантвеллом річка Ненана прорізає каньйон на північ до входу в національний парк Деналі, створений 1917 року як національний парк Маунт-Мак-Кінлі.\n\n*Навігація:* ідіть уздовж річки Чулітна й траси Паркс-Гайвей на північ від Талкітни до Брод-Пасс, пройдіть на малій висоті над Самітом, тоді річкою Ненана й трасою на північ повз Кантвелл до входу в парк. Крейсерська висота 4500 футів, гори — обабіч; на перевалі часто низька хмарність і сильний вітер. Смуга Мак-Кінлі-Нешнл-Парк — ґрунтова, 923 м."
+      }
+    },
+    {
+      "from": "PAIN",
+      "to": "5Z5",
+      "via": [
+        {
+          "name": { "en": "Eielson Visitor Center", "uk": "Центр для відвідувачів імені Ейелсона" },
+          "lat": 63.4319,
+          "lon": -150.3106
+        },
+        {
+          "name": { "en": "Wonder Lake", "uk": "Озеро Вондер" },
+          "lat": 63.48,
+          "lon": -150.87
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Denali park road to Kantishna.** The single road into Denali National Park runs west for about ninety miles along the north side of the Alaska Range, over tundra and braided rivers where grizzly bears, caribou and Dall sheep live. Past the colourful rocks of Polychrome Pass stands the Eielson Visitor Center, named after Carl Ben Eielson, the pilot who flew Alaska's first airmail in 1924 and in 1928 flew with Hubert Wilkins across the Arctic Ocean from Barrow to Spitsbergen; nearby Mount Eielson also carries his name. From here Denali rises directly ahead across the Muldrow Glacier. The road ends at Wonder Lake and Kantishna, a gold-mining camp since 1905, with a short gravel strip among the lodges.\n\n*Navigation:* fly west along the park road and the braided rivers, keeping the main range and Denali well to your left and observing the park's minimum altitudes over wildlife. Cruise 4,500–5,500 ft, depending on cloud. Kantishna's strip is only 564 m, unpaved, with hills around: land into the wind with full STOL technique.",
+        "uk": "**Етап 8 — Парковою дорогою Деналі до Кантішни.** Єдина дорога в національний парк Деналі тягнеться на захід приблизно на півтори сотні кілометрів уздовж північного боку Аляскинського хребта, над тундрою й розгалуженими річками, де живуть ведмеді грізлі, карибу й баранці Даля. За барвистими скелями перевалу Поліхром стоїть центр для відвідувачів імені Ейелсона — названий на честь Карла Бена Ейелсона, льотчика, що 1924 року доставив першу авіапошту Аляски, а 1928 року разом із Г’юбертом Вілкінсом перелетів Північний Льодовитий океан від Барроу до Шпіцбергена; поблизу і гора Ейелсон носить його ім’я. Звідси Деналі здіймається просто попереду за льодовиком Малдроу. Дорога закінчується біля озера Вондер і Кантішни — золотокопського табору від 1905 року з короткою ґрунтовою смугою серед будиночків.\n\n*Навігація:* летіть на захід уздовж паркової дороги й розгалужених річок, тримаючи головний хребет і Деналі далеко ліворуч і дотримуючись мінімальних висот парку над тваринами. Крейсерська висота 4500–5500 футів, залежно від хмарності. Смуга Кантішни лише 564 м, ґрунтова, з пагорбами довкола: сідайте проти вітру з повною технікою короткої посадки."
+      }
+    },
+    {
+      "from": "5Z5",
+      "to": "PANN",
+      "via": [{ "airport": "PACL", "action": "low-pass", "lat": 64.3004, "lon": -149.1165 }],
+      "briefing": {
+        "en": "**Leg 9 — The Tanana flats to Nenana.** North of Kantishna the Alaska Range falls behind and the land opens into the wide flats of the Tanana valley: black spruce, bogs, oxbow lakes and the meandering Toklat, Kantishna and Teklanika rivers, with hardly a sign of people. Ahead, near Anderson, lies the civil Clear airfield beside the Parks Highway and the Nenana River. Nenana stands where the Nenana River meets the Tanana. In January 1925 the diphtheria serum for Nome came here by train and went on by relays of dog teams; in July 1923 the last spike of the Alaska Railroad was driven at the big steel bridge over the Tanana, and the town's ice classic, a bet on the moment the river ice breaks up, has run since 1917.\n\n*Navigation:* fly north-east from Kantishna over the flats, make a low pass at Clear, then follow the Nenana River north to Nenana. Cruise 2,500 ft; landmarks are few, so track the rivers and the highway. Stay clear of the restricted area around the Clear military installation. Nenana has a 1,397 m paved runway beside the Tanana.",
+        "uk": "**Етап 9 — Рівнини Танани до Ненани.** На північ від Кантішни Аляскинський хребет лишається позаду, і земля відкривається широкими рівнинами долини Танани: чорна ялина, болота, стариці й звивисті річки Токлат, Кантішна й Теклонайка майже без слідів людини. Попереду біля Андерсона лежить цивільний аеродром Клір поруч із трасою Паркс-Гайвей і річкою Ненана. Ненана стоїть там, де річка Ненана впадає в Танану. У січні 1925 року сироватку від дифтерії для Ному привезли сюди потягом, а далі її передавали естафетою собачих упряжок; у липні 1923 року біля великого сталевого мосту через Танану забили останній костиль Аляскинської залізниці, а місцевий «льодовий тоталізатор» — парі на мить скресання криги — проводять з 1917 року.\n\n*Навігація:* летіть на північний схід від Кантішни над рівниною, пройдіть на малій висоті над Кліром, тоді річкою Ненана на північ до Ненани. Крейсерська висота 2500 футів; орієнтирів мало, тож стежте за річками й трасою. Оминайте зону обмежень довкола військового об’єкта Клір. У Ненані смуга 1397 м з твердим покриттям біля Танани."
+      }
+    },
+    {
+      "from": "PANN",
+      "to": "MTF",
+      "via": [
+        {
+          "name": {
+            "en": "University of Alaska Fairbanks",
+            "uk": "Університет Аляски у Фербанксі"
+          },
+          "lat": 64.8566,
+          "lon": -147.8338
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Tanana River to Fairbanks.** The last leg follows the Tanana River north-east between low wooded hills to Fairbanks, the gold-rush town of the Alaska interior. Fairbanks was the cradle of Alaskan aviation. Carl Ben Eielson made the first flights here in 1923, and on 21 February 1924 took off in a de Havilland DH-4 with the first airmail in Alaska, bound for McGrath. Noel Wien arrived from Anchorage in July 1924 and later founded the airline that grew into Wien Air Alaska. The old Weeks Field lay in what is now the city, and the Pioneer Air Museum in Pioneer Park keeps aircraft from those years. On the ridge west of town stands the University of Alaska Fairbanks, founded in 1917.\n\n*Navigation:* follow the Tanana River north-east from Nenana, pass the university on its ridge, and continue east past Fairbanks International to Metro Field, calling Fairbanks tower before entering the Class D airspace. Cruise 2,000 ft, at least 1,500 ft above the city. Metro Field has a 1,341 m unpaved runway; in winter expect ice fog over the city.",
+        "uk": "**Етап 10 — Річкою Танана до Фербанкса.** Останній етап іде вздовж річки Танана на північний схід між низькими лісистими пагорбами до Фербанкса — міста золотої лихоманки у внутрішній Алясці. Фербанкс був колискою аляскинської авіації. Карл Бен Ейелсон виконав тут перші польоти 1923 року, а 21 лютого 1924 року злетів на «Де Гевіленд DH-4» з першою авіапоштою Аляски до Макґрата. Ноель Він прилетів з Анкориджа в липні 1924 року й згодом заснував авіакомпанію, що виросла у Wien Air Alaska. Старе летовище Вікс-Філд лежало там, де тепер місто, а Музей авіації піонерів у парку Піонер зберігає літаки тих років. На кряжі на захід від міста стоїть Університет Аляски у Фербанксі, заснований 1917 року.\n\n*Навігація:* ідіть уздовж річки Танана на північний схід від Ненани, минайте університет на кряжі й продовжуйте на схід повз міжнародний аеропорт Фербанкса до Метро-Філд, викликавши вежу Фербанкса перед входом у зону класу D. Крейсерська висота 2000 футів, щонайменше 1500 футів над містом. У Метро-Філд ґрунтова смуга 1341 м; узимку над містом буває крижаний туман."
+      }
+    }
+  ],
+  "sources": [
+    "https://postalmuseum.si.edu/ben-eielson-the-father-of-alaska%E2%80%99s-airmail-service",
+    "https://en.wikipedia.org/wiki/Carl_Ben_Eielson",
+    "https://iditarod.com/2024/11/19/eye-on-the-trail-serum-run-series-air-mail-express/",
+    "https://www.muni.org/Departments/merrill_field/Pages/History.aspx",
+    "https://en.wikipedia.org/wiki/Russel_Merrill",
+    "https://en.wikipedia.org/wiki/KLM_Flight_867",
+    "https://en.wikipedia.org/wiki/Don_Sheldon"
+  ]
+}

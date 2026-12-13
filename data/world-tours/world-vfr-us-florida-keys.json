@@ -1,0 +1,221 @@
+{
+  "id": "world-vfr-us-florida-keys",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Florida, from the First Airline to Key West",
+    "uk": "США: Флорида — від першої авіалінії до Кі-Весту"
+  },
+  "summary": {
+    "en": "Ten legs from St. Petersburg, where the first scheduled airline flew in 1914, across central Florida to Cape Canaveral, round Lake Okeechobee and through the Everglades, then down the Florida Keys to Key West, where Pan Am began.",
+    "uk": "Десять етапів від Сент-Пітерсберга, де 1914 року почала літати перша регулярна авіалінія, через центральну Флориду до мису Канаверал, повз озеро Окічобі та над Еверглейдс, а тоді ланцюжком Флорида-Кіс до Кі-Весту, де народилася Pan Am."
+  },
+  "story": {
+    "en": "Florida is flat, warm and wrapped in water, and its aviation history runs from the very first airline to the Moon. This tour crosses the peninsula from the Gulf to the Atlantic and back, then follows the island chain of the Keys to its end.\n\nIt starts on the St. Petersburg waterfront. On 1 January 1914 Tony Jannus flew a Benoist XIV flying boat from here across Tampa Bay to Tampa with one paying passenger, Abram Pheil, a former mayor of the city. The St. Petersburg–Tampa Airboat Line flew the crossing on a timetable for about three months and is remembered as the first scheduled airline using winged aircraft. The route then passes Lakeland, home of the Sun 'n Fun fly-in since 1975, and the Bok Tower on one of the highest hills of the peninsula.\n\nOn the Atlantic side lies Cape Canaveral. The first rocket launched from the Cape flew in July 1950; the Apollo Moon flights and the Space Shuttle left from the pads of the Kennedy Space Center, and the Vehicle Assembly Building is visible far across the lagoons. South along the coast is Vero Beach, where Piper has built light aircraft since the late 1950s.\n\nInland, the tour passes Sebring, a B-17 training field in the Second World War, and Lake Okeechobee, the largest lake in Florida. Near Clewiston, RAF cadets learned to fly at Riddle Field during the war. Across the Caloosahatchee lie Fort Myers and Thomas Edison's winter home, then the mangroves of the Ten Thousand Islands and the Everglades, the slow \"river of grass\".\n\nThe last legs run down the Keys over turquoise shallows and the Seven Mile Bridge. At Key West, in October 1927, the newly founded Pan American Airways began flying the mail to Havana, the first route of what became a worldwide airline.\n\nExpect busy airspace around Tampa, Orlando and Miami, restricted areas at the Cape and near Key West, afternoon thunderstorms in summer and long stretches over water at the end.",
+    "uk": "Флорида пласка, тепла й оточена водою, а її авіаційна історія тягнеться від першої авіалінії до Місяця. Цей тур перетинає півострів від Мексиканської затоки до Атлантики й назад, а тоді йде ланцюжком островів Флорида-Кіс до самого кінця.\n\nВін починається на набережній Сент-Пітерсберга. 1 січня 1914 року Тоні Джаннус перелетів звідси на летючому човні Benoist XIV через затоку Тампа до міста Тампа з одним пасажиром, який заплатив за квиток, — колишнім мером Ейбрамом Пейлом. Авіалінія St. Petersburg–Tampa Airboat Line близько трьох місяців літала цим маршрутом за розкладом, і її вважають першою регулярною авіалінією на літаках. Далі маршрут проходить повз Лейкленд, де з 1975 року збирається зліт Sun 'n Fun, і вежу Бок на одному з найвищих пагорбів півострова.\n\nНа атлантичному боці лежить мис Канаверал. Перша ракета стартувала тут у липні 1950 року; з майданчиків Космічного центру Кеннеді вирушали місячні експедиції «Аполлон» і шатли, а будівлю вертикального складання видно здалеку над лагунами. Південніше на узбережжі — Віро-Біч, де Piper будує легкі літаки з кінця 1950-х років.\n\nУглиб суходолу тур минає Себринг, де під час Другої світової готували екіпажі B-17, і озеро Окічобі, найбільше у Флориді. Біля Клюїстона на полі Ріддл-Філд у роки війни вчилися літати курсанти Королівських ВПС. За річкою Калусагатчі — Форт-Маєрс і зимовий дім Томаса Едісона, далі мангрові Десяти тисяч островів і Еверглейдс, повільна «трав'яна ріка».\n\nОстанні етапи йдуть над бірюзовими мілинами Кіс і Семимильним мостом. У Кі-Весті в жовтні 1927 року щойно заснована Pan American Airways почала возити пошту до Гавани — це був перший маршрут майбутньої світової авіакомпанії.\n\nГотуйтеся до жвавого повітряного простору біля Тампи, Орландо й Маямі, зон обмеження біля мису й Кі-Весту, літніх пообідніх гроз і довгих відрізків над водою наприкінці."
+  },
+  "legs": [
+    {
+      "from": "KSPG",
+      "to": "KLAL",
+      "via": [
+        {
+          "name": {
+            "en": "Downtown Tampa and the Hillsborough River",
+            "uk": "Центр Тампи й річка Гіллсборо"
+          },
+          "lat": 27.947,
+          "lon": -82.459
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Across Tampa Bay to Lakeland.** Albert Whitted is the downtown airport of St. Petersburg, right on the bay, close to the waterfront from which the airboat line flew in 1914. The first leg retraces that historic crossing: about twenty miles over open water north-east to the mouth of the Hillsborough River in downtown Tampa, where the Benoist flying boat landed after some twenty-three minutes. Beyond Tampa the city thins into lakes, pastures and phosphate country, and Lakeland appears, a town of small round lakes. Its airport hosts the Sun 'n Fun fly-in every spring and the Florida Air Museum.\n\n*Navigation:* depart Albert Whitted north-east across the bay towards downtown Tampa, staying below the Tampa Class B shelves and talking to Tampa Approach. From the river mouth turn east along Interstate 4 to Lakeland. Cruise 1,500–2,000 ft over the water and at least 1,500 ft above the towns. Lakeland Linder has long paved runways and a tower.",
+        "uk": "**Етап 1 — Через затоку Тампа до Лейкленда.** Альберт-Віттед — міський аеродром Сент-Пітерсберга просто на березі затоки, неподалік від місця, звідки 1914 року злітали летючі човни авіалінії. Перший етап повторює той історичний переліт: близько тридцяти кілометрів відкритої води на північний схід до гирла річки Гіллсборо в центрі Тампи, де летючий човен Benoist сів приблизно за двадцять три хвилини. За Тампою місто розріджується в озера, пасовища й фосфатні кар'єри, і з'являється Лейкленд — місто маленьких круглих озер. Його аеропорт щовесни приймає зліт Sun 'n Fun і має Авіаційний музей Флориди.\n\n*Навігація:* вилітайте з Альберт-Віттеда на північний схід через затоку до центру Тампи, тримаючись нижче полиць зони класу B і на зв'язку з Tampa Approach. Від гирла річки повертайте на схід уздовж автостради I-4 до Лейкленда. Над водою 1500–2000 футів, над містами щонайменше 1500 футів. Лейкленд-Ліндер має довгі смуги з твердим покриттям і диспетчерську вежу."
+      }
+    },
+    {
+      "from": "KLAL",
+      "to": "KTIX",
+      "via": [
+        {
+          "name": { "en": "Bok Tower Gardens", "uk": "Сади вежі Бок" },
+          "lat": 27.9355,
+          "lon": -81.5764
+        },
+        {
+          "name": { "en": "Lake Kissimmee", "uk": "Озеро Кіссіммі" },
+          "lat": 27.92,
+          "lon": -81.27
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Lake Wales Ridge to the Space Coast.** East of Lakeland the land rises gently onto the Lake Wales Ridge, an old sand dune line covered with citrus groves. On Iron Mountain, one of the highest points of peninsular Florida, stands the pink and grey Bok Tower, a carillon tower dedicated in 1929 in its landscaped gardens. Beyond it lies Lake Kissimmee, at the head of the wetlands that drain south to Lake Okeechobee, then cattle ranches and pine flatwoods. The St. Johns River marshes come next, and on the coast the town of Titusville faces the Kennedy Space Center across the Indian River.\n\n*Navigation:* head east from Lakeland to the tower, keep south of the Orlando Class B, pass Lake Kissimmee and turn north-east across the ranch country to Titusville. Cruise 2,500 ft. Space Coast Regional lies west of Titusville with long paved runways; its Valiant Air Command Warbird Museum keeps historic military aircraft.",
+        "uk": "**Етап 2 — Хребет Лейк-Вейлз і Космічне узбережжя.** На схід від Лейкленда земля м'яко піднімається на хребет Лейк-Вейлз — давній ланцюг піщаних дюн, укритий цитрусовими гаями. На Залізній горі, одній з найвищих точок півострова, у ландшафтних садах стоїть рожево-сіра вежа Бок — карильйон, освячений 1929 року. За нею лежить озеро Кіссіммі на початку боліт, що стікають на південь до Окічобі, далі ранчо й соснові рівнини. Потім мочарі річки Сент-Джонс, а на узбережжі — місто Тайтусвілл, що дивиться на Космічний центр Кеннеді через річку Індіан.\n\n*Навігація:* від Лейкленда на схід до вежі, тримаючись південніше зони класу B Орландо, повз озеро Кіссіммі й далі на північний схід над ранчо до Тайтусвілла. Крейсерська висота 2500 футів. Спейс-Кост-Ріджинал — на захід від Тайтусвілла, довгі смуги з твердим покриттям; тут є музей Valiant Air Command з історичними військовими літаками."
+      }
+    },
+    {
+      "from": "KTIX",
+      "to": "KVRB",
+      "via": [
+        {
+          "name": {
+            "en": "Kennedy Space Center, Vehicle Assembly Building",
+            "uk": "Космічний центр Кеннеді, будівля вертикального складання"
+          },
+          "lat": 28.5862,
+          "lon": -80.651
+        },
+        {
+          "name": { "en": "Cocoa Beach", "uk": "Кокоа-Біч" },
+          "lat": 28.32,
+          "lon": -80.608
+        },
+        {
+          "name": { "en": "Sebastian Inlet", "uk": "Протока Себастьян" },
+          "lat": 27.861,
+          "lon": -80.447
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Cape Canaveral and the Atlantic beaches.** Across the Indian River rises the Vehicle Assembly Building, one of the largest buildings in the world by volume, where the Saturn V rockets and the Space Shuttles were stacked. Beyond it stand the pads of Launch Complex 39, from which Apollo 11 left for the Moon in July 1969, and further south the older launch pads of Cape Canaveral, where the first rocket flew from the Cape in 1950. The route then follows the barrier islands south past Cocoa Beach and the Melbourne shore to Sebastian Inlet, a cut through the dunes into the Indian River Lagoon.\n\n*Navigation:* the airspace over the Space Center and the Cape is restricted and often closed; ask Orlando Approach, and if the areas are active see the VAB from west of the Indian River, then cross to the beaches south of Port Canaveral. Follow the shoreline at 1,500–2,000 ft. Vero Beach has long paved runways and a tower; the Piper factory stands beside the field.",
+        "uk": "**Етап 3 — Мис Канаверал і атлантичні пляжі.** За річкою Індіан височіє будівля вертикального складання — одна з найбільших будівель світу за об'ємом, де збирали ракети «Сатурн-5» і шатли. За нею — стартові майданчики комплексу 39, звідки в липні 1969 року «Аполлон-11» вирушив до Місяця, а південніше — старіші майданчики мису Канаверал, де 1950 року стартувала перша ракета. Далі маршрут іде на південь над бар'єрними островами повз Кокоа-Біч і узбережжя Мельбурна до протоки Себастьян, прорізаної крізь дюни в лагуну Індіан-Рівер.\n\n*Навігація:* простір над Космічним центром і мисом обмежений і часто закритий; запитайте Orlando Approach, а якщо зони активні, дивіться на будівлю з заходу від річки Індіан і перетинайте до пляжів південніше Порт-Канаверала. Ідіть уздовж берега на 1500–2000 футах. Віро-Біч має довгі смуги з твердим покриттям і вежу; поруч із полем стоїть завод Piper."
+      }
+    },
+    {
+      "from": "KVRB",
+      "to": "KSEF",
+      "via": [
+        {
+          "name": { "en": "Blue Cypress Lake", "uk": "Озеро Блу-Сайпрес" },
+          "lat": 27.73,
+          "lon": -80.76
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Inland to Sebring.** Leaving the coast, the route crosses citrus groves and then the wet prairies of the upper St. Johns basin. Blue Cypress Lake is a round dark lake ringed by cypress trees, with almost no buildings on its shore. Further west come cattle ranches, the Kissimmee River and the sand ridge again, with the town of Sebring around the round Lake Jackson. Sebring's airport was Hendricks Field, a training base for B-17 Flying Fortress crews during the Second World War; since 1952 its old runways have also carried the circuit of the 12 Hours of Sebring motor race.\n\n*Navigation:* fly west from Vero Beach over the groves to Blue Cypress Lake, then follow State Road 60 and turn south-west over Avon Park to Sebring. The Avon Park bombing range lies to the north: check that its restricted areas are inactive or stay clear. Cruise 2,000 ft. Sebring Regional has paved runways beside the race circuit.",
+        "uk": "**Етап 4 — Углиб суходолу до Себринга.** Покинувши узбережжя, маршрут перетинає цитрусові гаї, а тоді вологі прерії верхів'я Сент-Джонсу. Блу-Сайпрес — кругле темне озеро в обрамленні кипарисів, майже без будівель на березі. Західніше — ранчо, річка Кіссіммі й знову піщаний хребет, а на ньому Себринг довкола круглого озера Джексон. Аеропорт Себринга був полем Гендрікс-Філд, де в Другу світову готували екіпажі «Літаючих фортець» B-17; з 1952 року на його старих смугах проходить і траса автоперегонів «12 годин Себринга».\n\n*Навігація:* з Віро-Біч на захід над гаями до озера Блу-Сайпрес, тоді вздовж дороги SR 60 і на південний захід над Евон-Парком до Себринга. На північ лежить полігон Евон-Парк: переконайтеся, що його зони неактивні, або обходьте їх. Крейсерська висота 2000 футів. Себринг-Ріджинал має смуги з твердим покриттям поруч із гоночною трасою."
+      }
+    },
+    {
+      "from": "KSEF",
+      "to": "2IS",
+      "via": [
+        {
+          "name": { "en": "Lake Okeechobee", "uk": "Озеро Окічобі" },
+          "lat": 26.95,
+          "lon": -80.8,
+          "q": "Q202905"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Lake Okeechobee.** South of Sebring the Kissimmee River, straightened into a canal and partly restored, leads down to Lake Okeechobee, the largest freshwater lake in Florida. It is so wide and shallow that from the middle the shores sink below the horizon. The Herbert Hoover Dike rings it, built after the deadly hurricanes of the 1920s, and beyond the dike to the south spread the sugar cane fields of the Everglades Agricultural Area. On the south-west shore lies Clewiston; during the Second World War RAF cadets of No. 5 British Flying Training School learned to fly at Riddle Field near the town.\n\n*Navigation:* fly south past Lake Placid to the north shore at the town of Okeechobee, then cross the western part of the lake, or follow the dike along the west shore if you prefer to stay near land. Cruise 2,000 ft. Airglades lies just south of Clewiston with a long paved runway; watch for crop-dusting aircraft.",
+        "uk": "**Етап 5 — Озеро Окічобі.** На південь від Себринга річка Кіссіммі, колись випрямлена в канал і частково відновлена, веде до озера Окічобі — найбільшого прісного озера Флориди. Воно таке широке й мілке, що з середини береги ховаються за обрієм. Його оточує дамба Герберта Гувера, зведена після смертоносних ураганів 1920-х років, а за дамбою на півдні простягаються поля цукрової тростини. На південно-західному березі лежить Клюїстон; у Другу світову курсанти Королівських ВПС з 5-ї британської льотної школи вчилися літати на полі Ріддл-Філд поблизу міста.\n\n*Навігація:* на південь повз Лейк-Плесід до північного берега біля міста Окічобі, тоді через західну частину озера або вздовж дамби по західному березі, якщо хочете триматися суші. Крейсерська висота 2000 футів. Ейрглейдс — одразу на південь від Клюїстона, довга смуга з твердим покриттям; зважайте на літаки-аграрники."
+      }
+    },
+    {
+      "from": "2IS",
+      "to": "KFMY",
+      "via": [
+        {
+          "name": { "en": "LaBelle on the Caloosahatchee", "uk": "Ла-Белл на Калусагатчі" },
+          "lat": 26.762,
+          "lon": -81.438
+        },
+        {
+          "name": { "en": "Edison and Ford Winter Estates", "uk": "Зимові маєтки Едісона й Форда" },
+          "lat": 26.6345,
+          "lon": -81.8795
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Down the Caloosahatchee to Fort Myers.** From the lake the Caloosahatchee River, joined to Lake Okeechobee by a canal, winds west through cane fields and orange groves past the old cattle town of LaBelle. It widens into a broad tidal river at Fort Myers. On its south bank stand the Edison and Ford Winter Estates, where Thomas Edison spent his winters from the 1880s and Henry Ford later bought the house next door. Fort Myers' Page Field, the destination, was an Army Air Forces training base during the Second World War.\n\n*Navigation:* follow the river west from Clewiston to LaBelle and on to Fort Myers. Cruise 2,000 ft, at least 1,500 ft above the city. Page Field lies under the Southwest Florida International Class C airspace: call Fort Myers Approach before the city. Page has paved runways and a tower.",
+        "uk": "**Етап 6 — Униз Калусагатчі до Форт-Маєрса.** Від озера річка Калусагатчі, з'єднана з Окічобі каналом, в'ється на захід між полями тростини й апельсиновими гаями повз старе скотарське містечко Ла-Белл. У Форт-Маєрсі вона розливається в широку припливну ріку. На її південному березі стоять зимові маєтки Едісона й Форда: Томас Едісон зимував тут з 1880-х років, а Генрі Форд згодом купив сусідній будинок. Пейдж-Філд у Форт-Маєрсі, куди ви летите, був навчальною базою армійської авіації в Другу світову.\n\n*Навігація:* ідіть уздовж річки на захід від Клюїстона до Ла-Белл і далі до Форт-Маєрса. Крейсерська висота 2000 футів, над містом щонайменше 1500 футів. Пейдж-Філд лежить під зоною класу C міжнародного аеропорту Південно-Західної Флориди: викличте Fort Myers Approach до міста. Пейдж має смуги з твердим покриттям і вежу."
+      }
+    },
+    {
+      "from": "KFMY",
+      "to": "X01",
+      "via": [
+        {
+          "name": { "en": "Naples Pier", "uk": "Пірс Неаполя" },
+          "lat": 26.1317,
+          "lon": -81.8075
+        },
+        {
+          "name": { "en": "Ten Thousand Islands", "uk": "Десять тисяч островів" },
+          "lat": 25.85,
+          "lon": -81.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Gulf coast to the Ten Thousand Islands.** South of Fort Myers the route follows the Gulf beaches past Bonita Springs to Naples, a town of canals and long white sand with its wooden pier reaching into the Gulf. Past Marco Island the coast breaks up into the Ten Thousand Islands, a maze of mangrove keys and channels on the edge of the Everglades. Everglades City, once the county seat of Collier County, sits at the inner end of Chokoloskee Bay and is the gateway to the western part of the national park.\n\n*Navigation:* fly south along the beaches to Naples at 1,500 ft offshore, keeping clear of the Naples Class D, then south-east past Marco Island over the islands to Everglades City. Everglades Airpark is a short paved strip of about 735 m (2,400 ft) beside the water, without a tower: plan a careful short-field landing and expect birds.",
+        "uk": "**Етап 7 — Узбережжям затоки до Десяти тисяч островів.** На південь від Форт-Маєрса маршрут іде вздовж пляжів затоки повз Боніта-Спрінгс до Неаполя — міста каналів і довгого білого піску з дерев'яним пірсом, що далеко заходить у воду. За островом Марко узбережжя розпадається на Десять тисяч островів — лабіринт мангрових острівців і проток на краю Еверглейдс. Еверглейдс-Сіті, колись адміністративний центр округу Кольєр, стоїть у глибині затоки Чоколоскі й веде до західної частини національного парку.\n\n*Навігація:* на південь уздовж пляжів до Неаполя на 1500 футах над морем, оминаючи зону класу D Неаполя, тоді на південний схід повз острів Марко над островами до Еверглейдс-Сіті. Еверглейдс-Ейрпарк — коротка смуга з твердим покриттям близько 735 м біля води, без вежі: плануйте акуратну посадку на коротку смугу й зважайте на птахів."
+      }
+    },
+    {
+      "from": "X01",
+      "to": "X51",
+      "via": [
+        {
+          "name": { "en": "Everglades National Park", "uk": "Національний парк Еверглейдс" },
+          "lat": 25.3125,
+          "lon": -80.6875,
+          "q": "Q274131"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Across the Everglades.** This leg crosses the heart of Everglades National Park, established in 1947, the largest subtropical wilderness in the United States. Below lies the \"river of grass\": a sheet of shallow water moving slowly south through sawgrass, dotted with tree islands of cypress and hardwood. Towards Florida Bay the grass gives way to mangrove forest and open lakes, where alligators, wading birds and, on the coast, crocodiles live. At the eastern edge of the park the wilderness ends abruptly at the farms and nurseries of Homestead.\n\n*Navigation:* fly south-east from Everglades City over the park, then turn north-east to Homestead. Stay at least 2,000 ft above the park to avoid disturbing wildlife; there are no landmarks or emergency fields in the middle, so plan the leg with fuel and weather to spare. Homestead General Aviation has paved runways; keep clear of the Homestead Air Reserve Base airspace to the east.",
+        "uk": "**Етап 8 — Над Еверглейдс.** Цей етап перетинає серце національного парку Еверглейдс, заснованого 1947 року, — найбільшої субтропічної дикої території США. Унизу «трав'яна ріка»: шар мілкої води, що повільно тече на південь крізь меч-траву, поцяткований деревними острівцями з кипарисів і листяних дерев. Ближче до Флоридської затоки трава поступається мангровим лісам і відкритим озерам, де живуть алігатори, болотні птахи, а на узбережжі й крокодили. На східному краю парку дика природа різко обривається фермами й розсадниками Гомстеда.\n\n*Навігація:* від Еверглейдс-Сіті на південний схід над парком, тоді на північний схід до Гомстеда. Тримайтеся щонайменше 2000 футів над парком, щоб не турбувати тварин; посередині немає орієнтирів і майданчиків для вимушеної посадки, тож майте запас пального й погоди. Гомстед-Дженерал має смуги з твердим покриттям; на схід лежить зона авіабази резерву Гомстед — оминайте її."
+      }
+    },
+    {
+      "from": "X51",
+      "to": "KMTH",
+      "via": [
+        {
+          "name": { "en": "Key Largo", "uk": "Кі-Ларго" },
+          "lat": 25.1804,
+          "lon": -80.3662,
+          "q": "Q2915355"
+        },
+        {
+          "name": { "en": "Islamorada", "uk": "Айламорада" },
+          "lat": 24.924,
+          "lon": -80.628
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Upper Keys.** From Homestead the Overseas Highway leaves the mainland across the mangroves to Key Largo, the first and longest of the Florida Keys. To its east lies the only living coral barrier reef in the continental United States, protected in John Pennekamp Coral Reef State Park and the national marine sanctuary; the shallows show every shade of turquoise. The chain then bends south-west through Islamorada, a string of small keys known for sport fishing, and on across long bridges to Marathon, in the middle of the Keys.\n\n*Navigation:* follow US 1 south from Homestead to Key Largo and along the chain. The road is the best landmark and the best emergency line, so stay close to it. Cruise 1,500 ft, higher over the towns. Marathon has a paved runway of about 1,525 m (5,000 ft) along the shore; expect crosswinds off the sea.",
+        "uk": "**Етап 9 — Верхні Кіс.** Від Гомстеда Заморське шосе залишає материк і над мангровими заростями виходить на Кі-Ларго — перший і найдовший із островів Флорида-Кіс. На схід від нього тягнеться єдиний живий кораловий бар'єрний риф у континентальних США, що охороняється парком Джона Пеннекампа й національним морським заповідником; мілини мерехтять усіма відтінками бірюзи. Далі ланцюжок завертає на південний захід через Айламораду — низку острівців, відому спортивною риболовлею, — і довгими мостами до Маратона посередині Кіс.\n\n*Навігація:* ідіть уздовж шосе US 1 на південь від Гомстеда до Кі-Ларго й далі ланцюжком. Дорога — найкращий орієнтир і найкраща лінія для вимушеної посадки, тож тримайтеся біля неї. Крейсерська висота 1500 футів, над містечками вище. Маратон має смугу з твердим покриттям близько 1525 м уздовж берега; чекайте бічного вітру з моря."
+      }
+    },
+    {
+      "from": "KMTH",
+      "to": "KEYW",
+      "via": [
+        {
+          "name": { "en": "Seven Mile Bridge", "uk": "Семимильний міст" },
+          "lat": 24.705,
+          "lon": -81.152
+        },
+        {
+          "name": { "en": "Bahia Honda Key", "uk": "Острів Баїя-Онда" },
+          "lat": 24.656,
+          "lon": -81.279
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Seven Mile Bridge to Key West.** Just west of Marathon the Seven Mile Bridge carries the highway over open water, beside the old bridge of Henry Flagler's Overseas Railroad, which reached Key West in 1912 and was wrecked by the hurricane of 1935. At Bahia Honda Key a span of the old railway bridge still stands with a gap in the middle. Beyond lie the Lower Keys and finally Key West, the southernmost city of the continental United States, about 90 statute miles from Cuba. Flying boats linked it with Havana from the early 1920s, and in October 1927 Pan American Airways began its first scheduled service here, carrying the mail to Havana; passengers followed in January 1928.\n\n*Navigation:* follow the bridges and US 1 west at 1,500 ft. Restricted areas and the Key West Naval Air Station lie around Boca Chica: talk to Navy Key West Approach. Key West International has a paved runway of about 1,550 m (5,100 ft) and a tower.",
+        "uk": "**Етап 10 — Семимильний міст і Кі-Вест.** Одразу на захід від Маратона Семимильний міст несе шосе над відкритою водою поруч зі старим мостом Заморської залізниці Генрі Флеглера, яка дійшла до Кі-Весту 1912 року й була зруйнована ураганом 1935-го. Біля острова Баїя-Онда ще стоїть проліт старого залізничного мосту з розривом посередині. Далі — Нижні Кіс і нарешті Кі-Вест, найпівденніше місто континентальних США, приблизно за 145 км від Куби. Летючі човни сполучали його з Гаваною з початку 1920-х, а в жовтні 1927 року Pan American Airways відкрила тут свій перший регулярний рейс — поштовий до Гавани; пасажири полетіли в січні 1928-го.\n\n*Навігація:* ідіть мостами й шосе US 1 на захід на 1500 футах. Довкола Бока-Чики лежать зони обмеження й військово-морська авіабаза Кі-Вест: тримайте зв'язок з Navy Key West Approach. Міжнародний аеропорт Кі-Вест має смугу з твердим покриттям близько 1550 м і вежу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line",
+    "https://stars.library.ucf.edu/fhq/vol58/iss1/7",
+    "https://panam.org/take-off/pan-am-s-cornerstone-moment",
+    "https://www.panam.org/take-off/01-16-28-paa-s-first-pax-to-havana"
+  ]
+}

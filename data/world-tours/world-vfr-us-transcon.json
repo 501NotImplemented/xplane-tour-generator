@@ -1,0 +1,704 @@
+{
+  "id": "world-vfr-us-transcon",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Kitty Hawk to San Francisco on the Air Mail Route",
+    "uk": "США: від Кітті-Гока до Сан-Франциско шляхом авіапошти"
+  },
+  "summary": {
+    "en": "Twenty-nine legs from the Atlantic to the Pacific: from the Wright brothers' dunes at Kitty Hawk over Virginia and West Virginia to their home town of Dayton, then west along the 1920 transcontinental air mail route through Chicago, Iowa City, Omaha, North Platte, Cheyenne, Salt Lake City, Elko and Reno to the Golden Gate.",
+    "uk": "Двадцять дев’ять етапів від Атлантики до Тихого океану: від дюн братів Райт у Кітті-Гоку через Вірджинію й Західну Вірджинію до їхнього рідного Дейтона, а далі на захід трасою трансконтинентальної авіапошти 1920 року через Чикаго, Айова-Сіті, Омаху, Норт-Платт, Шаєнн, Солт-Лейк-Сіті, Елко й Ріно до Золотих Воріт."
+  },
+  "story": {
+    "en": "On 17 December 1903, on the sand hills at Kill Devil Hills near Kitty Hawk, North Carolina, Orville and Wilbur Wright made the first sustained, controlled flights in a powered aeroplane. The longest of the four flights that morning lasted 59 seconds. The brothers were bicycle makers from Dayton, Ohio, and it was in a cow pasture outside Dayton, Huffman Prairie, that they learned in 1904 and 1905 to turn, circle and stay up for half an hour.\n\nThis tour starts at their monument on the Outer Banks and crosses Virginia, the Blue Ridge and the Allegheny ridges of West Virginia to the Ohio River and Dayton. From there it follows one of the great routes of early aviation: the transcontinental air mail of the U.S. Post Office. Its legs opened from 1919 to 1920 — New York, Cleveland, Bryan, Chicago, Iowa City, Omaha, North Platte, Cheyenne, Rawlins, Rock Springs, Salt Lake City, Elko, Reno, San Francisco — and in September 1920 mail first crossed the country by air, still handed to trains at night. In February 1921 Jack Knight flew the mail through a winter night from North Platte to Omaha and on to Chicago, proving that night flying could work. Lighted beacons followed, and from July 1924 the mail flew coast to coast day and night. In 1926–1927 the routes passed to private contractors; Boeing Air Transport, which took over the line west of Chicago, became part of United Air Lines.\n\nThe second half of the tour follows the same path as the Oregon Trail, the Union Pacific and the Lincoln Highway: along the Platte River across Nebraska, over the high plains and basins of Wyoming, along the Humboldt River across Nevada, and over the Sierra Nevada by Donner Pass to San Francisco Bay.\n\nThe east is green and hilly, the Plains are flat and windy, and the West has airfields above 6,000 ft, mountain passes and long empty stretches. Plan fuel, weather and density altitude carefully, and fly the mountain legs only in good conditions.",
+    "uk": "17 грудня 1903 року на піщаних пагорбах Кілл-Девіл-Гіллз біля Кітті-Гока в Північній Кароліні Орвілл і Вілбур Райти здійснили перші тривалі керовані польоти на літаку з двигуном. Найдовший із чотирьох польотів того ранку тривав 59 секунд. Брати були велосипедними майстрами з Дейтона в Огайо, і саме на коров’ячому пасовищі під Дейтоном, Гаффман-Прері, вони 1904–1905 років навчилися розвертатися, кружляти й триматися в повітрі пів години.\n\nЦей тур починається біля їхнього пам’ятника на Аутер-Бенкс і перетинає Вірджинію, Блу-Рідж і хребти Аллегейні в Західній Вірджинії до річки Огайо й Дейтона. Звідти він іде одним із великих шляхів ранньої авіації — трансконтинентальною авіапоштою Поштового відомства США. Її ділянки відкривалися 1919–1920 років — Нью-Йорк, Клівленд, Брайан, Чикаго, Айова-Сіті, Омаха, Норт-Платт, Шаєнн, Ролінс, Рок-Спрінгс, Солт-Лейк-Сіті, Елко, Ріно, Сан-Франциско, — і у вересні 1920 року пошта вперше перетнула країну повітрям, хоча вночі її ще передавали потягам. У лютому 1921 року Джек Найт проніс пошту крізь зимову ніч із Норт-Платта до Омахи й далі до Чикаго, довівши, що нічні польоти можливі. Далі з’явилися світлові маяки, і з липня 1924 року пошта літала від узбережжя до узбережжя вдень і вночі. У 1926–1927 роках маршрути перейшли до приватних перевізників; Boeing Air Transport, що отримала лінію на захід від Чикаго, згодом увійшла до United Air Lines.\n\nДруга половина туру йде тим самим шляхом, що й Орегонська стежка, залізниця Union Pacific і шосе Лінкольна: уздовж річки Платт через Небраску, над високими рівнинами й улоговинами Вайомінгу, уздовж річки Гумбольдт через Неваду й через Сьєрра-Неваду перевалом Доннер до затоки Сан-Франциско.\n\nСхід — зелений і горбистий, рівнини — пласкі й вітряні, а на заході — аеродроми вище 6000 футів, гірські перевали й довгі безлюдні простори. Ретельно плануйте пальне, погоду й висоту за густиною, а гірські етапи летіть лише в добрих умовах."
+  },
+  "legs": [
+    {
+      "from": "KFFA",
+      "to": "KSFQ",
+      "via": [
+        {
+          "name": {
+            "en": "Currituck Beach Lighthouse",
+            "uk": "Маяк Керрітак-Біч"
+          },
+          "lat": 36.3766,
+          "lon": -75.8306
+        },
+        {
+          "name": {
+            "en": "Great Dismal Swamp",
+            "uk": "Велике Похмуре болото"
+          },
+          "lat": 36.6185,
+          "lon": -76.4931
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Kitty Hawk and the Outer Banks.** First Flight Airport lies at the foot of Kill Devil Hill, crowned by the granite pylon of the Wright Brothers National Memorial, completed in 1932. Markers on the grass beside it show where the four flights of 17 December 1903 took off and landed; the longest, by Wilbur, covered 852 ft. The brothers chose this coast for its steady winds and soft sand and camped here every autumn from 1900, first with gliders. North of the memorial the dunes of Jockey's Ridge rise behind the beach, and the unpainted red-brick Currituck Beach Lighthouse of 1875 stands at Corolla. Inland, across Currituck Sound, lies the forest and water of the Great Dismal Swamp.\n\n*Navigation:* take off along the memorial and follow the barrier island north at 1,500 ft to Corolla, then turn north-west across Currituck Sound and the swamp, south of the Norfolk Class C. Cruise 2,500 ft. Suffolk Executive has a 1,527 m paved runway. First Flight's own runway is only 916 m, with trees and dunes near both ends.",
+        "uk": "**Етап 1 — Кітті-Гок і Аутер-Бенкс.** Аеродром Ферст-Флайт лежить біля підніжжя пагорба Кілл-Девіл-Гілл, увінчаного гранітним пілоном Національного меморіалу братів Райт, завершеним 1932 року. Позначки на траві поруч показують, де злітали й сідали чотири польоти 17 грудня 1903 року; найдовший, Вілбурів, тривав 852 фути. Брати обрали це узбережжя через рівні вітри й м’який пісок і щоосені з 1900 року ставали тут табором, спершу з планерами. На північ від меморіалу за пляжем здіймаються дюни Джокіз-Рідж, а в Короллі стоїть нефарбований червоний цегляний маяк Керрітак-Біч 1875 року. Углибині, за протокою Керрітак, лежать ліси й води Великого Похмурого болота.\n\n*Навігація:* злітайте вздовж меморіалу й ідіть над бар’єрним островом на північ на 1500 футах до Короли, тоді поверніть на північний захід через протоку Керрітак і болото, на південь від класу C Норфолка. Крейсерська висота 2500 футів. Саффолк-Екзекьютив має смугу з твердим покриттям 1527 м. Смуга самого Ферст-Флайт — лише 916 м, з деревами й дюнами біля обох кінців."
+      }
+    },
+    {
+      "from": "KSFQ",
+      "to": "KLKU",
+      "via": [
+        {
+          "name": {
+            "en": "Jamestown",
+            "uk": "Джеймстаун"
+          },
+          "lat": 37.2091,
+          "lon": -76.7775
+        },
+        {
+          "name": {
+            "en": "Richmond",
+            "uk": "Річмонд"
+          },
+          "lat": 37.5385,
+          "lon": -77.4336
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The James River and Richmond.** North of Suffolk the route crosses the wide estuary of the James River to Jamestown, where English settlers founded their first permanent colony in America in 1607. Downstream, at Hampton, lies the NASA Langley Research Center, founded in 1917 as the first laboratory of the National Advisory Committee for Aeronautics, whose wind tunnels shaped generations of American aircraft and where the Mercury astronauts trained. The route then follows the James upstream past old plantation houses to Richmond, the capital of Virginia, and on over rolling woodland to Louisa.\n\n*Navigation:* cross the James to Jamestown, staying clear of the Newport News Class C and of the restricted areas north of the river; then follow the river north-west to Richmond, passing below or around its Class C. Cruise 2,500 ft, at least 1,500 ft above the towns. Louisa County's Freeman Field has a 1,311 m paved runway.",
+        "uk": "**Етап 2 — Річка Джеймс і Річмонд.** На північ від Саффолка маршрут перетинає широкий лиман річки Джеймс до Джеймстауна, де 1607 року англійські поселенці заснували свою першу постійну колонію в Америці. Нижче за течією, у Гемптоні, лежить Дослідницький центр NASA імені Ленглі, заснований 1917 року як перша лабораторія Національного консультативного комітету з аеронавтики; його аеродинамічні труби сформували покоління американських літаків, а тут тренувалися астронавти «Меркурія». Далі маршрут іде вгору річкою Джеймс повз старі плантаторські садиби до Річмонда, столиці Вірджинії, і над горбистими лісами до Луїзи.\n\n*Навігація:* перетинайте Джеймс до Джеймстауна, обходячи клас C Ньюпорт-Ньюса й зони обмеження на північ від річки; тоді йдіть за річкою на північний захід до Річмонда, під його класом C або в обхід. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Фрімен-Філд округу Луїза має смугу з твердим покриттям 1311 м."
+      }
+    },
+    {
+      "from": "KLKU",
+      "to": "KHSP",
+      "via": [
+        {
+          "name": {
+            "en": "Monticello",
+            "uk": "Монтічелло"
+          },
+          "lat": 38.0086,
+          "lon": -78.4532
+        },
+        {
+          "name": {
+            "en": "Rockfish Gap",
+            "uk": "Перевал Рокфіш-Геп"
+          },
+          "lat": 38.0331,
+          "lon": -78.8586
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Monticello, the Blue Ridge and Hot Springs.** West of Louisa the Piedmont rises to Charlottesville, where Thomas Jefferson's domed house of Monticello sits on its hilltop and his University of Virginia lies below. Ahead stands the Blue Ridge; at Rockfish Gap the Skyline Drive ends and the Blue Ridge Parkway begins. Beyond it the Shenandoah Valley opens, and further west the long parallel ridges of the Alleghenies follow one after another. In a deep valley among them lie Warm Springs and Hot Springs, spa villages since the 18th century, with the Homestead resort. Ingalls Field sits on a ridge above them at about 3,800 ft, one of the highest airports in the eastern United States.\n\n*Navigation:* fly west past Monticello, cross the Blue Ridge at Rockfish Gap, then the Shenandoah Valley and the Allegheny ridges, which rise to about 4,500 ft. Cruise 6,500 ft. Ingalls Field has a 1,706 m paved runway on a ridge top; it is often in cloud or fog when the valleys are clear, and turbulence is common.",
+        "uk": "**Етап 3 — Монтічелло, Блу-Рідж і Гот-Спрінгс.** На захід від Луїзи передгір’я Підмонт підіймається до Шарлотсвілла, де на вершині пагорба стоїть купольний будинок Томаса Джефферсона Монтічелло, а внизу лежить заснований ним Університет Вірджинії. Попереду здіймається хребет Блу-Рідж; на перевалі Рокфіш-Геп закінчується Скайлайн-драйв і починається Блу-Рідж-Парквей. За ним відкривається долина Шенандоа, а далі на захід один за одним тягнуться довгі паралельні хребти Аллегейні. У глибокій долині серед них лежать Ворм-Спрінгс і Гот-Спрінгс — курортні селища ще з XVIII століття з готелем «Гоумстед». Аеродром Інгаллс-Філд стоїть на хребті над ними на висоті близько 3800 футів — один із найвищих аеропортів сходу США.\n\n*Навігація:* летіть на захід повз Монтічелло, перетинайте Блу-Рідж на перевалі Рокфіш-Геп, тоді долину Шенандоа й хребти Аллегейні, що сягають близько 4500 футів. Крейсерська висота 6500 футів. Інгаллс-Філд має смугу з твердим покриттям 1706 м на вершині хребта; вона часто в хмарах чи тумані, коли долини чисті, і турбулентність тут звична."
+      }
+    },
+    {
+      "from": "KHSP",
+      "to": "KCRW",
+      "via": [
+        {
+          "name": {
+            "en": "Lewisburg",
+            "uk": "Льюїсбург"
+          },
+          "lat": 37.8018,
+          "lon": -80.4456
+        },
+        {
+          "name": {
+            "en": "New River Gorge Bridge",
+            "uk": "Міст через ущелину Нью-Ривер"
+          },
+          "lat": 38.0692,
+          "lon": -81.0828
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — West Virginia and the New River Gorge.** Across the state line the route passes the Greenbrier Valley and the old town of Lewisburg, then crosses the forested plateau of southern West Virginia, a land of deep valleys and coal towns. The New River has cut a gorge some 300 m deep through it and the New River Gorge Bridge of 1977 crosses it in a single steel arch about 267 m above the water, for years the longest single-span arch bridge in the world. The leg ends in the Kanawha valley at Charleston, the state capital with its gilded dome. Its airport, built on levelled hilltops above the city, carries the name of Chuck Yeager, who in October 1947 became the first pilot to fly faster than sound.\n\n*Navigation:* fly west over Lewisburg and the plateau to the New River Gorge, then north-west down to the Kanawha. Landing places are scarce among the ridges. Cruise 4,500 ft. Charleston Yeager is towered, inside Class C, with a 2,047 m runway on a hilltop; the ground falls away steeply at both ends.",
+        "uk": "**Етап 4 — Західна Вірджинія й ущелина Нью-Ривер.** За межею штату маршрут минає долину Грінбраєр і старе містечко Льюїсбург, а тоді перетинає лісисте плато півдня Західної Вірджинії — край глибоких долин і шахтарських містечок. Річка Нью-Ривер прорізала в ньому ущелину завглибшки близько 300 м, а міст через ущелину Нью-Ривер 1977 року перетинає її єдиною сталевою аркою приблизно 267 м над водою; багато років це був найдовший однопрогінний арковий міст у світі. Етап закінчується в долині Канова в Чарлстоні, столиці штату з позолоченим куполом. Його аеропорт, збудований на зрізаних вершинах пагорбів над містом, носить ім’я Чака Єгера, який у жовтні 1947 року першим перевищив швидкість звуку.\n\n*Навігація:* летіть на захід над Льюїсбургом і плато до ущелини Нью-Ривер, тоді на північний захід униз до Канови. Місць для посадки серед хребтів обмаль. Крейсерська висота 4500 футів. Чарлстон-Єгер має вишку й клас C, смуга 2047 м на вершині пагорба; на обох кінцях схил круто обривається."
+      }
+    },
+    {
+      "from": "KCRW",
+      "to": "KPMH",
+      "via": [
+        {
+          "name": {
+            "en": "Point Pleasant, Ohio River",
+            "uk": "Пойнт-Плезант, річка Огайо"
+          },
+          "lat": 38.8445,
+          "lon": -82.1371
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Kanawha and the Ohio.** From Charleston the route follows the winding Kanawha River north-west through industrial towns and wooded hills to its mouth at Point Pleasant, where it meets the Ohio River. Point Pleasant gave its name to a battle of 1774 between Virginia militia and Shawnee warriors, and it was here that the Silver Bridge over the Ohio collapsed in 1967. From there the broad Ohio, busy with long trains of barges, leads west past Gallipolis, with Ohio on the north bank and West Virginia and then Kentucky on the south, to Portsmouth, a river town whose long floodwall is painted with murals of its history.\n\n*Navigation:* follow the Kanawha downstream to the Ohio, then the Ohio west to Portsmouth. The river valleys are the safest route through the hills. Cruise 2,500 ft, at least 1,500 ft above the towns. Greater Portsmouth Regional lies north-east of the city on high ground above the river, with a 1,527 m paved runway.",
+        "uk": "**Етап 5 — Канова й Огайо.** Від Чарлстона маршрут іде звивистою річкою Канова на північний захід повз промислові містечка й лісисті пагорби до її гирла в Пойнт-Плезанті, де вона впадає в Огайо. Пойнт-Плезант дав назву битві 1774 року між вірджинським ополченням і воїнами шоні, а 1967 року тут обвалився Срібний міст через Огайо. Звідти широка Огайо з довгими караванами барж веде на захід повз Галліполіс — Огайо на північному березі, Західна Вірджинія, а потім Кентуккі на південному — до Портсмута, річкового міста, чию довгу протипаводкову стіну розписано муралами з його історії.\n\n*Навігація:* ідіть униз Кановою до Огайо, тоді за Огайо на захід до Портсмута. Річкові долини — найбезпечніший шлях серед пагорбів. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Регіональний аеропорт Великого Портсмута лежить на північний схід від міста на височині над річкою, смуга з твердим покриттям 1527 м."
+      }
+    },
+    {
+      "from": "KPMH",
+      "to": "KMGY",
+      "via": [
+        {
+          "name": {
+            "en": "Serpent Mound",
+            "uk": "Зміїний курган"
+          },
+          "lat": 39.0253,
+          "lon": -83.4303
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Serpent Mound to Dayton.** North-west of Portsmouth the wooded hills of southern Ohio reach the Serpent Mound, an earthwork about 400 m long in the shape of an uncoiling snake, built by Native Americans on a ridge above Brush Creek. Beyond it the hills give way to the flat farmland of western Ohio and the Miami River valley. Dayton was the home of the Wright brothers: in their bicycle shop on the west side of the city they built their gliders and the engine and propellers of the 1903 Flyer. Their 1905 Flyer III, the first practical aeroplane, is preserved at Carillon Historical Park, and the National Museum of the United States Air Force stands at Wright-Patterson Air Force Base north-east of the city.\n\n*Navigation:* fly north-west over the hills to Serpent Mound, then on across the plain towards Dayton, staying south-west of the Wilmington and Dayton airspace. Cruise 2,500 ft. Dayton-Wright Brothers Airport lies south of the city at Miamisburg, with a 1,525 m paved runway, under the Dayton Class C.",
+        "uk": "**Етап 6 — Від Зміїного кургану до Дейтона.** На північний захід від Портсмута лісисті пагорби південного Огайо сягають Зміїного кургану — земляного насипу завдовжки близько 400 м у формі змії, що розгортає кільця, який корінні американці звели на гребені над струмком Браш-Крік. Далі пагорби переходять у рівнинні поля західного Огайо й долину річки Маямі. Дейтон був домом братів Райт: у своїй велосипедній майстерні на західній околиці міста вони збудували планери, а також двигун і пропелери для «Флаєра» 1903 року. Їхній «Флаєр III» 1905 року — перший практичний літак — зберігається в Історичному парку Карільйон, а на базі ВПС Райт-Паттерсон на північний схід від міста працює Національний музей ВПС США.\n\n*Навігація:* летіть на північний захід над пагорбами до Зміїного кургану, тоді рівниною до Дейтона, тримаючись на південний захід від повітряного простору Вілмінгтона й Дейтона. Крейсерська висота 2500 футів. Аеропорт Дейтон-Райт-Бразерс лежить на південь від міста в Маямісбургу, смуга з твердим покриттям 1525 м, під класом C Дейтона."
+      }
+    },
+    {
+      "from": "KMGY",
+      "to": "0G6",
+      "via": [
+        {
+          "name": {
+            "en": "Huffman Prairie Flying Field",
+            "uk": "Летовище Гаффман-Прері"
+          },
+          "lat": 39.7963,
+          "lon": -84.087
+        },
+        {
+          "name": {
+            "en": "Wapakoneta",
+            "uk": "Вапаконета"
+          },
+          "lat": 40.5678,
+          "lon": -84.1936
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Huffman Prairie, Wapakoneta and Bryan.** North-east of Dayton, beside Wright-Patterson Air Force Base, lies Huffman Prairie, the pasture where in 1904 and 1905 the Wrights learned to fly in circles and figure-eights; it is now part of the Dayton Aviation Heritage National Historical Park, and the Wright Brothers Memorial stands on a hill above it. The route then heads north over flat farmland to Wapakoneta, the home town of Neil Armstrong, the first man to walk on the Moon; the museum named after him has a white dome like a lunar landscape. Further north lies Bryan, which from 1919 was a stop on the Cleveland–Chicago leg of the air mail. From here the tour follows the old mail route west.\n\n*Navigation:* Huffman Prairie lies inside the Wright-Patterson airspace: ask Dayton approach for a transit or view it from the edge. Then fly north past Grand Lake St. Marys and Wapakoneta to Bryan. Cruise 3,500 ft. Williams County Airport lies south of Bryan, with a 1,454 m paved runway.",
+        "uk": "**Етап 7 — Гаффман-Прері, Вапаконета й Брайан.** На північний схід від Дейтона, поряд із базою Райт-Паттерсон, лежить Гаффман-Прері — пасовище, де 1904–1905 років Райти навчилися літати колами й вісімками; тепер це частина Національного історичного парку авіаційної спадщини Дейтона, а на пагорбі над ним стоїть Меморіал братів Райт. Далі маршрут бере на північ над рівнинними полями до Вапаконети, рідного міста Ніла Армстронга, першої людини, що ступила на Місяць; музей його імені має білий купол, схожий на місячний краєвид. Північніше лежить Брайан, який із 1919 року був зупинкою авіапошти на ділянці Клівленд — Чикаго. Звідси тур іде на захід старим поштовим шляхом.\n\n*Навігація:* Гаффман-Прері лежить у повітряному просторі Райт-Паттерсона: попросіть у підходу Дейтона дозвіл на транзит або оглядайте його з краю. Далі летіть на північ повз озеро Гранд-Лейк-Сент-Меріс і Вапаконету до Брайана. Крейсерська висота 3500 футів. Аеропорт округу Вільямс лежить на південь від Брайана, смуга з твердим покриттям 1454 м."
+      }
+    },
+    {
+      "from": "0G6",
+      "to": "KPPO",
+      "via": [
+        {
+          "name": {
+            "en": "University of Notre Dame",
+            "uk": "Університет Нотр-Дам"
+          },
+          "lat": 41.7031,
+          "lon": -86.2389
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Northern Indiana to La Porte.** West of Bryan the route crosses into Indiana over flat farmland, woodlots and small glacial lakes, the country the air mail pilots of 1919 flew on their way between Cleveland and Chicago, following railways and roads with a compass and a map. Past Elkhart lies South Bend on the St. Joseph River, where the golden dome of the University of Notre Dame's main building shines above the campus. Beyond it the land runs on to La Porte, a town ringed by small lakes, about 15 NM from the southern shore of Lake Michigan.\n\n*Navigation:* fly west over open country, using the Indiana Toll Road and the railways as line features. Pass Notre Dame north of the South Bend Class C or with its clearance. Cruise 2,500 ft. La Porte Municipal lies south of the town, with a 1,523 m paved runway.",
+        "uk": "**Етап 8 — Північна Індіана до Ла-Порта.** На захід від Брайана маршрут перетинає Індіану над рівнинними полями, гаями й невеликими льодовиковими озерами — краєм, над яким 1919 року літали пілоти авіапошти між Клівлендом і Чикаго, орієнтуючись за залізницями й дорогами з компасом і мапою. За Елкгартом лежить Саут-Бенд на річці Сент-Джозеф, де над кампусом сяє золотий купол головного корпусу Університету Нотр-Дам. Далі місцевість тягнеться до Ла-Порта — містечка, оточеного невеликими озерами, приблизно за 15 миль від південного берега озера Мічиган.\n\n*Навігація:* летіть на захід відкритою місцевістю, тримаючись платної траси Індіани й залізниць як лінійних орієнтирів. Минайте Нотр-Дам на північ від класу C Саут-Бенда або з дозволом. Крейсерська висота 2500 футів. Муніципальний аеропорт Ла-Порта лежить на південь від міста, смуга з твердим покриттям 1523 м."
+      }
+    },
+    {
+      "from": "KPPO",
+      "to": "KRPJ",
+      "via": [
+        {
+          "name": {
+            "en": "Indiana Dunes",
+            "uk": "Дюни Індіани"
+          },
+          "lat": 41.6533,
+          "lon": -87.0524
+        },
+        {
+          "name": {
+            "en": "Site of Checkerboard Field, Maywood",
+            "uk": "Місце летовища Чекерборд, Мейвуд"
+          },
+          "lat": 41.8733,
+          "lon": -87.8364
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Dunes, Chicago and Rochelle.** The route reaches Lake Michigan at the Indiana Dunes, now a national park. In the summer of 1896 Octave Chanute and his assistants flew hang gliders from these dunes near Miller Beach; the Wrights later corresponded with Chanute and he visited their camp at Kitty Hawk. Across the lake the Chicago skyline rises. West of the city, at Maywood, lay Checkerboard Field, the Chicago air mail field from 1920; Jack Knight landed there after his night flight of February 1921, and from 1927 the mail moved to the new municipal airport, now Midway. Beyond the suburbs the prairie returns to Rochelle, where two main railway lines cross.\n\n*Navigation:* follow the lakeshore west past the Gary steel mills, then turn west-north-west across the southern suburbs below the Chicago Class B shelves, with flight following; Midway's Class C lies on the way. Then head west over open farmland to Rochelle. Cruise 2,500 ft. Rochelle's Koritz Field has a 1,521 m paved runway.",
+        "uk": "**Етап 9 — Дюни, Чикаго й Рошелл.** Маршрут виходить до озера Мічиган біля Дюн Індіани, нині національного парку. Улітку 1896 року Октав Шанют і його помічники літали на дельтапланах із цих дюн біля Міллер-Біч; згодом Райти листувалися з Шанютом, і він навідувався до їхнього табору в Кітті-Гоку. За озером здіймаються хмарочоси Чикаго. На захід від міста, у Мейвуді, лежало летовище Чекерборд — чиказький аеродром авіапошти з 1920 року; саме там приземлився Джек Найт після свого нічного польоту в лютому 1921 року, а з 1927 року пошта перейшла до нового муніципального аеропорту, нині Мідвей. За передмістями знову починається прерія аж до Рошелла, де перетинаються дві магістральні залізниці.\n\n*Навігація:* ідіть уздовж берега озера на захід повз сталеливарні заводи Гері, тоді поверніть на захід-північний захід над південними передмістями під нижніми межами класу B Чикаго, зі службою інформування; на шляху лежить клас C Мідвея. Далі беріть на захід над відкритими полями до Рошелла. Крейсерська висота 2500 футів. Корітц-Філд у Рошеллі має смугу з твердим покриттям 1521 м."
+      }
+    },
+    {
+      "from": "KRPJ",
+      "to": "KIOW",
+      "via": [
+        {
+          "name": {
+            "en": "Dixon, Rock River",
+            "uk": "Діксон, річка Рок"
+          },
+          "lat": 41.8389,
+          "lon": -89.4795
+        },
+        {
+          "name": {
+            "en": "Quad Cities, Mississippi River",
+            "uk": "Квад-Сітіз, річка Міссісіпі"
+          },
+          "lat": 41.5236,
+          "lon": -90.5776
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Rock River, the Mississippi and Iowa City.** West of Rochelle the route crosses the Rock River at Dixon and runs over rich farmland to the Mississippi at the Quad Cities, where Rock Island, Moline, Davenport and Bettendorf face each other across the river, with the old Rock Island Arsenal on an island in the stream. Across the river lies Iowa: rolling fields of corn and soybeans, neat farmsteads and the wooded valley of the Cedar River. Iowa City, on the Iowa River, has been the home of the University of Iowa since 1847, and its gold-domed Old Capitol stands at the centre of the campus. In 1920 the city became a stop on the new Chicago–Omaha leg of the transcontinental air mail.\n\n*Navigation:* fly west to Dixon and follow the Rock River and Interstate 88 to the Quad Cities; cross the Mississippi below or around the Moline Class C. Then continue west over Iowa farmland. Cruise 2,500 ft. Iowa City Municipal lies south-west of the city, with a 1,519 m paved runway.",
+        "uk": "**Етап 10 — Річка Рок, Міссісіпі й Айова-Сіті.** На захід від Рошелла маршрут перетинає річку Рок у Діксоні й іде над родючими полями до Міссісіпі біля Квад-Сітіз, де Рок-Айленд, Молін, Девенпорт і Беттендорф дивляться одне на одного через річку, а на острові посеред течії стоїть старий арсенал Рок-Айленд. За річкою лежить Айова — горбисті поля кукурудзи й сої, охайні садиби й лісиста долина річки Сідар. Айова-Сіті на річці Айова з 1847 року є домом Університету Айови, і його Старий Капітолій із золотим куполом стоїть посеред кампусу. 1920 року місто стало зупинкою нової ділянки трансконтинентальної авіапошти Чикаго — Омаха.\n\n*Навігація:* летіть на захід до Діксона й ідіть уздовж річки Рок і траси I-88 до Квад-Сітіз; перетинайте Міссісіпі під класом C Моліна або в обхід. Далі тримайте на захід над полями Айови. Крейсерська висота 2500 футів. Муніципальний аеропорт Айова-Сіті лежить на південний захід від міста, смуга з твердим покриттям 1519 м."
+      }
+    },
+    {
+      "from": "KIOW",
+      "to": "KIKV",
+      "via": [
+        {
+          "name": {
+            "en": "Amana Colonies",
+            "uk": "Колонії Амана"
+          },
+          "lat": 41.8003,
+          "lon": -91.871
+        },
+        {
+          "name": {
+            "en": "Newton",
+            "uk": "Ньютон"
+          },
+          "lat": 41.6997,
+          "lon": -93.048
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Amana Colonies and central Iowa.** West of Iowa City, along the Iowa River, lie the seven villages of the Amana Colonies, founded in the 1850s by a German religious community that lived communally until 1932; their brick and stone houses, barns and church buildings still stand among the fields. The route continues over the gentle hills of central Iowa, a patchwork of square fields divided by section-line roads, to Newton, long the home of the Maytag washing-machine company, and on to Ankeny on the northern edge of Des Moines.\n\n*Navigation:* fly north-west to the Amana villages on the Iowa River, then west along Interstate 80 to Newton and Ankeny. The roads run on a one-mile grid, which makes it easy to keep a heading. Cruise 2,500 ft. Ankeny Regional lies east of the town, outside the Des Moines Class C, with a 1,678 m paved runway.",
+        "uk": "**Етап 11 — Колонії Амана й центральна Айова.** На захід від Айова-Сіті вздовж річки Айова лежать сім селищ колоній Амана, заснованих у 1850-х роках німецькою релігійною громадою, яка жила спільним господарством до 1932 року; їхні цегляні й кам’яні будинки, стодоли й молитовні досі стоять серед полів. Далі маршрут іде над пологими пагорбами центральної Айови — клаптиковою ковдрою квадратних полів, розділених дорогами по межах ділянок, — до Ньютона, де довго була компанія пральних машин Maytag, і до Анкені на північному краю Де-Мойна.\n\n*Навігація:* летіть на північний захід до селищ Амана на річці Айова, тоді на захід уздовж траси I-80 до Ньютона й Анкені. Дороги прокладено сіткою з кроком в одну милю, тож курс тримати легко. Крейсерська висота 2500 футів. Регіональний аеропорт Анкені лежить на схід від міста, поза класом C Де-Мойна, смуга з твердим покриттям 1678 м."
+      }
+    },
+    {
+      "from": "KIKV",
+      "to": "KCBF",
+      "via": [
+        {
+          "name": {
+            "en": "Iowa State Capitol",
+            "uk": "Капітолій штату Айова"
+          },
+          "lat": 41.5911,
+          "lon": -93.6037
+        },
+        {
+          "name": {
+            "en": "Winterset",
+            "uk": "Вінтерсет"
+          },
+          "lat": 41.3306,
+          "lon": -94.0138
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Des Moines, Winterset and the Loess Hills.** South of Ankeny the Iowa State Capitol, with its central gilded dome and four smaller domes, stands on a hill east of downtown Des Moines. South-west of the city lies Winterset, the seat of Madison County, known for its covered wooden bridges of the 1870s and 1880s and as the birthplace of the actor John Wayne. The route then crosses the rolling farmland of south-western Iowa to the Loess Hills, steep ridges of wind-blown silt that line the Missouri valley, and descends to Council Bluffs, facing Omaha across the Missouri River.\n\n*Navigation:* pass the Capitol east of downtown, below or around the Des Moines Class C, then fly south-west to Winterset and west over open country to the Missouri. Cruise 2,500 ft. Council Bluffs Municipal lies east of the city at the foot of the Loess Hills, with a 1,678 m paved runway; the Omaha Class C begins just to the west.",
+        "uk": "**Етап 12 — Де-Мойн, Вінтерсет і Лесові пагорби.** На південь від Анкені, на пагорбі на схід від центру Де-Мойна, стоїть Капітолій штату Айова з центральним позолоченим куполом і чотирма меншими. На південний захід від міста лежить Вінтерсет, центр округу Медісон, відомий критими дерев’яними мостами 1870–1880-х років і як місце народження актора Джона Вейна. Далі маршрут перетинає горбисті поля південно-західної Айови до Лесових пагорбів — крутих гребенів навіяного вітром мулу вздовж долини Міссурі — і спускається до Каунсил-Блаффса навпроти Омахи за річкою Міссурі.\n\n*Навігація:* минайте Капітолій на схід від центру, під класом C Де-Мойна або в обхід, тоді летіть на південний захід до Вінтерсета й на захід відкритою місцевістю до Міссурі. Крейсерська висота 2500 футів. Муніципальний аеропорт Каунсил-Блаффса лежить на схід від міста біля підніжжя Лесових пагорбів, смуга з твердим покриттям 1678 м; одразу на захід починається клас C Омахи."
+      }
+    },
+    {
+      "from": "KCBF",
+      "to": "KJYR",
+      "via": [
+        {
+          "name": {
+            "en": "Omaha",
+            "uk": "Омаха"
+          },
+          "lat": 41.2565,
+          "lon": -95.9345
+        },
+        {
+          "name": {
+            "en": "Strategic Air Command & Aerospace Museum",
+            "uk": "Музей Стратегічного повітряного командування й аерокосмонавтики"
+          },
+          "lat": 41.0237,
+          "lon": -96.322
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Omaha and the Platte.** Omaha was the western end of the Chicago–Omaha air mail leg of 1920 and later a stop on the through route; the mail planes used Ak-Sar-Ben Field west of the city. South of Omaha lies Offutt Air Force Base, where during the Second World War the Glenn L. Martin bomber plant built B-29s, among them the *Enola Gay* and *Bockscar*, and which from 1948 to 1992 was the headquarters of Strategic Air Command. Many of the command's aircraft are now displayed at the Strategic Air Command & Aerospace Museum near Ashland, beside the Platte River. West of it the route crosses the flat farmland of eastern Nebraska to York.\n\n*Navigation:* get flight following through the Omaha Class C and stay clear of the Offutt airspace south of the city. Fly south-west to the museum by the Platte, then west along Interstate 80, staying north of the Lincoln Class C. Cruise 2,500 ft. York Municipal lies north of the town, with an 1,801 m paved runway.",
+        "uk": "**Етап 13 — Омаха й Платт.** Омаха була західним кінцем ділянки авіапошти Чикаго — Омаха 1920 року, а згодом — зупинкою наскрізного маршруту; поштові літаки користувалися летовищем Ак-Сар-Бен на захід від міста. На південь від Омахи лежить база ВПС Оффатт, де під час Другої світової війни бомбардувальний завод Гленна Мартіна будував B-29, серед них *Enola Gay* і *Bockscar*, і яка з 1948 по 1992 рік була штабом Стратегічного повітряного командування. Багато його літаків тепер виставлено в Музеї Стратегічного повітряного командування й аерокосмонавтики біля Ешленда над річкою Платт. На захід від нього маршрут перетинає рівнинні поля східної Небраски до Йорка.\n\n*Навігація:* візьміть службу інформування для проходу через клас C Омахи й обходьте простір Оффатта на південь від міста. Летіть на південний захід до музею біля Платту, тоді на захід уздовж траси I-80, тримаючись на північ від класу C Лінкольна. Крейсерська висота 2500 футів. Муніципальний аеропорт Йорка лежить на північ від міста, смуга з твердим покриттям 1801 м."
+      }
+    },
+    {
+      "from": "KJYR",
+      "to": "KEAR",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Island",
+            "uk": "Гранд-Айленд"
+          },
+          "lat": 40.9264,
+          "lon": -98.342
+        },
+        {
+          "name": {
+            "en": "Great Platte River Road Archway",
+            "uk": "Арка Великого шляху вздовж Платту"
+          },
+          "lat": 40.6698,
+          "lon": -99.006
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Grand Island and the Platte valley.** West of York the route rejoins the Platte, a wide, shallow, braided river that the emigrants of the Oregon and California Trails followed west in the 1840s and 1850s. Between Grand Island and Kearney, every March, several hundred thousand sandhill cranes stop on the river's sandbars on their way north, one of the great bird gatherings of North America. Fort Kearny, built in 1848 to protect the trail, stood on the south bank. At Kearney the Great Platte River Road Archway spans Interstate 80, a museum of the trail, the Pony Express, the railway and the Lincoln Highway.\n\n*Navigation:* fly west to Grand Island, passing its Class C to the north, then follow the Platte and Interstate 80 west to the Archway. Cruise 3,500 ft. In spring watch for large flocks of cranes at low level along the river. Kearney Regional lies east of the town, with a 2,164 m paved runway.",
+        "uk": "**Етап 14 — Гранд-Айленд і долина Платту.** На захід від Йорка маршрут знову виходить до Платту — широкої мілкої річки з безліччю рукавів, уздовж якої в 1840–1850-х роках ішли на захід переселенці Орегонської й Каліфорнійської стежок. Щоберезня між Гранд-Айлендом і Кірні на піщаних мілинах річки зупиняються кілька сотень тисяч канадських журавлів на шляху на північ — одне з найбільших пташиних скупчень Північної Америки. Форт Кірні, збудований 1848 року для захисту стежки, стояв на південному березі. У Кірні над трасою I-80 перекинулася Арка Великого шляху вздовж Платту — музей стежки, «Поні-експресу», залізниці й шосе Лінкольна.\n\n*Навігація:* летіть на захід до Гранд-Айленда, обходячи його клас C з півночі, тоді йдіть за Платтом і трасою I-80 на захід до Арки. Крейсерська висота 3500 футів. Навесні зважайте на великі зграї журавлів на малій висоті над річкою. Регіональний аеропорт Кірні лежить на схід від міста, смуга з твердим покриттям 2164 м."
+      }
+    },
+    {
+      "from": "KEAR",
+      "to": "KLBF",
+      "via": [
+        {
+          "name": {
+            "en": "Gothenburg",
+            "uk": "Готенбург"
+          },
+          "lat": 40.9294,
+          "lon": -100.1607
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Up the Platte to North Platte.** The valley narrows between low bluffs as the river, the Union Pacific main line, the Lincoln Highway and Interstate 80 run west side by side. At Gothenburg an old log station of the Pony Express of 1860–1861 is kept in the town park. North Platte, where the North and South Platte rivers meet, has Bailey Yard, one of the largest railway marshalling yards in the world, and the ranch of William 'Buffalo Bill' Cody. North Platte was an air mail stop from 1920. On the night of 22 February 1921 Jack Knight took over the eastbound relay here and flew the mail through the dark to Omaha, then, when his relief did not arrive, on through snow to Chicago.\n\n*Navigation:* follow the Platte valley and Interstate 80 west. Cruise 4,500 ft. North Platte Regional, Lee Bird Field, lies east of the city at about 2,800 ft, towered, with a 2,435 m runway.",
+        "uk": "**Етап 15 — Угору Платтом до Норт-Платта.** Долина звужується між невисокими кручами: річка, магістраль Union Pacific, шосе Лінкольна й траса I-80 біжать на захід пліч-о-пліч. У Готенбурзі в міському парку зберігається стара зрубна станція «Поні-експресу» 1860–1861 років. У Норт-Платті, де зливаються Північний і Південний Платт, є Бейлі-Ярд — одна з найбільших сортувальних залізничних станцій світу — і ранчо Вільяма Коді, Баффало Білла. Норт-Платт був зупинкою авіапошти з 1920 року. У ніч на 22 лютого 1921 року Джек Найт прийняв тут естафету й проніс пошту крізь темряву до Омахи, а коли зміна не прибула, полетів далі крізь сніг до Чикаго.\n\n*Навігація:* ідіть долиною Платту й трасою I-80 на захід. Крейсерська висота 4500 футів. Регіональний аеропорт Норт-Платта, Лі-Берд-Філд, лежить на схід від міста на висоті близько 2800 футів, з вишкою й смугою 2435 м."
+      }
+    },
+    {
+      "from": "KLBF",
+      "to": "KSNY",
+      "via": [
+        {
+          "name": {
+            "en": "Ogallala",
+            "uk": "Огаллала"
+          },
+          "lat": 41.128,
+          "lon": -101.7196
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The South Platte and the High Plains.** West of North Platte the route follows the South Platte to Ogallala, a cattle town at the northern end of the Texas trail drives of the 1870s and 1880s; north of it lies the long blue reservoir of Lake McConaughy. Then the land rises gradually onto the High Plains along Lodgepole Creek, short-grass prairie and wheat land with few towns. This stretch of the air mail route, between Chicago and Cheyenne, was the first to be lit for night flying: by 1923 rotating beacons on towers marked the way every few miles, and in July 1924 the mail began to fly through the night.\n\n*Navigation:* follow the South Platte and Interstate 80 to Ogallala, then Lodgepole Creek, the railway and the interstate west to Sidney. The terrain rises from about 2,800 to 4,300 ft. Cruise 6,500 ft. Sidney Municipal lies north-west of the town, with a 2,010 m paved runway.",
+        "uk": "**Етап 16 — Південний Платт і Високі рівнини.** На захід від Норт-Платта маршрут іде за Південним Платтом до Огаллали — скотарського містечка на північному кінці техаських прогонів худоби 1870–1880-х років; на північ від нього лежить довге синє водосховище Мак-Конагі. Далі місцевість поступово підіймається на Високі рівнини вздовж струмка Лоджпоул — низькотравна прерія й пшеничні поля з нечисленними містечками. Ця ділянка поштової траси, між Чикаго й Шаєнном, першою отримала освітлення для нічних польотів: до 1923 року обертові маяки на вежах позначали шлях що кілька миль, а в липні 1924 року пошта почала літати й уночі.\n\n*Навігація:* ідіть за Південним Платтом і трасою I-80 до Огаллали, далі вздовж струмка Лоджпоул, залізниці й траси на захід до Сідні. Рельєф підіймається від приблизно 2800 до 4300 футів. Крейсерська висота 6500 футів. Муніципальний аеропорт Сідні лежить на північний захід від міста, смуга з твердим покриттям 2010 м."
+      }
+    },
+    {
+      "from": "KSNY",
+      "to": "KCYS",
+      "via": [
+        {
+          "name": {
+            "en": "Pine Bluffs",
+            "uk": "Пайн-Блаффс"
+          },
+          "lat": 41.1797,
+          "lon": -104.0691
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Into Wyoming to Cheyenne.** The route follows Lodgepole Creek west over the High Plains into Wyoming at Pine Bluffs, where low pine-covered bluffs break the open prairie. Ahead the Laramie Mountains appear on the horizon. Cheyenne, the state capital, grew up on the Union Pacific in 1867 and was a major base of the transcontinental air mail, with hangars and repair shops for the whole western division. Boeing Air Transport, which took over the Chicago–San Francisco mail in 1927, kept its main maintenance base here, and in May 1930 a nurse, Ellen Church, began work on its line west of Cheyenne as the first airline stewardess.\n\n*Navigation:* follow the railway and Interstate 80 west; the land rises to about 6,000 ft. Cruise 7,500 ft. Cheyenne Regional lies north of the city at about 6,200 ft, towered, with a 2,818 m main runway; expect strong westerly winds and turbulence off the mountains.",
+        "uk": "**Етап 17 — У Вайомінг до Шаєнна.** Маршрут іде вздовж струмка Лоджпоул на захід над Високими рівнинами й заходить у Вайомінг біля Пайн-Блаффса, де відкриту прерію розривають невисокі кручі, порослі соснами. На обрії з’являються гори Ларамі. Шаєнн, столиця штату, виріс на Union Pacific 1867 року й був великою базою трансконтинентальної авіапошти з ангарами й ремонтними майстернями для всієї західної ділянки. Boeing Air Transport, що 1927 року отримала поштову лінію Чикаго — Сан-Франциско, мала тут свою головну ремонтну базу, а в травні 1930 року медсестра Еллен Черч почала працювати на її лінії на захід від Шаєнна як перша стюардеса.\n\n*Навігація:* ідіть уздовж залізниці й траси I-80 на захід; місцевість підіймається до близько 6000 футів. Крейсерська висота 7500 футів. Регіональний аеропорт Шаєнна лежить на північ від міста на висоті близько 6200 футів, з вишкою й основною смугою 2818 м; чекайте сильного західного вітру й турбулентності з гір."
+      }
+    },
+    {
+      "from": "KCYS",
+      "to": "KRWL",
+      "via": [
+        {
+          "name": {
+            "en": "Ames Monument",
+            "uk": "Монумент Еймсів"
+          },
+          "lat": 41.1325,
+          "lon": -105.3992
+        },
+        {
+          "name": {
+            "en": "Laramie",
+            "uk": "Ларамі"
+          },
+          "lat": 41.3114,
+          "lon": -105.5911
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Sherman Hill and the Laramie Plains.** West of Cheyenne the route climbs over Sherman Hill in the Laramie Mountains, the highest point of the first transcontinental railway, where a granite pyramid of 1882, the Ames Monument, honours two brothers who backed the Union Pacific. Below lies Laramie, home of the University of Wyoming, on the wide Laramie Plains. The route then runs west-north-west across the plains, with the railway town of Medicine Bow, the setting of the Western novel *The Virginian*, to the north, crosses the North Platte and passes the bulk of Elk Mountain, 11,156 ft. Rawlins grew around the railway and the old Wyoming Territorial Prison.\n\n*Navigation:* cross Sherman Hill along Interstate 80, pass Laramie, then fly west-north-west to Rawlins. Terrain reaches about 8,600 ft at the summit. Cruise 10,500 ft and give Elk Mountain a wide berth; strong winds and mountain waves are common. Rawlins lies at about 6,800 ft, with a 2,133 m paved runway.",
+        "uk": "**Етап 18 — Шерман-Гілл і рівнини Ларамі.** На захід від Шаєнна маршрут підіймається над Шерман-Гіллом у горах Ларамі — найвищою точкою першої трансконтинентальної залізниці, де гранітна піраміда 1882 року, Монумент Еймсів, вшановує двох братів, які фінансували Union Pacific. Унизу на широких рівнинах Ларамі лежить місто Ларамі з Університетом Вайомінгу. Далі маршрут іде на захід-північний захід рівнинами, лишаючи на півночі залізничне містечко Медисин-Боу, де розгортається дія вестерну «Вірджинець», перетинає Північний Платт і минає масив гори Елк (11 156 футів). Ролінс виріс довкола залізниці й старої територіальної в’язниці Вайомінгу.\n\n*Навігація:* перетинайте Шерман-Гілл уздовж траси I-80, минайте Ларамі, тоді летіть на захід-північний захід до Ролінса. На перевалі рельєф сягає близько 8600 футів. Крейсерська висота 10 500 футів; обходьте гору Елк на значній відстані. Сильні вітри й гірські хвилі тут звичні. Ролінс лежить на висоті близько 6800 футів, смуга з твердим покриттям 2133 м."
+      }
+    },
+    {
+      "from": "KRWL",
+      "to": "KRKS",
+      "via": [
+        {
+          "name": {
+            "en": "Great Divide Basin, Red Desert",
+            "uk": "Улоговина Великого вододілу, Червона пустеля"
+          },
+          "lat": 41.75,
+          "lon": -108.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The Great Divide Basin.** West of Rawlins the Continental Divide splits in two and encloses the Great Divide Basin, a high desert from which no water flows to either ocean. Its southern part is the Red Desert: sagebrush flats, badlands, dry lake beds and sand dunes, crossed by the railway and Interstate 80 and roamed by wild horses and pronghorn. The air mail pilots crossed this empty country on their way to Rock Springs, and concrete arrows that once lay beneath the airway beacons can still be found in places across Wyoming. Rock Springs grew as a coal-mining town on the Union Pacific.\n\n*Navigation:* follow Interstate 80 and the railway west across the basin; there are few landmarks and almost no landing places away from the highway. Cruise 8,500 ft. Southwest Wyoming Regional lies east of Rock Springs at about 6,800 ft, with a 3,048 m paved runway; mind density altitude.",
+        "uk": "**Етап 19 — Улоговина Великого вододілу.** На захід від Ролінса Континентальний вододіл роздвоюється й охоплює Улоговину Великого вододілу — високу пустелю, звідки жодна вода не стікає до жодного з океанів. Її південна частина — Червона пустеля: полинові рівнини, бедленди, висохлі озера й піщані дюни, які перетинають залізниця й траса I-80 і де блукають дикі коні й вилороги. Пілоти авіапошти перетинали цей безлюдний край дорогою до Рок-Спрінгса, і бетонні стрілки, що колись лежали під маяками авіатраси, досі подекуди трапляються у Вайомінгу. Рок-Спрінгс виріс як шахтарське містечко на Union Pacific.\n\n*Навігація:* ідіть уздовж траси I-80 і залізниці на захід через улоговину; орієнтирів мало, а місць для посадки далеко від шосе майже немає. Крейсерська висота 8500 футів. Регіональний аеропорт Південно-Західного Вайомінгу лежить на схід від Рок-Спрінгса на висоті близько 6800 футів, смуга з твердим покриттям 3048 м; зважайте на висоту за густиною."
+      }
+    },
+    {
+      "from": "KRKS",
+      "to": "KEVW",
+      "via": [
+        {
+          "name": {
+            "en": "Green River",
+            "uk": "Грін-Ривер"
+          },
+          "lat": 41.5286,
+          "lon": -109.4662
+        },
+        {
+          "name": {
+            "en": "Fort Bridger",
+            "uk": "Форт-Бріджер"
+          },
+          "lat": 41.3166,
+          "lon": -110.3863
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Green River and Fort Bridger.** West of Rock Springs the town of Green River lies under tall sandstone buttes where the railway crosses the Green River, from which John Wesley Powell set out in 1869 on his expedition down the Colorado. The route then crosses the high sagebrush plateau to Fort Bridger, a trading post founded by the mountain man Jim Bridger in 1843 on the Oregon Trail, later an army post and now a state historic site. To the south the snow-capped Uinta Mountains rise to over 13,000 ft. Evanston lies in the Bear River valley on the Utah border.\n\n*Navigation:* follow Interstate 80 west past Green River and Fort Bridger, keeping the Uintas well to the south. Cruise 9,500 ft. Evanston's airport lies at about 7,200 ft, with a 2,223 m paved runway; density altitude is very high on summer afternoons.",
+        "uk": "**Етап 20 — Грін-Ривер і Форт-Бріджер.** На захід від Рок-Спрінгса під високими пісковиковими останцями лежить містечко Грін-Ривер, де залізниця перетинає річку Грін; звідси 1869 року Джон Веслі Пауелл вирушив у свою експедицію вниз по Колорадо. Далі маршрут перетинає високе полинове плато до Форт-Бріджера — торговельного пункту, заснованого 1843 року траппером Джимом Бріджером на Орегонській стежці, згодом армійського форту, а нині історичної пам’ятки штату. На півдні здіймаються засніжені гори Юїнта заввишки понад 13 000 футів. Еванстон лежить у долині річки Бер на межі з Ютою.\n\n*Навігація:* ідіть уздовж траси I-80 на захід повз Грін-Ривер і Форт-Бріджер, тримаючи Юїнту далеко на півдні. Крейсерська висота 9500 футів. Аеропорт Еванстона лежить на висоті близько 7200 футів, смуга з твердим покриттям 2223 м; у літні пообідні години висота за густиною дуже велика."
+      }
+    },
+    {
+      "from": "KEVW",
+      "to": "KBTF",
+      "via": [
+        {
+          "name": {
+            "en": "Echo Canyon",
+            "uk": "Каньйон Ехо"
+          },
+          "lat": 41,
+          "lon": -111.43
+        },
+        {
+          "name": {
+            "en": "Weber Canyon",
+            "uk": "Каньйон Вебер"
+          },
+          "lat": 41.135,
+          "lon": -111.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Echo Canyon and the Wasatch.** From Evanston the route enters Utah and descends Echo Canyon between red sandstone cliffs, the way taken by the Mormon pioneers in 1847 and by the Union Pacific two decades later. It then follows the Weber River through the Wasatch Range in Weber Canyon and comes out above Ogden and the Great Salt Lake. Hill Air Force Base, with its aerospace museum, lies at the canyon mouth. Salt Lake City was a division point of the transcontinental air mail, and in 1926 Western Air Express began flying mail between Los Angeles and Salt Lake City, carrying some of the first airline passengers in the West.\n\n*Navigation:* descend Echo Canyon along Interstate 80 and Interstate 84, then follow Weber Canyon west through the Wasatch at 8,500 ft; ridges either side rise above 9,000 ft. Leaving the canyon, stay clear of the Hill AFB airspace and descend below the Salt Lake City Class B shelves along the lake shore. Bountiful Skypark lies at Woods Cross, with a 1,415 m paved runway close to the Class B.",
+        "uk": "**Етап 21 — Каньйон Ехо й Вассач.** Від Еванстона маршрут заходить у Юту й спускається каньйоном Ехо між червоними пісковиковими скелями — шляхом, яким 1847 року пройшли мормонські піонери, а за два десятиліття — Union Pacific. Далі він іде за річкою Вебер крізь хребет Вассач каньйоном Вебер і виходить над Огденом і Великим Солоним озером. Біля виходу з каньйону лежить база ВПС Гілл з аерокосмічним музеєм. Солт-Лейк-Сіті був вузловим пунктом трансконтинентальної авіапошти, а 1926 року компанія Western Air Express почала возити пошту між Лос-Анджелесом і Солт-Лейк-Сіті, беручи на борт одних із перших пасажирів авіаліній на Заході.\n\n*Навігація:* спускайтеся каньйоном Ехо вздовж трас I-80 і I-84, тоді йдіть каньйоном Вебер на захід крізь Вассач на 8500 футах; гребені обабіч здіймаються вище 9000 футів. На виході з каньйону обходьте простір бази Гілл і знижуйтеся під нижні межі класу B Солт-Лейк-Сіті вздовж берега озера. Баунтифул-Скайпарк лежить у Вудс-Кросі, смуга з твердим покриттям 1415 м поблизу класу B."
+      }
+    },
+    {
+      "from": "KBTF",
+      "to": "KENV",
+      "via": [
+        {
+          "name": {
+            "en": "Antelope Island",
+            "uk": "Острів Антилоп"
+          },
+          "lat": 40.95,
+          "lon": -112.21,
+          "q": "Q8272605"
+        },
+        {
+          "name": {
+            "en": "Bonneville Salt Flats",
+            "uk": "Солончак Бонневіль"
+          },
+          "lat": 40.76,
+          "lon": -113.6
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — The Great Salt Lake and Bonneville.** West of Bountiful the route crosses the southern part of the Great Salt Lake past Antelope Island, where bison roam, and continues over the desert west of the lake. Beyond the Cedar Mountains the white Bonneville Salt Flats stretch to the horizon, the bed of an Ice Age lake, where land-speed records have been set since the early 20th century. Wendover, on the Nevada line, was a large army air base in the Second World War; from 1944 the 509th Composite Group trained there for the atomic missions, and the hangar of the *Enola Gay* still stands at the airfield.\n\n*Navigation:* cross the lake past Antelope Island, staying clear of the Salt Lake City Class B, then follow Interstate 80 west. The Utah Test and Training Range restricted areas lie on both sides of the interstate: keep to the corridor along the highway and check their status. Cruise 6,500 ft. Wendover lies at about 4,200 ft, with a 3,040 m paved runway.",
+        "uk": "**Етап 22 — Велике Солоне озеро й Бонневіль.** На захід від Баунтифула маршрут перетинає південну частину Великого Солоного озера повз острів Антилоп, де пасуться бізони, і йде далі пустелею на захід від озера. За горами Сідар до обрію тягнеться білий солончак Бонневіль — дно озера льодовикової доби, де з початку XX століття встановлюють рекорди швидкості на суходолі. Вендовер на межі з Невадою був великою армійською авіабазою під час Другої світової війни; з 1944 року там готувалася до атомних місій 509-та змішана авіагрупа, і ангар *Enola Gay* досі стоїть на летовищі.\n\n*Навігація:* перетинайте озеро повз острів Антилоп, обходячи клас B Солт-Лейк-Сіті, тоді йдіть уздовж траси I-80 на захід. Обабіч траси лежать зони обмеження Ютського випробувального й навчального полігону: тримайтеся коридору вздовж шосе й перевірте їхній статус. Крейсерська висота 6500 футів. Вендовер лежить на висоті близько 4200 футів, смуга з твердим покриттям 3040 м."
+      }
+    },
+    {
+      "from": "KENV",
+      "to": "KEKO",
+      "via": [
+        {
+          "name": {
+            "en": "Pequop Summit",
+            "uk": "Перевал Пекуоп"
+          },
+          "lat": 41,
+          "lon": -114.57
+        },
+        {
+          "name": {
+            "en": "Wells",
+            "uk": "Веллс"
+          },
+          "lat": 41.1116,
+          "lon": -114.9645
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Into Nevada to Elko.** West of Wendover the route enters the Basin and Range country of Nevada: long north–south mountain ranges separated by wide desert valleys. It crosses the Toano Range and the Pequop Mountains to Wells, near the head of the Humboldt River, which the emigrant trails, the railway and the air mail all followed west. To the south rise the Ruby Mountains, the highest over 11,000 ft. Elko, a ranching and mining town, was a stop on the transcontinental air mail, and on 6 April 1926 Varney Air Lines began Contract Air Mail Route 5 between Pasco, Boise and Elko, one of the first commercial air mail routes in the country; Varney later became part of United Air Lines.\n\n*Navigation:* follow Interstate 80 over the Pequop Mountains, where the pass is about 7,000 ft, to Wells, then the Humboldt valley south-west to Elko. Cruise 8,500 ft, keeping the Ruby Mountains well to the south. Elko Regional lies at about 5,100 ft, with a 2,267 m paved runway, with high ground close by.",
+        "uk": "**Етап 23 — У Неваду до Елко.** На захід від Вендовера маршрут входить у край Басейнів і хребтів Невади: довгі хребти з півночі на південь, розділені широкими пустельними долинами. Він перетинає хребет Тоано й гори Пекуоп до Веллса, біля витоків річки Гумбольдт, за якою йшли на захід і стежки переселенців, і залізниця, і авіапошта. На півдні здіймаються гори Рубі, найвищі вершини яких перевищують 11 000 футів. Елко, містечко скотарів і гірників, було зупинкою трансконтинентальної авіапошти, а 6 квітня 1926 року компанія Varney Air Lines відкрила контрактну поштову авіалінію № 5 між Паско, Бойсе й Елко — одну з перших комерційних поштових авіаліній країни; згодом Varney увійшла до United Air Lines.\n\n*Навігація:* ідіть уздовж траси I-80 через гори Пекуоп, де перевал сягає близько 7000 футів, до Веллса, тоді долиною Гумбольдта на південний захід до Елко. Крейсерська висота 8500 футів, гори Рубі тримайте далеко на півдні. Регіональний аеропорт Елко лежить на висоті близько 5100 футів, смуга з твердим покриттям 2267 м, поряд високий рельєф."
+      }
+    },
+    {
+      "from": "KEKO",
+      "to": "KWMC",
+      "via": [
+        {
+          "name": {
+            "en": "Carlin",
+            "uk": "Карлін"
+          },
+          "lat": 40.7138,
+          "lon": -116.104
+        },
+        {
+          "name": {
+            "en": "Battle Mountain",
+            "uk": "Батл-Маунтін"
+          },
+          "lat": 40.6421,
+          "lon": -116.9343
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Down the Humboldt.** West of Elko the Humboldt River cuts through the hills at Carlin Canyon, where the railway and the interstate pass through tunnels. Around Carlin lies one of the largest gold-mining districts in the world, with huge open pits and terraced waste dumps visible from the air. The river then winds west through wide, empty valleys of sagebrush past the town of Battle Mountain, with ranges of bare mountains on both sides. Winnemucca, on a bend of the Humboldt, grew as a railway and ranching town; the emigrant trail, the Central Pacific and the air mail all passed this way.\n\n*Navigation:* follow the Humboldt River, the railway and Interstate 80 west. Cruise 8,500 ft over the ranges, lower in the valleys if the weather allows. Winnemucca Municipal lies south-west of the town at about 4,300 ft, with a 2,134 m paved runway.",
+        "uk": "**Етап 24 — Униз Гумбольдтом.** На захід від Елко річка Гумбольдт прорізає пагорби в каньйоні Карлін, де залізниця й міжштатна траса проходять тунелями. Довкола Карліна лежить один із найбільших золотоносних районів світу з величезними кар’єрами й терасованими відвалами, які видно з повітря. Далі річка петляє на захід широкими безлюдними полиновими долинами повз містечко Батл-Маунтін, обабіч — голі гірські хребти. Віннемакка на вигині Гумбольдта виросла як залізничне й скотарське містечко; тут проходили і стежка переселенців, і Central Pacific, і авіапошта.\n\n*Навігація:* ідіть за річкою Гумбольдт, залізницею й трасою I-80 на захід. Крейсерська висота 8500 футів над хребтами, нижче в долинах, якщо дозволяє погода. Муніципальний аеропорт Віннемакки лежить на південний захід від міста на висоті близько 4300 футів, смуга з твердим покриттям 2134 м."
+      }
+    },
+    {
+      "from": "KWMC",
+      "to": "KLOL",
+      "via": [
+        {
+          "name": {
+            "en": "Humboldt River, Rye Patch",
+            "uk": "Річка Гумбольдт, Рай-Петч"
+          },
+          "lat": 40.4,
+          "lon": -118.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — Rye Patch to Lovelock.** South-west of Winnemucca the Humboldt flows on past the Rye Patch Reservoir towards the Humboldt Sink, where the river ends in the desert. For the emigrants of the California Trail this was the start of the Forty Mile Desert, the hardest stretch of the whole journey, without water or grass. Lovelock, a farming town in the last green valley of the Humboldt, has a round courthouse of 1921, one of very few in the country.\n\n*Navigation:* a short leg down the Humboldt valley along the railway and Interstate 80. Cruise 6,500 ft. Derby Field lies north-east of Lovelock at about 3,900 ft, with a 1,686 m paved runway; afternoon winds can be strong and gusty.",
+        "uk": "**Етап 25 — Від Рай-Петча до Лавлока.** На південний захід від Віннемакки Гумбольдт тече далі повз водосховище Рай-Петч до Гумбольдтової западини, де річка зникає в пустелі. Для переселенців Каліфорнійської стежки тут починалася Сорокамильна пустеля — найважча ділянка всієї подорожі, без води й трави. Лавлок, фермерське містечко в останній зеленій долині Гумбольдта, має круглий будинок суду 1921 року — один із дуже небагатьох у країні.\n\n*Навігація:* короткий етап долиною Гумбольдта вздовж залізниці й траси I-80. Крейсерська висота 6500 футів. Дербі-Філд лежить на північний схід від Лавлока на висоті близько 3900 футів, смуга з твердим покриттям 1686 м; по обіді вітер буває сильним і поривчастим."
+      }
+    },
+    {
+      "from": "KLOL",
+      "to": "KRTS",
+      "via": [
+        {
+          "name": {
+            "en": "Pyramid Lake",
+            "uk": "Озеро Пірамід"
+          },
+          "lat": 40,
+          "lon": -119.55
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 26 — Pyramid Lake and Reno Stead.** South-west of Lovelock the route crosses the desert to Pyramid Lake, a deep desert lake on the Paiute reservation, named after a pyramid-shaped tufa island near its eastern shore; it is fed by the Truckee River coming down from Lake Tahoe. Beyond the lake rise the first ridges of the Sierra Nevada foothills and the valley of Reno. Reno was a stop on the transcontinental air mail, the last before the Sierra crossing. Reno Stead, the former Stead Air Force Base north of the city, was for decades the home of the National Championship Air Races, held there every September from 1966.\n\n*Navigation:* fly south-west across the desert to Pyramid Lake, passing it to the south, then over the low hills to Stead. Cruise 7,500 ft. Reno Stead lies at about 5,000 ft, with a 2,745 m runway; stay north of the Reno Class C and expect turbulence on windy days.",
+        "uk": "**Етап 26 — Озеро Пірамід і Ріно-Стед.** На південний захід від Лавлока маршрут перетинає пустелю до озера Пірамід — глибокого пустельного озера в резервації паютів, названого на честь пірамідального туфового острова біля його східного берега; його живить річка Траки, що спускається з озера Тахо. За озером здіймаються перші гребені передгір’їв Сьєрра-Невади й долина Ріно. Ріно було зупинкою трансконтинентальної авіапошти, останньою перед перетином Сьєрри. Ріно-Стед, колишня база ВПС Стед на північ від міста, десятиліттями приймала Національні чемпіонські авіаперегони, які проводили там щовересня з 1966 року.\n\n*Навігація:* летіть на південний захід пустелею до озера Пірамід, минаючи його з півдня, тоді над невисокими пагорбами до Стеда. Крейсерська висота 7500 футів. Ріно-Стед лежить на висоті близько 5000 футів, смуга 2745 м; тримайтеся на північ від класу C Ріно й у вітряні дні чекайте турбулентності."
+      }
+    },
+    {
+      "from": "KRTS",
+      "to": "KAUN",
+      "via": [
+        {
+          "name": {
+            "en": "Donner Pass",
+            "uk": "Перевал Доннер"
+          },
+          "lat": 39.3157,
+          "lon": -120.3264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 27 — Donner Pass and the Sierra Nevada.** West of Reno the Truckee River leads up into the Sierra Nevada past the town of Truckee and Donner Lake to Donner Pass, about 7,000 ft. The pass is named after the emigrant party trapped by snow near the lake in the winter of 1846–47. Through it the Central Pacific, built largely by Chinese workers, drove the first transcontinental railway with tunnels and miles of snow sheds, and the Lincoln Highway followed. For the air mail pilots the Sierra was the last and one of the most dangerous barriers. Beyond the crest the forested western slope falls away through the old gold-rush country to Auburn, founded in 1848 when gold was found in a nearby ravine.\n\n*Navigation:* follow Interstate 80 up the Truckee River to Donner Pass and cross the crest at 10,500 ft, with peaks of up to 9,000 ft beside the pass; cross only in good weather, as mountain waves and icing are common. Then descend along the interstate to Auburn. Auburn Municipal lies north of the town at about 1,500 ft, with a 1,125 m paved runway.",
+        "uk": "**Етап 27 — Перевал Доннер і Сьєрра-Невада.** На захід від Ріно річка Траки веде в Сьєрра-Неваду повз містечко Траки й озеро Доннер до перевалу Доннер (близько 7000 футів). Перевал названо на честь групи переселенців, яких узимку 1846–1847 років біля озера застали сніги. Через нього Central Pacific, збудована здебільшого китайськими робітниками, проклала першу трансконтинентальну залізницю з тунелями й кілометрами снігозахисних галерей, а слідом пройшло шосе Лінкольна. Для пілотів авіапошти Сьєрра була останньою й однією з найнебезпечніших перешкод. За гребенем лісистий західний схил спадає через старий край золотої лихоманки до Оберна, заснованого 1848 року, коли в сусідньому яру знайшли золото.\n\n*Навігація:* ідіть уздовж траси I-80 угору річкою Траки до перевалу Доннер і перетинайте гребінь на 10 500 футах; поряд із перевалом здіймаються вершини до 9000 футів. Перетинайте лише в добру погоду — гірські хвилі й обмерзання тут звичні. Далі знижуйтеся вздовж траси до Оберна. Муніципальний аеропорт Оберна лежить на північ від міста на висоті близько 1500 футів, смуга з твердим покриттям 1125 м."
+      }
+    },
+    {
+      "from": "KAUN",
+      "to": "KCCR",
+      "via": [
+        {
+          "name": {
+            "en": "California State Capitol",
+            "uk": "Капітолій штату Каліфорнія"
+          },
+          "lat": 38.5766,
+          "lon": -121.4934
+        },
+        {
+          "name": {
+            "en": "Carquinez Strait",
+            "uk": "Протока Каркінез"
+          },
+          "lat": 38.0611,
+          "lon": -122.2264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 28 — Sacramento and the Carquinez Strait.** From the foothills the route descends into the Central Valley to Sacramento, the state capital, where the domed Capitol stands in its park near the river. Sacramento was the western terminus of the Central Pacific, which began building east from here in 1863. The route then follows the Sacramento River south-west across the flat farmland and channels of the Delta to the Carquinez Strait, where the rivers meet the arms of San Francisco Bay, crossed by tall bridges. Mount Diablo, 3,849 ft, rises south of Concord.\n\n*Navigation:* descend south-west to Sacramento, passing through or around its Class C, then follow the river south-west, staying clear of the Travis AFB airspace to the north-west. Cruise 2,500 ft. Buchanan Field at Concord is towered, with a 1,526 m runway; contact the tower well before the strait.",
+        "uk": "**Етап 28 — Сакраменто й протока Каркінез.** З передгір’їв маршрут спускається в Центральну долину до Сакраменто, столиці штату, де купольний Капітолій стоїть у парку неподалік річки. Сакраменто був західним кінцем Central Pacific, яка 1863 року почала будувати звідси дорогу на схід. Далі маршрут іде за річкою Сакраменто на південний захід над рівнинними полями й протоками Дельти до протоки Каркінез, де річки зустрічаються з затоками Сан-Франциско і через яку перекинуто високі мости. На південь від Конкорда здіймається гора Дьябло (3849 футів).\n\n*Навігація:* знижуйтеся на південний захід до Сакраменто, через його клас C або в обхід, тоді йдіть за річкою на південний захід, обходячи простір бази Травіс на північному заході. Крейсерська висота 2500 футів. Б’юкенен-Філд у Конкорді має вишку й смугу 1526 м; виходьте на зв’язок із вишкою задовго до протоки."
+      }
+    },
+    {
+      "from": "KCCR",
+      "to": "KHAF",
+      "via": [
+        {
+          "name": {
+            "en": "Bay Bridge",
+            "uk": "Міст Бей-Бридж"
+          },
+          "lat": 37.7983,
+          "lon": -122.3778
+        },
+        {
+          "name": {
+            "en": "Golden Gate Bridge and Crissy Field",
+            "uk": "Міст Золоті Ворота й Кріссі-Філд"
+          },
+          "lat": 37.8199,
+          "lon": -122.4783
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 29 — San Francisco Bay and the Golden Gate.** The last leg crosses the East Bay hills to San Francisco Bay. On the Oakland shore lies the old North Field of Oakland airport, from which the Dole Air Race to Hawaii started in 1927 and Charles Kingsford Smith's *Southern Cross* left in 1928 on the first flight across the Pacific to Australia. Across the Bay Bridge stands the city, and at the Golden Gate, on the Presidio waterfront, lies Crissy Field, the Army airfield of the 1920s. Beside it, at the Marina airfield, the first transcontinental air mail from New York landed in September 1920. The tour ends down the coast at Half Moon Bay.\n\n*Navigation:* the San Francisco Class B covers the bay: request a transit (the Bay Tour) from NorCal Approach and fly the assigned altitudes past the Bay Bridge and the Golden Gate Bridge, then turn south along the Pacific coast. Watch for the coastal fog, which often fills the Golden Gate in summer. Half Moon Bay lies on the coast at sea level, with a 1,525 m paved runway.",
+        "uk": "**Етап 29 — Затока Сан-Франциско й Золоті Ворота.** Останній етап перетинає пагорби Іст-Бею до затоки Сан-Франциско. На березі Окленда лежить старе Північне поле оклендського аеропорту, звідки 1927 року стартували авіаперегони Доула до Гаваїв, а 1928 року вирушив *Southern Cross* Чарлза Кінгсфорда Сміта в перший переліт через Тихий океан до Австралії. За мостом Бей-Бридж стоїть місто, а біля Золотих Воріт, на набережній Президіо, лежить Кріссі-Філд — армійське летовище 1920-х років. Поряд, на летовищі Марина, у вересні 1920 року приземлилася перша трансконтинентальна пошта з Нью-Йорка. Тур закінчується нижче узбережжям, у Гаф-Мун-Бей.\n\n*Навігація:* затоку накриває клас B Сан-Франциско: попросіть у підходу NorCal транзит («Бей-тур») і пройдіть на призначених висотах повз Бей-Бридж і Золоті Ворота, тоді поверніть на південь уздовж узбережжя Тихого океану. Зважайте на прибережний туман, який улітку часто заповнює Золоті Ворота. Гаф-Мун-Бей лежить на узбережжі на рівні моря, смуга з твердим покриттям 1525 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wright_brothers",
+    "https://en.wikipedia.org/wiki/United_States_airmail_service",
+    "https://about.usps.com/who/profile/history/pdf/airmail.pdf",
+    "https://postalmuseum.si.edu/exhibition/fad-to-fundamental-airmail-in-america-airmail-creates-an-industry-coast-to-coast/knights",
+    "https://www.thisdayinaviation.com/11-september-1920/",
+    "https://www.nps.gov/articles/crissy-airfield-presidio-of-san-francisco.htm"
+  ]
+}

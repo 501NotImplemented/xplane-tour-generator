@@ -1,0 +1,521 @@
+{
+  "id": "world-vfr-fr-aeropostale",
+  "countries": ["FR", "ES", "MA", "EH", "MR", "SN"],
+  "coversWithoutStop": ["GI"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Aéropostale Line: Toulouse to Dakar",
+    "uk": "Лінія «Аеропосталь»: з Тулузи до Дакара"
+  },
+  "summary": {
+    "en": "Twenty-seven legs along the airmail line of Latécoère and the Aéropostale: from Toulouse over the eastern Pyrenees and down the Spanish coast by Barcelona and Alicante, across the Strait of Gibraltar to Rabat and Casablanca, then along the Atlantic edge of the Sahara by Cape Juby and Port-Étienne to Saint-Louis and Dakar.",
+    "uk": "Двадцять сім етапів уздовж поштової лінії Латекоера й «Аеропосталі»: з Тулузи через східні Піренеї й уздовж іспанського узбережжя повз Барселону й Аліканте, через Гібралтарську протоку до Рабата й Касабланки, а тоді атлантичним краєм Сахари повз Кап-Джубі й Пор-Етьєн до Сен-Луї й Дакара."
+  },
+  "story": {
+    "en": "On 25 December 1918, six weeks after the end of the First World War, the pilot René Cornemont flew the Toulouse industrialist Pierre-Georges Latécoère from Toulouse to Barcelona in a Salmson biplane, in about two hours and twenty minutes. It was the first flight of what became the Lignes Aériennes Latécoère, known to its pilots simply as *la Ligne*. Within months the mail reached Alicante and, in March 1919, Rabat; regular service to Casablanca began that September, flown at first in Breguet biplanes from the field at Montaudran in Toulouse, where the museum L'Envol des Pionniers now tells the story.\n\nIn 1925 the line was pushed south to Dakar, along the coast of the Spanish Río de Oro, where landing grounds stood beside Spanish forts and a forced landing in the desert could end in capture. Jean Mermoz was taken by nomads after an engine failure in 1926 and freed for a ransom; Antoine de Saint-Exupéry ran the stopover at Cape Juby in the late 1920s and wrote his first novel, *Courrier sud*, there. In 1927 the financier Marcel Bouilloux-Lafont took over the company and renamed it the Aéropostale, and in May 1930 Mermoz flew a Latécoère 28 seaplane from Saint-Louis du Sénégal to Natal in Brazil, the first commercial crossing of the South Atlantic with mail. The company failed in the Depression and in 1933 became part of the new Air France.\n\nThis tour follows the line in light-aircraft stages: the Pyrenees where they meet the sea, the Catalan and Valencian coast, Andalusia and Gibraltar, the Atlantic cities of Morocco, the long desert coast with its lagoons and fishing ports, the Banc d'Arguin and the Senegal river. Expect busy airspace around Barcelona, Valencia, Alicante, Málaga and the Moroccan cities, and, south of Tan-Tan, long legs between big, remote airports with no fuel or help between them; several desert legs are longer than usual. Fly them in good visibility, watch for sand haze and keep the sea in sight.",
+    "uk": "25 грудня 1918 року, через шість тижнів після кінця Першої світової війни, пілот Рене Корнемон перевіз тулузького промисловця П'єра-Жоржа Латекоера з Тулузи до Барселони на біплані «Сальмсон» приблизно за дві години двадцять хвилин. Це був перший політ того, що стало Lignes Aériennes Latécoère, яку пілоти називали просто *la Ligne* — «Лінія». За кілька місяців пошта дійшла до Аліканте, а в березні 1919 року — до Рабата; того ж вересня почалися регулярні рейси до Касабланки, спершу на біпланах «Бреге» з аеродрому Монтодран у Тулузі, де тепер про це розповідає музей L'Envol des Pionniers.\n\n1925 року лінію продовжили на південь до Дакара, уздовж берега іспанського Ріо-де-Оро, де посадкові майданчики стояли біля іспанських фортів, а вимушена посадка в пустелі могла закінчитися полоном. Жана Мермоза після відмови двигуна 1926 року захопили кочовики й відпустили за викуп; Антуан де Сент-Екзюпері наприкінці 1920-х керував станцією в Кап-Джубі й написав там свій перший роман «Південний поштовий». 1927 року фінансист Марсель Буйю-Лафон викупив компанію й назвав її «Аеропосталь», а в травні 1930 року Мермоз перелетів на гідролітаку «Латекоер 28» із Сен-Луї в Сенегалі до Наталя в Бразилії — це був перший комерційний переліт через Південну Атлантику з поштою. Компанія збанкрутувала під час Великої депресії й 1933 року увійшла до нової Air France.\n\nЦей тур проходить лінією етапами для легкого літака: Піренеї там, де вони сходяться з морем, каталонське й валенсійське узбережжя, Андалусія й Гібралтар, атлантичні міста Марокко, довгий пустельний берег з лагунами й рибальськими портами, Банк-д'Арген і річка Сенегал. Готуйтеся до щільного повітряного простору біля Барселони, Валенсії, Аліканте, Малаги й марокканських міст, а на південь від Тан-Тану — до довгих етапів між великими віддаленими аеропортами без пального й допомоги між ними; кілька пустельних етапів довші за звичайні. Летіть їх за доброї видимості, стежте за піщаним серпанком і тримайте море в полі зору."
+  },
+  "legs": [
+    {
+      "from": "LFCL",
+      "to": "LFMP",
+      "via": [
+        {
+          "name": { "en": "Cité de Carcassonne", "uk": "Сіте Каркассона" },
+          "lat": 43.2063,
+          "lon": 2.3636
+        },
+        {
+          "name": { "en": "Fortress of Salses", "uk": "Фортеця Сальс" },
+          "lat": 42.8336,
+          "lon": 2.9186
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Montaudran, Carcassonne and Salses.** Toulouse-Lasbordes lies on the eastern edge of the city, right beside the old field of Montaudran, where the Latécoère mail flights began in 1918 and where the museum L'Envol des Pionniers now stands. South-east the route follows the Lauragais and the Canal du Midi to Carcassonne, whose double ring of walls and towers is one of the largest fortified towns in Europe. Beyond the Corbières hills the plain of Roussillon opens, and the brick Fortress of Salses, built for the Spanish crown around 1500, guards the old road between the lagoon and the hills.\n\n*Navigation:* depart east, staying clear of the Toulouse terminal area, and follow the A61 and the canal to Carcassonne. Cruise 3,000 ft, at least 1,500 ft above the towns, then cross the Corbières at 3,500 ft and descend over Salses. Perpignan-Rivesaltes has a 2,498 m paved runway; expect the tramontane, a strong north-westerly wind.",
+        "uk": "**Етап 1 — Монтодран, Каркассон і Сальс.** Тулуза-Ласборд лежить на східному краю міста, поруч зі старим аеродромом Монтодран, звідки 1918 року почалися поштові польоти Латекоера і де тепер стоїть музей L'Envol des Pionniers. На південний схід маршрут іде над Лораге й Південним каналом до Каркассона, чиє подвійне кільце мурів і веж — одне з найбільших укріплених міст Європи. За пагорбами Корбʼєр відкривається Руссільйонська рівнина, а цегляна фортеця Сальс, збудована для іспанської корони близько 1500 року, стереже давню дорогу між лагуною й горами.\n\n*Навігація:* вилітайте на схід, оминаючи термінальний район Тулузи, і йдіть уздовж автостради A61 і каналу до Каркассона. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами; Корбʼєри перетинайте на 3500 футах і знижуйтеся над Сальсом. У Перпіньяна-Рівзальта смуга 2498 м з твердим покриттям; зважайте на трамонтану — сильний північно-західний вітер."
+      }
+    },
+    {
+      "from": "LFMP",
+      "to": "LELL",
+      "via": [
+        {
+          "name": { "en": "Cap de Creus", "uk": "Кап-де-Креус" },
+          "lat": 42.319,
+          "lon": 3.316
+        },
+        {
+          "name": { "en": "Girona Cathedral", "uk": "Собор Жирони" },
+          "lat": 41.9873,
+          "lon": 2.826
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Pyrenees at the sea and Girona.** This is the crossing the early mail pilots feared most in winter: the eastern end of the Pyrenees, where the Albères ridge drops into the Mediterranean. Along the Côte Vermeille the vineyards of Collioure and Banyuls cling to the slopes, and beyond the border Cap de Creus, the easternmost point of the Iberian Peninsula, is a wild headland of bare rock. Inland, Girona rises above the Onyar river, its cathedral standing on a broad flight of steps over the old town, and from there the plain leads south towards Barcelona.\n\n*Navigation:* leave Perpignan south along the coast, pass east of the Albères ridge at 3,500 ft and round Cap de Creus, then turn south-west to Girona, keeping clear of Girona airport's zone. Continue at 3,000 ft, at least 1,500 ft above the towns, to Sabadell, which lies under the Barcelona terminal area: stay low and follow the published VFR routes. Runway 1,046 m paved.",
+        "uk": "**Етап 2 — Піренеї біля моря й Жирона.** Саме цього перетину перші поштові пілоти найбільше боялися взимку: східного краю Піренеїв, де хребет Альбер обривається в Середземне море. Уздовж Кот-Вермей до схилів чіпляються виноградники Коллюра й Баньюльса, а за кордоном Кап-де-Креус, найсхідніша точка Піренейського півострова, — це дикий мис з голої скелі. Углибині суходолу над річкою Оньяр підноситься Жирона, чий собор стоїть на широких сходах над старим містом, а звідти рівнина веде на південь до Барселони.\n\n*Навігація:* з Перпіньяна йдіть на південь уздовж берега, обійдіть хребет Альбер зі сходу на 3500 футах і мис Кап-де-Креус, тоді поверніть на південний захід до Жирони, оминаючи зону її аеропорту. Далі на 3000 футах, щонайменше 1500 футів над містами, до Сабаделя, що лежить під термінальним районом Барселони: тримайтеся низько й ідіть опублікованими VFR-маршрутами. Смуга 1046 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "LELL",
+      "to": "LERS",
+      "via": [
+        {
+          "name": { "en": "Montserrat", "uk": "Монтсеррат" },
+          "lat": 41.6054,
+          "lon": 1.8115,
+          "q": "Q732115"
+        },
+        {
+          "name": { "en": "Tarragona Amphitheatre", "uk": "Амфітеатр Таррагони" },
+          "lat": 41.1147,
+          "lon": 1.2592
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Montserrat and Roman Tarragona.** Barcelona was the first stop of the line, reached on Christmas Day 1918. From Sabadell the saw-toothed massif of Montserrat stands out to the west, a ridge of conglomerate pinnacles with the Benedictine monastery tucked into its flank. South-west the Penedès vineyards roll down to the coast, and Tarragona, the Roman Tarraco, keeps its amphitheatre right on the shore below the old town; its Roman remains are a World Heritage Site. Reus airport lies a few miles inland.\n\n*Navigation:* depart west under the Barcelona terminal area and pass south of Montserrat at 3,000 ft, well clear of the summits, which rise above 4,000 ft. Then follow the valley of the Foix and the coast to Tarragona at 2,500 ft, at least 1,500 ft above the town, and turn inland to Reus, a controlled airport with a 2,451 m paved runway.",
+        "uk": "**Етап 3 — Монтсеррат і римська Таррагона.** Барселона була першою зупинкою лінії: сюди долетіли на Різдво 1918 року. Із Сабаделя на заході вирізняється зубчастий масив Монтсеррат — гребінь конгломератних шпилів із бенедиктинським монастирем, сховним у його схилі. На південний захід виноградники Пенедесу спускаються до моря, а Таррагона, римський Тарракон, зберегла амфітеатр просто на березі під старим містом; її римські памʼятки внесено до Світової спадщини. Аеропорт Реуса — за кілька миль від моря.\n\n*Навігація:* вилітайте на захід під термінальним районом Барселони й обійдіть Монтсеррат з півдня на 3000 футах, тримаючись далеко від вершин, що здіймаються понад 4000 футів. Далі долиною Фош і вздовж берега до Таррагони на 2500 футах, щонайменше 1500 футів над містом, і поверніть углиб суходолу до Реуса — контрольованого аеропорту зі смугою 2451 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "LERS",
+      "to": "LECN",
+      "via": [
+        {
+          "name": { "en": "Ebro Delta", "uk": "Дельта Ебро" },
+          "lat": 40.7,
+          "lon": 0.75
+        },
+        {
+          "name": { "en": "Peñíscola Castle", "uk": "Замок Пеньїскола" },
+          "lat": 40.3592,
+          "lon": 0.4065
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Ebro Delta and Peñíscola.** South of Reus the coast runs past Cambrils and the cape of L'Ametlla de Mar to the Ebro Delta, a flat green and silver fan of rice fields, lagoons and sand spits pushing far into the sea, one of the most important wetlands of the western Mediterranean for birds. Beyond it the mountains come back to the shore, and Peñíscola sits on a rocky peninsula joined to the land by a strip of sand, crowned by the castle the Templars built and where the antipope Benedict XIII later lived.\n\n*Navigation:* follow the coast south-west at 2,000 ft, at least 1,500 ft above the towns, and cross the delta at the same height without circling over the bird reserves. Pass Peñíscola and continue along the shore past Benicàssim to Castellón. El Pinar is a small field close to the beach with a soft 805 m strip; check the wind, which is often onshore.",
+        "uk": "**Етап 4 — Дельта Ебро й Пеньїскола.** На південь від Реуса берег іде повз Камбрілс і мис Л'Аметлья-де-Мар до дельти Ебро — пласкої зелено-срібної «віяла» рисових полів, лагун і піщаних кіс, що далеко вдаються в море; це одне з найважливіших для птахів водно-болотних угідь західного Середземномор'я. За нею гори знову підходять до берега, і Пеньїскола стоїть на скелястому півострові, з'єднаному з сушею піщаною смугою; її вінчає замок, який збудували тамплієри і де згодом жив антипапа Бенедикт XIII.\n\n*Навігація:* ідіть уздовж берега на південний захід на 2000 футах, щонайменше 1500 футів над містами, і перетніть дельту на тій самій висоті, не кружляючи над пташиними заказниками. Минайте Пеньїсколу й далі вздовж берега повз Бенікасім до Кастельйона. Ель-Пінар — невеликий аеродром біля пляжу з ґрунтовою смугою 805 м; зважайте на вітер, що часто дме з моря."
+      }
+    },
+    {
+      "from": "LECN",
+      "to": "LEMU",
+      "via": [
+        {
+          "name": { "en": "Albufera of Valencia", "uk": "Альбуфера Валенсії" },
+          "lat": 39.33,
+          "lon": -0.35
+        },
+        {
+          "name": { "en": "Cap de la Nau", "uk": "Кап-де-ла-Нау" },
+          "lat": 38.733,
+          "lon": 0.233
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Valencia, the Albufera and Cap de la Nau.** South of Castellón the orange groves of the Plana run down to Sagunto and to Valencia, whose white City of Arts and Sciences lies in the old bed of the Turia. Just south of the city the Albufera, a wide freshwater lagoon ringed by rice fields, is separated from the sea by a wooded sand bar. The coast then curves east to the limestone headlands of Cap de Sant Antoni and Cap de la Nau, the point of the gulf, before turning south past Benidorm towards Alicante, the line's second stop in Spain.\n\n*Navigation:* fly the coast at 2,000 ft, at least 1,500 ft above the towns, and ask Valencia for a transit along the shore or stay outside its zone. Cross the Albufera, follow the coast to Cap de la Nau, then turn south-west past Benidorm, keeping the high Sierra d'Aitana on your right, to Mutxamel, a small field north of Alicante with a 993 m paved runway.",
+        "uk": "**Етап 5 — Валенсія, Альбуфера й Кап-де-ла-Нау.** На південь від Кастельйона апельсинові гаї Плани спускаються до Сагунто й Валенсії, чиє біле Місто мистецтв і наук лежить у старому руслі Турії. Одразу на південь від міста Альбуфера — широка прісна лагуна в кільці рисових полів — відділена від моря лісистою піщаною косою. Далі берег вигинається на схід до вапнякових мисів Кап-де-Сант-Антоні й Кап-де-ла-Нау, краю затоки, а тоді повертає на південь повз Бенідорм до Аліканте, другої зупинки лінії в Іспанії.\n\n*Навігація:* летіть уздовж берега на 2000 футах, щонайменше 1500 футів над містами, і попросіть у Валенсії транзит уздовж берега або оминайте її зону. Перетніть Альбуферу, йдіть берегом до Кап-де-ла-Нау, тоді поверніть на південний захід повз Бенідорм, тримаючи високу Сьєрра-д'Айтану праворуч, до Мучамеля — невеликого аеродрому на північ від Аліканте зі смугою 993 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "LEMU",
+      "to": "LEMP",
+      "via": [
+        {
+          "name": { "en": "Santa Bárbara Castle", "uk": "Замок Санта-Барбара" },
+          "lat": 38.349,
+          "lon": -0.478,
+          "q": "Q429562"
+        },
+        {
+          "name": { "en": "Palm Grove of Elche", "uk": "Пальмовий гай Ельче" },
+          "lat": 38.2667,
+          "lon": -0.695
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Alicante, Elche and the Mar Menor.** The Latécoère aircraft landed at Alicante on the field of Rabasa, on the plain just north of the city, a few miles from Mutxamel. Over the harbour the Santa Bárbara Castle crowns the bare rock of Mount Benacantil. To the south-west, Elche is surrounded by its Palm Grove, an ancient planting of date palms laid out with irrigation channels in Moorish times and now a World Heritage Site. Beyond the salt pans of Santa Pola and Torrevieja, pink in the sun, lies the Mar Menor, a large salt lagoon behind a thin strip of land.\n\n*Navigation:* stay clear of Alicante airport's zone, pass the castle at 2,000 ft over the coast, then fly south-west over Elche at 2,500 ft, at least 1,500 ft above the town, and along the coast to the Mar Menor. Los Martínez del Puerto lies west of the lagoon with a soft 1,009 m strip; San Javier military airport is close to the east.",
+        "uk": "**Етап 6 — Аліканте, Ельче й Мар-Менор.** Літаки Латекоера сідали в Аліканте на полі Рабаса, на рівнині одразу на північ від міста, за кілька миль від Мучамеля. Над гаванню на голій скелі гори Бенакантіль стоїть замок Санта-Барбара. На південний захід Ельче оточений пальмовим гаєм — давньою плантацією фінікових пальм з іригаційними каналами ще маврських часів, що нині входить до Світової спадщини. За соляними озерами Санта-Поли й Торрев'єхи, рожевими на сонці, лежить Мар-Менор — велика солона лагуна за тонкою смугою суші.\n\n*Навігація:* оминайте зону аеропорту Аліканте, пройдіть повз замок на 2000 футах над берегом, тоді летіть на південний захід над Ельче на 2500 футах, щонайменше 1500 футів над містом, і вздовж берега до Мар-Менора. Лос-Мартінес-дель-Пуерто — на захід від лагуни, ґрунтова смуга 1009 м; поруч на сході — військовий аеропорт Сан-Хав'єр."
+      }
+    },
+    {
+      "from": "LEMP",
+      "to": "LEAM",
+      "via": [
+        {
+          "name": { "en": "Cartagena", "uk": "Картахена" },
+          "lat": 37.6,
+          "lon": -0.98
+        },
+        {
+          "name": { "en": "Cabo de Gata lighthouse", "uk": "Маяк Кабо-де-Ґата" },
+          "lat": 36.7217,
+          "lon": -2.1925
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Cartagena and Cabo de Gata.** Cartagena, founded by the Carthaginians, lies in a deep natural harbour guarded by forts on the hills around it, with a Roman theatre uncovered in the old town. West of it the coast becomes high and empty, cut by small coves, past Mazarrón and Águilas into Andalusia. The last stretch is the Cabo de Gata, a volcanic coast of dark cliffs, dunes and salt flats, protected as a natural park and one of the driest corners of Europe. Almería airport lies on the plain just east of the city.\n\n*Navigation:* fly south to Cartagena at 2,500 ft, at least 1,500 ft above the city, then follow the coast south-west at 2,500–3,000 ft, staying offshore of the higher hills. Round the Cabo de Gata lighthouse and turn north-west across the bay to Almería, a controlled airport with a 3,195 m paved runway; call early for a VFR arrival.",
+        "uk": "**Етап 7 — Картахена й Кабо-де-Ґата.** Картахена, заснована карфагенянами, лежить у глибокій природній гавані, яку стережуть форти на пагорбах довкола; у старому місті розкопали римський театр. На захід від неї берег стає високим і безлюдним, порізаним невеликими бухтами, повз Масаррон і Агілас до Андалусії. Останній відрізок — Кабо-де-Ґата, вулканічний берег темних скель, дюн і солончаків, що охороняється як природний парк і належить до найпосушливіших куточків Європи. Аеропорт Альмерії — на рівнині одразу на схід від міста.\n\n*Навігація:* летіть на південь до Картахени на 2500 футах, щонайменше 1500 футів над містом, тоді вздовж берега на південний захід на 2500–3000 футах, тримаючись над морем біля вищих пагорбів. Обійдіть маяк Кабо-де-Ґата й поверніть на північний захід через затоку до Альмерії — контрольованого аеропорту зі смугою 3195 м з твердим покриттям; викликайте диспетчера заздалегідь."
+      }
+    },
+    {
+      "from": "LEAM",
+      "to": "LEAX",
+      "via": [
+        {
+          "name": { "en": "Alcazaba of Almería", "uk": "Алькасаба Альмерії" },
+          "lat": 36.8411,
+          "lon": -2.4719,
+          "q": "Q24024872"
+        },
+        {
+          "name": { "en": "Salobreña Castle", "uk": "Замок Салобренья" },
+          "lat": 36.7459,
+          "lon": -3.5873
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Almería and the Costa Tropical.** Above Almería the walls of the Alcazaba, a Moorish fortress of the 10th century, climb the ridge over the harbour. West of the city the plain of Campo de Dalías is covered with greenhouses, a sea of white plastic seen from far away. Then the coast turns steep under the Sierra de la Contraviesa, with the snow-capped Sierra Nevada beyond it on clear days, and the white town of Salobreña rises on its rock above the sugar-cane plain of Motril, topped by a Nasrid castle. The leg ends east of Málaga, among the hills above Vélez-Málaga.\n\n*Navigation:* leave Almería west along the coast at 2,500 ft, at least 1,500 ft above the towns, keeping the mountains on your right. Pass Salobreña and Nerja, then turn inland to Leoni Benabu, a small field with a 1,061 m paved runway in hilly country: look for it early and fly a careful circuit.",
+        "uk": "**Етап 8 — Альмерія й Тропічний берег.** Над Альмерією мури Алькасаби, маврської фортеці X століття, піднімаються хребтом над гаванню. На захід від міста рівнину Кампо-де-Даліас вкривають теплиці — море білого пластику, видне здалеку. Далі берег стає крутим під Сьєрра-де-ла-Контрав'єса, за якою в ясні дні видно засніжену Сьєрра-Неваду, а біле містечко Салобренья здіймається на скелі над очеретяною рівниною Мотріля, увінчане замком Насридів. Етап закінчується на схід від Малаги, серед пагорбів над Велес-Малагою.\n\n*Навігація:* з Альмерії йдіть на захід уздовж берега на 2500 футах, щонайменше 1500 футів над містами, тримаючи гори праворуч. Минайте Салобренью й Нерху, тоді поверніть углиб суходолу до Леоні-Бенабу — невеликого аеродрому зі смугою 1061 м з твердим покриттям у горбистій місцевості: шукайте його заздалегідь і будуйте коло обережно."
+      }
+    },
+    {
+      "from": "LEAX",
+      "to": "GMTT",
+      "via": [
+        {
+          "name": { "en": "Alcazaba of Málaga", "uk": "Алькасаба Малаги" },
+          "lat": 36.7212,
+          "lon": -4.4157,
+          "q": "Q3127243"
+        },
+        {
+          "name": { "en": "Rock of Gibraltar", "uk": "Гібралтарська скеля" },
+          "lat": 36.1441,
+          "lon": -5.3428
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Málaga, Gibraltar and the Strait.** Málaga was the last Spanish stop of the line before the sea crossing to Morocco. Its Alcazaba and the Gibralfaro castle sit on a hill above the port and the cathedral. South-west, the Costa del Sol runs past Marbella and Estepona to the Rock of Gibraltar, a limestone ridge rising sheer from the sea at the entrance to the Mediterranean. Across the Strait, about eight nautical miles wide at its narrowest, the mountains of Africa are often visible, and Tangier lies on its bay at the north-western tip of Morocco.\n\n*Navigation:* call Málaga before passing the city and follow the coast south-west at 2,500 ft, at least 1,500 ft above the towns. Stay outside Gibraltar's zone unless cleared, then cross the Strait at 3,000 ft or higher, wearing a life jacket and watching for strong easterly or westerly winds. Tangier Ibn Battouta is an international airport with a 3,495 m paved runway.",
+        "uk": "**Етап 9 — Малага, Гібралтар і протока.** Малага була останньою іспанською зупинкою лінії перед перельотом через море до Марокко. Її Алькасаба й замок Гібральфаро стоять на пагорбі над портом і собором. На південний захід Коста-дель-Соль тягнеться повз Марбелью й Естепону до Гібралтарської скелі — вапнякового гребеня, що прямовисно піднімається з моря біля входу в Середземне море. За протокою, завширшки близько восьми морських миль у найвужчому місці, часто видно гори Африки, а Танжер лежить у своїй затоці на північно-західному краю Марокко.\n\n*Навігація:* викличте Малагу до прольоту міста й ідіть уздовж берега на південний захід на 2500 футах, щонайменше 1500 футів над містами. Без дозволу оминайте зону Гібралтару, тоді перетніть протоку на 3000 футах або вище, у рятувальному жилеті, зважаючи на сильні східні чи західні вітри. Танжер Ібн-Баттута — міжнародний аеропорт зі смугою 3495 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "GMTT",
+      "to": "GMME",
+      "via": [
+        {
+          "name": { "en": "Cape Spartel", "uk": "Мис Спартель" },
+          "lat": 35.7906,
+          "lon": -5.9239
+        },
+        {
+          "name": { "en": "Asilah", "uk": "Асіла" },
+          "lat": 35.465,
+          "lon": -6.035
+        },
+        {
+          "name": { "en": "Hassan Tower, Rabat", "uk": "Вежа Хасана, Рабат" },
+          "lat": 34.024,
+          "lon": -6.8226
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Atlantic coast to Rabat.** From Tangier the route turns the corner of Africa at Cape Spartel, where a lighthouse stands above the meeting of the Mediterranean and the Atlantic. Then comes a long straight coast of beaches and dunes: the white walled town of Asilah, Larache at the mouth of the Loukkos with the ruins of Roman Lixus above it, the lagoon of Moulay Bousselham and the wide plain of the Gharb. Rabat, which the Latécoère mail reached in March 1919, lies at the mouth of the Bou Regreg; the unfinished minaret of the Hassan Tower stands over the river.\n\n*Navigation:* round Cape Spartel at 2,000 ft and follow the shore south-west at 2,500 ft, at least 1,500 ft above the towns, keeping clear of the military field at Kenitra. Over the Hassan Tower turn east across the river to Rabat-Salé, an international airport with a 3,505 m paved runway; call early.",
+        "uk": "**Етап 10 — Атлантичним берегом до Рабата.** Від Танжера маршрут огинає ріг Африки біля мису Спартель, де над місцем зустрічі Середземного моря й Атлантики стоїть маяк. Далі — довгий прямий берег пляжів і дюн: біле обнесене мурами містечко Асіла, Лараш у гирлі Лукусу з руїнами римського Ліксуса над ним, лагуна Мулай-Буссельхам і широка рівнина Гарб. Рабат, куди пошта Латекоера дійшла в березні 1919 року, лежить у гирлі Бу-Регрегу; над річкою стоїть недобудований мінарет — вежа Хасана.\n\n*Навігація:* обійдіть мис Спартель на 2000 футах і йдіть уздовж берега на південний захід на 2500 футах, щонайменше 1500 футів над містами, оминаючи військовий аеродром у Кенітрі. Над вежею Хасана поверніть на схід через річку до Рабата-Сале — міжнародного аеропорту зі смугою 3505 м з твердим покриттям; викликайте диспетчера заздалегідь."
+      }
+    },
+    {
+      "from": "GMME",
+      "to": "GMMT",
+      "via": [
+        {
+          "name": { "en": "Kasbah of the Udayas", "uk": "Касба Удайя" },
+          "lat": 34.0313,
+          "lon": -6.8363
+        },
+        {
+          "name": { "en": "Hassan II Mosque", "uk": "Мечеть Хасана II" },
+          "lat": 33.6083,
+          "lon": -7.6328
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Rabat to Casablanca.** The Kasbah of the Udayas, a walled quarter of blue and white houses, guards the mouth of the Bou Regreg above the Atlantic surf. South-west the coast is lined with beaches and the towns of Skhirat and Mohammedia. Casablanca, where regular mail service began in September 1919, later became the starting point of the desert line to Dakar. On a platform built out over the sea stands the Hassan II Mosque, completed in 1993, whose minaret is one of the tallest in the world. Tit Mellil, the city's general aviation field, lies on its eastern edge.\n\n*Navigation:* follow the coast at 2,000 ft, at least 1,500 ft above the towns, past Mohammedia to the Hassan II Mosque, keeping inside the VFR limits given by Casablanca approach. Then turn east over the city at the altitude given by ATC to Tit Mellil, which has a 1,131 m paved runway.",
+        "uk": "**Етап 11 — З Рабата до Касабланки.** Касба Удайя — обнесений мурами квартал синьо-білих будинків — стереже гирло Бу-Регрегу над атлантичним прибоєм. На південний захід берег облямовують пляжі й міста Схірат і Мохаммедія. Касабланка, де у вересні 1919 року почалися регулярні поштові рейси, згодом стала відправною точкою пустельної лінії до Дакара. На платформі, висунутій у море, стоїть мечеть Хасана II, завершена 1993 року; її мінарет — один із найвищих у світі. Тіт-Мелліль, аеродром загальної авіації міста, лежить на його східному краю.\n\n*Навігація:* ідіть уздовж берега на 2000 футах, щонайменше 1500 футів над містами, повз Мохаммедію до мечеті Хасана II, дотримуючись обмежень, які дасть підхід Касабланки. Тоді поверніть на схід над містом на висоті, яку призначить диспетчер, до Тіт-Мелліля зі смугою 1131 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "GMMT",
+      "to": "GMMX",
+      "via": [
+        {
+          "name": { "en": "Koutoubia Mosque", "uk": "Мечеть Кутубія" },
+          "lat": 31.6238,
+          "lon": -7.9934
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Chaouia plains to Marrakech.** Morocco has few airfields between Casablanca and the south, so this leg turns inland to Marrakech. The route crosses the wheat plains of the Chaouia, the town of Settat and the valley of the Oum Er-Rbia, then the dry, stony hills of the Jbilet. Ahead the High Atlas rises like a wall, snow-capped in winter, and Marrakech spreads out in its palm groves at the foot of the mountains, the red city around the tall minaret of the Koutoubia, a model for later minarets in Morocco and Spain.\n\n*Navigation:* leave Tit Mellil south, clear of Casablanca's main airport, and fly the plains at 4,500 ft, at least 1,500 ft above the towns and the Jbilet hills. Keep the Atlas well ahead and to your left, report to Marrakech early and pass the Koutoubia at the height given by ATC. Marrakech Menara has a 3,094 m paved runway at about 1,500 ft elevation; expect heat and turbulence in the afternoon.",
+        "uk": "**Етап 12 — Рівнинами Шауйї до Марракеша.** Між Касабланкою й півднем у Марокко мало аеродромів, тож цей етап повертає вглиб країни до Марракеша. Маршрут перетинає пшеничні рівнини Шауйї, місто Сеттат і долину Умм-ер-Рбії, а тоді сухі кам'янисті пагорби Джебілет. Попереду стіною здіймається Високий Атлас, узимку засніжений, а Марракеш розкинувся в пальмових гаях біля підніжжя гір — червоне місто довкола високого мінарета Кутубії, зразка для пізніших мінаретів Марокко й Іспанії.\n\n*Навігація:* вилітайте з Тіт-Мелліля на південь, оминаючи головний аеропорт Касабланки, і летіть над рівнинами на 4500 футах, щонайменше 1500 футів над містами й пагорбами Джебілет. Атлас тримайте далеко попереду й ліворуч, заздалегідь доповідайте Марракешу й минайте Кутубію на висоті, яку дасть диспетчер. Марракеш-Менара має смугу 3094 м з твердим покриттям на висоті близько 1500 футів; по обіді чекайте спеки й турбулентності."
+      }
+    },
+    {
+      "from": "GMMX",
+      "to": "GMMI",
+      "via": [
+        {
+          "name": { "en": "Mogador Island", "uk": "Острів Могадор" },
+          "lat": 31.4956,
+          "lon": -9.7864,
+          "q": "Q960083"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Back to the sea at Essaouira.** West of Marrakech the land falls gently towards the Atlantic through the plain of Chichaoua and low hills dotted with argan trees, a species that grows wild almost only in south-western Morocco. The coast returns at Essaouira, the old Mogador, a fortified port laid out in the 18th century with ramparts and bastions facing the ocean; its medina is a World Heritage Site. Offshore lies Mogador Island, a nesting place of the Eleonora's falcon. The steady trade wind here is known to kite surfers and to every pilot landing at the airport.\n\n*Navigation:* depart Marrakech west, cruising at 4,500 ft over the hills, and descend to 2,500 ft as you reach the coast, at least 1,500 ft above the town. Pass around Mogador Island without disturbing the birds, then turn south-east to Essaouira Mogador airport, a few miles inland, with a 2,593 m paved runway; expect a strong northerly crosswind.",
+        "uk": "**Етап 13 — Назад до моря в Ес-Сувейрі.** На захід від Марракеша земля полого спускається до Атлантики рівниною Шишауа й низькими пагорбами, порослими арганією — деревом, що дико росте майже тільки на південному заході Марокко. Берег повертається в Ес-Сувейрі, давньому Могадорі, укріпленому порту XVIII століття з валами й бастіонами, оберненими до океану; його медина входить до Світової спадщини. Біля берега лежить острів Могадор, де гніздяться елеонорині соколи. Сталий пасат тут добре знають кайтсерфери й кожен пілот, що сідає в аеропорту.\n\n*Навігація:* вилітайте з Марракеша на захід на 4500 футах над пагорбами й знижуйтеся до 2500 футів біля берега, щонайменше 1500 футів над містом. Обійдіть острів Могадор, не турбуючи птахів, тоді поверніть на південний схід до аеропорту Ес-Сувейра-Могадор за кілька миль від моря зі смугою 2593 м з твердим покриттям; чекайте сильного північного бокового вітру."
+      }
+    },
+    {
+      "from": "GMMI",
+      "to": "GMAA",
+      "via": [
+        {
+          "name": { "en": "Cap Ghir", "uk": "Мис Гір" },
+          "lat": 30.6339,
+          "lon": -9.8878
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Cap Ghir and Agadir.** South of Essaouira the coast is wild and lightly populated, with long beaches below hills of argan and thuya. At Cap Ghir the western end of the High Atlas meets the Atlantic in a high headland with a lighthouse, the turning point where the coast swings south-east into the bay of Agadir. Agadir was a stopover of the desert line to Dakar. The town was rebuilt after the earthquake of 1960, and the ruins of its old kasbah crown the hill above the harbour. Inezgane airfield lies south of the city near the Souss river.\n\n*Navigation:* follow the coast south at 2,500 ft, offshore of the higher ground near Cap Ghir, which climbs steeply from the sea. Round the cape, then fly along the bay past Taghazout and the harbour, at least 1,500 ft above the town, staying clear of Agadir Al Massira's zone to the east. Inezgane has a 2,908 m paved runway.",
+        "uk": "**Етап 14 — Мис Гір і Агадір.** На південь від Ес-Сувейри берег дикий і малолюдний, з довгими пляжами під пагорбами арганії й туї. На мисі Гір західний край Високого Атласу сходиться з Атлантикою високим мисом з маяком — це поворотна точка, де берег звертає на південний схід у затоку Агадіра. Агадір був зупинкою пустельної лінії до Дакара. Місто відбудували після землетрусу 1960 року, а руїни його давньої касби вінчають пагорб над гаванню. Аеродром Інезган лежить на південь від міста біля річки Сус.\n\n*Навігація:* ідіть уздовж берега на південь на 2500 футах, над морем біля вищих схилів мису Гір, що круто здіймаються з води. Обійдіть мис, тоді летіть уздовж затоки повз Тагазут і гавань, щонайменше 1500 футів над містом, оминаючи зону аеропорту Агадір-Аль-Масіра на сході. В Інезгані смуга 2908 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "GMAA",
+      "to": "GMAG",
+      "via": [
+        {
+          "name": { "en": "Tiznit", "uk": "Тизніт" },
+          "lat": 29.6974,
+          "lon": -9.7316
+        },
+        {
+          "name": { "en": "Sidi Ifni", "uk": "Сіді-Іфні" },
+          "lat": 29.3797,
+          "lon": -10.173
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Souss to Guelmim.** South of Agadir the route crosses the mouth of the Souss and the coastal dunes of the Souss-Massa National Park, then the plain to Tiznit, a town enclosed by long earthen walls. The Anti-Atlas comes down to the sea at Sidi Ifni, a former Spanish enclave whose Art Deco buildings still line the cliff above the harbour; its airfield, now closed, once lay right beside the town. Inland, Guelmim, known as the gateway to the Sahara, was for centuries a camel-market town on the caravan routes.\n\n*Navigation:* fly south along the coast at 2,500 ft, at least 1,500 ft above the towns, then over Tiznit and back to the sea at Sidi Ifni. From there turn south-east inland at 3,500 ft over the low hills of the Anti-Atlas to Guelmim, which has a 3,042 m paved runway. Visibility can drop quickly in dust haze.",
+        "uk": "**Етап 15 — Від Сусу до Гульміма.** На південь від Агадіра маршрут перетинає гирло Сусу й прибережні дюни національного парку Сус-Масса, а тоді рівнину до Тизніта — міста в кільці довгих глинобитних мурів. Антиатлас спускається до моря біля Сіді-Іфні, колишнього іспанського анклаву, чиї будинки в стилі ар-деко досі стоять на кручі над гаванню; його аеродром, нині закритий, колись лежав просто біля міста. Углибині суходолу Гульмім, який називають воротами Сахари, століттями був містом верблюжого ринку на караванних шляхах.\n\n*Навігація:* летіть на південь уздовж берега на 2500 футах, щонайменше 1500 футів над містами, тоді над Тизнітом і знову до моря біля Сіді-Іфні. Звідти поверніть на південний схід углиб суходолу на 3500 футах над низькими пагорбами Антиатласу до Гульміма зі смугою 3042 м з твердим покриттям. У пиловому серпанку видимість може швидко погіршитися."
+      }
+    },
+    {
+      "from": "GMAG",
+      "to": "GMAT",
+      "via": [
+        {
+          "name": { "en": "Mouth of the Draa", "uk": "Гирло Дра" },
+          "lat": 28.69,
+          "lon": -11.12
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The Plage Blanche and the Draa.** From Guelmim the route returns to the ocean along the Plage Blanche, a long empty beach backed by cliffs, reached by tracks only. Further south the Draa, the longest river of Morocco, reaches the Atlantic; its bed is usually dry here, the water used up in the oases far inland, and only a valley of sand and scrub marks where it ends. Tan-Tan, a little inland, is known for its yearly gathering of nomadic peoples, listed by UNESCO as intangible heritage, and its airport bears the name of the white beach.\n\n*Navigation:* fly west-south-west from Guelmim at 3,500 ft to the coast, then follow the shore at 2,500 ft past the Draa mouth. Tan-Tan Plage Blanche airport lies inland of the town, with a 2,602 m paved runway. This is the last good stop before the long desert legs: refuel and check the weather ahead.",
+        "uk": "**Етап 16 — Біла Плаж і Дра.** Від Гульміма маршрут повертається до океану вздовж Білої Плаж — довгого порожнього пляжу під кручами, до якого ведуть лише ґрунтові дороги. Далі на південь Дра, найдовша річка Марокко, сягає Атлантики; її русло тут зазвичай сухе — вода витрачається в оазах далеко вглибині країни, — і лише долина піску й чагарників показує, де річка закінчується. Тан-Тан, трохи вглиб від моря, відомий щорічним зібранням кочових народів, яке ЮНЕСКО внесло до нематеріальної спадщини, а його аеропорт носить назву білого пляжу.\n\n*Навігація:* летіть від Гульміма на захід-південний захід на 3500 футах до берега, тоді вздовж берега на 2500 футах повз гирло Дра. Аеропорт Тан-Тан Біла Плаж — углибині суходолу від міста, смуга 2602 м з твердим покриттям. Це остання добра зупинка перед довгими пустельними етапами: заправтеся й перевірте погоду попереду."
+      }
+    },
+    {
+      "from": "GMAT",
+      "to": "GMML",
+      "via": [
+        {
+          "name": { "en": "Khenifiss National Park", "uk": "Національний парк Хеніфіс" },
+          "lat": 27.972,
+          "lon": -12.37,
+          "q": "Q3302476"
+        },
+        {
+          "name": { "en": "Tarfaya (Cape Juby)", "uk": "Тарфая (Кап-Джубі)" },
+          "lat": 27.9394,
+          "lon": -12.9264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Cape Juby.** This is the heart of the airmail legend. South-west of Tan-Tan the cliffs give way to the Khenifiss lagoon, a national park sheltering flamingos behind a bar of sand. Then comes Tarfaya, the Cape Juby of the line: a Spanish fort, a landing ground on the sand and a few huts, where Saint-Exupéry was station chief in the late 1920s, flew out to rescue crews forced down in the desert and wrote *Courrier sud*. A small museum and a monument recall the mail planes, and the ruin of Casa del Mar, an old trading post, stands in the surf offshore.\n\n*Navigation:* long leg. Follow the coast south-west at 2,500 ft over the lagoon to Tarfaya, then turn south-south-west to Laayoune, which lies a few miles inland on the Saguia el-Hamra; cruise 3,500 ft with the sea on your right. Hassan I airport has a 2,709 m paved runway. Sand haze is common; turn back if the horizon disappears.",
+        "uk": "**Етап 17 — Кап-Джубі.** Це серце легенди поштової авіації. На південний захід від Тан-Тану кручі поступаються лагуні Хеніфіс — національному паркові, де за піщаною косою ховаються фламінго. Далі — Тарфая, Кап-Джубі «Лінії»: іспанський форт, посадковий майданчик на піску й кілька бараків, де наприкінці 1920-х Сент-Екзюпері був начальником станції, вилітав рятувати екіпажі після вимушених посадок у пустелі й писав «Південний поштовий». Невеликий музей і пам'ятник нагадують про поштові літаки, а в прибої біля берега стоять руїни Каса-дель-Мар, давнього торгового пункту.\n\n*Навігація:* етап довгий. Ідіть уздовж берега на південний захід на 2500 футах над лагуною до Тарфаї, тоді поверніть на південь-південний захід до Ель-Аюна, що лежить за кілька миль від моря на Сакії-ель-Хамрі; крейсерська висота 3500 футів, море праворуч. В аеропорту Хасан I смуга 2709 м з твердим покриттям. Піщаний серпанок тут звичайний; повертайте назад, якщо зникає горизонт."
+      }
+    },
+    {
+      "from": "GMML",
+      "to": "GMMA",
+      "via": [
+        {
+          "name": { "en": "Saguia el-Hamra valley", "uk": "Долина Сакія-ель-Хамра" },
+          "lat": 26.98,
+          "lon": -12.4
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Up the Saguia el-Hamra to Smara.** The Aéropostale stayed on the coast, but south of Laayoune there are no airfields within reach of a light aircraft until far down the shore, so this tour takes an inland detour through the desert. The route follows the Saguia el-Hamra, a broad wadi that runs from the interior to the sea at Laayoune and carries water only after rare storms, across flat stony plains, the reg, with scattered dunes. Smara, founded in the late 19th century as a religious and caravan centre, keeps the ruins of its old kasbah and mosque.\n\n*Navigation:* fly east-south-east along the wadi at 3,500 ft, keeping it in sight as your line; there are few other landmarks. Smara airport lies just outside the town, with a 3,009 m paved runway. Carry water, file a flight plan and stay in radio contact; the desert legs that follow are long and empty.",
+        "uk": "**Етап 18 — Вгору Сакією-ель-Хамрою до Смари.** «Аеропосталь» трималася берега, але на південь від Ель-Аюна аж до далекої частини узбережжя немає аеродромів у межах досяжності легкого літака, тож тур робить обхід углиб пустелі. Маршрут іде вздовж Сакії-ель-Хамри — широкого ваді, що тягнеться з глибини краю до моря біля Ель-Аюна й несе воду лише після рідкісних злив, — над пласкими кам'янистими рівнинами, регом, із розкиданими дюнами. Смара, заснована наприкінці XIX століття як релігійний і караванний осередок, зберегла руїни давньої касби й мечеті.\n\n*Навігація:* летіть на схід-південний схід уздовж ваді на 3500 футах, тримаючи його за лінію шляху: інших орієнтирів мало. Аеропорт Смари — одразу за містом, смуга 3009 м з твердим покриттям. Майте воду, подайте план польоту й тримайте радіозв'язок: наступні пустельні етапи довгі й порожні."
+      }
+    },
+    {
+      "from": "GMMA",
+      "to": "GQPT",
+      "via": [
+        {
+          "name": { "en": "Smara old kasbah", "uk": "Стара касба Смари" },
+          "lat": 26.7395,
+          "lon": -11.6756
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Across the reg to Bir Moghrein.** South of Smara the land is a high, empty plain of gravel and black rock, cut by dry valleys and isolated flat-topped hills, with hardly a track to follow. This is the ancient country of the camel caravans and of the nomads the mail pilots met when they came down in the desert. Bir Moghrein, in the far north of Mauritania, grew around a well and a former French desert post; its long paved runway is the only airfield for a great distance.\n\n*Navigation:* fly due south from Smara at 4,500 ft, keeping a careful heading and checking your position often; GPS backup is strongly advised. There is no fuel or shelter between the two airports. Bir Moghrein lies at about 1,200 ft elevation with a 2,276 m paved runway; look for the small town beside it, and land with plenty of fuel in reserve.",
+        "uk": "**Етап 19 — Регом до Бір-Могрейна.** На південь від Смари земля — це високе порожнє плато гравію й чорного каміння, порізане сухими долинами й поодинокими столовими пагорбами, де ледве знайдеться дорога, якою можна летіти. Це давній край верблюжих караванів і кочовиків, яких зустрічали поштові пілоти після вимушених посадок у пустелі. Бір-Могрейн на крайній півночі Мавританії виріс довкола колодязя й колишнього французького пустельного поста; його довга смуга з твердим покриттям — єдиний аеродром на велику відстань.\n\n*Навігація:* летіть строго на південь від Смари на 4500 футах, ретельно тримаючи курс і часто перевіряючи місце; дуже радимо резерв GPS. Між двома аеропортами немає ні пального, ні укриття. Бір-Могрейн лежить на висоті близько 1200 футів, смуга 2276 м з твердим покриттям; шукайте поруч невелике містечко й сідайте з добрим запасом пального."
+      }
+    },
+    {
+      "from": "GQPT",
+      "to": "XGS0002",
+      "via": [
+        {
+          "name": { "en": "Guelta Zemmur", "uk": "Гельта-Земмур" },
+          "lat": 25.137,
+          "lon": -12.371
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Guelta Zemmur and Oum Dreyga.** West of Bir Moghrein the route crosses the Zemmour, a region of granite hills, inselbergs and sandy plains. Guelta Zemmur takes its name from a rock pool, a *guelta*, that holds water in the hills after the rains, a precious stop for nomads and their herds. Beyond it the land flattens again into wide plains of sand and gravel. Oum Dreyga is a remote paved strip in the middle of this emptiness, a waypoint rather than a destination, used here to bridge the gap to the coast.\n\n*Navigation:* fly west-south-west at 4,500 ft, at least 1,500 ft above the hills around Guelta Zemmur, then on to Oum Dreyga over open desert. Check your heading often; landmarks are few and look alike. Oum Dreyga has a 1,977 m paved runway with no services: treat it as an emergency-style stop, land with full reserves and expect drifting sand on the surface.",
+        "uk": "**Етап 20 — Гельта-Земмур і Ум-Дрейга.** На захід від Бір-Могрейна маршрут перетинає Земмур — край гранітних пагорбів, останців і піщаних рівнин. Гельта-Земмур названа на честь скельної водойми, *гельти*, що після дощів тримає воду серед пагорбів, — дорогоцінної зупинки для кочовиків і їхніх стад. За нею земля знову вирівнюється в широкі рівнини піску й гравію. Ум-Дрейга — віддалена смуга з твердим покриттям посеред цієї порожнечі, радше точка маршруту, ніж мета, і тут вона заповнює прогалину до узбережжя.\n\n*Навігація:* летіть на захід-південний захід на 4500 футах, щонайменше 1500 футів над пагорбами довкола Гельта-Земмура, а далі до Ум-Дрейги над відкритою пустелею. Часто перевіряйте курс: орієнтирів мало, і вони схожі між собою. В Ум-Дрейзі смуга 1977 м з твердим покриттям без жодного обслуговування: сідайте тут як на запасному майданчику, з повними резервами, і зважайте на нанесений пісок на смузі."
+      }
+    },
+    {
+      "from": "XGS0002",
+      "to": "GMMH",
+      "via": [
+        {
+          "name": { "en": "Dakhla Bay (Río de Oro)", "uk": "Затока Дахла (Ріо-де-Оро)" },
+          "lat": 23.8,
+          "lon": -15.75
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Back to the coast at Villa Cisneros.** The route runs west across the desert to the Atlantic and the long, narrow peninsula of Dakhla, which shelters a lagoon almost forty kilometres long, the bay the Spanish called Río de Oro. Dakhla, founded by Spain in 1884 as Villa Cisneros, was the next stop of the line after Cape Juby, a fort and a landing ground at the end of a desert stage. Today the calm, windy lagoon is a centre of kite surfing and oyster farming.\n\n*Navigation:* long leg. Fly west at 4,500 ft over open desert; descend to 2,500 ft as the coast comes into view and cross the head of the lagoon, then follow the peninsula south-west to the town. Dakhla airport lies in the town with a 3,007 m paved runway; the wind usually blows hard from the north.",
+        "uk": "**Етап 21 — Назад до берега у Вілья-Сіснерос.** Маршрут іде на захід через пустелю до Атлантики й довгого вузького півострова Дахла, що прикриває лагуну майже сорок кілометрів завдовжки — затоку, яку іспанці звали Ріо-де-Оро. Дахла, заснована Іспанією 1884 року як Вілья-Сіснерос, була наступною після Кап-Джубі зупинкою лінії — форт і посадковий майданчик наприкінці пустельного етапу. Нині спокійна вітряна лагуна — осередок кайтсерфінгу й вирощування устриць.\n\n*Навігація:* етап довгий. Летіть на захід на 4500 футах над відкритою пустелею; знижуйтеся до 2500 футів, коли з'явиться берег, перетніть верхів'я лагуни й ідіть уздовж півострова на південний захід до міста. Аеропорт Дахли — у самому місті, смуга 3007 м з твердим покриттям; вітер зазвичай сильний, з півночі."
+      }
+    },
+    {
+      "from": "GMMH",
+      "to": "GQPP",
+      "via": [
+        {
+          "name": { "en": "Cap Blanc peninsula", "uk": "Півострів Кап-Блан" },
+          "lat": 21.15,
+          "lon": -17.03
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — The desert coast to Port-Étienne.** This is the longest leg of the tour, down one of the emptiest coasts in the world: low cliffs and endless beaches, with the dunes of the Sahara reaching the sea and the cold Canary Current offshore keeping the air hazy. At the end the narrow Cap Blanc peninsula points south, and on its sheltered side lies Nouadhibou, the Port-Étienne of the line, founded by the French in the early 20th century as a fishing port. The bay beside it is known for its many wrecked and abandoned ships.\n\n*Navigation:* fly south-south-west along the coast at 2,500–3,500 ft with the sea on your right; there is nowhere to land between Dakhla and Nouadhibou, so leave with full tanks and turn back early if the haze thickens. Join down the peninsula to Nouadhibou airport, which has a 2,429 m paved runway beside the town.",
+        "uk": "**Етап 22 — Пустельним берегом до Пор-Етьєна.** Це найдовший етап туру — уздовж одного з найбезлюдніших узбереж світу: низькі кручі й нескінченні пляжі, дюни Сахари сягають моря, а холодна Канарська течія біля берега тримає повітря в серпанку. Наприкінці на південь вказує вузький півострів Кап-Блан, а на його захищеному боці лежить Нуадібу, Пор-Етьєн «Лінії», заснований французами на початку XX століття як рибальський порт. Затока поруч відома численними розбитими й покинутими суднами.\n\n*Навігація:* летіть на південь-південний захід уздовж берега на 2500–3500 футах, море праворуч; між Дахлою й Нуадібу сісти ніде, тож вилітайте з повними баками й повертайте заздалегідь, якщо серпанок густішає. Заходьте вздовж півострова до аеропорту Нуадібу — смуга 2429 м з твердим покриттям біля міста."
+      }
+    },
+    {
+      "from": "GQPP",
+      "to": "GQNO",
+      "via": [
+        {
+          "name": { "en": "Cap Timiris, Banc d'Arguin", "uk": "Мис Тіміріс, Банк-д'Арген" },
+          "lat": 19.38,
+          "lon": -16.53
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — The Banc d'Arguin.** South of Nouadhibou the coast bends into the great bay of the Banc d'Arguin, a maze of shallows, sandbanks and low islands where the desert meets the sea. It is a national park and World Heritage Site, one of the most important wintering grounds for shorebirds in the world, and the Imraguen fishermen still sail its waters in small boats. At Cap Timiris the coast turns south again along a straight line of beach to Nouakchott, the capital of Mauritania, built from the late 1950s on the edge of the dunes.\n\n*Navigation:* long leg. Cut across the bay at 3,500 ft, keeping the coast in sight on your left and staying high over the park so as not to disturb the birds, then follow the beach from Cap Timiris to Nouakchott. Nouakchott-Oumtounsy is the international airport north of the city, with a 3,411 m paved runway.",
+        "uk": "**Етап 23 — Банк-д'Арген.** На південь від Нуадібу берег вигинається у велику затоку Банк-д'Арген — лабіринт мілин, піщаних банок і низьких островів, де пустеля сходиться з морем. Це національний парк і об'єкт Світової спадщини, одне з найважливіших у світі місць зимівлі куликів, а рибалки-імрагени досі ходять його водами на невеликих човнах. Біля мису Тіміріс берег знову повертає на південь прямою смугою пляжу до Нуакшота — столиці Мавританії, що будується з кінця 1950-х на краю дюн.\n\n*Навігація:* етап довгий. Перетніть затоку на 3500 футах, тримаючи берег у полі зору ліворуч і висоту над парком, щоб не турбувати птахів, тоді йдіть пляжем від мису Тіміріс до Нуакшота. Нуакшот-Умтунсі — міжнародний аеропорт на північ від міста зі смугою 3411 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "GQNO",
+      "to": "XGO0004",
+      "via": [
+        {
+          "name": { "en": "Senegal River at Rosso", "uk": "Річка Сенегал біля Россо" },
+          "lat": 16.51,
+          "lon": -15.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — South to the Senegal River.** South of Nouakchott the dunes turn slowly from yellow to grey-green as the Sahel begins, with acacia scrub and the first fields. The Senegal River, the border between Mauritania and Senegal, appears as a broad green ribbon with rice fields and villages on both banks; at Rosso a ferry crosses it. Downstream on the Senegalese side, Richard Toll grew around an early 19th-century experimental garden and the château of Baron Roger, governor of the colony, and today it is a centre of sugar-cane growing.\n\n*Navigation:* fly south-south-east at 3,500 ft across the dunes to the river at Rosso, at least 1,500 ft above the town, then follow the river south-east to Richard Toll. The field has a soft 1,552 m strip; check its condition after the rainy season and look out for birds over the river.",
+        "uk": "**Етап 24 — На південь до річки Сенегал.** На південь від Нуакшота дюни поволі змінюють жовтий колір на сіро-зелений: починається Сахель з акацієвими чагарниками й першими полями. Річка Сенегал, кордон між Мавританією й Сенегалом, з'являється широкою зеленою стрічкою з рисовими полями й селами на обох берегах; у Россо через неї ходить пором. Нижче за течією на сенегальському боці Рішар-Толль виріс довкола експериментального саду початку XIX століття й палацу барона Роже, губернатора колонії, а нині це осередок вирощування цукрової тростини.\n\n*Навігація:* летіть на південь-південний схід на 3500 футах над дюнами до річки біля Россо, щонайменше 1500 футів над містом, тоді вздовж річки на південний схід до Рішар-Толля. Тут ґрунтова смуга 1552 м; після сезону дощів перевірте її стан і стежте за птахами над річкою."
+      }
+    },
+    {
+      "from": "XGO0004",
+      "to": "GOSS",
+      "via": [
+        {
+          "name": { "en": "Djoudj bird sanctuary", "uk": "Пташиний заказник Джудж" },
+          "lat": 16.4,
+          "lon": -16.25
+        },
+        {
+          "name": { "en": "Island of Saint-Louis", "uk": "Острів Сен-Луї" },
+          "lat": 16.0278,
+          "lon": -16.5044,
+          "q": "Q1114640"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — The delta to Saint-Louis.** Downstream, the Senegal spreads into a delta of channels, lakes and reed beds; the Djoudj National Bird Sanctuary there shelters great flocks of pelicans and flamingos in the dry season and is a World Heritage Site. Saint-Louis, the old capital of French West Africa, stands on a narrow island in the river, joined to the mainland by the iron Faidherbe Bridge and sheltered from the ocean by the long sand spit of the Langue de Barbarie. It was a major stop of the line: the Aéropostale crews stayed at the Hôtel de la Poste, and in May 1930 Mermoz took off here for Natal across the South Atlantic.\n\n*Navigation:* follow the river west at 2,000 ft, staying high over the bird sanctuary, then south-west to Saint-Louis, at least 1,500 ft above the town. Saint-Louis airport lies north-east of the island with a 1,908 m paved runway.",
+        "uk": "**Етап 25 — Дельтою до Сен-Луї.** Нижче за течією Сенегал розливається дельтою проток, озер і очеретів; національний пташиний заказник Джудж у сухий сезон дає прихисток великим зграям пеліканів і фламінго й входить до Світової спадщини. Сен-Луї, давня столиця Французької Західної Африки, стоїть на вузькому острові посеред річки, з'єднаному з суходолом залізним мостом Федерба й захищеному від океану довгою піщаною косою Ланг-де-Барбарі. Це була важлива зупинка лінії: екіпажі «Аеропосталі» жили в готелі «Пошта», а в травні 1930 року звідси Мермоз вирушив через Південну Атлантику до Наталя.\n\n*Навігація:* ідіть уздовж річки на захід на 2000 футах, тримаючи висоту над заказником, тоді на південний захід до Сен-Луї, щонайменше 1500 футів над містом. Аеропорт Сен-Луї — на північний схід від острова, смуга 1908 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "GOSS",
+      "to": "XGO0003",
+      "via": [
+        {
+          "name": { "en": "Lompoul desert", "uk": "Пустеля Ломпуль" },
+          "lat": 15.43,
+          "lon": -16.68
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 26 — The Grande Côte to Thiès.** South of Saint-Louis the Grande Côte runs straight for well over a hundred miles, a beach backed by dunes and a strip of market gardens in the hollows between them, the Niayes. Near Lompoul the dunes widen into a small patch of orange sand desert, a surprising sight so close to the green coast. Inland, Thiès grew as a railway town on the line from Dakar to Saint-Louis, opened in 1885, and later to the Niger, and its workshops still stand beside the tracks.\n\n*Navigation:* fly south-south-west along the coast at 2,500 ft as far as Lompoul, then turn inland over the farmland to Thiès, at least 1,500 ft above the town. The field has a 1,922 m paved runway west of the city; the hills of the Thiès plateau just to the west rise a few hundred feet above the plain.",
+        "uk": "**Етап 26 — Великим берегом до Тієса.** На південь від Сен-Луї Гранд-Кот тягнеться прямо значно більше ніж на сотню миль — пляж за дюнами й смуга городів у западинах між ними, Ніайє. Біля Ломпуля дюни розширюються в невелику пустелю помаранчевого піску — несподіване видовище так близько від зеленого берега. Углибині суходолу Тієс виріс як залізничне місто на лінії з Дакара до Сен-Луї, відкритій 1885 року, а згодом і до Нігеру; його майстерні досі стоять біля колії.\n\n*Навігація:* летіть уздовж берега на південь-південний захід на 2500 футах до Ломпуля, тоді поверніть углиб суходолу над полями до Тієса, щонайменше 1500 футів над містом. Смуга аеродрому — 1922 м з твердим покриттям на захід від міста; пагорби плато Тієс одразу на заході на кількасот футів вищі за рівнину."
+      }
+    },
+    {
+      "from": "XGO0003",
+      "to": "GOOY",
+      "via": [
+        {
+          "name": { "en": "Lac Rose (Lake Retba)", "uk": "Рожеве озеро (Ретба)" },
+          "lat": 14.838,
+          "lon": -17.233
+        },
+        {
+          "name": {
+            "en": "African Renaissance Monument",
+            "uk": "Монумент Африканського відродження"
+          },
+          "lat": 14.722,
+          "lon": -17.495
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 27 — Lac Rose and Dakar.** The last leg crosses to the Cap-Vert peninsula, the westernmost point of mainland Africa. Lac Rose, or Lake Retba, a shallow salt lake behind the dunes, can look pink from the air when the light is right, and salt collectors work along its shores. Dakar fills the peninsula: on the hills of Ouakam stands the African Renaissance Monument, a bronze group about 50 m tall unveiled in 2010, and the lighthouse of Les Mamelles and the Pointe des Almadies mark the end of the continent. Here the airmail line from Toulouse reached its African terminus, from which the route continued across the ocean to South America.\n\n*Navigation:* fly west at 2,500 ft to Lac Rose, then along the peninsula at the height given by Dakar ATC, at least 1,500 ft above the city. Léopold Sédar Senghor airport, Dakar-Yoff, lies on the north side of the peninsula with a 3,504 m paved runway; check its status before flight.",
+        "uk": "**Етап 27 — Рожеве озеро й Дакар.** Останній етап веде на півострів Зелений Мис, найзахіднішу точку материкової Африки. Рожеве озеро, або Ретба, — мілке солоне озеро за дюнами, яке за вдалого світла з повітря здається рожевим, а на його берегах працюють збирачі солі. Дакар заповнює півострів: на пагорбах Уакама стоїть Монумент Африканського відродження — бронзова група близько 50 м заввишки, відкрита 2010 року, а маяк Ле-Мамель і мис Альмаді позначають край континенту. Тут поштова лінія з Тулузи досягала свого африканського кінця, звідки шлях вів через океан до Південної Америки.\n\n*Навігація:* летіть на захід на 2500 футах до Рожевого озера, тоді вздовж півострова на висоті, яку призначить диспетчер Дакара, щонайменше 1500 футів над містом. Аеропорт Леопольда Седара Сенгора, Дакар-Йофф, — на північному боці півострова, смуга 3504 м з твердим покриттям; перед польотом перевірте його статус."
+      }
+    }
+  ],
+  "sources": [
+    "https://centennialofflight.net/essay/Commercial_Aviation/Latecore/Tran22.htm",
+    "https://phys.org/news/2018-12-years-airmail-flight.html",
+    "https://en.wikipedia.org/wiki/A%C3%A9ropostale_(aviation)"
+  ]
+}

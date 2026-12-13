@@ -1,0 +1,266 @@
+{
+  "id": "world-vfr-fr-normandy-brittany",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "France: Normandy and Brittany Coasts — D-Day Beaches to the Lighthouses",
+    "uk": "Франція: узбережжя Нормандії й Бретані — від пляжів висадки до маяків"
+  },
+  "summary": {
+    "en": "Ten coastal legs from Dieppe to La Baule: the cliffs of Étretat, the D-Day beaches and Pegasus Bridge, Cap de la Hague, Mont-Saint-Michel, Saint-Malo, the Pink Granite Coast, Ouessant and the great lighthouses of Finistère, Carnac and the Gulf of Morbihan.",
+    "uk": "Десять етапів уздовж узбережжя від Дьєппа до Ла-Боля: скелі Етрета, пляжі висадки й міст Пегас, мис Аг, Мон-Сен-Мішель, Сен-Мало, Узбережжя рожевого граніту, Уессан і великі маяки Фіністеру, Карнак і затока Морбіан."
+  },
+  "story": {
+    "en": "This tour follows the Channel and Atlantic coasts of north-west France, from the chalk cliffs of Upper Normandy to the sandy bays of southern Brittany, in ten legs between small coastal airfields.\n\nThe first legs carry a lot of aviation history. At Étretat a monument on the cliff marks the place where *L'Oiseau Blanc* of Charles Nungesser and François Coli was last seen on 8 May 1927, heading out over the sea for New York; the aircraft was never found. Thirteen days later Charles Lindbergh crossed the French coast near Cherbourg on his way to Paris. Between the two lie the D-Day beaches. Shortly after midnight on 6 June 1944 British Horsa gliders landed beside the canal bridge at Bénouville, now Pegasus Bridge, while American paratroopers came down around Sainte-Mère-Église. Off Arromanches the caissons of the Mulberry harbour still stand in the sea, and above Omaha Beach lies the Normandy American Cemetery. Caen-Carpiquet, where the second leg ends, was a Luftwaffe airfield taken by Canadian troops in July 1944; in the weeks after the landings Allied engineers laid out dozens of temporary airstrips across the Norman fields.\n\nPast the Cotentin and Cap de la Hague the route reaches the bay of Mont-Saint-Michel, the walled city of Saint-Malo and the Rance tidal power station. Brittany then shows its other face: the red cliffs of Cap Fréhel, the island of Bréhat and the pink rocks of Ploumanac'h. In Finistère the tour is a chain of lighthouses — Île de Batz, Île Vierge, the island of Ouessant, Saint-Mathieu, the Pointe du Raz and Eckmühl — before it turns east past Groix, the standing stones of Carnac and the Gulf of Morbihan to the beach of La Baule, across the estuary from the Airbus works at Saint-Nazaire.\n\nExpect wind, sea fog and fast-changing Atlantic weather, military airspace around Brest and the protected areas around bird reserves and monuments. Each briefing gives a suggested altitude; check the coastal forecast before every leg.",
+    "uk": "Цей тур проходить уздовж Ла-Маншу й атлантичного узбережжя північного заходу Франції, від крейдяних скель Верхньої Нормандії до піщаних бухт південної Бретані, за десять етапів між невеликими прибережними аеродромами.\n\nПерші етапи сповнені історії авіації. В Етреті пам'ятник на скелі позначає місце, де 8 травня 1927 року востаннє бачили *L'Oiseau Blanc* («Білий птах») Шарля Нунжессера й Франсуа Колі, що летів над морем до Нью-Йорка; літак так і не знайшли. Через тринадцять днів Чарлз Ліндберг перетнув французьке узбережжя біля Шербура на шляху до Парижа. Між цими місцями — пляжі висадки в Нормандії. Невдовзі після півночі 6 червня 1944 року британські планери «Горса» сіли біля мосту через канал у Бенувілі, нині мосту Пегас, а американські парашутисти спустилися довкола Сент-Мер-Еглізу. Біля Арроманша в морі досі стоять кесони штучної гавані «Малберрі», а над пляжем Омаха лежить Нормандський американський цвинтар. Кан-Карпіке, де закінчується другий етап, був аеродромом люфтваффе, який канадські війська взяли в липні 1944 року; у тижні після висадки інженери союзників облаштували серед нормандських полів десятки тимчасових злітних смуг.\n\nМинувши Котантен і мис Аг, маршрут виходить до затоки Мон-Сен-Мішель, обнесеного мурами Сен-Мало й приливної електростанції на Рансі. Далі Бретань показує інше обличчя: червоні скелі мису Фреель, острів Бреа й рожеві скелі Плуманака. У Фіністері тур перетворюється на ланцюжок маяків — Іль-де-Ба, Іль-Вьєрж, острів Уессан, Сен-Матьє, мис Ра й Екмюль, — а тоді повертає на схід повз Груа, менгіри Карнака й затоку Морбіан до пляжу Ла-Боля, через естуарій від заводу Airbus у Сен-Назері.\n\nГотуйтеся до вітру, морських туманів і мінливої атлантичної погоди, військового повітряного простору довкола Бреста й заборонених зон над пташиними заповідниками та пам'ятками. У кожному брифінгу вказано рекомендовану висоту; перед кожним етапом перевіряйте прибережний прогноз."
+  },
+  "legs": [
+    {
+      "from": "LFAB",
+      "to": "LFOY",
+      "via": [
+        {
+          "name": { "en": "Fécamp Abbey", "uk": "Абатство Фекан" },
+          "lat": 49.7553,
+          "lon": 0.3817,
+          "q": "Q333931"
+        },
+        {
+          "name": {
+            "en": "Étretat cliffs and the Oiseau Blanc monument",
+            "uk": "Скелі Етрета й пам'ятник «Білому птаху»"
+          },
+          "lat": 49.711,
+          "lon": 0.212
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — the Alabaster Coast.** Dieppe lies in a gap of the white chalk cliffs; on 19 August 1942 the Allied raid on the port brought one of the largest air battles of the war over this beach. West of it the cliffs of the Alabaster Coast run almost unbroken past small valleys and fishing towns to Fécamp, with its great abbey church. At Étretat the sea has carved the cliffs into arches and a needle of rock. On the Falaise d'Amont, east of the town, a monument in the shape of a biplane marks the place where Nungesser and Coli were last seen leaving France on 8 May 1927.\n\n*Navigation:* depart Dieppe to the west and follow the cliff line, keeping just off the coast. Fécamp and Étretat are unmistakable; pass the arches on the seaward side, then turn south-east inland to Saint-Romain. Cruise 1,500–2,000 ft along the coast, at least 1,500 ft above the towns, and stay clear of the Paluel nuclear plant. Le Havre Saint-Romain lies on the plateau north-east of Le Havre with a grass runway; the Le Havre and Deauville zones are close.",
+        "uk": "**Етап 1 — Алебастрове узбережжя.** Дьєпп лежить у розриві білих крейдяних скель; 19 серпня 1942 року рейд союзників на порт спричинив над цим пляжем одну з найбільших повітряних битв війни. На захід від міста скелі Алебастрового узбережжя тягнуться майже без перерви повз невеликі долини й рибальські містечка до Фекана з його величною абатською церквою. В Етреті море вирізало зі скель арки й кам'яну голку. На скелі Фалез-д'Амон на схід від міста пам'ятник у формі біплана позначає місце, де Нунжессера й Колі востаннє бачили, коли вони залишали Францію 8 травня 1927 року.\n\n*Навігація:* вилітайте з Дьєппа на захід і йдіть уздовж лінії скель трохи над морем. Фекан і Етрета ні з чим не сплутаєте; арки обходьте з боку моря, тоді поверніть на південний схід углиб суходолу до Сен-Ромена. Крейсерська висота 1500–2000 футів над узбережжям, щонайменше 1500 футів над містами; тримайтеся осторонь АЕС Палюель. Гавр Сен-Ромен лежить на плато на північний схід від Гавра, смуга трав'яна; поруч зони Гавра й Довіля."
+      }
+    },
+    {
+      "from": "LFOY",
+      "to": "LFRK",
+      "via": [
+        {
+          "name": { "en": "Pont de Normandie", "uk": "Міст Нормандії" },
+          "lat": 49.4322,
+          "lon": 0.2739,
+          "q": "Q504710"
+        },
+        {
+          "name": { "en": "Sword Beach, Ouistreham", "uk": "Пляж Сорд, Уїстреам" },
+          "lat": 49.288,
+          "lon": -0.252
+        },
+        {
+          "name": { "en": "Pegasus Bridge, Bénouville", "uk": "Міст Пегас, Бенувіль" },
+          "lat": 49.242,
+          "lon": -0.2747
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — the Seine estuary and Pegasus Bridge.** The cable-stayed Pont de Normandie crosses the mouth of the Seine between Le Havre and Honfleur; when it opened in 1995 it had the longest cable-stayed span in the world. Beyond the resorts of the Côte Fleurie — Deauville, Cabourg — you reach Ouistreham and Sword Beach, the eastern end of the D-Day landings. Just inland, the canal and the Orne run side by side to Caen. Shortly after midnight on 6 June 1944 three Horsa gliders of the British 6th Airborne Division landed a few metres from the canal bridge at Bénouville and took it intact; the bridge was renamed Pegasus Bridge after the division's emblem.\n\n*Navigation:* from Saint-Romain head south to the Pont de Normandie, then follow the coast west past Deauville and Cabourg to the mouth of the Orne at Ouistreham. Turn south along the canal to Pegasus Bridge, then west round the north of Caen to Carpiquet. Cruise 2,000 ft; stay clear of the Deauville zone or call it. Caen-Carpiquet is a controlled airport west of the city with a long paved runway.",
+        "uk": "**Етап 2 — естуарій Сени й міст Пегас.** Вантовий міст Нормандії перетинає гирло Сени між Гавром і Онфлером; коли його відкрили 1995 року, він мав найдовший вантовий проліт у світі. За курортами Квіткового узбережжя — Довілем, Кабуром — ви вийдете до Уїстреама й пляжу Сорд, східного краю висадки 6 червня. Трохи вглиб суходолу канал і Орн біжать поруч до Кана. Невдовзі після півночі 6 червня 1944 року три планери «Горса» британської 6-ї повітрянодесантної дивізії сіли за кілька метрів від мосту через канал у Бенувілі й захопили його неушкодженим; міст назвали Пегасом на честь емблеми дивізії.\n\n*Навігація:* із Сен-Ромена летіть на південь до мосту Нормандії, тоді вздовж узбережжя на захід повз Довіль і Кабур до гирла Орна в Уїстреамі. Поверніть на південь уздовж каналу до мосту Пегас, а тоді на захід, обходячи Кан із півночі, до Карпіке. Крейсерська висота 2000 футів; обминайте зону Довіля або викликайте її. Кан-Карпіке — контрольований аеропорт на захід від міста з довгою смугою з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFRK",
+      "to": "LFAU",
+      "via": [
+        {
+          "name": { "en": "Arromanches, Mulberry harbour", "uk": "Арроманш, гавань «Малберрі»" },
+          "lat": 49.3394,
+          "lon": -0.6211
+        },
+        {
+          "name": { "en": "Pointe du Hoc", "uk": "Пуант-дю-Ок" },
+          "lat": 49.3961,
+          "lon": -0.9892
+        },
+        {
+          "name": { "en": "Sainte-Mère-Église", "uk": "Сент-Мер-Егліз" },
+          "lat": 49.4083,
+          "lon": -1.3167
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the D-Day beaches.** North of Carpiquet the coast of Juno and Gold beaches leads to Arromanches, where the concrete caissons of the British Mulberry harbour still form a broken line in the sea. Westward lie the long sands of Omaha Beach, the white crosses of the Normandy American Cemetery above Colleville and the cratered headland of Pointe du Hoc, whose cliffs US Rangers climbed on the morning of 6 June 1944. Across the Vire estuary and Utah Beach you reach Sainte-Mère-Église, where American paratroopers landed in the night before the invasion. The leg then crosses the Cotentin peninsula; Lindbergh came over this coast near Cherbourg on 21 May 1927.\n\n*Navigation:* from Carpiquet head north to the coast at Courseulles, then follow the beaches west to Arromanches, Omaha and Pointe du Hoc. Do not fly low over the cemeteries. Cross the Vire estuary to Sainte-Mère-Église, then fly north-west across the Cotentin to the west coast at Vauville. Cruise 2,000 ft, at least 1,500 ft over the towns. Vauville is a short grass strip above the bay; land into wind and expect turbulence off the hills.",
+        "uk": "**Етап 3 — пляжі висадки.** На північ від Карпіке узбережжя пляжів Джуно й Голд веде до Арроманша, де бетонні кесони британської гавані «Малберрі» досі утворюють у морі уривчасту лінію. Далі на захід — довгі піски пляжу Омаха, білі хрести Нормандського американського цвинтаря над Коллевілем і зритий вирвами мис Пуант-дю-Ок, на скелі якого вранці 6 червня 1944 року видерлися американські рейнджери. За естуарієм Віру й пляжем Юта ви дістанетеся Сент-Мер-Еглізу, де вночі перед висадкою спустилися американські парашутисти. Далі етап перетинає півострів Котантен; Ліндберг пролетів над цим узбережжям біля Шербура 21 травня 1927 року.\n\n*Навігація:* із Карпіке летіть на північ до узбережжя біля Курсеюля, тоді вздовж пляжів на захід до Арроманша, Омахи й Пуант-дю-Ок. Не знижуйтеся над цвинтарями. Перетніть естуарій Віру до Сент-Мер-Еглізу, а тоді летіть на північний захід через Котантен до західного узбережжя біля Вовіля. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Вовіль — коротка трав'яна смуга над затокою; сідайте проти вітру й чекайте турбулентності від пагорбів."
+      }
+    },
+    {
+      "from": "LFAU",
+      "to": "LFRW",
+      "via": [
+        {
+          "name": { "en": "Goury lighthouse, Cap de la Hague", "uk": "Маяк Гурі, мис Аг" },
+          "lat": 49.7153,
+          "lon": -1.9475
+        },
+        {
+          "name": { "en": "Cap de Carteret", "uk": "Мис Картере" },
+          "lat": 49.373,
+          "lon": -1.807
+        },
+        {
+          "name": { "en": "Granville", "uk": "Гранвіль" },
+          "lat": 48.838,
+          "lon": -1.597
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Cap de la Hague and the west Cotentin.** North of Vauville the cliffs of Jobourg, among the highest in Normandy, lead to Cap de la Hague. The granite tower of Goury lighthouse stands on a rock off the cape, above the Raz Blanchard, one of the strongest tidal races in Europe; Alderney lies on the horizon. Turning south, the west coast of the Cotentin becomes a long line of dunes and sandy havens. Cap de Carteret has a small lighthouse above the harbour, and the Channel Islands are in sight to the west. The upper town of Granville stands on its rock above the port, with the Chausey islands offshore, before the leg ends at Avranches above the bay of Mont-Saint-Michel.\n\n*Navigation:* from Vauville fly north along the cliffs to Goury, staying offshore of the La Hague reprocessing plant, which is a prohibited area. Turn south and follow the coast past Carteret and the dunes to Granville, then the shore of the bay to Avranches. Cruise 1,500–2,000 ft. Avranches Le Val-Saint-Père is a grass strip south of the town near the bay.",
+        "uk": "**Етап 4 — мис Аг і західний Котантен.** На північ від Вовіля скелі Жобура, одні з найвищих у Нормандії, ведуть до мису Аг. Гранітна вежа маяка Гурі стоїть на скелі біля мису, над Ра-Бланшар — однією з найсильніших приливних течій Європи; на обрії видно Олдерні. Звідти на південь західне узбережжя Котантена стає довгою смугою дюн і піщаних гаваней. На мисі Картере над портом стоїть невеликий маяк, а на заході видно Нормандські острови. Верхнє місто Гранвіля височіє на скелі над портом, у морі — острови Шозе; етап закінчується в Авранші над затокою Мон-Сен-Мішель.\n\n*Навігація:* із Вовіля летіть на північ уздовж скель до Гурі, тримаючись над морем осторонь заводу з переробки ядерного палива в Ла-Аг — це заборонена зона. Поверніть на південь і йдіть уздовж узбережжя повз Картере й дюни до Гранвіля, а тоді берегом затоки до Авранша. Крейсерська висота 1500–2000 футів. Авранш Ле-Валь-Сен-Пер — трав'яна смуга на південь від міста біля затоки."
+      }
+    },
+    {
+      "from": "LFRW",
+      "to": "LFEB",
+      "via": [
+        {
+          "name": { "en": "Mont-Saint-Michel Abbey", "uk": "Абатство Мон-Сен-Мішель" },
+          "lat": 48.6361,
+          "lon": -1.5114,
+          "q": "Q651388"
+        },
+        {
+          "name": { "en": "Saint-Malo walled city", "uk": "Старе місто Сен-Мало" },
+          "lat": 48.649,
+          "lon": -2.025
+        },
+        {
+          "name": { "en": "Rance tidal power station", "uk": "Приливна електростанція на Рансі" },
+          "lat": 48.618,
+          "lon": -2.023
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Mont-Saint-Michel and Saint-Malo.** The abbey of Mont-Saint-Michel rises from the tidal flats of its bay, where the sea goes out for kilometres and comes back fast; the mount and its bay are a UNESCO World Heritage Site. Westward along the bay and past Cancale you reach Saint-Malo, the walled city of the corsairs, largely rebuilt after the fighting of 1944. Across the mouth of the Rance lies Dinard, and just upstream the dam of the Rance tidal power station, opened in 1966 as the first large tidal power plant in the world. The leg follows the winding Rance estuary south to Dinan, whose medieval walls stand high above the river.\n\n*Navigation:* from Avranches fly west to the bay and pass the Mont at a respectful distance, respecting the protected airspace around it shown on the chart. Follow the coast past Cancale to Saint-Malo, cross the Dinard zone with clearance or pass south of it, then follow the Rance south to Dinan. Cruise 2,000 ft, at least 1,500 ft above Saint-Malo. Dinan Trélivan lies west of the town with a paved runway.",
+        "uk": "**Етап 5 — Мон-Сен-Мішель і Сен-Мало.** Абатство Мон-Сен-Мішель здіймається над приливними мілинами своєї затоки, де море відступає на кілометри й швидко повертається; гора й затока внесені до Світової спадщини ЮНЕСКО. Далі на захід уздовж затоки й повз Канкаль ви вийдете до Сен-Мало, обнесеного мурами міста корсарів, здебільшого відбудованого після боїв 1944 року. По той бік гирла Рансу лежить Динар, а трохи вище за течією — гребля приливної електростанції на Рансі, відкритої 1966 року як перша у світі велика приливна електростанція. Етап іде звивистим естуарієм Рансу на південь до Динана, чиї середньовічні мури височіють над річкою.\n\n*Навігація:* з Авранша летіть на захід до затоки й обминіть гору на шанобливій відстані, дотримуючись позначеної на карті охоронної зони навколо неї. Ідіть уздовж узбережжя повз Канкаль до Сен-Мало, перетніть зону Динара з дозволом або обійдіть її з півдня, тоді летіть уздовж Рансу на південь до Динана. Крейсерська висота 2000 футів, щонайменше 1500 футів над Сен-Мало. Динан Треліван лежить на захід від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFEB",
+      "to": "LFRO",
+      "via": [
+        {
+          "name": { "en": "Cap Fréhel lighthouse", "uk": "Маяк мису Фреель" },
+          "lat": 48.684,
+          "lon": -2.318
+        },
+        {
+          "name": { "en": "Bréhat", "uk": "Острів Бреа" },
+          "lat": 48.8511,
+          "lon": -2.9978,
+          "q": "Q2083316"
+        },
+        {
+          "name": { "en": "Ploumanac'h lighthouse", "uk": "Маяк Плуманак" },
+          "lat": 48.8303,
+          "lon": -3.4886
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Cap Fréhel and the Pink Granite Coast.** North of Dinan the Emerald Coast ends at Cap Fréhel, where red and grey sandstone cliffs about 70 m high carry a lighthouse, with the castle of Fort La Latte on the next headland. The route then crosses the bay of Saint-Brieuc to the island of Bréhat, a scatter of pink rocks and islets off Paimpol. Beyond Tréguier begins the Côte de Granit Rose, the Pink Granite Coast, where wind and sea have shaped huge boulders of pink granite into strange forms; the small lighthouse of Ploumanac'h stands among them. Offshore lie the Sept-Îles, a bird reserve with a large colony of gannets.\n\n*Navigation:* from Dinan head north to Cap Fréhel, then cross the bay of Saint-Brieuc north-west to Bréhat, about 25 NM over water. Follow the coast west past Perros-Guirec to Ploumanac'h. Keep well above the Sept-Îles reserve and do not circle low over the bird colonies. Cruise 2,500 ft over the bay, 1,500 ft along the coast. Lannion Côte de Granit Rose lies just south of Ploumanac'h with a paved runway.",
+        "uk": "**Етап 6 — мис Фреель і Узбережжя рожевого граніту.** На північ від Динана Смарагдове узбережжя закінчується мисом Фреель, де червоні й сірі пісковикові скелі заввишки близько 70 м несуть маяк, а на сусідньому мисі стоїть замок Форт-ла-Латт. Далі маршрут перетинає затоку Сен-Бріє до острова Бреа — розсипу рожевих скель і острівців біля Пемполя. За Трег'є починається Кот-де-Граніт-Роз, Узбережжя рожевого граніту, де вітер і море надали величезним брилам рожевого граніту химерних форм; серед них стоїть невеликий маяк Плуманак. У морі лежать Сет-Іль — пташиний заповідник із великою колонією олуш.\n\n*Навігація:* із Динана летіть на північ до мису Фреель, тоді перетніть затоку Сен-Бріє на північний захід до острова Бреа — близько 25 миль над водою. Ідіть уздовж узбережжя на захід повз Перрос-Гірек до Плуманака. Тримайтеся високо над заповідником Сет-Іль і не кружляйте низько над пташиними колоніями. Крейсерська висота 2500 футів над затокою, 1500 футів уздовж узбережжя. Аеропорт Ланьйон Кот-де-Граніт-Роз лежить одразу на південь від Плуманака, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFRO",
+      "to": "LFEC",
+      "via": [
+        {
+          "name": { "en": "Île de Batz lighthouse", "uk": "Маяк острова Ба" },
+          "lat": 48.7465,
+          "lon": -4.0237
+        },
+        {
+          "name": { "en": "Île Vierge lighthouse", "uk": "Маяк Іль-Вьєрж" },
+          "lat": 48.6389,
+          "lon": -4.5669,
+          "q": "Q1639005"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — the Léon coast to Ouessant.** West of Lannion the bay of Morlaix is dotted with islets, and the small fort of the Château du Taureau guards its entrance. Off Roscoff the island of Batz has its own granite lighthouse. The coast of the Léon beyond is low, rocky and full of reefs, and at its north-western corner the Île Vierge lighthouse rises 82.5 m above a tiny island, often called the tallest stone lighthouse in Europe. From there the route heads out over the sea to Ouessant, the westernmost island of metropolitan France, whose Créac'h lighthouse is one of the most powerful on the coast and marks the entrance to the busy Channel shipping lanes.\n\n*Navigation:* from Lannion fly west along the coast, crossing the bay of Morlaix, to the island of Batz, then along the Léon shore to Île Vierge. From there head south-west over the sea to Ouessant, about 22 NM. Stay north of the Landivisiau and Brest military zones. Cruise 2,000–2,500 ft; check sea fog before the crossing. Ouessant has a short paved runway on the island's plateau; expect strong crosswinds.",
+        "uk": "**Етап 7 — узбережжя Леону до Уессана.** На захід від Ланьйона затоку Морле всіяно острівцями, а вхід до неї стереже невеликий форт Шато-дю-Торо. Біля Роскофа острів Ба має власний гранітний маяк. Далі узбережжя Леону низьке, скелясте й повне рифів, а на його північно-західному розі маяк Іль-Вьєрж здіймається на 82,5 м над крихітним островом — його часто називають найвищим кам'яним маяком Європи. Звідти маршрут іде над морем до Уессана, найзахіднішого острова континентальної Франції; його маяк Креак — один із найпотужніших на узбережжі й позначає вхід до жвавих морських шляхів Ла-Маншу.\n\n*Навігація:* із Ланьйона летіть на захід уздовж узбережжя через затоку Морле до острова Ба, тоді берегом Леону до Іль-Вьєрж. Звідти курс на південний захід над морем до Уессана — близько 22 миль. Тримайтеся на північ від військових зон Ландівізьо й Бреста. Крейсерська висота 2000–2500 футів; перед перельотом перевірте, чи немає морського туману. На Уессані коротка смуга з твердим покриттям на плато острова; чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "LFEC",
+      "to": "LFRQ",
+      "via": [
+        {
+          "name": {
+            "en": "Pointe Saint-Mathieu lighthouse and abbey",
+            "uk": "Маяк і абатство Пуант-Сен-Матьє"
+          },
+          "lat": 48.33,
+          "lon": -4.7714,
+          "q": "Q2633713"
+        },
+        {
+          "name": { "en": "Pointe du Raz", "uk": "Мис Ра" },
+          "lat": 48.039,
+          "lon": -4.739
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Saint-Mathieu and the Pointe du Raz.** Leaving Ouessant, the route crosses the Fromveur passage and the Molène archipelago to the mainland at Pointe Saint-Mathieu, where a lighthouse stands beside the ruins of a medieval abbey and a memorial to sailors lost at sea. Across the Iroise sea lies the Crozon peninsula, and to the south the Pointe du Raz, a long ridge of rock running into the Atlantic, with the island of Sein and the offshore lighthouses beyond it. From the cape the route turns east along the bay of Audierne to Quimper, the old capital of Cornouaille, with the twin spires of its cathedral.\n\n*Navigation:* from Ouessant fly south-east over the islands to Saint-Mathieu, then straight across the mouth of the Brest roads and the Iroise sea to the Pointe du Raz, staying clear of the Brest zone and the Lanvéoc naval air station. From the cape turn east to Quimper. Cruise 2,500 ft over the water, 1,500 ft along the cliffs. Quimper Pluguffan lies south-west of the city with a long paved runway.",
+        "uk": "**Етап 8 — Сен-Матьє й мис Ра.** Залишивши Уессан, маршрут перетинає протоку Фромвер і архіпелаг Молен до материка біля Пуант-Сен-Матьє, де маяк стоїть поруч із руїнами середньовічного абатства й пам'ятником морякам, що загинули в морі. За морем Іруаз лежить півострів Крозон, а на півдні — мис Ра, довгий кам'яний гребінь, що врізається в Атлантику, з островом Сен і морськими маяками за ним. Від мису маршрут повертає на схід уздовж затоки Одьєрн до Кемпера, старої столиці Корнуая з двома шпилями собору.\n\n*Навігація:* з Уессана летіть на південний схід над островами до Сен-Матьє, а тоді навпростець через вхід до Брестського рейду й море Іруаз до мису Ра, оминаючи зону Бреста й морську авіабазу Ланвеок. Від мису поверніть на схід до Кемпера. Крейсерська висота 2500 футів над водою, 1500 футів уздовж скель. Кемпер-Плюгюффан лежить на південний захід від міста, довга смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "LFRQ",
+      "to": "LFEQ",
+      "via": [
+        {
+          "name": { "en": "Eckmühl lighthouse, Penmarc'h", "uk": "Маяк Екмюль, Пенмарк" },
+          "lat": 47.7983,
+          "lon": -4.3725
+        },
+        {
+          "name": { "en": "Île de Groix", "uk": "Острів Груа" },
+          "lat": 47.638,
+          "lon": -3.45
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Penmarc'h and Groix.** South-west of Quimper the flat Bigouden country ends at Penmarc'h, where the Eckmühl lighthouse, about 65 m tall, was lit in 1897. It was paid for by a bequest of the daughter of Marshal Davout, Prince of Eckmühl, and named after her father's victory. The route then follows the south coast of Cornouaille past the Glénan islands offshore and the walled Ville Close of Concarneau to the island of Groix, off Lorient, with its cliffs and small ports. Beyond the island the narrow Quiberon peninsula runs out to sea, its wild western side facing the Atlantic and its eastern side the calm bay.\n\n*Navigation:* from Quimper head south-west to Penmarc'h, then east along the coast, keeping offshore past Concarneau, to Groix. Stay south of the Lorient Lann-Bihoué naval zone, then cross to the Quiberon peninsula. Cruise 2,000 ft along the coast, 2,500 ft over open water. Quiberon has a short paved runway near the isthmus; expect sea breeze and summer traffic.",
+        "uk": "**Етап 9 — Пенмарк і Груа.** На південний захід від Кемпера рівнинний край Бігуден закінчується в Пенмарку, де 1897 року засвітили маяк Екмюль заввишки близько 65 м. Його збудували коштом заповіту доньки маршала Даву, князя Екмюльського, і назвали на честь перемоги її батька. Далі маршрут іде південним узбережжям Корнуая повз острови Гленан у морі й обнесене мурами Віль-Клоз у Конкарно до острова Груа біля Лор'яна з його скелями й невеликими портами. За островом у море витягується вузький півострів Кіберон: його дикий західний берег звернений до Атлантики, а східний — до спокійної затоки.\n\n*Навігація:* із Кемпера летіть на південний захід до Пенмарка, тоді на схід уздовж узбережжя, тримаючись над морем повз Конкарно, до Груа. Обминіть із півдня зону морської авіабази Лор'ян Лан-Біуе, тоді перетніть море до півострова Кіберон. Крейсерська висота 2000 футів уздовж узбережжя, 2500 футів над відкритим морем. Кіберон має коротку смугу з твердим покриттям біля перешийка; влітку чекайте морського бризу й жвавого руху."
+      }
+    },
+    {
+      "from": "LFEQ",
+      "to": "LFRE",
+      "via": [
+        {
+          "name": { "en": "Carnac stones", "uk": "Менгіри Карнака" },
+          "lat": 47.594,
+          "lon": -3.08
+        },
+        {
+          "name": { "en": "Gulf of Morbihan", "uk": "Затока Морбіан" },
+          "lat": 47.596,
+          "lon": -2.846
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Carnac, the Gulf of Morbihan and La Baule.** North of Quiberon the alignments of Carnac cross the fields in long rows: some three thousand standing stones raised in the Neolithic, best seen from the air. To the east lies the Gulf of Morbihan, an inland sea full of wooded islands, with the old town of Vannes at its head. The route then crosses the Rhuys peninsula and the mouth of the Vilaine to the salt marshes of Guérande and the long curved beach of La Baule. Across the Loire estuary are the shipyards of Saint-Nazaire, where great liners have been built, and the Airbus works whose fuselage sections are flown out in the Beluga transport aircraft.\n\n*Navigation:* from Quiberon fly north up the peninsula to Carnac, then east over the Gulf of Morbihan, staying south of the Vannes zone. Cross the Rhuys peninsula and the bay south-east to the Guérande salt marshes and La Baule. Cruise 2,000 ft, at least 1,500 ft over the towns. La Baule-Escoublac lies just north of the town with a paved runway; the Saint-Nazaire zone is close to the east.",
+        "uk": "**Етап 10 — Карнак, затока Морбіан і Ла-Боль.** На північ від Кіберона алеї Карнака довгими рядами перетинають поля: близько трьох тисяч менгірів, поставлених за доби неоліту, найкраще видно з повітря. На схід лежить затока Морбіан — внутрішнє море, повне лісистих островів, зі старим містом Ванн на її кінці. Далі маршрут перетинає півострів Рюї й гирло Вілену до соляних боліт Геранда й довгого вигнутого пляжу Ла-Боля. По той бік естуарію Луари — верфі Сен-Назера, де будували великі лайнери, і завод Airbus, звідки секції фюзеляжів вивозять транспортні літаки «Белуга».\n\n*Навігація:* із Кіберона летіть на північ уздовж півострова до Карнака, тоді на схід над затокою Морбіан, тримаючись на південь від зони Ванна. Перетніть півострів Рюї й затоку на південний схід до соляних боліт Геранда й Ла-Боля. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Ла-Боль-Ескублак лежить одразу на північ від міста, смуга з твердим покриттям; зона Сен-Назера — поруч на сході."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/L%27Oiseau_Blanc",
+    "https://www.hmdb.org/m.asp?m=36513",
+    "https://en.wikipedia.org/wiki/Operation_Deadstick",
+    "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+    "https://en.wikipedia.org/wiki/Rance_Tidal_Power_Station",
+    "https://en.wikipedia.org/wiki/%C3%8Ele_Vierge_Lighthouse"
+  ]
+}
