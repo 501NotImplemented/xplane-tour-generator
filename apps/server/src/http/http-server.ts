@@ -14,6 +14,7 @@ import {
   customsCoverage,
   Application,
   ServerEvent,
+  type WorldToursProgress,
   SourceLocale,
   type AirportAbout,
   type AreaOutline,
@@ -99,6 +100,8 @@ export interface HttpServerServices {
   readonly locales: LocaleStore;
   readonly webRoot: string;
   readonly startedAt: number;
+  /** How far adding the World VFR tours got, for a page that opens meanwhile. */
+  readonly worldTours?: () => WorldToursProgress | undefined;
   readonly uiLanguage: () => string;
   readonly setUiLanguage: (language: string) => Promise<void>;
   /** How many sights a leg shows; absent: always normal. */
@@ -385,6 +388,9 @@ export async function createHttpServer(services: HttpServerServices) {
       uiLanguage: services.uiLanguage(),
       startedAt: services.startedAt,
     });
+    const worldTours = services.worldTours?.();
+    if (worldTours !== undefined)
+      services.events.send(reply.raw, ServerEvent.worldTours, worldTours);
   });
 
   app.post(ApiPath.instanceOpenWindow, async (_request, reply) => {

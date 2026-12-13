@@ -20,8 +20,10 @@ tours** and **Catalog**.
   once the airports are read. World VFR are the 193 VFR tours that come
   with the app, at least one for every country X-Plane has an airfield
   in: each a story told leg by leg, with sights on the way and briefings
-  in English and Ukrainian. They are added once; a deleted one does not
-  come back.
+  in English and Ukrainian. They are added once, at the first start after
+  an update, which takes a minute: a line above the list shows how many
+  are in, and the list fills as they come. A deleted one does not come
+  back.
 - Filters by continent, country, route type, aircraft type, status,
   legs, days and total distance. Each filter shows how many tours it
   keeps.

@@ -350,6 +350,7 @@
     "sourceCommunity": "Komunita",
     "sourceExamples": "Příklady",
     "sourceWorld": "VFR po světě",
+    "worldAdding": "Přidávají se VFR trasy po světě, které jsou součástí aplikace… {{done}} z {{total}}",
     "sourceLabel": "Čí okruhy",
     "filterContinent": "Kontinent",
     "filterCountries": "Země",
