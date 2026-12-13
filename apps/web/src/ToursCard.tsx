@@ -105,13 +105,14 @@ import {
   addOnMapEdit,
   describedTour,
   drawnTour,
-  fromDateTimeLocal,
   importText,
   importWarningText,
-  parseTags,
   removeOnMapEdit,
   statusText,
-  toDateTimeLocal,
+  changedDetails,
+  syncedDetails,
+  tourDetails,
+  type TourDetails,
   topologyOf,
   tourIdents,
   xplaneCheckMessage,
@@ -799,11 +800,20 @@ function TourEditor({
   const [pending, setPending] = useState<string>();
   const busy = pending !== undefined;
   const [flyTarget, setFlyTarget] = useState<FlyLegTarget>();
-  const [name, setName] = useState(tour.name);
-  const [description, setDescription] = useState(tour.description);
-  const [authorName, setAuthorName] = useState(tour.author.name ?? '');
-  const [tags, setTags] = useState(tour.tags.join(', '));
-  const [plannedAt, setPlannedAt] = useState(toDateTimeLocal(tour.plannedAt));
+  // What the pilot typed, and the tour's values it started from: only
+  // the fields that differ are saved, and the others follow the tour.
+  const [form, setForm] = useState(() => ({ typed: tourDetails(tour), base: tourDetails(tour) }));
+  const { name, description, authorName, tags, plannedAt } = form.typed;
+  const typeDetail =
+    (field: keyof TourDetails) =>
+    (value: string): void =>
+      setForm((current) => ({ ...current, typed: { ...current.typed, [field]: value } }));
+  useEffect(() => {
+    // The tour changed: saved here, or elsewhere (shipped texts, the MCP server).
+    const next = tourDetails(tour);
+    setForm((current) => ({ typed: syncedDetails(current.typed, current.base, next), base: next }));
+  }, [tour]);
+  const [saveError, setSaveError] = useState<string>();
   const [ident, setIdent] = useState('');
   const [addAt, setAddAt] = useState(-1);
   const [page, setPage] = useState<TourPage>(TourPage.info);
@@ -851,35 +861,30 @@ function TourEditor({
     };
   };
 
-  const saveDetails = (): Promise<void> =>
-    run(async () => {
-      const time = fromDateTimeLocal(plannedAt);
-      setSaveState(SaveState.saving);
-      onChanged(
-        await api.updateTour(tour.id, {
-          name: name.trim(),
-          description,
-          authorName: authorName.trim() === '' ? null : authorName.trim(),
-          tags: parseTags(tags),
-          ...(time === undefined || time === tour.plannedAt ? {} : { plannedAt: time }),
-        }),
-      );
+  // Saved on its own: the other buttons stay usable and no message is
+  // cleared. A failed save says so by the field, with a way to try again.
+  const saveDetails = async (): Promise<void> => {
+    const change = changedDetails(form.typed, form.base);
+    if (change === undefined || name.trim() === '') return;
+    setSaveState(SaveState.saving);
+    setSaveError(undefined);
+    try {
+      onChanged(await api.updateTour(tour.id, change));
       setSaveState(SaveState.saved);
-    });
+    } catch (failure) {
+      setSaveState(SaveState.failed);
+      setSaveError(errorText(failure, t));
+    }
+  };
 
   // The details are saved a moment after the pilot stops typing.
-  const detailsChanged =
-    name.trim() !== tour.name ||
-    description !== tour.description ||
-    (authorName.trim() === '' ? undefined : authorName.trim()) !== tour.author.name ||
-    parseTags(tags).join(',') !== tour.tags.join(',') ||
-    (fromDateTimeLocal(plannedAt) ?? tour.plannedAt) !== tour.plannedAt;
+  const detailsChanged = changedDetails(form.typed, form.base) !== undefined;
   useEffect(() => {
     if (!detailsChanged || name.trim() === '') return;
     const timer = setTimeout(() => void saveDetails(), AutosaveDelayMs);
     return () => clearTimeout(timer);
     // Only what the pilot typed starts a save; saveDetails is new on every render.
-  }, [name, description, authorName, tags, plannedAt, detailsChanged]);
+  }, [form.typed, detailsChanged]);
 
   // A tour begun: the button picks it up at the first leg not flown.
   const remaining = openLegs(tour);
@@ -1252,14 +1257,23 @@ function TourEditor({
                 label={t(CommonKey.toursEditParts)}
                 panelId={`edit-part-${tour.id}`}
               />
-              {saveState !== undefined && (
-                <span className="save-mark" role="status">
-                  {t(
-                    saveState === SaveState.saving
-                      ? CommonKey.toursSaving
-                      : CommonKey.toursAutosaved,
-                  )}
+              {saveState === SaveState.failed ? (
+                <span className="save-mark error" role="alert" title={saveError}>
+                  {t(CommonKey.toursNotSaved)}{' '}
+                  <button type="button" className="link" onClick={() => void saveDetails()}>
+                    {t(CommonKey.toursRetrySave)}
+                  </button>
                 </span>
+              ) : (
+                saveState !== undefined && (
+                  <span className="save-mark" role="status">
+                    {t(
+                      saveState === SaveState.saving
+                        ? CommonKey.toursSaving
+                        : CommonKey.toursAutosaved,
+                    )}
+                  </span>
+                )
               )}
             </div>
             <div id={`edit-part-${tour.id}`} role="tabpanel">
@@ -1535,15 +1549,21 @@ function TourEditor({
                       <input
                         value={name}
                         maxLength={TourLimit.maxNameLength}
-                        onChange={(event) => setName(event.target.value)}
+                        aria-invalid={name.trim() === ''}
+                        onChange={(event) => typeDetail('name')(event.target.value)}
                       />
                     </label>
+                    {name.trim() === '' && (
+                      <p className="error" role="alert">
+                        {t(CommonKey.toursNameRequired)}
+                      </p>
+                    )}
                     <label>
                       {t(CommonKey.toursPlannedAt)}{' '}
                       <input
                         type="datetime-local"
                         value={plannedAt}
-                        onChange={(event) => setPlannedAt(event.target.value)}
+                        onChange={(event) => typeDetail('plannedAt')(event.target.value)}
                       />
                     </label>
                     <label>
@@ -1551,12 +1571,15 @@ function TourEditor({
                       <input
                         value={authorName}
                         maxLength={TourLimit.maxAuthorLength}
-                        onChange={(event) => setAuthorName(event.target.value)}
+                        onChange={(event) => typeDetail('authorName')(event.target.value)}
                       />
                     </label>
                     <label>
                       {t(CommonKey.toursTags)}{' '}
-                      <input value={tags} onChange={(event) => setTags(event.target.value)} />
+                      <input
+                        value={tags}
+                        onChange={(event) => typeDetail('tags')(event.target.value)}
+                      />
                     </label>
                     <label>
                       {t(CommonKey.toursDescription)}
@@ -1564,7 +1587,7 @@ function TourEditor({
                         value={description}
                         rows={3}
                         maxLength={TourLimit.maxDescriptionLength}
-                        onChange={(event) => setDescription(event.target.value)}
+                        onChange={(event) => typeDetail('description')(event.target.value)}
                       />
                     </label>
                   </form>

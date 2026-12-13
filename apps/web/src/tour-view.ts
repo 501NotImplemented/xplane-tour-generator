@@ -143,6 +143,99 @@ export function fromDateTimeLocal(value: string): string | undefined {
   return Number.isNaN(time) ? undefined : new Date(time).toISOString();
 }
 
+/** The tour's details as the edit form shows them. */
+export interface TourDetails {
+  readonly name: string;
+  readonly description: string;
+  readonly authorName: string;
+  readonly tags: string;
+  /** "YYYY-MM-DDTHH:mm" (UTC): the form keeps minutes, not seconds. */
+  readonly plannedAt: string;
+}
+
+export function tourDetails(
+  tour: Pick<Tour, 'name' | 'description' | 'author' | 'tags' | 'plannedAt'>,
+): TourDetails {
+  return {
+    name: tour.name,
+    description: tour.description,
+    authorName: tour.author.name ?? '',
+    tags: tour.tags.join(', '),
+    plannedAt: toDateTimeLocal(tour.plannedAt),
+  };
+}
+
+type DetailField = keyof TourDetails;
+const DetailFields: readonly DetailField[] = [
+  'name',
+  'description',
+  'authorName',
+  'tags',
+  'plannedAt',
+];
+
+/** Whether two form values say the same (spaces around a name, tag spelling). */
+function sameDetail(field: DetailField, a: string, b: string): boolean {
+  switch (field) {
+    case 'name':
+    case 'authorName':
+      return a.trim() === b.trim();
+    case 'tags':
+      return parseTags(a).join(',') === parseTags(b).join(',');
+    default:
+      return a === b;
+  }
+}
+
+/**
+ * The fields the pilot changed since the form took the tour's values
+ * (`base`), as a change to send; undefined when nothing changed. Only
+ * those are sent, so what another writer changed meanwhile (the shipped
+ * texts of a World VFR tour, an MCP edit) is not written back.
+ */
+export function changedDetails(
+  typed: TourDetails,
+  base: TourDetails,
+):
+  | {
+      name?: string;
+      description?: string;
+      authorName?: string | null;
+      tags?: string[];
+      plannedAt?: string;
+    }
+  | undefined {
+  const changed = DetailFields.filter((field) => !sameDetail(field, typed[field], base[field]));
+  if (changed.length === 0) return undefined;
+  const plannedAt = fromDateTimeLocal(typed.plannedAt);
+  return {
+    ...(changed.includes('name') ? { name: typed.name.trim() } : {}),
+    ...(changed.includes('description') ? { description: typed.description } : {}),
+    ...(changed.includes('authorName')
+      ? { authorName: typed.authorName.trim() === '' ? null : typed.authorName.trim() }
+      : {}),
+    ...(changed.includes('tags') ? { tags: parseTags(typed.tags) } : {}),
+    ...(changed.includes('plannedAt') && plannedAt !== undefined ? { plannedAt } : {}),
+  };
+}
+
+/**
+ * The form after the tour changed elsewhere: a field the pilot has not
+ * touched (still its `base` value) takes the tour's new value; one the
+ * pilot is changing keeps what they typed.
+ */
+export function syncedDetails(
+  typed: TourDetails,
+  base: TourDetails,
+  next: TourDetails,
+): TourDetails {
+  const synced = { ...typed };
+  for (const field of DetailFields) {
+    if (sameDetail(field, typed[field], base[field])) synced[field] = next[field];
+  }
+  return synced;
+}
+
 /** The tour's airports, once each, as X-Plane names them (no spaces). */
 export function tourIdents(tour: Pick<Tour, 'stops'>): string[] {
   return [...new Set(tour.stops.map((stop) => stop.ident.replace(/\s+/g, '').toUpperCase()))];
