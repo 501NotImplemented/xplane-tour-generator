@@ -4,6 +4,14 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.7
+
+- **World VFR tours** are now added to the library: in 0.9.6 they were
+  skipped on every start after the first, so none appeared.
+- The library filter of these tours has better names: "VFR-тури світу" in
+  Ukrainian, and likewise in the other languages ("Tours VFR du monde",
+  "Welt-VFR-Touren" and so on).
+
 ## 0.9.6
 
 - IVAO flight plan: two alternates always when the database has them (an
