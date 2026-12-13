@@ -63,6 +63,32 @@ describe('FMS plans', () => {
     expect(text).toContain('28 WP2 DRCT 0.000000 49.700000 8.400000');
   });
 
+  it("names a field without an ICAO ident by its ICAO code, which X-Plane's FMS knows", () => {
+    const icao = new Map([
+      ['XPA000B', 'PAUT'],
+      ['XUK0012', null],
+    ]);
+    const text = legFms(
+      stop('PADU', 53.9, -166.54, 22),
+      stop('XPA000B', 54.1446, -165.6041, 128),
+      { waypoints: [] } as unknown as TourLeg,
+      new Date('2026-12-04T00:00:00Z'),
+      (ident) => icao.get(ident),
+    );
+    expect(text).toContain('ADES PAUT');
+    expect(text).toContain('1 PAUT ADES 128.000000');
+    // No ICAO code: the ident as apt.dat has it.
+    expect(
+      legFms(
+        stop('UKKK', 50.4, 30.45, 584),
+        stop('XUK0012', 50.43, 30.29, 600),
+        { waypoints: [] } as unknown as TourLeg,
+        new Date('2026-12-04T00:00:00Z'),
+        (ident) => icao.get(ident),
+      ),
+    ).toContain('ADES XUK0012');
+  });
+
   it('names the AIRAC cycle in effect', () => {
     expect(airacCycle(new Date('2025-01-23T00:00:00Z'))).toBe('2501');
     expect(airacCycle(new Date('2025-01-22T23:59:00Z'))).toBe('2413');

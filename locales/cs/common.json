@@ -827,6 +827,12 @@
     "fly": "Zahájit let",
     "loading": "Načítá se letiště…",
     "waiting": "X-Plane načítá let…",
+    "active": {
+      "taxi-out": "Letadlo pojíždí: let právě probíhá. Zahájením úseku skončí a zaznamená se jako přerušený.",
+      "airborne": "Letadlo je ve vzduchu: let právě probíhá. Zahájením úseku skončí a zaznamená se jako přerušený, ne jako odlétaný.",
+      "landing-roll": "Letadlo právě přistálo a ještě dojíždí. Nechte ho nejdřív zastavit, aby se let zaznamenal jako odlétaný; zahájením úseku teď skončí jako přerušený."
+    },
+    "activeConfirm": "Ukončit probíhající let a zahájit úsek",
     "started": "Nový let na {{from}}, {{start}}. {{from}} → {{to}} je v FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane let nepřijal. Proč, uvádí jeho Log.txt na řádcích začínajících „XTourGenerator“.",
@@ -864,7 +870,8 @@
     "bad-series": "Sérii nelze vytvořit: potřebuje zemi, základnu s poloměrem, nebo letiště odletu.",
     "no-navdata": "Navigační data X-Plane (earth_awy.dat, CIFP) nebyla nalezena: nastavte složku X-Plane v Nastavení.",
     "no-airline-routes": "Otevřená data nemají žádné trasy této aerolinky: žádný její let zatím nebyl zaznamenán. Vyberte jinou aerolinku, nebo zadejte její trasy sami ve „Vlastních trasách“ pod seznamem.",
-    "no-schedules": "Tyto soubory neobsahují letové řády: vyberte archiv Random Flight Database (Random Flight Database.zip) nebo jeho Database.db, nebo složku se seznamy letů OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Tyto soubory neobsahují letové řády: vyberte archiv Random Flight Database (Random Flight Database.zip) nebo jeho Database.db, nebo složku se seznamy letů OpenSky (flightlist_….csv.gz).",
+    "active-flight": "V X-Plane probíhá let. Nejdřív ho dokončete, nebo potvrďte, že má skončit."
   },
   "testTours": {
     "alaska": "Okruh krátkých etap z Merrill Field v Anchorage v lehkém pístovém letadle v polovině ledna. Letiště jsou daleko od sebe, mnohá mají štěrkové dráhy a některé etapy nemají v dosahu žádné náhradní letiště: před každou etapou zkontrolujte palivo. Denní světlo trvá jen asi šest hodin, proto každou etapu začněte brzy.",

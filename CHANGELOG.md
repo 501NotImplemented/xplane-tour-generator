@@ -6,6 +6,16 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.9
 
+- **Fly this leg** no longer ends a flight under way without asking:
+  while the aircraft taxies, flies or rolls out after landing, the dialog
+  says so and starts the leg only when you tick that the flight should
+  end (it is then recorded as broken off).
+- X-Plane refused the flight plan of a leg to or from an airport whose
+  X-Plane ident is not an ICAO code ("invalid destination airport:
+  XPA000B" for Akutan, Alaska). The FMS plans now name such an airport
+  by its ICAO code (PAUT), as X-Plane's FMS knows it, in the plan loaded
+  into X-Plane, the exported FMS files and tour packages.
+
 ## 0.9.8
 
 - The tour list opens faster in a large library: the app remembers what it

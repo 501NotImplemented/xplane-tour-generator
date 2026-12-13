@@ -43,6 +43,7 @@ const FlyLegBody = LoadLegBody.extend({
     })
     .optional(),
   time: z.enum([FlightTimeKind.planned, FlightTimeKind.now]),
+  replaceFlight: z.boolean().optional(),
 });
 
 const InstallStatus: Readonly<Record<PluginInstallErrorCode, number>> = {
@@ -65,6 +66,7 @@ const ServiceStatus: Readonly<Record<XPlaneServiceErrorCode, number>> = {
   [XPlaneServiceErrorCode.noSuchAirport]: HttpStatus.notFound,
   [XPlaneServiceErrorCode.noStart]: HttpStatus.unprocessable,
   [XPlaneServiceErrorCode.noAircraft]: HttpStatus.conflict,
+  [XPlaneServiceErrorCode.activeFlight]: HttpStatus.conflict,
 };
 
 function sendError(reply: FastifyReply, error: unknown): FastifyReply {

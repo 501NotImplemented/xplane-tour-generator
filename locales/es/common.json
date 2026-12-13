@@ -813,6 +813,12 @@
     "fly": "Iniciar el vuelo",
     "loading": "Leyendo el aeropuerto…",
     "waiting": "X-Plane está cargando el vuelo…",
+    "active": {
+      "taxi-out": "El avión está rodando: hay un vuelo en curso. Al empezar el tramo, termina y se registra como interrumpido.",
+      "airborne": "El avión está en el aire: hay un vuelo en curso. Al empezar el tramo, termina y se registra como interrumpido, no como volado.",
+      "landing-roll": "El avión acaba de aterrizar y aún rueda. Deja que se detenga primero para que el vuelo se registre como volado; empezar el tramo ahora lo termina como interrumpido."
+    },
+    "activeConfirm": "Terminar el vuelo en curso y empezar el tramo",
     "started": "Nuevo vuelo en {{from}}, {{start}}. {{from}} → {{to}} está en el FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane no aceptó el vuelo. Su Log.txt indica el motivo, en las líneas que empiezan por «XTourGenerator».",
@@ -850,7 +856,8 @@
     "bad-series": "No se puede crear la serie: necesita un país, una base con un radio o aeropuertos de salida.",
     "no-navdata": "No se encontraron los datos de navegación de X-Plane (earth_awy.dat, CIFP): indique la carpeta de X-Plane en Ajustes.",
     "no-airline-routes": "Los datos abiertos no tienen rutas de esta aerolínea: aún no se ha registrado ninguno de sus vuelos. Elija otra aerolínea o indique usted mismo sus rutas en «Sus propias rutas», debajo de la lista.",
-    "no-schedules": "Estos archivos no tienen horarios: elija el archivo de Random Flight Database (Random Flight Database.zip) o su Database.db, o una carpeta de listas de vuelos de OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Estos archivos no tienen horarios: elija el archivo de Random Flight Database (Random Flight Database.zip) o su Database.db, o una carpeta de listas de vuelos de OpenSky (flightlist_….csv.gz).",
+    "active-flight": "Hay un vuelo en curso en X-Plane. Termínalo primero o confirma que debe acabar."
   },
   "testTours": {
     "alaska": "Un circuito de tramos cortos desde Merrill Field, Anchorage, en avioneta de pistón a mediados de enero. Los aeródromos están muy separados, muchos tienen pistas de grava y algunos tramos no tienen aeródromo alternativo a su alcance: compruebe el combustible antes de cada tramo. La luz diurna dura solo unas seis horas, así que empiece cada tramo temprano.",

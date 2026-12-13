@@ -297,6 +297,8 @@ async function main(): Promise<void> {
     link: pluginLink,
     tours,
     airportStarts: (ident) => airports.airportStarts(ident),
+    recorder: () => flightService.status(),
+    icaoOf: (ident) => airports.airport(ident)?.icaoCode,
     lastAircraft: () => flightService.lastAircraft(),
     writeConnectionFile,
     onChanged: broadcastXPlane,

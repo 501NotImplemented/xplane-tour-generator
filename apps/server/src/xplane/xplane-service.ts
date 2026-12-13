@@ -7,11 +7,15 @@
  */
 import {
   FlightTimeKind,
+  RecorderState,
   defaultStart,
   initFlightOutcome,
   initFlightSpec,
   legFms,
+  type ActiveFlight,
   type AirportStarts,
+  type IcaoCodeOf,
+  type RecorderStatus,
   type FindAirportsResponse,
   type FlyLegRequest,
   type FlyLegResponse,
@@ -40,9 +44,19 @@ export const XPlaneServiceErrorCode = {
   noSuchAirport: 'no-such-airport',
   noStart: 'no-start',
   noAircraft: 'no-aircraft',
+  activeFlight: 'active-flight',
 } as const;
 export type XPlaneServiceErrorCode =
   (typeof XPlaneServiceErrorCode)[keyof typeof XPlaneServiceErrorCode];
+
+/** Telemetry fields read when the recorder is switched off (see the dataref registry). */
+const TelemetryField = {
+  onGround: 'onGroundAny',
+  groundSpeed: 'groundSpeedMetersPerSecond',
+} as const;
+
+/** About 5 knots: faster than this on the ground is taxiing, not standing. */
+const TaxiSpeedMetersPerSecond = 2.6;
 
 export class XPlaneServiceError extends Error {
   constructor(
@@ -64,6 +78,10 @@ export interface XPlaneServiceOptions {
   readonly tours?: { get(id: string): Promise<Tour | undefined> };
   /** Ramps and runways of an airport, from the airport database. */
   readonly airportStarts?: (ident: string) => AirportStarts | undefined;
+  /** The flight recorder: whether a flight is under way. */
+  readonly recorder?: () => Pick<RecorderStatus, 'state' | 'current'>;
+  /** An airport's ICAO code, for the FMS plan of a field without an ICAO ident. */
+  readonly icaoOf?: IcaoCodeOf;
   /** The aircraft of the last recorded flight, when X-Plane reports none. */
   readonly lastAircraft?: () => Promise<XPlaneAircraft | null>;
   /** (Re)writes connection.json; resolves whether the plugin folder exists. */
@@ -134,7 +152,7 @@ export class XPlaneService {
     const { from, to, leg } = await this.leg(tourId, legIndex);
     await this.options.link.command({
       command: PluginCommandKind.loadFlightPlan,
-      fms: legFms(from, to, leg, this.options.now()),
+      fms: legFms(from, to, leg, this.options.now(), this.options.icaoOf),
     });
     return { from: from.ident, to: to.ident };
   }
@@ -148,7 +166,35 @@ export class XPlaneService {
       starts,
       suggested: defaultStart(starts, aircraft?.maxWeightKg ?? null) ?? null,
       aircraftPath: aircraft?.relativePath ?? null,
+      activeFlight: this.activeFlight(),
     };
+  }
+
+  /**
+   * A flight under way in X-Plane: the recorder's taxi, flight or rollout,
+   * else (recording switched off) the aircraft in the air or moving faster
+   * than a walk. Parked, or X-Plane not connected: none.
+   */
+  activeFlight(): ActiveFlight | null {
+    const status = this.status();
+    if (!status.connected) return null;
+    const recorder = this.options.recorder?.();
+    if (recorder !== undefined && recorder.state !== RecorderState.idle) {
+      return {
+        state: recorder.state,
+        departure: recorder.current?.departure ?? null,
+        airborneSeconds: recorder.current?.airborneSeconds ?? null,
+      };
+    }
+    const telemetry = status.lastTelemetry;
+    if (telemetry === null) return null;
+    if (telemetry[TelemetryField.onGround] === 0) {
+      return { state: RecorderState.airborne, departure: null, airborneSeconds: null };
+    }
+    const speed = telemetry[TelemetryField.groundSpeed] ?? 0;
+    return speed > TaxiSpeedMetersPerSecond
+      ? { state: RecorderState.taxiOut, departure: null, airborneSeconds: null }
+      : null;
   }
 
   /**
@@ -158,6 +204,12 @@ export class XPlaneService {
    */
   async flyLeg(request: FlyLegRequest): Promise<FlyLegResponse> {
     const { from, to, leg } = await this.leg(request.tourId, request.leg);
+    if (request.replaceFlight !== true && this.activeFlight() !== null) {
+      throw new XPlaneServiceError(
+        XPlaneServiceErrorCode.activeFlight,
+        'A flight is under way in X-Plane: starting the leg would end it.',
+      );
+    }
     const aircraft = await this.aircraft();
     if (aircraft === null || aircraft.relativePath === '') {
       throw new XPlaneServiceError(
@@ -184,7 +236,7 @@ export class XPlaneService {
         {
           command: PluginCommandKind.initFlight,
           flight: JSON.stringify(flight),
-          fms: legFms(from, to, leg, this.options.now()),
+          fms: legFms(from, to, leg, this.options.now(), this.options.icaoOf),
         },
         InitFlightTimeoutMs,
       ),

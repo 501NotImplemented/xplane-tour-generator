@@ -827,6 +827,12 @@
     "fly": "Rozpocznij lot",
     "loading": "Odczytywanie lotniska…",
     "waiting": "X-Plane wczytuje lot…",
+    "active": {
+      "taxi-out": "Samolot kołuje: lot jest w toku. Rozpoczęcie etapu go zakończy i zostanie zapisany jako przerwany.",
+      "airborne": "Samolot jest w powietrzu: lot jest w toku. Rozpoczęcie etapu go zakończy i zostanie zapisany jako przerwany, a nie wykonany.",
+      "landing-roll": "Samolot właśnie wylądował i jeszcze się toczy. Najpierw pozwól mu się zatrzymać, by lot zapisał się jako wykonany; rozpoczęcie etapu teraz zakończy go jako przerwany."
+    },
+    "activeConfirm": "Zakończ trwający lot i rozpocznij etap",
     "started": "Nowy lot w {{from}}, {{start}}. {{from}} → {{to}} jest w FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane nie przyjął lotu. Przyczyna jest w jego Log.txt, w wierszach zaczynających się od „XTourGenerator”.",
@@ -864,7 +870,8 @@
     "bad-series": "Nie można utworzyć serii: potrzebny jest kraj, baza z promieniem lub lotniska odlotu.",
     "no-navdata": "Nie znaleziono danych nawigacyjnych X-Plane (earth_awy.dat, CIFP): ustaw folder X-Plane w Ustawieniach.",
     "no-airline-routes": "Otwarte dane nie mają połączeń tej linii: żaden jej lot nie został jeszcze zapisany. Wybierz inną linię albo podaj jej połączenia sam w „Własnych połączeniach” pod listą.",
-    "no-schedules": "Te pliki nie zawierają rozkładów: wybierz archiwum Random Flight Database (Random Flight Database.zip) lub jego Database.db albo folder z listami lotów OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Te pliki nie zawierają rozkładów: wybierz archiwum Random Flight Database (Random Flight Database.zip) lub jego Database.db albo folder z listami lotów OpenSky (flightlist_….csv.gz).",
+    "active-flight": "W X-Plane trwa lot. Najpierw go zakończ albo potwierdź, że ma się skończyć."
   },
   "testTours": {
     "alaska": "Pętla krótkich etapów z Merrill Field w Anchorage, lekkim samolotem tłokowym w połowie stycznia. Lotniska są daleko od siebie, wiele ma pasy żwirowe, a niektóre etapy nie mają lotniska zapasowego w zasięgu: sprawdzaj paliwo przed każdym etapem. Światło dzienne trwa tylko około sześciu godzin, więc zaczynaj każdy etap wcześnie.",

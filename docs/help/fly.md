@@ -16,7 +16,10 @@ The tour you are flying, the next leg, and the link to X-Plane.
 - **Fly this leg** puts your aircraft at the departure in X-Plane, at a
   parking spot that suits it, at the planned time, with real weather and
   the flight plan loaded in the FMS/GPS. It needs X-Plane running with
-  the app's plugin.
+  the app's plugin. While a flight is under way (the aircraft taxies,
+  flies or rolls out after landing) it warns first: the new flight would
+  end that one, recorded as broken off, so it starts only when you tick
+  that the flight under way should end.
 - **Then** lists the legs that come after.
 - **Simulator** shows whether X-Plane is connected and whether recording
   is on. Recording starts by itself when the aircraft moves; **Switch

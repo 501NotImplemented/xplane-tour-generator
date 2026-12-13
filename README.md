@@ -103,7 +103,8 @@ and planning, the ferry planner and the tour list all use it.
 
 - **Fly this leg:** one click puts your aircraft at the departure, at a
   parking spot that suits it, at the planned time, with real weather and
-  the flight plan loaded in the FMS/GPS.
+  the flight plan loaded in the FMS/GPS. It does not end a flight under
+  way unless you say so.
 - **Works with your tools:** FMS plans for X-Plane, Little Navmap plans
   (export, open a leg, import), SimBrief links.
 - **Tour from a folder:** put a tour's flight plans in a folder, one per

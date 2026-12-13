@@ -799,6 +799,12 @@
     "fly": "Flug starten",
     "loading": "Flughafen wird gelesen…",
     "waiting": "X-Plane lädt den Flug…",
+    "active": {
+      "taxi-out": "Das Flugzeug rollt: ein Flug ist im Gange. Wird die Etappe gestartet, endet er und wird als abgebrochen aufgezeichnet.",
+      "airborne": "Das Flugzeug ist in der Luft: ein Flug ist im Gange. Wird die Etappe gestartet, endet er und wird als abgebrochen aufgezeichnet, nicht als geflogen.",
+      "landing-roll": "Das Flugzeug ist gerade gelandet und rollt noch. Lass es erst anhalten, damit der Flug als geflogen aufgezeichnet wird; jetzt die Etappe zu starten, beendet ihn als abgebrochen."
+    },
+    "activeConfirm": "Laufenden Flug beenden und die Etappe starten",
     "started": "Neuer Flug in {{from}}, {{start}}. {{from}} → {{to}} ist im FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane hat den Flug nicht angenommen. Der Grund steht in seiner Log.txt, in den Zeilen, die mit „XTourGenerator“ beginnen.",
@@ -836,7 +842,8 @@
     "bad-series": "Die Serie kann nicht erstellt werden: Sie benötigt ein Land, eine Basis mit Radius oder Abflugflughäfen.",
     "no-navdata": "Die Navigationsdaten von X-Plane (earth_awy.dat, CIFP) wurden nicht gefunden: Legen Sie den X-Plane-Ordner in den Einstellungen fest.",
     "no-airline-routes": "Die offenen Daten enthalten keine Strecken dieser Fluggesellschaft: Noch keiner ihrer Flüge wurde erfasst. Wählen Sie eine andere Fluggesellschaft oder geben Sie ihre Strecken selbst unter „Eigene Strecken“ unter der Liste ein.",
-    "no-schedules": "Diese Dateien enthalten keine Flugpläne: Wählen Sie das Archiv von Random Flight Database (Random Flight Database.zip) oder dessen Database.db, oder einen Ordner mit OpenSky-Fluglisten (flightlist_….csv.gz)."
+    "no-schedules": "Diese Dateien enthalten keine Flugpläne: Wählen Sie das Archiv von Random Flight Database (Random Flight Database.zip) oder dessen Database.db, oder einen Ordner mit OpenSky-Fluglisten (flightlist_….csv.gz).",
+    "active-flight": "In X-Plane ist ein Flug im Gange. Beende ihn zuerst oder bestätige, dass er enden soll."
   },
   "testTours": {
     "alaska": "Ein Rundkurs aus kurzen Etappen ab Merrill Field, Anchorage, in einem Leichtflugzeug (Kolben) Mitte Januar. Die Flugplätze liegen weit auseinander, viele haben Schotterpisten, und manche Etappen haben keinen erreichbaren Ausweichflugplatz: Prüfen Sie vor jeder Etappe den Kraftstoff. Das Tageslicht dauert nur etwa sechs Stunden, starten Sie also jede Etappe früh.",

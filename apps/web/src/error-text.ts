@@ -17,6 +17,7 @@ const ErrorKeys: Readonly<Record<string, CommonKey>> = {
   'xplane-running': CommonKey.errorXPlaneRunning,
   locked: CommonKey.errorLocked,
   'no-aircraft': CommonKey.errorNoAircraft,
+  'active-flight': CommonKey.errorActiveFlight,
   'no-start': CommonKey.errorNoStart,
   'no-such-airport': CommonKey.errorNoSuchAirport,
   'not-found': CommonKey.errorNoSuchAirport,

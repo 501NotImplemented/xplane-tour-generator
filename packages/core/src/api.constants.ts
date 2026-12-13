@@ -416,6 +416,8 @@ export interface LegStartsResponse {
   readonly suggested: FlightStart | null;
   /** The aircraft the flight will use: X-Plane's current one, else the last recorded. */
   readonly aircraftPath: string | null;
+  /** A flight under way, which the new one would end; null when none. */
+  readonly activeFlight: ActiveFlight | null;
 }
 
 /** POST xplaneFlyLeg: start a new flight at the leg's departure (M8). */
@@ -425,6 +427,21 @@ export interface FlyLegRequest {
   /** Omitted: the suggested start. */
   readonly start?: FlightStart | undefined;
   readonly time: FlightTimeKind;
+  /**
+   * The pilot agreed to end the flight under way: without it a leg is not
+   * started while the aircraft taxis, flies or rolls out.
+   */
+  readonly replaceFlight?: boolean | undefined;
+}
+
+/** A flight under way in X-Plane, which starting a leg would end. */
+export interface ActiveFlight {
+  /** Taxiing out, in the air, or rolling out after landing. */
+  readonly state: 'taxi-out' | 'airborne' | 'landing-roll';
+  /** The airport it left, when known. */
+  readonly departure: string | null;
+  /** Time in the air so far; null when only telemetry was seen. */
+  readonly airborneSeconds: number | null;
 }
 
 export interface FlyLegResponse {

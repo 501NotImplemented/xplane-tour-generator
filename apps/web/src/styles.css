@@ -781,6 +781,15 @@ dialog.fly-leg fieldset {
   margin: 0;
 }
 
+dialog.fly-leg .fly-leg-active {
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--amber);
+  border-radius: 6px;
+  background: var(--inset);
+}
+
 dialog.fly-leg fieldset {
   display: grid;
   gap: 4px;
