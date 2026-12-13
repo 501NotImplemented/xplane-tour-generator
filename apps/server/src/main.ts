@@ -456,6 +456,9 @@ async function main(): Promise<void> {
           settings.ui.language,
           await readPreviousTexts(path.join(assets.worldTours, 'previous', '0.9.6.json')),
         );
+        if (refreshed.failed.length > 0) {
+          logger.warn({ failed: refreshed.failed }, 'world tour texts not written yet');
+        }
         if (refreshed.updated.length > 0 || refreshed.edited.length > 0) {
           logger.info(
             { updated: refreshed.updated.length, kept: refreshed.edited },
