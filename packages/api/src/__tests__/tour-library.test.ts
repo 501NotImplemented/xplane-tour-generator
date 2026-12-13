@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, readFile, rm, utimes, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { TourLibrary } from '../tour-library';
@@ -37,6 +37,22 @@ describe('tour library', () => {
     expect(await tours.get(sampleTour().id)).toBeUndefined();
     expect(await readdir(path.join(directory, 'tours', 'trash'))).toHaveLength(1);
     expect(await tours.remove(sampleTour().id, new Date())).toBe(false);
+  });
+
+  it('keeps the listing in step with changes made by itself and by others', async () => {
+    const tours = await library();
+    await tours.create(sampleTour());
+    expect((await tours.list()).tours.map((tour) => tour.name)).toEqual([sampleTour().name]);
+    await tours.update({ ...sampleTour(), name: 'Renamed', version: '1.0.1' });
+    expect((await tours.list({ query: 'renamed' })).tours).toHaveLength(1);
+    // Another process (the MCP server) writes the file: a later time and size tell.
+    const file = path.join(directory, 'tours', `${sampleTour().id}.json`);
+    const saved = JSON.parse(await readFile(file, 'utf8')) as { name: string };
+    await writeFile(file, JSON.stringify({ ...saved, name: 'Changed Elsewhere' }));
+    await utimes(file, new Date(), new Date(Date.now() + 60_000));
+    expect((await tours.list()).tours.map((tour) => tour.name)).toEqual(['Changed Elsewhere']);
+    await rm(file);
+    expect((await tours.list()).tours).toEqual([]);
   });
 
   it('lists files that are not tours as problems and reads no paths from ids', async () => {

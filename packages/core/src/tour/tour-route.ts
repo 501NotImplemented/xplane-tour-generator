@@ -533,12 +533,21 @@ function briefingTitles(tour: Tour): { titles?: Record<string, string> } {
  * names, and the briefings' titles and texts in every language.
  */
 export function tourMatches(tour: Tour, query: string): boolean {
+  return searchTextMatches(tourSearchText(tour), query);
+}
+
+/** Whether every word of the query is in a tour's search text (tourSearchText). */
+export function searchTextMatches(text: string, query: string): boolean {
   const words = query
     .toLocaleLowerCase()
     .split(/\s+/)
     .filter((word) => word !== '');
-  if (words.length === 0) return true;
-  const text = [
+  return words.every((word) => text.includes(word));
+}
+
+/** All a tour's words the library search looks in, lower case. */
+export function tourSearchText(tour: Tour): string {
+  return [
     tour.name,
     tour.description,
     ...tour.tags,
@@ -549,7 +558,6 @@ export function tourMatches(tour: Tour, query: string): boolean {
   ]
     .join(' ')
     .toLocaleLowerCase();
-  return words.every((word) => text.includes(word));
 }
 
 /** The stops of a tour flown the other way round: a loop keeps its base at both ends. */

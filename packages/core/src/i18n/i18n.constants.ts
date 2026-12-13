@@ -605,6 +605,7 @@ export const CommonKey = {
   toursSourceExamples: 'tours.sourceExamples',
   toursSourceWorld: 'tours.sourceWorld',
   toursWorldAdding: 'tours.worldAdding',
+  toursLoading: 'tours.loading',
   toursSourceLabel: 'tours.sourceLabel',
   toursFilterContinent: 'tours.filterContinent',
   toursFilterCountries: 'tours.filterCountries',
