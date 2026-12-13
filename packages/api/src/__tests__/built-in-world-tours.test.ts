@@ -100,6 +100,40 @@ async function setUp(pool: readonly GeneratorAirport[] = Fields.map(field)) {
 }
 
 describe('addBuiltInWorldTours', () => {
+  it('keeps each leg its own words when the route flies the same two fields more than once', async () => {
+    const { api, marker } = await setUp();
+    const leg = (from: string, to: string, n: number) => ({
+      from,
+      to,
+      via: [{ name: { en: `Point ${n}`, uk: `Точка ${n}` }, lat: 50.5, lon: 28 + n / 10 }],
+      briefing: { en: `Leg ${n}.`, uk: `Етап ${n}.` },
+    });
+    const BackAndForth: WorldTour = {
+      ...Tour,
+      legs: [
+        leg('XUK0012', 'UKLR', 1),
+        leg('UKLR', 'XUK0012', 2),
+        leg('XUK0012', 'UKLR', 3),
+        leg('UKLR', 'XUK0012', 4),
+      ],
+    };
+    await addBuiltInWorldTours(api, [BackAndForth], marker, 'en');
+    const { tours } = await api.listTours({ tag: 'world-vfr' });
+    const { tour } = await api.getTour({ id: tours[0]?.id ?? '' });
+    expect(tour.legs.map((saved) => saved.booklet?.en)).toEqual([
+      'Leg 1.',
+      'Leg 2.',
+      'Leg 3.',
+      'Leg 4.',
+    ]);
+    expect(tour.legs.map((saved) => saved.waypoints[0]?.name)).toEqual([
+      'Point 1',
+      'Point 2',
+      'Point 3',
+      'Point 4',
+    ]);
+  });
+
   it('saves a tour with its story, legs briefed and sights on the way, once', async () => {
     const { api, marker } = await setUp();
     expect(await addBuiltInWorldTours(api, [Tour], marker, 'uk')).toEqual({
@@ -309,6 +343,39 @@ describe('refreshWorldTourTexts', () => {
     const Next: WorldTour = { ...Rewritten, title: { en: 'Next Loop', uk: 'Наступне коло' } };
     await refreshWorldTourTexts(api, [Next], marker, 'en', NoPrevious);
     expect((await api.getTour({ id })).tour.name).toBe('Next Loop');
+  });
+
+  it('heals a tour whose repeated legs got the first such leg words before 0.9.8', async () => {
+    const context = await setUp();
+    const leg = (from: string, to: string, n: number) => ({
+      from,
+      to,
+      via: [{ name: { en: `Point ${n}`, uk: `Точка ${n}` }, lat: 50.5, lon: 28 + n / 10 }],
+      briefing: { en: `Leg ${n}.`, uk: `Етап ${n}.` },
+    });
+    const BackAndForth: WorldTour = {
+      ...Tour,
+      legs: [leg('XUK0012', 'UKLR', 1), leg('UKLR', 'XUK0012', 2), leg('XUK0012', 'UKLR', 3)],
+    };
+    await addBuiltInWorldTours(context.api, [BackAndForth], context.marker, 'en');
+    const { tours } = await context.api.listTours({ tag: 'world-vfr' });
+    const id = tours[0]?.id ?? '';
+    // As the old import left it: leg 3 with leg 1's words, kept as edited.
+    const { tour } = await context.api.getTour({ id });
+    await context.api.updateTour({
+      id,
+      legs: [{ index: 2, booklet: tour.legs[0]?.booklet ?? {} }],
+    });
+    const saved = JSON.parse(await readFile(context.marker, 'utf8')) as {
+      tours: Record<string, { texts: string }>;
+    };
+    saved.tours[Tour.id] = { ...saved.tours[Tour.id], texts: '' } as { texts: string };
+    await writeFile(context.marker, JSON.stringify(saved), 'utf8');
+    expect(
+      await refreshWorldTourTexts(context.api, [BackAndForth], context.marker, 'en', NoPrevious),
+    ).toMatchObject({ edited: [], failed: [] });
+    const healed = (await context.api.getTour({ id })).tour;
+    expect(healed.legs.map((saved) => saved.booklet?.en)).toEqual(['Leg 1.', 'Leg 2.', 'Leg 3.']);
   });
 
   it('goes on past a tour it cannot write, and remembers the rest', async () => {

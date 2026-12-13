@@ -3,16 +3,16 @@
   "countries": ["AT"],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Austria: A Loop from the Grossglockner to Lake Constance and Back",
-    "uk": "Австрія: петля від Гросглокнера до Боденського озера й назад"
+    "en": "Austria: A Grand Loop from the Grossglockner to Vienna and Lake Constance",
+    "uk": "Австрія: велика петля від Гросглокнера до Відня й Боденського озера"
   },
   "summary": {
-    "en": "Thirteen legs in a loop from Zell am See: over the main ridge of the Alps past the Grossglockner, the Carinthian lakes, Graz, Eisenstadt, Vienna and the Danube, the Salzkammergut and Salzburg, Tyrol and the Arlberg to Bregenz, then back through the Lech valley, past the Zugspitze, Innsbruck, the Zillertal and the Krimml Waterfalls.",
-    "uk": "Тринадцять етапів петлею від Целль-ам-Зее: через головний хребет Альп повз Гросглокнер, озера Каринтії, Грац, Айзенштадт, Відень і Дунай, Зальцкаммергут і Зальцбург, Тіроль і Арльберг до Брегенца, а назад — долиною Леха, повз Цугшпітце, Інсбрук, Ціллерталь і Кріммльські водоспади."
+    "en": "Twenty-one legs in a loop round Austria from Zell am See: past the Grossglockner to Lienz and the Carinthian lakes, through Styria to Graz and Riegersburg, over the Semmering to Mariazell, Wiener Neustadt, Eisenstadt and Vienna, north through the Weinviertel and the Waldviertel, along the Wachau and the Mühlviertel, through the Salzkammergut and the Lungau to Salzburg, then Tyrol, the Montafon and Lake Constance, and back by the Lech valley, the Zillertal and the Krimml Waterfalls.",
+    "uk": "Двадцять один етап петлею навколо Австрії від Целль-ам-Зее: повз Гросглокнер до Лієнца й озер Каринтії, через Штирію до Граца й Рігерсбурга, через Земмерінг до Маріацелля, Вінер-Нойштадта, Айзенштадта й Відня, на північ через Вайнфіртель і Вальдфіртель, уздовж Вахау й Мюльфіртеля, через Зальцкаммергут і Лунгау до Зальцбурга, далі Тіроль, Монтафон і Боденське озеро, а назад — долиною Леха, Ціллерталем і повз Кріммльські водоспади."
   },
   "story": {
-    "en": "This tour makes a loop through almost all of Austria in thirteen legs, from the high Alps to the Pannonian plain, west to Lake Constance and back to Zell am See.\n\nIt starts at Zell am See and crosses the main ridge of the Alps right away, beside the Grossglockner, at 3,798 m the highest mountain in the country, with the Pasterze glacier below it. South of the ridge lie the Drava valley and the lakes of Carinthia: the Weissensee, the Millstätter See and the Wörthersee, where Brahms and Mahler spent their summers composing. From there the route crosses the Koralpe into Styria, passes Graz and turns north through Burgenland to Eisenstadt, the town of Haydn and the Esterházy princes.\n\nNear the end of that leg you pass Wiener Neustadt, one of the cradles of Austrian aviation. Its airfield opened in the first years of powered flight, and in 1910 Igo Etrich flew his Taube monoplane there, a design that soon became one of the most widely built aircraft before the First World War. Earlier still, in 1901, Wilhelm Kress tested a powered seaplane on the Wienerwaldsee west of Vienna. Vienna itself follows, then the Danube through the Wachau with Melk Abbey and St. Florian, Bruckner's abbey near Linz.\n\nThe second half runs west through the Salzkammergut lakes to Salzburg, the city of Mozart and of the summer festival held since 1920. At Salzburg airport the Flying Bulls keep a collection of historic aircraft in Hangar-7. Then Tyrol: Kufstein fortress, the Achensee and Innsbruck, host of the Winter Olympics in 1964 and 1976, and over the Arlberg into Vorarlberg and down to the lake at Bregenz. The way back runs north of the Inn: up the wild Lech valley to Reutte, past the Zugspitze to Innsbruck, then over the Tux Alps into the Zillertal and past the Krimml Waterfalls home to Zell am See.\n\nThis is mountain flying. Several legs cross ridges at 7,000–11,000 ft, valleys are narrow and the weather changes quickly, so fly the Alpine legs only in clear, calm conditions. Innsbruck, Salzburg, Linz, Graz, Klagenfurt and Vienna have control zones, and Hungary, Germany and Switzerland lie close to the route.",
-    "uk": "Цей тур — петля майже через усю Австрію за тринадцять етапів: від високих Альп до Паннонської рівнини, на захід до Боденського озера й назад до Целль-ам-Зее.\n\nВін починається в Целль-ам-Зее і відразу перетинає головний хребет Альп поруч із Гросглокнером — найвищою горою країни (3798 м), під якою лежить льодовик Пастерце. На південь від хребта — долина Драви й озера Каринтії: Вайсензее, Мілльштеттер-Зее і Вертерзее, на берегах якого проводили літо за роботою Брамс і Малер. Звідти маршрут переходить через Коральпе в Штирію, минає Грац і повертає на північ через Бургенланд до Айзенштадта — міста Гайдна й князів Естергазі.\n\nНаприкінці цього етапу ви пролетите біля Вінер-Нойштадта, однієї з колисок австрійської авіації. Тутешній аеродром з'явився в перші роки моторних польотів, і 1910 року Іго Етріх літав звідси на своєму моноплані «Таубе» — конструкції, яка невдовзі стала одним із найпоширеніших літаків перед Першою світовою війною. Ще раніше, 1901 року, Вільгельм Кресс випробовував моторний гідролітак на озері Вінервальдзее на захід від Відня. Далі — сам Відень, Дунай у Вахау з Мелькським абатством і Санкт-Флоріан, абатство Брукнера біля Лінца.\n\nДруга половина туру веде на захід через озера Зальцкаммергуту до Зальцбурга — міста Моцарта й літнього фестивалю, що відбувається з 1920 року. В аеропорту Зальцбурга команда Flying Bulls тримає в ангарі Hangar-7 колекцію історичних літаків. Потім Тіроль: фортеця Куфштайн, Ахензее та Інсбрук, що приймав зимові Олімпійські ігри 1964 і 1976 років, і через Арльберг у Форарльберг, униз до озера біля Брегенца. Назад маршрут веде на північ від Інну: угору дикою долиною Леха до Ройтте, повз Цугшпітце до Інсбрука, а тоді через Туксерські Альпи в долину Ціллерталь і повз Кріммльські водоспади додому, до Целль-ам-Зее.\n\nЦе гірські польоти. Кілька етапів перетинають хребти на висоті 7000–11 000 футів, долини вузькі, а погода мінлива, тож альпійські етапи летіть лише в ясну й тиху погоду. Інсбрук, Зальцбург, Лінц, Грац, Клагенфурт і Відень мають контрольовані зони, а кордони Угорщини, Німеччини та Швейцарії проходять близько від маршруту."
+    "en": "This tour flies a full loop round Austria in twenty-one legs, from the high Alps to the Pannonian plain, the Czech border and Lake Constance.\n\nIt starts by crossing the main ridge of the Alps beside the Grossglockner, at 3,798 m the highest mountain in Austria, down to Lienz in East Tyrol and the lakes of Carinthia, where Brahms and Mahler spent their summers composing. Past the Zeltweg air base of the Austrian Air Force it follows the Mur to Graz and the castle rock of Riegersburg, then crosses the Semmering, with its 19th-century mountain railway, to the pilgrimage town of Mariazell.\n\nWiener Neustadt is one of the cradles of Austrian aviation. Its airfield opened in the first years of powered flight, and in 1910 Igo Etrich flew his Taube monoplane there, a design that soon became one of the most widely built aircraft before the First World War. Earlier still, in 1901, Wilhelm Kress tested a powered seaplane on the Wienerwaldsee west of Vienna, and in 1912 the city opened its airfield at Aspern, which closed in 1977.\n\nAfter Eisenstadt, Lake Neusiedl and Vienna the route turns north through the vineyards of the Weinviertel to the Thaya on the Czech border, crosses the forests of the Waldviertel and follows the Danube through the Wachau past Melk Abbey. It continues over the Mühlviertel, past Bruckner's abbey of St. Florian and the Schlögen loop of the Danube, then through the Salzkammergut by the Attersee, Hallstatt and the Dachstein, into the high Lungau and down the Salzach to Salzburg, where the Flying Bulls keep a collection of historic aircraft in Hangar-7 at the airport.\n\nThe last part runs through Tyrol: Kufstein, the Achensee and Innsbruck, host of the Winter Olympics in 1964 and 1976, then over the Arlberg into the Montafon and to Lake Constance at Bregenz, and home by the Lech valley, the Zugspitze, the Zillertal and the Krimml Waterfalls.\n\nThis is mountain flying. Several legs cross ridges at 8,000–11,000 ft, valleys are narrow and the weather changes quickly, so fly the Alpine legs only in clear, calm conditions. Innsbruck, Salzburg, Linz, Graz, Klagenfurt, Zeltweg and Vienna have control zones, and the borders of Austria's neighbours run close to the route.",
+    "uk": "Цей тур — повна петля навколо Австрії за двадцять один етап: від високих Альп до Паннонської рівнини, чеського кордону й Боденського озера.\n\nВін починається з перетину головного хребта Альп поруч із Гросглокнером — найвищою горою Австрії (3798 м) — і спускається до Лієнца у Східному Тіролі та до озер Каринтії, де проводили літо за роботою Брамс і Малер. Повз авіабазу Збройних сил Австрії в Цельтвезі маршрут іде вздовж Мури до Граца й замкової скелі Рігерсбурга, а тоді через Земмерінг із його гірською залізницею XIX століття — до прощального містечка Маріацелль.\n\nВінер-Нойштадт — одна з колисок австрійської авіації. Тутешній аеродром з'явився в перші роки моторних польотів, і 1910 року Іго Етріх літав звідси на своєму моноплані «Таубе» — конструкції, яка невдовзі стала одним із найпоширеніших літаків перед Першою світовою війною. Ще раніше, 1901 року, Вільгельм Кресс випробовував моторний гідролітак на озері Вінервальдзее на захід від Відня, а 1912 року місто відкрило аеродром Асперн, закритий 1977-го.\n\nПісля Айзенштадта, Нойзідлерського озера й Відня маршрут повертає на північ через виноградники Вайнфіртеля до Таї на чеському кордоні, перетинає ліси Вальдфіртеля й іде Дунаєм крізь Вахау повз Мелькське абатство. Далі — над Мюльфіртелем, повз абатство Брукнера Санкт-Флоріан і Шлегенську петлю Дунаю, потім через Зальцкаммергут повз Аттерзее, Гальштат і Дахштайн у високогірний Лунгау й униз долиною Зальцаху до Зальцбурга, де в аеропорту, в ангарі Hangar-7, команда Flying Bulls тримає колекцію історичних літаків.\n\nОстання частина пролягає Тіролем: Куфштайн, Ахензее та Інсбрук, що приймав зимові Олімпійські ігри 1964 і 1976 років, далі через Арльберг у Монтафон і до Боденського озера біля Брегенца, а додому — долиною Леха, повз Цугшпітце, через Ціллерталь і повз Кріммльські водоспади.\n\nЦе гірські польоти. Кілька етапів перетинають хребти на висоті 8000–11 000 футів, долини вузькі, а погода мінлива, тож альпійські етапи летіть лише в ясну й тиху погоду. Інсбрук, Зальцбург, Лінц, Грац, Клагенфурт, Цельтвег і Відень мають контрольовані зони, а кордони сусідніх країн проходять близько від маршруту."
   },
   "legs": [
     {
@@ -92,6 +92,33 @@
     },
     {
       "from": "LOKW",
+      "to": "LOGT",
+      "via": [
+        {
+          "name": {
+            "en": "Red Bull Ring, Spielberg",
+            "uk": "Ред Булл Ринг, Шпільберг"
+          },
+          "lat": 47.2197,
+          "lon": 14.7647
+        },
+        {
+          "name": {
+            "en": "Seckau Abbey",
+            "uk": "Абатство Зекау"
+          },
+          "lat": 47.2742,
+          "lon": 14.7875,
+          "q": "Q334274"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Aichfeld and Seckau.** North of Wolfsberg the upper Lavant valley climbs to the Obdach saddle and drops into the Aichfeld, the wide basin of the Mur around Judenburg, Zeltweg and Knittelfeld. Beside Zeltweg lies an air base of the Austrian Air Force, home of its Eurofighter jets, and next to it the Red Bull Ring at Spielberg, where the Austrian Formula One Grand Prix is held. On the northern edge of the basin, below the Seckau Alps, stands Seckau Abbey, founded in the 12th century, with its Romanesque basilica. East of it the Mur valley leads to Leoben, a mining and steel town with a university of mining.\n\n*Navigation:* north from Wolfsberg up the Lavant valley and over the Obdach saddle into the Aichfeld, cruising 6,000 ft. Zeltweg is a military air base: keep clear of its control zone or call it for a crossing. Pass the Red Bull Ring, turn north to Seckau Abbey, then fly east along the foot of the mountains to Timmersdorf, west of Leoben. Leoben–Timmersdorf has a grass runway of about 625 m in the valley.",
+        "uk": "**Етап 4 — Айхфельд і Зекау.** На північ від Вольфсберга верхня долина Лаванту піднімається до сідловини Обдах і спускається в Айхфельд — широку улоговину Мури довкола Юденбурга, Цельтвега й Кніттельфельда. Біля Цельтвега розташована авіабаза Збройних сил Австрії, де базуються її винищувачі Eurofighter, а поруч — траса Ред Булл Ринг у Шпільберзі, де проходить Гран-прі Австрії «Формули-1». На північному краю улоговини, під Зекауськими Альпами, стоїть абатство Зекау, засноване в XII столітті, з романською базилікою. На схід від нього долина Мури веде до Леобена — міста гірників і сталеварів із гірничим університетом.\n\n*Навігація:* з Вольфсберга на північ угору долиною Лаванту й через сідловину Обдах в Айхфельд, крейсерська висота 6000 футів. Цельтвег — військова авіабаза: оминайте її контрольовану зону або запросіть перетин. Пройдіть над Ред Булл Ринґом, поверніть на північ до абатства Зекау, далі летіть на схід уздовж підніжжя гір до Тіммерсдорфа на захід від Леобена. Леобен-Тіммерсдорф має трав'яну смугу близько 625 м у долині."
+      }
+    },
+    {
+      "from": "LOGT",
       "to": "LOGF",
       "via": [
         {
@@ -111,16 +138,70 @@
           "lat": 47.0719,
           "lon": 15.4422,
           "q": "Q262563"
+        },
+        {
+          "name": {
+            "en": "Riegersburg Castle",
+            "uk": "Замок Рігерсбург"
+          },
+          "lat": 47.0047,
+          "lon": 15.9325,
+          "q": "Q872115"
         }
       ],
       "briefing": {
-        "en": "**Leg 4 — Graz.** North-east of Wolfsberg the route crosses the Koralpe and the Pack saddle into Styria and descends into the Mur valley at Graz, Austria's second-largest city. On its western edge stands Eggenberg Palace, built in the 17th century to a cosmic plan, with 365 outer windows and 24 state rooms for the days and hours. The old town below the Schlossberg hill, with its red roofs and the cathedral, is a World Heritage Site. East of Graz the land turns into the rolling hills of eastern Styria, with orchards, vineyards and thermal spas, down to Fürstenfeld near the Hungarian border.\n\n*Navigation:* north-east from Wolfsberg over the Koralpe and the Pack saddle — terrain about 2,000 m to the south, so cruise 7,000 ft — then descend into the Mur valley. Eggenberg lies on the western edge of Graz; stay clear of Graz's control zone or ask for a crossing, pass the cathedral and the Schlossberg, then fly east over rolling hills to Fürstenfeld. Paved runway of about 700 m on the Feistritz river, close to the Hungarian border.",
-        "uk": "**Етап 4 — Грац.** На північний схід від Вольфсберга маршрут перетинає Коральпе й сідловину Пак, входить у Штирію і спускається в долину Мури біля Граца, другого за величиною міста Австрії. На його західній околиці стоїть палац Еггенберг, збудований у XVII столітті за «космічним» задумом: 365 зовнішніх вікон і 24 парадні зали — за днями року й годинами доби. Старе місто під пагорбом Шлосберг із червоними дахами й собором внесене до Світової спадщини ЮНЕСКО. На схід від Граца починаються хвилясті пагорби Східної Штирії з садами, виноградниками й термальними курортами — аж до Фюрстенфельда біля угорського кордону.\n\n*Навігація:* з Вольфсберга на північний схід через Коральпе й сідловину Пак — на півдні рельєф близько 2000 м, тож летіть на 7000 футах, — далі знижуйтеся в долину Мури. Еггенберг — на західній околиці Граца; тримайтеся поза контрольованою зоною Граца або запросіть перетин, пройдіть над собором і Шлосбергом і летіть на схід над хвилястими пагорбами до Фюрстенфельда. Смуга з твердим покриттям близько 700 м на річці Файстриц, поблизу угорського кордону."
+        "en": "**Leg 5 — Graz and Riegersburg.** From Leoben the Mur flows east to Bruck and then south through a narrow, wooded valley to Graz, Austria's second-largest city. On its western edge stands Eggenberg Palace, built in the 17th century to a cosmic plan, with 365 outer windows and 24 state rooms for the days and hours. The old town below the Schlossberg hill, with its red roofs and the cathedral, is a World Heritage Site. East of Graz lies the Styrian volcano land, where Riegersburg Castle stands on the steep rock of an extinct volcano high above the hills. Beyond it Fürstenfeld lies close to the Hungarian border.\n\n*Navigation:* east from Timmersdorf along the Mur to Bruck, then south down the Mur valley to Graz, cruising 5,000 ft. Eggenberg lies on the western edge of the city; stay clear of Graz's control zone or ask for a crossing, pass the cathedral and the Schlossberg, then fly east over rolling hills to the castle rock of Riegersburg and on to Fürstenfeld. Paved runway of about 700 m on the Feistritz river, close to the Hungarian border.",
+        "uk": "**Етап 5 — Грац і Рігерсбург.** Від Леобена Мура тече на схід до Брука, а тоді на південь вузькою лісистою долиною до Граца, другого за величиною міста Австрії. На його західній околиці стоїть палац Еггенберг, збудований у XVII столітті за «космічним» задумом: 365 зовнішніх вікон і 24 парадні зали — за днями року й годинами доби. Старе місто під пагорбом Шлосберг із червоними дахами й собором внесене до Світової спадщини ЮНЕСКО. На схід від Граца лежить Штирійський вулканічний край, де замок Рігерсбург стоїть на стрімкій скелі згаслого вулкана високо над пагорбами. За ним, біля угорського кордону, — Фюрстенфельд.\n\n*Навігація:* із Тіммерсдорфа на схід уздовж Мури до Брука, далі на південь долиною Мури до Граца, крейсерська висота 5000 футів. Еггенберг — на західній околиці міста; тримайтеся поза контрольованою зоною Граца або запросіть перетин, пройдіть над собором і Шлосбергом і летіть на схід над хвилястими пагорбами до замкової скелі Рігерсбурга й далі до Фюрстенфельда. Смуга з твердим покриттям близько 700 м на річці Файстриц, поблизу угорського кордону."
       }
     },
     {
       "from": "LOGF",
-      "to": "LOAV",
+      "to": "LOGM",
+      "via": [
+        {
+          "name": {
+            "en": "Semmering Pass",
+            "uk": "Перевал Земмерінг"
+          },
+          "lat": 47.6339,
+          "lon": 15.8297
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Semmering.** North of Fürstenfeld the hills of eastern Styria rise to the Wechsel ridge, and beyond it lies the Semmering pass, the old gateway from Vienna to the south. The Semmering railway, built between 1848 and 1854 to the plans of Carl von Ghega, winds over the pass on viaducts and through tunnels; it was one of the first railways built across a high mountain range and is a World Heritage Site. West of the pass the Mürz valley leads into the limestone Alps of northern Styria, and over a low saddle lies Mariazell, Austria's most important place of pilgrimage, with its basilica.\n\n*Navigation:* north from Fürstenfeld past Hartberg and over the Wechsel ridge to the Semmering pass, cruising 6,500 ft. Turn west down the Mürz valley past Mürzzuschlag, then north-west up the valley past Mürzsteg and over the Frein saddle to Mariazell, with the Rax and the Schneealpe on your right. Mariazell's paved runway of about 700 m lies high in the mountains, with terrain close around it.",
+        "uk": "**Етап 6 — Земмерінг.** На північ від Фюрстенфельда пагорби Східної Штирії піднімаються до хребта Вексель, а за ним лежить перевал Земмерінг — давні ворота з Відня на південь. Земмерінгська залізниця, збудована в 1848–1854 роках за проєктом Карла фон Геги, в'ється через перевал віадуками й тунелями; це одна з перших залізниць, прокладених через високий гірський хребет, і вона внесена до Світової спадщини ЮНЕСКО. На захід від перевалу долина Мюрца веде у вапнякові Альпи Північної Штирії, а за невисокою сідловиною лежить Маріацелль із базилікою — найважливіше місце прощі в Австрії.\n\n*Навігація:* із Фюрстенфельда на північ повз Гартберг і через хребет Вексель до перевалу Земмерінг, крейсерська висота 6500 футів. Поверніть на захід униз долиною Мюрца повз Мюрццушлаг, далі на північний захід угору долиною повз Мюрцштег і через сідловину Фрайн до Маріацелля; Ракс і Шнеальпе лишаються праворуч. Смуга з твердим покриттям у Маріацеллі, близько 700 м, лежить високо в горах, рельєф підступає близько."
+      }
+    },
+    {
+      "from": "LOGM",
+      "to": "LOAN",
+      "via": [
+        {
+          "name": {
+            "en": "Puchberg, below the Schneeberg",
+            "uk": "Пухберг під Шнеебергом"
+          },
+          "lat": 47.788,
+          "lon": 15.912
+        },
+        {
+          "name": {
+            "en": "Hohe Wand",
+            "uk": "Гоге-Ванд"
+          },
+          "lat": 47.834,
+          "lon": 16.048,
+          "q": "Q475028"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Schneeberg and the Hohe Wand.** East of Mariazell the route crosses the wooded Lower Austrian Alps towards the Schneeberg, at 2,076 m the highest mountain of Lower Austria; a rack railway climbs towards its summit from Puchberg. Beyond it the limestone plateau of the Hohe Wand ends in steep cliffs above the Vienna basin. Wiener Neustadt lies on the plain below, with the rounded hills of the Bucklige Welt to the south. Its castle has housed the Theresian Military Academy since the 18th century, and its airfield dates from the earliest years of flying in Austria: Igo Etrich flew his Taube monoplane there in 1910.\n\n*Navigation:* east from Mariazell over the wooded hills, cruising 7,500 ft, and pass north of the Schneeberg, keeping its summit on your right. Continue over Puchberg to the Hohe Wand and descend to the plain of Wiener Neustadt. Wiener Neustadt Ost has a paved runway of about 1,070 m; the grass field of Wiener Neustadt West lies just beside it, with busy training and gliding traffic.",
+        "uk": "**Етап 7 — Шнееберг і Гоге-Ванд.** На схід від Маріацелля маршрут перетинає лісисті Нижньоавстрійські Альпи в напрямку Шнееберга — найвищої гори Нижньої Австрії (2076 м); від Пухберга до вершини піднімається зубчаста залізниця. За ним вапнякове плато Гоге-Ванд обривається стрімкими скелями над Віденською улоговиною. Унизу, на рівнині, лежить Вінер-Нойштадт, а на південь від нього — округлі пагорби Букліге-Вельт. У місцевому замку з XVIII століття розміщується Терезіанська військова академія, а аеродром бере початок із перших років авіації в Австрії: 1910 року тут літав на своєму моноплані «Таубе» Іго Етріх.\n\n*Навігація:* із Маріацелля на схід над лісистими горами, крейсерська висота 7500 футів; пройдіть на північ від Шнееберга, тримаючи вершину праворуч. Далі над Пухбергом до Гоге-Ванд і зниження на рівнину Вінер-Нойштадта. Вінер-Нойштадт-Ост має смугу з твердим покриттям близько 1070 м; поруч лежить трав'яне поле Вінер-Нойштадт-Вест із жвавими навчальними й планерними польотами."
+      }
+    },
+    {
+      "from": "LOAN",
+      "to": "LOAS",
       "via": [
         {
           "name": {
@@ -130,16 +211,24 @@
           "lat": 47.8465,
           "lon": 16.5193,
           "q": "Q686787"
+        },
+        {
+          "name": {
+            "en": "Rust on Lake Neusiedl",
+            "uk": "Руст на Нойзідлерському озері"
+          },
+          "lat": 47.801,
+          "lon": 16.672
         }
       ],
       "briefing": {
-        "en": "**Leg 5 — Eisenstadt.** North of Fürstenfeld lie the hills of southern Burgenland, the youngest Austrian province, which joined the country in 1921. Further north the land opens towards the Leitha hills and Lake Neusiedl. In Eisenstadt stands the baroque palace of the Esterházy princes, whom Joseph Haydn served as court musician for decades; its great hall is now called the Haydn Hall. West of Eisenstadt you pass Wiener Neustadt, whose airfield dates from the earliest years of flying in Austria; Igo Etrich flew his Taube there in 1910. Bad Vöslau lies at the foot of the Vienna Woods.\n\n*Navigation:* north from Fürstenfeld across the hills of southern Burgenland, keeping the Hungarian border to your right, past the Geschriebenstein ridge and over the Bucklige Welt to the plain of Eisenstadt. Circle the palace at 2,500 ft, then west past Wiener Neustadt (busy training airspace) to Bad Vöslau at the foot of the Vienna Woods. Cruise 4,000 ft over the hills. Vöslau has a paved runway of about 950 m.",
-        "uk": "**Етап 5 — Айзенштадт.** На північ від Фюрстенфельда лежать пагорби Південного Бургенланду — наймолодшої австрійської землі, що ввійшла до складу країни 1921 року. Далі на північ місцевість відкривається до Лейтських гір і Нойзідлерського озера. В Айзенштадті стоїть бароковий палац князів Естергазі, яким Йозеф Гайдн десятиліттями служив придворним музикантом; його велика зала тепер називається Залою Гайдна. На захід від Айзенштадта ви минаєте Вінер-Нойштадт, аеродром якого бере початок із перших років авіації в Австрії: 1910 року тут літав на своєму «Таубе» Іго Етріх. Бад-Феслау лежить біля підніжжя Віденського лісу.\n\n*Навігація:* із Фюрстенфельда на північ над пагорбами Південного Бургенланду, тримаючи угорський кордон праворуч, повз хребет Гешрібенштайн і над Буклігою Вельт до айзенштадтської рівнини. Зробіть коло над палацом на 2500 футах, далі на захід повз Вінер-Нойштадт (жвавий навчальний простір) до Бад-Феслау біля підніжжя Віденського лісу. Над пагорбами — 4000 футів. У Феслау смуга з твердим покриттям близько 950 м."
+        "en": "**Leg 8 — Eisenstadt and Lake Neusiedl.** East of Wiener Neustadt the Leitha hills divide the Vienna basin from northern Burgenland, the youngest Austrian province, which joined the country in 1921. In Eisenstadt stands the baroque palace of the Esterházy princes, whom Joseph Haydn served as court musician for decades; its great hall is now called the Haydn Hall. Beyond lies Lake Neusiedl, a wide, shallow steppe lake fringed by reeds and shared with Hungary; storks nest on the chimneys of Rust on its western shore. North of the lake, near the Danube, lie the remains of Carnuntum, once the capital of the Roman province of Upper Pannonia.\n\n*Navigation:* east from Wiener Neustadt past the Leitha hills to Eisenstadt; circle the palace at 2,500 ft, then fly east to Rust on the lake shore. Turn north over the vineyards and the Leitha towards the Danube and Spitzerberg, cruising 2,500 ft. The Hungarian border crosses the lake, the Slovak border lies a few miles east of the airfield and Vienna's control zone is close to the west. Spitzerberg has a grass runway of about 700 m.",
+        "uk": "**Етап 8 — Айзенштадт і Нойзідлерське озеро.** На схід від Вінер-Нойштадта Лейтські гори відділяють Віденську улоговину від Північного Бургенланду — наймолодшої австрійської землі, що ввійшла до складу країни 1921 року. В Айзенштадті стоїть бароковий палац князів Естергазі, яким Йозеф Гайдн десятиліттями служив придворним музикантом; його велика зала тепер називається Залою Гайдна. Далі лежить Нойзідлерське озеро — широке й мілке степове озеро в облямівці очерету, спільне з Угорщиною; на комінах Руста на його західному березі гніздяться лелеки. На північ від озера, біля Дунаю, — рештки Карнунтума, колись столиці римської провінції Верхня Паннонія.\n\n*Навігація:* із Вінер-Нойштадта на схід повз Лейтські гори до Айзенштадта; зробіть коло над палацом на 2500 футах, тоді летіть на схід до Руста на березі озера. Поверніть на північ над виноградниками й Лейтою до Дунаю та Шпітцерберга, крейсерська висота 2500 футів. Угорський кордон перетинає озеро, словацький — за кілька миль на схід від аеродрому, а контрольована зона Відня — зовсім близько на заході. Шпітцерберг має трав'яну смугу близько 700 м."
       }
     },
     {
-      "from": "LOAV",
-      "to": "LOAG",
+      "from": "LOAS",
+      "to": "LOAU",
       "via": [
         {
           "name": {
@@ -161,14 +250,77 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 6 — Vienna and the Kahlenberg.** North of Vöslau the Vienna Woods give way to the capital. Mozart, Beethoven, Schubert, Brahms and the Strauss family lived and worked here. From the air you can pick out the Hofburg, the former imperial palace, the Ringstrasse with the State Opera, and the spire of St. Stephen's Cathedral. On the city's north-western edge the Kahlenberg rises above the Danube and the vineyards of Heiligenstadt, where Beethoven wrote his Heiligenstadt Testament in 1802. Beyond Klosterneuburg Abbey the Danube leads west past Tulln to Krems.\n\n*Navigation:* north from Vöslau along the edge of the Vienna Woods. The city lies under the Schwechat control zone: request a VFR crossing and follow the route the controller gives you, usually along the Danube. Then north-west past the Kahlenberg and Klosterneuburg Abbey, along the Danube past Tulln to Krems. Cruise 2,500 ft over the city as cleared. Krems–Langenlois has a paved runway of about 900 m among the vineyards north of the river.",
-        "uk": "**Етап 6 — Відень і Каленберг.** На північ від Феслау Віденський ліс поступається столиці. Тут жили й працювали Моцарт, Бетховен, Шуберт, Брамс і родина Штраусів. З повітря добре видно Гофбург — колишню імператорську резиденцію, Рінгштрасе з Державною оперою й шпиль собору Святого Стефана. На північно-західній околиці міста над Дунаєм і виноградниками Гайлігенштадта височіє Каленберг; у Гайлігенштадті 1802 року Бетховен написав свій «Гайлігенштадтський заповіт». За абатством Клостернойбург Дунай веде на захід повз Тулльн до Кремса.\n\n*Навігація:* із Феслау на північ уздовж краю Віденського лісу. Місто лежить під контрольованою зоною Швехата: запросіть ПВП-перетин і тримайтеся маршруту, який дасть диспетчер, зазвичай уздовж Дунаю. Далі на північний захід повз Каленберг і абатство Клостернойбург, уздовж Дунаю повз Тулльн до Кремса. Над містом — 2500 футів, як дозволять. Кремс-Ланґенлойс має смугу з твердим покриттям близько 900 м серед виноградників на північ від річки."
+        "en": "**Leg 9 — Vienna and the Kahlenberg.** West of Spitzerberg the Danube leads past Schwechat into the capital. Mozart, Beethoven, Schubert, Brahms and the Strauss family lived and worked here. From the air you can pick out the Hofburg, the former imperial palace, the Ringstrasse with the State Opera, and the spire of St. Stephen's Cathedral. East of the river lay the airfield of Aspern, opened in 1912 and closed in 1977; a new town district now stands on its site. On the city's north-western edge the Kahlenberg rises above the Danube and the vineyards of Heiligenstadt, where Beethoven wrote his Heiligenstadt Testament in 1802.\n\n*Navigation:* west from Spitzerberg. The city lies under the Schwechat control zone: request a VFR crossing and follow the route the controller gives you, usually along the Danube. Then north-west past the Kahlenberg and Klosterneuburg Abbey, along the Danube to Stockerau. Cruise 2,500 ft over the city as cleared. Stockerau has a paved runway of about 800 m on the plain north of the river.",
+        "uk": "**Етап 9 — Відень і Каленберг.** На захід від Шпітцерберга Дунай веде повз Швехат до столиці. Тут жили й працювали Моцарт, Бетховен, Шуберт, Брамс і родина Штраусів. З повітря добре видно Гофбург — колишню імператорську резиденцію, Рінгштрасе з Державною оперою й шпиль собору Святого Стефана. На схід від річки лежав аеродром Асперн, відкритий 1912 року й закритий 1977-го; тепер на його місці виріс новий міський район. На північно-західній околиці міста над Дунаєм і виноградниками Гайлігенштадта височіє Каленберг; у Гайлігенштадті 1802 року Бетховен написав свій «Гайлігенштадтський заповіт».\n\n*Навігація:* зі Шпітцерберга на захід. Місто лежить під контрольованою зоною Швехата: запросіть ПВП-перетин і тримайтеся маршруту, який дасть диспетчер, зазвичай уздовж Дунаю. Далі на північний захід повз Каленберг і абатство Клостернойбург, уздовж Дунаю до Штоккерау. Над містом — 2500 футів, як дозволять. Штоккерау має смугу з твердим покриттям близько 800 м на рівнині на північ від річки."
+      }
+    },
+    {
+      "from": "LOAU",
+      "to": "LOAB",
+      "via": [
+        {
+          "name": {
+            "en": "Retz",
+            "uk": "Рец"
+          },
+          "lat": 48.757,
+          "lon": 15.948
+        },
+        {
+          "name": {
+            "en": "Thayatal National Park, Hardegg",
+            "uk": "Національний парк Таяталь, Гардегг"
+          },
+          "lat": 48.8522,
+          "lon": 15.8633,
+          "q": "Q612901"
+        },
+        {
+          "name": {
+            "en": "Raabs an der Thaya",
+            "uk": "Раабс-ан-дер-Тая"
+          },
+          "lat": 48.849,
+          "lon": 15.497
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Weinviertel and the Thaya valley.** North of Stockerau lies the Weinviertel, the wine quarter, Austria's largest wine-growing region: gentle hills, vineyards and lanes of wine cellars dug into the loess. At its north-western edge Retz has a windmill above the vineyards and a maze of old wine cellars beneath its market square. Beyond it the Thaya cuts a deep, winding valley along the Czech border; the Thayatal National Park on the Austrian bank faces the Czech Podyjí National Park, with the castle of Hardegg on a rock above the river. Further west the castle of Raabs stands where the German and the Moravian Thaya meet.\n\n*Navigation:* north-west from Stockerau over the vineyards to Retz, then to Hardegg and the Thaya valley — the river is the Czech border here, so do not cross it. Fly west to Raabs and on to Dobersberg, cruising 3,000 ft over the hills of the Waldviertel. Dobersberg has a paved runway of about 860 m; the Czech border is only a few miles to the north.",
+        "uk": "**Етап 10 — Вайнфіртель і долина Таї.** На північ від Штоккерау лежить Вайнфіртель, «винний край», — найбільший виноробний регіон Австрії: пологі пагорби, виноградники й вулички винних льохів, викопаних у лесі. На його північно-західному краю, у Реці, над виноградниками стоїть вітряк, а під ринковою площею тягнеться лабіринт старих винних льохів. Далі Тая прорізає глибоку звивисту долину вздовж чеського кордону: національний парк Таяталь на австрійському березі дивиться на чеський національний парк Подиї, а над річкою на скелі стоїть замок Гардегг. Ще західніше, там, де зливаються Німецька й Моравська Тая, стоїть замок Раабс.\n\n*Навігація:* зі Штоккерау на північний захід над виноградниками до Реца, тоді до Гардегга й долини Таї — тут річка є чеським кордоном, тож не перетинайте її. Летіть на захід до Раабса й далі до Доберсберга, крейсерська висота 3000 футів над пагорбами Вальдфіртеля. Доберсберг має смугу з твердим покриттям близько 860 м; чеський кордон — лише за кілька миль на північ."
+      }
+    },
+    {
+      "from": "LOAB",
+      "to": "LOAG",
+      "via": [
+        {
+          "name": {
+            "en": "Zwettl Abbey",
+            "uk": "Цветтльське абатство"
+          },
+          "lat": 48.6172,
+          "lon": 15.2017,
+          "q": "Q691787"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Waldviertel and Zwettl.** South of Dobersberg the Waldviertel, the forest quarter, spreads out as a granite upland of spruce woods, fields, fish ponds and small towns, part of the old Bohemian Massif. Near the town of Zwettl the Cistercian abbey of Zwettl, founded in 1138, lies by the Kamp river, its baroque church tower rising above the medieval cloister. East of Zwettl the Kamp is dammed into a chain of reservoirs, then winds through a wooded gorge down to the vineyards of Langenlois at the edge of the Danube valley.\n\n*Navigation:* south from Dobersberg over the Waldviertel to Zwettl Abbey, cruising 4,000 ft. Then south-east along the Kamp past the Ottenstein reservoir and down towards Langenlois. Krems–Langenlois has a paved runway of about 900 m among the vineyards north of the Danube.",
+        "uk": "**Етап 11 — Вальдфіртель і Цветтль.** На південь від Доберсберга розкинувся Вальдфіртель, «лісовий край», — гранітне нагір'я ялинових лісів, полів, рибних ставків і невеликих містечок, частина давнього Богемського масиву. Біля міста Цветтль над річкою Камп лежить цистерціанське абатство Цветтль, засноване 1138 року; його барокова вежа здіймається над середньовічною галереєю. На схід від Цветтля Камп перегороджений греблями в ланцюг водосховищ, а далі в'ється лісистою ущелиною вниз, до виноградників Ланґенлойса на краю долини Дунаю.\n\n*Навігація:* з Доберсберга на південь над Вальдфіртелем до абатства Цветтль, крейсерська висота 4000 футів. Далі на південний схід уздовж Кампу повз водосховище Оттенштайн і вниз до Ланґенлойса. Кремс-Ланґенлойс має смугу з твердим покриттям близько 900 м серед виноградників на північ від Дунаю."
       }
     },
     {
       "from": "LOAG",
-      "to": "LOLU",
+      "to": "LOLO",
       "via": [
+        {
+          "name": {
+            "en": "Dürnstein Castle ruins",
+            "uk": "Руїни замку Дюрнштайн"
+          },
+          "lat": 48.3978,
+          "lon": 15.5219,
+          "q": "Q188358"
+        },
         {
           "name": {
             "en": "Melk Abbey",
@@ -180,31 +332,118 @@
         },
         {
           "name": {
+            "en": "Freistadt",
+            "uk": "Фрайштадт"
+          },
+          "lat": 48.5115,
+          "lon": 14.5052
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Wachau, Melk and the Mühlviertel.** West of Krems the Danube enters the Wachau, a World Heritage valley of terraced vineyards. Above Dürnstein stand the ruins of the castle where the English king Richard the Lionheart was held captive in 1192–1193, and further upstream Aggstein castle crowns a rock above the river. At the western end of the valley the yellow baroque Benedictine abbey of Melk stands on a rock above the Danube. North of the river rise the granite hills of the Mühlviertel; Freistadt, an old trading town on the road to Bohemia, has kept much of its medieval town wall, towers and gates.\n\n*Navigation:* west from Krems along the Danube through the Wachau, past Dürnstein and Aggstein, to Melk Abbey, cruising 2,500 ft along the river. Then north-west over the hills of the Mühlviertel to Freistadt at 3,500 ft, and south to the Danube plain east of Linz. Stay clear of Linz's control zone. Linz-Ost has a grass runway of about 1,000 m.",
+        "uk": "**Етап 12 — Вахау, Мельк і Мюльфіртель.** На захід від Кремса Дунай входить у Вахау — долину терасових виноградників, внесену до Світової спадщини. Над Дюрнштайном стоять руїни замку, де 1192–1193 років тримали в полоні англійського короля Річарда Левове Серце, а вище за течією на скелі над рікою височіє замок Аґґштайн. На західному кінці долини на скелі над Дунаєм стоїть жовте барокове бенедиктинське абатство Мельк. На північ від ріки здіймаються гранітні пагорби Мюльфіртеля; Фрайштадт, давнє торгове місто на шляху до Богемії, зберіг значну частину середньовічних мурів, веж і брам.\n\n*Навігація:* із Кремса на захід уздовж Дунаю крізь Вахау, повз Дюрнштайн і Аґґштайн, до Мелькського абатства, над рікою — 2500 футів. Далі на північний захід над пагорбами Мюльфіртеля до Фрайштадта на 3500 футах і на південь до дунайської рівнини на схід від Лінца. Оминайте контрольовану зону Лінца. Лінц-Ост має трав'яну смугу близько 1000 м."
+      }
+    },
+    {
+      "from": "LOLO",
+      "to": "LOLS",
+      "via": [
+        {
+          "name": {
             "en": "St. Florian Monastery",
             "uk": "Монастир святого Флоріана"
           },
           "lat": 48.2069,
           "lon": 14.3783,
           "q": "Q877136"
+        },
+        {
+          "name": {
+            "en": "Schlögen loop of the Danube",
+            "uk": "Шлегенська петля Дунаю"
+          },
+          "lat": 48.427,
+          "lon": 13.872
         }
       ],
       "briefing": {
-        "en": "**Leg 7 — Melk and St. Florian.** West of Krems the Danube enters the Wachau, a World Heritage valley of terraced vineyards, with the ruins of Dürnstein and Aggstein castles above the river. At its western end the yellow baroque Benedictine abbey of Melk stands on a rock above the Danube. Beyond, over farmland south-east of Linz, lies the Augustinian abbey of St. Florian, where Anton Bruckner was a choirboy and later organist; he was buried in the crypt beneath the great organ in 1896. The leg ends near the Traunsee, north of Gmunden.\n\n*Navigation:* west from Krems along the Danube through the Wachau, past Dürnstein and Aggstein, to Melk Abbey. Leave the river and fly west over farmland to St. Florian, south-east of Linz — stay clear of Linz's control zone — then south-west to the northern end of the Traunsee. Cruise 2,500 ft along the river, 3,000 ft over the hills. Gmunden–Laakirchen has a short paved runway of about 540 m: precise speed on final.",
-        "uk": "**Етап 7 — Мельк і Санкт-Флоріан.** На захід від Кремса Дунай входить у Вахау — долину терасових виноградників, внесену до Світової спадщини, з руїнами замків Дюрнштайн і Аґґштайн над рікою. На західному її кінці на скелі над Дунаєм стоїть жовте барокове бенедиктинське абатство Мельк. Далі, над полями на південний схід від Лінца, — августинське абатство Санкт-Флоріан, де Антон Брукнер співав хлопчиком у хорі, а згодом був органістом; 1896 року його поховали в крипті під великим органом. Етап закінчується біля Траунзее, на північ від Гмундена.\n\n*Навігація:* із Кремса на захід уздовж Дунаю крізь Вахау, повз Дюрнштайн і Аґґштайн, до Мелькського абатства. Покиньте ріку й летіть на захід над полями до Санкт-Флоріана на південний схід від Лінца — оминайте контрольовану зону Лінца, — тоді на південний захід до північного краю Траунзее. Над рікою — 2500 футів, над пагорбами — 3000. Гмунден-Лаакірхен має коротку смугу з твердим покриттям близько 540 м: точно витримуйте швидкість на прямій."
+        "en": "**Leg 13 — St. Florian and the Schlögen loop.** South-east of Linz, among farmland, lies the Augustinian abbey of St. Florian, where Anton Bruckner was a choirboy and later organist; he was buried in the crypt beneath the great organ in 1896. Linz itself spreads along the Danube below the Pöstlingberg, with the tall neo-Gothic New Cathedral above its roofs. West of the city the river cuts through wooded hills at the southern edge of the Mühlviertel and at Schlögen turns back on itself in a tight loop, the Schlögener Schlinge. Beyond the Sauwald hills lies Schärding, a baroque town of brightly painted houses on the Inn, facing Germany across the river.\n\n*Navigation:* south from Linz-Ost to St. Florian, then west across Linz's control zone — ask for a crossing — to the Danube west of the city. Follow the river upstream through its wooded valley to the Schlögen loop, cruising 3,000 ft, then west over the Sauwald to the Inn at Schärding. The Inn is the German border. Schärding–Suben has a paved runway of about 800 m on the plain south of the town.",
+        "uk": "**Етап 13 — Санкт-Флоріан і Шлегенська петля.** На південний схід від Лінца, серед полів, лежить августинське абатство Санкт-Флоріан, де Антон Брукнер співав хлопчиком у хорі, а згодом був органістом; 1896 року його поховали в крипті під великим органом. Сам Лінц розкинувся вздовж Дунаю під горою Пестлінгберг, і над його дахами височіє неоготичний Новий собор. На захід від міста ріка прорізає лісисті пагорби на південному краю Мюльфіртеля, а біля Шлегена круто розвертається назад, утворюючи петлю — Шлегенер-Шлінге. За пагорбами Заувальду лежить Шердінг — барокове місто яскраво розфарбованих будинків на Інні, навпроти Німеччини.\n\n*Навігація:* з Лінц-Оста на південь до Санкт-Флоріана, тоді на захід через контрольовану зону Лінца — запросіть перетин — до Дунаю на захід від міста. Летіть угору за течією лісистою долиною до Шлегенської петлі, крейсерська висота 3000 футів, далі на захід над Заувальдом до Інну біля Шердінга. Інн — це кордон із Німеччиною. Шердінг-Зубен має смугу з твердим покриттям близько 800 м на рівнині на південь від міста."
+      }
+    },
+    {
+      "from": "LOLS",
+      "to": "LOLU",
+      "via": [
+        {
+          "name": {
+            "en": "Attersee, north shore at Seewalchen",
+            "uk": "Аттерзее, північний берег біля Зевальхена"
+          },
+          "lat": 47.952,
+          "lon": 13.585
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Innviertel and the Attersee.** South of Schärding lies the Innviertel, farmland of large four-sided farmsteads, which belonged to Bavaria until 1779. Beyond the wooded Hausruck hills the Attersee opens out, the largest lake lying wholly within Austria, clear and blue below the limestone peaks of the Salzkammergut. Gustav Klimt spent many summers on its shores and painted its landscapes, and Gustav Mahler composed much of his Third Symphony in a small hut at Steinbach on its eastern shore. East of the lake lies Gmunden at the northern end of the Traunsee.\n\n*Navigation:* south-east from Schärding over the Innviertel and the Hausruck, cruising 3,500 ft, to the northern end of the Attersee at Seewalchen. Turn east over the low hills to Laakirchen, north of Gmunden. Gmunden–Laakirchen has a short paved runway of about 540 m: precise speed on final.",
+        "uk": "**Етап 14 — Іннфіртель і Аттерзее.** На південь від Шердінга лежить Іннфіртель — край полів і великих чотирибічних садиб, що до 1779 року належав Баварії. За лісистими пагорбами Гаусрук відкривається Аттерзее — найбільше озеро, яке повністю лежить в Австрії, прозоре й синє під вапняковими вершинами Зальцкаммергуту. Густав Клімт провів на його берегах багато літ і малював тутешні краєвиди, а Густав Малер написав значну частину Третьої симфонії в маленькій хатинці в Штайнбаху на східному березі. На схід від озера, на північному кінці Траунзее, лежить Гмунден.\n\n*Навігація:* зі Шердінга на південний схід над Іннфіртелем і Гаусруком, крейсерська висота 3500 футів, до північного краю Аттерзее біля Зевальхена. Поверніть на схід над невисокими пагорбами до Лаакірхена на північ від Гмундена. Гмунден-Лаакірхен має коротку смугу з твердим покриттям близько 540 м: точно витримуйте швидкість на прямій."
       }
     },
     {
       "from": "LOLU",
-      "to": "LOIJ",
+      "to": "LOSM",
       "via": [
         {
           "name": {
-            "en": "Mondsee",
-            "uk": "Озеро Мондзее"
+            "en": "Hallstätter See",
+            "uk": "Озеро Галльштеттер-Зее"
           },
-          "lat": 47.8194,
-          "lon": 13.3833,
-          "q": "Q577250"
+          "lat": 47.5786,
+          "lon": 13.6606,
+          "q": "Q666705"
+        },
+        {
+          "name": {
+            "en": "Schladming",
+            "uk": "Шладмінг"
+          },
+          "lat": 47.3939,
+          "lon": 13.6869
+        },
+        {
+          "name": {
+            "en": "Obertauern pass",
+            "uk": "Перевал Обертауерн"
+          },
+          "lat": 47.25,
+          "lon": 13.56
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Hallstatt and the Dachstein.** South of Gmunden the Traunsee lies below the steep limestone face of the Traunstein, and the Traun valley leads on past Bad Ischl, the summer residence of Emperor Franz Joseph. On the Hallstätter See the village of Hallstatt clings to a narrow shore below salt mines worked since prehistoric times; an early Iron Age culture is named after it, and the landscape is a World Heritage Site. South of the lake rises the Dachstein, 2,995 m, with its glaciers. Beyond it lies Schladming in the Enns valley, host of the Alpine Ski World Championships in 1982 and 2013, and over the Radstädter Tauern pass the high basin of the Lungau.\n\n*Navigation:* south from Laakirchen along the Traunsee and the Traun valley past Bad Ischl to the Hallstätter See at 6,000 ft. Climb to 10,500 ft and cross the eastern part of the Dachstein massif, keeping the summit and its glaciers well to your right, only in clear, calm weather, then descend to Schladming. Follow the Enns valley west to Radstadt and the Taurach valley south over the Obertauern pass (about 1,740 m) into the Lungau. Mauterndorf has a grass runway of about 810 m at more than 1,000 m elevation.",
+        "uk": "**Етап 15 — Гальштат і Дахштайн.** На південь від Гмундена Траунзее лежить під стрімкою вапняковою стіною Траунштайну, а долина Трауну веде далі повз Бад-Ішль — літню резиденцію імператора Франца Йосифа. На березі Галльштеттер-Зее до вузької смужки землі тулиться Гальштат, над яким соляні копальні розробляють від доісторичних часів; його ім'ям названо культуру раннього залізного віку, а весь цей край внесений до Світової спадщини. На південь від озера здіймається Дахштайн (2995 м) зі своїми льодовиками. За ним, у долині Енсу, лежить Шладмінг, що приймав чемпіонати світу з гірськолижного спорту 1982 і 2013 років, а за перевалом Радштедтер-Тауерн — висока улоговина Лунгау.\n\n*Навігація:* з Лаакірхена на південь уздовж Траунзее й долиною Трауну повз Бад-Ішль до Галльштеттер-Зее на 6000 футах. Наберіть 10 500 футів і перетніть східну частину масиву Дахштайн, тримаючи вершину й льодовики далеко праворуч, лише в ясну тиху погоду, тоді знижуйтеся до Шладмінга. Летіть долиною Енсу на захід до Радштадта й долиною Таураху на південь через перевал Обертауерн (близько 1740 м) у Лунгау. Маутерндорф має трав'яну смугу близько 810 м на висоті понад 1000 м."
+      }
+    },
+    {
+      "from": "LOSM",
+      "to": "LOWS",
+      "via": [
+        {
+          "name": {
+            "en": "Liechtenstein Gorge",
+            "uk": "Ущелина Ліхтенштайнклямм"
+          },
+          "lat": 47.3108,
+          "lon": 13.1908
+        },
+        {
+          "name": {
+            "en": "Hohenwerfen Castle",
+            "uk": "Замок Гоенверфен"
+          },
+          "lat": 47.4829,
+          "lon": 13.1885,
+          "q": "Q877023"
         },
         {
           "name": {
@@ -217,14 +456,30 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 8 — Mondsee and Salzburg.** West of Gmunden lie the lakes of the Salzkammergut, the Attersee and the Mondsee, between wooded hills and limestone peaks. At Mondsee the twin towers of the basilica of St. Michael stand near the lake shore; its interior was used for the wedding scene of *The Sound of Music*. Salzburg follows, the birthplace of Wolfgang Amadeus Mozart in 1756, with the domes of the old town below the Hohensalzburg fortress. The Salzburg Festival has been held every summer since 1920. South-west of the city the Saalach valley leads past Lofer into Tyrol.\n\n*Navigation:* west from Gmunden past the Attersee to the Mondsee, then over the low hills to Salzburg. Ask Salzburg for a crossing of its control zone and pass the fortress, then south-west along the Saalach valley past Lofer to St. Johann in Tyrol. Watch the German border, which runs close to the west of Salzburg. Cruise 4,500 ft, higher in the valleys if needed. St. Johann's paved runway lies in a wide valley at about 2,200 ft.",
-        "uk": "**Етап 8 — Мондзее й Зальцбург.** На захід від Гмундена лежать озера Зальцкаммергуту, Аттерзее й Мондзее, серед лісистих пагорбів і вапнякових вершин. У Мондзее біля берега стоять дві вежі базиліки Святого Михаїла; у її інтер'єрі знімали весільну сцену фільму «Звуки музики». Далі Зальцбург, де 1756 року народився Вольфганг Амадей Моцарт, — бані старого міста під фортецею Гоензальцбург. Зальцбурзький фестиваль відбувається щоліта з 1920 року. На південний захід від міста долина Заалаху веде повз Лофер у Тіроль.\n\n*Навігація:* із Гмундена на захід повз Аттерзее до Мондзее, далі над невисокими пагорбами до Зальцбурга. Запросіть у Зальцбурга перетин контрольованої зони, пройдіть над фортецею, тоді на південний захід долиною Заалаху повз Лофер до Санкт-Йоганна в Тіролі. Стежте за німецьким кордоном, що проходить зовсім близько на захід від Зальцбурга. Крейсерська висота 4500 футів, у долинах — вище за потреби. Бетонна смуга Санкт-Йоганна лежить у широкій долині на висоті близько 2200 футів."
+        "en": "**Leg 16 — The Pongau and Salzburg.** The Lungau is a high, remote basin ringed by the Tauern mountains, with the medieval castle of Mauterndorf on the old road over the pass. North-west of it the route crosses into the Pongau, where the Grossarl valley ends in the Liechtenstein Gorge near St. Johann. Down the Salzach, Hohenwerfen Castle, begun in 1077, stands on a rock above the valley, and in the cliffs of the Tennengebirge opposite lies the Eisriesenwelt, one of the largest ice caves in the world. The river then leads north to Salzburg, the birthplace of Mozart in 1756, with the domes of the old town below the Hohensalzburg fortress.\n\n*Navigation:* north-west from Mauterndorf over the ridges between the Lungau and the Grossarl valley — cruise 10,000 ft, only in good weather — and down the valley to the Salzach at St. Johann im Pongau. Follow the Salzach north past Hohenwerfen and the Pass Lueg gorge to Salzburg, descending to 4,000 ft, and call Salzburg early. Salzburg has a paved runway of about 2,750 m; the German border runs close to the west of the airport.",
+        "uk": "**Етап 16 — Понгау й Зальцбург.** Лунгау — висока відлюдна улоговина в кільці Тауернських гір, із середньовічним замком Маутерндорф на давній дорозі через перевал. На північний захід від неї маршрут переходить у Понгау, де долина Гросарль закінчується ущелиною Ліхтенштайнклямм біля Санкт-Йоганна. Нижче за течією Зальцаху на скелі над долиною стоїть замок Гоенверфен, закладений 1077 року, а навпроти, у скелях Теннеґебірґе, — Айсрізенвельт, одна з найбільших льодових печер світу. Далі ріка веде на північ до Зальцбурга, де 1756 року народився Моцарт, — бані старого міста під фортецею Гоензальцбург.\n\n*Навігація:* з Маутерндорфа на північний захід через хребти між Лунгау й долиною Гросарль — крейсерська висота 10 000 футів, лише в добру погоду — і вниз долиною до Зальцаху біля Санкт-Йоганна-ім-Понгау. Летіть уздовж Зальцаху на північ повз Гоенверфен і ущелину Пасс-Луег до Зальцбурга, знижуючись до 4000 футів, і заздалегідь виходьте на зв'язок із Зальцбургом. Зальцбург має смугу з твердим покриттям близько 2750 м; німецький кордон проходить зовсім близько на захід від аеропорту."
       }
     },
     {
-      "from": "LOIJ",
-      "to": "LOWI",
+      "from": "LOWS",
+      "to": "LOIK",
       "via": [
+        {
+          "name": {
+            "en": "Lofer",
+            "uk": "Лофер"
+          },
+          "lat": 47.5847,
+          "lon": 12.6936
+        },
+        {
+          "name": {
+            "en": "St. Johann in Tirol",
+            "uk": "Санкт-Йоганн-ін-Тіроль"
+          },
+          "lat": 47.5233,
+          "lon": 12.4253
+        },
         {
           "name": {
             "en": "Kufstein Fortress",
@@ -233,7 +488,17 @@
           "lat": 47.5812,
           "lon": 12.1691,
           "q": "Q700709"
-        },
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — The Saalach valley and Kufstein.** South-west of Salzburg the Saalach valley leads past Lofer, between the Loferer and Leoganger Steinberge, into Tyrol. St. Johann in Tirol lies in a wide valley below the Kitzbüheler Horn, and to its west rises the limestone wall of the Wilder Kaiser. Beyond the massif Kufstein lies on the Inn, close to the German border. Its fortress on a rock above the town houses the Heroes' Organ, one of the largest open-air organs in the world, which plays every day at noon.\n\n*Navigation:* south-west from Salzburg up the Saalach valley, which runs through Germany around Bad Reichenhall before it enters Austria again at Unken, to Lofer, then west to St. Johann in Tirol, cruising 5,500 ft. Pass the Wilder Kaiser on its southern side by Ellmau and Söll, then turn north to Kufstein fortress. Kufstein–Langkampfen has a grass runway of about 800 m in the Inn valley south-west of the town.",
+        "uk": "**Етап 17 — Долина Заалаху й Куфштайн.** На південний захід від Зальцбурга долина Заалаху веде повз Лофер, між горами Лоферер-Штайнберґе й Леоґанґер-Штайнберґе, у Тіроль. Санкт-Йоганн-ін-Тіроль лежить у широкій долині під Кіцбюелер-Горном, а на захід від нього здіймається вапнякова стіна Вільдер-Кайзера. За масивом на Інні, біля німецького кордону, лежить Куфштайн. У фортеці на скелі над містом стоїть Орган героїв — один із найбільших органів просто неба у світі, що грає щодня опівдні.\n\n*Навігація:* із Зальцбурга на південний захід угору долиною Заалаху — довкола Бад-Райхенгалля вона проходить територією Німеччини й повертається до Австрії біля Ункена — до Лофера, далі на захід до Санкт-Йоганна-ін-Тіроль, крейсерська висота 5500 футів. Обійдіть Вільдер-Кайзер із півдня повз Елльмау й Зелль, тоді поверніть на північ до фортеці Куфштайн. Куфштайн-Лангкампфен має трав'яну смугу близько 800 м у долині Інну на південний захід від міста."
+      }
+    },
+    {
+      "from": "LOIK",
+      "to": "LOWI",
+      "via": [
         {
           "name": {
             "en": "Achensee",
@@ -242,11 +507,20 @@
           "lat": 47.4333,
           "lon": 11.7167,
           "q": "Q615711"
+        },
+        {
+          "name": {
+            "en": "Freundsberg Castle, Schwaz",
+            "uk": "Замок Фройндсберг, Швац"
+          },
+          "lat": 47.3433,
+          "lon": 11.7175,
+          "q": "Q185287"
         }
       ],
       "briefing": {
-        "en": "**Leg 9 — Kufstein and the Achensee.** North-west of St. Johann the limestone wall of the Wilder Kaiser rises above the valley, and beyond it Kufstein lies on the Inn, close to the German border. Its fortress on a rock above the town houses the Heroes' Organ, one of the largest open-air organs in the world, which plays every day at noon. West of Kufstein, above the Inn valley, the Achensee lies between the Karwendel and the Rofan mountains; it is the largest lake in Tyrol. The Inn valley then leads west to Innsbruck, host of the Winter Olympics in 1964 and 1976.\n\n*Navigation:* north-west from St. Johann past the Wilder Kaiser massif to Kufstein in the Inn valley. Turn south-west up the valley, then climb north-west over the Rofan ridge to the Achensee, and descend south to the Inn valley at Jenbach. Follow the valley west to Innsbruck. Cruise 6,500 ft, higher over the Rofan. Innsbruck has a busy airport in a narrow valley: follow the published VFR routes and the controller's instructions, and expect turbulence with any wind.",
-        "uk": "**Етап 9 — Куфштайн і Ахензее.** На північний захід від Санкт-Йоганна над долиною здіймається вапнякова стіна Вільдер-Кайзера, а за нею на Інні, біля німецького кордону, лежить Куфштайн. У фортеці на скелі над містом стоїть Орган героїв — один із найбільших органів просто неба у світі, що грає щодня опівдні. На захід від Куфштайна, над долиною Інну, між горами Карвендель і Рофан лежить Ахензее — найбільше озеро Тіролю. Долина Інну веде далі на захід до Інсбрука, що приймав зимові Олімпійські ігри 1964 і 1976 років.\n\n*Навігація:* із Санкт-Йоганна на північний захід повз масив Вільдер-Кайзер до Куфштайна в долині Інну. Поверніть на південний захід уздовж долини, тоді наберіть висоту на північний захід через хребет Рофан до Ахензее і знижуйтеся на південь у долину Інну біля Єнбаха. Долиною на захід до Інсбрука. Крейсерська висота 6500 футів, над Рофаном — вище. Інсбрук — жвавий аеропорт у вузькій долині: тримайтеся опублікованих ПВП-маршрутів і вказівок диспетчера, за будь-якого вітру чекайте турбулентності."
+        "en": "**Leg 18 — The Achensee and Schwaz.** South-west of Kufstein the Inn valley widens past the small medieval town of Rattenberg. Above the valley the Achensee lies between the Karwendel and the Rofan mountains; it is the largest lake in Tyrol. Below it, at Schwaz, Freundsberg Castle stands above a town that grew rich from silver mining in the 15th and 16th centuries. The valley then leads west past Hall to Innsbruck, host of the Winter Olympics in 1964 and 1976, where the Golden Roof built for Emperor Maximilian I gleams in the old town and the Bergisel ski jump stands above the city.\n\n*Navigation:* south-west from Kufstein up the Inn valley to Jenbach, then north up to the Achensee at 6,500 ft. Circle over the lake and return south to the valley at Schwaz, then follow it west to Innsbruck. Innsbruck has a paved runway of about 2,000 m in a narrow valley: follow the published VFR routes and the controller's instructions, and expect turbulence with any wind.",
+        "uk": "**Етап 18 — Ахензее й Швац.** На південний захід від Куфштайна долина Інну розширюється за невеликим середньовічним містечком Раттенберг. Над долиною між горами Карвендель і Рофан лежить Ахензее — найбільше озеро Тіролю. Нижче, у Шваці, над містом, що розбагатіло на видобутку срібла в XV–XVI століттях, стоїть замок Фройндсберг. Далі долина веде на захід повз Галль до Інсбрука, що приймав зимові Олімпійські ігри 1964 і 1976 років: у старому місті сяє Золотий дах, збудований для імператора Максиміліана I, а над містом стоїть трамплін Бергізель.\n\n*Навігація:* із Куфштайна на південний захід угору долиною Інну до Єнбаха, тоді на північ до Ахензее на 6500 футах. Зробіть коло над озером і поверніться на південь у долину біля Шваца, а далі летіть нею на захід до Інсбрука. Інсбрук має смугу з твердим покриттям близько 2000 м у вузькій долині: тримайтеся опублікованих ПВП-маршрутів і вказівок диспетчера, за будь-якого вітру чекайте турбулентності."
       }
     },
     {
@@ -263,22 +537,39 @@
         },
         {
           "name": {
-            "en": "Bregenz lake stage",
-            "uk": "Плавуча сцена Брегенца"
+            "en": "Schruns, Montafon",
+            "uk": "Шрунс, долина Монтафон"
           },
-          "lat": 47.5067,
-          "lon": 9.7369
+          "lat": 47.08,
+          "lon": 9.9178
+        },
+        {
+          "name": {
+            "en": "Schattenburg, Feldkirch",
+            "uk": "Замок Шаттенбург, Фельдкірх"
+          },
+          "lat": 47.2365,
+          "lon": 9.5993,
+          "q": "Q690288"
         }
       ],
       "briefing": {
-        "en": "**Leg 10 — Arlberg and Bregenz.** West of Innsbruck the Inn valley narrows past Landeck, and the Stanzer valley climbs to St. Anton, one of the birthplaces of Alpine skiing, below the Arlberg pass at about 1,800 m. Beyond the pass lies Vorarlberg, Austria's westernmost province: the Klostertal and the Walgau lead down to the wide Rhine valley and Lake Constance. At Bregenz the summer festival stages opera on a large floating stage on the lake, with the audience in an open-air arena on the shore. Hohenems lies in the Rhine valley south of Dornbirn.\n\n*Navigation:* west from Innsbruck up the Inn valley past Landeck, then up the Stanzer valley to St. Anton and over the Arlberg pass (about 1,800 m) — cruise 9,000 ft and cross only in good weather. Descend down the Klostertal and the Walgau to the Rhine valley, fly north to Bregenz and the lake stage, then turn back south to Hohenems. Stay clear of Swiss airspace on the far side of the Rhine. Hohenems–Dornbirn has a short paved runway of about 640 m.",
-        "uk": "**Етап 10 — Арльберг і Брегенц.** На захід від Інсбрука долина Інну звужується за Ландеком, а долина Штанцер піднімається до Санкт-Антона — одного з місць народження гірськолижного спорту — під перевалом Арльберг (близько 1800 м). За перевалом — Форарльберг, найзахідніша земля Австрії: долини Клостерталь і Вальгау спускаються до широкої долини Рейну й Боденського озера. У Брегенці літній фестиваль ставить оперу на великій плавучій сцені на озері, а глядачі сидять на березі в амфітеатрі просто неба. Гогенемс лежить у долині Рейну на південь від Дорнбірна.\n\n*Навігація:* з Інсбрука на захід угору долиною Інну повз Ландек, далі долиною Штанцер до Санкт-Антона й через перевал Арльберг (близько 1800 м): крейсерська висота 9000 футів, перетинайте лише в добру погоду. Знижуйтеся долинами Клостерталь і Вальгау до долини Рейну, летіть на північ до Брегенца й плавучої сцени, тоді поверніть назад на південь до Гогенемса. Не заходьте у швейцарський простір за Рейном. Гогенемс-Дорнбірн має коротку смугу з твердим покриттям близько 640 м."
+        "en": "**Leg 19 — The Arlberg and the Montafon.** West of Innsbruck the Inn valley narrows past Landeck, and the Stanzer valley climbs to St. Anton, one of the birthplaces of Alpine skiing, below the Arlberg pass at about 1,800 m. Beyond the pass lies Vorarlberg, Austria's westernmost province. The Klostertal leads down to Bludenz, where the Montafon opens to the south, the valley of the Ill climbing towards the Silvretta glaciers; Ernest Hemingway spent the winters of 1924–25 and 1925–26 in its village of Schruns. Down the Walgau the Schattenburg stands above the old town of Feldkirch at the edge of the Rhine valley.\n\n*Navigation:* west from Innsbruck up the Inn valley past Landeck, then up the Stanzer valley to St. Anton and over the Arlberg pass — cruise 9,000 ft and cross only in good weather. Descend the Klostertal to Bludenz, fly south up the Montafon to Schruns and back, then follow the Ill through the Walgau past Feldkirch to the Rhine valley. Stay clear of Swiss and Liechtenstein airspace across the Rhine. Hohenems–Dornbirn has a short paved runway of about 640 m.",
+        "uk": "**Етап 19 — Арльберг і Монтафон.** На захід від Інсбрука долина Інну звужується за Ландеком, а долина Штанцер піднімається до Санкт-Антона — одного з місць народження гірськолижного спорту — під перевалом Арльберг (близько 1800 м). За перевалом — Форарльберг, найзахідніша земля Австрії. Долина Клостерталь спускається до Блуденца, де на південь відкривається Монтафон — долина Ілля, що піднімається до льодовиків Сільвретти; у її селищі Шрунс Ернест Гемінґвей провів зими 1924–1925 і 1925–1926 років. Нижче, у долині Вальгау, над старим містом Фельдкірх на краю долини Рейну стоїть замок Шаттенбург.\n\n*Навігація:* з Інсбрука на захід угору долиною Інну повз Ландек, далі долиною Штанцер до Санкт-Антона й через перевал Арльберг: крейсерська висота 9000 футів, перетинайте лише в добру погоду. Знижуйтеся долиною Клостерталь до Блуденца, злетайте на південь долиною Монтафон до Шрунса й назад, тоді летіть уздовж Ілля через Вальгау повз Фельдкірх до долини Рейну. Не заходьте у швейцарський і ліхтенштейнський простір за Рейном. Гогенемс-Дорнбірн має коротку смугу з твердим покриттям близько 640 м."
       }
     },
     {
       "from": "LOIH",
       "to": "LOIR",
       "via": [
+        {
+          "name": {
+            "en": "Bregenz lake stage",
+            "uk": "Плавуча сцена Брегенца"
+          },
+          "lat": 47.5067,
+          "lon": 9.7369
+        },
         {
           "name": {
             "en": "Großer Krottenkopf",
@@ -290,31 +581,14 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 11 — Bregenzerwald and the Lech valley.** East of the Rhine valley rise the green hills of the Bregenzerwald, a region of dairy farms and villages of shingled wooden houses. Beyond the Hochtannberg pass lies Warth at the head of the Lech valley. The Lech flows north-east between the Lechtal Alps to the south and the Allgäu Alps to the north, whose highest peak, the Großer Krottenkopf (2,656 m), stands just north of the valley; the Tyrolean part of the river is protected as a nature park and is one of the last wild rivers of the Northern Alps. At Reutte the ruins of the Ehrenberg castles stand on the hills above the valley, joined by a long pedestrian suspension bridge.\n\n*Navigation:* east from Hohenems over the Bregenzerwald to the Hochtannberg pass and Warth — cruise 8,000 ft. Follow the Lech valley north-east, keeping the Großer Krottenkopf to your left, and descend along the valley to about 5,500 ft past Elmen and Weißenbach. Reutte–Höfen lies in a wide basin at about 2,850 ft and has a short paved runway of about 650 m; the German border is only a few miles to the north.",
-        "uk": "**Етап 11 — Брегенцервальд і долина Леха.** На схід від долини Рейну здіймаються зелені пагорби Брегенцервальду — краю молочних ферм і сіл із дерев'яними будинками, критими гонтом. За перевалом Гохтаннберг, у верхів'ї долини Леха, лежить Варт. Лех тече на північний схід між Лехтальськими Альпами на півдні та Альгойськими Альпами на півночі; їхня найвища вершина, Гросер-Кроттенкопф (2656 м), стоїть просто на північ від долини. Тірольська частина річки охороняється як природний парк і лишається однією з останніх диких річок Північних Альп. Над Ройтте на пагорбах стоять руїни замків Еренберг, з'єднані довгим пішохідним підвісним мостом.\n\n*Навігація:* з Гогенемса на схід над Брегенцервальдом до перевалу Гохтаннберг і Варта — крейсерська висота 8000 футів. Летіть долиною Леха на північний схід, тримаючи Гросер-Кроттенкопф ліворуч, і знижуйтеся вздовж долини до приблизно 5500 футів повз Ельмен і Вайсенбах. Ройтте-Гефен лежить у широкій улоговині на висоті близько 2850 футів і має коротку смугу з твердим покриттям близько 650 м; німецький кордон — лише за кілька миль на північ."
+        "en": "**Leg 20 — Bregenz, the Bregenzerwald and the Lech valley.** North of Hohenems the Rhine valley opens onto Lake Constance at Bregenz, where the summer festival stages opera on a large floating stage on the lake, with the audience in an open-air arena on the shore. East of the city rise the green hills of the Bregenzerwald, a region of dairy farms and villages of shingled wooden houses. Beyond the Hochtannberg pass lies Warth at the head of the Lech valley. The Lech flows north-east between the Lechtal Alps and the Allgäu Alps, whose highest peak, the Großer Krottenkopf (2,656 m), stands just north of the valley. At Reutte the ruins of the Ehrenberg castles stand on the hills above the valley.\n\n*Navigation:* north from Hohenems along the Rhine valley to Bregenz and the lake stage, then east over the Bregenzerwald to the Hochtannberg pass and Warth — cruise 8,000 ft. Follow the Lech valley north-east, keeping the Großer Krottenkopf to your left, and descend along the valley to about 5,500 ft past Elmen and Weißenbach. Reutte–Höfen lies in a wide basin at about 2,850 ft and has a short paved runway of about 650 m; the German border is only a few miles to the north.",
+        "uk": "**Етап 20 — Брегенц, Брегенцервальд і долина Леха.** На північ від Гогенемса долина Рейну виходить до Боденського озера біля Брегенца, де літній фестиваль ставить оперу на великій плавучій сцені на озері, а глядачі сидять на березі в амфітеатрі просто неба. На схід від міста здіймаються зелені пагорби Брегенцервальду — краю молочних ферм і сіл із дерев'яними будинками, критими гонтом. За перевалом Гохтаннберг, у верхів'ї долини Леха, лежить Варт. Лех тече на північний схід між Лехтальськими й Альгойськими Альпами; найвища вершина Альгойських Альп, Гросер-Кроттенкопф (2656 м), стоїть просто на північ від долини. Над Ройтте на пагорбах стоять руїни замків Еренберг.\n\n*Навігація:* з Гогенемса на північ долиною Рейну до Брегенца й плавучої сцени, тоді на схід над Брегенцервальдом до перевалу Гохтаннберг і Варта — крейсерська висота 8000 футів. Летіть долиною Леха на північний схід, тримаючи Гросер-Кроттенкопф ліворуч, і знижуйтеся вздовж долини до приблизно 5500 футів повз Ельмен і Вайсенбах. Ройтте-Гефен лежить у широкій улоговині на висоті близько 2850 футів і має коротку смугу з твердим покриттям близько 650 м; німецький кордон — лише за кілька миль на північ."
       }
     },
     {
       "from": "LOIR",
-      "to": "LOWI",
+      "to": "LOWZ",
       "via": [
-        {
-          "name": {
-            "en": "Plansee",
-            "uk": "Озеро Плянзее"
-          },
-          "lat": 47.4694,
-          "lon": 10.8056,
-          "q": "Q575489"
-        },
-        {
-          "name": {
-            "en": "Ehrwald, below the Zugspitze",
-            "uk": "Ервальд під Цугшпітце"
-          },
-          "lat": 47.4,
-          "lon": 10.92
-        },
         {
           "name": {
             "en": "Seefeld in Tirol",
@@ -322,25 +596,6 @@
           },
           "lat": 47.3294,
           "lon": 11.1872
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 12 — Plansee, the Zugspitze and Seefeld.** East of Reutte the long, dark-green Plansee lies between wooded mountains; it is the second-largest lake in Tyrol. Beyond a low saddle opens the basin of Ehrwald, above which the Wetterstein wall rises to the Zugspitze (2,962 m), the highest mountain of Germany, with the border running over its summit and cable cars coming up from both sides. The Gaistal valley leads east between the Wetterstein and the Mieming range to the Seefeld plateau, which hosted the Nordic events of the Innsbruck Winter Olympics of 1964 and 1976. South of Seefeld the land drops steeply into the Inn valley.\n\n*Navigation:* east from Reutte along the Plansee, then south-east over the saddle into the Ehrwald basin, passing the Zugspitze massif on your left — do not fly over it. Follow the Gaistal east to Leutasch and Seefeld, cruising 8,000 ft, then descend south-east past Zirl into the Inn valley. Innsbruck has a paved runway of about 2,000 m in a narrow valley: call the controller early, follow the published VFR routes and expect turbulence with any wind.",
-        "uk": "**Етап 12 — Плянзее, Цугшпітце і Зеефельд.** На схід від Ройтте між лісистими горами лежить довге темно-зелене озеро Плянзее — друге за величиною в Тіролі. За невисоким сідлом відкривається улоговина Ервальда, над якою стіна Веттерштайну здіймається до Цугшпітце (2962 м) — найвищої гори Німеччини; кордон проходить через її вершину, а канатні дороги піднімаються з обох боків. Долина Гайсталь веде на схід між Веттерштайном і хребтом Міемінгер до плато Зеефельд, де відбувалися змагання з північних дисциплін зимових Олімпійських ігор в Інсбруку 1964 і 1976 років. На південь від Зеефельда земля круто обривається в долину Інну.\n\n*Навігація:* з Ройтте на схід уздовж Плянзее, тоді на південний схід через сідло в улоговину Ервальда, минаючи масив Цугшпітце ліворуч — не пролітайте над ним. Долиною Гайсталь на схід до Лойташа й Зеефельда, крейсерська висота 8000 футів, тоді знижуйтеся на південний схід повз Цірль у долину Інну. Інсбрук має смугу з твердим покриттям близько 2000 м у вузькій долині: виходьте на зв'язок із диспетчером заздалегідь, тримайтеся опублікованих ПВП-маршрутів і за будь-якого вітру чекайте турбулентності."
-      }
-    },
-    {
-      "from": "LOWI",
-      "to": "LOWZ",
-      "via": [
-        {
-          "name": {
-            "en": "Patscherkofel",
-            "uk": "Пачеркофель"
-          },
-          "lat": 47.2086,
-          "lon": 11.4606,
-          "q": "Q695264"
         },
         {
           "name": {
@@ -361,14 +616,17 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 13 — The Zillertal and the Krimml Waterfalls.** South-east of Innsbruck stands the Patscherkofel (2,246 m), the city's own mountain, where the men's Olympic downhill was raced in 1964 and 1976. Beyond the Tux Alps lies the Zillertal, one of the best-known valleys of Tyrol; at Mayrhofen it divides into side valleys that climb towards the glaciers of the Zillertal Alps. The Gerlos pass leads east into the state of Salzburg, and just below it the Krimml Waterfalls drop about 380 m in three stages, the highest waterfalls in Austria. The upper Salzach valley then runs east along the northern edge of the Hohe Tauern National Park, with the Großvenediger to the south, back to Zell am See and its lake.\n\n*Navigation:* south-east from Innsbruck, passing the Patscherkofel on your right, and over the Tux Alps to the Zillertal at Mayrhofen — cruise 9,000 ft. Turn east over the Gerlos pass (about 1,500 m) to the Krimml Waterfalls, then follow the Salzach valley east past Mittersill to Zell am See at 7,000 ft. Zell am See has a paved runway of about 780 m on the south shore of the lake, with mountains close on both sides.",
-        "uk": "**Етап 13 — Ціллерталь і Кріммльські водоспади.** На південний схід від Інсбрука стоїть Пачеркофель (2246 м) — власна гора міста, де 1964 і 1976 року відбувався олімпійський швидкісний спуск серед чоловіків. За Туксерськими Альпами лежить Ціллерталь — одна з найвідоміших долин Тіролю; біля Майргофена вона розходиться на бічні долини, що піднімаються до льодовиків Ціллертальських Альп. Перевал Герлос веде на схід у землю Зальцбург, і просто під ним Кріммльські водоспади падають у три каскади приблизно на 380 м — це найвищі водоспади Австрії. Далі верхня долина Зальцаху тягнеться на схід уздовж північного краю національного парку Високий Тауерн, із Гросвенедігером на півдні, назад до Целль-ам-Зее та його озера.\n\n*Навігація:* з Інсбрука на південний схід, минаючи Пачеркофель праворуч, і через Туксерські Альпи до Ціллерталю біля Майргофена — крейсерська висота 9000 футів. Поверніть на схід через перевал Герлос (близько 1500 м) до Кріммльських водоспадів, тоді летіть долиною Зальцаху на схід повз Міттерзілль до Целль-ам-Зее на висоті 7000 футів. Целль-ам-Зее має смугу з твердим покриттям близько 780 м на південному березі озера, з горами близько з обох боків."
+        "en": "**Leg 21 — The Zugspitze, the Zillertal and the Krimml Waterfalls.** East of Reutte the long Plansee leads to the basin of Ehrwald below the Zugspitze (2,962 m), the highest mountain of Germany, with the border running over its summit. The Gaistal leads east to the Seefeld plateau, which hosted the Nordic events of the Innsbruck Winter Olympics. Across the Inn valley rise the Tux Alps and the Zillertal, which divides at Mayrhofen into side valleys climbing to the glaciers of the Zillertal Alps. The Gerlos pass leads east into the state of Salzburg, where the Krimml Waterfalls drop about 380 m in three stages, the highest waterfalls in Austria. The upper Salzach valley then runs east below the Hohe Tauern back to Zell am See.\n\n*Navigation:* east from Reutte along the Plansee into the Ehrwald basin, passing the Zugspitze massif on your left — do not fly over it — and through the Gaistal to Seefeld at 8,000 ft. Cross the Inn valley east of Innsbruck, calling Innsbruck for its control zone, with the Patscherkofel on your right, and climb to 9,000 ft over the Tux Alps to Mayrhofen. Turn east over the Gerlos pass to the Krimml Waterfalls and follow the Salzach east past Mittersill at 7,000 ft. Zell am See has a paved runway of about 780 m on the south shore of the lake, with mountains close on both sides.",
+        "uk": "**Етап 21 — Цугшпітце, Ціллерталь і Кріммльські водоспади.** На схід від Ройтте довге озеро Плянзее веде до улоговини Ервальда під Цугшпітце (2962 м) — найвищою горою Німеччини, через вершину якої проходить кордон. Долина Гайсталь веде на схід до плато Зеефельд, де відбувалися змагання з північних дисциплін зимових Олімпійських ігор в Інсбруку. За долиною Інну здіймаються Туксерські Альпи й Ціллерталь, що біля Майргофена розходиться на бічні долини, які піднімаються до льодовиків Ціллертальських Альп. Перевал Герлос веде на схід у землю Зальцбург, де Кріммльські водоспади падають у три каскади приблизно на 380 м — це найвищі водоспади Австрії. Далі верхня долина Зальцаху тягнеться на схід під Високим Тауерном назад до Целль-ам-Зее.\n\n*Навігація:* з Ройтте на схід уздовж Плянзее в улоговину Ервальда, минаючи масив Цугшпітце ліворуч — не пролітайте над ним, — і долиною Гайсталь до Зеефельда на 8000 футах. Перетніть долину Інну на схід від Інсбрука, вийшовши на зв'язок з Інсбруком щодо його контрольованої зони, з Пачеркофелем праворуч, і наберіть 9000 футів над Туксерськими Альпами до Майргофена. Поверніть на схід через перевал Герлос до Кріммльських водоспадів і летіть долиною Зальцаху на схід повз Міттерзілль на 7000 футах. Целль-ам-Зее має смугу з твердим покриттям близько 780 м на південному березі озера, з горами близько з обох боків."
       }
     }
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Eggenberg_Castle",
     "https://en.wikipedia.org/wiki/Etrich_Taube",
-    "https://en.wikipedia.org/wiki/Hangar-7"
+    "https://en.wikipedia.org/wiki/Hangar-7",
+    "https://en.wikipedia.org/wiki/Semmering_railway",
+    "https://en.wikipedia.org/wiki/Riegersburg_Castle",
+    "https://en.wikipedia.org/wiki/Eisriesenwelt"
   ]
 }

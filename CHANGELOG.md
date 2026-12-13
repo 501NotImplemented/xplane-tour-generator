@@ -26,13 +26,19 @@ section becomes the notes of the GitHub release.
   at the next start; a tour you edited keeps your words.
 - Most World VFR tours are loops now: they come back to the airfield they
   start from by another way, past other airfields and sights, with more
-  legs (3,432 in all, from 2,609). 198 of the 238 are loops; the rest
+  legs (3,440 in all, from 2,609). 198 of the 238 are loops; the rest
   stay one way where X-Plane has no airfields for another way back (a
   chain of islands, a valley with one way out) or where the route itself
   is the theme (Route 66, the Danube, Cape to Cairo). A tour in your
   library that you have not edited or begun to fly is replaced by its
   loop at the next start; the old one goes to the trash, and a favorite
   stays a favorite.
+- A route that flies the same two airfields more than once (Cyprus:
+  Larnaca to Paphos and back, twice) kept each leg's own briefing and
+  waypoints only for the first time: the later legs showed those of the
+  first ones. Each leg now keeps its own, also after the route is
+  changed, and the Cyprus World VFR tour gets the right texts at the
+  next start.
 - 45 themed World VFR tours are added, 238 in all: long routes such as
   Route 66, coast to coast across the United States and Canada, the
   Aéropostale line from Toulouse to Dakar, the Danube, the Silk Road and
