@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-bn",
-  "countries": ["MY", "BN"],
+  "countries": ["MY", "BN", "ID"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "oceanic": false,
   "title": {
-    "en": "Northern Borneo: Sarawak, Brunei and Sabah",
-    "uk": "Північне Борнео: Саравак, Бруней і Сабах"
+    "en": "Northern Borneo: A Loop through Sarawak, Brunei, Sabah and Kalimantan",
+    "uk": "Північне Борнео: коло через Саравак, Бруней, Сабах і Калімантан"
   },
   "summary": {
-    "en": "Twelve legs from Kuching to Sandakan: Bako, the Rajang river, the Niah Caves, Gunung Mulu, the Kelabit Highlands at Bario, Temburong and the water village of Bandar Seri Begawan, Labuan, the Tip of Borneo, Mount Kinabalu and Sepilok.",
-    "uk": "Дванадцять етапів від Кучинга до Сандакана: Бако, ріка Раджанг, печери Ніа, Гунунг-Мулу, нагір'я Келабіт у Баріо, Тембуронг і село на воді в Бандар-Сері-Бегавані, Лабуан, мис Борнео, гора Кінабалу й Сепілок."
+    "en": "Twenty-one legs in a loop from Kuching: Bako, the Rajang, the Niah Caves, Gunung Mulu, Bario, Temburong and Bandar Seri Begawan, Labuan, the Tip of Borneo, Kinabalu and Sepilok, then back through the Kinabatangan, Danum Valley, Tarakan, the Krayan highlands, the heart of Borneo, the Kapuas river and the Equator at Pontianak.",
+    "uk": "Двадцять один етап по колу від Кучинга: Бако, Раджанг, печери Ніа, Гунунг-Мулу, Баріо, Тембуронг і Бандар-Сері-Бегаван, Лабуан, мис Борнео, Кінабалу й Сепілок, а назад — через Кінабатанган, Данум-Веллі, Таракан, нагір'я Краян, серце Борнео, ріку Капуас і екватор у Понтіанаку."
   },
   "story": {
-    "en": "This tour flies the length of northern Borneo in twelve legs, from Kuching in Sarawak through Brunei to Sandakan in Sabah. It follows the coast past mangrove estuaries, peat swamp forest and oil towns, and turns inland to limestone caves, the Kelabit Highlands, the rainforest of Temburong and the granite massif of Kinabalu.\n\nOn the way you see Bako, Sarawak's oldest national park; the Rajang, Malaysia's longest river; the Niah Caves, where a human skull about 40,000 years old was found in 1958; Miri, where Sarawak's first oil well was drilled in 1910; Gunung Mulu and Kinabalu parks, both UNESCO World Heritage Sites; the water village of Kampong Ayer in Bandar Seri Begawan; Pulau Tiga with its mud volcanoes; and the Tip of Borneo. The hills around Tambunan, near the end of the route, are one of the places where Rafflesia, a parasitic plant with one of the largest flowers in the world, can be seen in bloom.\n\nAircraft have shaped life in the interior. In March 1945, during Operation Semut, the British officer Tom Harrisson and his team parachuted from a Liberator into the Kelabit Highlands at Bario to organise resistance against the Japanese occupation; Harrisson later became curator of the Sarawak Museum and led the excavations at Niah. In June 1945 Australian forces landed on Labuan and took its airfield. Today many highland villages such as Bario are still served mainly by small aircraft of the rural air service, and Royal Brunei Airlines was founded in 1974.\n\nThe weather sets the pace: low cloud on the hills in the morning, thunderstorms building over the interior in the afternoon. Several runways are short, wet and surrounded by forest, and Bario lies at about 3,300 ft on a plateau that cloud can close. Fly early, keep an alternate in mind, and give Kinabalu a wide berth.",
-    "uk": "Цей тур за дванадцять етапів пролітає вздовж усього північного Борнео — від Кучинга в Сараваку через Бруней до Сандакана в Сабаху. Він тримається узбережжя з мангровими гирлами, торф'яними болотними лісами й нафтовими містами, а вглиб острова завертає до вапнякових печер, нагір'я Келабіт, дощового лісу Тембуронгу й гранітного масиву Кінабалу.\n\nДорогою ви побачите Бако, найстаріший національний парк Сараваку; Раджанг, найдовшу ріку Малайзії; печери Ніа, де 1958 року знайшли людський череп віком близько 40 тисяч років; Мірі, де 1910 року пробурили першу нафтову свердловину Сараваку; парки Гунунг-Мулу й Кінабалу — обидва об'єкти Світової спадщини ЮНЕСКО; село на воді Кампонг-Аєр у Бандар-Сері-Бегавані; Пулау-Тігу з грязьовими вулканами й мис Борнео. Пагорби довкола Тамбунана наприкінці маршруту — одне з місць, де можна побачити квітучу раффлезію, рослину-паразита з однією з найбільших квіток у світі.\n\nЛітаки змінили життя в глибині острова. У березні 1945 року, під час операції «Семут», британський офіцер Том Гаррісон зі своєю групою стрибнув із парашутом з «Ліберейтора» на нагір'я Келабіт біля Баріо, щоб організувати опір японській окупації; згодом Гаррісон став куратором Саравацького музею й очолив розкопки в Ніа. У червні 1945 року австралійські війська висадилися на Лабуані й захопили його аеродром. Багато гірських сіл, як-от Баріо, і досі сполучаються зі світом переважно малими літаками місцевих авіаліній, а Royal Brunei Airlines заснували 1974 року.\n\nТемп задає погода: зранку низька хмарність на пагорбах, по обіді над глибиною острова наростають грози. Декілька смуг короткі, мокрі й оточені лісом, а Баріо лежить на висоті близько 3300 футів на плато, яке можуть закрити хмари. Вилітайте рано, майте на увазі запасний аеродром і обходьте Кінабалу на великій відстані."
+    "en": "This tour makes a loop round northern Borneo in twenty-one legs: from Kuching in Sarawak along the coast through Brunei to Sandakan in Sabah, and back through the interior of Indonesian Kalimantan. It passes mangrove estuaries, oil towns, limestone caves, the Kelabit Highlands, the rainforest of Temburong and the granite massif of Kinabalu, then the river forests of eastern Sabah, the uplands at the heart of the island and the Kapuas, Indonesia's longest river.\n\nOn the way you see Bako, Sarawak's oldest national park; the Rajang, Malaysia's longest river; the Niah Caves, where a human skull about 40,000 years old was found in 1958; Miri, where Sarawak's first oil well was drilled in 1910; Gunung Mulu and Kinabalu parks, both UNESCO World Heritage Sites; the water village of Kampong Ayer in Bandar Seri Begawan; Pulau Tiga with its mud volcanoes; and the Tip of Borneo. On the way back come the Kinabatangan and Danum Valley, Sebatik island with the border across it, the Krayan highlands, Kayan Mentarang National Park, Bukit Kelam and the Equator Monument at Pontianak.\n\nAircraft have shaped life in the interior. In March 1945, during Operation Semut, the British officer Tom Harrisson and his team parachuted from a Liberator into the Kelabit Highlands at Bario to organise resistance against the Japanese occupation; Harrisson later became curator of the Sarawak Museum and led the excavations at Niah. In 1945 Australian forces landed on Tarakan in May and on Labuan in June to take their airfields. Today many highland villages such as Bario are still served mainly by small aircraft of the rural air service, and in Kalimantan small mission aircraft, among them those of Mission Aviation Fellowship, still serve many interior strips; Royal Brunei Airlines was founded in 1974.\n\nThe weather sets the pace: low cloud on the hills in the morning, thunderstorms building over the interior in the afternoon. Several runways are short, wet or unpaved and surrounded by forest, Bario and Long Layu lie on high plateaus that cloud can close, and the legs across the heart of Borneo have nowhere to land. Fly early, keep an alternate in mind, and give Kinabalu a wide berth.",
+    "uk": "Цей тур за двадцять один етап робить коло північним Борнео: від Кучинга в Сараваку вздовж узбережжя через Бруней до Сандакана в Сабаху й назад через глибину індонезійського Калімантану. Він минає мангрові гирла, нафтові міста, вапнякові печери, нагір'я Келабіт, дощовий ліс Тембуронгу й гранітний масив Кінабалу, а потім річкові ліси східного Сабаху, нагір'я в серці острова й Капуас — найдовшу ріку Індонезії.\n\nДорогою ви побачите Бако, найстаріший національний парк Сараваку; Раджанг, найдовшу ріку Малайзії; печери Ніа, де 1958 року знайшли людський череп віком близько 40 тисяч років; Мірі, де 1910 року пробурили першу нафтову свердловину Сараваку; парки Гунунг-Мулу й Кінабалу — обидва об'єкти Світової спадщини ЮНЕСКО; село на воді Кампонг-Аєр у Бандар-Сері-Бегавані; Пулау-Тігу з грязьовими вулканами й мис Борнео. Дорогою назад — Кінабатанган і Данум-Веллі, острів Себатік, який перетинає кордон, нагір'я Краян, національний парк Каян-Ментаранг, Букіт-Келам і монумент екватора в Понтіанаку.\n\nЛітаки змінили життя в глибині острова. У березні 1945 року, під час операції «Семут», британський офіцер Том Гаррісон зі своєю групою стрибнув із парашутом з «Ліберейтора» на нагір'я Келабіт біля Баріо, щоб організувати опір японській окупації; згодом Гаррісон став куратором Саравацького музею й очолив розкопки в Ніа. 1945 року австралійські війська висадилися в травні на Таракані, а в червні на Лабуані, щоб захопити їхні аеродроми. Багато гірських сіл, як-от Баріо, і досі сполучаються зі світом переважно малими літаками місцевих авіаліній, у Калімантані багато смуг у глибині острова й досі обслуговують невеликі місійні літаки, зокрема Mission Aviation Fellowship, а Royal Brunei Airlines заснували 1974 року.\n\nТемп задає погода: зранку низька хмарність на пагорбах, по обіді над глибиною острова наростають грози. Декілька смуг короткі, мокрі або ґрунтові й оточені лісом, Баріо й Лонг-Лаю лежать на високих плато, які можуть закрити хмари, а на етапах через серце Борнео сісти ніде. Вилітайте рано, майте на увазі запасний аеродром і обходьте Кінабалу на великій відстані."
   },
   "legs": [
     {
@@ -281,6 +281,169 @@
         "en": "**Leg 12 — Across Sabah to Sepilok.** The longest leg crosses the whole width of Sabah: first the forested hills of the interior, then the lowlands of the Kinabatangan basin, where large areas of forest have given way to oil palm, while the river itself is lined with a corridor of protected forest. Near Sandakan, at Sepilok, a rehabilitation centre founded in 1964 raises orphaned orangutans and returns them to the forest. Sandakan lies on a bay on Sabah's east coast, facing the Sulu Sea.\n\n*Navigation:* the longest leg. Depart Keningau eastbound, climbing to 6,500 ft over the hills of the interior, then descend over the lowland forests and oil palm of the Kinabatangan basin. Sepilok lies just west of Sandakan; pass it at 1,500 ft AGL and continue to Sandakan airport, which lies on a ridge north-west of the town. Long paved runway.",
         "uk": "**Етап 12 — Через Сабах до Сепілока.** Найдовший етап перетинає Сабах на всю ширину: спочатку лісисті пагорби глибинки, потім низовину басейну Кінабатангану, де великі площі лісу поступилися олійним пальмам, а саму ріку облямовує смуга заповідного лісу. Біля Сандакана, у Сепілоку, реабілітаційний центр, заснований 1964 року, вирощує осиротілих орангутанів і повертає їх у ліс. Сандакан лежить на затоці на східному узбережжі Сабаху, звернений до моря Сулу.\n\n*Навігація:* найдовший етап. Вилітайте з Кенінгау на схід, набираючи 6500 футів над пагорбами глибинки, потім знижуйтеся над низинними лісами й олійними пальмами басейну Кінабатангану. Сепілок лежить трохи на захід від Сандакана; минайте його на 1500 футах над землею й далі до аеропорту Сандакана на хребті на північний захід від міста. Довга смуга з твердим покриттям."
       }
+    },
+    {
+      "from": "WBKS",
+      "to": "WBKW",
+      "via": [
+        {
+          "name": {
+            "en": "Kinabatangan River at Sukau",
+            "uk": "Ріка Кінабатанган біля Сукау"
+          },
+          "lat": 5.5167,
+          "lon": 118.2833
+        },
+        {
+          "name": {
+            "en": "Danum Valley Conservation Area",
+            "uk": "Природоохоронна територія Данум-Веллі"
+          },
+          "lat": 4.965,
+          "lon": 117.69
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Kinabatangan and Danum Valley.** South of Sandakan the lower Kinabatangan, Sabah's longest river, loops through flat forest and oxbow lakes around the village of Sukau. The riverbanks are a wildlife sanctuary where proboscis monkeys, hornbills and Borneo's small elephants come to the water. Further south-west the route crosses the logged hills of the interior to Danum Valley, a protected block of virgin lowland rainforest with some of the tallest tropical trees in the world, home to orangutans and a long-established research station. Beyond it the land falls towards Tawau, a town of cocoa and oil palm on the bay facing Sebatik.\n\n*Navigation:* depart Sandakan southbound at 2,000 ft and follow the Kinabatangan upstream to Sukau, then turn south-west, climbing to 4,500 ft over the forested hills to Danum Valley. Continue south over the hills to Tawau. Expect afternoon storms over the interior. Tawau has a long paved runway of 2,686 m.",
+        "uk": "**Етап 13 — Кінабатанган і Данум-Веллі.** На південь від Сандакана нижня течія Кінабатангану, найдовшої ріки Сабаху, петляє серед рівнинного лісу й стариць довкола села Сукау. Береги ріки — заказник, куди до води виходять носачі, птахи-носороги й невеликі борнейські слони. Далі на південний захід маршрут перетинає вирубані пагорби глибинки до Данум-Веллі — заповідного масиву незайманого рівнинного дощового лісу з одними з найвищих тропічних дерев у світі, де живуть орангутани й давно працює наукова станція. За ним місцевість знижується до Тавау — міста какао й олійної пальми на затоці навпроти Себатіку.\n\n*Навігація:* із Сандакана на південь на 2000 футах, вгору Кінабатанганом до Сукау, тоді поверніть на південний захід із набором до 4500 футів над лісистими пагорбами до Данум-Веллі. Далі на південь над пагорбами до Тавау. По обіді над глибинкою чекайте гроз. У Тавау довга смуга з твердим покриттям завдовжки 2686 м."
+      }
+    },
+    {
+      "from": "WBKW",
+      "to": "WALR",
+      "via": [
+        {
+          "name": {
+            "en": "Sebatik Island",
+            "uk": "Острів Себатік"
+          },
+          "lat": 4.1432,
+          "lon": 117.7874,
+          "q": "Q737814"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Sebatik and the oil island of Tarakan.** South of Tawau lies Sebatik, an island of plantations and fishing villages divided between Malaysia and Indonesia, the border running straight across it. Beyond it and the island town of Nunukan the coast dissolves into a wide delta of mangrove islands and channels. Tarakan, a low island at its seaward edge, has been an oil town since the early 20th century. Its oilfields made it a target in the Second World War: Japanese forces captured it in January 1942, and on 1 May 1945 Australian troops landed there to take the island and its airfield.\n\n*Navigation:* depart Tawau southbound across the bay at 2,000 ft and pass over Sebatik; you cross into Indonesia over the island, so file your flight plan for the border. Continue south over the mangrove delta to Tarakan, keeping 1,500 ft or more over the town. Juwata airport has a paved runway of 2,250 m.",
+        "uk": "**Етап 14 — Себатік і нафтовий острів Таракан.** На південь від Тавау лежить Себатік — острів плантацій і рибальських сіл, поділений між Малайзією та Індонезією: кордон перетинає його навпростець. За ним і острівним містом Нунукан берег розпадається на широку дельту мангрових острівців і проток. Таракан, низький острів на її морському краю, ще з початку XX століття живе нафтою. Через нафтові родовища він став ціллю в Другій світовій війні: японські війська захопили його в січні 1942 року, а 1 травня 1945 року там висадилися австралійські війська, щоб узяти острів і його аеродром.\n\n*Навігація:* з Тавау на південь через затоку на 2000 футах і над Себатіком; над островом ви перетинаєте кордон Індонезії, тож подайте план польоту. Далі на південь над мангровою дельтою до Таракана, не нижче 1500 футів над містом. В аеропорту Джувата смуга з твердим покриттям завдовжки 2250 м."
+      }
+    },
+    {
+      "from": "WALR",
+      "to": "WALM",
+      "via": [
+        {
+          "airport": "WW72",
+          "action": "low-pass",
+          "lat": 3.5224,
+          "lon": 116.5433
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Up the Sesayap to Malinau.** West of Tarakan the route leaves the sea and follows the Sesayap, one of the large rivers that drain North Kalimantan, upstream through mangrove and nipa palm, then freshwater swamp forest and riverside villages with long wooden jetties. Logging roads and clearings cut into the forest on either side. Near the end the river narrows and the first hills of the interior appear ahead. Malinau, a riverside town on the Malinau, a tributary of the Sesayap, is the gateway to the highlands and forests of the interior.\n\n*Navigation:* depart Tarakan westbound at 2,000 ft and follow the Sesayap upstream; the river is the only reliable landmark. Make a low pass over the small mission strip of Pulau Sapi on the way, then continue up the valley to Malinau. Hills rise to the west. Malinau has a paved runway of 1,401 m.",
+        "uk": "**Етап 15 — Угору Сесаяпом до Малінау.** На захід від Таракана маршрут залишає море й іде вгору Сесаяпом, однією з великих рік Північного Калімантану, — спершу серед мангрів і пальм ніпа, потім прісноводних болотних лісів і прибережних сіл із довгими дерев'яними причалами. Обабіч ліс прорізають лісовозні дороги й вирубки. Під кінець ріка звужується, а попереду з'являються перші пагорби глибинки. Малінау, місто на березі ріки Малінау, притоки Сесаяпу, — ворота до нагір'їв і лісів глибини острова.\n\n*Навігація:* з Таракана на захід на 2000 футах, угору Сесаяпом — ріка тут єдиний надійний орієнтир. Дорогою пройдіть на малій висоті над маленькою місійною смугою Пулау-Сапі, далі вгору долиною до Малінау. На заході здіймаються пагорби. У Малінау смуга з твердим покриттям завдовжки 1401 м."
+      }
+    },
+    {
+      "from": "WALM",
+      "to": "WZ80",
+      "via": [
+        {
+          "airport": "WW59",
+          "action": "low-pass",
+          "lat": 3.5614,
+          "lon": 115.7535
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Into the Krayan highlands.** West of Malinau the forest climbs in ridge after ridge, almost without a road, towards the border with Sarawak. On the far side the land opens onto the Krayan highlands, a high valley of wet rice fields, buffalo pastures and scattered villages of the Lun Dayeh people. It is the same upland as the Kelabit Highlands around Bario on the Malaysian side, where the tour landed earlier, and both are known for their highland rice. Long Layu, like most Krayan villages, depends largely on small aircraft for its link with the coast.\n\n*Navigation:* depart Malinau westbound and climb steadily to 7,500 ft over the forested ridges; there are no landmarks and cloud often sits on the hills, so go early. Descend into the Krayan valley, make a low pass over the strip at Pa Upan and land at Long Layu nearby. Unpaved runway of 893 m in the highland valley: soft and possibly wet.",
+        "uk": "**Етап 16 — На нагір'я Краян.** На захід від Малінау ліс піднімається хребет за хребтом, майже без доріг, до кордону із Сараваком. По той бік відкривається нагір'я Краян — висока долина заливних рисових полів, пасовищ для буйволів і розкиданих сіл народу лун-дає. Це те саме нагір'я, що й Келабіт довкола Баріо з малайзійського боку, де тур уже сідав, і обидва відомі своїм гірським рисом. Лонг-Лаю, як і більшість сіл Краяну, сполучається з узбережжям переважно малими літаками.\n\n*Навігація:* з Малінау на захід із поступовим набором до 7500 футів над лісистими хребтами; орієнтирів немає, а на пагорбах часто лежать хмари, тож вилітайте рано. Знижуйтеся в долину Краяну, пройдіть на малій висоті над смугою Па-Упан і сідайте в розташованому поруч Лонг-Лаю. Ґрунтова смуга завдовжки 893 м у високогірній долині: м'яка й, можливо, мокра."
+      }
+    },
+    {
+      "from": "WZ80",
+      "to": "WRLP",
+      "via": [
+        {
+          "airport": "WX65",
+          "action": "low-pass",
+          "lat": 2.0071,
+          "lon": 115.1514
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Kayan Mentarang to the Apo Kayan.** South of the Krayan the route crosses Kayan Mentarang National Park, one of the largest protected areas of rainforest in Borneo: a sea of forested ridges and deep river valleys along the border with Sarawak, with only a few Dayak villages on its rivers. Clouds of mist rise from the valleys after rain. Further south lie the uplands of the Apo Kayan, the remote headwaters of the Kayan river, where small airstrips beside the villages are the main link with the rest of Indonesia. Long Apung is one of the larger of these villages.\n\n*Navigation:* depart Long Layu southbound and keep 7,500 ft over the park; the ridges reach well over 5,000 ft and there is nowhere to land. Make a low pass over the strip of Datah Dian on the way, then descend into the upper Kayan valley to Long Apung. Paved runway of 791 m in hilly country.",
+        "uk": "**Етап 17 — Через Каян-Ментаранг до Апо-Каяну.** На південь від Краяну маршрут перетинає національний парк Каян-Ментаранг — одну з найбільших заповідних територій дощового лісу на Борнео: море лісистих хребтів і глибоких річкових долин уздовж кордону із Сараваком, лише з кількома селами даяків на ріках. Після дощу з долин піднімається туман. Далі на південь лежить нагір'я Апо-Каян, віддалені верхів'я ріки Каян, де маленькі злітні смуги біля сіл — головний зв'язок із рештою Індонезії. Лонг-Апунг — одне з більших таких сіл.\n\n*Навігація:* із Лонг-Лаю на південь, тримайте 7500 футів над парком: хребти сягають значно вище 5000 футів, а сісти ніде. Дорогою пройдіть на малій висоті над смугою Датах-Діан, тоді знижуйтеся в долину верхнього Каяну до Лонг-Апунгу. Смуга з твердим покриттям завдовжки 791 м у горбистій місцевості."
+      }
+    },
+    {
+      "from": "WRLP",
+      "to": "WIOP",
+      "via": [
+        {
+          "airport": "WX35",
+          "action": "low-pass",
+          "lat": 0.9176,
+          "lon": 113.509
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Over the Müller Mountains to the Kapuas.** West of Long Apung the route crosses the heart of Borneo, where the Müller Mountains form the watershed between the Kapuas, flowing west, and the great rivers flowing east and south. This is one of the least visited parts of the island, an unbroken cover of hill and mountain forest with almost no roads. On the western side the land drops into the basin of the upper Kapuas. Putussibau, the last town upriver, lies where the Kapuas leaves the hills; to its north the forests of Betung Kerihun National Park stretch to the border with Sarawak.\n\n*Navigation:* the longest leg over the interior. Depart Long Apung westbound and climb to 8,500 ft to cross the Müller Mountains; go only in good weather and with plenty of fuel. Make a low pass over the strip of Belongka on the upper Kapuas, then follow the river down to Putussibau. Paved runway of 1,396 m.",
+        "uk": "**Етап 18 — Через гори Мюллера до Капуасу.** На захід від Лонг-Апунгу маршрут перетинає серце Борнео, де гори Мюллера утворюють вододіл між Капуасом, що тече на захід, і великими ріками, що течуть на схід і південь. Це одна з найменш відвідуваних частин острова — суцільний покрив горбистого й гірського лісу майже без доріг. На західному боці місцевість знижується в басейн верхнього Капуасу. Путуссібау, останнє місто вгору рікою, лежить там, де Капуас виходить із гір; на північ від нього ліси національного парку Бетунг-Керіхун тягнуться до кордону із Сараваком.\n\n*Навігація:* найдовший етап над глибиною острова. З Лонг-Апунгу на захід із набором до 8500 футів, щоб перетнути гори Мюллера; летіть лише в добру погоду й із великим запасом пального. Пройдіть на малій висоті над смугою Белонгка на верхньому Капуасі, тоді вниз рікою до Путуссібау. Смуга з твердим покриттям завдовжки 1396 м."
+      }
+    },
+    {
+      "from": "WIOP",
+      "to": "WIOS",
+      "via": [
+        {
+          "name": {
+            "en": "Bukit Kelam",
+            "uk": "Гора Келам"
+          },
+          "lat": 0.0758,
+          "lon": 111.6525,
+          "q": "Q1092252"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Down the Kapuas to Bukit Kelam.** Below Putussibau the Kapuas, Indonesia's longest river, winds west in wide meanders through forest, farmland and riverside towns. North of the river lie the seasonal lakes of Danau Sentarum, a national park of flooded forest that fills with the Kapuas floods in the wet season and shrinks to channels in the dry months. Near the end of the leg Bukit Kelam rises abruptly out of the plain, a huge dome of bare grey rock with forest only on its lower slopes, visible from far away. Sintang lies just beyond it, where the Melawi joins the Kapuas.\n\n*Navigation:* depart Putussibau westbound at 2,500 ft and follow the Kapuas downstream; the lakes of Danau Sentarum lie on your right. Pass Bukit Kelam beside it, not over the summit, and continue to Sintang, keeping 1,500 ft or more over the town. Tebelian airport has a paved runway of 1,821 m.",
+        "uk": "**Етап 19 — Униз Капуасом до Букіт-Келаму.** Нижче Путуссібау Капуас, найдовша ріка Індонезії, широкими меандрами петляє на захід серед лісів, полів і прибережних містечок. На північ від ріки лежать сезонні озера Данау-Сентарум — національний парк затопленого лісу, що в сезон дощів наповнюється паводками Капуасу, а в сухі місяці зменшується до проток. Під кінець етапу з рівнини раптово здіймається Букіт-Келам — величезний купол голої сірої скелі, ліс на якому росте лише на нижніх схилах; його видно здалеку. Сінтанг лежить одразу за ним, там, де Мелаві впадає в Капуас.\n\n*Навігація:* з Путуссібау на захід на 2500 футах униз Капуасом; озера Данау-Сентарум лишаються праворуч. Обійдіть Букіт-Келам збоку, не над вершиною, і продовжуйте до Сінтанга, не нижче 1500 футів над містом. В аеропорту Тебеліан смуга з твердим покриттям завдовжки 1821 м."
+      }
+    },
+    {
+      "from": "WIOS",
+      "to": "WIOO",
+      "via": [
+        {
+          "airport": "WZ06",
+          "action": "low-pass",
+          "lat": -0.0305,
+          "lon": 110.1157
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — The lower Kapuas to Pontianak.** West of Sintang the Kapuas continues its long course to the sea, past rubber gardens, oil palm estates, patches of forest and riverside towns linked by boats more than roads. The land grows flatter and wetter towards the coast, with peat swamp forest and wide flood plains. Pontianak, the capital of West Kalimantan, stands where the Landak joins the Kapuas near its mouth; it was founded in 1771 as the seat of a sultanate, and its riverfront is lined with houses on stilts and floating markets.\n\n*Navigation:* depart Sintang westbound and follow the general line of the Kapuas at 2,500 ft over flat, featureless country; the river is your best landmark. Make a low pass over the small strip of Hulu Tayan near the river town of Tayan. Contact Pontianak approach well before the city. Supadio airport, south of the city, has a paved runway of 2,252 m.",
+        "uk": "**Етап 20 — Нижній Капуас до Понтіанака.** На захід від Сінтанга Капуас продовжує свій довгий шлях до моря повз каучукові сади, плантації олійної пальми, клапті лісу й прибережні містечка, які сполучають радше човни, ніж дороги. Ближче до узбережжя місцевість стає рівнішою й вологішою — торф'яні болотні ліси й широкі заплави. Понтіанак, столиця Західного Калімантану, стоїть там, де Ландак впадає в Капуас поблизу гирла; його заснували 1771 року як резиденцію султанату, а набережну обступають будинки на палях і плавучі ринки.\n\n*Навігація:* із Сінтанга на захід, тримаючись загального напрямку Капуасу, на 2500 футах над рівною одноманітною місцевістю: ріка — найкращий орієнтир. Пройдіть на малій висоті над маленькою смугою Хулу-Таян біля прибережного містечка Таян. Заздалегідь виходьте на зв'язок із підходом Понтіанака. В аеропорту Супадіо на південь від міста смуга з твердим покриттям завдовжки 2252 м."
+      }
+    },
+    {
+      "from": "WIOO",
+      "to": "WBGG",
+      "via": [
+        {
+          "name": {
+            "en": "Equator Monument, Pontianak",
+            "uk": "Монумент екватора, Понтіанак"
+          },
+          "lat": 0.0011,
+          "lon": 109.3222,
+          "q": "Q3268195"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Across the Equator back to Kuching.** On the north bank of the Kapuas in Pontianak stands the Equator Monument, marking the line that runs almost exactly through the city; the first marker was set up here in 1928. North of the river the route crosses rice fields and coconut groves, then rising forested hills, to the border with Sarawak. On the Malaysian side the land falls to the valley of the Sarawak River and Kuching, the capital of Sarawak, where the loop began, with its riverfront and old town on the bend of the river.\n\n*Navigation:* depart Supadio northbound, pass the Equator Monument beside the river at 1,500 ft as cleared, then climb to 4,500 ft over the hills towards the border; file your flight plan for the crossing into Malaysia. Descend over the Sarawak River valley to Kuching. Kuching International has a long paved runway of 3,781 m: expect to be sequenced with airliners.",
+        "uk": "**Етап 21 — Через екватор назад до Кучинга.** На північному березі Капуасу в Понтіанаку стоїть монумент екватора, що позначає лінію, яка проходить майже точно через місто; перший знак тут встановили 1928 року. На північ від ріки маршрут перетинає рисові поля й кокосові гаї, потім лісисті пагорби, що дедалі вищають, до кордону із Сараваком. З малайзійського боку місцевість знижується до долини ріки Саравак і Кучинга — столиці Сараваку, звідки почалося коло, з набережною й старим містом на вигині ріки.\n\n*Навігація:* із Супадіо на північ, пройдіть повз монумент екватора біля ріки на 1500 футах за дозволом диспетчера, тоді наберіть 4500 футів над пагорбами до кордону; подайте план польоту для перетину кордону Малайзії. Знижуйтеся над долиною ріки Саравак до Кучинга. У міжнародному аеропорту Кучинга довга смуга з твердим покриттям завдовжки 3781 м: будьте готові до черги разом з авіалайнерами."
+      }
     }
   ],
   "sources": [
@@ -291,6 +454,10 @@
     "https://en.wikipedia.org/wiki/Bako_National_Park",
     "https://en.wikipedia.org/wiki/Operation_Semut",
     "https://en.wikipedia.org/wiki/Tom_Harrisson",
-    "https://en.wikipedia.org/wiki/Battle_of_Labuan"
+    "https://en.wikipedia.org/wiki/Battle_of_Labuan",
+    "https://en.wikipedia.org/wiki/Battle_of_Tarakan_(1945)",
+    "https://en.wikipedia.org/wiki/Kapuas_River",
+    "https://en.wikipedia.org/wiki/Danum_Valley_Conservation_Area",
+    "https://en.wikipedia.org/wiki/Pontianak"
   ]
 }

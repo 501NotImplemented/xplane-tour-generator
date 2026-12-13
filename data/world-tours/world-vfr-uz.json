@@ -1,18 +1,18 @@
 {
   "id": "world-vfr-uz",
-  "countries": ["UZ"],
+  "countries": ["UZ", "TJ"],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Uzbekistan: Along the Silk Road from Termez to the Fergana Valley",
-    "uk": "Узбекистан: Шовковим шляхом від Термеза до Ферганської долини"
+    "en": "Uzbekistan: A Silk Road Loop from Termez to the Fergana Valley",
+    "uk": "Узбекистан: Шовковим шляхом від Термеза до Ферганської долини й назад"
   },
   "summary": {
-    "en": "Nine legs from Termez to Namangan: the Buddhist ruins of Kara Tepe, Bukhara and its Kalyan Minaret, the caravanserai of Rabati Malik, the Registan of Samarkand, Tamerlane's Gate and the Hungry Steppe, the Syr Darya, the Kamchik pass and the silk towns of the Fergana Valley.",
-    "uk": "Дев'ять етапів від Термеза до Намангана: буддійські руїни Кара-Тепе, Бухара з мінаретом Калян, караван-сарай Рабаті-Малік, самаркандський Регістан, Тамерланові ворота й Голодний степ, Сирдар'я, перевал Камчик і шовкові міста Ферганської долини."
+    "en": "Thirteen legs, a loop from Termez through Bukhara and Rabati Malik, along the Nuratau to the Hungry Steppe, over the Kamchik pass to the silk towns of the Fergana Valley, and back by Khujand, Tamerlane's Gate, the Registan of Samarkand, Shakhrisabz and the Baysun mountains.",
+    "uk": "Тринадцять етапів, коло від Термеза через Бухару й Рабаті-Малік, уздовж Нуратау до Голодного степу, через перевал Камчик до шовкових міст Ферганської долини й назад через Худжанд, Тамерланові ворота, самаркандський Регістан, Шахрисабз і Байсунські гори."
   },
   "story": {
-    "en": "This tour follows the old caravan routes across Uzbekistan in nine legs of light-aircraft flying, from the Amu Darya on the Afghan border to the Fergana Valley in the east. From the air the country is a sequence of contrasts: brown desert and steppe, sudden ribbons of green along the rivers, cities of turquoise domes, and finally snow-capped ridges.\n\nFrom Termez, where Buddhist monasteries stood in the first centuries AD, the route crosses the Karshi steppe to Bukhara, follows the Zarafshan valley past the caravanserai of Rabati Malik and Navoi to Samarkand and the Registan, then passes through the gorge of Tamerlane's Gate to Jizzakh and the irrigated Hungry Steppe. It crosses the Syr Darya at Chinaz, passes west of Tashkent to Chirchik, climbs over the Kamchik pass into the Fergana Valley and visits Kokand, the silk town of Margilan, Andijan and Namangan.\n\nTashkent, just off the route on the sixth leg, is one of the old centres of Soviet aircraft manufacturing. In 1941 an aircraft factory was evacuated there from Khimki near Moscow and built the Li-2, the Soviet licence version of the Douglas DC-3, through the war. The same plant later built the An-22 and, from the 1970s, the Il-76 transport, which was produced in Tashkent for decades.\n\nPractical notes: the western legs are hot and hazy in summer, with dust over the desert. The Afghan border runs along the Amu Darya at Termez, and the Fergana Valley is ringed by the borders of Tajikistan and Kyrgyzstan, so stay strictly over Uzbek territory. The Kamchik crossing needs a cruise of about 9,500 ft and clear weather; summits near the pass exceed 3,000 m. Expect controlled airspace around Bukhara, Samarkand and Tashkent.",
-    "uk": "Цей тур іде давніми караванними шляхами через Узбекистан за дев'ять етапів на легкомоторному літаку — від Амудар'ї на афганському кордоні до Ферганської долини на сході. З повітря країна — це низка контрастів: бура пустеля й степ, раптові зелені стрічки вздовж річок, міста бірюзових бань, а наприкінці засніжені хребти.\n\nВід Термеза, де в перших століттях нашої ери стояли буддійські монастирі, маршрут перетинає Каршинський степ до Бухари, іде долиною Зеравшану повз караван-сарай Рабаті-Малік і Навої до Самарканда й Регістану, а тоді ущелиною Тамерланових воріт до Джиззака й зрошеного Голодного степу. Він перетинає Сирдар'ю біля Чиназа, минає Ташкент із заходу до Чирчика, переходить перевал Камчик у Ферганську долину й відвідує Коканд, шовкове місто Маргілан, Андижан і Наманган.\n\nТашкент, трохи осторонь маршруту на шостому етапі, — один зі старих центрів радянського авіабудування. 1941 року туди евакуювали авіазавод із підмосковних Хімок, і всю війну він випускав Лі-2 — радянську ліцензійну версію Douglas DC-3. Пізніше той самий завод будував Ан-22, а з 1970-х — транспортний Іл-76, який виготовляли в Ташкенті десятиліттями.\n\nПрактичні зауваги: на західних етапах улітку спекотно й імлисто, над пустелею висить пил. Афганський кордон іде Амудар'єю біля Термеза, а Ферганську долину оточують кордони Таджикистану й Киргизстану, тож суворо тримайтеся над узбецькою територією. Для переходу через Камчик потрібні висота близько 9500 футів і ясна погода: вершини біля перевалу вищі за 3000 м. Довкола Бухари, Самарканда й Ташкента — контрольований простір."
+    "en": "This tour follows the old caravan routes around Uzbekistan in thirteen legs of light-aircraft flying, from the Amu Darya on the Afghan border to the Fergana Valley in the east and back. From the air the country is a sequence of contrasts: brown desert and steppe, sudden ribbons of green along the rivers, cities of turquoise domes, and snow-capped ridges.\n\nFrom Termez, where Buddhist monasteries stood in the first centuries AD, the route crosses the Karshi steppe to Bukhara, follows the Zarafshan valley past the caravanserai of Rabati Malik to Navoi, and runs along the Nuratau ridge to the irrigated Hungry Steppe. It crosses the Syr Darya at Chinaz, passes west of Tashkent to Chirchik, climbs over the Kamchik pass into the Fergana Valley and visits Kokand, the silk town of Margilan, Andijan and Namangan.\n\nThe way back leaves the valley down the Syr Darya to Khujand in Tajikistan, the Alexandria Eschate of Alexander the Great, and returns to Uzbekistan at the Farkhad dam. It passes through Tamerlane's Gate to Samarkand and the Registan, crosses the Zarafshan range to Shakhrisabz, Timur's birthplace, and follows the old road through the Baysun mountains back to Termez.\n\nTashkent, just off the route on the fifth leg, is one of the old centres of Soviet aircraft manufacturing. In 1941 an aircraft factory was evacuated there from Khimki near Moscow and built the Li-2, the Soviet licence version of the Douglas DC-3, through the war. The same plant later built the An-22 and, from the 1970s, the Il-76 transport, which was produced in Tashkent for decades.\n\nPractical notes: the western legs are hot and hazy in summer, with dust over the desert. The Afghan border runs along the Amu Darya at Termez, and the Fergana Valley is ringed by the borders of Tajikistan and Kyrgyzstan; only the leg to Khujand and back crosses a border. The Kamchik crossing needs a cruise of about 9,500 ft and clear weather, and the passes to Shakhrisabz and Baysun need care too. Expect controlled airspace around Bukhara, Samarkand, Tashkent and Khujand.",
+    "uk": "Цей тур іде давніми караванними шляхами довкола Узбекистану за тринадцять етапів на легкомоторному літаку — від Амудар'ї на афганському кордоні до Ферганської долини на сході й назад. З повітря країна — це низка контрастів: бура пустеля й степ, раптові зелені стрічки вздовж річок, міста бірюзових бань і засніжені хребти.\n\nВід Термеза, де в перших століттях нашої ери стояли буддійські монастирі, маршрут перетинає Каршинський степ до Бухари, іде долиною Зеравшану повз караван-сарай Рабаті-Малік до Навої, а тоді вздовж хребта Нуратау до зрошеного Голодного степу. Він перетинає Сирдар'ю біля Чиназа, минає Ташкент із заходу до Чирчика, переходить перевал Камчик у Ферганську долину й відвідує Коканд, шовкове місто Маргілан, Андижан і Наманган.\n\nНазад шлях веде з долини вниз Сирдар'єю до Худжанда в Таджикистані — Александрії Есхати Александра Македонського — і повертається в Узбекистан біля Фархадської греблі. Він минає Тамерланові ворота до Самарканда й Регістану, перетинає Зеравшанський хребет до Шахрисабза, батьківщини Тимура, і старою дорогою через Байсунські гори повертається до Термеза.\n\nТашкент, трохи осторонь маршруту на п'ятому етапі, — один зі старих центрів радянського авіабудування. 1941 року туди евакуювали авіазавод із підмосковних Хімок, і всю війну він випускав Лі-2 — радянську ліцензійну версію Douglas DC-3. Пізніше той самий завод будував Ан-22, а з 1970-х — транспортний Іл-76, який виготовляли в Ташкенті десятиліттями.\n\nПрактичні зауваги: на західних етапах улітку спекотно й імлисто, над пустелею висить пил. Афганський кордон іде Амудар'єю біля Термеза, а Ферганську долину оточують кордони Таджикистану й Киргизстану; кордон перетинають лише етапи до Худжанда й назад. Для переходу через Камчик потрібні висота близько 9500 футів і ясна погода, а перевали до Шахрисабза й Байсуна теж вимагають уваги. Довкола Бухари, Самарканда, Ташкента й Худжанда — контрольований простір."
   },
   "legs": [
     {
@@ -73,38 +73,20 @@
     },
     {
       "from": "XUT0004",
-      "to": "UTSS",
-      "via": [
-        {
-          "name": {
-            "en": "Registan, Samarkand",
-            "uk": "Регістан, Самарканд"
-          },
-          "lat": 39.6547,
-          "lon": 66.9758
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 4 — Up the Zarafshan to Samarkand.** East of Navoi the Zarafshan valley is a band of orchards, cotton fields and villages between bare hills, past the town of Kattakurgan. Samarkand's Registan is a square framed by three great madrasas faced with turquoise, blue and gold tiles: Ulugh Beg's from the fifteenth century, and Sher-Dor and Tilya-Kori from the seventeenth. Ulugh Beg, Timur's grandson, was an astronomer as well as a ruler, and the remains of his observatory lie on a hill on the north-eastern edge of the city. Samarkand has been a World Heritage Site since 2001.\n\n*Navigation:* depart Navoi to the east and follow the Zarafshan valley upstream past Kattakurgan towards Samarkand, with low hills on both sides. Pass the city at least 1,500 ft above the ground and follow approach instructions; the Registan lies in the centre of the old city. Samarkand International lies north of the city. Cruise 4,500 ft.",
-        "uk": "**Етап 4 — Угору Зеравшаном до Самарканда.** На схід від Навої долина Зеравшану — смуга садів, бавовняних полів і сіл між голими пагорбами, повз місто Каттакурган. Самаркандський Регістан — площа, обрамлена трьома великими медресе, облицьованими бірюзовими, синіми й золотими кахлями: медресе Улугбека XV століття та Шердор і Тілля-Карі XVII століття. Улугбек, онук Тимура, був не лише правителем, а й астрономом, і рештки його обсерваторії лежать на пагорбі на північно-східній околиці міста. З 2001 року Самарканд у списку Світової спадщини.\n\n*Навігація:* вилітайте з Навої на схід і йдіть долиною Зеравшану вгору за течією повз Каттакурган до Самарканда, між низькими пагорбами з обох боків. Місто минайте не нижче 1500 футів над землею й виконуйте вказівки підходу; Регістан — у центрі старого міста. Міжнародний аеропорт Самарканда — на північ від міста. Крейсерська висота 4500 футів."
-      }
-    },
-    {
-      "from": "UTSS",
       "to": "UT1Q",
       "via": [
         {
           "name": {
-            "en": "Jizzakh",
-            "uk": "Джиззак"
+            "en": "Koshrabot, Nuratau foothills",
+            "uk": "Кошрабад, передгір’я Нуратау"
           },
-          "lat": 40.1158,
-          "lon": 67.8422
+          "lat": 40.262,
+          "lon": 66.686
         }
       ],
       "briefing": {
-        "en": "**Leg 5 — Tamerlane's Gate and the Hungry Steppe.** North-east of Samarkand the old road climbs over a low saddle and squeezes through a narrow rocky gorge on its way to Jizzakh. It has long been called Tamerlane's Gate, and two rulers carved inscriptions into its cliffs to record their campaigns, Ulugh Beg in the fifteenth century and Abdullah Khan in the sixteenth. Beyond Jizzakh the mountains fall back and the land opens into the Mirzachul, the \"Hungry Steppe\": once a waterless plain, irrigated in the twentieth century and now a grid of canals and cotton fields. Pakhtakor, whose name means \"cotton grower\", lies in the middle of it.\n\n*Navigation:* depart Samarkand to the north-east, follow the highway and the railway over the saddle and along the gorge to Jizzakh — the Nuratau and Turkestan ranges rise on both sides, so stay in the valley. Pass Jizzakh at least 1,500 ft above the town and continue north over the irrigated steppe to Pakhtakor. Cruise 5,000 ft.",
-        "uk": "**Етап 5 — Тамерланові ворота й Голодний степ.** На північний схід від Самарканда стара дорога переходить через низьку сідловину й протискається вузькою скелястою ущелиною до Джиззака. Її здавна називають Тамерлановими воротами, і двоє правителів вирізьбили на її скелях написи на згадку про свої походи — Улугбек у XV столітті й Абдулла-хан у XVI. За Джиззаком гори відступають, і відкривається Мірзачуль, «Голодний степ»: колись безводна рівнина, яку зросили в XX столітті, а нині сітка каналів і бавовняних полів. Посеред неї лежить Пахтакор, чия назва означає «бавовняр».\n\n*Навігація:* вилітайте із Самарканда на північний схід, ідіть уздовж шосе й залізниці через сідловину й ущелину до Джиззака — з обох боків здіймаються хребти Нуратау й Туркестанський, тож тримайтеся долини. Джиззак минайте не нижче 1500 футів над містом і далі на північ над зрошеним степом до Пахтакора. Крейсерська висота 5000 футів."
+        "en": "**Leg 4 — Along the Nuratau to the Hungry Steppe.** East of Navoi the route leaves the Zarafshan valley and runs along the southern foot of the Nuratau, a long bare ridge that rises to more than 2,000 m between the irrigated valley and the Kyzylkum desert. Below are dry pastures, small villages in the side valleys and, near Koshrabot, orchards on the lower slopes. Further east the ridge sinks, the road and the railway from Samarkand come in from the right near Jizzakh, and the land opens into the Mirzachul, the \"Hungry Steppe\": once a waterless plain, irrigated in the twentieth century and now a grid of canals and cotton fields. Pakhtakor, whose name means \"cotton grower\", lies in the middle of it.\n\n*Navigation:* depart Navoi to the east and follow the southern foot of the Nuratau, keeping the ridge on your left and the Zarafshan valley on your right, past Koshrabot. Pass north of Jizzakh and continue east over the steppe to Pakhtakor. Cruise 6,500 ft, at least 1,500 ft above the ridge's foothills. Pakhtakor has a 2,991 m paved runway.",
+        "uk": "**Етап 4 — Уздовж Нуратау до Голодного степу.** На схід від Навої маршрут залишає долину Зеравшану й іде вздовж південного підніжжя Нуратау — довгого голого хребта, що здіймається понад 2000 м між зрошеною долиною й пустелею Кизилкум. Унизу сухі пасовища, невеликі села в бічних долинах, а біля Кошрабада — сади на нижніх схилах. Далі на схід хребет знижується, біля Джиззака праворуч підходять шосе й залізниця із Самарканда, і відкривається Мірзачуль, «Голодний степ»: колись безводна рівнина, яку зросили в XX столітті, а нині сітка каналів і бавовняних полів. Посеред неї лежить Пахтакор, чия назва означає «бавовняр».\n\n*Навігація:* вилітайте з Навої на схід і тримайтеся південного підніжжя Нуратау: хребет ліворуч, долина Зеравшану праворуч, повз Кошрабад. Джиззак минайте з півночі й далі летіть на схід над степом до Пахтакора. Крейсерська висота 6500 футів, не менш як 1500 футів над передгір'ями. У Пахтакорі бетонна смуга завдовжки 2991 м."
       }
     },
     {
@@ -121,8 +103,8 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 6 — The Syr Darya at Chinaz and Chirchik.** North-east across the Hungry Steppe lies the Syr Darya, the Jaxartes of the ancient writers and the second of the two great rivers of Central Asia that once fed the Aral Sea. Alexander the Great reached it and founded Alexandria Eschate upstream, at today's Khujand. At Chinaz the river winds wide and brown between willow thickets and rice fields. Beyond it spread the suburbs of Tashkent, the capital, and to the north-east the town of Chirchik on the river of the same name, at the foot of the western Tian Shan.\n\n*Navigation:* depart Pakhtakor to the north-east over the steppe to the Syr Darya at Chinaz. Then fly north-east, keeping well clear of Tashkent International's control zone over the southern part of the city, to Chirchik on the Chirchik river. Cruise 3,500 ft, at least 1,500 ft over towns. The Chimgan mountains rise to the east of Chirchik.",
-        "uk": "**Етап 6 — Сирдар'я біля Чиназа й Чирчик.** На північний схід через Голодний степ лежить Сирдар'я — Яксарт античних авторів і друга з двох великих річок Центральної Азії, що колись живили Аральське море. Олександр Македонський дійшов до неї й заснував вище за течією Александрію Есхату — нинішній Худжанд. Біля Чиназа річка широко звивається, бура, між вербовими заростями й рисовими полями. За нею розкинулися передмістя столиці, Ташкента, а на північному сході — місто Чирчик на однойменній річці, біля підніжжя західного Тянь-Шаню.\n\n*Навігація:* вилітайте з Пахтакора на північний схід над степом до Сирдар'ї біля Чиназа. Далі на північний схід, тримаючись подалі від контрольованої зони міжнародного аеропорту Ташкента над південною частиною міста, до Чирчика на однойменній річці. Крейсерська висота 3500 футів, над містами не нижче 1500 футів. На схід від Чирчика здіймаються Чимганські гори."
+        "en": "**Leg 5 — The Syr Darya at Chinaz and Chirchik.** North-east across the Hungry Steppe lies the Syr Darya, the Jaxartes of the ancient writers and the second of the two great rivers of Central Asia that once fed the Aral Sea. Alexander the Great reached it and founded Alexandria Eschate upstream, at today's Khujand. At Chinaz the river winds wide and brown between willow thickets and rice fields. Beyond it spread the suburbs of Tashkent, the capital, and to the north-east the town of Chirchik on the river of the same name, at the foot of the western Tian Shan.\n\n*Navigation:* depart Pakhtakor to the north-east over the steppe to the Syr Darya at Chinaz. Then fly north-east, keeping well clear of Tashkent International's control zone over the southern part of the city, to Chirchik on the Chirchik river. Cruise 3,500 ft, at least 1,500 ft over towns. The Chimgan mountains rise to the east of Chirchik.",
+        "uk": "**Етап 5 — Сирдар'я біля Чиназа й Чирчик.** На північний схід через Голодний степ лежить Сирдар'я — Яксарт античних авторів і друга з двох великих річок Центральної Азії, що колись живили Аральське море. Олександр Македонський дійшов до неї й заснував вище за течією Александрію Есхату — нинішній Худжанд. Біля Чиназа річка широко звивається, бура, між вербовими заростями й рисовими полями. За нею розкинулися передмістя столиці, Ташкента, а на північному сході — місто Чирчик на однойменній річці, біля підніжжя західного Тянь-Шаню.\n\n*Навігація:* вилітайте з Пахтакора на північний схід над степом до Сирдар'ї біля Чиназа. Далі на північний схід, тримаючись подалі від контрольованої зони міжнародного аеропорту Ташкента над південною частиною міста, до Чирчика на однойменній річці. Крейсерська висота 3500 футів, над містами не нижче 1500 футів. На схід від Чирчика здіймаються Чимганські гори."
       }
     },
     {
@@ -148,8 +130,8 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 7 — Over the Kamchik pass to Kokand.** Between Tashkent and the Fergana Valley stand the Kurama mountains, and the main road through them climbs to the Kamchik pass at about 2,270 m. The route follows the Angren valley, with its coal workings, up to the pass, and then the ridge drops away and the Fergana Valley opens ahead: a broad green basin ringed by mountains, hazy with dust. The first city below is Kokand, once the capital of a khanate, where the tiled palace of Khudayar Khan, built in the 1870s, still shows its bright façade. From there the valley leads east to Fergana.\n\n*Navigation:* depart Chirchik to the south-east, cross to the Angren valley and follow the road east up to the Kamchik pass — summits nearby exceed 3,000 m, so cruise 9,500 ft and do not attempt the pass in cloud or strong wind. Descend into the Fergana Valley to Kokand, then fly east along the valley to Fergana. The borders with Tajikistan and Kyrgyzstan are close on both sides of the valley — stay over Uzbek territory.",
-        "uk": "**Етап 7 — Через перевал Камчик до Коканда.** Між Ташкентом і Ферганською долиною стоять Кураминські гори, і головна дорога крізь них піднімається на перевал Камчик заввишки близько 2270 м. Маршрут іде Ангренською долиною з її вугільними розробками вгору до перевалу, а тоді хребет обривається, і попереду відкривається Ферганська долина — широка зелена улоговина в кільці гір, оповита пилом. Перше місто внизу — Коканд, колись столиця ханства, де кахляний палац Худояр-хана, збудований у 1870-х роках, досі показує свій яскравий фасад. Звідти долина веде на схід до Фергани.\n\n*Навігація:* вилітайте з Чирчика на південний схід, перейдіть в Ангренську долину й ідіть дорогою на схід до перевалу Камчик — вершини поруч понад 3000 м, тож крейсерська висота 9500 футів, і не пробуйте перевал у хмарах чи за сильного вітру. Знижуйтеся у Ферганську долину до Коканда, далі на схід уздовж долини до Фергани. Кордони з Таджикистаном і Киргизстаном близько з обох боків долини — тримайтеся над узбецькою територією."
+        "en": "**Leg 6 — Over the Kamchik pass to Kokand.** Between Tashkent and the Fergana Valley stand the Kurama mountains, and the main road through them climbs to the Kamchik pass at about 2,270 m. The route follows the Angren valley, with its coal workings, up to the pass, and then the ridge drops away and the Fergana Valley opens ahead: a broad green basin ringed by mountains, hazy with dust. The first city below is Kokand, once the capital of a khanate, where the tiled palace of Khudayar Khan, built in the 1870s, still shows its bright façade. From there the valley leads east to Fergana.\n\n*Navigation:* depart Chirchik to the south-east, cross to the Angren valley and follow the road east up to the Kamchik pass — summits nearby exceed 3,000 m, so cruise 9,500 ft and do not attempt the pass in cloud or strong wind. Descend into the Fergana Valley to Kokand, then fly east along the valley to Fergana. The borders with Tajikistan and Kyrgyzstan are close on both sides of the valley — stay over Uzbek territory.",
+        "uk": "**Етап 6 — Через перевал Камчик до Коканда.** Між Ташкентом і Ферганською долиною стоять Кураминські гори, і головна дорога крізь них піднімається на перевал Камчик заввишки близько 2270 м. Маршрут іде Ангренською долиною з її вугільними розробками вгору до перевалу, а тоді хребет обривається, і попереду відкривається Ферганська долина — широка зелена улоговина в кільці гір, оповита пилом. Перше місто внизу — Коканд, колись столиця ханства, де кахляний палац Худояр-хана, збудований у 1870-х роках, досі показує свій яскравий фасад. Звідти долина веде на схід до Фергани.\n\n*Навігація:* вилітайте з Чирчика на південний схід, перейдіть в Ангренську долину й ідіть дорогою на схід до перевалу Камчик — вершини поруч понад 3000 м, тож крейсерська висота 9500 футів, і не пробуйте перевал у хмарах чи за сильного вітру. Знижуйтеся у Ферганську долину до Коканда, далі на схід уздовж долини до Фергани. Кордони з Таджикистаном і Киргизстаном близько з обох боків долини — тримайтеся над узбецькою територією."
       }
     },
     {
@@ -166,8 +148,8 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 8 — Margilan and the valley to Andijan.** A short hop across the heart of the valley. Margilan, just north of Fergana, has been a silk town for centuries: mulberry trees line the fields and canals, and in its workshops threads are still dyed and woven by hand into *atlas* and *adras*, ikat fabrics with blurred, shimmering patterns. East of it a dense pattern of fields, villages and canals leads to Andijan, one of the oldest cities of the valley and the birthplace, in 1483, of Babur, the poet and ruler who went on to found the Mughal empire in India.\n\n*Navigation:* depart Fergana to the north and pass over Margilan at least 1,500 ft above the town, then turn north-east and follow the canals and roads across the valley to Andijan. Cruise 3,000 ft. The border with Kyrgyzstan lies close east and south of Andijan — do not overshoot the city.",
-        "uk": "**Етап 8 — Маргілан і долина до Андижана.** Короткий переліт через серце долини. Маргілан, одразу на північ від Фергани, століттями був містом шовку: шовковиці стоять уздовж полів і каналів, а в майстернях нитки досі фарбують і тчуть уручну — так з'являються *атлас* і *адрас*, ікатні тканини з розмитими мерехтливими візерунками. На схід від нього густий візерунок полів, сіл і каналів веде до Андижана — одного з найдавніших міст долини, де 1483 року народився Бабур, поет і правитель, що згодом заснував імперію Великих Моголів в Індії.\n\n*Навігація:* вилітайте з Фергани на північ і пройдіть над Маргіланом не нижче 1500 футів над містом, далі поверніть на північний схід і йдіть уздовж каналів і доріг через долину до Андижана. Крейсерська висота 3000 футів. Кордон із Киргизстаном близько на схід і південь від Андижана — не проскакуйте місто."
+        "en": "**Leg 7 — Margilan and the valley to Andijan.** A short hop across the heart of the valley. Margilan, just north of Fergana, has been a silk town for centuries: mulberry trees line the fields and canals, and in its workshops threads are still dyed and woven by hand into *atlas* and *adras*, ikat fabrics with blurred, shimmering patterns. East of it a dense pattern of fields, villages and canals leads to Andijan, one of the oldest cities of the valley and the birthplace, in 1483, of Babur, the poet and ruler who went on to found the Mughal empire in India.\n\n*Navigation:* depart Fergana to the north and pass over Margilan at least 1,500 ft above the town, then turn north-east and follow the canals and roads across the valley to Andijan. Cruise 3,000 ft. The border with Kyrgyzstan lies close east and south of Andijan — do not overshoot the city.",
+        "uk": "**Етап 7 — Маргілан і долина до Андижана.** Короткий переліт через серце долини. Маргілан, одразу на північ від Фергани, століттями був містом шовку: шовковиці стоять уздовж полів і каналів, а в майстернях нитки досі фарбують і тчуть уручну — так з'являються *атлас* і *адрас*, ікатні тканини з розмитими мерехтливими візерунками. На схід від нього густий візерунок полів, сіл і каналів веде до Андижана — одного з найдавніших міст долини, де 1483 року народився Бабур, поет і правитель, що згодом заснував імперію Великих Моголів в Індії.\n\n*Навігація:* вилітайте з Фергани на північ і пройдіть над Маргіланом не нижче 1500 футів над містом, далі поверніть на північний схід і йдіть уздовж каналів і доріг через долину до Андижана. Крейсерська висота 3000 футів. Кордон із Киргизстаном близько на схід і південь від Андижана — не проскакуйте місто."
       }
     },
     {
@@ -184,8 +166,109 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 9 — Uchkurgan and the birth of the Syr Darya.** The last leg crosses the north of the valley. North of Andijan the route crosses the Kara Darya, and at Uchkurgan the Naryn river comes out of the Kyrgyz mountains into the valley, grey-green with snowmelt. A little further west the Naryn and the Kara Darya join to form the Syr Darya, the river crossed at Chinaz on the sixth leg. Namangan, one of the largest cities of the valley, lies on the plain north of their meeting, with the foothills of the Chatkal and Kurama ranges behind it.\n\n*Navigation:* depart Andijan to the north, cross the Kara Darya and fly to Uchkurgan where the Naryn leaves the mountains — the border with Kyrgyzstan is right there, so stay south and west of the town. Then turn south-west down the valley to Namangan. Cruise 3,500 ft. Namangan airport lies west of the city.",
-        "uk": "**Етап 9 — Учкурган і народження Сирдар'ї.** Останній етап перетинає північ долини. На північ від Андижана маршрут перетинає Карадар'ю, а біля Учкургана з киргизьких гір у долину виходить Нарин, сіро-зелений від талої води. Трохи західніше Нарин і Карадар'я зливаються в Сирдар'ю — ту саму річку, яку ви перетнули біля Чиназа на шостому етапі. Наманган, одне з найбільших міст долини, лежить на рівнині на північ від їхнього злиття, а за ним — передгір'я Чаткальського й Кураминського хребтів.\n\n*Навігація:* вилітайте з Андижана на північ, перетніть Карадар'ю й летіть до Учкургана, де Нарин виходить із гір, — кордон із Киргизстаном зовсім поруч, тож тримайтеся на південь і захід від міста. Далі поверніть на південний захід долиною до Намангана. Крейсерська висота 3500 футів. Аеропорт Намангана — на захід від міста."
+        "en": "**Leg 8 — Uchkurgan and the birth of the Syr Darya.** This leg crosses the north of the valley. North of Andijan the route crosses the Kara Darya, and at Uchkurgan the Naryn river comes out of the Kyrgyz mountains into the valley, grey-green with snowmelt. A little further west the Naryn and the Kara Darya join to form the Syr Darya, the river crossed at Chinaz on the fifth leg. Namangan, one of the largest cities of the valley, lies on the plain north of their meeting, with the foothills of the Chatkal and Kurama ranges behind it.\n\n*Navigation:* depart Andijan to the north, cross the Kara Darya and fly to Uchkurgan where the Naryn leaves the mountains — the border with Kyrgyzstan is right there, so stay south and west of the town. Then turn south-west down the valley to Namangan. Cruise 3,500 ft. Namangan airport lies west of the city.",
+        "uk": "**Етап 8 — Учкурган і народження Сирдар'ї.** Цей етап перетинає північ долини. На північ від Андижана маршрут перетинає Карадар'ю, а біля Учкургана з киргизьких гір у долину виходить Нарин, сіро-зелений від талої води. Трохи західніше Нарин і Карадар'я зливаються в Сирдар'ю — ту саму річку, яку ви перетнули біля Чиназа на п’ятому етапі. Наманган, одне з найбільших міст долини, лежить на рівнині на північ від їхнього злиття, а за ним — передгір'я Чаткальського й Кураминського хребтів.\n\n*Навігація:* вилітайте з Андижана на північ, перетніть Карадар'ю й летіть до Учкургана, де Нарин виходить із гір, — кордон із Киргизстаном зовсім поруч, тож тримайтеся на південь і захід від міста. Далі поверніть на південний захід долиною до Намангана. Крейсерська висота 3500 футів. Аеропорт Намангана — на захід від міста."
+      }
+    },
+    {
+      "from": "UTFN",
+      "to": "UTDL",
+      "via": [
+        {
+          "name": {
+            "en": "Kayrakkum Reservoir",
+            "uk": "Кайраккумське водосховище"
+          },
+          "lat": 40.29,
+          "lon": 70.06,
+          "q": "Q668883"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Down the Syr Darya to Khujand.** The way out of the valley is now to the west, along the young Syr Darya. From Namangan the route follows the northern edge of the basin past Pap, with the Kurama range rising to the north, and the fields give way to dry foothills where the valley narrows. Here the river widens into the Kayrakkum Reservoir, filled in the 1950s and sometimes called the Tajik Sea. At its western end lies Khujand, the second city of Tajikistan, on the site of Alexandria Eschate, which Alexander the Great founded on the Jaxartes in 329 BC. The Mogoltau hills stand north of the city.\n\n*Navigation:* depart Namangan to the west and follow the northern side of the valley and the Syr Darya downstream to the Kayrakkum Reservoir; this leg crosses into Tajikistan, so file and fly as an international flight. Fly along the reservoir to Khujand, at least 1,500 ft over the towns. Cruise 4,500 ft, with the Kurama range on your right. Khujand has a 3,180 m paved runway south-east of the city.",
+        "uk": "**Етап 9 — Униз Сирдар'єю до Худжанда.** Вихід із долини тепер на захід, уздовж молодої Сирдар'ї. Від Намангана маршрут іде північним краєм улоговини повз Пап, на півночі здіймається Кураминський хребет, а там, де долина звужується, поля поступаються сухим передгір'ям. Тут річка розливається Кайраккумським водосховищем, наповненим у 1950-х роках, яке часом називають Таджицьким морем. На його західному кінці лежить Худжанд, друге за величиною місто Таджикистану, на місці Александрії Есхати, яку Александр Македонський заснував на Яксарті 329 року до н. е. На північ від міста стоять гори Моголтау.\n\n*Навігація:* вилітайте з Намангана на захід і тримайтеся північного боку долини й Сирдар'ї вниз за течією до Кайраккумського водосховища; цей етап перетинає кордон Таджикистану, тож плануйте його як міжнародний політ. Летіть уздовж водосховища до Худжанда, не нижче 1500 футів над містами. Крейсерська висота 4500 футів, Кураминський хребет праворуч. У Худжанді бетонна смуга завдовжки 3180 м на південному сході від міста."
+      }
+    },
+    {
+      "from": "UTDL",
+      "to": "UT1Q",
+      "via": [
+        {
+          "name": {
+            "en": "Farkhad Dam",
+            "uk": "Фархадська ГЕС"
+          },
+          "lat": 40.2219,
+          "lon": 69.1614,
+          "q": "Q2855719"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Farkhad dam and back to the Hungry Steppe.** West of Khujand the Syr Darya leaves the mountains through a narrow gap between the Mogoltau and the Turkestan range and runs out onto the plain. At the gap stands the Farkhad dam and hydroelectric plant, built in the 1940s, whose canals carry water to the fields of the Hungry Steppe; beside it lies Bekabad with its steel works. Beyond, the steppe spreads flat to the horizon in a grid of canals, cotton fields and straight roads, the same land crossed on the fifth leg but now seen from the east.\n\n*Navigation:* depart Khujand to the west and follow the Syr Darya to the Farkhad dam near Bekabad, where the route returns to Uzbekistan. Then fly west over the irrigated steppe to Pakhtakor. Cruise 3,500 ft, at least 1,500 ft over Bekabad. Pakhtakor has a 2,991 m paved runway.",
+        "uk": "**Етап 10 — Фархадська гребля й назад до Голодного степу.** На захід від Худжанда Сирдар'я виходить із гір вузьким проходом між Моголтау й Туркестанським хребтом і розливається рівниною. У цьому проході стоять гребля й гідроелектростанція Фархад, збудовані в 1940-х роках; їхні канали несуть воду на поля Голодного степу, а поруч лежить Бекабад зі своїм металургійним заводом. Далі степ рівно тягнеться до обрію сіткою каналів, бавовняних полів і прямих доріг — та сама земля, яку ви перетнули на п'ятому етапі, але тепер зі сходу.\n\n*Навігація:* вилітайте з Худжанда на захід і йдіть уздовж Сирдар'ї до Фархадської греблі біля Бекабада, де маршрут повертається в Узбекистан. Далі летіть на захід над зрошеним степом до Пахтакора. Крейсерська висота 3500 футів, не нижче 1500 футів над Бекабадом. У Пахтакорі бетонна смуга завдовжки 2991 м."
+      }
+    },
+    {
+      "from": "UT1Q",
+      "to": "UTSS",
+      "via": [
+        {
+          "name": {
+            "en": "Jizzakh",
+            "uk": "Джиззак"
+          },
+          "lat": 40.1158,
+          "lon": 67.8422
+        },
+        {
+          "name": {
+            "en": "Registan, Samarkand",
+            "uk": "Регістан, Самарканд"
+          },
+          "lat": 39.6547,
+          "lon": 66.9758
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Tamerlane's Gate to Samarkand.** South of Pakhtakor the steppe ends at Jizzakh. Beyond the town the old road squeezes through a narrow rocky gorge long called Tamerlane's Gate, and two rulers carved inscriptions into its cliffs, Ulugh Beg in the fifteenth century and Abdullah Khan in the sixteenth. Over a low saddle lies Samarkand. Its Registan is a square framed by three great madrasas faced with turquoise, blue and gold tiles: Ulugh Beg's from the fifteenth century, and Sher-Dor and Tilya-Kori from the seventeenth. Ulugh Beg, Timur's grandson, was also an astronomer, and the remains of his observatory lie on a hill on the north-eastern edge of the city. Samarkand has been a World Heritage Site since 2001.\n\n*Navigation:* depart Pakhtakor to the south, pass Jizzakh at least 1,500 ft above the town and follow the highway and the railway through the gorge and over the saddle — the Nuratau and Turkestan ranges rise on both sides, so stay in the valley. Pass the city at least 1,500 ft above the ground and follow approach instructions; the Registan lies in the centre of the old city. Cruise 5,000 ft. Samarkand International, north of the city, has a 3,097 m paved runway.",
+        "uk": "**Етап 11 — Тамерланові ворота до Самарканда.** На південь від Пахтакора степ закінчується біля Джиззака. За містом стара дорога протискається вузькою скелястою ущелиною, яку здавна називають Тамерлановими воротами, і двоє правителів вирізьбили на її скелях написи — Улугбек у XV столітті й Абдулла-хан у XVI. За низькою сідловиною лежить Самарканд. Його Регістан — площа, обрамлена трьома великими медресе, облицьованими бірюзовими, синіми й золотими кахлями: медресе Улугбека XV століття та Шердор і Тілля-Карі XVII століття. Улугбек, онук Тимура, був ще й астрономом, і рештки його обсерваторії лежать на пагорбі на північно-східній околиці міста. З 2001 року Самарканд у списку Світової спадщини.\n\n*Навігація:* вилітайте з Пахтакора на південь, минайте Джиззак не нижче 1500 футів над містом і йдіть уздовж шосе й залізниці ущелиною та через сідловину — з обох боків здіймаються хребти Нуратау й Туркестанський, тож тримайтеся долини. Місто минайте не нижче 1500 футів над землею й виконуйте вказівки підходу; Регістан — у центрі старого міста. Крейсерська висота 5000 футів. Міжнародний аеропорт Самарканда на північ від міста має бетонну смугу завдовжки 3097 м."
+      }
+    },
+    {
+      "from": "UTSS",
+      "to": "UTSL",
+      "via": [
+        {
+          "name": {
+            "en": "Ak-Saray Palace, Shakhrisabz",
+            "uk": "Палац Ак-Сарай, Шахрисабз"
+          },
+          "lat": 39.0608,
+          "lon": 66.8295,
+          "q": "Q2828887"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Over the Zarafshan range to Shakhrisabz.** South of Samarkand the road climbs through orchards and then over the bare Zarafshan range by the Takhtakaracha pass, and on the far side drops into the green valley of the Kashkadarya. Shakhrisabz, the old Kesh, is the town near which Timur was born in 1336. Of the Ak-Saray, the \"White Palace\" he began here in the 1380s, only the stumps of the giant entrance arch still stand, but even these are taller than anything else in the town; its historic centre is a World Heritage Site. From there the valley widens south-west towards Karshi, the start of the tour's second leg.\n\n*Navigation:* depart Samarkand to the south and follow the road over the Takhtakaracha pass — the ridge rises well above the pass on both sides, so cruise 7,500 ft and keep to the road. Descend into the Kashkadarya valley, pass the Ak-Saray at least 1,500 ft above Shakhrisabz and follow the valley south-west to Karshi Khanabad, east of the city. It has a 2,496 m paved runway.",
+        "uk": "**Етап 12 — Через Зеравшанський хребет до Шахрисабза.** На південь від Самарканда дорога піднімається садами, а тоді переходить голий Зеравшанський хребет перевалом Тахтакарача й на тому боці спускається в зелену долину Кашкадар'ї. Шахрисабз, давній Кеш, — місто, біля якого 1336 року народився Тимур. Від Ак-Сараю, «Білого палацу», який він почав будувати тут у 1380-х роках, уціліли лише рештки велетенської вхідної арки, але навіть вони вищі за все інше в місті; його історичний центр — об'єкт Світової спадщини. Звідти долина розширюється на південний захід до Карші, звідки починався другий етап туру.\n\n*Навігація:* вилітайте із Самарканда на південь і йдіть уздовж дороги через перевал Тахтакарача — хребет з обох боків значно вищий за перевал, тож крейсерська висота 7500 футів і тримайтеся дороги. Спустіться в долину Кашкадар'ї, минайте Ак-Сарай не нижче 1500 футів над Шахрисабзом і йдіть долиною на південний захід до аеродрому Карші-Ханабад на схід від міста. Там бетонна смуга завдовжки 2496 м."
+      }
+    },
+    {
+      "from": "UTSL",
+      "to": "UTST",
+      "via": [
+        {
+          "name": {
+            "en": "Baysun",
+            "uk": "Байсун"
+          },
+          "lat": 38.206,
+          "lon": 67.199
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Baysun mountains and back to Termez.** The last leg follows the old road from Karshi to Termez, which Chinese and Arab travellers knew as the way through the Iron Gate, a narrow defile near Derbent. East of the Karshi steppe the land rises into folded red and grey hills, and the road climbs to Baysun, a town in a high valley under the Baysun range. The mountains around it are rich in history: in the Teshik-Tash cave the remains of a Neanderthal child were found in 1938, and UNESCO lists the old traditions of the Boysun district as intangible heritage. Beyond Baysun the valleys open south into the Surkhan Darya plain, and the Amu Darya and Termez appear ahead.\n\n*Navigation:* depart Karshi Khanabad to the east and follow the road through the hills past Derbent to Baysun — the ranges rise high to the north-east, so cruise 8,500 ft and keep to the road valley. Pass Baysun at least 1,500 ft above the town, then descend south over the Surkhan Darya plain to Termez. The Amu Darya is the border with Afghanistan, so approach from the north. Termez has a 2,994 m paved runway.",
+        "uk": "**Етап 13 — Байсунські гори й назад до Термеза.** Останній етап іде старою дорогою з Карші до Термеза, яку китайські й арабські мандрівники знали як шлях через Залізні ворота — вузьку ущелину біля Дербента. На схід від Каршинського степу земля здіймається складчастими червоними й сірими пагорбами, і дорога піднімається до Байсуна — міста у високій долині під Байсунським хребтом. Гори довкола багаті на історію: у печері Тешик-Таш 1938 року знайшли рештки дитини-неандертальця, а давні традиції Байсунського району ЮНЕСКО внесло до нематеріальної спадщини. За Байсуном долини відкриваються на південь, до рівнини Сурхандар'ї, і попереду з'являються Амудар'я й Термез.\n\n*Навігація:* вилітайте з Карші-Ханабада на схід і йдіть уздовж дороги пагорбами повз Дербент до Байсуна — на північному сході здіймаються високі хребти, тож крейсерська висота 8500 футів і тримайтеся долини дороги. Байсун минайте не нижче 1500 футів над містом, далі знижуйтеся на південь над рівниною Сурхандар'ї до Термеза. Амудар'я — кордон з Афганістаном, тож заходьте з півночі. У Термезі бетонна смуга завдовжки 2994 м."
       }
     }
   ],
