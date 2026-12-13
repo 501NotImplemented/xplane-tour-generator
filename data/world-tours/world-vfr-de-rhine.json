@@ -1,0 +1,264 @@
+{
+  "id": "world-vfr-de-rhine",
+  "countries": ["DE"],
+  "coversWithoutStop": ["CH", "FR"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Germany: Down the Rhine from Lake Constance to the Dutch Border",
+    "uk": "Німеччина: униз Рейном від Боденського озера до кордону з Нідерландами"
+  },
+  "summary": {
+    "en": "Ten legs down the Rhine from Friedrichshafen, where the first Zeppelin flew, to Emmerich on the Dutch border: the Rhine Falls, the Upper Rhine plain, the imperial cathedrals, the castles of the Middle Rhine and Cologne.",
+    "uk": "Десять етапів униз Рейном від Фрідріхсгафена, де злетів перший цепелін, до Еммеріха на кордоні з Нідерландами: Рейнський водоспад, Верхньорейнська низовина, імператорські собори, замки Середнього Рейну й Кельн."
+  },
+  "story": {
+    "en": "The Rhine is Germany's great river and one of the busiest waterways in Europe, and from a light aircraft it is also the easiest guide in the country: you follow it from the Alps almost to the North Sea. This tour flies its German course in ten legs, from Lake Constance to the Dutch border.\n\nIt begins at Friedrichshafen, where on 2 July 1900 Count Ferdinand von Zeppelin's first airship, LZ 1, rose from a floating shed on the lake; the Zeppelin Museum by the harbour tells the story. Claude Dornier built his flying boats on the same shore, and the giant Do X first flew from the lake in 1929. West of the lake the young river crosses the Rhine Falls and runs along the Swiss border to Basel, then turns north into the wide plain between the Black Forest and the Vosges.\n\nThe Upper Rhine is rich in early flying. At Baden-Oos an airship shed was built in 1910 for DELAG, the Zeppelin company often called the world's first airline. At Mannheim the firm of Schütte-Lanz built rigid airships with wooden frames from 1909, and near Darmstadt August Euler, holder of German pilot's licence No. 1, flew from the Griesheim training ground, still an airfield that bears his name. At Speyer a technology museum shows a Boeing 747 and the Soviet Buran test shuttle beside the Romanesque cathedral.\n\nBelow Bingen the river cuts through the Rhenish Slate Mountains: the Middle Rhine gorge, a World Heritage landscape of castles, vineyards and the Loreley rock. Past Koblenz and the Siebengebirge you land at Bonn-Hangelar, where flying began in 1909, then cross Cologne, whose Butzweilerhof airport opened in 1926 and became a junction of the young Lufthansa. The last legs follow the broad Lower Rhine past Düsseldorf, Duisburg and Roman Xanten to Emmerich.\n\nExpect busy airspace around Basel, Stuttgart, Frankfurt, Cologne and Düsseldorf; every briefing gives a suggested altitude.",
+    "uk": "Рейн — велика ріка Німеччини й один із найжвавіших водних шляхів Європи, а для легкого літака ще й найпростіший орієнтир у країні: за ним можна летіти від Альп майже до Північного моря. Цей тур проходить німецьку течію ріки за десять етапів, від Боденського озера до кордону з Нідерландами.\n\nВін починається у Фрідріхсгафені, де 2 липня 1900 року перший дирижабль графа Фердинанда фон Цеппеліна, LZ 1, піднявся з плавучого ангара на озері; про це розповідає Музей цепелінів біля гавані. На тому ж березі Клод Дорньє будував свої літаючі човни, і велетенський Do X уперше злетів з озера 1929 року. На захід від озера молода ріка падає Рейнським водоспадом і тече вздовж швейцарського кордону до Базеля, а тоді повертає на північ, у широку низовину між Шварцвальдом і Вогезами.\n\nВерхній Рейн багатий на історію ранньої авіації. У Баден-Оосі 1910 року збудували ангар для дирижаблів компанії DELAG, яку часто називають першою авіакомпанією світу. У Мангеймі фірма «Шютте-Ланц» від 1909 року будувала жорсткі дирижаблі з дерев'яним каркасом, а біля Дармштадта Август Ойлер, власник німецького пілотського посвідчення № 1, літав з військового полігона Грісгайм, де й досі є аеродром його імені. У Шпаєрі поряд із романським собором технічний музей показує Boeing 747 і радянський випробувальний «Буран».\n\nНижче Бінгена ріка прорізає Рейнські Сланцеві гори: ущелина Середнього Рейну — краєвид Світової спадщини із замками, виноградниками й скелею Лорелей. За Кобленцом і Зібенгебірге ви сідаєте в Бонн-Гангеларі, де літають з 1909 року, а тоді минаєте Кельн, чий аеропорт Буцвайлергоф відкрився 1926 року й став вузлом молодої «Люфтганзи». Останні етапи йдуть широким Нижнім Рейном повз Дюссельдорф, Дуйсбург і римський Ксантен до Еммеріха.\n\nГотуйтеся до щільного повітряного простору біля Базеля, Штутгарта, Франкфурта, Кельна й Дюссельдорфа; у кожному брифінгу вказано рекомендовану висоту."
+  },
+  "legs": [
+    {
+      "from": "EDNY",
+      "to": "XEDC0",
+      "via": [
+        {
+          "name": { "en": "Meersburg Castle", "uk": "Замок Меерсбург" },
+          "lat": 47.6939,
+          "lon": 9.2703,
+          "q": "Q552305"
+        },
+        {
+          "name": { "en": "Mainau Island", "uk": "Острів Майнау" },
+          "lat": 47.705,
+          "lon": 9.195
+        },
+        {
+          "name": { "en": "Stein am Rhein", "uk": "Штайн-ам-Райн" },
+          "lat": 47.66,
+          "lon": 8.859
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lake Constance.** Friedrichshafen is the home of the Zeppelin: the first airship rose from the bay of Manzell just west of the airport in 1900, and Zeppelin NT airships still fly sightseeing trips here. Westward along the north shore the old castle of Meersburg stands above its vineyards, and across the water lies Mainau, the flower island. Beyond Konstanz the Rhine leaves the lake, widens into the Untersee around the monastery island of Reichenau and narrows again at Stein am Rhein, a Swiss town of painted houses. The volcanic cones of the Hegau rise to the north.\n\n*Navigation:* depart west along the north shore, staying clear of the Friedrichshafen control zone as instructed. Follow the shore to Meersburg and Mainau, then the Untersee to Stein am Rhein; the south bank is Swiss airspace. Cruise 3,000 ft, at least 1,500 ft above the towns. Turn north to Hilzingen, a short grass strip of about 600 m below the Hohentwiel; keep the hill to your side.",
+        "uk": "**Етап 1 — Боденське озеро.** Фрідріхсгафен — батьківщина цепеліна: перший дирижабль піднявся 1900 року із затоки Манцель трохи на захід від аеропорту, і дирижаблі Zeppelin NT досі катають тут туристів. На захід уздовж північного берега над виноградниками стоїть старий замок Меерсбурга, а за водою — Майнау, острів квітів. За Констанцом Рейн виходить з озера, розливається в Унтерзее довкола монастирського острова Райхенау й знову звужується біля Штайн-ам-Райна, швейцарського містечка з розписаними будинками. На півночі здіймаються вулканічні конуси Геґау.\n\n*Навігація:* вилітайте на захід уздовж північного берега, оминаючи контрольовану зону Фрідріхсгафена за вказівками диспетчера. Тримайтеся берега до Меерсбурга й Майнау, далі вздовж Унтерзее до Штайн-ам-Райна; південний берег — повітряний простір Швейцарії. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами. Поверніть на північ до Гільцінгена — короткої трав'яної смуги близько 600 м під горою Гоентвіль; тримайте гору збоку."
+      }
+    },
+    {
+      "from": "XEDC0",
+      "to": "EDTR",
+      "via": [
+        {
+          "name": { "en": "Rhine Falls", "uk": "Рейнський водоспад" },
+          "lat": 47.6772,
+          "lon": 8.6158,
+          "q": "Q214924"
+        },
+        {
+          "name": { "en": "Laufenburg", "uk": "Лауфенбург" },
+          "lat": 47.565,
+          "lon": 8.063
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Rhine Falls and the High Rhine.** South-west of Hilzingen the river drops over the Rhine Falls below Schaffhausen, about 150 m wide and 23 m high and often called the largest plain waterfall in Europe; the castle of Laufen stands on the rock beside it. From here the High Rhine forms the border between Germany and Switzerland, winding west through wooded hills past Waldshut and the twin towns of Laufenburg, one on each bank. Hydroelectric dams mark the river every few miles. To the north rise the southern slopes of the Black Forest.\n\n*Navigation:* fly south-west to the falls, then follow the river west; the Swiss side is to your left, so stay over or north of the water. Cruise 3,000 ft, at least 1,500 ft above Waldshut and Laufenburg. Herten-Rheinfelden is a grass field of about 750 m just east of Basel: stay outside the Basel control zone and the EuroAirport airspace, and land with care beside the river.",
+        "uk": "**Етап 2 — Рейнський водоспад і Високий Рейн.** На південний захід від Гільцінгена ріка падає Рейнським водоспадом нижче Шаффгаузена — близько 150 м завширшки й 23 м заввишки; його часто називають найбільшим рівнинним водоспадом Європи. Поряд на скелі стоїть замок Лауфен. Звідси Високий Рейн іде кордоном між Німеччиною та Швейцарією, звиваючись на захід серед лісистих пагорбів повз Вальдсгут і містечка-близнюки Лауфенбург, по одному на кожному березі. Кожні кілька миль ріку перегороджують греблі ГЕС. На півночі здіймаються південні схили Шварцвальду.\n\n*Навігація:* летіть на південний захід до водоспаду, далі вздовж ріки на захід; швейцарський бік ліворуч, тож тримайтеся над водою або північніше. Крейсерська висота 3000 футів, щонайменше 1500 футів над Вальдсгутом і Лауфенбургом. Гертен-Райнфельден — трав'яний аеродром близько 750 м просто на схід від Базеля: не заходьте в контрольовану зону Базеля й простір Євроаеропорту, сідайте уважно біля ріки."
+      }
+    },
+    {
+      "from": "EDTR",
+      "to": "EDSW",
+      "via": [
+        {
+          "name": { "en": "Breisach Minster", "uk": "Брайзахський собор" },
+          "lat": 48.0306,
+          "lon": 7.5781
+        },
+        {
+          "name": { "en": "Kaiserstuhl", "uk": "Кайзерштуль" },
+          "lat": 48.0833,
+          "lon": 7.6667,
+          "q": "Q701516"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Upper Rhine plain.** At Basel the Rhine turns north into the Upper Rhine plain, a rift valley some 30 km wide between the Black Forest and the Vosges, and from here to Karlsruhe it forms the border with France. The river runs straight in its nineteenth-century bed, with the Grand Canal d'Alsace beside it. Breisach sits on a rock above the water, crowned by the minster of St Stephen. North of it rises the Kaiserstuhl, a small extinct volcano covered in terraced vineyards, and to the east Freiburg lies under the Black Forest hills.\n\n*Navigation:* leave Rheinfelden west around Basel's airspace as cleared, then follow the Rhine north; France is on the left bank. Cruise 2,500 ft, at least 1,500 ft above Breisach. Pass the Kaiserstuhl on its east side, not over the top. Altdorf-Wallburg is a grass field of about 740 m on the edge of the plain near Ettenheim.",
+        "uk": "**Етап 3 — Верхньорейнська низовина.** У Базелі Рейн повертає на північ у Верхньорейнську низовину — рифтову долину завширшки близько 30 км між Шварцвальдом і Вогезами; звідси до Карлсруе ріка є кордоном із Францією. Вона тече прямим руслом, вирівняним у ХІХ столітті, а поряд іде Великий Ельзаський канал. Брайзах стоїть на скелі над водою, і над ним височіє собор святого Стефана. На північ від нього здіймається Кайзерштуль — невеликий згаслий вулкан, вкритий терасами виноградників, а на сході під пагорбами Шварцвальду лежить Фрайбург.\n\n*Навігація:* вилітайте з Райнфельдена на захід в обхід простору Базеля, як дозволить диспетчер, далі вздовж Рейну на північ; Франція на лівому березі. Крейсерська висота 2500 футів, щонайменше 1500 футів над Брайзахом. Минайте Кайзерштуль зі сходу, не над вершиною. Альтдорф-Вальбург — трав'яний аеродром близько 740 м на краю низовини біля Еттенгайма."
+      }
+    },
+    {
+      "from": "EDSW",
+      "to": "EDTB",
+      "via": [
+        {
+          "name": { "en": "Strasbourg Cathedral", "uk": "Страсбурзький собор" },
+          "lat": 48.5818,
+          "lon": 7.7509
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Strasbourg and Baden-Baden.** North along the plain the single spire of Strasbourg cathedral, 142 m high, appears across the river; from the seventeenth to the nineteenth century it was the tallest building in the world. Kehl faces it on the German bank, joined by road, rail and tram bridges. Further north the Black Forest edge closes in, and the spa town of Baden-Baden lies in its valley. At Baden-Oos, the airfield where you land, an airship shed was built in 1910 for DELAG, the Zeppelin passenger company often called the world's first airline, and its airships carried passengers on pleasure flights from here before the First World War.\n\n*Navigation:* follow the Rhine north to Kehl and look across at Strasbourg without entering the French control zone. Then turn north-east along the foot of the hills. Cruise 2,500 ft, at least 1,500 ft above the towns. Baden-Oos is a grass strip of about 790 m in a valley with rising ground to the east; fly a careful circuit.",
+        "uk": "**Етап 4 — Страсбург і Баден-Баден.** Далі на північ за рікою з'являється єдиний шпиль Страсбурзького собору заввишки 142 м; із XVII до XIX століття це була найвища будівля світу. Навпроти, на німецькому березі, стоїть Кель, з'єднаний зі Страсбургом автомобільним, залізничним і трамвайним мостами. Північніше край Шварцвальду підступає ближче, і в його долині лежить курорт Баден-Баден. У Баден-Оосі, де ви сідаєте, 1910 року збудували ангар для дирижаблів компанії DELAG, яку часто називають першою авіакомпанією світу, і до Першої світової війни її цепеліни катали звідси пасажирів.\n\n*Навігація:* ідіть уздовж Рейну на північ до Келя й оглядайте Страсбург через ріку, не заходячи в контрольовану зону Франції. Далі поверніть на північний схід уздовж підніжжя гір. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Баден-Оос — трав'яна смуга близько 790 м у долині, на схід від неї місцевість підіймається; виконуйте коло уважно."
+      }
+    },
+    {
+      "from": "EDTB",
+      "to": "EDRY",
+      "via": [
+        {
+          "name": { "en": "Rastatt Palace", "uk": "Раштаттський палац" },
+          "lat": 48.8586,
+          "lon": 8.2045
+        },
+        {
+          "name": { "en": "Karlsruhe Palace", "uk": "Палац Карлсруе" },
+          "lat": 49.0136,
+          "lon": 8.4044
+        },
+        {
+          "name": { "en": "Speyer Cathedral", "uk": "Шпаєрський собор" },
+          "lat": 49.3172,
+          "lon": 8.4421
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Karlsruhe and Speyer.** North of Baden-Baden lies Rastatt with its red baroque palace, and then Karlsruhe, a city planned in 1715 as a fan of streets spreading from the palace tower: from the air the pattern is unmistakable. Beyond it the river swings in loops between old oxbow lakes and floodplain forest. Speyer cathedral, consecrated in 1061 and one of the largest Romanesque churches in the world, stands on the left bank; emperors of the Salian dynasty lie buried in it. Beside the airfield the Technik Museum Speyer displays a Lufthansa Boeing 747 and the Buran test shuttle OK-GLI.\n\n*Navigation:* fly north along the plain over Rastatt to Karlsruhe, keeping clear of Karlsruhe/Baden-Baden airport to the west. From Karlsruhe follow the Rhine north to Speyer. Cruise 2,500 ft, at least 1,500 ft above the cities. Speyer has a paved runway of about 1,680 m right by the river and the museum.",
+        "uk": "**Етап 5 — Карлсруе і Шпаєр.** На північ від Баден-Бадена лежить Раштатт із червоним барочним палацом, а далі Карлсруе — місто, сплановане 1715 року віялом вулиць, що розходяться від палацової вежі; згори цей малюнок не сплутаєш ні з чим. За ним ріка в'ється петлями між старицями й заплавними лісами. Шпаєрський собор, освячений 1061 року, — одна з найбільших романських церков світу — стоїть на лівому березі; у ньому поховані імператори Салічної династії. Поряд з аеродромом Технічний музей Шпаєра показує Boeing 747 «Люфтганзи» і випробувальний «Буран» OK-GLI.\n\n*Навігація:* летіть на північ низовиною над Раштаттом до Карлсруе, оминаючи аеропорт Карлсруе/Баден-Баден на заході. Від Карлсруе йдіть за Рейном на північ до Шпаєра. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. У Шпаєрі смуга з твердим покриттям близько 1680 м просто біля ріки й музею."
+      }
+    },
+    {
+      "from": "EDRY",
+      "to": "EDFZ",
+      "via": [
+        {
+          "name": { "en": "Mannheim Palace", "uk": "Мангеймський палац" },
+          "lat": 49.4833,
+          "lon": 8.4622
+        },
+        {
+          "name": { "en": "Worms Cathedral", "uk": "Вормський собор" },
+          "lat": 49.6305,
+          "lon": 8.3594
+        },
+        {
+          "name": { "en": "Mainz Cathedral", "uk": "Майнцський собор" },
+          "lat": 49.9989,
+          "lon": 8.2739
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Mannheim, Worms and Mainz.** North of Speyer the Neckar joins the Rhine between Mannheim, with its vast baroque palace, and Ludwigshafen's chemical works. In 1909 the firm of Schütte-Lanz was founded at Mannheim-Rheinau and built rigid airships with frames of glued plywood. Worms, with its Romanesque cathedral, is where Luther stood before the Imperial Diet in 1521. East of the river, near Darmstadt, lies the August Euler airfield of Griesheim, named after the holder of German pilot's licence No. 1. At Mainz, the third of the great imperial cathedrals faces the mouth of the Main and Wiesbaden on the far bank.\n\n*Navigation:* follow the Rhine north past Mannheim, staying clear of Mannheim City airport, then over Worms and the wine villages around Oppenheim to Mainz. Cruise 2,500 ft, at least 1,500 ft above the cities, and remain below and clear of the Frankfurt airspace to the east. Mainz-Finthen lies on a plateau west of the city with a paved runway of about 990 m.",
+        "uk": "**Етап 6 — Мангейм, Вормс і Майнц.** На північ від Шпаєра Неккар впадає в Рейн між Мангеймом з його величезним барочним палацом і хімічними заводами Людвігсгафена. 1909 року в Мангеймі-Райнау заснували фірму «Шютте-Ланц», яка будувала жорсткі дирижаблі з каркасом із клеєної фанери. У Вормсі з його романським собором Лютер 1521 року постав перед імперським сеймом. На схід від ріки, біля Дармштадта, лежить аеродром Августа Ойлера в Грісгаймі, названий на честь власника німецького пілотського посвідчення № 1. У Майнці третій з великих імператорських соборів дивиться на гирло Майну й Вісбаден на протилежному березі.\n\n*Навігація:* ідіть за Рейном на північ повз Мангейм, оминаючи аеропорт Мангейм-Сіті, далі над Вормсом і виноробними селами довкола Оппенгайма до Майнца. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами; тримайтеся нижче й осторонь простору Франкфурта на сході. Майнц-Фінтен лежить на плато на захід від міста, смуга з твердим покриттям близько 990 м."
+      }
+    },
+    {
+      "from": "EDFZ",
+      "to": "EDRK",
+      "via": [
+        {
+          "name": { "en": "Niederwald Monument", "uk": "Пам'ятник Нідервальд" },
+          "lat": 49.981,
+          "lon": 7.8998,
+          "q": "Q646012"
+        },
+        {
+          "name": { "en": "Pfalzgrafenstein Castle", "uk": "Замок Пфальцграфенштайн" },
+          "lat": 50.0831,
+          "lon": 7.7658,
+          "q": "Q696951"
+        },
+        {
+          "name": { "en": "Loreley", "uk": "Лорелей" },
+          "lat": 50.1393,
+          "lon": 7.7287,
+          "q": "Q4168"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The castles of the Middle Rhine.** West of Mainz the Rheingau vineyards face south, and above Rüdesheim stands the Niederwald monument of 1883. At Bingen, by the little Mouse Tower on its islet, the river turns north into the gorge of the Middle Rhine, a World Heritage landscape since 2002. Castles follow one another on the heights: Rheinstein, Sooneck, Stahleck above Bacharach, and at Kaub the white toll castle of Pfalzgrafenstein standing on a rock in the middle of the stream. Then comes the Loreley, a slate cliff about 130 m above the narrowest bend, followed by Rheinfels, the castles Cat and Mouse, and the Marksburg above Braubach.\n\n*Navigation:* follow the river from Rüdesheim through the gorge, flying over the middle of the valley and well above the ridges; power lines cross it in places. Cruise 2,500 ft, about 1,500 ft above the river and clear of the plateaus on both sides. Koblenz-Winningen lies on the plateau above the Moselle with a paved runway of about 1,170 m.",
+        "uk": "**Етап 7 — Замки Середнього Рейну.** На захід від Майнца виноградники Рейнгау звернені на південь, а над Рюдесгаймом стоїть пам'ятник Нідервальд 1883 року. У Бінгені, біля маленької Мишачої вежі на острівці, ріка повертає на північ в ущелину Середнього Рейну — краєвид Світової спадщини з 2002 року. Замки змінюють один одного на висотах: Райнштайн, Зоонек, Шталек над Бахарахом, а біля Кауба посеред течії на скелі стоїть білий митний замок Пфальцграфенштайн. Далі Лорелей — сланцева скеля близько 130 м над найвужчим вигином ріки, — за нею Райнфельс, замки Кіт і Миша та Марксбург над Браубахом.\n\n*Навігація:* ідіть за рікою від Рюдесгайма ущелиною, тримаючись середини долини й значно вище гребенів; подекуди її перетинають лінії електропередач. Крейсерська висота 2500 футів, близько 1500 футів над рікою й вище плато обабіч. Кобленц-Віннінген лежить на плато над Мозелем, смуга з твердим покриттям близько 1170 м."
+      }
+    },
+    {
+      "from": "EDRK",
+      "to": "EDKB",
+      "via": [
+        {
+          "name": { "en": "Deutsches Eck, Koblenz", "uk": "Дойчес-Ек, Кобленц" },
+          "lat": 50.3644,
+          "lon": 7.6063
+        },
+        {
+          "name": {
+            "en": "Ludendorff Bridge towers, Remagen",
+            "uk": "Вежі мосту Людендорфа, Ремаген"
+          },
+          "lat": 50.5794,
+          "lon": 7.2437
+        },
+        {
+          "name": { "en": "Drachenfels", "uk": "Драхенфельс" },
+          "lat": 50.6653,
+          "lon": 7.2097,
+          "q": "Q703922"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Koblenz and the Siebengebirge.** At Koblenz the Moselle joins the Rhine at the Deutsches Eck, a point of land with a large equestrian monument, facing the fortress of Ehrenbreitstein on the far bank. North of the city the valley opens into the Neuwied basin, then narrows again past Andernach. At Remagen the dark stone towers of the Ludendorff railway bridge still stand on both banks; the bridge itself collapsed in March 1945. Ahead rise the wooded volcanic hills of the Siebengebirge, with the castle ruin of the Drachenfels above the river. Bonn-Hangelar, on the right bank, has seen flying since 1909 and is counted among the oldest airfields in Germany still in use.\n\n*Navigation:* follow the Rhine north from the Deutsches Eck, staying over the valley. Cruise 2,500 ft, at least 1,500 ft above the towns. Pass the Drachenfels on its west side over the river. Bonn-Hangelar lies under the Cologne/Bonn control zone, with a grass runway of about 950 m; keep strictly to the published circuit and altitudes.",
+        "uk": "**Етап 8 — Кобленц і Зібенгебірге.** У Кобленці Мозель впадає в Рейн біля Дойчес-Ек — мису з великим кінним пам'ятником навпроти фортеці Еренбрайтштайн на протилежному березі. На північ від міста долина розширюється в Нойвідську улоговину, а за Андернахом знову звужується. У Ремагені на обох берегах досі стоять темні кам'яні вежі залізничного мосту Людендорфа; сам міст обвалився в березні 1945 року. Попереду здіймаються лісисті вулканічні пагорби Зібенгебірге з руїнами замку Драхенфельс над рікою. Бонн-Гангелар на правому березі приймає літаки з 1909 року й вважається одним із найстаріших чинних аеродромів Німеччини.\n\n*Навігація:* від Дойчес-Ек ідіть за Рейном на північ, тримаючись над долиною. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Минайте Драхенфельс із заходу, над рікою. Бонн-Гангелар лежить під контрольованою зоною Кельна/Бонна, трав'яна смуга близько 950 м; суворо дотримуйтеся опублікованого кола й висот."
+      }
+    },
+    {
+      "from": "EDKB",
+      "to": "EDLD",
+      "via": [
+        {
+          "name": { "en": "Cologne Cathedral", "uk": "Кельнський собор" },
+          "lat": 50.9413,
+          "lon": 6.9583
+        },
+        {
+          "name": { "en": "Rhine Tower, Düsseldorf", "uk": "Рейнська вежа, Дюссельдорф" },
+          "lat": 51.2179,
+          "lon": 6.7617
+        },
+        {
+          "name": { "en": "Duisburg-Ruhrort harbour", "uk": "Порт Дуйсбург-Рурорт" },
+          "lat": 51.455,
+          "lon": 6.73
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Cologne, Düsseldorf and the Ruhr.** North of Bonn the river enters the Lower Rhine plain. Cologne cathedral, begun in 1248 and completed only in 1880, lifts its twin spires about 157 m above the old town. North-west of the centre lies Butzweilerhof, Cologne's airport from 1926, a junction of the early Lufthansa network, whose listed 1930s terminal still stands. Downstream, Düsseldorf's Rhine Tower rises 240 m over the river, and beyond it Duisburg, where the Ruhr flows in, spreads its docks along both waters; it is often called the largest inland port in Europe.\n\n*Navigation:* follow the Rhine north. The Cologne/Bonn and Düsseldorf control zones cover much of this leg: request transits or stay below and outside them as the charts allow. Cruise 2,000 ft, at least 1,500 ft above the cities. Dinslaken-Schwarze Heide lies north of Duisburg on heathland with a paved runway of about 1,500 m.",
+        "uk": "**Етап 9 — Кельн, Дюссельдорф і Рур.** На північ від Бонна ріка виходить на Нижньорейнську низовину. Кельнський собор, закладений 1248 року й завершений лише 1880-го, підносить свої дві вежі приблизно на 157 м над старим містом. На північний захід від центру лежить Буцвайлергоф — аеропорт Кельна з 1926 року, вузол ранньої мережі «Люфтганзи»; його термінал 1930-х років досі стоїть як пам'ятка. Нижче за течією над рікою на 240 м здіймається Рейнська вежа Дюссельдорфа, а далі Дуйсбург, де впадає Рур, розкинув доки вздовж обох рік; його часто називають найбільшим внутрішнім портом Європи.\n\n*Навігація:* ідіть за Рейном на північ. Більшу частину етапу накривають контрольовані зони Кельна/Бонна й Дюссельдорфа: запитуйте транзит або тримайтеся нижче й поза ними, як дозволяють карти. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Дінслакен-Шварце-Гайде лежить на північ від Дуйсбурга серед вересовищ, смуга з твердим покриттям близько 1500 м."
+      }
+    },
+    {
+      "from": "EDLD",
+      "to": "XEDBR",
+      "via": [
+        {
+          "name": { "en": "Xanten Cathedral", "uk": "Ксантенський собор" },
+          "lat": 51.6625,
+          "lon": 6.4537
+        },
+        {
+          "name": { "en": "Schwanenburg, Kleve", "uk": "Замок Шваненбург, Клеве" },
+          "lat": 51.789,
+          "lon": 6.136
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Lower Rhine to the border.** Past Wesel the river grows wide and slow between dykes, meadows and gravel lakes. Xanten keeps the Gothic cathedral of St Victor and, beside the town, the archaeological park on the site of the Roman city of Colonia Ulpia Traiana. To the west, Weeze airport occupies the former RAF station of Laarbruch. Kleve, on a moraine ridge, is topped by the Schwanenburg, the swan castle of the Lohengrin legend. At Emmerich a long suspension bridge crosses the Rhine, and a few miles downstream the river enters the Netherlands and divides into the Waal and the Nederrijn on its way to the North Sea.\n\n*Navigation:* follow the Rhine north-west from Dinslaken, then leave it for Xanten and Kleve on the west bank; Dutch airspace begins just west of Kleve, so keep the border in mind. Cruise 2,000 ft, at least 1,500 ft above the towns. Emmerich-Palmersward is a grass strip of about 850 m on the river meadows by the bridge; watch for birds.",
+        "uk": "**Етап 10 — Нижнім Рейном до кордону.** За Везелем ріка стає широкою й повільною серед дамб, луків і кар'єрних озер. Ксантен зберіг готичний собор святого Віктора, а біля міста — археологічний парк на місці римського міста Колонія Ульпія Траяна. На заході аеропорт Веезе займає колишню базу Королівських ВПС Лаарбрух. Клеве на моренному пасмі вінчає Шваненбург — лебединий замок із легенди про Лоенгріна. В Еммеріху Рейн перетинає довгий висячий міст, а за кілька миль нижче ріка входить у Нідерланди й ділиться на Ваал і Недеррейн дорогою до Північного моря.\n\n*Навігація:* від Дінслакена ідіть за Рейном на північний захід, тоді відійдіть до Ксантена й Клеве на лівому березі; повітряний простір Нідерландів починається одразу на захід від Клеве, тож пам'ятайте про кордон. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. Еммеріх-Пальмерсвард — трав'яна смуга близько 850 м на прирічних луках біля мосту; зважайте на птахів."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.kuladig.de/Objektansicht/Drucken/O-58177-20121210-2",
+    "https://forgottenairfields.com/airfield-baden-oos-1280.html",
+    "https://www.airships.net/delag-passenger-zeppelins",
+    "https://en.wikipedia.org/wiki/August_Euler",
+    "https://en.wikipedia.org/wiki/List_of_Sch%C3%BCtte-Lanz_airships",
+    "https://en.wikipedia.org/wiki/Cologne_Butzweilerhof_Airport"
+  ]
+}

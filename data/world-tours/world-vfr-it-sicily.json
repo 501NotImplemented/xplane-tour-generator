@@ -1,0 +1,205 @@
+{
+  "id": "world-vfr-it-sicily",
+  "countries": ["IT", "MT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Around Sicily: Etna, Greek Temples and the Islands",
+    "uk": "Навколо Сицилії: Етна, грецькі храми й острови"
+  },
+  "summary": {
+    "en": "Eight legs round Sicily from Catania to the Strait of Messina: past Etna to Enna, the Zingaro coast, Motya and Selinunte, the islands of Pantelleria, Linosa and Lampedusa, Gozo and Malta, the baroque Val di Noto, the temples of Agrigento, Cefalù and the Aeolian island of Vulcano.",
+    "uk": "Вісім етапів навколо Сицилії від Катанії до Мессінської протоки: повз Етну до Енни, узбережжя Дзінгаро, Мозія й Селінунт, острови Пантеллерія, Ліноза й Лампедуза, Гоцо й Мальта, барокова Валь-ді-Ното, храми Агрідженто, Чефалу й Еолійський острів Вулькано."
+  },
+  "story": {
+    "en": "Sicily is the largest island in the Mediterranean, and this tour flies right round it and out to the small islands to the south, in eight long legs between its airports. There are few small airfields on the island, so the legs are long and several cross open sea; carry life jackets and plan the fuel with a margin.\n\nThe tour starts at Catania under Etna, the highest active volcano in Europe outside the Caucasus, and passes it on the western side before crossing the high interior to Enna and Lake Pergusa. On the north-west coast come the roadless Zingaro reserve and San Vito lo Capo, then the Phoenician island of Motya in the Marsala lagoon and the Greek temples of Selinunte.\n\nThe island legs follow some of the best-known aviation history of the Mediterranean. In June 1943 Allied air forces bombed Pantelleria for weeks, and on 11 June its garrison surrendered, one of the first times a defended island was taken mainly by air attack. A day later, according to reports of the time, the crew of an RAF Swordfish that landed on Lampedusa short of fuel was handed the garrison's offer to surrender. Malta, the next stop, held out through the siege of 1940–42: three Gloster Gladiators, later called Faith, Hope and Charity, flew in its first air defence, and in 1942 Spitfires were flown in from aircraft carriers. In April 1942 the island was awarded the George Cross.\n\nBack in Sicily the route crosses the baroque towns of the Val di Noto and the Gulf of Gela, where Allied paratroopers landed in July 1943, then passes the Valley of the Temples at Agrigento. The last leg runs along the north coast past Norman Cefalù and the Aeolian island of Vulcano, which gave volcanoes their name, to Reggio Calabria across the Strait of Messina.",
+    "uk": "Сицилія — найбільший острів Середземного моря, і цей тур облітає його довкола та сягає малих островів на півдні — за вісім довгих етапів між його аеропортами. Невеликих аеродромів на острові мало, тож етапи довгі, а кілька з них ідуть над відкритим морем; беріть рятувальні жилети й плануйте пальне із запасом.\n\nТур починається в Катанії під Етною — найвищим діючим вулканом Європи поза Кавказом — і минає її із західного боку, а тоді перетинає високе нутро острова до Енни й озера Пергуза. На північно-західному узбережжі — заповідник Дзінгаро без доріг і Сан-Віто-ло-Капо, далі фінікійський острів Мозія в лагуні Марсали й грецькі храми Селінунта.\n\nОстрівні етапи проходять місцями однієї з найвідоміших сторінок авіаційної історії Середземномор’я. У червні 1943 року авіація союзників тижнями бомбардувала Пантеллерію, і 11 червня її гарнізон капітулював — це був один із перших випадків, коли укріплений острів узяли переважно ударами з повітря. Наступного дня, за повідомленнями того часу, екіпаж британського «Свордфіша», що сів на Лампедузі з порожніми баками, отримав від гарнізону пропозицію капітуляції. Мальта, наступна зупинка, вистояла в облозі 1940–1942 років: три «Гладіатори», яких згодом назвали «Віра», «Надія» й «Милосердя», вели її першу повітряну оборону, а 1942 року на острів перегнали «Спітфайри» з авіаносців. У квітні 1942 року острів нагородили Хрестом Георга.\n\nПовернувшись на Сицилію, маршрут перетинає барокові міста Валь-ді-Ното й затоку Джела, де в липні 1943 року висадилися парашутисти союзників, і минає Долину храмів в Агрідженто. Останній етап іде північним узбережжям повз норманський Чефалу й Еолійський острів Вулькано, що дав назву вулканам, до Реджо-Калабрії по той бік Мессінської протоки."
+  },
+  "legs": [
+    {
+      "from": "LICC",
+      "to": "LICJ",
+      "via": [
+        {
+          "name": {
+            "en": "Adrano, on the western flank of Etna",
+            "uk": "Адрано, на західному схилі Етни"
+          },
+          "lat": 37.663,
+          "lon": 14.834
+        },
+        {
+          "name": { "en": "Lake Pergusa, Enna", "uk": "Озеро Пергуза, Енна" },
+          "lat": 37.5139,
+          "lon": 14.3058,
+          "q": "Q1800432"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Past Etna to Enna.** From Catania the black lava fields climb north towards Etna, about 3,300 m high, its summit changing with every eruption and often trailing a plume of steam and ash. The route passes it on the south-west side, over the orchards of the Simeto valley to Adrano with its square Norman castle. Then it crosses the bare wheat hills of the interior to Enna, built on a high plateau and long called the belvedere of Sicily; just south of it lies Lake Pergusa, ringed by a motor-racing circuit. The last part crosses the hills south of the Madonie mountains to the north coast.\n\n*Navigation:* leave the Catania control zone to the west and climb to 6,000 ft, keeping at least 8 NM from Etna's summit craters and clear of any ash plume. Follow the Simeto valley to Adrano, then fly west to Enna and Lake Pergusa and north-west to Palermo, with the Madonie well to the north. Palermo Punta Raisi has a 3,320 m runway between the sea and steep mountains; expect gusty winds.",
+        "uk": "**Етап 1 — Повз Етну до Енни.** Від Катанії чорні лавові поля піднімаються на північ до Етни заввишки близько 3300 м; її вершина змінюється з кожним виверженням і часто тягне за собою шлейф пари й попелу. Маршрут минає вулкан із південно-західного боку — над садами долини Сімето до Адрано з квадратним норманським замком. Далі він перетинає голі пшеничні пагорби нутра острова до Енни, збудованої на високому плато, яку здавна називають балконом Сицилії; трохи південніше лежить озеро Пергуза в кільці автогоночної траси. Остання частина етапу перетинає пагорби на південь від гір Мадоніє до північного узбережжя.\n\n*Навігація:* виходьте з контрольованої зони Катанії на захід і наберіть 6000 футів, тримаючись щонайменше за 8 миль від вершинних кратерів Етни й осторонь шлейфу попелу. Ідіть долиною Сімето до Адрано, потім на захід до Енни й озера Пергуза і на північний захід до Палермо, лишаючи Мадоніє далеко на півночі. Аеропорт Палермо-Пунта-Раїзі має смугу 3320 м між морем і крутими горами; зважайте на поривчастий вітер."
+      }
+    },
+    {
+      "from": "LICJ",
+      "to": "LICT",
+      "via": [
+        {
+          "name": { "en": "Zingaro Nature Reserve", "uk": "Заповідник Дзінгаро" },
+          "lat": 38.1,
+          "lon": 12.8
+        },
+        {
+          "name": { "en": "San Vito lo Capo", "uk": "Сан-Віто-ло-Капо" },
+          "lat": 38.175,
+          "lon": 12.735
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Zingaro coast and San Vito lo Capo.** West of Palermo the route crosses the wide Gulf of Castellammare. On its western side, past the old tuna fishery and sea stacks of Scopello, the Zingaro nature reserve keeps a stretch of steep coast with no road at all, only footpaths and small coves. At its northern end the limestone mass of Monte Monaco rises above San Vito lo Capo and its long white beach. Rounding the cape, the route turns south along the coast to Trapani, with the Egadi islands of Favignana and Levanzo offshore; off them Rome won the sea battle of 241 BC that ended the First Punic War.\n\n*Navigation:* fly west across the gulf at 2,500 ft, then follow the Zingaro coast north, staying offshore of the cliffs. Round San Vito lo Capo, keep Monte Erice to the east, and follow the coast south past Trapani. Trapani Birgi has a 2,698 m runway shared with an Italian Air Force wing; expect military traffic and the salt pans on the approach.",
+        "uk": "**Етап 2 — Узбережжя Дзінгаро й Сан-Віто-ло-Капо.** На захід від Палермо маршрут перетинає широку затоку Кастелламмаре. На її західному боці, за старим тунцевим промислом і скелями в морі біля Скопелло, заповідник Дзінгаро зберігає відтинок крутого узбережжя зовсім без доріг — лише стежки й маленькі бухти. На його північному кінці вапнякова гора Монако здіймається над Сан-Віто-ло-Капо з довгим білим пляжем. Обігнувши мис, маршрут повертає на південь уздовж узбережжя до Трапані; у морі видно Егадські острови Фавіньяна й Леванцо, біля яких 241 року до н. е. Рим виграв морську битву, що завершила Першу Пунічну війну.\n\n*Навігація:* летіть на захід через затоку на 2500 футах, далі вздовж узбережжя Дзінгаро на північ, тримаючись над морем, а не над скелями. Обігніть Сан-Віто-ло-Капо, лишіть гору Еріче на сході й ідіть узбережжям на південь повз Трапані. Аеропорт Трапані-Бірджі має смугу 2698 м, спільну з крилом Повітряних сил Італії; зважайте на військовий рух і соляні ставки на заході."
+      }
+    },
+    {
+      "from": "LICT",
+      "to": "LICG",
+      "via": [
+        {
+          "name": { "en": "Motya, Stagnone lagoon", "uk": "Мозія, лагуна Станьоне" },
+          "lat": 37.868,
+          "lon": 12.469
+        },
+        {
+          "name": { "en": "Acropolis of Selinunte", "uk": "Акрополь Селінунта" },
+          "lat": 37.5833,
+          "lon": 12.8247
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Motya, Selinunte and Pantelleria.** Right after take-off the shallow Stagnone lagoon spreads south of Trapani, with salt pans and windmills along its shore. In the middle lies the small island of Motya, a Phoenician town destroyed in 397 BC. South of Marsala the coast leads to Selinunte, a Greek colony founded in the 7th century BC, where the columns of its temples stand on two low hills above the sea. From there the route heads out over open water to Pantelleria, a volcanic island closer to Tunisia than to Sicily, with black lava coasts, terraced vineyards and the green crater lake called the Mirror of Venus.\n\n*Navigation:* follow the coast south past the Stagnone lagoon and Marsala at 2,000 ft, then along the shore to Selinunte. Climb to 6,000 ft before leaving the coast for the 60 NM sea crossing to Pantelleria; carry life jackets. Pantelleria has a 1,731 m runway on a plateau among volcanic hills; expect strong crosswinds and turbulence.",
+        "uk": "**Етап 3 — Мозія, Селінунт і Пантеллерія.** Одразу після зльоту на південь від Трапані простягається мілка лагуна Станьоне із соляними ставками й вітряками на березі. Посередині лежить острівець Мозія — фінікійське місто, зруйноване 397 року до н. е. На південь від Марсали узбережжя веде до Селінунта, грецької колонії, заснованої в VII столітті до н. е., де колони храмів стоять на двох низьких пагорбах над морем. Звідти маршрут іде над відкритим морем до Пантеллерії — вулканічного острова, ближчого до Тунісу, ніж до Сицилії, з чорними лавовими берегами, терасами виноградників і зеленим кратерним озером, яке називають Дзеркалом Венери.\n\n*Навігація:* ідіть узбережжям на південь повз лагуну Станьоне й Марсалу на 2000 футах, далі вздовж берега до Селінунта. Перед виходом у море наберіть 6000 футів для 60-мильного переліту до Пантеллерії; беріть рятувальні жилети. Аеропорт Пантеллерії має смугу 1731 м на плато серед вулканічних пагорбів; зважайте на сильний боковий вітер і турбулентність."
+      }
+    },
+    {
+      "from": "LICG",
+      "to": "LICD",
+      "via": [
+        {
+          "name": { "en": "Linosa", "uk": "Ліноза" },
+          "lat": 35.865,
+          "lon": 12.865
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Linosa and Lampedusa.** This leg crosses the open Strait of Sicily to the Pelagie islands, which lie on the African continental shelf. After about seventy miles of sea, Linosa rises ahead: a small island of extinct volcanic cones, with brightly painted houses around its harbour. Lampedusa, further south-west, is quite different, a low, flat limestone plateau with cliffs on the north side and coves on the south. In the south-west corner lies Rabbit Island and its beach, where loggerhead turtles come to nest. The Allied bombing of June 1943 ended here too, with the surrender of the island's garrison.\n\n*Navigation:* climb to 6,500 ft on departure from Pantelleria and fly south-east over open sea to Linosa; carry life jackets and check the weather at both islands before leaving. From Linosa continue south-west to Lampedusa. Lampedusa has a 1,797 m runway right next to the town on the south coast; strong winds are common.",
+        "uk": "**Етап 4 — Ліноза й Лампедуза.** Цей етап перетинає відкриту Сицилійську протоку до Пелагійських островів, що лежать на Африканському континентальному шельфі. Після приблизно сімдесяти миль моря попереду з’являється Ліноза — острівець із погаслих вулканічних конусів і яскраво пофарбованих будинків довкола гавані. Лампедуза на південному заході зовсім інша: низьке пласке вапнякове плато з урвищами на півночі й бухтами на півдні. У південно-західному куті лежить Кролячий острів із пляжем, куди виходять гніздитися морські черепахи каретта. Тут теж закінчилися бомбардування червня 1943 року — капітуляцією гарнізону острова.\n\n*Навігація:* після зльоту з Пантеллерії наберіть 6500 футів і летіть на південний схід над відкритим морем до Лінози; беріть рятувальні жилети й перед вильотом перевірте погоду на обох островах. Від Лінози йдіть на південний захід до Лампедузи. Аеропорт Лампедузи має смугу 1797 м поруч із містом на південному березі; сильний вітер тут звичний."
+      }
+    },
+    {
+      "from": "LICD",
+      "to": "LMML",
+      "via": [
+        {
+          "name": { "en": "Dwejra Bay, Gozo", "uk": "Затока Двейра, Гоцо" },
+          "lat": 36.0533,
+          "lon": 14.1897
+        },
+        {
+          "name": { "en": "Comino and the Blue Lagoon", "uk": "Коміно й Блакитна лагуна" },
+          "lat": 36.0117,
+          "lon": 14.3358
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Gozo, Comino and Malta.** The longest sea crossing of the tour leads east to the Maltese islands. The first land is the west coast of Gozo at Dwejra, with Fungus Rock and the Inland Sea; the famous Azure Window rock arch stood here until it collapsed in a storm in March 2017. Along the south side of Gozo the route reaches Comino and the turquoise water of the Blue Lagoon, then crosses to Malta. During the siege of 1940–42 Malta was among the most heavily bombed places of the war, and its airfields of Hal Far, Ta' Qali and Luqa were the main targets; Luqa is today Malta International, and the Malta Aviation Museum stands at Ta' Qali.\n\n*Navigation:* climb to 6,500 ft and fly east-north-east over open sea, about 75 NM to Gozo; carry life jackets. Pass Dwejra offshore, follow the south coast of Gozo to Comino, then contact Malta and route as cleared to Luqa. Malta International has a 3,355 m runway; expect airline traffic.",
+        "uk": "**Етап 5 — Гоцо, Коміно й Мальта.** Найдовший морський переліт туру веде на схід до Мальтійських островів. Перша земля — західне узбережжя Гоцо біля Двейри зі скелею Фунгус і Внутрішнім морем; тут до березня 2017 року, коли її зруйнував шторм, стояла славетна кам’яна арка Лазурове вікно. Уздовж південного берега Гоцо маршрут виходить до Коміно й бірюзової води Блакитної лагуни, а тоді перетинає протоку до Мальти. Під час облоги 1940–1942 років Мальта була одним із найдужче бомбардованих місць війни, а головними цілями були її аеродроми Хал-Фар, Та-Калі й Лука; Лука нині — міжнародний аеропорт Мальти, а в Та-Калі працює Мальтійський авіаційний музей.\n\n*Навігація:* наберіть 6500 футів і летіть на схід-північний схід над відкритим морем, близько 75 миль до Гоцо; беріть рятувальні жилети. Пройдіть повз Двейру над морем, ідіть південним берегом Гоцо до Коміно, тоді виходьте на зв’язок із Мальтою й летіть до Луки за вказівками. Міжнародний аеропорт Мальти має смугу 3355 м; зважайте на рейсові літаки."
+      }
+    },
+    {
+      "from": "LMML",
+      "to": "LICB",
+      "via": [
+        {
+          "name": { "en": "Noto Cathedral", "uk": "Собор Ното" },
+          "lat": 36.8914,
+          "lon": 15.0708,
+          "q": "Q749677"
+        },
+        {
+          "name": { "en": "Cathedral of San Giorgio, Modica", "uk": "Собор Сан-Джорджо, Модіка" },
+          "lat": 36.8641,
+          "lon": 14.7617,
+          "q": "Q587824"
+        },
+        {
+          "name": { "en": "Ragusa Cathedral", "uk": "Собор Рагузи" },
+          "lat": 36.9257,
+          "lon": 14.7283,
+          "q": "Q251201"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The baroque towns of the Val di Noto.** North of Malta the route crosses some sixty miles of sea to the south-eastern corner of Sicily. Noto stands on a slope above its valley, entirely rebuilt in golden limestone after the earthquake of 1693; the dome of its cathedral collapsed in 1996 and was rebuilt by 2007. West of it, Modica fills two deep gorges, with the tall church of San Giorgio at the top of a long stair, and Ragusa Ibla sits on a ridge across another ravine. These towns of the Val di Noto are listed by UNESCO. Dry-stone walls divide the limestone plateau around them.\n\n*Navigation:* depart Malta to the north and fly over open sea at 6,000 ft towards Noto; carry life jackets. Follow the hills west over Modica and Ragusa at 3,000 ft, at least 1,500 ft above the towns. Comiso has a 2,537 m runway on the plain west of Ragusa; it began as a military airfield before the Second World War and now serves airline flights.",
+        "uk": "**Етап 6 — Барокові міста Валь-ді-Ното.** На північ від Мальти маршрут перетинає близько шістдесяти миль моря до південно-східного кута Сицилії. Ното стоїть на схилі над своєю долиною; після землетрусу 1693 року місто повністю відбудували із золотистого вапняку. Купол його собору обвалився 1996 року, а до 2007 року його відновили. На захід від нього Модіка заповнює дві глибокі ущелини, і на вершині довгих сходів височіє церква Сан-Джорджо, а Рагуза-Ібла стоїть на гребені за ще одним яром. Ці міста Валь-ді-Ното внесено до списку ЮНЕСКО. Сухі кам’яні мури ділять вапнякове плато довкола них.\n\n*Навігація:* вилітайте з Мальти на північ і летіть над відкритим морем на 6000 футах до Ното; беріть рятувальні жилети. Ідіть пагорбами на захід над Модікою й Рагузою на 3000 футах, щонайменше 1500 футів над містами. Аеропорт Комізо має смугу 2537 м на рівнині на захід від Рагузи; він постав як військовий аеродром ще до Другої світової війни, а нині приймає рейсові літаки."
+      }
+    },
+    {
+      "from": "LICB",
+      "to": "LICP",
+      "via": [
+        {
+          "name": { "en": "Gulf of Gela", "uk": "Затока Джела" },
+          "lat": 37.066,
+          "lon": 14.25
+        },
+        {
+          "name": { "en": "Temple of Juno, Agrigento", "uk": "Храм Юнони, Агрідженто" },
+          "lat": 37.2886,
+          "lon": 13.6002,
+          "q": "Q3983262"
+        },
+        {
+          "name": { "en": "Eraclea Minoa", "uk": "Гераклея-Міноя" },
+          "lat": 37.392,
+          "lon": 13.281
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Gela, Agrigento and Eraclea Minoa.** West of Comiso the route reaches the sea at the Gulf of Gela, where on the night of 9–10 July 1943 American paratroopers were dropped inland to open the Allied landings in Sicily. Along the coast lies Agrigento, the Greek city of Akragas. On a ridge below the modern town, the Valley of the Temples keeps a line of Doric temples: the Temple of Juno at the eastern end, then the almost complete Temple of Concordia. Further west, the ruins of Eraclea Minoa stand on the white cliffs of Capo Bianco above a long beach. Then the route turns north across the Sicani hills to Palermo.\n\n*Navigation:* fly west to the coast at Gela and follow the shore at 2,000 ft to Agrigento, staying clear of the town. Continue along the coast to Eraclea Minoa, then climb to 5,500 ft and head north over the Sicani hills, keeping Rocca Busambra to the east. Palermo Boccadifalco has a 1,225 m runway in a bowl of steep mountains west of the city; plan a careful approach.",
+        "uk": "**Етап 7 — Джела, Агрідженто й Гераклея-Міноя.** На захід від Комізо маршрут виходить до моря біля затоки Джела, де в ніч на 10 липня 1943 року вглиб берега скинули американських парашутистів, щоб розпочати висадку союзників на Сицилії. Уздовж узбережжя лежить Агрідженто, грецький Акрагант. На гребені під сучасним містом Долина храмів зберігає ряд доричних храмів: храм Юнони на східному кінці, далі майже цілий храм Конкордії. Ще західніше руїни Гераклеї-Міної стоять на білих урвищах мису Б’янко над довгим пляжем. Далі маршрут повертає на північ через пагорби Сікані до Палермо.\n\n*Навігація:* летіть на захід до узбережжя біля Джели й ідіть берегом на 2000 футах до Агрідженто, оминаючи місто. Далі вздовж узбережжя до Гераклеї-Міної, тоді наберіть 5500 футів і йдіть на північ над пагорбами Сікані, лишаючи скелю Рокка-Бузамбра на сході. Аеродром Палермо-Боккадіфалько має смугу 1225 м у чаші крутих гір на захід від міста; плануйте захід уважно."
+      }
+    },
+    {
+      "from": "LICP",
+      "to": "LICR",
+      "via": [
+        {
+          "name": { "en": "Cefalù", "uk": "Чефалу" },
+          "lat": 38.0394,
+          "lon": 14.0225
+        },
+        {
+          "name": { "en": "Vulcano, Aeolian Islands", "uk": "Вулькано, Еолійські острови" },
+          "lat": 38.404,
+          "lon": 14.962
+        },
+        {
+          "name": { "en": "Torre Faro, Strait of Messina", "uk": "Торре-Фаро, Мессінська протока" },
+          "lat": 38.265,
+          "lon": 15.645
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Cefalù, the Aeolian Islands and the Strait of Messina.** East of Palermo the coast runs under the Madonie mountains to Cefalù, a fishing town under a great rock, with a Norman cathedral begun in 1131. From there the route heads out to sea towards the Aeolian Islands. Vulcano, the southernmost, still steams from its Gran Cratere; the Romans saw it as the forge of Vulcan, and it gave its name to all volcanoes. Lipari and Salina lie just north, and on a clear day the cone of Stromboli shows far to the north-east. The last part crosses to Cape Peloro and the Strait of Messina, between Sicily and the toe of Italy.\n\n*Navigation:* follow the coast east at 2,500 ft to Cefalù, then climb to 4,500 ft for the sea crossing to Vulcano; carry life jackets and pass the crater upwind. Fly east past the Milazzo peninsula to Torre Faro; the old power-line pylon there is about 230 m tall. Turn south down the strait to Reggio Calabria, which has a 2,060 m runway on the shore; expect strong winds funnelled through the strait.",
+        "uk": "**Етап 8 — Чефалу, Еолійські острови й Мессінська протока.** На схід від Палермо узбережжя тягнеться під горами Мадоніє до Чефалу — рибальського містечка під величезною скелею з норманським собором, закладеним 1131 року. Звідти маршрут виходить у море до Еолійських островів. Найпівденніший із них, Вулькано, досі куриться з Великого кратера; римляни вважали його кузнею Вулкана, і від нього пішла назва всіх вулканів. Трохи на північ лежать Ліпарі й Саліна, а в ясний день далеко на північному сході видно конус Стромболі. Остання частина етапу перетинає море до мису Пелоро й Мессінської протоки між Сицилією та «носком» італійського чобота.\n\n*Навігація:* ідіть узбережжям на схід на 2500 футах до Чефалу, тоді наберіть 4500 футів для переліту морем до Вулькано; беріть рятувальні жилети й минайте кратер із навітряного боку. Летіть на схід повз півострів Мілаццо до Торре-Фаро; стара опора лінії електропередачі там заввишки близько 230 м. Поверніть на південь уздовж протоки до Реджо-Калабрії, де смуга 2060 м на березі; зважайте на сильний вітер, що дме вздовж протоки."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196186/pantelleria/",
+    "https://paperspast.natlib.govt.nz/newspapers/WT19430614.2.27.2",
+    "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)",
+    "https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily"
+  ]
+}

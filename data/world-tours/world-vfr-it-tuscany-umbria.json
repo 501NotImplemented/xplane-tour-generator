@@ -1,0 +1,270 @@
+{
+  "id": "world-vfr-it-tuscany-umbria",
+  "countries": ["IT", "SM"],
+  "coversWithoutStop": ["VA"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Italy: Hill Towns of Umbria and Tuscany",
+    "uk": "Італія: міста на пагорбах Умбрії й Тоскани"
+  },
+  "summary": {
+    "en": "Ten legs from Rome Urbe past St Peter's to the marble coast of Massa: the gliding field of Rieti, Spoleto, Assisi, Gubbio, San Marino, La Verna, Cortona, Orvieto, the Val d'Orcia, Siena, San Gimignano, Pisa, Leonardo's Vinci and Florence.",
+    "uk": "Десять етапів від римського аеродрому Урбе повз собор Святого Петра до мармурового узбережжя Масси: планерний аеродром Рієті, Сполето, Ассізі, Губбіо, Сан-Марино, Ла-Верна, Кортона, Орв’єто, долина Орча, Сієна, Сан-Джиміньяно, Піза, Вінчі Леонардо й Флоренція."
+  },
+  "story": {
+    "en": "Central Italy is a land of towns built on hilltops, and from a light aircraft they appear one after another: walls, towers and cathedrals on every ridge, with olive groves and vineyards below. This tour links the best known of them in ten legs, from Rome to the Tuscan coast.\n\nIt starts at Roma Urbe, the small airport on the Tiber in the north of the city. Rome also holds the beginning of Italian aviation: in April 1909 Wilbur Wright flew more than fifty flights at Centocelle, on the eastern edge of the city, and trained the first two Italian pilots, Mario Calderara and Umberto Savoia. Past the dome of St Peter's in Vatican City the route turns north-east to Rieti, one of Europe's great gliding centres, which hosted the World Gliding Championships in 1985 and 2008.\n\nIn Umbria you pass Spoleto, Montefalco, Assisi with the basilica of St Francis, and medieval Gubbio, then cross the Apennines to San Marino, the old republic on Monte Titano. Back in Tuscany come the sanctuary of La Verna, Arezzo, Cortona above Lake Trasimeno, and Orvieto and Civita di Bagnoregio on their rocks of tuff. Viterbo is home to the Italian Army's aviation training centre. North of it lie Pienza, Montalcino and the Val d'Orcia, then Siena, the towers of San Gimignano and Volterra.\n\nThe last legs reach the coast at Pisa and Lucca and turn inland to Vinci, where Leonardo was born in 1452. Around 1505 he wrote his Codex on the Flight of Birds, and in it named Monte Ceceri above Fiesole as the hill from which his \"great bird\" would first fly; whether any trial took place is not known. After Florence and Pistoia the tour ends below the marble quarries of Carrara.\n\nExpect hilly terrain on most legs and the Apennines on three of them, controlled airspace around Rome, Florence and Pisa, and short grass strips. Each briefing suggests a cruise altitude.",
+    "uk": "Центральна Італія — край міст на вершинах пагорбів, і з легкомоторного літака вони з’являються одне за одним: мури, вежі й собори на кожному хребті, а внизу оливкові гаї та виноградники. Цей тур поєднує найвідоміші з них за десять етапів — від Рима до узбережжя Тоскани.\n\nВін починається на аеродромі Рим-Урбе, невеликому летовищі над Тибром на півночі міста. У Римі ж почалася й італійська авіація: у квітні 1909 року Вілбур Райт здійснив понад п’ятдесят польотів у Ченточелле на східній околиці міста й навчив перших двох італійських пілотів — Маріо Кальдерару та Умберто Савойю. Повз купол собору Святого Петра у Ватикані маршрут повертає на північний схід до Рієті, одного з найбільших планерних центрів Європи, де 1985 і 2008 року проходили чемпіонати світу з планерного спорту.\n\nВ Умбрії ви пролетите над Сполето, Монтефалько, Ассізі з базилікою Святого Франциска й середньовічним Губбіо, а тоді перетнете Апенніни до Сан-Марино — старовинної республіки на горі Монте-Титано. Далі знову Тоскана: святиня Ла-Верна, Ареццо, Кортона над озером Тразимено, Орв’єто й Чівіта-ді-Баньореджо на туфових скелях. У Вітербо розташований навчальний центр армійської авіації Італії. На північ від нього — П’єнца, Монтальчино й долина Орча, далі Сієна, вежі Сан-Джиміньяно й Вольтерра.\n\nОстанні етапи виходять до узбережжя біля Пізи й Лукки та повертають углиб країни до Вінчі, де 1452 року народився Леонардо. Близько 1505 року він написав Кодекс про політ птахів і назвав у ньому гору Чечері над Ф’єзоле місцем, звідки його «великий птах» уперше злетить; чи відбулася якась спроба, невідомо. Після Флоренції та Пістої тур закінчується під мармуровими кар’єрами Каррари.\n\nГотуйтеся до горбистого рельєфу на більшості етапів і Апеннін на трьох із них, контрольованого простору біля Рима, Флоренції та Пізи й коротких трав’яних смуг. У кожному брифінгу вказано рекомендовану висоту."
+  },
+  "legs": [
+    {
+      "from": "LIRU",
+      "to": "LIQN",
+      "via": [
+        {
+          "name": {
+            "en": "St Peter's Basilica, Vatican City",
+            "uk": "Собор Святого Петра, Ватикан"
+          },
+          "lat": 41.9022,
+          "lon": 12.4539
+        },
+        {
+          "name": { "en": "Farfa Abbey", "uk": "Абатство Фарфа" },
+          "lat": 42.2217,
+          "lon": 12.7186
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — St Peter's and the Sabine hills.** Roma Urbe lies in a bend of the Tiber in the north of the city. A short turn to the south-west brings the dome of St Peter's into view, designed by Michelangelo and rising above Vatican City, the smallest state in the world. Then the route follows the Tiber valley north-east out of Rome into the Sabine hills, where the Benedictine abbey of Farfa, one of the most powerful monasteries of medieval Italy, stands among olive groves. Beyond it the Velino valley opens into the green plain of Rieti, ringed by mountains.\n\n*Navigation:* stay clear of the Ciampino and Fiumicino control zones and view St Peter's from outside the restricted area over the city centre. Follow the Tiber north to Monterotondo, then the Sabine hills to Farfa and the Salaria road to Rieti. Cruise 3,500 ft, at least 1,500 ft above the towns. Rieti has a 960 m grass runway in a basin under Monte Terminillo; expect many gliders.",
+        "uk": "**Етап 1 — Собор Святого Петра й Сабінські пагорби.** Рим-Урбе лежить у вигині Тибру на півночі міста. Короткий поворот на південний захід — і видно купол собору Святого Петра, спроєктований Мікеланджело, над Ватиканом, найменшою державою світу. Далі маршрут іде долиною Тибру на північний схід, із Рима в Сабінські пагорби, де серед оливкових гаїв стоїть бенедиктинське абатство Фарфа, один із наймогутніших монастирів середньовічної Італії. За ним долина Велино виходить на зелену рівнину Рієті в кільці гір.\n\n*Навігація:* тримайтеся осторонь контрольованих зон Чампіно й Фьюмічино й дивіться на собор ззовні забороненої зони над центром міста. Ідіть уздовж Тибру на північ до Монтеротондо, далі Сабінськими пагорбами до Фарфи й дорогою Салария до Рієті. Крейсерська висота 3500 футів, щонайменше 1500 футів над містами. У Рієті трав’яна смуга 960 м в улоговині під горою Термінілло; зважайте на численні планери."
+      }
+    },
+    {
+      "from": "LIQN",
+      "to": "LIAF",
+      "via": [
+        {
+          "name": { "en": "Spoleto Cathedral", "uk": "Собор Сполето" },
+          "lat": 42.7353,
+          "lon": 12.7406,
+          "q": "Q2942818"
+        },
+        {
+          "name": { "en": "Montefalco", "uk": "Монтефалько" },
+          "lat": 42.8935,
+          "lon": 12.6517
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Spoleto and Montefalco.** North of Rieti the route crosses the wooded hills of the Monti Reatini and enters Umbria. Spoleto climbs a hillside under its papal fortress, the Rocca Albornoziana; beside it the medieval Ponte delle Torri aqueduct spans a deep gorge, and the cathedral below keeps frescoes by Filippo Lippi. Ahead opens the wide valley of the Topino and the Clitunno, with Trevi on one slope and Montefalco on a round hill on the other. Montefalco is known as the balcony of Umbria for its views, and for the Sagrantino wine of its vineyards.\n\n*Navigation:* climb out of the Rieti basin to the north, keeping Monte Terminillo well to the east. Cross the hills to Spoleto, then follow the valley and the Flaminia road north-west to Montefalco and Foligno. Cruise 5,000 ft over the hills, descending in the valley. Foligno has a 1,401 m paved runway on the valley floor east of the town.",
+        "uk": "**Етап 2 — Сполето й Монтефалько.** На північ від Рієті маршрут перетинає лісисті пагорби Монті-Реатіні й заходить до Умбрії. Сполето піднімається схилом під папською фортецею Рокка-Альборноціана; поруч середньовічний акведук Понте-делле-Торрі перекинутий через глибоку ущелину, а в соборі внизу збереглися фрески Філіппо Ліппі. Попереду відкривається широка долина Топіно й Клітунно: на одному схилі Треві, на другому — Монтефалько на круглому пагорбі. Монтефалько називають балконом Умбрії за краєвиди, а ще він відомий вином сагрантино зі своїх виноградників.\n\n*Навігація:* виходьте з улоговини Рієті на північ, тримаючи гору Термінілло далеко на сході. Перетніть пагорби до Сполето, далі вздовж долини й дороги Фламінія на північний захід до Монтефалько й Фоліньо. Крейсерська висота 5000 футів над пагорбами, зниження в долині. У Фоліньо смуга 1401 м із твердим покриттям на дні долини на схід від міста."
+      }
+    },
+    {
+      "from": "LIAF",
+      "to": "SMTO",
+      "via": [
+        {
+          "name": {
+            "en": "Basilica of St Francis, Assisi",
+            "uk": "Базиліка Святого Франциска, Ассізі"
+          },
+          "lat": 43.0749,
+          "lon": 12.6054
+        },
+        {
+          "name": { "en": "Gubbio", "uk": "Губбіо" },
+          "lat": 43.3518,
+          "lon": 12.5772
+        },
+        {
+          "name": { "en": "Fortress of San Leo", "uk": "Фортеця Сан-Лео" },
+          "lat": 43.8961,
+          "lon": 12.3443
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Assisi, Gubbio and the Montefeltro.** A few minutes after take-off Assisi appears on the flank of Monte Subasio: the long arcades of the basilica of St Francis, begun in 1228, its upper church painted with the life of the saint. Northward the route crosses green hills to Gubbio, a grey stone town on the slope of Monte Ingino, crowned by the tall Palazzo dei Consoli. Beyond, the Apennines rise between Umbria and the Marche, and on the Romagna side the fortress of San Leo stands on a sheer rock above the Marecchia valley. Monte Titano with the three towers of San Marino closes the leg.\n\n*Navigation:* follow the valley north-west to Assisi, then the Chiascio valley north to Gubbio. Cross the Apennines towards the Marecchia valley at 6,000 ft in good weather only, then descend past San Leo. Torraccia, San Marino's only airfield, has a 625 m grass runway in hilly country north-east of Monte Titano; plan a careful approach.",
+        "uk": "**Етап 3 — Ассізі, Губбіо й Монтефельтро.** За кілька хвилин після зльоту на схилі гори Субазіо з’являється Ассізі: довгі аркади базиліки Святого Франциска, закладеної 1228 року; верхню церкву розписано сценами з життя святого. На північ маршрут перетинає зелені пагорби до Губбіо — міста із сірого каменю на схилі гори Інджино, над яким височіє Палаццо-дей-Консолі. Далі між Умбрією й Марке здіймаються Апенніни, а з боку Романьї на прямовисній скелі над долиною Мареккьї стоїть фортеця Сан-Лео. Етап закінчується біля гори Монте-Титано з трьома вежами Сан-Марино.\n\n*Навігація:* ідіть долиною на північний захід до Ассізі, далі долиною К’яшо на північ до Губбіо. Перетинайте Апенніни в бік долини Мареккьї на 6000 футах і лише в добру погоду, тоді знижуйтеся повз Сан-Лео. Торраччя, єдиний аеродром Сан-Марино, має трав’яну смугу 625 м серед пагорбів на північний схід від Монте-Титано; плануйте захід уважно."
+      }
+    },
+    {
+      "from": "SMTO",
+      "to": "LIQB",
+      "via": [
+        {
+          "name": { "en": "Sansepolcro", "uk": "Сансеполькро" },
+          "lat": 43.572,
+          "lon": 12.14
+        },
+        {
+          "name": { "en": "Sanctuary of La Verna", "uk": "Святилище Ла-Верна" },
+          "lat": 43.7072,
+          "lon": 11.9314
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The upper Tiber and La Verna.** Leaving San Marino, the route crosses the high Montefeltro hills; to the west rises Monte Fumaiolo, on whose slopes the Tiber has its source. The young river flows down into the valley of Sansepolcro, the home town of the painter Piero della Francesca, whose works still hang in its museum. West of the valley, on a rocky crag of Monte Penna covered with beech forest, stands the Franciscan sanctuary of La Verna, where St Francis is said to have received the stigmata in 1224. The route then descends through the Casentino hills to Arezzo.\n\n*Navigation:* climb to 6,000 ft before crossing the hills south-west of San Marino, passing well east of Monte Fumaiolo. Follow the Tiber valley to Sansepolcro, then turn north-west to La Verna, keeping clear of the crag, and descend south-west to Arezzo. Arezzo Molin Bianco has a 719 m paved runway west of the city; it is short, so plan a stabilised approach.",
+        "uk": "**Етап 4 — Верхній Тибр і Ла-Верна.** Від Сан-Марино маршрут перетинає високі пагорби Монтефельтро; на заході здіймається гора Фумайоло, на схилах якої бере початок Тибр. Молода річка спускається в долину Сансеполькро — рідного міста художника П’єро делла Франчески, чиї твори досі зберігаються в місцевому музеї. На захід від долини, на скелястому виступі гори Пенна, вкритої буковим лісом, стоїть францисканська святиня Ла-Верна, де, за переказом, святий Франциск 1224 року отримав стигмати. Далі маршрут спускається пагорбами Казентіно до Ареццо.\n\n*Навігація:* наберіть 6000 футів перед пагорбами на південний захід від Сан-Марино й пройдіть далеко на схід від гори Фумайоло. Ідіть долиною Тибру до Сансеполькро, потім поверніть на північний захід до Ла-Верни, оминаючи скелю, і знижуйтеся на південний захід до Ареццо. Аеродром Ареццо-Молін-Б’янко має смугу 719 м із твердим покриттям на захід від міста; вона коротка, тож заходьте стабілізовано."
+      }
+    },
+    {
+      "from": "LIQB",
+      "to": "LIRV",
+      "via": [
+        {
+          "name": { "en": "Cortona", "uk": "Кортона" },
+          "lat": 43.2756,
+          "lon": 11.9881
+        },
+        {
+          "name": { "en": "Orvieto Cathedral", "uk": "Собор Орв’єто" },
+          "lat": 42.7172,
+          "lon": 12.1136
+        },
+        {
+          "name": { "en": "Civita di Bagnoregio", "uk": "Чівіта-ді-Баньореджо" },
+          "lat": 42.6276,
+          "lon": 12.1137
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Cortona, Trasimeno and Orvieto.** South of Arezzo the flat Val di Chiana spreads below, drained in modern times, and Cortona climbs the hillside to the east, one of the oldest Etruscan towns. Beyond it lies Lake Trasimeno, where Hannibal defeated a Roman army in 217 BC; three islands float on it. Further south, Orvieto sits on a block of volcanic tuff above the Paglia valley, its cathedral front of gold mosaics shining in the sun. Just beyond, Civita di Bagnoregio clings to a crumbling pinnacle of clay and tuff, joined to the world only by a footbridge.\n\n*Navigation:* follow the Val di Chiana south past Cortona, with Lake Trasimeno to the east, then the A1 motorway and the Paglia valley to Orvieto. Cruise 3,500 ft, at least 1,500 ft above the towns. Turn south to Civita and on to Viterbo. Viterbo has a 1,506 m paved runway used by Army helicopters; expect military traffic.",
+        "uk": "**Етап 5 — Кортона, Тразимено й Орв’єто.** На південь від Ареццо внизу простягається пласка Валь-ді-К’яна, осушена в нові часи, а на схилі на сході піднімається Кортона — одне з найдавніших етруських міст. За нею лежить озеро Тразимено, біля якого 217 року до н. е. Ганнібал розбив римське військо; на озері три острови. Далі на південь Орв’єто стоїть на брилі вулканічного туфу над долиною Пальї, і фасад його собору із золотих мозаїк виблискує на сонці. Зовсім поруч Чівіта-ді-Баньореджо тримається на крихкій вершині з глини й туфу, з’єднана зі світом лише пішохідним мостом.\n\n*Навігація:* ідіть Валь-ді-К’яною на південь повз Кортону, тримаючи озеро Тразимено на сході, далі вздовж автостради A1 і долини Пальї до Орв’єто. Крейсерська висота 3500 футів, щонайменше 1500 футів над містами. Поверніть на південь до Чівіти й далі до Вітербо. У Вітербо смуга 1506 м із твердим покриттям, якою користуються армійські гелікоптери; зважайте на військовий рух."
+      }
+    },
+    {
+      "from": "LIRV",
+      "to": "LIQS",
+      "via": [
+        {
+          "name": { "en": "Pienza", "uk": "П’єнца" },
+          "lat": 43.0766,
+          "lon": 11.679
+        },
+        {
+          "name": { "en": "Montalcino", "uk": "Монтальчино" },
+          "lat": 43.0567,
+          "lon": 11.49
+        },
+        {
+          "name": { "en": "Torre del Mangia, Siena", "uk": "Вежа Манджа, Сієна" },
+          "lat": 43.3182,
+          "lon": 11.3322,
+          "q": "Q2472396"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Val d'Orcia and Siena.** North of Viterbo the route passes east of Lake Bolsena, the largest volcanic lake in Italy, and crosses back into Tuscany. To the west rises the extinct volcano of Monte Amiata. Then the Val d'Orcia opens below: rolling fields, rows of cypresses and farmhouses on low hills, a landscape listed by UNESCO. Pienza was rebuilt around 1460 by Pope Pius II as an ideal Renaissance town; Montalcino, on its hill to the west, is famous for Brunello wine. North across the bare clay hills of the Crete Senesi lies Siena, with its shell-shaped Piazza del Campo and the slender Torre del Mangia.\n\n*Navigation:* fly north from Viterbo east of Lake Bolsena, passing well east of Monte Amiata. Turn west along the Val d'Orcia to Pienza and Montalcino, then north to Siena. Cruise 4,000 ft, at least 1,500 ft above the towns. Siena Ampugnano has a 1,393 m paved runway south-west of the city.",
+        "uk": "**Етап 6 — Долина Орча й Сієна.** На північ від Вітербо маршрут проходить на схід від озера Больсена, найбільшого вулканічного озера Італії, і повертається до Тоскани. На заході височіє згаслий вулкан Аміата. Далі внизу відкривається долина Орча: хвилясті поля, ряди кипарисів і хутори на низьких пагорбах — краєвид у списку ЮНЕСКО. П’єнцу близько 1460 року перебудував папа Пій II як ідеальне ренесансне місто; Монтальчино на пагорбі на заході славиться вином брунелло. На північ, за голими глинистими пагорбами Крете-Сенезі, лежить Сієна з площею Кампо у формі мушлі та стрункою вежею Манджа.\n\n*Навігація:* летіть від Вітербо на північ, східніше від озера Больсена, далеко на схід від гори Аміата. Поверніть на захід уздовж долини Орча до П’єнци й Монтальчино, а тоді на північ до Сієни. Крейсерська висота 4000 футів, щонайменше 1500 футів над містами. Аеропорт Сієна-Ампуньяно має смугу 1393 м із твердим покриттям на південний захід від міста."
+      }
+    },
+    {
+      "from": "LIQS",
+      "to": "XLI0010",
+      "via": [
+        {
+          "name": { "en": "Monteriggioni", "uk": "Монтеріджоні" },
+          "lat": 43.3897,
+          "lon": 11.2236
+        },
+        {
+          "name": { "en": "San Gimignano", "uk": "Сан-Джиміньяно" },
+          "lat": 43.4677,
+          "lon": 11.043
+        },
+        {
+          "name": { "en": "Volterra", "uk": "Вольтерра" },
+          "lat": 43.402,
+          "lon": 10.861
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Monteriggioni, San Gimignano and Volterra.** North of Siena the walled village of Monteriggioni sits on a round hill, its ring of fourteen towers almost unchanged since the 13th century. Westward, San Gimignano still keeps over a dozen of the tall family towers that once crowded medieval Tuscan towns. Volterra, further west on a high ridge, was an Etruscan city; around it the land falls away in the eroded clay cliffs called *le balze*. From there the route descends over the hills of the Val di Cecina to the coast.\n\n*Navigation:* from Siena fly north-west along the Via Cassia to Monteriggioni, then west to San Gimignano and south-west to Volterra. Cruise 3,500 ft, at least 1,500 ft above the towns. Follow the Cecina river down to the sea. The Cecina strip has a 1,007 m grass runway near the coast; watch for sea-breeze crosswinds in the afternoon.",
+        "uk": "**Етап 7 — Монтеріджоні, Сан-Джиміньяно й Вольтерра.** На північ від Сієни на круглому пагорбі стоїть обнесене мурами село Монтеріджоні, чиє кільце з чотирнадцяти веж майже не змінилося з XIII століття. На заході Сан-Джиміньяно досі зберігає понад десяток високих родових веж, якими колись були густо забудовані середньовічні тосканські міста. Вольтерра, ще західніше на високому хребті, була етруським містом; довкола неї земля обривається розмитими глинистими урвищами, які називають «бальце». Звідти маршрут спускається пагорбами долини Чечини до узбережжя.\n\n*Навігація:* від Сієни летіть на північний захід уздовж Віа-Кассія до Монтеріджоні, потім на захід до Сан-Джиміньяно й на південний захід до Вольтерри. Крейсерська висота 3500 футів, щонайменше 1500 футів над містами. Далі вздовж річки Чечина до моря. Аеродром Чечина має трав’яну смугу 1007 м біля узбережжя; пополудні зважайте на боковий вітер від морського бризу."
+      }
+    },
+    {
+      "from": "XLI0010",
+      "to": "LIQL",
+      "via": [
+        {
+          "name": { "en": "Leaning Tower of Pisa", "uk": "Пізанська вежа" },
+          "lat": 43.723,
+          "lon": 10.3966
+        },
+        {
+          "name": { "en": "Lucca Cathedral", "uk": "Собор Сан-Мартіно, Лукка" },
+          "lat": 43.8407,
+          "lon": 10.5059,
+          "q": "Q1282278"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Pisa and Lucca.** The route follows the coast north past the port of Livorno and the hills behind it, then crosses the mouth of the Arno to Pisa. On the green lawn of the Piazza dei Miracoli stand the cathedral, the round baptistery and the bell tower that began to lean while it was still being built in the 12th century. Pisa is also a base of the Italian Air Force's transport aircraft. North of the Monte Pisano ridge lies Lucca, still enclosed by its complete ring of Renaissance walls, now a tree-lined promenade, with the cathedral of San Martino inside.\n\n*Navigation:* fly north along the coast at 2,000 ft, staying west of the Livorno hills; ask for a transit of the Pisa control zone or keep clear of it. View the Leaning Tower, then pass west of Monte Pisano to Lucca. Lucca Tassignano has a 966 m paved runway east of the city, in the flat Lucca plain.",
+        "uk": "**Етап 8 — Піза й Лукка.** Маршрут іде вздовж узбережжя на північ повз порт Ліворно й пагорби за ним, а тоді перетинає гирло Арно до Пізи. На зеленому газоні площі Чудес стоять собор, круглий баптистерій і дзвіниця, що почала нахилятися ще під час будівництва в XII столітті. У Пізі також базуються транспортні літаки Повітряних сил Італії. На північ від хребта Монте-Пізано лежить Лукка, досі оточена повним кільцем ренесансних мурів, які нині стали алеєю для прогулянок, із собором Сан-Мартіно всередині.\n\n*Навігація:* летіть на північ уздовж узбережжя на 2000 футах, тримаючись на захід від пагорбів Ліворно; запитайте транзит через контрольовану зону Пізи або оминіть її. Подивіться на Пізанську вежу, потім пройдіть на захід від Монте-Пізано до Лукки. Аеродром Лукка-Тассіньяно має смугу 966 м із твердим покриттям на схід від міста, на пласкій рівнині Лукки."
+      }
+    },
+    {
+      "from": "LIQL",
+      "to": "XLI001L",
+      "via": [
+        {
+          "name": { "en": "Vinci", "uk": "Вінчі" },
+          "lat": 43.7867,
+          "lon": 10.9256
+        },
+        {
+          "name": { "en": "Florence Cathedral", "uk": "Собор Санта-Марія-дель-Фйоре" },
+          "lat": 43.7731,
+          "lon": 11.2569,
+          "q": "Q191739"
+        },
+        {
+          "name": { "en": "Monte Ceceri, Fiesole", "uk": "Гора Чечері, Ф’єзоле" },
+          "lat": 43.803,
+          "lon": 11.301
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Vinci, Florence and Monte Ceceri.** East of Lucca the route crosses the low ridge of Monte Albano to Vinci, a small town among olive groves where Leonardo was born in 1452. Leonardo watched birds in flight and drew wings, gliders and a helical screw; in his Codex on the Flight of Birds he chose Monte Ceceri above Fiesole for the first flight of his \"great bird\". Florence follows in the Arno valley, with Brunelleschi's dome of the cathedral, the Palazzo Vecchio and the Ponte Vecchio. Past Monte Ceceri and Fiesole the route crosses the hills north into the Mugello valley.\n\n*Navigation:* fly east over Monte Albano to Vinci, then follow the Arno valley to Florence. Ask Florence for a transit or stay clear of the Peretola control zone; cruise 3,000 ft, at least 1,500 ft above the city. Turn north-east past Fiesole and cross the hills at 4,000 ft into the Mugello. Collina is a 698 m grass strip in the valley; check the strip's slope and the wind before landing.",
+        "uk": "**Етап 9 — Вінчі, Флоренція й гора Чечері.** На схід від Лукки маршрут перетинає невисокий хребет Монте-Альбано до Вінчі — містечка серед оливкових гаїв, де 1452 року народився Леонардо. Леонардо спостерігав за польотом птахів і малював крила, планери й гвинт-спіраль; у Кодексі про політ птахів він вибрав гору Чечері над Ф’єзоле для першого польоту свого «великого птаха». Далі в долині Арно — Флоренція з куполом собору роботи Брунеллескі, Палаццо-Веккьо й мостом Понте-Веккьо. Повз гору Чечері й Ф’єзоле маршрут перетинає пагорби на північ, до долини Муджелло.\n\n*Навігація:* летіть на схід над Монте-Альбано до Вінчі, далі долиною Арно до Флоренції. Запитайте транзит у Флоренції або оминіть контрольовану зону Перетоли; крейсерська висота 3000 футів, щонайменше 1500 футів над містом. Поверніть на північний схід повз Ф’єзоле й перетніть пагорби на 4000 футах до Муджелло. Колліна — трав’яна смуга 698 м у долині; перед посадкою перевірте ухил смуги й вітер."
+      }
+    },
+    {
+      "from": "XLI001L",
+      "to": "LILQ",
+      "via": [
+        {
+          "name": { "en": "Pistoia Cathedral", "uk": "Собор Пістої" },
+          "lat": 43.9332,
+          "lon": 10.9179,
+          "q": "Q2557858"
+        },
+        {
+          "name": { "en": "Lake Massaciuccoli", "uk": "Озеро Массачуколі" },
+          "lat": 43.8333,
+          "lon": 10.3333,
+          "q": "Q1236114"
+        },
+        {
+          "name": { "en": "Carrara Cathedral", "uk": "Собор Каррари" },
+          "lat": 44.08,
+          "lon": 10.0994,
+          "q": "Q3716338"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Pistoia, Puccini's lake and the marble mountains.** From the Mugello the route crosses the hills west to Pistoia, a walled town with a striped Romanesque cathedral, and follows the foot of the Apennines past Montecatini and the plain of Lucca. Near the coast lies Lake Massaciuccoli, where Giacomo Puccini lived at Torre del Lago and wrote many of his operas. Then the Versilia coast runs north under the Apuan Alps, whose white scars are marble quarries worked since Roman times; Michelangelo's David was carved from Carrara marble. The tour ends on the coast at Massa.\n\n*Navigation:* climb to 4,000 ft to cross the hills west of the Mugello, then descend to 2,500 ft along the plain to Pistoia and on to Lake Massaciuccoli, staying clear of the Pisa control zone. Follow the coast north with the Apuan Alps to the east; turn back south at Carrara. Massa Cinquale has a 759 m grass runway close to the beach; expect sea-breeze crosswinds.",
+        "uk": "**Етап 10 — Пістоя, озеро Пуччіні й мармурові гори.** Від Муджелло маршрут перетинає пагорби на захід до Пістої — обнесеного мурами міста зі смугастим романським собором — і йде підніжжям Апеннін повз Монтекатіні й рівнину Лукки. Біля узбережжя лежить озеро Массачуколі, де в Торре-дель-Лаго жив Джакомо Пуччіні й написав багато своїх опер. Далі на північ тягнеться узбережжя Версилії під Апуанськими Альпами, білі шрами на яких — мармурові кар’єри, що діють від римських часів; Давида Мікеланджело висічено з каррарського мармуру. Тур закінчується на узбережжі в Массі.\n\n*Навігація:* наберіть 4000 футів, щоб перетнути пагорби на захід від Муджелло, тоді знизьтеся до 2500 футів над рівниною до Пістої й далі до озера Массачуколі, оминаючи контрольовану зону Пізи. Ідіть узбережжям на північ, тримаючи Апуанські Альпи на сході; біля Каррари поверніть назад на південь. Аеродром Масса-Чинкуале має трав’яну смугу 759 м поруч із пляжем; зважайте на боковий вітер від морського бризу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Centocelle_Airport",
+    "https://www.centennialofflight.net/chrono/1909.htm",
+    "https://en.wikipedia.org/wiki/World_Gliding_Championships",
+    "https://en.wikipedia.org/wiki/Codex_on_the_Flight_of_Birds"
+  ]
+}

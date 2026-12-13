@@ -1,0 +1,321 @@
+{
+  "id": "world-vfr-gb-battle-of-britain",
+  "countries": ["GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Great Britain: Airfields of the Battle of Britain",
+    "uk": "Велика Британія: аеродроми Битви за Британію"
+  },
+  "summary": {
+    "en": "Ten legs around south-east England from Old Warden to Duxford: the radar station at Bawdsey, Manston, the white cliffs of Dover, Biggin Hill, Kenley, Tangmere, the Spitfire works at Southampton, Middle Wallop, Bentley Priory, Hornchurch and North Weald.",
+    "uk": "Десять етапів південним сходом Англії від Олд-Вордена до Даксфорда: радарна станція Бодсі, Манстон, білі скелі Дувра, Біггін-Гілл, Кенлі, Тангмір, заводи «Спітфайрів» у Саутгемптоні, Мідл-Воллоп, Бентлі-Пріорі, Горнчерч і Норт-Вілд."
+  },
+  "story": {
+    "en": "In the summer and autumn of 1940 the Luftwaffe tried to win control of the sky over southern England, and RAF Fighter Command stopped it. The Battle of Britain is officially dated from 10 July to 31 October 1940. This tour links the places where it was fought and organised, in ten legs that circle London.\n\nIt starts at Old Warden, home of the Shuttleworth Collection, whose historic aircraft include a Spitfire and a Sea Hurricane, and passes Duxford, where No. 19 Squadron received the RAF's first Spitfires in 1938. On the Suffolk coast stands Bawdsey Manor, where the radar research team began work in 1936 and the first station of the Chain Home radar line was built. Radar plots went to the filter room at Fighter Command's headquarters, Bentley Priory, and from there to the group operations rooms and the sector stations that sent the squadrons up. This system, built under Air Chief Marshal Sir Hugh Dowding, is the thread of the tour.\n\nThe route crosses the Thames estuary to Manston and the white cliffs of Dover, then visits the sector stations of No. 11 Group that took the heaviest attacks in August and September: Biggin Hill, Kenley, Tangmere, Northolt, Hornchurch, North Weald and Debden. On the way are the National Memorial to the Few at Capel-le-Ferne, the Spitfire factory at Woolston and Eastleigh airport, where the Spitfire prototype first flew on 5 March 1936, and Middle Wallop of No. 10 Group. The Hurricane, which shot down more aircraft in the battle than the Spitfire, first flew at Brooklands on 6 November 1935, seen from the leg over Surrey. On 15 September 1940, now marked as Battle of Britain Day, Winston Churchill watched the fighting from the No. 11 Group operations room at Uxbridge.\n\nMuch of this airspace lies under the London terminal area, with control zones at Heathrow, Gatwick, Stansted, Southend and Southampton. Plan each leg with a current chart, keep below the controlled airspace and call the zones in good time.",
+    "uk": "Улітку й восени 1940 року Люфтваффе намагалися здобути панування в небі над південною Англією, і Винищувальне командування Королівських ВПС їх зупинило. Офіційно Битва за Британію тривала з 10 липня до 31 жовтня 1940 року. Цей тур поєднує місця, де її вели й де нею керували, за десять етапів довкола Лондона.\n\nВін починається в Олд-Вордені, домівці колекції Шаттлворта, серед історичних літаків якої є «Спітфайр» і «Сі Гаррікейн», і минає Даксфорд, де 1938 року 19-та ескадрилья першою в Королівських ВПС отримала «Спітфайри». На узбережжі Саффолка стоїть Бодсі-Манор, де 1936 року почала роботу група дослідників радару й де збудували першу станцію радарного ланцюга Chain Home. Дані радарів ішли до фільтрувальної зали штабу Винищувального командування в Бентлі-Пріорі, а звідти — до оперативних зал груп і секторних станцій, які піднімали ескадрильї. Ця система, створена під керівництвом головного маршала авіації сера Г’ю Даудінга, — головна нитка туру.\n\nМаршрут перетинає естуарій Темзи до Манстона й білих скель Дувра, а тоді облітає секторні станції 11-ї групи, яким у серпні й вересні дісталися найтяжчі удари: Біггін-Гілл, Кенлі, Тангмір, Нортолт, Горнчерч, Норт-Вілд і Дебден. По дорозі — Національний меморіал «Нечисленним» у Кейпел-ле-Ферні, завод «Спітфайрів» у Вулстоні й аеропорт Істлі, де 5 березня 1936 року вперше злетів прототип «Спітфайра», і Мідл-Воллоп 10-ї групи. «Гаррікейн», який збив у битві більше літаків, ніж «Спітфайр», уперше піднявся в повітря в Бруклендсі 6 листопада 1935 року — його видно з етапу над Сурреєм. 15 вересня 1940 року, яке нині відзначають як День Битви за Британію, Вінстон Черчилль спостерігав за боями з оперативної зали 11-ї групи в Аксбриджі.\n\nБільша частина цього простору лежить під лондонським термінальним районом, із контрольованими зонами Хітроу, Гатвіка, Станстеда, Саутенда й Саутгемптона. Плануйте кожен етап за чинною картою, тримайтеся нижче контрольованого простору й завчасно викликайте зони."
+  },
+  "legs": [
+    {
+      "from": "EGTH",
+      "to": "EGSO",
+      "via": [
+        {
+          "airport": "EGSU",
+          "action": "low-pass",
+          "lat": 52.0908,
+          "lon": 0.1319
+        },
+        {
+          "name": {
+            "en": "Former RAF Debden",
+            "uk": "Колишня авіабаза Дебден"
+          },
+          "lat": 51.9897,
+          "lon": 0.2706
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Old Warden, Duxford and Debden.** Old Warden is the grass aerodrome of the Shuttleworth Collection, founded in memory of Richard Shuttleworth, a collector and pilot killed in an RAF flying accident in 1940. East across Cambridgeshire lies Duxford, a fighter station since the 1920s: No. 19 Squadron received the first Spitfires in the RAF here in August 1938, and in 1940 Duxford's squadrons flew in No. 12 Group's \"Big Wing\". Today it is the Imperial War Museum's aviation site. A few miles south-east, Debden was a No. 11 Group sector station, bombed in August 1940. The leg ends among the Suffolk fields at Crowfield.\n\n*Navigation:* depart Old Warden to the east at 2,000 ft and fly a low pass along Duxford with permission from Duxford, keeping clear of the Cambridge zone to the north. Turn south-east to the former Debden airfield, now a barracks, staying outside the Stansted zone to the south, then east across Suffolk. Crowfield is a 733 m grass strip; expect a short, quiet circuit.",
+        "uk": "**Етап 1 — Олд-Ворден, Даксфорд і Дебден.** Олд-Ворден — трав’яний аеродром колекції Шаттлворта, заснованої на пам’ять Річарда Шаттлворта, колекціонера й пілота, який загинув в авіаційній пригоді в Королівських ВПС 1940 року. На схід через Кембриджшир лежить Даксфорд, винищувальна станція з 1920-х років: у серпні 1938 року 19-та ескадрилья першою в Королівських ВПС отримала тут «Спітфайри», а 1940 року ескадрильї Даксфорда літали у «Великому крилі» 12-ї групи. Нині тут авіаційний філіал Імперського військового музею. За кілька миль на південний схід — Дебден, секторна станція 11-ї групи, яку бомбили в серпні 1940 року. Етап закінчується серед полів Саффолка в Кроуфілді.\n\n*Навігація:* вилітайте з Олд-Вордена на схід на 2000 футах і пройдіть низько вздовж Даксфорда з дозволу диспетчера, оминаючи зону Кембриджа на півночі. Поверніть на південний схід до колишнього аеродрому Дебден, нині казарм, тримаючись поза зоною Станстеда на півдні, тоді на схід через Саффолк. Кроуфілд — трав’яна смуга 733 м; коло коротке й спокійне."
+      }
+    },
+    {
+      "from": "EGSO",
+      "to": "EGSQ",
+      "via": [
+        {
+          "name": {
+            "en": "Former Martlesham Heath airfield",
+            "uk": "Колишній аеродром Мартлшем-Гіт"
+          },
+          "lat": 52.0583,
+          "lon": 1.2722
+        },
+        {
+          "name": {
+            "en": "Bawdsey Manor",
+            "uk": "Бодсі-Манор"
+          },
+          "lat": 51.9922,
+          "lon": 1.4095
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Martlesham Heath and Bawdsey.** Martlesham Heath, east of Ipswich, was the RAF's test establishment for new aircraft from the 1920s until 1939 and a No. 11 Group fighter station in 1940; its control tower is now a museum among the houses. On the shore beyond the river Deben stands Bawdsey Manor, where Robert Watson-Watt's team moved in 1936 to develop radar. Bawdsey became the first station of the Chain Home line, whose tall masts along the east and south coasts gave Fighter Command warning of raids forming over France. The leg turns south past Felixstowe and Harwich to the seaside town of Clacton.\n\n*Navigation:* fly east to Martlesham Heath at 2,000 ft, then to the mouth of the Deben and Bawdsey Manor on the shore. Follow the coast south past Felixstowe and across the Stour and Orwell estuaries, keeping clear of the busy port of Harwich, to Clacton. Clacton airfield is a short 597 m grass strip just behind the sea front: plan a careful approach and take-off performance.",
+        "uk": "**Етап 2 — Мартлшем-Гіт і Бодсі.** Мартлшем-Гіт на схід від Іпсвіча від 1920-х років до 1939-го був випробувальним центром Королівських ВПС для нових літаків, а 1940 року — винищувальною станцією 11-ї групи; його командно-диспетчерська вежа нині — музей серед житлових кварталів. На березі за річкою Дебен стоїть Бодсі-Манор, куди 1936 року переїхала група Роберта Ватсона-Ватта, щоб розробляти радар. Бодсі стала першою станцією ланцюга Chain Home, чиї високі щогли вздовж східного й південного узбереж попереджали Винищувальне командування про нальоти, що збиралися над Францією. Етап повертає на південь повз Феліксстоу й Гарідж до приморського Клектона.\n\n*Навігація:* летіть на схід до Мартлшем-Гіта на 2000 футах, далі до гирла Дебена й Бодсі-Манора на березі. Ідіть уздовж узбережжя на південь повз Феліксстоу, через естуарії Стауру й Ервеллу, оминаючи жвавий порт Гарідж, до Клектона. Аеродром Клектона — коротка трав’яна смуга 597 м одразу за набережною: ретельно розрахуйте захід і злітні характеристики."
+      }
+    },
+    {
+      "from": "EGSQ",
+      "to": "EGMD",
+      "via": [
+        {
+          "name": {
+            "en": "Manston airfield",
+            "uk": "Аеродром Манстон"
+          },
+          "lat": 51.3422,
+          "lon": 1.3461
+        },
+        {
+          "name": {
+            "en": "White Cliffs of Dover",
+            "uk": "Білі скелі Дувра"
+          },
+          "lat": 51.1336,
+          "lon": 1.348
+        },
+        {
+          "name": {
+            "en": "National Memorial to the Few, Capel-le-Ferne",
+            "uk": "Меморіал «Нечисленним», Кейпел-ле-Ферн"
+          },
+          "lat": 51.0986,
+          "lon": 1.2236
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Manston and the white cliffs.** Across the mouth of the Thames lies the Isle of Thanet. Manston, on its plateau, was the RAF's most exposed fighter airfield in August 1940: bombed and strafed again and again, it was for a time almost abandoned. Nearby Reculver, with its twin towers, saw the trials of the bouncing bomb in 1943. South along the coast rise the white cliffs of Dover, and on the cliff-top at Capel-le-Ferne a seated airman carved in stone looks out to sea: the National Memorial to the Few, opened in 1993. Just inland lies Hawkinge, the closest RAF airfield to France in 1940, now home of the Kent Battle of Britain Museum.\n\n*Navigation:* cross the estuary from Clacton to Margate, about 24 NM of open water, at 3,000 ft with life jackets on and the wind farms in sight. Pass Manston, follow the cliffs from Ramsgate to Dover at 1,500 ft, keeping clear of the harbour traffic, then along the coast past Folkestone and over Romney Marsh. Lydd has a 1,502 m paved runway and a controlled ATZ; the Lydd ranges lie just south.",
+        "uk": "**Етап 3 — Манстон і білі скелі.** За гирлом Темзи лежить острів Танет. Манстон на його плато був найбільш відкритим винищувальним аеродромом Королівських ВПС у серпні 1940 року: його бомбили й обстрілювали раз за разом, і якийсь час його майже покинули. Неподалік Рекалвер із двома вежами, де 1943 року випробовували «стрибучу бомбу». На південь уздовж узбережжя здіймаються білі скелі Дувра, а на кручі в Кейпел-ле-Ферні дивиться в море кам’яний льотчик, що сидить: це Національний меморіал «Нечисленним», відкритий 1993 року. Трохи вглиб лежить Гокінж, найближчий до Франції аеродром Королівських ВПС 1940 року, нині — Кентський музей Битви за Британію.\n\n*Навігація:* перетніть естуарій від Клектона до Маргейта, близько 24 миль над відкритою водою, на 3000 футах у рятувальних жилетах, тримаючи у полі зору вітрові електростанції. Пройдіть Манстон, далі вздовж скель від Рамсгейта до Дувра на 1500 футах, оминаючи рух біля гавані, тоді вздовж узбережжя повз Фолкстон і над болотами Ромні. Лідд має смугу 1502 м із твердим покриттям і контрольовану зону аеродрому; одразу на південь — полігони Лідда."
+      }
+    },
+    {
+      "from": "EGMD",
+      "to": "EGKB",
+      "via": [
+        {
+          "name": {
+            "en": "Lympne Castle and airfield",
+            "uk": "Замок і аеродром Лімпн"
+          },
+          "lat": 51.0722,
+          "lon": 1.0236,
+          "q": "Q421395"
+        },
+        {
+          "name": {
+            "en": "Former RAF Detling",
+            "uk": "Колишня авіабаза Детлінг"
+          },
+          "lat": 51.3031,
+          "lon": 0.5958
+        },
+        {
+          "name": {
+            "en": "Former RAF West Malling",
+            "uk": "Колишня авіабаза Вест-Моллінг"
+          },
+          "lat": 51.272,
+          "lon": 0.402
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Kent to Biggin Hill.** Lympne, on the old sea cliff above Romney Marsh, was the scene of the light aircraft trials of the 1920s; in August 1940 its airfield beside the castle was bombed out of use. Across the Weald and the North Downs lies Detling, a Coastal Command station hit on 13 August 1940, the day the Luftwaffe called Eagle Day, with heavy loss of life. West Malling, now the town of Kings Hill, was another airfield attacked that summer. Biggin Hill, on the Downs south of London, was the most famous sector station of the battle and was bombed repeatedly in late August and early September; St George's RAF Chapel there remembers its pilots.\n\n*Navigation:* fly north-east from Lydd to Lympne at 2,000 ft, then north across the Weald to the Downs at Detling, with Maidstone to the west. Follow the Downs west past West Malling, keeping below the London terminal area (base 2,500 ft here), and call Biggin Hill early. The runway is 1,804 m, paved; Biggin Hill sits on a ridge at about 600 ft.",
+        "uk": "**Етап 4 — через Кент до Біггін-Гілла.** Лімпн на давній морській кручі над болотами Ромні в 1920-х роках приймав змагання легких літаків; у серпні 1940 року його аеродром біля замку розбомбили так, що ним не можна було користуватися. За лісистим Вілдом і пагорбами Норт-Даунс лежить Детлінг, станція Берегового командування, по якій ударили 13 серпня 1940 року — в день, який Люфтваффе назвали Днем орла; загинуло багато людей. Вест-Моллінг, нині містечко Кінгс-Гілл, — ще один аеродром, атакований того літа. Біггін-Гілл на пагорбах на південь від Лондона — найвідоміша секторна станція битви; її раз за разом бомбили наприкінці серпня й на початку вересня, а каплиця Святого Георгія Королівських ВПС зберігає пам’ять про її пілотів.\n\n*Навігація:* летіть із Лідда на північний схід до Лімпна на 2000 футах, далі на північ через Вілд до пагорбів біля Детлінга, лишаючи Мейдстон на заході. Ідіть пагорбами на захід повз Вест-Моллінг нижче лондонського термінального району (тут його нижня межа 2500 футів) і завчасно викликайте Біггін-Гілл. Смуга 1804 м із твердим покриттям; аеродром лежить на хребті на висоті близько 600 футів."
+      }
+    },
+    {
+      "from": "EGKB",
+      "to": "EGKA",
+      "via": [
+        {
+          "name": {
+            "en": "Croydon Airport terminal",
+            "uk": "Термінал аеропорту Кройдон"
+          },
+          "lat": 51.3566,
+          "lon": -0.1172
+        },
+        {
+          "name": {
+            "en": "Kenley airfield",
+            "uk": "Аеродром Кенлі"
+          },
+          "lat": 51.3048,
+          "lon": -0.0945
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Croydon, Kenley and the South Downs.** Croydon was London's airport between the wars, the base of Imperial Airways; its 1928 terminal still stands by the road, and the airfield was bombed on 15 August 1940. Kenley, on the hill just south, was a sector station hit by a low-level raid of Dornier bombers on 18 August, the day remembered as the Hardest Day; it is the best preserved fighter airfield of the battle, with its blast pens, and gliders fly there now. South over the Weald and the South Downs lies Shoreham, where flying began in 1910; its Art Deco terminal opened in 1936.\n\n*Navigation:* stay below the London terminal area at 2,000 ft. Fly west to the old Croydon terminal, then south to Kenley; do not overfly the glider site when it is active. Continue south, passing west of the Gatwick zone or calling Gatwick for a transit, and cross the South Downs near Steyning. Shoreham has a 1,031 m paved runway beside the river Adur.",
+        "uk": "**Етап 5 — Кройдон, Кенлі й Саут-Даунс.** Кройдон був аеропортом Лондона між війнами, базою Imperial Airways; його термінал 1928 року досі стоїть біля дороги, а аеродром бомбили 15 серпня 1940 року. Кенлі на пагорбі трохи південніше — секторна станція, по якій 18 серпня, у день, що його пам’ятають як Найтяжчий день, низько вдарили бомбардувальники «Дорньє». Це найкраще збережений винищувальний аеродром битви, з укриттями для літаків, а нині там літають планери. На південь через Вілд і пагорби Саут-Даунс лежить Шорем, де почали літати 1910 року; його термінал в стилі ар-деко відкрився 1936 року.\n\n*Навігація:* тримайтеся нижче лондонського термінального району, на 2000 футах. Летіть на захід до старого терміналу Кройдона, тоді на південь до Кенлі; не пролітайте над планерним полем, коли там польоти. Далі на південь, оминаючи зону Гатвіка із заходу або запитавши транзит, і перетніть Саут-Даунс біля Стейнінга. Шорем має смугу 1031 м із твердим покриттям біля річки Адур."
+      }
+    },
+    {
+      "from": "EGKA",
+      "to": "EGHN",
+      "via": [
+        {
+          "name": {
+            "en": "Ford airfield",
+            "uk": "Аеродром Форд"
+          },
+          "lat": 50.8158,
+          "lon": -0.5878
+        },
+        {
+          "name": {
+            "en": "Former RAF Tangmere",
+            "uk": "Колишня авіабаза Тангмір"
+          },
+          "lat": 50.8467,
+          "lon": -0.7064
+        },
+        {
+          "name": {
+            "en": "Thorney Island",
+            "uk": "Острів Торні"
+          },
+          "lat": 50.8147,
+          "lon": -0.9214
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Ford, Tangmere and Thorney Island.** West along the Sussex coast, past Worthing and Littlehampton, lies Ford, a naval air station hit by dive-bombers on 18 August 1940. Tangmere, inland near Chichester, was the sector station for the coast; Stukas bombed it on 16 August. In 1946 Gloster Meteors from Tangmere set a world air speed record off Littlehampton, and the Tangmere Military Aviation Museum keeps the story. Thorney Island in Chichester Harbour was a Coastal Command station also bombed on 18 August. Across Spithead lies the Isle of Wight.\n\n*Navigation:* follow the coast west at 2,000 ft past Worthing to Ford, then inland to the former Tangmere airfield, keeping clear of Goodwood circuit traffic. Fly west to Thorney Island, which has an active military ATZ, and cross Spithead past Portsmouth to the Isle of Wight, talking to Solent Radar. Sandown is an 884 m grass runway on the east of the island; watch for downdraughts near the downs.",
+        "uk": "**Етап 6 — Форд, Тангмір і острів Торні.** На захід уздовж узбережжя Сассекса, повз Вортінг і Літлгемптон, лежить Форд — морська авіастанція, по якій 18 серпня 1940 року вдарили пікірувальники. Тангмір углиб суходолу біля Чичестера був секторною станцією узбережжя; 16 серпня його бомбили «Штуки». 1946 року «Метеори» з Тангміра встановили світовий рекорд швидкості над морем біля Літлгемптона, а Тангмірський музей військової авіації зберігає цю історію. Острів Торні в гавані Чичестера — станція Берегового командування, яку теж бомбили 18 серпня. За протокою Спітгед лежить острів Вайт.\n\n*Навігація:* ідіть уздовж узбережжя на захід на 2000 футах повз Вортінг до Форда, далі вглиб до колишнього аеродрому Тангмір, оминаючи коло Гудвуда. Летіть на захід до острова Торні, де діє військова зона аеродрому, і перетніть Спітгед повз Портсмут до острова Вайт на зв’язку з Solent Radar. Сандаун — трав’яна смуга 884 м на сході острова; зважайте на низхідні потоки біля пагорбів."
+      }
+    },
+    {
+      "from": "EGHN",
+      "to": "EGVP",
+      "via": [
+        {
+          "name": {
+            "en": "Ventnor radar station, St Boniface Down",
+            "uk": "Радарна станція Вентнор, Сент-Боніфас-Даун"
+          },
+          "lat": 50.6036,
+          "lon": -1.1975
+        },
+        {
+          "name": {
+            "en": "Supermarine works site, Woolston",
+            "uk": "Місце заводу Supermarine, Вулстон"
+          },
+          "lat": 50.8988,
+          "lon": -1.3826
+        },
+        {
+          "name": {
+            "en": "Southampton Airport, Eastleigh",
+            "uk": "Аеропорт Саутгемптон, Істлі"
+          },
+          "lat": 50.9503,
+          "lon": -1.3568
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Ventnor, Woolston and Eastleigh.** On St Boniface Down above Ventnor stood a Chain Home radar station, put out of action by bombing on 12 August 1940. North across the Solent, at Woolston on the river Itchen in Southampton, Supermarine built the Spitfire; raids on 24 and 26 September 1940 wrecked the works, and production was spread over small workshops across the region. Eastleigh, now Southampton Airport, is where the Spitfire prototype K5054 first flew on 5 March 1936. North over the Test valley lies Middle Wallop, a No. 10 Group sector station in 1940 and home of No. 609 Squadron; today it is the Army Air Corps base with the Army Flying Museum.\n\n*Navigation:* fly south to St Boniface Down at 2,000 ft, then north across the island and the Solent to the Itchen. Woolston and Eastleigh lie inside the Southampton zone: ask for a transit and the routing. Continue north-west at 2,000 ft to Middle Wallop. It is a military grass airfield of 1,187 m: call before entering its zone and expect helicopters.",
+        "uk": "**Етап 7 — Вентнор, Вулстон і Істлі.** На пагорбі Сент-Боніфас-Даун над Вентнором стояла радарна станція ланцюга Chain Home, яку 12 серпня 1940 року вивело з ладу бомбардування. На північ через Солент, у Вулстоні на річці Ічен у Саутгемптоні, компанія Supermarine будувала «Спітфайри»; нальоти 24 і 26 вересня 1940 року зруйнували завод, і виробництво розосередили по невеликих майстернях усього краю. В Істлі, нині аеропорту Саутгемптона, 5 березня 1936 року вперше злетів прототип «Спітфайра» K5054. На північ через долину Тест лежить Мідл-Воллоп, 1940 року — секторна станція 10-ї групи й домівка 609-ї ескадрильї, а нині база армійської авіації з Музеєм армійської авіації.\n\n*Навігація:* летіть на південь до Сент-Боніфас-Дауна на 2000 футах, далі на північ через острів і Солент до Ічену. Вулстон і Істлі лежать у зоні Саутгемптона — запитайте транзит і маршрут. Далі на північний захід на 2000 футах до Мідл-Воллопа. Це військовий трав’яний аеродром зі смугою 1187 м: викликайте його до входу в зону й зважайте на гелікоптери."
+      }
+    },
+    {
+      "from": "EGVP",
+      "to": "EGLD",
+      "via": [
+        {
+          "name": {
+            "en": "Farnborough",
+            "uk": "Фарнборо"
+          },
+          "lat": 51.2754,
+          "lon": -0.7775
+        },
+        {
+          "name": {
+            "en": "White Waltham",
+            "uk": "Вайт-Волтем"
+          },
+          "lat": 51.5007,
+          "lon": -0.7748
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Farnborough and White Waltham.** East over the Hampshire downs lies Farnborough, home of the Royal Aircraft Establishment, where Samuel Cody made the first powered aeroplane flight in Britain on 16 October 1908. Some 12 NM further east, beyond the heaths of Surrey, lies Brooklands, the motor-racing circuit and airfield where the Hawker Hurricane first flew on 6 November 1935. North of Farnborough, White Waltham near Maidenhead was the headquarters of the Air Transport Auxiliary, whose civilian pilots, many of them women, ferried Spitfires and Hurricanes from the factories to the squadrons. Denham, at the end of the leg, lies beside the old Battle of Britain bunker at Uxbridge.\n\n*Navigation:* fly east at 2,000 ft past Odiham to Farnborough and ask Farnborough for a transit. Turn north to White Waltham, then east to Denham, keeping strictly north-west of the Heathrow zone and below the London terminal area. Denham has a 776 m paved runway and a tight circuit close to the Heathrow and Northolt zones: brief the local procedures before you go.",
+        "uk": "**Етап 8 — Фарнборо й Вайт-Волтем.** На схід за пагорбами Гемпширу лежить Фарнборо, де був Королівський авіаційний центр і де 16 жовтня 1908 року Семюел Коді здійснив перший у Британії політ на літаку з двигуном. Приблизно за 12 миль далі на схід, за пустищами Суррея, — Бруклендс, автодром і аеродром, де 6 листопада 1935 року вперше злетів «Гаррікейн» компанії Hawker. На північ від Фарнборо, біля Мейденгеда, — Вайт-Волтем, штаб Допоміжної служби повітряного транспорту: її цивільні пілоти, серед них багато жінок, переганяли «Спітфайри» й «Гаррікейни» із заводів до ескадрилій. Денем у кінці етапу лежить поруч зі старим бункером Битви за Британію в Аксбриджі.\n\n*Навігація:* летіть на схід на 2000 футах повз Одігем до Фарнборо й запитайте в Фарнборо транзит. Поверніть на північ до Вайт-Волтема, далі на схід до Денема, суворо тримаючись північного заходу від зони Хітроу й нижче лондонського термінального району. Денем має смугу 776 м із твердим покриттям і тісне коло поруч із зонами Хітроу й Нортолта: вивчіть місцеві процедури перед вильотом."
+      }
+    },
+    {
+      "from": "EGLD",
+      "to": "EGMC",
+      "via": [
+        {
+          "name": {
+            "en": "RAF Northolt",
+            "uk": "Авіабаза Нортолт"
+          },
+          "lat": 51.5527,
+          "lon": -0.4196
+        },
+        {
+          "name": {
+            "en": "Bentley Priory",
+            "uk": "Бентлі-Пріорі"
+          },
+          "lat": 51.6247,
+          "lon": -0.3364
+        },
+        {
+          "name": {
+            "en": "Former RAF Hornchurch",
+            "uk": "Колишня авіабаза Горнчерч"
+          },
+          "lat": 51.538,
+          "lon": 0.205
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Northolt, Bentley Priory and Hornchurch.** Northolt, opened in 1915 and still an RAF station, was the sector station west of London; No. 303 (Polish) Squadron flew Hurricanes from here and became one of the highest-scoring squadrons of the battle. Just north, Bentley Priory at Stanmore was the headquarters of Fighter Command, where Dowding's filter and operations rooms gathered radar and Observer Corps reports. To the east lies Hendon, London's pioneer aerodrome and now the RAF Museum. Beyond the Lea valley, Hornchurch was the sector station guarding the Thames estuary; its Spitfire squadrons fought through the whole battle. Southend, at the end of the leg, was RAF Rochford, a satellite of Hornchurch.\n\n*Navigation:* this leg crosses north London under the terminal area, whose base is 2,500 ft or lower: plan the levels carefully. Depart Denham to the east with Northolt's permission or around its zone, pass Bentley Priory and continue east north of Hendon and the City, keeping clear of the London City zone, to Hornchurch Country Park. Follow the Thames east to Southend, a controlled airport with a 1,857 m paved runway.",
+        "uk": "**Етап 9 — Нортолт, Бентлі-Пріорі й Горнчерч.** Нортолт, відкритий 1915 року й досі авіабаза Королівських ВПС, був секторною станцією на захід від Лондона; звідси літала на «Гаррікейнах» 303-тя (польська) ескадрилья, яка стала однією з найрезультативніших у битві. Трохи північніше, у Стенморі, — Бентлі-Пріорі, штаб Винищувального командування, де фільтрувальна й оперативна зали Даудінга збирали повідомлення радарів і Корпусу спостерігачів. На схід лежить Гендон, один із перших аеродромів Лондона, нині Музей Королівських ВПС. За долиною Лі — Горнчерч, секторна станція, що прикривала естуарій Темзи; її ескадрильї «Спітфайрів» воювали всю битву. Саутенд у кінці етапу — колишня авіабаза Рочфорд, допоміжний аеродром Горнчерча.\n\n*Навігація:* етап перетинає північний Лондон під термінальним районом, чия нижня межа 2500 футів або нижче: ретельно сплануйте висоти. Вилітайте з Денема на схід із дозволу Нортолта або в обхід його зони, пройдіть Бентлі-Пріорі й далі на схід, північніше від Гендона й Сіті, оминаючи зону London City, до парку Горнчерч. Ідіть уздовж Темзи на схід до Саутенда — контрольованого аеропорту зі смугою 1857 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EGMC",
+      "to": "EGSU",
+      "via": [
+        {
+          "name": {
+            "en": "Stow Maries Great War Aerodrome",
+            "uk": "Аеродром Першої світової Стоу-Маріс"
+          },
+          "lat": 51.6699,
+          "lon": 0.6321
+        },
+        {
+          "name": {
+            "en": "North Weald",
+            "uk": "Норт-Вілд"
+          },
+          "lat": 51.7217,
+          "lon": 0.1542
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Stow Maries, North Weald and Duxford.** North of Southend, Stow Maries is a Royal Flying Corps home-defence aerodrome of the First World War, from which No. 37 Squadron flew against Zeppelins and Gothas; its original buildings survive and it is open as a museum. West across Essex lies North Weald, the sector station north-east of London, bombed in late summer 1940 and still an active airfield with historic aircraft. The last stretch crosses the farmland of north-west Essex past Debden to Duxford, where the Imperial War Museum keeps the airfield, its hangars and the operations room as they were in 1940.\n\n*Navigation:* leave the Southend zone to the north at 2,000 ft and find the small grass field at Stow Maries. Fly west to North Weald, calling North Weald, then north, keeping clear of the Stansted zone to the east. Duxford has a 1,444 m paved runway beside a grass one; on display days the airfield is closed, so check before you go.",
+        "uk": "**Етап 10 — Стоу-Маріс, Норт-Вілд і Даксфорд.** На північ від Саутенда — Стоу-Маріс, аеродром протиповітряної оборони Королівського льотного корпусу часів Першої світової, звідки 37-ма ескадрилья вилітала проти цепелінів і «Готів»; його первісні будівлі збереглися, і тут діє музей. На захід через Ессекс лежить Норт-Вілд, секторна станція на північний схід від Лондона, яку бомбили наприкінці літа 1940 року; це досі діючий аеродром з історичними літаками. Останній відрізок іде над полями північно-західного Ессекса повз Дебден до Даксфорда, де Імперський військовий музей зберігає аеродром, ангари й оперативну залу такими, якими вони були 1940 року.\n\n*Навігація:* вийдіть із зони Саутенда на північ на 2000 футах і знайдіть невелике трав’яне поле Стоу-Маріс. Летіть на захід до Норт-Вілда на його частоті, тоді на північ, оминаючи зону Станстеда на сході. Даксфорд має смугу 1444 м із твердим покриттям поруч із трав’яною; у дні авіашоу аеродром закритий, тож перевірте заздалегідь."
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Brighton_City_Airport"]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "world-vfr-es-andalusia",
+  "countries": ["ES", "GI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Andalusia: Seville, Córdoba, the Alhambra and the White Villages",
+    "uk": "Андалусія: Севілья, Кордова, Альгамбра й білі села"
+  },
+  "summary": {
+    "en": "Eight legs from Palos de la Frontera, where the Plus Ultra left for Buenos Aires in 1926, to Gibraltar: Seville's historic Tablada airfield, Écija, Córdoba, Úbeda, Cazorla, the Alhambra, the Alpujarras, the Almería coast and the white villages of Setenil, Zahara, Arcos and Vejer.",
+    "uk": "Вісім етапів від Палос-де-ла-Фронтера, звідки 1926 року «Плюс Ультра» вирушив до Буенос-Айреса, до Гібралтару: історичне летовище Таблада в Севільї, Есіха, Кордова, Убеда, Касорла, Альгамбра, Альпухарри, узбережжя Альмерії та білі села Сетеніль, Сахара, Аркос і Вехер."
+  },
+  "story": {
+    "en": "Andalusia, the southern land of Spain, is the valley of the Guadalquivir between the Sierra Morena and the high ranges of the Baetic mountains. This tour crosses it from the Atlantic coast to the Strait of Gibraltar in eight legs, by the three great Moorish cities and the white villages of the hills, and it also follows a remarkable chapter of Spanish aviation.\n\nIt starts at Huelva, near Palos de la Frontera, the port from which Columbus sailed in 1492. On 22 January 1926 the Dornier Wal flying boat *Plus Ultra*, with Ramón Franco, Julio Ruiz de Alda, Juan Manuel Durán and Pablo Rada on board, took off from Palos and, after stops in the Canaries, Cape Verde, Brazil and Uruguay, alighted on the Río de la Plata at Buenos Aires on 10 February, the first flight from Spain to South America. Three years later, on 24 March 1929, the Breguet 19 *Jesús del Gran Poder* left the Tablada airfield in Seville with Captains Ignacio Jiménez and Francisco Iglesias and landed at Bahia in Brazil after more than 6,500 km non-stop. Today Seville builds the Airbus A400M: its final assembly line is at San Pablo, and the first one flew there in December 2009.\n\nFrom Seville the route climbs the Guadalquivir to Córdoba and its Mezquita, to Renaissance Úbeda and the Sierra de Cazorla, where the river rises, then turns south to the Alhambra of Granada below the snows of the Sierra Nevada. It crosses the Alpujarras on the southern flank of Mulhacén, the highest peak of mainland Spain, reaches the sea by the greenhouses of Almería and follows the Costa Tropical. The last legs fly west over the white villages: Setenil under its rocks, Zahara below its castle, Arcos on its cliff and Vejer on its hill, before the Rock of Gibraltar, where the runway crosses the narrow isthmus.\n\nExpect controlled airspace at Seville, Córdoba, Granada, Jerez and Gibraltar, high terrain in the Sierra Nevada and the hills of Cádiz, summer heat that reduces climb performance, and strong east or west winds in the Strait.",
+    "uk": "Андалусія, південний край Іспанії, — це долина Гвадалквівіру між Сьєрра-Мореною й високими хребтами Бетських гір. Цей тур перетинає її від Атлантичного узбережжя до Гібралтарської протоки за вісім етапів — через три великі маврські міста й білі села в горах, — а заразом проходить визначною сторінкою іспанської авіації.\n\nВін починається біля Уельви, поруч із Палос-де-ла-Фронтера — портом, звідки 1492 року вирушив Колумб. 22 січня 1926 року летючий човен Dornier Wal «Плюс Ультра» з Рамоном Франко, Хуліо Руїсом де Альдою, Хуаном Мануелем Дураном і Пабло Радою на борту злетів у Палосі й після зупинок на Канарах, островах Зеленого Мису, у Бразилії та Уругваї 10 лютого сів на воду Ла-Плати в Буенос-Айресі — це був перший переліт з Іспанії до Південної Америки. За три роки, 24 березня 1929-го, «Бреге 19» «Хесус дель Гран Подер» із капітанами Ігнасіо Хіменесом і Франсіско Іглесіасом злетів з летовища Таблада в Севільї й без посадки, подолавши понад 6500 км, сів у Байї в Бразилії. Сьогодні в Севільї будують Airbus A400M: лінія його остаточного складання стоїть у Сан-Пабло, і перший такий літак піднявся там у грудні 2009 року.\n\nІз Севільї маршрут іде вгору Гвадалквівіром до Кордови з її Мескітою, ренесансної Убеди й Сьєрра-де-Касорла, де річка бере початок, а тоді повертає на південь до Альгамбри в Гранаді під снігами Сьєрра-Невади. Він перетинає Альпухарри на південному схилі Муласена, найвищої вершини материкової Іспанії, виходить до моря біля теплиць Альмерії й летить уздовж Коста-Тропікаль. Останні етапи йдуть на захід над білими селами: Сетеніль під скелями, Сахара під замком, Аркос на урвищі й Вехер на пагорбі, — і закінчуються біля Гібралтарської скелі, де злітна смуга перетинає вузький перешийок.\n\nГотуйтеся до контрольованого простору біля Севільї, Кордови, Гранади, Хереса й Гібралтару, високого рельєфу в Сьєрра-Неваді й горах Кадіса, літньої спеки, що погіршує набір висоти, і сильних східних чи західних вітрів у протоці."
+  },
+  "legs": [
+    {
+      "from": "LEMF",
+      "to": "LEJU",
+      "via": [
+        {
+          "name": { "en": "Monastery of La Rábida", "uk": "Монастир Ла-Рабіда" },
+          "lat": 37.2076,
+          "lon": -6.9262,
+          "q": "Q2580841"
+        },
+        {
+          "name": { "en": "El Rocío", "uk": "Ель-Росіо" },
+          "lat": 37.1314,
+          "lon": -6.4844
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Palos, La Rábida and El Rocío.** South of the field the Tinto and Odiel rivers meet in the estuary of Huelva. On the point between them stands the Franciscan monastery of La Rábida, where Columbus stayed before his first voyage, and just upriver lies Palos de la Frontera, from which he sailed in August 1492 and from which the flying boat *Plus Ultra* took off for Buenos Aires on 22 January 1926. East of the estuary come pine woods and strawberry fields, then El Rocío, a village of sandy streets and a white sanctuary on the edge of the Doñana marshes.\n\n*Navigation:* depart Mafe-Gibraleón to the south and follow the Odiel to La Rábida and Palos, keeping clear of the industrial area of Huelva. Turn east over the pine woods to El Rocío, staying north of the protected Doñana marshes, then north-east to La Juliana. Cruise 2,000 ft. La Juliana has an 885 m paved runway among farmland west of Seville.",
+        "uk": "**Етап 1 — Палос, Ла-Рабіда й Ель-Росіо.** На південь від аеродрому річки Тінто й Одьєль зливаються в естуарій Уельви. На мисі між ними стоїть францисканський монастир Ла-Рабіда, де Колумб зупинявся перед першою подорожжю, а трохи вище за течією — Палос-де-ла-Фронтера, звідки він вирушив у серпні 1492 року і звідки 22 січня 1926 року злетів до Буенос-Айреса летючий човен «Плюс Ультра». На схід від естуарію — соснові ліси й полуничні поля, далі Ель-Росіо, село з піщаними вулицями й білим святилищем на краю боліт Доньяни.\n\n*Навігація:* вилітайте з Мафе-Хібралеон на південь і йдіть уздовж Одьєлю до Ла-Рабіди й Палоса, обходячи промзону Уельви. Поверніть на схід над сосновими лісами до Ель-Росіо, тримаючись північніше від заповідних боліт Доньяни, далі на північний схід до Ла-Хуліани. Крейсерська висота 2000 футів. Ла-Хуліана має смугу з твердим покриттям 885 м серед полів на захід від Севільї."
+      }
+    },
+    {
+      "from": "LEJU",
+      "to": "LEBA",
+      "via": [
+        { "airport": "LE85", "action": "low-pass", "lat": 37.3518, "lon": -6.0148 },
+        {
+          "name": {
+            "en": "Seville Cathedral and the Giralda",
+            "uk": "Севільський собор і Хиральда"
+          },
+          "lat": 37.3861,
+          "lon": -5.9926
+        },
+        {
+          "name": { "en": "Écija", "uk": "Есіха" },
+          "lat": 37.5414,
+          "lon": -5.0825
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Tablada, Seville and Écija.** Tablada, on the right bank of the Guadalquivir south of Seville, is the city's historic airfield: from here the Breguet 19 *Jesús del Gran Poder* left for Brazil in March 1929. Beyond the river rises the Giralda, the minaret of the Almohad mosque that became the bell tower of one of the largest Gothic cathedrals in the world. North of the centre the white harp of the Alamillo bridge marks the island of La Cartuja, site of the 1992 World Expo, and east of the city lies San Pablo, where the Airbus A400M is assembled. The route then crosses the wide farmland of the Campiña to Écija, the town of Baroque church towers.\n\n*Navigation:* contact Seville before departure; make the low pass over Tablada only with clearance, then pass the cathedral at 1,500 ft or as cleared and leave the zone to the east along the A-4 motorway. Cruise 2,500 ft to Écija, then follow the Genil and the Guadalquivir to Córdoba, a 2,270 m paved runway south-west of the city.",
+        "uk": "**Етап 2 — Таблада, Севілья й Есіха.** Таблада на правому березі Гвадалквівіру на південь від Севільї — історичне летовище міста: звідси в березні 1929 року вирушив до Бразилії «Бреге 19» «Хесус дель Гран Подер». За річкою височіє Хиральда — мінарет мечеті Альмохадів, що став дзвіницею одного з найбільших готичних соборів світу. На північ від центру біла «арфа» мосту Аламільйо позначає острів Ла-Картуха, де 1992 року відбулася Всесвітня виставка, а на схід від міста лежить Сан-Пабло, де складають Airbus A400M. Далі маршрут перетинає широкі поля Кампіньї до Есіхи — міста барокових церковних веж.\n\n*Навігація:* зв’яжіться з Севільєю ще до вильоту; низький прохід над Табладою робіть лише з дозволу, потім пройдіть собор на 1500 футах або як дозволять і залишайте зону на схід уздовж автомагістралі A-4. Крейсерська висота 2500 футів до Есіхи, далі вздовж Хеніля й Гвадалквівіру до Кордови — смуга з твердим покриттям 2270 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "LEBA",
+      "to": "LEBE",
+      "via": [
+        {
+          "name": { "en": "Mosque–Cathedral of Córdoba", "uk": "Мечеть-собор Кордови" },
+          "lat": 37.8789,
+          "lon": -4.7794
+        },
+        {
+          "name": { "en": "Montoro", "uk": "Монторо" },
+          "lat": 38.025,
+          "lon": -4.383
+        },
+        {
+          "name": { "en": "Úbeda", "uk": "Убеда" },
+          "lat": 38.0133,
+          "lon": -3.3706
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Córdoba, Montoro and Úbeda.** Córdoba was the capital of the Umayyad caliphate of al-Andalus, and its Mezquita, a forest of striped arches with a cathedral built into its middle, stands by the Roman bridge over the Guadalquivir; the ruins of the caliphal city of Medina Azahara lie at the foot of the Sierra Morena to the west. Upstream, Montoro sits on a tight meander of the river, and beyond it begins the province of Jaén, a sea of olive groves in regular rows to every horizon. Úbeda, with its neighbour Baeza a World Heritage Site for their Renaissance squares and palaces, stands on a ridge above the valley.\n\n*Navigation:* leave Córdoba to the north-east over the city, at least 1,500 ft above it, and follow the Guadalquivir and the A-4 to Montoro and Andújar. Continue east over the olive groves to Úbeda, then north-east to Beas de Segura. Cruise 3,500 ft. Beas de Segura has a 1,466 m paved runway among olive hills, with the Sierra de Segura rising to the east.",
+        "uk": "**Етап 3 — Кордова, Монторо й Убеда.** Кордова була столицею Кордовського халіфату Омеядів в аль-Андалусі, і її Мескіта — ліс смугастих арок із собором, вбудованим у середину, — стоїть біля римського мосту через Гвадалквівір; руїни халіфського міста Медіна-Асаара лежать на захід, біля підніжжя Сьєрра-Морени. Вище за течією Монторо стоїть на крутій петлі річки, а за ним починається провінція Хаен — море оливкових гаїв рівними рядами до самого обрію. Убеда, разом із сусідньою Баесою внесена до Світової спадщини за ренесансні площі й палаци, стоїть на гребені над долиною.\n\n*Навігація:* вилітайте з Кордови на північний схід над містом, щонайменше 1500 футів над ним, і йдіть уздовж Гвадалквівіру й A-4 до Монторо й Андухара. Далі на схід над оливковими гаями до Убеди, тоді на північний схід до Беас-де-Сегура. Крейсерська висота 3500 футів. Беас-де-Сегура має смугу з твердим покриттям 1466 м серед оливкових пагорбів; на схід підіймається Сьєрра-де-Сегура."
+      }
+    },
+    {
+      "from": "LEBE",
+      "to": "XLE000R",
+      "via": [
+        {
+          "name": { "en": "Cazorla", "uk": "Касорла" },
+          "lat": 37.9147,
+          "lon": -3.0031
+        },
+        {
+          "name": { "en": "Alhambra", "uk": "Альгамбра" },
+          "lat": 37.1763,
+          "lon": -3.5882,
+          "q": "Q47476"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Cazorla and the Alhambra.** Cazorla lies at the foot of steep limestone cliffs, with the castle of La Yedra above its white houses. Behind it the forested Sierras de Cazorla, Segura y Las Villas form the largest protected area in Spain, where the Guadalquivir rises. South-west the route crosses high, dry plains and ranges to Granada. On its hill above the city stands the Alhambra, the palace-fortress of the Nasrid sultans, with the Generalife gardens beside it and the Palace of Charles V within its walls, and behind it the snow-capped Sierra Nevada. The leg ends on the farmland of the Vega south-west of the city.\n\n*Navigation:* fly south from Beas de Segura to Cazorla, then south-west, keeping the Sierra Mágina (2,167 m) well to the west, and over the hills north-east of Granada. Cruise 7,500 ft. Pass the Alhambra with clearance from Granada, stay clear of Granada Armilla air base, and land at Juan Espadafor, a 963 m paved runway on the Vega.",
+        "uk": "**Етап 4 — Касорла й Альгамбра.** Касорла лежить під крутими вапняковими скелями, над її білими будинками — замок Ла-Єдра. За нею лісисті Сьєрра-де-Касорла, Сегура-і-Лас-Вільяс — найбільша природоохоронна територія Іспанії, де бере початок Гвадалквівір. На південний захід маршрут перетинає високі сухі рівнини й хребти до Гранади. На пагорбі над містом стоїть Альгамбра, палац-фортеця насридських султанів, поруч — сади Хенераліфе, у мурах — палац Карла V, а за нею — засніжена Сьєрра-Невада. Етап закінчується серед полів Веги на південний захід від міста.\n\n*Навігація:* летіть на південь від Беас-де-Сегура до Касорли, далі на південний захід, залишаючи Сьєрра-Махіну (2167 м) далеко на заході, і над пагорбами на північний схід від Гранади. Крейсерська висота 7500 футів. Альгамбру проходьте з дозволу Гранади, обходьте авіабазу Гранада-Армілья й сідайте в Хуан-Еспадафор — смуга з твердим покриттям 963 м на Везі."
+      }
+    },
+    {
+      "from": "XLE000R",
+      "to": "XLE002Y",
+      "via": [
+        {
+          "name": { "en": "Pampaneira", "uk": "Пампанейра" },
+          "lat": 36.9403,
+          "lon": -3.3606
+        },
+        {
+          "name": { "en": "Trevélez", "uk": "Тревелес" },
+          "lat": 37.0,
+          "lon": -3.265
+        },
+        {
+          "name": { "en": "Laujar de Andarax", "uk": "Лаухар-де-Андарас" },
+          "lat": 36.995,
+          "lon": -2.89
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Alpujarras.** South of Granada the valley of Lecrín leads to Lanjarón, known for its mineral springs, and into the Alpujarras, the deep valleys on the southern side of the Sierra Nevada. In the Poqueira gorge the villages of Pampaneira, Bubión and Capileira cling to the slope, their white houses with flat grey roofs built in the Berber style. Trevélez, one of the highest villages in Spain, lies below Mulhacén (3,479 m), the highest peak of mainland Spain. Further east come Laujar de Andarax and the Andarax valley, and the leg ends below the Sierra de Los Filabres, where the domes of the Calar Alto observatory stand on the ridge.\n\n*Navigation:* fly south-east past Lanjarón, then east along the Alpujarras, keeping the main ridge of the Sierra Nevada well to the north and passing beside, never over, the high peaks. Cruise 8,500 ft and watch for mountain wave in westerly wind. Gérgal has a 908 m paved runway on high ground; the Tabernas desert lies to the east.",
+        "uk": "**Етап 5 — Альпухарри.** На південь від Гранади долина Лекрін веде до Ланхарона, відомого мінеральними джерелами, і в Альпухарри — глибокі долини на південному схилі Сьєрра-Невади. В ущелині Поквейра до схилу тулляться села Пампанейра, Бубіон і Капілейра — білі будинки з пласкими сірими дахами в берберському стилі. Тревелес, одне з найвищих сіл Іспанії, лежить під Муласеном (3479 м), найвищою вершиною материкової Іспанії. Далі на схід — Лаухар-де-Андарас і долина Андарасу, а етап закінчується під Сьєрра-де-Лос-Фільябрес, де на гребені біліють куполи обсерваторії Калар-Альто.\n\n*Навігація:* летіть на південний схід повз Ланхарон, далі на схід уздовж Альпухарр, залишаючи головний хребет Сьєрра-Невади далеко на півночі й минаючи високі вершини збоку, а не над ними. Крейсерська висота 8500 футів; за західного вітру зважайте на гірські хвилі. Хергаль має смугу з твердим покриттям 908 м на підвищенні; на схід лежить пустеля Табернас."
+      }
+    },
+    {
+      "from": "XLE002Y",
+      "to": "LE01",
+      "via": [
+        {
+          "name": { "en": "Alhama de Almería", "uk": "Альгама-де-Альмерія" },
+          "lat": 36.957,
+          "lon": -2.57
+        },
+        {
+          "name": { "en": "Greenhouses of El Ejido", "uk": "Теплиці Ель-Ехідо" },
+          "lat": 36.776,
+          "lon": -2.814
+        },
+        {
+          "name": { "en": "Salobreña Castle", "uk": "Замок Салобреньї" },
+          "lat": 36.745,
+          "lon": -3.587
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — El Ejido and the Costa Tropical.** South of Gérgal the Andarax valley runs down to the sea through Alhama de Almería. West of it, on the coastal plain of Dalías around El Ejido, plastic greenhouses cover the land almost without a gap, an area so large it stands out clearly in satellite images. Past Adra the mountains reach the sea, and the Costa Tropical begins, with avocado and mango orchards on the terraces. Salobreña rises as a white cone crowned by its Moorish castle beside the delta of the Guadalfeo. The leg ends inland, in the pine-covered Sierras de Tejeda, Almijara y Alhama.\n\n*Navigation:* follow the Andarax south to Alhama de Almería, then cross the eastern slopes of the Sierra de Gádor, keeping its summit (2,236 m) to the west, to El Ejido. Follow the coast west over Adra and Motril to Salobreña at 3,500 ft, then climb to 7,500 ft heading north-west over the mountains. La Resinera has a 1,079 m paved runway among wooded hills; expect turbulence.",
+        "uk": "**Етап 6 — Ель-Ехідо й Коста-Тропікаль.** На південь від Хергаля долина Андарасу спускається до моря через Альгама-де-Альмерія. На захід від неї, на прибережній рівнині Даліас довкола Ель-Ехідо, пластикові теплиці вкривають землю майже суцільно — так широко, що їх чітко видно на супутникових знімках. За Адрою гори підходять до моря й починається Коста-Тропікаль з авокадовими й манговими садами на терасах. Салобренья здіймається білим конусом, увінчаним маврським замком, біля дельти Гвадальфео. Етап закінчується в глибині суходолу, серед вкритих сосною гір Сьєрра-де-Техеда, Альміхара-і-Альгама.\n\n*Навігація:* ідіть уздовж Андарасу на південь до Альгама-де-Альмерія, далі через східні схили Сьєрра-де-Гадор, залишаючи її вершину (2236 м) на заході, до Ель-Ехідо. Узбережжям летіть на захід через Адру й Мотріль до Салобреньї на 3500 футах, тоді наберіть 7500 футів курсом на північний захід над горами. Ла-Ресінера має смугу з твердим покриттям 1079 м серед лісистих пагорбів; зважайте на турбулентність."
+      }
+    },
+    {
+      "from": "LE01",
+      "to": "LEJR",
+      "via": [
+        {
+          "name": { "en": "Alhama de Granada", "uk": "Альгама-де-Гранада" },
+          "lat": 37.0067,
+          "lon": -3.9886
+        },
+        {
+          "name": { "en": "Setenil de las Bodegas", "uk": "Сетеніль-де-лас-Бодегас" },
+          "lat": 36.8625,
+          "lon": -5.1806
+        },
+        {
+          "name": { "en": "Arcos de la Frontera", "uk": "Аркос-де-ла-Фронтера" },
+          "lat": 36.7505,
+          "lon": -5.8064
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The white villages.** Alhama de Granada, named after its hot springs, stands on the rim of a deep gorge. West of it the route passes north of La Maroma and over the karst plateau of El Torcal near Antequera. Setenil de las Bodegas, 6 NM north of Ronda, is built into the gorge of the river Trejo, with houses under great overhanging rocks. Then come the classic white villages of the Sierra de Grazalema: Olvera to the north, Zahara de la Sierra below its castle above a turquoise reservoir, Grazalema to the south. The leg ends at Arcos de la Frontera, whose houses and churches line a sheer cliff above the Guadalete, and the sherry country of Jerez.\n\n*Navigation:* fly north-west to Alhama, then west, keeping La Maroma (2,066 m) to the south, past Antequera to Setenil. Continue west over Zahara, keeping the peaks of the Sierra de Grazalema to the south, and follow the Guadalete to Arcos. Cruise 6,500 ft, descending to 3,000 ft after Zahara. Jerez has a 2,307 m paved runway north-east of the city; contact Jerez early.",
+        "uk": "**Етап 7 — Білі села.** Альгама-де-Гранада, названа за гарячими джерелами, стоїть на краю глибокої ущелини. Далі на захід маршрут минає північніше від Ла-Мароми й іде над карстовим плато Ель-Торкаль біля Антекери. Сетеніль-де-лас-Бодегас, за 6 миль на північ від Ронди, вбудований в ущелину річки Трехо — будинки стоять під величезними нависними скелями. Потім ідуть класичні білі села Сьєрра-де-Грасалема: Ольвера на півночі, Сахара-де-ла-Сьєрра під замком над бірюзовим водосховищем, Грасалема на півдні. Етап закінчується в Аркос-де-ла-Фронтера, чиї будинки й церкви вишикувалися на прямовисному урвищі над Гвадалете, і в хересному краї Хереса.\n\n*Навігація:* летіть на північний захід до Альгами, далі на захід, залишаючи Ла-Марому (2066 м) на півдні, повз Антекеру до Сетеніля. Продовжуйте на захід над Сахарою, залишаючи вершини Сьєрра-де-Грасалема на півдні, і йдіть уздовж Гвадалете до Аркоса. Крейсерська висота 6500 футів, після Сахари знижуйтеся до 3000. Херес має смугу з твердим покриттям 2307 м на північний схід від міста; виходьте на зв’язок із Хересом заздалегідь."
+      }
+    },
+    {
+      "from": "LEJR",
+      "to": "LXGB",
+      "via": [
+        {
+          "name": { "en": "Medina Sidonia", "uk": "Медіна-Сідонія" },
+          "lat": 36.457,
+          "lon": -5.927
+        },
+        {
+          "name": { "en": "Vejer de la Frontera", "uk": "Вехер-де-ла-Фронтера" },
+          "lat": 36.252,
+          "lon": -5.966
+        },
+        {
+          "name": { "en": "Castellar de la Frontera", "uk": "Кастельяр-де-ла-Фронтера" },
+          "lat": 36.318,
+          "lon": -5.453
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Medina Sidonia, Vejer and Gibraltar.** South of Jerez the vineyards give way to pasture where fighting bulls graze, and Medina Sidonia crowns a lone hill. Vejer de la Frontera, a tight maze of white houses on a hilltop above the Barbate, looks towards Cape Trafalgar and the Atlantic. East of it the cork oaks of Los Alcornocales cover the hills, and the old village of Castellar de la Frontera sits inside the walls of its castle above a reservoir. Then the Bay of Algeciras opens with the Rock of Gibraltar, 426 m high, across it. Gibraltar's runway crosses the narrow isthmus and runs out into the bay on reclaimed land; for decades the main road into the town crossed it.\n\n*Navigation:* fly south from Jerez to Medina Sidonia and Vejer, then east over Los Alcornocales to Castellar at 4,500 ft. Contact Gibraltar early and follow its instructions for the bay. The 1,763 m runway is short for its traffic; in an easterly Levante wind cloud forms on the Rock and the approach is turbulent.",
+        "uk": "**Етап 8 — Медіна-Сідонія, Вехер і Гібралтар.** На південь від Хереса виноградники змінюються пасовищами, де пасуться бойові бики, а Медіна-Сідонія вінчає самотній пагорб. Вехер-де-ла-Фронтера, тісний лабіринт білих будинків на вершині над річкою Барбате, дивиться на мис Трафальгар і Атлантику. На схід від нього пагорби вкривають коркові дуби Лос-Алькорнокалес, а старе село Кастельяр-де-ла-Фронтера стоїть у мурах свого замку над водосховищем. Далі відкривається Альхесіраська затока, а за нею — Гібралтарська скеля заввишки 426 м. Злітна смуга Гібралтару перетинає вузький перешийок і виходить у затоку на намитому ґрунті; десятиліттями головна дорога до міста перетинала її.\n\n*Навігація:* летіть на південь від Хереса до Медіна-Сідонії й Вехера, далі на схід над Лос-Алькорнокалес до Кастельяра на 4500 футах. Заздалегідь зв’яжіться з Гібралтаром і виконуйте його вказівки над затокою. Смуга 1763 м коротка для такого руху; за східного вітру леванте на скелі збирається хмара, а на заході на посадку турбулентно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Plus_Ultra_(aircraft)",
+    "https://www.defensa.com/aeronautica-y-espacio/cumplen-91-anos-vuelo-jesus-gran-poder",
+    "https://en.wikipedia.org/wiki/Breguet_19",
+    "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+  ]
+}
