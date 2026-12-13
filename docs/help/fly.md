@@ -14,8 +14,10 @@ The tour you are flying, the next leg, and the link to X-Plane.
 - **The next leg** in large type: from and to, distance, magnetic course,
   flight time and the alternates with their distance and bearing.
 - **Fly this leg** puts your aircraft at the departure in X-Plane, at a
-  parking spot that suits it, at the planned time, with real weather and
-  the flight plan loaded in the FMS/GPS. It needs X-Plane running with
+  parking spot that suits it (the first parking spot, or the first
+  runway, when none is suggested; you can choose another), at the
+  planned time, with real weather and the flight plan loaded in the
+  FMS/GPS. It needs X-Plane running with
   the app's plugin. While a flight is under way (the aircraft taxies,
   flies or rolls out after landing) it warns first: the new flight would
   end that one, recorded as broken off, so it starts only when you tick
