@@ -1096,11 +1096,11 @@
       "hint": "Seattle to San Diego along the Pacific coast: Olympic, Oregon coast, Redwoods, Golden Gate, Big Sur"
     },
     {
-      "id": "world-vfr-us-southwest-parks",
+      "id": "world-vfr-us-yellowstone-rockies",
       "region": "north-america",
       "countries": ["US"],
       "theme": true,
-      "hint": "National parks of the Southwest: Grand Canyon, Monument Valley, Zion, Bryce, Arches, Mesa Verde"
+      "hint": "Northern Rockies: Yellowstone, Grand Teton, Glacier National Park, Devils Tower, Mount Rushmore (the Colorado Plateau parks are already the world-vfr-us tour)"
     },
     {
       "id": "world-vfr-us-new-england",
@@ -1121,7 +1121,7 @@
       "region": "north-america",
       "countries": ["US"],
       "theme": true,
-      "hint": "Florida: Kitty Hawk-era seaplane history, Cape Canaveral, Everglades, the Keys to Key West"
+      "hint": "Florida: the St. Petersburg–Tampa Airboat Line of 1914 (first scheduled airline), Cape Canaveral, Everglades, the Keys to Key West"
     },
     {
       "id": "world-vfr-us-mississippi",
