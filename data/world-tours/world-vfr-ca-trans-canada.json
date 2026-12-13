@@ -1,0 +1,1047 @@
+{
+  "id": "world-vfr-ca-trans-canada",
+  "countries": ["CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Canada: The Trans-Canada Highway from St. John's to Victoria",
+    "uk": "Канада: Трансканадським шосе від Сент-Джонса до Вікторії"
+  },
+  "summary": {
+    "en": "Forty-seven legs along the Trans-Canada Highway from Mile 0 in St. John's to Mile 0 in Victoria: Newfoundland, the Silver Dart's Baddeck, the Saint John River, the St. Lawrence, the Ottawa Valley, Lake Superior, the prairies, the Rockies, Rogers Pass and the Fraser Canyon.",
+    "uk": "Сорок сім етапів уздовж Трансканадського шосе від нульової милі в Сент-Джонсі до нульової милі у Вікторії: Ньюфаундленд, Беддек «Срібної стріли», річка Сент-Джон, Святий Лаврентій, долина Оттави, Верхнє озеро, прерії, Скелясті гори, перевал Роджерс і каньйон Фрейзера."
+  },
+  "story": {
+    "en": "The Trans-Canada Highway runs some 7,000 km from St. John's on the Atlantic to Victoria on the Pacific, one of the longest national highways in the world. It was officially opened at Rogers Pass in 1962, and both ends are marked Mile 0. This long tour follows it across all ten provinces of its route, landing at small airfields along the way.\n\nThe road and the airway grew up side by side. In October 1920 the Air Board flew the first trans-Canada flight, a relay of aircraft from Dartmouth in Nova Scotia to the Vancouver area that took about ten days. In the 1930s the government built the Trans-Canada Airway, a chain of airfields and radio ranges across the country; on 30 July 1937 the transport minister C. D. Howe flew from Montreal to Vancouver between dawn and dusk to prove it, and on 1 April 1939 Trans-Canada Air Lines began transcontinental passenger service.\n\nThe route itself is a lesson in aviation history. It starts in St. John's, where Alcock and Brown took off in 1919 for the first non-stop Atlantic crossing, passes Harbour Grace, Gander and the flying-boat harbour of Botwood, and crosses the Cabot Strait to Baddeck, where the Silver Dart made the first powered flight in Canada in 1909. In Quebec and Ontario it passes Saint-Hubert, the aviation museum at Rockcliffe and Sault Ste. Marie, the home of the Ontario Provincial Air Service and of the bushplane museum. Thunder Bay built Hurricanes in the Second World War; Winnipeg saw the birth of Western Canada Airways; Brandon and the prairie towns trained Commonwealth aircrew; Moose Jaw is home to the Snowbirds.\n\nThe last part crosses the Rockies at the Kicking Horse Pass, the Selkirks at Rogers Pass and the Coast Mountains through the Fraser Canyon. Expect long distances between fields in northern Ontario, two over-water crossings, mountain flying in the west and changeable weather on both coasts; fly the mountain legs only in good conditions.",
+    "uk": "Трансканадське шосе тягнеться приблизно на 7000 км від Сент-Джонса на Атлантиці до Вікторії на Тихому океані — це одна з найдовших національних автодоріг світу. Його офіційно відкрили на перевалі Роджерс 1962 року, а обидва кінці позначені нульовою милею. Цей довгий тур іде ним через усі десять провінцій на його шляху з посадками на невеликих аеродромах.\n\nДорога й повітряна траса росли поруч. У жовтні 1920 року Повітряна рада здійснила перший трансканадський переліт — естафету літаків від Дартмута в Новій Шотландії до околиць Ванкувера, яка тривала близько десяти днів. У 1930-х уряд збудував Трансканадську повітряну трасу — ланцюг аеродромів і радіомаяків через усю країну; 30 липня 1937 року міністр транспорту К. Д. Гау пролетів із Монреаля до Ванкувера від світанку до смеркання, щоб довести її готовність, а 1 квітня 1939 року Trans-Canada Air Lines почали трансконтинентальні пасажирські рейси.\n\nСам маршрут — урок історії авіації. Він починається в Сент-Джонсі, звідки 1919 року Алкок і Браун вирушили в перший безпосадковий переліт через Атлантику, минає Гарбор-Грейс, Гандер і гавань літаючих човнів Ботвуд і перетинає протоку Кабота до Беддека, де 1909 року «Срібна стріла» здійснила перший у Канаді політ літака з двигуном. У Квебеку й Онтаріо він проходить повз Сент-Юбер, авіамузей у Рокліффі й Су-Сент-Марі — дім Провінційної авіаслужби Онтаріо й музею бушових літаків. Тандер-Бей у Другу світову будував «Гаррікейни»; у Вінніпезі народилися Western Canada Airways; Брандон і містечка прерій готували екіпажі Співдружності; Мус-Джо — дім «Сноубердз».\n\nОстання частина перетинає Скелясті гори на перевалі Кікінг-Горс, хребет Селкерк на перевалі Роджерс і Берегові гори каньйоном Фрейзера. Готуйтеся до великих відстаней між аеродромами в північному Онтаріо, двох перельотів над водою, гірських польотів на заході й мінливої погоди на обох узбережжях; гірські етапи летіть лише в добрих умовах."
+  },
+  "legs": [
+    {
+      "from": "CYYT",
+      "to": "CCZ3",
+      "via": [
+        {
+          "name": {
+            "en": "Harbour Grace airstrip",
+            "uk": "Злітна смуга Гарбор-Грейс"
+          },
+          "lat": 47.6857,
+          "lon": -53.2625
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — St. John's, Conception Bay and Harbour Grace.** The Trans-Canada Highway begins at Mile 0 beside St. John's City Hall, and so does this tour. The city climbs the hills around its narrow harbour below Signal Hill; somewhere on its western edge lay Lester's Field, from which John Alcock and Arthur Whitten Brown took off on 14 June 1919 in a Vickers Vimy and landed in Ireland the next morning, the first non-stop flight across the Atlantic. Across Conception Bay lies Harbour Grace, whose grass strip saw many early transatlantic attempts; Amelia Earhart left from it on 20 May 1932 for her solo crossing. Beyond, the route crosses the isthmus of Avalon to Trinity Bay.\n\n*Navigation:* depart St. John's to the west, clear of the control zone, and cross Conception Bay to Harbour Grace, the strip on the hill above the town. Then head north-west over the barrens to Clarenville at the head of Trinity Bay. Cruise 2,500 ft. Clarenville has a 1,200 m paved runway; expect fog and low cloud along this coast.",
+        "uk": "**Етап 1 — Сент-Джонс, затока Консепшн і Гарбор-Грейс.** Трансканадське шосе починається з нульової милі біля мерії Сент-Джонса, і з неї ж починається цей тур. Місто збігає пагорбами до вузької гавані під Сигнальним пагорбом; на його західній околиці було поле Лестера, звідки 14 червня 1919 року Джон Алкок і Артур Віттен Браун злетіли на «Віккерс Вімі» й наступного ранку сіли в Ірландії — перший безпосадковий переліт через Атлантику. За затокою Консепшн лежить Гарбор-Грейс: з його трав'яної смуги стартувало чимало ранніх спроб перетнути океан, а 20 травня 1932 року звідти вирушила в одиночний переліт Амелія Ергарт. Далі маршрут перетинає перешийок Авалону до затоки Трініті.\n\n*Навігація:* вилітайте із Сент-Джонса на захід, оминаючи контрольовану зону, і перетніть затоку Консепшн до Гарбор-Грейса — смуга на пагорбі над містечком. Далі на північний захід над пустищами до Кларенвілла в глибині затоки Трініті. Крейсерська висота 2500 футів. У Кларенвіллі смуга з твердим покриттям завдовжки 1200 м; на цьому узбережжі часті тумани й низька хмарність."
+      }
+    },
+    {
+      "from": "CCZ3",
+      "to": "CYQX",
+      "via": [
+        {
+          "name": {
+            "en": "Terra Nova National Park",
+            "uk": "Національний парк Терра-Нова"
+          },
+          "lat": 48.5306,
+          "lon": -53.9281,
+          "q": "Q1422693"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Terra Nova and Gander.** North of Clarenville the highway runs through Terra Nova National Park, a fjord-cut shore of Bonavista Bay with spruce forest, ponds and long sounds reaching inland. Then comes the plateau of central Newfoundland and Gander, built in the late 1930s as a land base for transatlantic flying. In the Second World War thousands of bombers were ferried from here to Britain, and for decades piston airliners stopped at Gander to refuel before or after the ocean crossing. On 11 September 2001 dozens of diverted transatlantic airliners landed here, and the town took in their passengers.\n\n*Navigation:* follow the Trans-Canada Highway north through Terra Nova, keeping the coast of Bonavista Bay on the right, then north-west over the forest to Gander. Cruise 2,500 ft. Gander is a large airport with long paved runways and a control zone; call early. The small aviation museum stands beside the highway in town.",
+        "uk": "**Етап 2 — Терра-Нова і Гандер.** На північ від Кларенвілла шосе йде через національний парк Терра-Нова — порізаний фіордами берег затоки Бонавіста з ялиновим лісом, ставками й довгими протоками, що врізаються в сушу. Далі — плато центрального Ньюфаундленду і Гандер, збудований наприкінці 1930-х як сухопутна база трансатлантичних перельотів. У Другу світову звідси до Британії перегнали тисячі бомбардувальників, а десятиліттями поршневі лайнери сідали в Гандері на дозаправку перед перетином океану або після нього. 11 вересня 2001 року тут сіли десятки перенаправлених трансатлантичних лайнерів, і містечко прихистило їхніх пасажирів.\n\n*Навігація:* ідіть уздовж Трансканадського шосе на північ через Терра-Нову, тримаючи берег затоки Бонавіста праворуч, тоді на північний захід над лісом до Гандера. Крейсерська висота 2500 футів. Гандер — великий аеропорт із довгими смугами й контрольованою зоною; виходьте на зв'язок заздалегідь. Невеликий авіамузей стоїть біля шосе в місті."
+      }
+    },
+    {
+      "from": "CYQX",
+      "to": "CCP2",
+      "via": [
+        {
+          "name": {
+            "en": "Gander River",
+            "uk": "Річка Гандер"
+          },
+          "lat": 49.1,
+          "lon": -54.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Gander River to Botwood.** A short hop over the forest of central Newfoundland, crossing the Gander River as it winds north to the sea, to the Bay of Exploits. On its shore lies Botwood, which before the war was chosen as the Newfoundland base for transatlantic flying boats. In July 1937 survey flights by Imperial Airways and Pan American flying boats called here, and during the war the harbour served as a flying-boat base. From the air the long sheltered inlet shows why: calm water, deep enough and protected from the Atlantic swell.\n\n*Navigation:* head north-west from Gander, cross the Gander River and continue to the Bay of Exploits. Cruise 2,500 ft. Exploits Valley airport lies inland of Botwood with a 1,200 m paved runway; the town and its harbour are a few miles to the north.",
+        "uk": "**Етап 3 — від річки Гандер до Ботвуда.** Короткий переліт над лісами центрального Ньюфаундленду через річку Гандер, що в'ється на північ до моря, до затоки Експлойтс. На її березі лежить Ботвуд, який перед війною обрали ньюфаундлендською базою трансатлантичних літаючих човнів. У липні 1937 року сюди заходили в розвідувальних рейсах літаючі човни Imperial Airways і Pan American, а під час війни гавань була базою гідроавіації. З повітря видно чому: довга захищена затока зі спокійною водою, досить глибока й прикрита від атлантичних хвиль.\n\n*Навігація:* беріть на північний захід від Гандера, перетніть річку Гандер і летіть до затоки Експлойтс. Крейсерська висота 2500 футів. Аеропорт Експлойтс-Веллі лежить углибині суходолу від Ботвуда, смуга з твердим покриттям завдовжки 1200 м; містечко з гаванню — за кілька миль на північ."
+      }
+    },
+    {
+      "from": "CCP2",
+      "to": "CYDF",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Falls-Windsor",
+            "uk": "Гранд-Фолс-Віндзор"
+          },
+          "lat": 48.935,
+          "lon": -55.665
+        },
+        {
+          "name": {
+            "en": "Grand Lake",
+            "uk": "Гранд-Лейк"
+          },
+          "lat": 48.98,
+          "lon": -57.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Exploits River to Deer Lake.** Westward the route follows the Exploits River, the longest in Newfoundland, to Grand Falls-Windsor, a paper-mill town that grew around the falls of the river. Then the highway and the old railway cross a wide, almost empty interior of bog, pond and black spruce. Ahead the land rises to the Long Range Mountains, and Grand Lake, one of the largest lakes on the island, points the way to Deer Lake. To the north, on a clear day, the flat-topped massif of Gros Morne in its national park can be seen.\n\n*Navigation:* follow the Exploits River and the Trans-Canada Highway west past Grand Falls-Windsor, then the highway across the interior to the eastern end of Grand Lake and on to Deer Lake. Cruise 2,500 ft; the interior has few landmarks besides the road. Deer Lake has a long paved runway and scheduled traffic.",
+        "uk": "**Етап 4 — річкою Експлойтс до Дір-Лейка.** На захід маршрут іде вздовж Експлойтсу, найдовшої річки Ньюфаундленду, до Гранд-Фолс-Віндзора — містечка паперової фабрики, що виросло біля водоспадів. Далі шосе й стара залізниця перетинають широку, майже безлюдну глибинку з боліт, ставків і чорної ялини. Попереду земля піднімається до гір Лонг-Рейндж, а Гранд-Лейк, одне з найбільших озер острова, вказує шлях до Дір-Лейка. На півночі в ясну погоду видно пласковерхий масив Грос-Морн у національному парку.\n\n*Навігація:* ідіть на захід уздовж річки Експлойтс і Трансканадського шосе повз Гранд-Фолс-Віндзор, далі шосе через глибинку до східного краю Гранд-Лейка й до Дір-Лейка. Крейсерська висота 2500 футів; у глибинці, крім дороги, орієнтирів мало. У Дір-Лейку довга смуга з твердим покриттям і регулярні рейси."
+      }
+    },
+    {
+      "from": "CYDF",
+      "to": "CDA5",
+      "via": [
+        {
+          "name": {
+            "en": "Corner Brook",
+            "uk": "Корнер-Брук"
+          },
+          "lat": 48.95,
+          "lon": -57.95
+        },
+        {
+          "name": {
+            "en": "Stephenville",
+            "uk": "Стівенвілл"
+          },
+          "lat": 48.55,
+          "lon": -58.57
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Humber Valley, Corner Brook and Stephenville.** The Humber River leads down from Deer Lake through a steep valley to Corner Brook, the paper-mill city at the head of the Bay of Islands. The highway then climbs over the hills to St. George's Bay and Stephenville, where the United States built Ernest Harmon Air Force Base during the Second World War; it closed in 1966 and the long runway became a civil airport. South of it the Long Range Mountains run along the coast to the green, sheltered Codroy Valley near the island's south-western tip.\n\n*Navigation:* follow the Humber valley to Corner Brook, then the highway south-west to Stephenville and along the foot of the Long Range Mountains to the Codroy Valley. Cruise 3,500 ft, keeping the mountains on the left. St. Andrews in the Codroy Valley has a 900 m paved runway; strong winds funnel down from the mountains here, and the Wreckhouse area north of it is known for them.",
+        "uk": "**Етап 5 — долина Гамбер, Корнер-Брук і Стівенвілл.** Річка Гамбер веде від Дір-Лейка крутою долиною до Корнер-Брука, міста паперової фабрики в глибині затоки Бей-оф-Айлендс. Далі шосе піднімається пагорбами до затоки Сент-Джордж і Стівенвілла, де США під час Другої світової збудували авіабазу Ернест-Гармон; її закрили 1966 року, а довга смуга стала цивільним аеропортом. На південь від нього гори Лонг-Рейндж тягнуться вздовж узбережжя до зеленої захищеної долини Кодрой біля південно-західного краю острова.\n\n*Навігація:* ідіть долиною Гамбер до Корнер-Брука, далі шосе на південний захід до Стівенвілла і попід горами Лонг-Рейндж до долини Кодрой. Крейсерська висота 3500 футів, гори ліворуч. У Сент-Ендрюсі в долині Кодрой смуга з твердим покриттям завдовжки 900 м; з гір тут спадають сильні вітри, особливо в районі Рекгаус на північ від аеродрому."
+      }
+    },
+    {
+      "from": "CDA5",
+      "to": "XCYCDW2",
+      "via": [
+        {
+          "name": {
+            "en": "Cabot Strait",
+            "uk": "Протока Кабота"
+          },
+          "lat": 47.15,
+          "lon": -59.75
+        },
+        {
+          "name": {
+            "en": "North Sydney",
+            "uk": "Норт-Сідні"
+          },
+          "lat": 46.21,
+          "lon": -60.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Across the Cabot Strait to Baddeck.** The highway crosses the Cabot Strait by ferry from Port aux Basques to North Sydney; this leg follows the ferry route. The open-water part is roughly 50 NM, and Cape Breton Island rises ahead. Baddeck, on the shore of the great salt-water Bras d'Or Lake, is one of the most important places in Canadian aviation. Alexander Graham Bell had his summer estate here, and his Aerial Experiment Association built the Silver Dart, which J. A. D. McCurdy flew from the ice of Baddeck Bay on 23 February 1909, the first powered flight in Canada.\n\n*Navigation:* from the Codroy Valley head south over the Cabot Strait to North Sydney, then south-west along the Bras d'Or to Baddeck. Climb to at least 5,500 ft for the crossing, carry flotation gear and fly it only in good weather; then descend to 2,500 ft over Cape Breton. Baddeck's strip is grass, about 900 m; the Alexander Graham Bell museum stands on the point by the town.",
+        "uk": "**Етап 6 — через протоку Кабота до Беддека.** Шосе перетинає протоку Кабота поромом від Порт-о-Баска до Норт-Сідні; цей етап іде маршрутом порому. Відкрита вода — приблизно 50 миль, а попереду здіймається острів Кейп-Бретон. Беддек на березі великого солоного озера Бра-д'Ор — одне з найважливіших місць канадської авіації. Тут була літня садиба Александера Грейама Белла, а його Асоціація повітряних експериментів збудувала «Срібну стрілу» (Silver Dart), на якій Дж. А. Д. Маккерді 23 лютого 1909 року злетів із криги затоки Беддек — це був перший політ літака з двигуном у Канаді.\n\n*Навігація:* з долини Кодрой беріть на південь через протоку Кабота до Норт-Сідні, далі на південний захід уздовж Бра-д'Ору до Беддека. Для перетину наберіть щонайменше 5500 футів, майте рятувальні засоби й летіть лише в добру погоду; над Кейп-Бретоном знижуйтеся до 2500 футів. Смуга в Беддеку трав'яна, близько 900 м; музей Александера Грейама Белла стоїть на мисі біля містечка."
+      }
+    },
+    {
+      "from": "XCYCDW2",
+      "to": "CYPD",
+      "via": [
+        {
+          "name": {
+            "en": "Bras d'Or Lake",
+            "uk": "Озеро Бра-д'Ор"
+          },
+          "lat": 45.95,
+          "lon": -60.95
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Bras d'Or Lake to the Strait of Canso.** South of Baddeck the Bras d'Or Lake spreads out in a maze of arms, islands and narrow channels, almost cutting Cape Breton Island in two. The highway runs along its western shore through farmland and woods to the Strait of Canso, which separates Cape Breton from mainland Nova Scotia. The rock-filled Canso Causeway, opened in 1955, carries the road and the railway across it, and the town of Port Hawkesbury lies at its island end.\n\n*Navigation:* fly south-west over the Bras d'Or Lake, then follow the Trans-Canada Highway to the Strait of Canso. Cruise 2,500 ft. Port Hawkesbury airport is on the hill east of the town with a 1,500 m paved runway.",
+        "uk": "**Етап 7 — озеро Бра-д'Ор і протока Кансо.** На південь від Беддека озеро Бра-д'Ор розходиться лабіринтом рукавів, островів і вузьких проток, майже розрізаючи Кейп-Бретон навпіл. Шосе йде його західним берегом серед полів і лісів до протоки Кансо, що відділяє Кейп-Бретон від материкової Нової Шотландії. Через неї перекинута кам'яна дамба Кансо, відкрита 1955 року, по якій ідуть дорога й залізниця, а на острівному кінці лежить містечко Порт-Гоксбері.\n\n*Навігація:* летіть на південний захід над озером Бра-д'Ор, далі вздовж Трансканадського шосе до протоки Кансо. Крейсерська висота 2500 футів. Аеропорт Порт-Гоксбері — на пагорбі на схід від міста, смуга з твердим покриттям завдовжки 1500 м."
+      }
+    },
+    {
+      "from": "CYPD",
+      "to": "CCQ3",
+      "via": [
+        {
+          "name": {
+            "en": "Canso Causeway",
+            "uk": "Дамба Кансо"
+          },
+          "lat": 45.646,
+          "lon": -61.414
+        },
+        {
+          "name": {
+            "en": "Antigonish",
+            "uk": "Антигоніш"
+          },
+          "lat": 45.62,
+          "lon": -61.99
+        },
+        {
+          "name": {
+            "en": "New Glasgow",
+            "uk": "Нью-Глазго"
+          },
+          "lat": 45.59,
+          "lon": -62.65
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Antigonish, Pictou County and Truro.** The leg starts over the Canso Causeway and follows the highway across northern Nova Scotia: the cathedral town of Antigonish with its university, the old coal and steel towns of New Glasgow and Stellarton in Pictou County, and the gentle Cobequid Hills. It ends at Debert near Truro, a wartime airfield built for the Royal Canadian Air Force; in the Second World War it was home to an operational training unit that prepared aircrews for the Atlantic and for Coastal Command.\n\n*Navigation:* cross the Canso Causeway westbound and follow the Trans-Canada Highway via Antigonish and New Glasgow, then south-west over the hills to Truro. Cruise 2,500 ft, 1,500 ft above the towns. Debert has a 1,500 m paved runway from its wartime layout, a few miles west of Truro.",
+        "uk": "**Етап 8 — Антигоніш, округ Пікту і Труро.** Етап починається над дамбою Кансо й іде шосе через північ Нової Шотландії: соборне містечко Антигоніш з університетом, старі вугільні й сталеливарні міста Нью-Глазго і Стеллартон в окрузі Пікту та пологі пагорби Кобекуїд. Закінчується він у Деберті біля Труро — аеродромі воєнного часу, збудованому для Королівських ВПС Канади; у Другу світову тут працював навчальний підрозділ, що готував екіпажі для Атлантики й Берегового командування.\n\n*Навігація:* перетніть дамбу Кансо на захід і йдіть уздовж Трансканадського шосе через Антигоніш і Нью-Глазго, далі на південний захід через пагорби до Труро. Крейсерська висота 2500 футів, 1500 футів над містами. У Деберті смуга з твердим покриттям завдовжки 1500 м, збережена з воєнних часів, за кілька миль на захід від Труро."
+      }
+    },
+    {
+      "from": "CCQ3",
+      "to": "CCG4",
+      "via": [
+        {
+          "name": {
+            "en": "Amherst and the Tantramar Marshes",
+            "uk": "Амгерст і болота Тантрамар"
+          },
+          "lat": 45.84,
+          "lon": -64.22
+        },
+        {
+          "name": {
+            "en": "Fort Beauséjour",
+            "uk": "Форт Бозежур"
+          },
+          "lat": 45.8642,
+          "lon": -64.2914
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Cobequid Pass and the Isthmus of Chignecto.** West of Truro the highway climbs through the Cobequid Hills and comes down to Amherst and the Isthmus of Chignecto, the narrow neck of land that joins Nova Scotia to the rest of Canada. Here lie the Tantramar Marshes, wide salt meadows reclaimed with dykes by the Acadians from the tides of the Bay of Fundy, and the star-shaped earthworks of Fort Beauséjour on the ridge above them. Beyond, the land opens towards Moncton on the Petitcodiac River.\n\n*Navigation:* follow the highway west over the Cobequid Hills to Amherst, cross the marshes past Fort Beauséjour into New Brunswick and continue to Moncton. Cruise 2,500 ft; stay clear of the Moncton control zone. McEwen is a small field north of the city with a 1,000 m paved runway.",
+        "uk": "**Етап 9 — перевал Кобекуїд і перешийок Шиньєкто.** На захід від Труро шосе піднімається пагорбами Кобекуїд і спускається до Амгерста й перешийка Шиньєкто — вузької смуги суходолу, що з'єднує Нову Шотландію з рештою Канади. Тут лежать болота Тантрамар — широкі солоні луки, які акадійці дамбами відвоювали в припливів затоки Фанді, — і зіркоподібні земляні вали форту Бозежур на гребені над ними. Далі земля відкривається до Монктона на річці Петікодіак.\n\n*Навігація:* ідіть шосе на захід через пагорби Кобекуїд до Амгерста, перетніть болота повз форт Бозежур у Нью-Брансвік і летіть до Монктона. Крейсерська висота 2500 футів; оминайте контрольовану зону Монктона. Мак-Юен — невеликий аеродром на північ від міста, смуга з твердим покриттям завдовжки 1000 м."
+      }
+    },
+    {
+      "from": "CCG4",
+      "to": "CYFC",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Lake (New Brunswick)",
+            "uk": "Гранд-Лейк (Нью-Брансвік)"
+          },
+          "lat": 45.95,
+          "lon": -66
+        },
+        {
+          "name": {
+            "en": "Jemseg",
+            "uk": "Джемсег"
+          },
+          "lat": 45.83,
+          "lon": -66.12
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Across New Brunswick to the Saint John River.** From Moncton the Trans-Canada Highway cuts west across the forested middle of New Brunswick, through low rolling country with farms along the rivers. It meets the Saint John River system at Grand Lake, the largest lake in the province, and the village of Jemseg, then follows the wide river upstream to Fredericton, the provincial capital, with its elm-shaded streets, the Legislative Building and Christ Church Cathedral on the riverbank.\n\n*Navigation:* fly west from Moncton along the highway to the southern end of Grand Lake and Jemseg, then follow the Saint John River north-west to Fredericton. Cruise 2,500 ft. Fredericton airport lies south-east of the city with long paved runways and a control zone; contact the tower early.",
+        "uk": "**Етап 10 — через Нью-Брансвік до річки Сент-Джон.** Від Монктона Трансканадське шосе прорізає на захід лісисту середину Нью-Брансвіку — низький хвилястий край із фермами вздовж річок. Воно виходить до системи річки Сент-Джон біля Гранд-Лейка, найбільшого озера провінції, і села Джемсег, а далі йде широкою рікою вгору до Фредеріктона, столиці провінції, з вулицями в тіні в'язів, будинком законодавчих зборів і собором Христа на березі.\n\n*Навігація:* летіть на захід від Монктона вздовж шосе до південного краю Гранд-Лейка й Джемсега, далі річкою Сент-Джон на північний захід до Фредеріктона. Крейсерська висота 2500 футів. Аеропорт Фредеріктона — на південний схід від міста, довгі смуги з твердим покриттям і контрольована зона; викликайте вежу заздалегідь."
+      }
+    },
+    {
+      "from": "CYFC",
+      "to": "CCR3",
+      "via": [
+        {
+          "name": {
+            "en": "Mactaquac Dam",
+            "uk": "Гребля Мактакуак"
+          },
+          "lat": 45.955,
+          "lon": -66.868
+        },
+        {
+          "name": {
+            "en": "Hartland Covered Bridge",
+            "uk": "Критий міст у Гартленді"
+          },
+          "lat": 46.2989,
+          "lon": -67.5297
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Up the Saint John River to Hartland.** Above Fredericton the river widens into the long headpond of the Mactaquac Dam, then winds north between wooded hills and potato fields. At Hartland it is crossed by the Hartland Covered Bridge, about 391 m long and widely cited as the longest covered bridge in the world, opened in 1901 and covered in 1921. From the air its wooden roof stands out clearly against the water. A few miles upstream lies Florenceville, a centre of the potato-growing country of the upper valley.\n\n*Navigation:* follow the Saint John River upstream from Fredericton past the Mactaquac Dam to Woodstock and Hartland, then on to Florenceville. Cruise 2,500 ft. Florenceville has a 1,650 m paved runway on the plateau west of the river.",
+        "uk": "**Етап 11 — річкою Сент-Джон до Гартленда.** Вище Фредеріктона ріка розливається довгим водосховищем греблі Мактакуак, а далі в'ється на північ між лісистими пагорбами й картопляними полями. У Гартленді через неї перекинутий критий міст завдовжки близько 391 м, який зазвичай називають найдовшим критим мостом у світі; його відкрили 1901 року, а дах звели 1921-го. З повітря його дерев'яна покрівля добре видно над водою. За кілька миль угору по річці лежить Флоренсвілл — центр картопляного краю верхньої долини.\n\n*Навігація:* ідіть річкою Сент-Джон угору від Фредеріктона повз греблю Мактакуак до Вудстока й Гартленда, далі до Флоренсвілла. Крейсерська висота 2500 футів. У Флоренсвіллі смуга з твердим покриттям завдовжки 1650 м на плато на захід від річки."
+      }
+    },
+    {
+      "from": "CCR3",
+      "to": "CYES",
+      "via": [
+        {
+          "name": {
+            "en": "Grand Falls Gorge",
+            "uk": "Ущелина Гранд-Фолс"
+          },
+          "lat": 47.045,
+          "lon": -67.74
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Grand Falls and the Madawaska.** The valley continues north along the border, which here follows the river itself, with farms on both banks. At Grand Falls the Saint John River drops over a falls into a deep gorge that the town is built around. Upstream lies the Madawaska country, where French is spoken on both sides of the river, and the paper-mill city of Edmundston at the mouth of the Madawaska River.\n\n*Navigation:* follow the Saint John River and the Trans-Canada Highway north to Grand Falls, then north-west along the river to Edmundston. Stay on the Canadian side of the river, which is the international border on this part of the leg. Cruise 2,500 ft. Edmundston airport is on the plateau south of the city with a 1,500 m paved runway.",
+        "uk": "**Етап 12 — Гранд-Фолс і Мадаваска.** Долина тягнеться на північ уздовж кордону, який тут іде самою рікою, з фермами на обох берегах. У Гранд-Фолсі річка Сент-Джон падає водоспадом у глибоку ущелину, довкола якої збудоване місто. Вище лежить край Мадаваска, де по обидва боки річки говорять французькою, і місто паперової фабрики Едмундстон у гирлі річки Мадаваска.\n\n*Навігація:* ідіть річкою Сент-Джон і Трансканадським шосе на північ до Гранд-Фолса, далі вздовж річки на північний захід до Едмундстона. Тримайтеся канадського берега: на цій ділянці річка є міжнародним кордоном. Крейсерська висота 2500 футів. Аеропорт Едмундстона — на плато на південь від міста, смуга з твердим покриттям завдовжки 1500 м."
+      }
+    },
+    {
+      "from": "CYES",
+      "to": "CYRI",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Témiscouata",
+            "uk": "Озеро Темiскуата"
+          },
+          "lat": 47.6,
+          "lon": -68.75
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Lake Témiscouata to the St. Lawrence.** North of Edmundston the highway enters Quebec and follows the long, narrow Lake Témiscouata through the wooded Appalachian uplands. This valley was an old portage route between the Saint John River and the St. Lawrence, and Fort Ingall on the lakeshore recalls it. Then the land falls away and the St. Lawrence appears, here already more than 20 km wide, with the hills of Charlevoix on the far shore. Rivière-du-Loup sits on its south bank where the highway turns west.\n\n*Navigation:* follow the highway north-west along Lake Témiscouata, then down to the St. Lawrence at Rivière-du-Loup. Cruise 3,500 ft over the uplands. Rivière-du-Loup airport lies west of the town near the river with an 1,800 m paved runway.",
+        "uk": "**Етап 13 — озеро Темiскуата і Святий Лаврентій.** На північ від Едмундстона шосе входить у Квебек і тягнеться вздовж довгого вузького озера Темiскуата через лісисті нагір'я Аппалачів. Ця долина була давнім волоком між річкою Сент-Джон і Святим Лаврентієм, про що нагадує форт Інгалл на березі. Далі земля спадає, і з'являється Святий Лаврентій, тут уже понад 20 км завширшки, з пагорбами Шарлевуа на протилежному березі. Рів'єр-дю-Лу стоїть на його південному березі, де шосе повертає на захід.\n\n*Навігація:* ідіть шосе на північний захід уздовж озера Темiскуата, далі вниз до Святого Лаврентія в Рів'єр-дю-Лу. Крейсерська висота 3500 футів над нагір'ям. Аеропорт Рів'єр-дю-Лу — на захід від міста біля річки, смуга з твердим покриттям завдовжки 1800 м."
+      }
+    },
+    {
+      "from": "CYRI",
+      "to": "CSE5",
+      "via": [
+        {
+          "name": {
+            "en": "Kamouraska",
+            "uk": "Камураска"
+          },
+          "lat": 47.565,
+          "lon": -69.866
+        },
+        {
+          "name": {
+            "en": "La Pocatière",
+            "uk": "Ла-Покатьєр"
+          },
+          "lat": 47.365,
+          "lon": -70.035
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The south shore: Kamouraska and La Pocatière.** Westward the route follows the flat south shore of the St. Lawrence, one of the oldest settled landscapes of Quebec. The long, narrow strip farms of the seigneurial system run inland from the river, and Kamouraska with its old houses lies by the mudflats and rocky knolls of the shore. Past La Pocatière the river narrows, the islands of the Isle-aux-Grues archipelago appear in midstream, and the leg ends at Montmagny.\n\n*Navigation:* follow the south shore and Autoroute 20 south-west past Kamouraska and La Pocatière to Montmagny. Cruise 2,500 ft. Montmagny has a 900 m paved runway close to the river; the islands offshore are bird sanctuaries, so keep your height over them.",
+        "uk": "**Етап 14 — південний берег: Камураска і Ла-Покатьєр.** На захід маршрут іде пласким південним берегом Святого Лаврентія — одним із найдавніше заселених країв Квебеку. Від річки вглиб тягнуться довгі вузькі смуги полів сеньйоріальної системи, а Камураска зі старими будинками лежить біля мулистих мілин і скелястих горбів узбережжя. За Ла-Покатьєром ріка звужується, посеред неї з'являються острови архіпелагу Іль-о-Грю, і етап закінчується в Монманьї.\n\n*Навігація:* ідіть південним берегом і автострадою 20 на південний захід повз Камураску й Ла-Покатьєр до Монманьї. Крейсерська висота 2500 футів. У Монманьї смуга з твердим покриттям завдовжки 900 м біля самої річки; острови навпроти — пташині заповідники, тож тримайте висоту над ними."
+      }
+    },
+    {
+      "from": "CSE5",
+      "to": "CSC3",
+      "via": [
+        {
+          "name": {
+            "en": "Lévis, opposite Quebec City",
+            "uk": "Леві навпроти Квебеку"
+          },
+          "lat": 46.805,
+          "lon": -71.18
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Lévis, Quebec City and the Bois-Francs.** Along the south shore the river narrows to the strait at Quebec. From Lévis the old city is seen across the water on its cliff: the walls, the Château Frontenac and the Citadel above the port, with the Quebec Bridge upstream. Then the highway turns inland, away from the river, across the farmland and woods of the Bois-Francs and the Centre-du-Québec, to Drummondville on the Saint-François River.\n\n*Navigation:* follow the south shore to Lévis, staying south of the river and outside the Quebec City control zone unless cleared, then turn south-west along Autoroute 20 to Drummondville. Cruise 2,500 ft, 1,500 ft above Lévis. Drummondville has an 1,800 m paved runway north of the city.",
+        "uk": "**Етап 15 — Леві, Квебек і Буа-Фран.** Уздовж південного берега ріка звужується до протоки біля Квебеку. З Леві старе місто видно через воду на його скелі: мури, Шато-Фронтенак і Цитадель над портом, а вище за течією — Квебецький міст. Далі шосе відходить від річки вглиб, через поля й ліси Буа-Франу та Центрального Квебеку, до Драммондвілла на річці Сен-Франсуа.\n\n*Навігація:* ідіть південним берегом до Леві, тримаючись південніше річки й поза контрольованою зоною Квебеку без дозволу, тоді поверніть на південний захід уздовж автостради 20 до Драммондвілла. Крейсерська висота 2500 футів, 1500 футів над Леві. У Драммондвіллі смуга з твердим покриттям завдовжки 1800 м на північ від міста."
+      }
+    },
+    {
+      "from": "CSC3",
+      "to": "CSS3",
+      "via": [
+        {
+          "name": {
+            "en": "Mont Saint-Hilaire",
+            "uk": "Мон-Сент-Ілер"
+          },
+          "lat": 45.5522,
+          "lon": -73.1639,
+          "q": "Q1760736"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Mont Saint-Hilaire and Montreal.** Across the flat Montérégie the first of the Monteregian Hills, Mont Saint-Hilaire, rises suddenly above the Richelieu River. Ahead lies Montreal: Mount Royal and the towers of downtown on the island, the bridges over the St. Lawrence and the Lachine Rapids. North of the route is Saint-Hubert, opened in the 1920s as Montreal's airport, where the British airship R100 moored in August 1930 after crossing the Atlantic. In 1939 Trans-Canada Air Lines opened its first transcontinental passenger service from Montreal to Vancouver, roughly the line this tour follows.\n\n*Navigation:* fly west to Mont Saint-Hilaire, then cross the Montreal area below the terminal control area, south of the river and of the Trudeau approaches, and continue to Les Cèdres west of the island. Cruise 2,000 ft or as the Montreal VFR routes require. Les Cèdres has a 900 m paved runway near the river.",
+        "uk": "**Етап 16 — Мон-Сент-Ілер і Монреаль.** Над пласкою Монтережі раптово виростає над річкою Рішельє перший із Монтережійських пагорбів — Мон-Сент-Ілер. Попереду Монреаль: гора Мон-Руаяль і вежі центру на острові, мости через Святий Лаврентій і пороги Лашин. На північ від маршруту — Сент-Юбер, відкритий у 1920-х як аеропорт Монреаля; у серпні 1930 року там пришвартувався британський дирижабль R100 після перельоту через Атлантику. 1939 року Trans-Canada Air Lines відкрили з Монреаля до Ванкувера перший трансконтинентальний пасажирський рейс — приблизно тією лінією, якою йде цей тур.\n\n*Навігація:* летіть на захід до Мон-Сент-Ілера, далі перетніть район Монреаля під термінальною зоною, південніше річки й заходів на посадку до аеропорту Трюдо, і летіть до Ле-Седра на захід від острова. Крейсерська висота 2000 футів або як вимагають монреальські VFR-маршрути. У Ле-Седрі смуга з твердим покриттям завдовжки 900 м біля річки."
+      }
+    },
+    {
+      "from": "CSS3",
+      "to": "CNP3",
+      "via": [
+        {
+          "name": {
+            "en": "Canada Aviation and Space Museum",
+            "uk": "Музей авіації та космонавтики Канади"
+          },
+          "lat": 45.4586,
+          "lon": -75.6444
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — The Ottawa Valley and the aviation museum at Rockcliffe.** The highway leaves Quebec at the Ontario border and crosses the farmland of eastern Ontario to Ottawa. On the eastern edge of the capital, by the Ottawa River, lies Rockcliffe, an early air station of the Royal Canadian Air Force and today the home of the Canada Aviation and Space Museum, one of the largest aviation collections in the country, with its own small airfield beside it. Past the Parliament buildings on their bluff the river leads west into the Ottawa Valley to Arnprior.\n\n*Navigation:* follow Highway 417 west to Ottawa, contact Ottawa terminal and pass north of the international airport along the river by Rockcliffe, then follow the Ottawa River and the highway west to Arnprior. Cruise 2,500 ft, 1,500 ft above the city. Arnprior has a 1,200 m paved runway south of the town.",
+        "uk": "**Етап 17 — долина Оттави й авіамузей у Рокліффі.** На кордоні Онтаріо шосе залишає Квебек і перетинає поля східного Онтаріо до Оттави. На східній околиці столиці, біля річки Оттава, лежить Рокліфф — одна з перших авіастанцій Королівських ВПС Канади, а нині дім Музею авіації та космонавтики Канади, однієї з найбільших авіаційних колекцій країни, з власним невеликим аеродромом поруч. За будівлями парламенту на кручі річка веде на захід у долину Оттави до Арнпрайора.\n\n*Навігація:* ідіть уздовж шосе 417 на захід до Оттави, зв'яжіться з оттавським термінальним диспетчером і пройдіть північніше міжнародного аеропорту вздовж річки біля Рокліффа, далі річкою Оттава й шосе на захід до Арнпрайора. Крейсерська висота 2500 футів, 1500 футів над містом. В Арнпрайорі смуга з твердим покриттям завдовжки 1200 м на південь від містечка."
+      }
+    },
+    {
+      "from": "CNP3",
+      "to": "CYTA",
+      "via": [
+        {
+          "name": {
+            "en": "Chats Falls",
+            "uk": "Водоспад Чатс"
+          },
+          "lat": 45.475,
+          "lon": -76.24
+        },
+        {
+          "name": {
+            "en": "Renfrew",
+            "uk": "Ренфрю"
+          },
+          "lat": 45.47,
+          "lon": -76.68
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Up the Ottawa Valley to Pembroke.** The Ottawa River was the main canoe route of the fur trade to the west, and the Trans-Canada Highway follows its valley for a long way. The leg passes the dam at Chats Falls, the lumber town of Renfrew and the farms of the valley, with the Laurentian hills of Quebec rising across the river. Pembroke lies where the river widens into Allumette Lake.\n\n*Navigation:* follow the Ottawa River and Highway 17 north-west past Renfrew to Pembroke. Cruise 2,500 ft. Stay clear of the restricted airspace of the Petawawa military area north-west of Pembroke. Pembroke airport has a 1,500 m paved runway west of the city.",
+        "uk": "**Етап 18 — угору долиною Оттави до Пембрука.** Річка Оттава була головним каное-шляхом хутрової торгівлі на захід, і Трансканадське шосе довго йде її долиною. Етап проходить повз греблю на водоспаді Чатс, лісопильне містечко Ренфрю й ферми долини, а за річкою здіймаються лаврентійські пагорби Квебеку. Пембрук лежить там, де річка розливається в озеро Аллюметт.\n\n*Навігація:* ідіть річкою Оттава й шосе 17 на північний захід повз Ренфрю до Пембрука. Крейсерська висота 2500 футів. Оминайте заборонену зону військового району Петавава на північний захід від Пембрука. Аеропорт Пембрука має смугу з твердим покриттям завдовжки 1500 м на захід від міста."
+      }
+    },
+    {
+      "from": "CYTA",
+      "to": "CYYB",
+      "via": [
+        {
+          "name": {
+            "en": "Mattawa",
+            "uk": "Маттава"
+          },
+          "lat": 46.317,
+          "lon": -78.7
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Mattawa and the voyageur route to Lake Nipissing.** The valley narrows between the wooded hills of the Canadian Shield, and the river becomes a chain of long lakes behind dams. At Mattawa the voyageurs turned west from the Ottawa up the Mattawa River and across a short portage to Lake Nipissing, and the highway follows the same line. To the south lies the northern edge of Algonquin Park. North Bay stands on the shore of Lake Nipissing.\n\n*Navigation:* follow the Ottawa River and Highway 17 to Mattawa, then the Mattawa valley west to North Bay. Cruise 3,500 ft over the hills. North Bay airport is on the plateau north-east of the city with a long paved runway and scheduled traffic.",
+        "uk": "**Етап 19 — Маттава і шлях вояжерів до озера Ніпіссінг.** Долина звужується між лісистими пагорбами Канадського щита, а річка перетворюється на ланцюг довгих озер за греблями. У Маттаві вояжери повертали з Оттави на захід, угору річкою Маттава і коротким волоком до озера Ніпіссінг, і шосе йде тією самою лінією. На південь лежить північний край парку Алгонкін. Норт-Бей стоїть на березі озера Ніпіссінг.\n\n*Навігація:* ідіть річкою Оттава й шосе 17 до Маттави, далі долиною Маттави на захід до Норт-Бея. Крейсерська висота 3500 футів над пагорбами. Аеропорт Норт-Бея — на плато на північний схід від міста, довга смуга з твердим покриттям і регулярні рейси."
+      }
+    },
+    {
+      "from": "CYYB",
+      "to": "XC009A",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Nipissing",
+            "uk": "Озеро Ніпіссінг"
+          },
+          "lat": 46.2833,
+          "lon": -80,
+          "q": "Q1356838"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Lake Nipissing to Sudbury.** Westward the route crosses the northern part of Lake Nipissing, a large, shallow lake dotted with islands, then the rock, lakes and second-growth forest of the Shield to Sudbury. The city lies in and around the Sudbury Basin, a huge oval structure widely accepted as the remains of an ancient meteorite impact, rich in nickel and copper. The tall Superstack of the smelter at Copper Cliff is the landmark visible from far off.\n\n*Navigation:* fly west over the northern shore of Lake Nipissing, then follow Highway 17 to Sudbury. Cruise 2,500 ft. Coniston is a small field east of the city with a 700 m paved runway; the Sudbury control zone lies to the north-east.",
+        "uk": "**Етап 20 — від озера Ніпіссінг до Садбері.** На захід маршрут перетинає північну частину Ніпіссінгу — великого мілкого озера з безліччю островів, — а далі скелі, озера й молодий ліс Канадського щита до Садбері. Місто лежить у Садберійському басейні та довкола нього — величезній овальній структурі, яку загалом вважають залишком давнього падіння метеорита, багатій на нікель і мідь. Високий димар Суперстек плавильного заводу в Коппер-Кліффі видно здалеку.\n\n*Навігація:* летіть на захід над північним берегом Ніпіссінгу, далі вздовж шосе 17 до Садбері. Крейсерська висота 2500 футів. Коністон — невеликий аеродром на схід від міста, смуга з твердим покриттям завдовжки 700 м; контрольована зона Садбері — на північному сході."
+      }
+    },
+    {
+      "from": "XC009A",
+      "to": "CYEL",
+      "via": [
+        {
+          "name": {
+            "en": "Espanola",
+            "uk": "Еспаньйола"
+          },
+          "lat": 46.258,
+          "lon": -81.768
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The La Cloche Mountains to Elliot Lake.** West of Sudbury the Shield becomes higher and wilder. South of the route the white quartzite ridges of the La Cloche Mountains rise above Georgian Bay, and the paper town of Espanola lies on the Spanish River. Beyond it the highway follows the north shore of Lake Huron, while the leg turns slightly inland to Elliot Lake, a town built in the 1950s for uranium mining among lakes and forest.\n\n*Navigation:* follow Highway 17 west to Espanola, then continue west over the hills to Elliot Lake. Cruise 3,500 ft over the rough terrain. Elliot Lake has a 1,350 m paved runway on the hills north of the town.",
+        "uk": "**Етап 21 — гори Ла-Клош і Елліот-Лейк.** На захід від Садбері Канадський щит стає вищим і дикішим. На південь від маршруту над затокою Джорджіан-Бей здіймаються білі кварцитові гребені гір Ла-Клош, а паперове містечко Еспаньйола лежить на річці Спаніш. Далі шосе йде північним берегом озера Гурон, а етап трохи відходить углиб до Елліот-Лейка — міста, збудованого в 1950-х для видобутку урану серед озер і лісу.\n\n*Навігація:* ідіть шосе 17 на захід до Еспаньйоли, далі на захід над пагорбами до Елліот-Лейка. Крейсерська висота 3500 футів над пересіченою місцевістю. В Елліот-Лейку смуга з твердим покриттям завдовжки 1350 м на пагорбах на північ від містечка."
+      }
+    },
+    {
+      "from": "CYEL",
+      "to": "PF2",
+      "via": [
+        {
+          "name": {
+            "en": "Blind River",
+            "uk": "Блайнд-Рівер"
+          },
+          "lat": 46.19,
+          "lon": -82.96
+        },
+        {
+          "name": {
+            "en": "St. Joseph Island",
+            "uk": "Острів Сент-Джозеф"
+          },
+          "lat": 46.2075,
+          "lon": -83.9586,
+          "q": "Q6638058"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — The North Channel of Lake Huron.** The route comes down to the lake at Blind River and follows the North Channel westward, with Manitoulin Island and the islands of the channel to the south and the highway along the shore through Thessalon. St. Joseph Island lies at the western end, where the channel meets the St. Marys River below Sault Ste. Marie; Fort St. Joseph on its southern tip dates from the late 18th century. Bar River is a quiet field on the mainland opposite the island.\n\n*Navigation:* descend to the shore at Blind River, then follow the North Channel coast west past Thessalon to St. Joseph Island and turn north to Bar River. Cruise 2,500 ft. Bar River has a 1,300 m paved runway; Sault Ste. Marie airport and its control zone are a few miles to the west.",
+        "uk": "**Етап 22 — Північна протока озера Гурон.** Маршрут спускається до озера в Блайнд-Рівері й іде Північною протокою на захід: на півдні острів Манітулін і острівці протоки, уздовж берега — шосе через Тессалон. На західному кінці лежить острів Сент-Джозеф, де протока сходиться з річкою Сент-Меріс нижче Су-Сент-Марі; форт Сент-Джозеф на його південному краю датується кінцем XVIII століття. Бар-Рівер — тихий аеродром на материку навпроти острова.\n\n*Навігація:* знижуйтеся до берега в Блайнд-Рівері, далі вздовж узбережжя Північної протоки на захід повз Тессалон до острова Сент-Джозеф і поверніть на північ до Бар-Рівера. Крейсерська висота 2500 футів. У Бар-Рівері смуга з твердим покриттям завдовжки 1300 м; аеропорт Су-Сент-Марі з контрольованою зоною — за кілька миль на захід."
+      }
+    },
+    {
+      "from": "PF2",
+      "to": "CYXZ",
+      "via": [
+        {
+          "name": {
+            "en": "Sault Ste. Marie",
+            "uk": "Су-Сент-Марі"
+          },
+          "lat": 46.51,
+          "lon": -84.33
+        },
+        {
+          "name": {
+            "en": "Agawa Bay",
+            "uk": "Затока Агава"
+          },
+          "lat": 47.35,
+          "lon": -84.67
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Sault Ste. Marie and the Lake Superior shore.** Sault Ste. Marie grew at the rapids of the St. Marys River, and its locks lift ships between Lake Huron and Lake Superior. It is also a capital of bush flying: the Ontario Provincial Air Service was founded here in 1924 to fly forest-fire patrols, and its old waterfront hangar now houses the Canadian Bushplane Heritage Centre. North of the city the highway follows the wild east shore of Lake Superior through Lake Superior Provincial Park, past the cliffs of Agawa Bay, to Wawa.\n\n*Navigation:* pass Sault Ste. Marie with the tower's clearance or north of its zone, then follow the Lake Superior shore and Highway 17 north. Cruise 3,500 ft; the hills inland rise steeply from the lake. Wawa airport lies south of the town near the lake with a 1,350 m paved runway.",
+        "uk": "**Етап 23 — Су-Сент-Марі й берег Верхнього озера.** Су-Сент-Марі виросло біля порогів річки Сент-Меріс, і його шлюзи піднімають судна між озерами Гурон і Верхнім. Це ще й столиця бушової авіації: 1924 року тут заснували Провінційну авіаслужбу Онтаріо для патрулювання лісових пожеж, а її старий ангар на набережній нині займає Канадський центр спадщини бушових літаків. На північ від міста шосе йде диким східним берегом Верхнього озера через провінційний парк Лейк-Супіріор, повз скелі затоки Агава, до Вави.\n\n*Навігація:* пройдіть Су-Сент-Марі з дозволу вежі або північніше її зони, далі вздовж берега Верхнього озера й шосе 17 на північ. Крейсерська висота 3500 футів; пагорби від озера круто здіймаються вглиб. Аеропорт Вави — на південь від містечка біля озера, смуга з твердим покриттям завдовжки 1350 м."
+      }
+    },
+    {
+      "from": "CYXZ",
+      "to": "CYSP",
+      "via": [
+        {
+          "name": {
+            "en": "White River",
+            "uk": "Вайт-Рівер"
+          },
+          "lat": 48.59,
+          "lon": -85.28
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — White River and Pukaskwa.** From Wawa the highway turns inland through endless forest to White River, a railway town known for cold winters. In 1914 a Canadian army veterinarian, Harry Colebourn, bought a bear cub here, named it Winnipeg after his home town and later left it at London Zoo, where it inspired A. A. Milne's Winnie-the-Pooh. South-west of the route lies Pukaskwa National Park, the roadless shore of Lake Superior. The leg comes back to the lake at Marathon, on its north shore.\n\n*Navigation:* follow Highway 17 north-west from Wawa to White River, then west to Marathon. Cruise 3,500 ft; there are few landing places between the towns. Marathon has a 1,100 m paved runway north of the town; fog from the lake is common.",
+        "uk": "**Етап 24 — Вайт-Рівер і Пукаскуа.** Від Вави шосе повертає вглиб через нескінченний ліс до Вайт-Рівера — залізничного містечка, відомого холодними зимами. 1914 року канадський армійський ветеринар Гаррі Колборн купив тут ведмежа, назвав його Вінніпегом на честь рідного міста, а згодом залишив у Лондонському зоопарку, де воно надихнуло А. А. Мілна на Вінні-Пуха. На південний захід від маршруту лежить національний парк Пукаскуа — бездоріжний берег Верхнього озера. Етап повертається до озера в Маратоні на його північному березі.\n\n*Навігація:* ідіть шосе 17 на північний захід від Вави до Вайт-Рівера, далі на захід до Маратона. Крейсерська висота 3500 футів; між містечками майданчиків для посадки мало. У Маратоні смуга з твердим покриттям завдовжки 1100 м на північ від містечка; часті тумани з озера."
+      }
+    },
+    {
+      "from": "CYSP",
+      "to": "CYQT",
+      "via": [
+        {
+          "name": {
+            "en": "Rossport",
+            "uk": "Росспорт"
+          },
+          "lat": 48.83,
+          "lon": -87.52
+        },
+        {
+          "name": {
+            "en": "Sleeping Giant",
+            "uk": "Сплячий Велетень"
+          },
+          "lat": 48.42,
+          "lon": -88.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — The north shore of Lake Superior to Thunder Bay.** This is one of the most scenic stretches of the highway: cliffs, islands and bays along the north shore of Lake Superior past Terrace Bay, Schreiber and Rossport, then Nipigon Bay. The Sibley Peninsula ends in the Sleeping Giant, a mesa that looks like a figure lying on its back across the harbour of Thunder Bay. In the Second World War the Canadian Car and Foundry plant at Fort William, now part of Thunder Bay, built more than 1,400 Hawker Hurricanes under its chief engineer Elsie MacGill, Canada's first woman aeronautical engineer. On the highway east of the city stands the Terry Fox monument, near where his Marathon of Hope ended in 1980.\n\n*Navigation:* follow the north shore of Lake Superior west past Rossport, cut across to the Sleeping Giant and continue to Thunder Bay. Cruise 3,500 ft and stay within gliding distance of the shore. Thunder Bay has long paved runways and a control zone.",
+        "uk": "**Етап 25 — північним берегом Верхнього озера до Тандер-Бея.** Це одна з наймальовничіших ділянок шосе: скелі, острови й затоки вздовж північного берега Верхнього озера повз Террас-Бей, Скрайбер і Росспорт, потім затока Ніпігон. Півострів Сіблі закінчується Сплячим Велетнем — столовою горою, схожою на постать, що лежить на спині навпроти гавані Тандер-Бея. У Другу світову завод Canadian Car and Foundry у Форт-Вільямі, нині частині Тандер-Бея, збудував понад 1400 «Гаррікейнів» під керівництвом головної інженерки Елсі Макгілл, першої в Канаді жінки-авіаінженера. На шосе на схід від міста стоїть пам'ятник Террі Фоксу — неподалік місця, де 1980 року закінчився його Марафон надії.\n\n*Навігація:* ідіть північним берегом Верхнього озера на захід повз Росспорт, переріжте затоку до Сплячого Велетня й летіть до Тандер-Бея. Крейсерська висота 3500 футів, тримайтеся в межах планерування до берега. У Тандер-Беї довгі смуги з твердим покриттям і контрольована зона."
+      }
+    },
+    {
+      "from": "CYQT",
+      "to": "CZUC",
+      "via": [
+        {
+          "name": {
+            "en": "Kakabeka Falls",
+            "uk": "Водоспад Какабека"
+          },
+          "lat": 48.4036,
+          "lon": -89.6239
+        },
+        {
+          "name": {
+            "en": "Upsala",
+            "uk": "Апсала"
+          },
+          "lat": 49.05,
+          "lon": -90.47
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 26 — Kakabeka Falls and the height of land.** West of Thunder Bay the Kaministiquia River drops about 40 m at Kakabeka Falls, on the old canoe route of the North West Company to the western interior. The highway then climbs over the height of land that divides the Great Lakes basin from the rivers flowing to Hudson Bay, through the village of Upsala and a vast forest of lakes. Ignace is a small town on the main line of the Canadian Pacific Railway.\n\n*Navigation:* follow the Kaministiquia River to Kakabeka Falls, then Highway 17 north-west via Upsala to Ignace. Cruise 4,500 ft; the country is remote, so follow the road. Ignace has a 1,050 m paved runway east of the town; floatplanes use the lake.",
+        "uk": "**Етап 26 — водоспад Какабека і вододіл.** На захід від Тандер-Бея річка Каміністіквія падає майже на 40 м водоспадом Какабека — на старому каное-шляху Північно-Західної компанії вглиб заходу. Далі шосе піднімається на вододіл між басейном Великих озер і річками, що течуть до Гудзонової затоки, через селище Апсала й безмежний ліс з озерами. Ігнас — невелике містечко на головній лінії Канадської тихоокеанської залізниці.\n\n*Навігація:* ідіть річкою Каміністіквія до водоспаду Какабека, далі шосе 17 на північний захід через Апсалу до Ігнаса. Крейсерська висота 4500 футів; край безлюдний, тримайтеся дороги. В Ігнасі смуга з твердим покриттям завдовжки 1050 м на схід від містечка; гідролітаки користуються озером."
+      }
+    },
+    {
+      "from": "CZUC",
+      "to": "CYHD",
+      "via": [
+        {
+          "name": {
+            "en": "Wabigoon Lake",
+            "uk": "Озеро Вабігун"
+          },
+          "lat": 49.75,
+          "lon": -92.6
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 27 — Lakes of the Shield to Dryden.** A short leg over the typical country of north-western Ontario: granite knobs, black lakes and forest, with floatplane docks at every settlement. This is classic bush-flying country, where floatplanes carried prospectors, trappers and supplies long before roads arrived. Dryden, a paper-mill town, lies on the Wabigoon River at the end of Wabigoon Lake.\n\n*Navigation:* follow Highway 17 north-west from Ignace to Wabigoon Lake and Dryden. Cruise 4,500 ft. Dryden has an 1,800 m paved runway north-west of the town.",
+        "uk": "**Етап 27 — озерами Канадського щита до Драйдена.** Короткий етап над типовим краєм північно-західного Онтаріо: гранітні горби, темні озера й ліс, біля кожного поселення — причали гідролітаків. Це класичний край бушової авіації, де гідролітаки возили старателів, мисливців і припаси задовго до доріг. Драйден, містечко паперової фабрики, лежить на річці Вабігун у кінці озера Вабігун.\n\n*Навігація:* ідіть шосе 17 на північний захід від Ігнаса до озера Вабігун і Драйдена. Крейсерська висота 4500 футів. У Драйдені смуга з твердим покриттям завдовжки 1800 м на північний захід від містечка."
+      }
+    },
+    {
+      "from": "CYHD",
+      "to": "CYQK",
+      "via": [
+        {
+          "name": {
+            "en": "Vermilion Bay",
+            "uk": "Верміліон-Бей"
+          },
+          "lat": 49.857,
+          "lon": -93.39
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 28 — Vermilion Bay to Lake of the Woods.** West of Dryden the highway passes Eagle Lake and Vermilion Bay and reaches Kenora at the northern end of Lake of the Woods. The lake is huge and intricate, with thousands of islands, and stretches south into Minnesota. Kenora began as a fur-trade post and grew with the railway and the lumber and paper mills; today it is a busy floatplane and summer-cottage centre.\n\n*Navigation:* follow Highway 17 west past Vermilion Bay to Kenora. Cruise 4,500 ft. Kenora airport is north-east of the town with a 1,750 m paved runway; watch for floatplane traffic over the lake and the harbour.",
+        "uk": "**Етап 28 — від Верміліон-Бея до Лісового озера.** На захід від Драйдена шосе минає озеро Ігл-Лейк і Верміліон-Бей і виходить до Кенори на північному краю Лісового озера. Озеро величезне й заплутане, з тисячами островів, і тягнеться на південь до Міннесоти. Кенора почалася як пост хутрової торгівлі й виросла завдяки залізниці, лісопилкам і паперовим фабрикам; нині це жвавий центр гідроавіації й літніх дач.\n\n*Навігація:* ідіть шосе 17 на захід повз Верміліон-Бей до Кенори. Крейсерська висота 4500 футів. Аеропорт Кенори — на північний схід від міста, смуга з твердим покриттям завдовжки 1750 м; зважайте на гідролітаки над озером і гаванню."
+      }
+    },
+    {
+      "from": "CYQK",
+      "to": "CKK7",
+      "via": [
+        {
+          "name": {
+            "en": "West Hawk Lake",
+            "uk": "Озеро Вест-Гок"
+          },
+          "lat": 49.76,
+          "lon": -95.18
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 29 — The Whiteshell and the edge of the prairie.** West of Kenora the highway enters Manitoba through the Whiteshell, the last stretch of Shield rock and lakes. West Hawk Lake, almost round and unusually deep, fills a crater generally attributed to a meteorite impact. Then the forest thins and suddenly the prairie begins: flat, cultivated land stretching to the horizon. Steinbach lies south of the highway, in the farming country settled by Mennonites in the 1870s.\n\n*Navigation:* fly west from Kenora over the Whiteshell to West Hawk Lake, then south-west across the edge of the prairie to Steinbach. Cruise 4,500 ft over the Shield, then 2,500 ft over the plain. Steinbach South has a 970 m paved runway.",
+        "uk": "**Етап 29 — Вайтшелл і край прерії.** На захід від Кенори шосе входить у Манітобу через Вайтшелл — останній відрізок скель і озер Канадського щита. Майже кругле й незвично глибоке озеро Вест-Гок заповнює кратер, який зазвичай пов'язують із падінням метеорита. Потім ліс рідшає, і раптом починається прерія: пласка оброблена земля до самого обрію. Стайнбак лежить на південь від шосе, у хліборобському краї, який заселили меноніти в 1870-х.\n\n*Навігація:* летіть на захід від Кенори над Вайтшеллом до озера Вест-Гок, далі на південний захід через край прерії до Стайнбака. Крейсерська висота 4500 футів над щитом, потім 2500 футів над рівниною. У Стайнбак-Саут смуга з твердим покриттям завдовжки 970 м."
+      }
+    },
+    {
+      "from": "CKK7",
+      "to": "CYPG",
+      "via": [
+        {
+          "name": {
+            "en": "Saint Boniface Cathedral and The Forks",
+            "uk": "Собор Сен-Боніфас і Форкс"
+          },
+          "lat": 49.8893,
+          "lon": -97.122,
+          "q": "Q2942774"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 30 — Winnipeg and The Forks.** Winnipeg grew at The Forks, where the Assiniboine joins the Red River, a meeting place for thousands of years and later a fur-trade centre. The ruined facade of Saint Boniface Cathedral stands on the east bank opposite. Winnipeg is also a cradle of Canadian commercial aviation: Western Canada Airways was founded here in 1926 by James Richardson to serve the mines and settlements of the north, and the Royal Aviation Museum of Western Canada keeps its history. West of the city the highway runs straight across the plain to Portage la Prairie.\n\n*Navigation:* fly north-west from Steinbach to the Red River, request a transit of the Winnipeg control zone for a view of The Forks or pass south of the city along the Perimeter Highway, then follow the Trans-Canada Highway west to Portage la Prairie. Cruise 2,500 ft. Southport is the former military flying school south of Portage, with long paved runways.",
+        "uk": "**Етап 30 — Вінніпег і Форкс.** Вінніпег виріс біля Форксу, де Ассінібойн впадає в Ред-Рівер, — місця зустрічей упродовж тисячоліть, а згодом центру хутрової торгівлі. Навпроти на східному березі стоїть зруйнований фасад собору Сен-Боніфас. Вінніпег — також колиска канадської комерційної авіації: 1926 року Джеймс Річардсон заснував тут Western Canada Airways, щоб обслуговувати шахти й поселення півночі, а Королівський авіаційний музей Західної Канади зберігає цю історію. На захід від міста шосе йде навпростець рівниною до Портидж-ла-Прері.\n\n*Навігація:* летіть на північний захід від Стайнбака до Ред-Рівер, попросіть транзит через контрольовану зону Вінніпега, щоб побачити Форкс, або обійдіть місто з півдня вздовж кільцевого шосе, далі Трансканадським шосе на захід до Портидж-ла-Прері. Крейсерська висота 2500 футів. Саутпорт — колишня військова льотна школа на південь від Портиджа з довгими смугами з твердим покриттям."
+      }
+    },
+    {
+      "from": "CYPG",
+      "to": "CYBR",
+      "via": [
+        {
+          "name": {
+            "en": "Spirit Sands, Spruce Woods",
+            "uk": "Спіріт-Сендс у Спрус-Вудс"
+          },
+          "lat": 49.66,
+          "lon": -99.27
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 31 — Spruce Woods to Brandon.** West of Portage the prairie rises gently, and along the Assiniboine River lies Spruce Woods Provincial Park with the Spirit Sands, open dunes left by an ancient glacial delta. Brandon, on the Assiniboine, is the second city of Manitoba. During the Second World War the prairies were the heart of the British Commonwealth Air Training Plan, with dozens of flying schools across the region; the Commonwealth Air Training Plan Museum at Brandon airport preserves aircraft and hangars from that time.\n\n*Navigation:* fly west from Southport, slightly south of the highway, to the Spirit Sands, then west-north-west to Brandon. Cruise 2,500 ft. Brandon has a 2,000 m paved runway north of the city.",
+        "uk": "**Етап 31 — Спрус-Вудс і Брандон.** На захід від Портиджа прерія полого піднімається, і вздовж Ассінібойну лежить провінційний парк Спрус-Вудс із Спіріт-Сендс — відкритими дюнами, що лишилися від давньої льодовикової дельти. Брандон на Ассінібойні — друге за величиною місто Манітоби. У Другу світову прерії були серцем Програми повітряної підготовки Британської Співдружності з десятками льотних шкіл у регіоні; музей цієї програми в аеропорту Брандона зберігає літаки й ангари тих часів.\n\n*Навігація:* летіть на захід від Саутпорта, трохи південніше шосе, до Спіріт-Сендс, далі на захід-північний захід до Брандона. Крейсерська висота 2500 футів. У Брандоні смуга з твердим покриттям завдовжки 2000 м на північ від міста."
+      }
+    },
+    {
+      "from": "CYBR",
+      "to": "CJB5",
+      "via": [
+        {
+          "name": {
+            "en": "Virden",
+            "uk": "Вірден"
+          },
+          "lat": 49.85,
+          "lon": -100.93
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 32 — Virden and into Saskatchewan.** The prairie here is a patchwork of wheat, canola and pasture, with grain elevators and small towns spaced along the railway. Virden is the centre of Manitoba's oil field, with pump jacks scattered among the fields. West of it the highway crosses into Saskatchewan and reaches Moosomin, a farming town near the provincial border.\n\n*Navigation:* follow the Trans-Canada Highway west via Virden to Moosomin. Cruise 2,500 ft. Moosomin has a grass runway of about 900 m north of the town.",
+        "uk": "**Етап 32 — Вірден і в'їзд у Саскачеван.** Прерія тут — клаптикова ковдра з пшениці, ріпаку й пасовищ, із зерновими елеваторами й містечками вздовж залізниці. Вірден — центр нафтового поля Манітоби, серед полів розкидані верстати-гойдалки. На захід від нього шосе перетинає межу Саскачевану й доходить до Музоміна — хліборобського містечка біля межі провінцій.\n\n*Навігація:* ідіть Трансканадським шосе на захід через Вірден до Музоміна. Крейсерська висота 2500 футів. У Музоміні трав'яна смуга завдовжки близько 900 м на північ від містечка."
+      }
+    },
+    {
+      "from": "CJB5",
+      "to": "CWC1",
+      "via": [
+        {
+          "name": {
+            "en": "Indian Head",
+            "uk": "Індіан-Гед"
+          },
+          "lat": 50.53,
+          "lon": -103.67
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 33 — Across the Saskatchewan prairie to Regina.** This is the classic flat prairie of the Trans-Canada: the road and the railway run straight across the plain through Whitewood, Broadview, Grenfell and Indian Head, where a federal tree nursery planted shelterbelts across the prairies for more than a century. To the north, the deep valley of the Qu'Appelle River cuts through the plain with a chain of lakes. White City lies on the eastern edge of Regina.\n\n*Navigation:* follow the Trans-Canada Highway west via Indian Head to White City. Cruise 2,500 ft. White City is a small grass field of about 650 m; check the wind, and stay clear of the Regina control zone to the west.",
+        "uk": "**Етап 33 — через прерію Саскачевану до Реджайни.** Це класична пласка прерія Трансканадського шосе: дорога й залізниця йдуть навпростець рівниною через Вайтвуд, Бродв'ю, Гренфелл та Індіан-Гед, де федеральний розсадник понад століття вирощував дерева для лісосмуг у преріях. На півночі рівнину прорізає глибока долина річки Ку'Аппель з ланцюгом озер. Вайт-Сіті лежить на східній околиці Реджайни.\n\n*Навігація:* ідіть Трансканадським шосе на захід через Індіан-Гед до Вайт-Сіті. Крейсерська висота 2500 футів. Вайт-Сіті — невеликий трав'яний аеродром близько 650 м; перевірте вітер і оминайте контрольовану зону Реджайни на заході."
+      }
+    },
+    {
+      "from": "CWC1",
+      "to": "CJS4",
+      "via": [
+        {
+          "name": {
+            "en": "Saskatchewan Legislative Building",
+            "uk": "Будинок законодавчих зборів Саскачевану"
+          },
+          "lat": 50.4325,
+          "lon": -104.6153
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 34 — Regina to Moose Jaw.** Regina, the capital of Saskatchewan, was laid out on the treeless plain in 1882; its domed Legislative Building stands beside Wascana Lake, an artificial lake surrounded by planted parkland. West of the city the highway runs to Moose Jaw. Nearby, 15 Wing Moose Jaw is the centre of Canadian military pilot training and the home of the Snowbirds, the Royal Canadian Air Force aerobatic team, which has flown its Tutor jets from here since the 1970s.\n\n*Navigation:* pass Regina with a clearance through its control zone or to the south of it, with a view of the Legislative Building and Wascana Lake, then follow the highway west to Moose Jaw. Cruise 2,500 ft, 1,500 ft above the city. The municipal airport is north of Moose Jaw with a 900 m paved runway; stay clear of the busy military airspace south of the city.",
+        "uk": "**Етап 34 — від Реджайни до Мус-Джо.** Реджайну, столицю Саскачевану, заклали на безлісій рівнині 1882 року; будинок законодавчих зборів із куполом стоїть біля Васкана-Лейк — штучного озера, оточеного насадженим парком. На захід від міста шосе веде до Мус-Джо. Поруч розташоване 15-те крило Мус-Джо — центр підготовки військових пілотів Канади й дім «Сноубердз», пілотажної групи Королівських ВПС Канади, яка з 1970-х літає звідси на реактивних «Тʼюторах».\n\n*Навігація:* пройдіть Реджайну з дозволом через її контрольовану зону або південніше, оглядаючи будинок законодавчих зборів і Васкана-Лейк, далі шосе на захід до Мус-Джо. Крейсерська висота 2500 футів, 1500 футів над містом. Муніципальний аеропорт — на північ від Мус-Джо, смуга з твердим покриттям завдовжки 900 м; оминайте жвавий військовий простір на південь від міста."
+      }
+    },
+    {
+      "from": "CJS4",
+      "to": "CYYN",
+      "via": [
+        {
+          "name": {
+            "en": "Chaplin Lake",
+            "uk": "Озеро Чаплін"
+          },
+          "lat": 50.43,
+          "lon": -106.65
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 35 — Chaplin Lake to Swift Current.** West of Moose Jaw the land becomes drier and more open, with larger fields and ranch land. Chaplin Lake is a shallow saline lake, its white shores mined for sodium sulphate, and an important stop for migrating shorebirds. Swift Current grew where the Canadian Pacific Railway crossed Swift Current Creek and is the main town of south-western Saskatchewan.\n\n*Navigation:* follow the Trans-Canada Highway west past Chaplin Lake to Swift Current. Cruise 2,500 ft; do not disturb the birds over the lake. Swift Current has a 1,300 m paved runway north-east of the city.",
+        "uk": "**Етап 35 — від озера Чаплін до Свіфт-Каррента.** На захід від Мус-Джо земля стає сухішою й відкритішою, з більшими полями й пасовищами ранчо. Чаплін — мілке солоне озеро з білими берегами, де видобувають сульфат натрію, і важлива зупинка для перелітних куликів. Свіфт-Каррент виріс там, де Канадська тихоокеанська залізниця перетнула струмок Свіфт-Каррент, і це головне місто південного заходу Саскачевану.\n\n*Навігація:* ідіть Трансканадським шосе на захід повз озеро Чаплін до Свіфт-Каррента. Крейсерська висота 2500 футів; не турбуйте птахів над озером. У Свіфт-Карренті смуга з твердим покриттям завдовжки 1300 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "CYYN",
+      "to": "CJQ4",
+      "via": [
+        {
+          "name": {
+            "en": "Gull Lake",
+            "uk": "Галл-Лейк"
+          },
+          "lat": 50.1,
+          "lon": -108.48
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 36 — Ranch country to Maple Creek.** The farther west, the more the plain turns to ranch land and short-grass prairie. The highway passes the town of Gull Lake and comes to Maple Creek, an old cattle town with a western main street. South of it the Cypress Hills rise above the plain, forested on their crest, the next leg's landmark.\n\n*Navigation:* follow the Trans-Canada Highway west via Gull Lake to Maple Creek. Cruise 3,500 ft; the ground rises slowly westward. Maple Creek has a 940 m paved runway south of the town.",
+        "uk": "**Етап 36 — краєм ранчо до Мейпл-Кріка.** Що далі на захід, то більше рівнина переходить у пасовища ранчо й низькотравну прерію. Шосе минає містечко Галл-Лейк і приходить до Мейпл-Кріка — старого скотарського містечка з головною вулицею в стилі Дикого Заходу. На південь від нього над рівниною здіймаються пагорби Сайпрес-Гіллз з лісом на гребені — орієнтир наступного етапу.\n\n*Навігація:* ідіть Трансканадським шосе на захід через Галл-Лейк до Мейпл-Кріка. Крейсерська висота 3500 футів; земля поволі піднімається на захід. У Мейпл-Кріку смуга з твердим покриттям завдовжки 940 м на південь від містечка."
+      }
+    },
+    {
+      "from": "CJQ4",
+      "to": "CYXH",
+      "via": [
+        {
+          "name": {
+            "en": "Cypress Hills (Elkwater)",
+            "uk": "Сайпрес-Гіллз (Елквотер)"
+          },
+          "lat": 49.66,
+          "lon": -110.28
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 37 — The Cypress Hills to Medicine Hat.** The Cypress Hills rise some 600 m above the surrounding prairie and are often described as the highest ground between the Rockies and Labrador; their top was never covered by the last ice sheet. Lodgepole pine grows on the crest, and the interprovincial park spans the Saskatchewan–Alberta border. From Elkwater Lake the route descends north-west to Medicine Hat on the South Saskatchewan River, a city built over large natural gas fields.\n\n*Navigation:* fly south-west to the northern slopes of the Cypress Hills and Elkwater Lake, then north-west to Medicine Hat. Cruise 5,500 ft over the hills, then descend over the plain. Medicine Hat has a 1,500 m paved runway south-west of the city.",
+        "uk": "**Етап 37 — Сайпрес-Гіллз і Медисин-Гат.** Пагорби Сайпрес-Гіллз здіймаються приблизно на 600 м над довколишньою прерією, і їх часто називають найвищою землею між Скелястими горами й Лабрадором; їхні вершини не вкривав останній льодовиковий щит. На гребені росте скручена сосна, а міжпровінційний парк простягається по обидва боки межі Саскачевану й Альберти. Від озера Елквотер маршрут спускається на північний захід до Медисин-Гата на річці Південний Саскачеван — міста над великими родовищами природного газу.\n\n*Навігація:* летіть на південний захід до північних схилів Сайпрес-Гіллз і озера Елквотер, далі на північний захід до Медисин-Гата. Крейсерська висота 5500 футів над пагорбами, потім знижуйтеся над рівниною. У Медисин-Гаті смуга з твердим покриттям завдовжки 1500 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "CYXH",
+      "to": "CYBP",
+      "via": [
+        {
+          "name": {
+            "en": "Dinosaur Provincial Park",
+            "uk": "Провінційний парк Динозаврів"
+          },
+          "lat": 50.76,
+          "lon": -111.48
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 38 — The badlands of Dinosaur Provincial Park.** North-west of Medicine Hat the route leaves the highway for a short detour to the valley of the Red Deer River. There the prairie breaks into the badlands of Dinosaur Provincial Park, a UNESCO World Heritage Site and one of the richest dinosaur fossil beds in the world. From the air the eroded grey and brown hoodoos and gullies contrast sharply with the flat fields around them. Brooks, back on the Trans-Canada, is an irrigation and ranching town.\n\n*Navigation:* fly north-west from Medicine Hat to the Red Deer River and the badlands, then south-west to Brooks. Cruise 3,500 ft. Avoid the restricted military area at Suffield, south-west of the route. Brooks has a 980 m paved runway.",
+        "uk": "**Етап 38 — бедленди парку Динозаврів.** На північний захід від Медисин-Гата маршрут залишає шосе для короткого гаку до долини річки Ред-Дір. Там прерія розпадається на бедленди провінційного парку Динозаврів — об'єкта Світової спадщини ЮНЕСКО й одного з найбагатших у світі покладів скам'янілостей динозаврів. З повітря розмиті сірі й бурі останці та яри різко контрастують із пласкими полями довкола. Брукс, знову на Трансканадському шосе, — містечко зрошувальних полів і ранчо.\n\n*Навігація:* летіть на північний захід від Медисин-Гата до річки Ред-Дір і бедлендів, далі на південний захід до Брукса. Крейсерська висота 3500 футів. Оминайте заборонену військову зону Саффілд на південний захід від маршруту. У Бруксі смуга з твердим покриттям завдовжки 980 м."
+      }
+    },
+    {
+      "from": "CYBP",
+      "to": "CYBW",
+      "via": [
+        {
+          "name": {
+            "en": "Calgary Tower",
+            "uk": "Калгарі-Тауер"
+          },
+          "lat": 51.0444,
+          "lon": -114.0631
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 39 — Calgary and the first view of the Rockies.** West of Brooks the prairie rises steadily, and on a clear day the wall of the Rocky Mountains appears on the horizon long before Calgary. The city grew from a North-West Mounted Police fort at the meeting of the Bow and Elbow rivers into the largest city of Alberta. Its aviation history is kept by The Hangar Flight Museum beside the international airport. Springbank, west of the city, is a busy general-aviation and training airport in the foothills.\n\n*Navigation:* follow the Trans-Canada Highway west to Calgary, contact Calgary terminal for a transit or pass south of the city, then continue west to Springbank. Cruise 5,500 ft, 1,500 ft above the city. Springbank has a 1,500 m paved runway and a control tower; expect training traffic.",
+        "uk": "**Етап 39 — Калгарі й перший погляд на Скелясті гори.** На захід від Брукса прерія невпинно піднімається, і в ясну погоду стіна Скелястих гір з'являється на обрії задовго до Калгарі. Місто виросло з форту Північно-Західної кінної поліції біля злиття річок Боу й Елбоу в найбільше місто Альберти. Його авіаційну історію зберігає музей The Hangar Flight Museum біля міжнародного аеропорту. Спрінгбенк на захід від міста — жвавий аеропорт загальної авіації й навчальних польотів у передгір'ях.\n\n*Навігація:* ідіть Трансканадським шосе на захід до Калгарі, зв'яжіться з калгарійським термінальним диспетчером для транзиту або обійдіть місто з півдня, далі на захід до Спрінгбенка. Крейсерська висота 5500 футів, 1500 футів над містом. У Спрінгбенку смуга з твердим покриттям завдовжки 1500 м і диспетчерська вежа; чекайте на навчальні польоти."
+      }
+    },
+    {
+      "from": "CYBW",
+      "to": "CYGE",
+      "via": [
+        {
+          "name": {
+            "en": "Banff",
+            "uk": "Банф"
+          },
+          "lat": 51.178,
+          "lon": -115.571
+        },
+        {
+          "name": {
+            "en": "Lake Louise",
+            "uk": "Лейк-Луїз"
+          },
+          "lat": 51.417,
+          "lon": -116.215
+        },
+        {
+          "name": {
+            "en": "Kicking Horse Pass",
+            "uk": "Перевал Кікінг-Горс"
+          },
+          "lat": 51.453,
+          "lon": -116.29
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 40 — Banff, Lake Louise and the Kicking Horse Pass.** The highway enters the mountains through the Bow Valley, past Canmore, to Banff, the town of Canada's first national park, created in 1885 around the hot springs. Then it follows the Bow River to Lake Louise and climbs over the Continental Divide at the Kicking Horse Pass into British Columbia and Yoho National Park. The railway descends from the pass through the Spiral Tunnels, and both road and rail drop steeply down the Kicking Horse River to Golden on the Columbia River.\n\n*Navigation:* fly west up the Bow Valley past Banff and Lake Louise, cross the Kicking Horse Pass and follow the river down to Golden. Cruise 8,500 ft, staying in the valley with the peaks on both sides; fly this leg only with good weather and visibility across the Divide. Golden lies in the Columbia valley with a 1,400 m paved runway; mountains close on both sides.",
+        "uk": "**Етап 40 — Банф, Лейк-Луїз і перевал Кікінг-Горс.** Шосе входить у гори долиною Боу, повз Канмор, до Банфа — містечка першого національного парку Канади, створеного 1885 року довкола гарячих джерел. Далі воно йде річкою Боу до Лейк-Луїз і перетинає Великий вододіл на перевалі Кікінг-Горс, входячи в Британську Колумбію й національний парк Його. Залізниця спускається з перевалу Спіральними тунелями, а дорога й колія круто падають долиною річки Кікінг-Горс до Голдена на річці Колумбія.\n\n*Навігація:* летіть на захід долиною Боу повз Банф і Лейк-Луїз, перетніть перевал Кікінг-Горс і спускайтеся річкою до Голдена. Крейсерська висота 8500 футів, тримайтеся долини з вершинами з обох боків; летіть цей етап лише за доброї погоди й видимості над вододілом. Голден лежить у долині Колумбії, смуга з твердим покриттям завдовжки 1400 м; гори близько з обох боків."
+      }
+    },
+    {
+      "from": "CYGE",
+      "to": "CYRV",
+      "via": [
+        {
+          "name": {
+            "en": "Rogers Pass, Glacier National Park",
+            "uk": "Перевал Роджерс, національний парк Глейшер"
+          },
+          "lat": 51.3,
+          "lon": -117.519,
+          "q": "Q1161253"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 41 — Rogers Pass and the Selkirks.** West of Golden the highway climbs into the Selkirk Mountains and crosses Rogers Pass in Glacier National Park, among glaciers and steep avalanche paths. The Trans-Canada Highway was officially opened here in September 1962, completing the road across the country. Snow sheds protect the road, and the railway passes beneath the mountains in long tunnels. The route then descends the Illecillewaet valley to Revelstoke on the Columbia River, below Mount Revelstoke.\n\n*Navigation:* follow the highway east-to-west through Rogers Pass and down to Revelstoke. Cruise 8,500 ft and do not attempt the pass in low cloud; the valleys are narrow. Revelstoke airport lies south of the town by the Columbia with a 1,550 m paved runway.",
+        "uk": "**Етап 41 — перевал Роджерс і хребет Селкерк.** На захід від Голдена шосе піднімається в гори Селкерк і перетинає перевал Роджерс у національному парку Глейшер серед льодовиків і крутих лавинних жолобів. Саме тут у вересні 1962 року офіційно відкрили Трансканадське шосе, завершивши дорогу через усю країну. Дорогу захищають протилавинні галереї, а залізниця проходить під горами довгими тунелями. Далі маршрут спускається долиною Іллесіллевет до Ревелстока на річці Колумбія під горою Ревелсток.\n\n*Навігація:* ідіть уздовж шосе через перевал Роджерс і вниз до Ревелстока. Крейсерська висота 8500 футів; не пробуйте перевал за низької хмарності — долини вузькі. Аеропорт Ревелстока — на південь від міста біля Колумбії, смуга з твердим покриттям завдовжки 1550 м."
+      }
+    },
+    {
+      "from": "CYRV",
+      "to": "CZAM",
+      "via": [
+        {
+          "name": {
+            "en": "Craigellachie (the Last Spike)",
+            "uk": "Крейгеллахі (Останній костиль)"
+          },
+          "lat": 50.979,
+          "lon": -118.633
+        },
+        {
+          "name": {
+            "en": "Shuswap Lake at Sicamous",
+            "uk": "Озеро Шусвап у Сікамусі"
+          },
+          "lat": 50.837,
+          "lon": -118.976
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 42 — Eagle Pass, Craigellachie and Shuswap Lake.** West of Revelstoke the highway and the railway cross the low Eagle Pass through the Monashee Mountains. At Craigellachie, on 7 November 1885, the last spike of the Canadian Pacific Railway was driven, joining the country by rail from coast to coast; a cairn marks the place beside the road. Beyond lies Shuswap Lake, an H-shaped lake of long arms popular with houseboats, and Salmon Arm at the end of one of them.\n\n*Navigation:* follow the highway west through Eagle Pass to Craigellachie and Sicamous, then along the shore of Shuswap Lake to Salmon Arm. Cruise 6,500 ft through the pass, then descend over the lake. Salmon Arm airport is on the bench south of the town with a 1,300 m paved runway.",
+        "uk": "**Етап 42 — перевал Ігл, Крейгеллахі й озеро Шусвап.** На захід від Ревелстока шосе й залізниця перетинають низький перевал Ігл у горах Монаші. У Крейгеллахі 7 листопада 1885 року забили останній костиль Канадської тихоокеанської залізниці, з'єднавши країну колією від океану до океану; біля дороги це місце позначає пам'ятний знак. Далі лежить Шусвап — озеро у формі літери H з довгими рукавами, улюблене власниками плавучих будинків, а на кінці одного з рукавів — Салмон-Арм.\n\n*Навігація:* ідіть шосе на захід через перевал Ігл до Крейгеллахі й Сікамуса, далі берегом Шусвапу до Салмон-Арма. Крейсерська висота 6500 футів через перевал, потім знижуйтеся над озером. Аеропорт Салмон-Арма — на терасі на південь від міста, смуга з твердим покриттям завдовжки 1300 м."
+      }
+    },
+    {
+      "from": "CZAM",
+      "to": "AZ5",
+      "via": [
+        {
+          "name": {
+            "en": "Kamloops",
+            "uk": "Камлупс"
+          },
+          "lat": 50.675,
+          "lon": -120.33
+        },
+        {
+          "name": {
+            "en": "Kamloops Lake",
+            "uk": "Озеро Камлупс"
+          },
+          "lat": 50.75,
+          "lon": -120.6667,
+          "q": "Q317435"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 43 — The dry Thompson country.** West of Shuswap Lake the forest gives way to the dry interior of British Columbia: sagebrush, open grassland and bare brown hills. Kamloops lies where the North and South Thompson rivers meet. The Thompson then widens into Kamloops Lake between steep, eroded hillsides and continues west through semi-desert country to Cache Creek, an old stagecoach stop at the junction of the roads to the Cariboo and to the coast.\n\n*Navigation:* follow the South Thompson and the highway west to Kamloops, pass north of its control zone or with clearance, then follow Kamloops Lake and the Thompson River west to Cache Creek. Cruise 6,500 ft. Cache Creek has a 1,000 m paved runway on the bench above the valley; expect gusty winds and heat in summer.",
+        "uk": "**Етап 43 — сухий край Томпсона.** На захід від Шусвапу ліс поступається сухій глибинці Британської Колумбії: полин, відкриті трав'янисті схили й голі бурі пагорби. Камлупс лежить там, де сходяться Північний і Південний Томпсон. Далі Томпсон розливається озером Камлупс між крутими розмитими схилами й тече на захід напівпустелею до Кеш-Кріка — старої поштової станції на роздоріжжі доріг до Карібу й до узбережжя.\n\n*Навігація:* ідіть Південним Томпсоном і шосе на захід до Камлупса, пройдіть північніше його контрольованої зони або з дозволом, далі озером Камлупс і річкою Томпсон на захід до Кеш-Кріка. Крейсерська висота 6500 футів. У Кеш-Кріку смуга з твердим покриттям завдовжки 1000 м на терасі над долиною; влітку чекайте поривчастого вітру й спеки."
+      }
+    },
+    {
+      "from": "AZ5",
+      "to": "CYHE",
+      "via": [
+        {
+          "name": {
+            "en": "Lytton",
+            "uk": "Літтон"
+          },
+          "lat": 50.231,
+          "lon": -121.581
+        },
+        {
+          "name": {
+            "en": "Hell's Gate",
+            "uk": "Гелс-Гейт"
+          },
+          "lat": 49.781,
+          "lon": -121.451
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 44 — The Fraser Canyon.** From Cache Creek the highway follows the Thompson south to Lytton, where its clear water meets the brown Fraser River. From here both rivers' combined flow cuts the Fraser Canyon through the Coast Mountains, with the highway and two railway lines clinging to its walls. At Hell's Gate the canyon narrows to a gap of about 35 m, and an aerial tramway crosses it. The canyon opens at Yale and Hope, where the Fraser turns west towards the sea.\n\n*Navigation:* follow the Thompson to Lytton, then the Fraser Canyon south past Boston Bar and Hell's Gate to Hope. Cruise 6,500 ft above the canyon, not inside it, and turn back if cloud covers the ridges. Hope has a grass runway of about 1,200 m on the river flats west of the town; surrounding peaks rise steeply.",
+        "uk": "**Етап 44 — каньйон Фрейзера.** Від Кеш-Кріка шосе йде Томпсоном на південь до Літтона, де його прозора вода зливається з бурою річкою Фрейзер. Звідси об'єднаний потік прорізає крізь Берегові гори каньйон Фрейзера, на стінах якого тримаються шосе й дві залізниці. У Гелс-Гейт каньйон звужується до проходу завширшки близько 35 м, через який перекинута канатна дорога. Каньйон відкривається біля Єйла й Гоупа, де Фрейзер повертає на захід до моря.\n\n*Навігація:* ідіть Томпсоном до Літтона, далі каньйоном Фрейзера на південь повз Бостон-Бар і Гелс-Гейт до Гоупа. Крейсерська висота 6500 футів — над каньйоном, а не в ньому; повертайте, якщо хмари накривають гребені. У Гоупі трав'яна смуга завдовжки близько 1200 м на прирічковій рівнині на захід від містечка; довколишні вершини круто здіймаються."
+      }
+    },
+    {
+      "from": "CYHE",
+      "to": "CBQ2",
+      "via": [
+        {
+          "name": {
+            "en": "Chilliwack",
+            "uk": "Чилливак"
+          },
+          "lat": 49.16,
+          "lon": -121.95
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 45 — The Fraser Valley to Fort Langley.** Below Hope the mountains step back and the Fraser Valley opens out into rich farmland, with the snowy peaks of the Cascades to the south and the Coast Mountains to the north. The route follows the river past Chilliwack and Abbotsford, whose airport hosts a large international airshow every August, to Fort Langley. Here the Hudson's Bay Company built a trading post in 1827, and in 1858 the Colony of British Columbia was proclaimed at the fort.\n\n*Navigation:* follow the Fraser River and the highway west past Chilliwack to Fort Langley. Cruise 2,500 ft. Stay clear of the Abbotsford control zone south of the river. Fort Langley has a 1,250 m paved runway beside the river; the Vancouver terminal area begins just to the west.",
+        "uk": "**Етап 45 — долиною Фрейзера до Форт-Ленглі.** Нижче Гоупа гори відступають, і долина Фрейзера відкривається родючими полями зі сніговими вершинами Каскадних гір на півдні й Берегових гір на півночі. Маршрут іде річкою повз Чилливак і Абботсфорд, аеропорт якого щосерпня приймає велике міжнародне авіашоу, до Форт-Ленглі. Тут Компанія Гудзонової затоки 1827 року збудувала торговий пост, а 1858 року у форті проголосили колонію Британська Колумбія.\n\n*Навігація:* ідіть річкою Фрейзер і шосе на захід повз Чилливак до Форт-Ленглі. Крейсерська висота 2500 футів. Оминайте контрольовану зону Абботсфорда на південь від річки. У Форт-Ленглі смуга з твердим покриттям завдовжки 1250 м біля річки; одразу на захід починається термінальна зона Ванкувера."
+      }
+    },
+    {
+      "from": "CBQ2",
+      "to": "CYCD",
+      "via": [
+        {
+          "name": {
+            "en": "Stanley Park and Lions Gate Bridge",
+            "uk": "Стенлі-парк і міст Лайонс-Гейт"
+          },
+          "lat": 49.3,
+          "lon": -123.14
+        },
+        {
+          "name": {
+            "en": "Horseshoe Bay",
+            "uk": "Горсшу-Бей"
+          },
+          "lat": 49.375,
+          "lon": -123.273
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 46 — Vancouver and the Strait of Georgia.** The route crosses the Vancouver area to the harbour, with the towers of downtown, Stanley Park and the Lions Gate Bridge below and the North Shore mountains rising behind. The first trans-Canada flight, an Air Board relay from Nova Scotia, ended near Vancouver in October 1920, landing at Minoru Park in Richmond. At Horseshoe Bay the highway takes the ferry across the Strait of Georgia to Nanaimo on Vancouver Island, and this leg follows the ferry.\n\n*Navigation:* fly west along the Fraser, then follow the published Vancouver VFR routes over the harbour and Stanley Park to Horseshoe Bay; the airspace is busy with seaplanes and helicopters. Cross the strait to Nanaimo at 4,500 ft or higher to stay within gliding distance of land. Nanaimo has a 2,000 m paved runway south of the city.",
+        "uk": "**Етап 46 — Ванкувер і протока Джорджія.** Маршрут перетинає район Ванкувера до гавані: внизу вежі центру, Стенлі-парк і міст Лайонс-Гейт, позаду здіймаються гори Норт-Шор. Перший трансканадський переліт — естафета Повітряної ради з Нової Шотландії — закінчився біля Ванкувера в жовтні 1920 року посадкою в парку Мінору в Річмонді. У Горсшу-Бей шосе сідає на пором через протоку Джорджія до Нанаймо на острові Ванкувер, і цей етап іде за поромом.\n\n*Навігація:* летіть на захід уздовж Фрейзера, далі опублікованими VFR-маршрутами Ванкувера над гаванню й Стенлі-парком до Горсшу-Бей; простір щільний — гідролітаки й гелікоптери. Перетинайте протоку до Нанаймо на висоті 4500 футів або вище, щоб лишатися в межах планерування до суходолу. У Нанаймо смуга з твердим покриттям завдовжки 2000 м на південь від міста."
+      }
+    },
+    {
+      "from": "CYCD",
+      "to": "CYYJ",
+      "via": [
+        {
+          "name": {
+            "en": "Duncan",
+            "uk": "Дункан"
+          },
+          "lat": 48.78,
+          "lon": -123.71
+        },
+        {
+          "name": {
+            "en": "Malahat Summit",
+            "uk": "Перевал Малахат"
+          },
+          "lat": 48.565,
+          "lon": -123.57
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 47 — The Malahat to Victoria, Mile 0.** The last leg follows the highway down the east coast of Vancouver Island, past the Cowichan Valley and Duncan, then over the Malahat, the forested ridge above Saanich Inlet, to Victoria. The Trans-Canada Highway ends at Mile 0 in Beacon Hill Park on the city's waterfront, a few miles south of the airport, facing the Strait of Juan de Fuca and the Olympic Mountains. Victoria, the capital of British Columbia, is the western end of a journey of some 7,000 km by road from St. John's.\n\n*Navigation:* follow the coast and the highway south to Duncan, cross the Malahat and turn north-east over Saanich Inlet to Victoria International. Cruise 2,500 ft, higher over the Malahat. Victoria has long paved runways and a control zone on the Saanich Peninsula; Mile 0 lies in Beacon Hill Park about 12 NM to the south.",
+        "uk": "**Етап 47 — через Малахат до Вікторії, нульова миля.** Останній етап іде шосе вниз східним узбережжям острова Ванкувер, повз долину Ковічан і Дункан, а далі через Малахат — лісистий хребет над затокою Саніч — до Вікторії. Трансканадське шосе закінчується нульовою милею в парку Бікон-Гілл на набережній міста, за кілька миль на південь від аеропорту, навпроти протоки Хуан-де-Фука й Олімпійських гір. Вікторія, столиця Британської Колумбії, — західний кінець подорожі довжиною близько 7000 км дорогою від Сент-Джонса.\n\n*Навігація:* ідіть узбережжям і шосе на південь до Дункана, перетніть Малахат і поверніть на північний схід над затокою Саніч до міжнародного аеропорту Вікторії. Крейсерська висота 2500 футів, вище над Малахатом. У Вікторії довгі смуги з твердим покриттям і контрольована зона на півострові Саніч; нульова миля — у парку Бікон-Гілл приблизно за 12 миль на південь."
+      }
+    }
+  ],
+  "sources": [
+    "https://historymuseum.ca/blog/?p=11216",
+    "https://thecanadianencyclopedia.ca/en/article/trans-canada-airlines",
+    "https://collection.ingeniumcanada.org/en/id/CAVM-22290"
+  ]
+}

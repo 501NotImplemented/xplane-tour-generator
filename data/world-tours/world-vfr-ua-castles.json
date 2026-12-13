@@ -1,0 +1,278 @@
+{
+  "id": "world-vfr-ua-castles",
+  "countries": ["UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Ukraine: Castles of Galicia and Podillia",
+    "uk": "Україна: замки Галичини й Поділля"
+  },
+  "summary": {
+    "en": "Ten legs from Lviv and back through the castle country of western Ukraine: Zhovkva, the Golden Horseshoe of Olesko, Pidhirtsi and Zolochiv, Halych, Zbarazh, Sataniv, Medzhybizh, Bar, Kamianets-Podilskyi, Khotyn, Buchach and the rock fortress of Tustan.",
+    "uk": "Десять етапів зі Львова й назад замковим краєм Західної України: Жовква, «Золота підкова» Олеська, Підгірців і Золочева, Галич, Збараж, Сатанів, Меджибіж, Бар, Кам'янець-Подільський, Хотин, Бучач і скельна фортеця Тустань."
+  },
+  "story": {
+    "en": "Western Ukraine kept more castles than almost any other part of the country. They stood on the old frontier between the Polish–Lithuanian Commonwealth and the Ottoman world, on the rivers that cut the Podillia plateau into canyons, and on the hills of Galicia. This tour links them in a loop of ten legs: north from Lviv to Zhovkva, east along the Golden Horseshoe of Olesko, Pidhirtsi and Zolochiv, south to Halych, the old capital that gave Galicia its name, and across the Zbruch into Podillia.\n\nThere the route follows the castles of Sataniv, Medzhybizh, Letychiv and Bar, then turns to the Dniester for the greatest of them all: Kamianets-Podilskyi on its island of rock in the Smotrych canyon, Zhvanets and Khotyn facing each other across the river. The way home passes the ruins of Chervonohorod and Buchach and ends in the Carpathian foothills at Tustan, a medieval fortress cut into sandstone cliffs, before a last leg back over Lviv.\n\nThe skies here have their own history. Lviv's airfield at Skniłów became fully operational in 1929, and by 1936 the Polish airline LOT flew from it to Bucharest, Sofia, Thessaloniki and Athens. In the summer of 1919, when Kamianets-Podilskyi was the temporary seat of the government of the Ukrainian People's Republic, the German company Deutsche Luft-Reederei flew its giant five-engined Zeppelin-Staaken airliners between the town and Central Europe with diplomatic mail, medicines and banknotes. Several of those flights ended in forced landings, and one in a fatal crash.\n\nThe country is gentle: rolling farmland, river valleys and low hills, with the Carpathians rising in the south-west on the last legs. Most airfields are small, some short and unpaved. Fly at 2,500 ft or higher, at least 1,500 ft above the towns, and circle the castles at a respectful distance.",
+    "uk": "Західна Україна зберегла більше замків, ніж будь-яка інша частина країни. Вони стояли на давньому пограниччі між Річчю Посполитою та османським світом, над річками, що розрізали Подільське плато на каньйони, і на пагорбах Галичини. Цей тур поєднує їх у коло з десяти етапів: зі Львова на північ до Жовкви, на схід «Золотою підковою» Олеська, Підгірців і Золочева, на південь до Галича, давньої столиці, що дала назву Галичині, і через Збруч на Поділля.\n\nТам маршрут іде повз замки Сатанова, Меджибожа, Летичева й Бара, а тоді повертає до Дністра, до найвеличнішої з усіх фортець — Кам'янця-Подільського на кам'яному острові в каньйоні Смотрича — і до Жванця й Хотина, що дивляться один на одного через річку. Дорога додому минає руїни Червоногорода й Бучача і закінчується в передгір'ях Карпат біля Тустані, середньовічної фортеці, вирубаної в пісковикових скелях, а останній етап повертає над Львів.\n\nНебо тут має власну історію. Львівський аеродром у Скнилові запрацював на повну 1929 року, а до 1936-го польська авіакомпанія LOT літала звідти до Бухареста, Софії, Салонік і Афін. Улітку 1919 року, коли Кам'янець-Подільський був тимчасовим осередком уряду УНР, німецька компанія Deutsche Luft-Reederei возила між містом і Центральною Європою дипломатичну пошту, ліки й банкноти на велетенських п'ятимоторних літаках «Цепелін-Штаакен». Кілька тих рейсів закінчилися вимушеними посадками, а один — катастрофою.\n\nКраєвид тут м'який: хвилясті поля, річкові долини й невисокі пагорби, а на останніх етапах на південному заході здіймаються Карпати. Більшість аеродромів невеликі, деякі короткі й ґрунтові. Летіть на 2500 футах або вище, не нижче 1500 футів над містами, і облітайте замки на шанобливій відстані."
+  },
+  "legs": [
+    {
+      "from": "UKLL",
+      "to": "XUK002R",
+      "via": [
+        {
+          "name": {
+            "en": "Zhovkva Castle",
+            "uk": "Жовківський замок"
+          },
+          "lat": 50.0544,
+          "lon": 23.9689,
+          "q": "Q2425762"
+        },
+        {
+          "name": {
+            "en": "Olesko Castle",
+            "uk": "Олеський замок"
+          },
+          "lat": 49.9683,
+          "lon": 24.9006,
+          "q": "Q785544"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Zhovkva and Olesko.** From Lviv the route turns north to Zhovkva, a town laid out around 1600 by the hetman Stanisław Żółkiewski as an ideal Renaissance town, with the castle, the market square and the churches planned together. Eastward the land rises onto the low ridges of the Voroniaky. Olesko castle stands on a lone hill above the marshes of the Western Bug; two kings of Poland were born in it, John III Sobieski in 1629 and Michał Korybut Wiśniowiecki in 1640. It is the first of the three castles of the Golden Horseshoe. Brody lies a few minutes further north-east.\n\n*Navigation:* depart Lviv to the north, keeping clear of the city, and follow the road to Zhovkva. Then head east over farmland and woods to the hill of Olesko, and on to Brody. Cruise 2,500 ft, at least 1,500 ft above the towns. Brody has a long paved runway built as a military air base.",
+        "uk": "**Етап 1 — Жовква й Олесько.** Зі Львова маршрут повертає на північ до Жовкви — міста, яке близько 1600 року гетьман Станіслав Жолкевський заклав як ідеальне ренесансне місто, де замок, ринкова площа й храми сплановані разом. На схід земля здіймається на невисокі пасма Вороняків. Олеський замок стоїть на самотньому пагорбі над болотами Західного Бугу; у ньому народилися два польські королі — Ян III Собеський 1629 року й Михайло Корибут Вишневецький 1640-го. Це перший із трьох замків «Золотої підкови». Броди — за кілька хвилин далі на північний схід.\n\n*Навігація:* вилітайте зі Львова на північ, оминаючи місто, і йдіть уздовж дороги до Жовкви. Далі на схід над полями й лісами до пагорба Олеська і до Бродів. Крейсерська висота 2500 футів, не нижче 1500 футів над містами. У Бродах довга бетонна смуга, збудована для військової авіабази."
+      }
+    },
+    {
+      "from": "XUK002R",
+      "to": "XUK001I",
+      "via": [
+        {
+          "name": {
+            "en": "Pidhirtsi Castle",
+            "uk": "Підгорецький замок"
+          },
+          "lat": 49.9431,
+          "lon": 24.9835,
+          "q": "Q943794"
+        },
+        {
+          "name": {
+            "en": "Zolochiv Castle",
+            "uk": "Золочівський замок"
+          },
+          "lat": 49.802,
+          "lon": 24.9062,
+          "q": "Q2971093"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Pidhirtsi and Zolochiv.** The other two castles of the Golden Horseshoe. Pidhirtsi was built in 1635–1640 for the hetman Stanisław Koniecpolski as a palace inside bastioned walls; from the air you see its terraced garden and, across the road, the domed church of St Joseph. A few miles south, Zolochiv castle is a square fort with four corner bastions; inside the walls stands the small Chinese Palace, built for the Sobieski family. Beyond Zolochiv the route crosses the Hologory hills and the upper Dniester basin, a country of villages, ponds and woods.\n\n*Navigation:* south-west from Brody to Pidhirtsi, then south to Zolochiv; both lie just off the Lviv–Ternopil road. Then south-west across open country to Lyubsha. Cruise 2,500 ft, 1,500 ft AGL over Zolochiv. Lyubsha has a long paved runway.",
+        "uk": "**Етап 2 — Підгірці й Золочів.** Два інші замки «Золотої підкови». Підгорецький замок збудували 1635–1640 років для гетьмана Станіслава Конецпольського як палац усередині бастіонних мурів; з висоти видно його терасовий сад, а через дорогу — храм святого Йосипа з банею. За кілька миль на південь Золочівський замок — квадратна фортеця з чотирма кутовими бастіонами; у мурах стоїть невеликий Китайський палац, збудований для родини Собеських. За Золочевом маршрут перетинає пагорби Гологір і верхів'я Дністра — край сіл, ставків і лісів.\n\n*Навігація:* з Бродів на південний захід до Підгірців, далі на південь до Золочева; обидва замки поблизу траси Львів — Тернопіль. Потім на південний захід над відкритою місцевістю до Любші. Крейсерська висота 2500 футів, над Золочевом не нижче 1500 футів над землею. У Любші довга бетонна смуга."
+      }
+    },
+    {
+      "from": "XUK001I",
+      "to": "UKLT",
+      "via": [
+        {
+          "name": {
+            "en": "Halych Castle",
+            "uk": "Галицький замок"
+          },
+          "lat": 49.1217,
+          "lon": 24.7303
+        },
+        {
+          "name": {
+            "en": "Berezhany Castle",
+            "uk": "Бережанський замок"
+          },
+          "lat": 49.4462,
+          "lon": 24.945
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Halych and Berezhany.** The route follows the Dniester to Halych, the town that gave its name to Galicia. In the 12th and 13th centuries it was the capital of a powerful principality, whose old centre lay a few miles south at Krylos; the castle on the hill above the river is a later fortress, partly rebuilt. North of the Dniester the land rises into wooded hills to Berezhany, where the Sieniawski family built a castle in the 16th century on a site once surrounded by water and marsh. From there open farmland leads east to Ternopil and its lake.\n\n*Navigation:* south-east from Lyubsha to the Dniester, follow the river to Halych, then north over the hills to Berezhany and east to Ternopil. Cruise 2,500 ft, at least 1,500 ft above the towns. Ternopil airport has a paved runway of about 2,000 m; contact the tower in good time.",
+        "uk": "**Етап 3 — Галич і Бережани.** Маршрут іде вздовж Дністра до Галича — міста, що дало назву Галичині. У XII–XIII століттях він був столицею могутнього князівства, чий давній осередок лежав за кілька миль на південь, у Крилосі; замок на пагорбі над річкою — пізніша фортеця, частково відбудована. На північ від Дністра земля здіймається лісистими пагорбами до Бережан, де родина Сенявських у XVI столітті збудувала замок на місці, колись оточеному водою й болотами. Звідти відкриті поля ведуть на схід до Тернополя і його ставу.\n\n*Навігація:* з Любші на південний схід до Дністра, уздовж річки до Галича, тоді на північ над пагорбами до Бережан і на схід до Тернополя. Крейсерська висота 2500 футів, не нижче 1500 футів над містами. В аеропорту Тернополя бетонна смуга близько 2000 м; заздалегідь виходьте на зв'язок із диспетчером."
+      }
+    },
+    {
+      "from": "UKLT",
+      "to": "UKLH",
+      "via": [
+        {
+          "name": {
+            "en": "Zbarazh Castle",
+            "uk": "Збаразький замок"
+          },
+          "lat": 49.6634,
+          "lon": 25.7854,
+          "q": "Q2385597"
+        },
+        {
+          "name": {
+            "en": "Sataniv Castle",
+            "uk": "Сатанівський замок"
+          },
+          "lat": 49.2514,
+          "lon": 26.2644
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Zbarazh and Sataniv.** Zbarazh castle, a square bastioned fortress of the early 17th century, stands on a hill above the town; in 1649 it withstood a long siege by the Cossack and Crimean armies, the episode later told in Henryk Sienkiewicz's novel *With Fire and Sword*. South-east the route reaches the Zbruch, for more than a century the border between Austrian Galicia and Russian Podillia, and follows it to Sataniv, an old fortified town whose castle ruins and stone town gate stand above the river. Khmelnytskyi lies to the north-east across the plain of the Southern Bug.\n\n*Navigation:* north-east from Ternopil to Zbarazh, then south-east across farmland to the Zbruch valley and Sataniv, and north-east to Khmelnytskyi. Cruise 2,500 ft, 1,500 ft AGL over the towns. Khmelnytskyi has a paved runway of about 2,200 m.",
+        "uk": "**Етап 4 — Збараж і Сатанів.** Збаразький замок, квадратна бастіонна фортеця початку XVII століття, стоїть на пагорбі над містом; 1649 року він витримав довгу облогу козацького й кримського війська — цей епізод згодом описав Генрик Сенкевич у романі «Вогнем і мечем». На південний схід маршрут виходить до Збруча, що понад століття був кордоном між австрійською Галичиною й російським Поділлям, і йде ним до Сатанова — давнього укріпленого містечка, чиї руїни замку й кам'яна міська брама стоять над річкою. Хмельницький — на північному сході, за рівниною Південного Бугу.\n\n*Навігація:* з Тернополя на північний схід до Збаража, далі на південний схід над полями до долини Збруча й Сатанова, а тоді на північний схід до Хмельницького. Крейсерська висота 2500 футів, над містами не нижче 1500 футів над землею. У Хмельницькому бетонна смуга близько 2200 м."
+      }
+    },
+    {
+      "from": "UKLH",
+      "to": "XUK0028",
+      "via": [
+        {
+          "name": {
+            "en": "Medzhybizh Fortress",
+            "uk": "Меджибізький замок"
+          },
+          "lat": 49.4365,
+          "lon": 27.4121,
+          "q": "Q2387627"
+        },
+        {
+          "name": {
+            "en": "Letychiv Castle",
+            "uk": "Летичівський замок"
+          },
+          "lat": 49.385,
+          "lon": 27.6242
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Medzhybizh and Letychiv.** The route follows the Southern Bug downstream. Medzhybizh fortress stands on the point where the Buzhok joins the Bug, its walls and towers mostly of the 16th century; the town is also known as the home of the Baal Shem Tov, the founder of Hasidism. A few miles further down the river, Letychiv keeps the remains of a castle founded at the end of the 16th century, later given to a Dominican monastery whose large church still dominates the town. Beyond it the Bug winds east between fields towards Vinnytsia.\n\n*Navigation:* east from Khmelnytskyi along the Southern Bug to Medzhybizh, on to Letychiv, then east-south-east across open farmland to Sutysky. Cruise 2,500 ft, 1,500 ft AGL over the towns. Sutysky is a small unpaved field of about 1,000 m: check the wind and the surface before landing.",
+        "uk": "**Етап 5 — Меджибіж і Летичів.** Маршрут іде за течією Південного Бугу. Меджибізька фортеця стоїть на мисі, де Бужок впадає в Буг; її мури й вежі здебільшого походять із XVI століття. Містечко відоме й тим, що тут жив Бааль Шем Тов, засновник хасидизму. За кілька миль нижче за течією Летичів зберіг рештки замку, заснованого наприкінці XVI століття, який згодом передали домініканському монастирю; його великий костел і досі панує над містечком. Далі Буг петляє на схід поміж полями до Вінниці.\n\n*Навігація:* з Хмельницького на схід уздовж Південного Бугу до Меджибожа, далі до Летичева, а тоді на схід-південний схід над полями до Сутиски. Крейсерська висота 2500 футів, над містечками не нижче 1500 футів над землею. Сутиски — невеликий ґрунтовий аеродром завдовжки близько 1000 м: перед посадкою перевірте вітер і стан поверхні."
+      }
+    },
+    {
+      "from": "XUK0028",
+      "to": "XUK001Q",
+      "via": [
+        {
+          "name": {
+            "en": "Bar Castle",
+            "uk": "Барський замок"
+          },
+          "lat": 49.0667,
+          "lon": 27.6667
+        },
+        {
+          "name": {
+            "en": "Kamianets-Podilskyi Castle",
+            "uk": "Кам'янець-Подільська фортеця"
+          },
+          "lat": 48.6733,
+          "lon": 26.5625,
+          "q": "Q2375603"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Bar and Kamianets-Podilskyi.** Bar belonged in the 16th century to Queen Bona Sforza, who named it after her Italian duchy of Bari; only parts of the walls of its fortress remain. In 1768 the town gave its name to the Bar Confederation. South-west the plateau of Podillia is cut ever deeper by the rivers flowing to the Dniester, and the route ends at the greatest fortress of the region. The old town of Kamianets-Podilskyi stands on an island of rock almost surrounded by the canyon of the Smotrych; the castle sits on a neck of rock to the west, joined to the town by a bridge.\n\n*Navigation:* west from Sutysky to Bar, then south-west over the Podillia plateau to Kamianets-Podilskyi. Pass the castle and the canyon, then turn north-east to the airfield. Cruise 2,500 ft, 1,500 ft AGL over Kamianets. The airfield is short and unpaved, about 670 m: plan a careful approach.",
+        "uk": "**Етап 6 — Бар і Кам'янець-Подільський.** У XVI столітті Бар належав королеві Боні Сфорці, яка назвала його на честь свого італійського герцогства Барі; від мурів його фортеці лишилися тільки частини. 1768 року місто дало назву Барській конфедерації. На південний захід Подільське плато дедалі глибше розрізають річки, що течуть до Дністра, і маршрут закінчується біля найвеличнішої фортеці краю. Старе місто Кам'янця-Подільського стоїть на кам'яному острові, майже оточеному каньйоном Смотрича; замок — на скелястому перешийку на заході, з'єднаний із містом мостом.\n\n*Навігація:* із Сутиски на захід до Бара, далі на південний захід над Подільським плато до Кам'янця-Подільського. Пройдіть повз замок і каньйон, тоді поверніть на північний схід до аеродрому. Крейсерська висота 2500 футів, над Кам'янцем не нижче 1500 футів над землею. Аеродром короткий і ґрунтовий, близько 670 м: плануйте заходження уважно."
+      }
+    },
+    {
+      "from": "XUK001Q",
+      "to": "XUK001M",
+      "via": [
+        {
+          "name": {
+            "en": "Zhvanets Castle",
+            "uk": "Жванецький замок"
+          },
+          "lat": 48.5517,
+          "lon": 26.4847
+        },
+        {
+          "name": {
+            "en": "Khotyn Fortress",
+            "uk": "Хотинська фортеця"
+          },
+          "lat": 48.5219,
+          "lon": 26.4983,
+          "q": "Q141012"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Zhvanets and Khotyn.** A short hop south to the Dniester, where two fortresses face each other across the river. On the left bank, at the mouth of the Zhvanchyk, stand the ruins of Zhvanets castle. On the right bank, Khotyn fortress rises from a rock at the water's edge, its high walls patterned with bands of brick. Two great battles were fought here: in 1621 the army of the Commonwealth and the Zaporozhian Cossacks held their camp against the Ottoman army, and in 1673 the hetman Jan Sobieski won a victory here a year before he was elected king. From Khotyn the route crosses the hills of northern Bukovina.\n\n*Navigation:* south from Kamianets along the Smotrych to the Dniester, pass Zhvanets on the near bank and Khotyn on the far bank, then west-south-west to Shypyntsi. Cruise 2,500 ft. Shypyntsi is a short grass strip of about 550 m: approach with care and plan your go-around.",
+        "uk": "**Етап 7 — Жванець і Хотин.** Короткий переліт на південь до Дністра, де дві фортеці дивляться одна на одну через річку. На лівому березі, біля гирла Жванчика, — руїни Жванецького замку. На правому березі з'являється Хотинська фортеця на скелі над самою водою, її високі мури прикрашені смугами цегли. Тут відбулися дві великі битви: 1621 року військо Речі Посполитої й запорозькі козаки втримали табір проти османської армії, а 1673 року гетьман Ян Собеський здобув тут перемогу за рік до свого обрання королем. Від Хотина маршрут перетинає пагорби Північної Буковини.\n\n*Навігація:* з Кам'янця на південь уздовж Смотрича до Дністра, пройдіть Жванець на ближньому березі й Хотин на дальньому, тоді на захід-південний захід до Шипинців. Крейсерська висота 2500 футів. Шипинці — коротка трав'яна смуга близько 550 м: заходьте обережно і плануйте відхід на друге коло."
+      }
+    },
+    {
+      "from": "XUK001M",
+      "to": "XUK001H",
+      "via": [
+        {
+          "name": {
+            "en": "Chervonohorod Castle",
+            "uk": "Червоногородський замок"
+          },
+          "lat": 48.8042,
+          "lon": 25.5967
+        },
+        {
+          "name": {
+            "en": "Buchach Castle",
+            "uk": "Бучацький замок"
+          },
+          "lat": 49.0597,
+          "lon": 25.3914
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Chervonohorod and Buchach.** North of the Dniester the Podillia plateau is cut by the deep, winding valleys of its tributaries. In the loop of the Dzhuryn stand the ruins of Chervonohorod castle and, beside them, a waterfall of about 16 metres, one of the highest on a lowland river in Ukraine. Further north-west, on the Strypa, the ruins of Buchach castle look over a town known for its 18th-century town hall, decorated with sculptures from the workshop of Johann Georg Pinsel. From Buchach open farmland leads west towards the Dniester and the foothills beyond.\n\n*Navigation:* north-west from Shypyntsi across the Dniester to the Dzhuryn valley, follow it to Chervonohorod, then north-west to Buchach and west to Kopanky. Cruise 2,500 ft, 1,500 ft AGL over Buchach. Kopanky is a short paved strip of about 520 m: fly a stabilised approach.",
+        "uk": "**Етап 8 — Червоногород і Бучач.** На північ від Дністра Подільське плато розрізають глибокі звивисті долини його приток. У петлі Джурина стоять руїни Червоногородського замку, а поруч — водоспад заввишки близько 16 метрів, один із найвищих рівнинних водоспадів України. Далі на північний захід, над Стрипою, руїни Бучацького замку дивляться на місто, відоме ратушею XVIII століття зі скульптурами з майстерні Йоганна Георга Пінзеля. Від Бучача відкриті поля ведуть на захід, до Дністра і передгір'їв за ним.\n\n*Навігація:* із Шипинців на північний захід через Дністер до долини Джурина, уздовж неї до Червоногорода, тоді на північний захід до Бучача й на захід до Копанок. Крейсерська висота 2500 футів, над Бучачем не нижче 1500 футів над землею. Копанки — коротка бетонна смуга близько 520 м: заходьте стабілізовано."
+      }
+    },
+    {
+      "from": "XUK001H",
+      "to": "XUK001B",
+      "via": [
+        {
+          "name": {
+            "en": "Tustan rock fortress",
+            "uk": "Скельна фортеця Тустань"
+          },
+          "lat": 49.1914,
+          "lon": 23.4095
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Tustan.** West of the Dniester the land rises into the foothills of the Carpathians. At Urych, among beech forests, a ridge of sandstone cliffs carries the traces of Tustan, a medieval fortress of the 9th to 13th centuries. No walls stand today: the fortress was built of timber, and what remains are the grooves, steps and sockets cut into the rock that held its beams. On the way you pass the oil and salt towns of the foothills, Bolekhiv and Stryi, before turning north to Drohobych.\n\n*Navigation:* west from Kopanky over the Dniester plain, keeping south of Stryi, to the cliffs of Urych; stay well above the ridge and the forested hills, then turn north-east to Drohobych. Cruise 3,500 ft near the hills, at least 1,500 ft above the towns. Drohobych has a paved runway of about 900 m.",
+        "uk": "**Етап 9 — Тустань.** На захід від Дністра земля здіймається в передгір'я Карпат. В Уричі серед букових лісів пасмо пісковикових скель зберігає сліди Тустані — середньовічної фортеці IX–XIII століть. Мурів тут сьогодні немає: фортецю будували з дерева, і від неї лишилися пази, сходинки й гнізда, вирубані в скелі для її балок. Дорогою ви минаєте міста передгір'я, відомі нафтою й сіллю, — Болехів і Стрий, — а тоді повертаєте на північ до Дрогобича.\n\n*Навігація:* з Копанок на захід над рівниною Дністра, південніше від Стрия, до скель Урича; тримайтеся значно вище за хребет і лісисті пагорби, тоді поверніть на північний схід до Дрогобича. Крейсерська висота 3500 футів біля гір, не нижче 1500 футів над містами. У Дрогобичі бетонна смуга близько 900 м."
+      }
+    },
+    {
+      "from": "XUK001B",
+      "to": "UKLL",
+      "via": [
+        {
+          "name": {
+            "en": "Lviv High Castle",
+            "uk": "Високий замок у Львові"
+          },
+          "lat": 49.8483,
+          "lon": 24.0389,
+          "q": "Q2623848"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Back to Lviv.** Drohobych keeps two wooden churches and an old salt works among its streets; the church of St George is on the UNESCO list of the wooden churches of the Carpathian region. North-east the route crosses the farmland of the Dniester basin to Lviv. The old town, a World Heritage Site since 1998, spreads below the High Castle hill, where the stone castle of the Galician princes once stood; today the hill carries a mound and a viewpoint over the roofs, domes and towers of the city. The airport lies on the south-western edge of Lviv, at the place of the old Skniłów airfield.\n\n*Navigation:* north-east from Drohobych along the road to Lviv, then around the eastern side of the city to pass the High Castle, staying at least 1,500 ft above the city, and turn back south-west to the airport. Cruise 2,500 ft. Lviv is an international airport with a long paved runway; join as the tower instructs.",
+        "uk": "**Етап 10 — Назад до Львова.** Дрогобич зберіг дві дерев'яні церкви й давню солеварню серед вулиць; церква святого Юра внесена до списку ЮНЕСКО як одна з дерев'яних церков Карпатського регіону. На північний схід маршрут перетинає поля басейну Дністра до Львова. Старе місто, пам'ятка Світової спадщини з 1998 року, розкинулося під пагорбом Високого замку, де колись стояв мурований замок галицьких князів; сьогодні на пагорбі — насипаний курган і оглядовий майданчик над дахами, банями й вежами міста. Аеропорт — на південно-західному краю Львова, на місці давнього аеродрому Скнилів.\n\n*Навігація:* з Дрогобича на північний схід уздовж дороги до Львова, тоді обійдіть місто зі сходу, щоб пройти повз Високий замок, не нижче 1500 футів над містом, і поверніть на південний захід до аеропорту. Крейсерська висота 2500 футів. Львів — міжнародний аеропорт із довгою бетонною смугою; заходьте за вказівками диспетчера."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lviv_Danylo_Halytskyi_International_Airport",
+    "https://militarnyi.com/uk/blogs/giganty-v-nebi-ukrayiny-povitryane-spoluchennya-unr-iz-zahidnoyu-yevropoyu/"
+  ]
+}

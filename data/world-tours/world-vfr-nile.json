@@ -1,0 +1,376 @@
+{
+  "id": "world-vfr-nile",
+  "countries": ["EG", "SD"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Nile: From the Delta to Khartoum",
+    "uk": "Ніл: від Дельти до Хартума"
+  },
+  "summary": {
+    "en": "Thirteen legs up the Nile from Alexandria to Khartoum: Rosetta and the Delta, Cairo and the pyramids of Giza, Dahshur and Meidum, Amarna, Abydos and Dendera, Luxor, Edfu, Aswan and Abu Simbel, then Kerma, Old Dongola, Jebel Barkal and Meroë to the meeting of the Blue and White Nile — the line of the first air routes from Cairo into Africa.",
+    "uk": "Тринадцять етапів угору Нілом від Александрії до Хартума: Розетта й Дельта, Каїр і піраміди Гізи, Дахшур і Медум, Амарна, Абідос і Дендера, Луксор, Едфу, Асуан і Абу-Сімбел, далі Керма, Стара Донгола, Джебель-Баркал і Мерое аж до злиття Блакитного й Білого Нілу — лінія перших авіамаршрутів із Каїра вглиб Африки."
+  },
+  "story": {
+    "en": "For the pioneers of long-distance flying the Nile was the road into Africa: a green line through the desert, with water, towns and landing grounds all the way from the Mediterranean to the Sudan. This tour flies the river upstream for more than 1,300 NM, from the Delta to the confluence at Khartoum.\n\nIt starts at Alexandria and crosses the Delta by Rosetta, where the Rosetta Stone was found in 1799, to Mansurah on the Damietta branch, then follows the river to Cairo. Aviation came early here. In February 1910 the Great Week of Aviation at Heliopolis brought French and Belgian aviators to fly before the Khedive, one of the first flying meetings on the continent. Almaza aerodrome nearby became the home of Misr Airwork, founded in 1932, which opened its first service, to Alexandria, the next year and later grew into EgyptAir.\n\nSouth of Cairo the route passes the pyramids of Giza, Dahshur and Meidum, the tombs of Beni Hasan, Akhenaten's city at Amarna and the temples of Abydos and Dendera, and reaches Luxor and the great temple towns of Upper Egypt: Esna, Edfu and Kom Ombo. From Aswan it follows Lake Nasser to Abu Simbel and into Sudan, past Kerma, Old Dongola, the sacred mountain of Jebel Barkal and the pyramids of Meroë.\n\nThe early record flights to the Cape all came this way. In February 1920 Pierre van Ryneveld and Quintin Brand wrecked their first Vickers Vimy near Korosko, a village now under Lake Nasser, before going on to Cape Town. In 1925–26 Alan Cobham followed the river through Khartoum on his survey flight to the Cape, and in the 1930s Imperial Airways' services from Cairo to southern Africa called at Wadi Halfa and Khartoum, the flying boats from 1937 alighting on the Nile itself.\n\nThe legs are long, the land beyond the valley is empty desert and summer heat is severe. Plan fuel carefully, fly early in the day and keep the river in sight.",
+    "uk": "Для піонерів далеких перельотів Ніл був дорогою вглиб Африки: зелена лінія крізь пустелю з водою, містами й посадковими майданчиками від Середземного моря аж до Судану. Цей тур летить річкою вгору понад 1300 морських миль — від Дельти до злиття в Хартумі.\n\nВін починається в Александрії й перетинає Дельту через Розетту, де 1799 року знайшли Розеттський камінь, до Мансури на Дам'єттському рукаві, а потім іде річкою до Каїра. Авіація прийшла сюди рано. У лютому 1910 року Великий тиждень авіації в Геліополісі зібрав французьких і бельгійських авіаторів, які літали перед хедивом, — це була одна з перших авіаційних зустрічей на континенті. Сусідній аеродром Алмаза став домівкою Misr Airwork: компанію заснували 1932 року, наступного року вона відкрила перший рейс — до Александрії, а згодом виросла в EgyptAir.\n\nНа південь від Каїра маршрут минає піраміди Гізи, Дахшура й Медума, гробниці Бені-Хасана, місто Ехнатона в Амарні й храми Абідоса та Дендери й доходить до Луксора та великих храмових міст Верхнього Єгипту: Есни, Едфу й Ком-Омбо. Від Асуана він іде вздовж озера Насер до Абу-Сімбела й далі в Судан повз Керму, Стару Донголу, священну гору Джебель-Баркал і піраміди Мерое.\n\nРанні рекордні перельоти до Капа всі пролягали тут. У лютому 1920 року П'єр ван Райнвелд і Квінтін Бренд розбили свій перший «Вікерс Вімі» біля Короско — селища, яке нині лежить під озером Насер, — і все ж дісталися Кейптауна. У 1925–1926 роках Алан Кобем пролетів уздовж річки через Хартум у розвідувальному перельоті до Капа, а в 1930-х рейси Imperial Airways з Каїра на південь Африки робили зупинки у Ваді-Хальфі й Хартумі, причому з 1937 року летючі човни сідали просто на Ніл.\n\nЕтапи довгі, за межами долини — порожня пустеля, а літня спека нещадна. Ретельно плануйте пальне, летіть зранку й не випускайте річку з поля зору."
+  },
+  "legs": [
+    {
+      "from": "HEAX",
+      "to": "HE32",
+      "via": [
+        {
+          "name": {
+            "en": "Abu Qir Bay",
+            "uk": "Затока Абукір"
+          },
+          "lat": 31.32,
+          "lon": 30.06
+        },
+        {
+          "name": {
+            "en": "Rosetta (Rashid)",
+            "uk": "Розетта (Рашид)"
+          },
+          "lat": 31.4,
+          "lon": 30.42
+        },
+        {
+          "name": {
+            "en": "Lake Burullus",
+            "uk": "Озеро Буруллус"
+          },
+          "lat": 31.45,
+          "lon": 30.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Rosetta and the northern Delta.** The tour leaves Alexandria eastward along the shore to Abu Qir Bay, where Nelson destroyed the French fleet in the Battle of the Nile in 1798. Beyond it the Rosetta branch of the Nile reaches the sea at Rashid, the town the Europeans called Rosetta; French soldiers found the Rosetta Stone near here in 1799, the key to reading hieroglyphs. Further east lies Lake Burullus, a wide shallow lagoon behind a thin sand bar. The leg then turns south-east over the flat, crowded farmland of the Delta, cut by canals, to Mansurah on the Damietta branch.\n\n*Navigation:* depart El Nouzha to the east, follow the coast to Abu Qir and Rashid, then the shore of Lake Burullus. From the lake head south-east to the Damietta branch at Mansurah. Cruise 2,500 ft, at least 1,500 ft above the towns, which are almost continuous. Al Mansurah is an air base with a 2,770 m paved runway; haze over the Delta often limits visibility.",
+        "uk": "**Етап 1 — Розетта й північ Дельти.** Тур вилітає з Александрії на схід уздовж берега до затоки Абукір, де 1798 року Нельсон знищив французький флот у битві на Нілі. За нею Розеттський рукав Нілу впадає в море біля Рашида — міста, яке європейці називали Розеттою; 1799 року французькі солдати знайшли поблизу Розеттський камінь, ключ до читання ієрогліфів. Далі на схід лежить озеро Буруллус — широка мілка лагуна за тонкою піщаною косою. Потім етап повертає на південний схід над пласкими густонаселеними полями Дельти, порізаними каналами, до Мансури на Дам'єттському рукаві.\n\n*Навігація:* вилітайте з Ель-Нузхи на схід, ідіть берегом до Абукіра й Рашида, тоді вздовж озера Буруллус. Від озера беріть на південний схід до Дам'єттського рукава біля Мансури. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами й селами, що тягнуться майже суцільно. Ель-Мансура — авіабаза зі смугою 2770 м із твердим покриттям; серпанок над Дельтою часто обмежує видимість."
+      }
+    },
+    {
+      "from": "HE32",
+      "to": "HEAZ",
+      "via": [
+        {
+          "name": {
+            "en": "Benha",
+            "uk": "Бенха"
+          },
+          "lat": 30.46,
+          "lon": 31.18
+        },
+        {
+          "name": {
+            "en": "Delta Barrage",
+            "uk": "Дельтова загата"
+          },
+          "lat": 30.1844,
+          "lon": 31.1167,
+          "q": "Q5254573"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Up the Damietta branch to Cairo.** From Mansurah the route follows the Damietta branch south through the heart of the Delta, past the city of Benha, to the Delta Barrage, the 19th-century barrages built where the Nile divides into its Rosetta and Damietta branches. Here the Delta ends and the single river begins, with Cairo spreading along both banks to the south. The leg ends at Almaza in Heliopolis, the garden suburb built by Baron Empain in the early 20th century. In February 1910 Heliopolis held its Great Week of Aviation, and the aerodrome at Almaza later became the base of Misr Airwork, the forerunner of EgyptAir.\n\n*Navigation:* follow the Damietta branch south to Benha and on to the barrage, then turn east across the northern suburbs to Heliopolis. Cruise 2,500 ft until the barrage, then follow Cairo approach's instructions; the airspace is busy and Cairo International lies just east of Almaza. Almaza has a 2,056 m paved runway in the middle of the city.",
+        "uk": "**Етап 2 — Угору Дам'єттським рукавом до Каїра.** Від Мансури маршрут іде Дам'єттським рукавом на південь через серце Дельти, повз місто Бенха, до Дельтової загати — греблі XIX століття, збудованої там, де Ніл ділиться на Розеттський і Дам'єттський рукави. Тут Дельта закінчується й починається єдина річка, а на південь по обох берегах розкинувся Каїр. Етап завершується в Алмазі в Геліополісі — передмісті-саду, яке на початку XX століття збудував барон Емпен. У лютому 1910 року в Геліополісі відбувся Великий тиждень авіації, а аеродром Алмаза згодом став базою Misr Airwork, попередниці EgyptAir.\n\n*Навігація:* ідіть Дам'єттським рукавом на південь до Бенхи й далі до загати, тоді повертайте на схід над північними передмістями до Геліополіса. До загати тримайте 2500 футів, далі виконуйте вказівки підходу Каїра: повітряний простір завантажений, а Каїрський міжнародний аеропорт лежить одразу на схід від Алмази. Алмаза має смугу 2056 м із твердим покриттям посеред міста."
+      }
+    },
+    {
+      "from": "HEAZ",
+      "to": "HEBS",
+      "via": [
+        {
+          "name": {
+            "en": "Pyramids of Giza",
+            "uk": "Піраміди Гізи"
+          },
+          "lat": 29.9792,
+          "lon": 31.1342
+        },
+        {
+          "name": {
+            "en": "Bent Pyramid, Dahshur",
+            "uk": "Ламана піраміда, Дахшур"
+          },
+          "lat": 29.79,
+          "lon": 31.209
+        },
+        {
+          "name": {
+            "en": "Pyramid of Meidum",
+            "uk": "Піраміда Медума"
+          },
+          "lat": 29.388,
+          "lon": 31.157
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The pyramid field.** The route crosses Cairo to the west bank and the plateau of Giza, where the pyramids of Khufu, Khafre and Menkaure and the Sphinx stand at the edge of the city. In 1910 the Heliopolis meeting offered a prize for the first flight to the pyramids that none of its aviators managed to win. South along the desert edge follow the pyramids of Abusir and Saqqara and then Dahshur, where King Sneferu built the Bent Pyramid, its slope changed halfway up, and the Red Pyramid. Further south the collapsed tower of Meidum rises alone above the fields. The leg ends at Beni Suef on the west bank.\n\n*Navigation:* leave Almaza as Cairo approach directs, cross the river and turn south along the line where the green valley meets the desert, with the pyramids on your right. Cruise 2,500 ft; keep clear of the restricted areas around the plateau. Beni Suef is an air base west of the town with a 3,551 m paved runway.",
+        "uk": "**Етап 3 — Поле пірамід.** Маршрут перетинає Каїр до західного берега й плато Гіза, де на краю міста стоять піраміди Хуфу, Хафра й Менкаура та Сфінкс. 1910 року зустріч у Геліополісі пропонувала приз за перший переліт до пірамід, але жоден з її авіаторів так його й не виграв. Далі на південь уздовж краю пустелі йдуть піраміди Абусіра й Саккари, а за ними Дахшур, де фараон Снофру збудував Ламану піраміду, чий схил змінюється на півдорозі вгору, і Червону піраміду. Ще південніше над полями самотньо височіє зруйнована вежа Медума. Етап закінчується в Бені-Суейфі на західному березі.\n\n*Навігація:* вилітайте з Алмази за вказівками підходу Каїра, перетніть річку й повертайте на південь уздовж лінії, де зелена долина зустрічається з пустелею, — піраміди праворуч. Крейсерська висота 2500 футів; оминайте заборонені зони довкола плато. Бені-Суейф — авіабаза на захід від міста зі смугою 3551 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "HEBS",
+      "to": "HE25",
+      "via": [
+        {
+          "name": {
+            "en": "Oxyrhynchus (el-Bahnasa)",
+            "uk": "Оксиринх (Ель-Бахнаса)"
+          },
+          "lat": 28.53,
+          "lon": 30.65
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Middle Egypt.** South of Beni Suef the valley is a narrow strip of fields and palm groves between two deserts, with the Nile on its eastern side and the Bahr Yussef canal running parallel to the west. Near the canal lies el-Bahnasa, the site of ancient Oxyrhynchus, whose rubbish mounds gave archaeologists from 1896 onward one of the largest finds of Greek papyri ever made, from tax receipts to lost works of literature. The limestone cliffs of the eastern desert come close to the river along this stretch. The leg ends at Minya, the main town of Middle Egypt.\n\n*Navigation:* follow the valley south, keeping the Bahr Yussef and the desert edge on the right. Cruise 3,000 ft, at least 1,500 ft above the towns. El Minya airport lies on the west bank with a 3,006 m paved runway; desert haze and dust can reduce visibility in the afternoon.",
+        "uk": "**Етап 4 — Середній Єгипет.** На південь від Бені-Суейфа долина — це вузька смуга полів і пальмових гаїв між двома пустелями: Ніл тече її східним краєм, а паралельно на заході біжить канал Бахр-Юсуф. Біля каналу лежить Ель-Бахнаса, місце давнього Оксиринха, чиї сміттєві пагорби від 1896 року дали археологам одну з найбільших будь-коли знайдених колекцій грецьких папірусів — від податкових квитанцій до втрачених літературних творів. На цьому відтинку вапнякові кручі східної пустелі підступають близько до річки. Етап закінчується в Мінії, головному місті Середнього Єгипту.\n\n*Навігація:* ідіть долиною на південь, тримаючи Бахр-Юсуф і край пустелі праворуч. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами. Аеропорт Мінії — на західному березі, смуга 3006 м із твердим покриттям; по обіді пустельний серпанок і пил можуть погіршувати видимість."
+      }
+    },
+    {
+      "from": "HE25",
+      "to": "HESG",
+      "via": [
+        {
+          "name": {
+            "en": "Beni Hasan",
+            "uk": "Бені-Хасан"
+          },
+          "lat": 27.93,
+          "lon": 30.88
+        },
+        {
+          "name": {
+            "en": "Tell el-Amarna",
+            "uk": "Телль-ель-Амарна"
+          },
+          "lat": 27.645,
+          "lon": 30.897
+        },
+        {
+          "name": {
+            "en": "Assiut Barrage",
+            "uk": "Асьютська загата"
+          },
+          "lat": 27.2,
+          "lon": 31.1833,
+          "q": "Q4809094"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Beni Hasan, Amarna and Assiut.** South of Minya the rock tombs of Beni Hasan open as a row of doorways in the eastern cliffs; their painted walls show daily life in the Middle Kingdom. Further on, the cliffs draw back around a wide desert bay: here Akhenaten built his new capital, Akhetaten, now Tell el-Amarna, dedicated to the sun disc Aten and abandoned soon after his death. The route then passes the Assiut Barrage, opened in 1902 to feed the Ibrahimiya canal, and the city of Assiut, before following the river south-east to Sohag.\n\n*Navigation:* follow the Nile south, with the cliffs of the eastern desert on your left at Beni Hasan and Amarna, then over the barrage and past Assiut, keeping clear of its airport's zone. The leg is long: cruise 3,500 ft and check fuel before you go. Sohag airport lies on the desert edge west of the river with a 3,008 m paved runway.",
+        "uk": "**Етап 5 — Бені-Хасан, Амарна й Асьют.** На південь від Мінії скельні гробниці Бені-Хасана відкриваються рядом входів у східних кручах; їхні розписані стіни показують повсякденне життя доби Середнього царства. Далі кручі відступають довкола широкої пустельної затоки: тут Ехнатон збудував свою нову столицю Ахетатон, нині Телль-ель-Амарна, присвячену сонячному диску Атону й покинуту невдовзі після його смерті. Потім маршрут минає Асьютську загату, відкриту 1902 року для живлення каналу Ібрагімія, і місто Асьют, а тоді йде річкою на південний схід до Сохага.\n\n*Навігація:* ідіть Нілом на південь — біля Бені-Хасана й Амарни кручі східної пустелі ліворуч, — далі над загатою й повз Асьют, оминаючи зону його аеропорту. Етап довгий: крейсерська висота 3500 футів, перевірте пальне перед вильотом. Аеропорт Сохага — на краю пустелі на захід від річки, смуга 3008 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "HESG",
+      "to": "HELX",
+      "via": [
+        {
+          "name": {
+            "en": "Abydos",
+            "uk": "Абідос"
+          },
+          "lat": 26.185,
+          "lon": 31.919
+        },
+        {
+          "name": {
+            "en": "Dendera Temple complex",
+            "uk": "Храмовий комплекс Дендера"
+          },
+          "lat": 26.1417,
+          "lon": 32.6703,
+          "q": "Q735254"
+        },
+        {
+          "name": {
+            "en": "Karnak",
+            "uk": "Карнак"
+          },
+          "lat": 25.7188,
+          "lon": 32.6573
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Abydos, Dendera and Thebes.** Abydos, on the desert edge west of the river, was the cult centre of Osiris; the temple of Seti I keeps some of the finest reliefs in Egypt and the king list of Abydos. The Nile then makes its great bend east past Nag Hammadi, where a famous collection of early Christian codices was found in 1945, to Dendera and its well-preserved temple of Hathor. Turning south, the route reaches ancient Thebes: the temple of Karnak on the east bank, the largest temple complex of ancient Egypt, and Luxor opposite the cliffs of the Theban hills and the Valley of the Kings.\n\n*Navigation:* follow the valley south-east to Abydos, then the bend of the river east past Nag Hammadi to Dendera, and south along the Nile to Karnak. Cruise 3,000 ft, at least 1,500 ft above the towns and well clear of the temples. Luxor airport lies east of the city with a 3,008 m paved runway.",
+        "uk": "**Етап 6 — Абідос, Дендера й Фіви.** Абідос на краю пустелі на захід від річки був центром культу Осіріса; храм Сеті I зберігає одні з найкращих рельєфів Єгипту й Абідоський список царів. Далі Ніл робить великий вигин на схід повз Наг-Хаммаді, де 1945 року знайшли славетне зібрання ранньохристиянських кодексів, до Дендери з її добре збереженим храмом Хатхор. Повернувши на південь, маршрут доходить до давніх Фів: на східному березі — храм Карнак, найбільший храмовий комплекс Стародавнього Єгипту, а Луксор стоїть навпроти круч Фіванських пагорбів і Долини царів.\n\n*Навігація:* ідіть долиною на південний схід до Абідоса, тоді вигином річки на схід повз Наг-Хаммаді до Дендери й на південь уздовж Нілу до Карнака. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами й подалі від храмів. Аеропорт Луксора — на схід від міста, смуга 3008 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "HELX",
+      "to": "HESN",
+      "via": [
+        {
+          "name": {
+            "en": "Temple of Esna",
+            "uk": "Храм в Есні"
+          },
+          "lat": 25.293,
+          "lon": 32.555
+        },
+        {
+          "name": {
+            "en": "Temple of Edfu",
+            "uk": "Храм Едфу"
+          },
+          "lat": 24.9778,
+          "lon": 32.8733,
+          "q": "Q613037"
+        },
+        {
+          "name": {
+            "en": "Temple of Kom Ombo",
+            "uk": "Храм Ком-Омбо"
+          },
+          "lat": 24.4519,
+          "lon": 32.9281,
+          "q": "Q1243401"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The temples of Upper Egypt.** Imperial Airways' African services called at Luxor in the 1930s. South of it the valley narrows and the river boats line up at Esna, whose temple of Khnum lies below the level of the modern town. Edfu's temple of Horus, completed in the Ptolemaic period, is the most complete temple in Egypt, with its tall pylon still standing. At Gebel el-Silsila the sandstone cliffs pinch the river, and then the double temple of Kom Ombo, dedicated to Sobek and Haroeris, stands on a bend right at the water's edge. The leg ends at Aswan, at the First Cataract.\n\n*Navigation:* follow the Nile south all the way; the sandstone hills come close to the river south of Edfu. Cruise 3,500 ft, at least 1,500 ft above the towns. Aswan airport lies on the west side of the river, south-west of the city near the High Dam, with a 3,402 m paved runway.",
+        "uk": "**Етап 7 — Храми Верхнього Єгипту.** У 1930-х у Луксорі робили зупинки африканські рейси Imperial Airways. На південь від нього долина звужується, а річкові судна шикуються в Есні, де храм Хнума лежить нижче за рівень сучасного міста. Храм Гора в Едфу, завершений за доби Птолемеїв, — найповніше збережений храм Єгипту, його високий пілон досі стоїть. Біля Гебель-ель-Сільсіли пісковикові кручі стискають річку, а далі на вигині просто над водою стоїть подвійний храм Ком-Омбо, присвячений Себеку й Хароерісу. Етап закінчується в Асуані, біля Першого порогу.\n\n*Навігація:* ідіть Нілом на південь до самого кінця; на південь від Едфу пісковикові пагорби підступають близько до річки. Крейсерська висота 3500 футів, щонайменше 1500 футів над містами. Аеропорт Асуана — на західному боці річки, на південний захід від міста поблизу Високої греблі, смуга 3402 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "HESN",
+      "to": "HEBL",
+      "via": [
+        {
+          "name": {
+            "en": "Aswan High Dam",
+            "uk": "Асуанська гребля"
+          },
+          "lat": 23.97,
+          "lon": 32.878
+        },
+        {
+          "name": {
+            "en": "Lake Nasser",
+            "uk": "Озеро Насер"
+          },
+          "lat": 22.5,
+          "lon": 31.86,
+          "q": "Q182796"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Lake Nasser to Abu Simbel.** At Aswan the granite of the First Cataract breaks the river into islands; the temples of Philae were moved to Agilkia island when the dams raised the water. The High Dam, completed in 1970, holds back Lake Nasser, which stretches about 270 NM south into Sudan between bare desert hills. Somewhere beneath this stretch lies the village of Korosko, where van Ryneveld and Brand wrecked their first Vimy in February 1920. The leg ends at Abu Simbel, whose two rock temples of Ramesses II were cut into blocks and raised above the new lake in the 1960s rescue campaign led by UNESCO.\n\n*Navigation:* climb out over the High Dam and follow the western shore of the lake south-west. There is nothing but water and desert for over 100 NM: cruise 4,500 ft and carry generous fuel. Abu Simbel airport lies just south-west of the temples with a 3,011 m paved runway; the temples face the lake east of the field.",
+        "uk": "**Етап 8 — Озеро Насер до Абу-Сімбела.** В Асуані граніт Першого порогу розбиває річку на острови; храми Філе перенесли на острів Агілкія, коли греблі підняли воду. Висока гребля, завершена 1970 року, стримує озеро Насер, що тягнеться приблизно на 270 морських миль на південь аж у Судан між голими пустельними пагорбами. Десь під водою на цьому відтинку лежить селище Короско, де в лютому 1920 року ван Райнвелд і Бренд розбили свій перший «Вімі». Етап закінчується в Абу-Сімбелі, чиї два скельні храми Рамзеса II в 1960-х під час рятувальної кампанії на чолі з ЮНЕСКО розрізали на блоки й підняли над новим озером.\n\n*Навігація:* після зльоту пройдіть над Високою греблею й ідіть західним берегом озера на південний захід. Понад 100 морських миль унизу лише вода й пустеля: крейсерська висота 4500 футів, візьміть щедрий запас пального. Аеропорт Абу-Сімбела — трохи на південний захід від храмів, смуга 3011 м із твердим покриттям; храми дивляться на озеро на схід від аеродрому."
+      }
+    },
+    {
+      "from": "HEBL",
+      "to": "HSSW",
+      "via": [
+        {
+          "name": {
+            "en": "Site of Faras",
+            "uk": "Місце Фараса"
+          },
+          "lat": 22.1817,
+          "lon": 31.4969,
+          "q": "Q1227931"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Into Sudan: Wadi Halfa.** This short leg crosses the southern end of Lake Nasser, called Lake Nubia in Sudan, over the border. Near the border lay Faras, an early Christian centre of Nubia; before the water rose, Polish archaeologists uncovered its cathedral and saved its wall paintings, now in the national museums of Warsaw and Khartoum. Wadi Halfa stands on the eastern shore, rebuilt after the old town disappeared under the lake. In 1937 Imperial Airways' flying boats on the route to Durban began to stop here, and the railway built across the desert to Khartoum in the 1890s still starts from the town.\n\n*Navigation:* fly south-west along the lake, then follow its eastern shore to Wadi Halfa. Cruise 3,500 ft. Wadi Halfa's runway is 2,057 m and unpaved, east of the town; expect heat, blowing sand and strong northerly winds.",
+        "uk": "**Етап 9 — У Судан: Ваді-Хальфа.** Цей короткий етап перетинає південний край озера Насер, яке в Судані називають озером Нубія, і перелітає кордон. Біля кордону лежав Фарас, ранньохристиянський центр Нубії; поки вода не піднялася, польські археологи розкопали його собор і врятували настінні розписи, що нині зберігаються в національних музеях Варшави й Хартума. Ваді-Хальфа стоїть на східному березі — її відбудували після того, як старе місто зникло під озером. 1937 року тут почали зупинятися летючі човни Imperial Airways на маршруті до Дурбана, а залізниця, прокладена через пустелю до Хартума в 1890-х, досі починається з цього міста.\n\n*Навігація:* летіть уздовж озера на південний захід, тоді його східним берегом до Ваді-Хальфи. Крейсерська висота 3500 футів. Смуга Ваді-Хальфи — 2057 м без твердого покриття, на схід від міста; зважайте на спеку, піщані бурі й сильний північний вітер."
+      }
+    },
+    {
+      "from": "HSSW",
+      "to": "HSDN",
+      "via": [
+        {
+          "name": {
+            "en": "Kerma (Western Deffufa)",
+            "uk": "Керма (Західна деффуфа)"
+          },
+          "lat": 19.6,
+          "lon": 30.41
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Batn el-Hajar and Kerma.** South of Wadi Halfa the river winds through the Batn el-Hajar, the \"belly of stones\", a rocky stretch of rapids past the Second Cataract where the Middle Kingdom pharaohs built a chain of forts, Semna and Kumma among them. The Nile here makes a long westward loop past the island of Saï and the Third Cataract. Beyond it the valley widens into the Dongola reach, and at Kerma the massive mud-brick Western Deffufa still stands, the temple of the capital of the Kingdom of Kerma, one of the earliest states of sub-Saharan Africa. The leg ends at Dongola.\n\n*Navigation:* this is the longest leg of the tour. Cut across the desert inside the river's loop, in sight of the Nile on your right, to rejoin it near Kerma, then follow it south to Dongola. Cruise 4,500 ft and plan fuel with a good reserve. Dongola airport lies west of the river with a 3,014 m paved runway.",
+        "uk": "**Етап 10 — Батн-ель-Хаджар і Керма.** На південь від Ваді-Хальфи річка петляє крізь Батн-ель-Хаджар, «кам'яне черево» — скелястий відтинок порогів за Другим порогом, де фараони Середнього царства збудували ланцюг фортець, серед них Семну й Кумму. Ніл тут робить довгу петлю на захід повз острів Саї й Третій поріг. За ним долина розширюється в донгольський плес, а в Кермі досі стоїть масивна глинобитна Західна деффуфа — храм столиці царства Керма, однієї з найдавніших держав Африки на південь від Сахари. Етап закінчується в Донголі.\n\n*Навігація:* це найдовший етап туру. Зріжте пустелею всередині петлі річки, тримаючи Ніл у полі зору праворуч, і вийдіть до нього біля Керми, тоді йдіть ним на південь до Донголи. Крейсерська висота 4500 футів, плануйте пальне з добрим запасом. Аеропорт Донголи — на захід від річки, смуга 3014 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "HSDN",
+      "to": "HSMN",
+      "via": [
+        {
+          "name": {
+            "en": "Old Dongola",
+            "uk": "Стара Донгола"
+          },
+          "lat": 18.2236,
+          "lon": 30.7444
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Old Dongola and Jebel Barkal.** Upstream from Dongola the river flows north through a band of palms and fields. On a ridge above the east bank stand the ruins of Old Dongola, capital of the Christian kingdom of Makuria for some seven centuries; its two-storey throne hall was later turned into a mosque. At the Ed Debba bend the Nile turns to flow from the north-east, and the route follows it to Karima, where the flat-topped sandstone hill of Jebel Barkal rises beside the river. For the kings of Napata it was a holy mountain, and the temples and pyramids around it are a UNESCO World Heritage Site. Merowe airport lies across the river from it.\n\n*Navigation:* follow the Nile south to Old Dongola and around the Ed Debba bend, then upstream to the north-east. Jebel Barkal is a landmark visible from far off. Cruise 3,500 ft. Merowe has a 4,036 m paved runway near the town of Merowe.",
+        "uk": "**Етап 11 — Стара Донгола й Джебель-Баркал.** Угору від Донголи річка тече на північ смугою пальм і полів. На гряді над східним берегом стоять руїни Старої Донголи — близько семи століть столиці християнського царства Макурія; її двоповерхову тронну залу згодом перетворили на мечеть. На вигині біля Ед-Дебби Ніл повертає й тече з північного сходу, і маршрут іде за ним до Карими, де над річкою здіймається пласковерха пісковикова гора Джебель-Баркал. Для царів Напати це була священна гора, а храми й піраміди довкола неї — об'єкт Світової спадщини ЮНЕСКО. Аеропорт Мерове лежить навпроти, на другому березі.\n\n*Навігація:* ідіть Нілом на південь до Старої Донголи й довкола вигину біля Ед-Дебби, тоді вгору річкою на північний схід. Джебель-Баркал видно здалеку. Крейсерська висота 3500 футів. Мерове має смугу 4036 м із твердим покриттям біля однойменного міста."
+      }
+    },
+    {
+      "from": "HSMN",
+      "to": "XHS0009",
+      "via": [
+        {
+          "name": {
+            "en": "Merowe Dam",
+            "uk": "Гребля Мерове"
+          },
+          "lat": 18.6689,
+          "lon": 32.0503,
+          "q": "Q1921988"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Merowe Dam and the Bayuda.** Just upstream of Merowe the Merowe Dam, completed in 2009 at the Fourth Cataract, holds back a long reservoir in the rocky valley. Beyond it the Nile swings far to the north-east in its Great Bend before turning south again. The route does not follow it: it cuts across the Bayuda Desert, a plateau of gravel, dry valleys and old volcanic cones, as travellers and caravans did before. It meets the river again at Atbara, a railway town built where the Atbara River, the last tributary of the Nile, flows in from the Ethiopian highlands.\n\n*Navigation:* fly north-east to the dam, then turn south-east across the Bayuda on a direct course to Atbara; there are no landmarks for long stretches, so follow your heading carefully. Cruise 5,000 ft and plan fuel with a good reserve. Atbara has a 2,587 m paved runway near the confluence.",
+        "uk": "**Етап 12 — Гребля Мерове й Баюда.** Трохи вище за течією від Мерове гребля Мерове, завершена 2009 року на Четвертому порозі, тримає довге водосховище в скелястій долині. За нею Ніл далеко завертає на північний схід Великим вигином, а потім знову повертає на південь. Маршрут не йде за ним, а зрізає пустелею Баюда — плато з гравію, сухих долин і старих вулканічних конусів, — як здавна робили мандрівники й каравани. До річки він виходить знову в Атбарі, залізничному місті, збудованому там, де з Ефіопського нагір'я впадає річка Атбара, остання притока Нілу.\n\n*Навігація:* летіть на північний схід до греблі, тоді повертайте на південний схід через Баюду прямим курсом на Атбару; на довгих відтинках орієнтирів немає, тож уважно тримайте курс. Крейсерська висота 5000 футів, плануйте пальне з добрим запасом. Атбара має смугу 2587 м із твердим покриттям біля злиття річок."
+      }
+    },
+    {
+      "from": "XHS0009",
+      "to": "HSSS",
+      "via": [
+        {
+          "name": {
+            "en": "Pyramids of Meroë",
+            "uk": "Піраміди Мерое"
+          },
+          "lat": 16.938,
+          "lon": 33.749
+        },
+        {
+          "name": {
+            "en": "Confluence of the Blue and White Nile",
+            "uk": "Злиття Блакитного й Білого Нілу"
+          },
+          "lat": 15.62,
+          "lon": 32.51
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Meroë and the confluence.** South of Atbara the steep-sided pyramids of Meroë stand in rows on low ridges east of the river, the royal cemetery of the Kingdom of Kush when its capital was at Meroë, from about the 3rd century BC to the 4th century AD. The route follows the Nile on past Shendi and through the Sabaloka gorge of the Sixth Cataract to Khartoum. At al-Mogran the Blue Nile from Ethiopia and the White Nile from the great lakes meet, their waters running side by side in different colours before they mix. Khartoum was a stop for Alan Cobham on his 1925–26 flight and for Imperial Airways' flying boats from 1937, on the river right here.\n\n*Navigation:* follow the river south-west to Meroë and on past Shendi, then through the Sabaloka gorge to the confluence. Cruise 4,000 ft, at least 1,500 ft above the cities. Khartoum airport lies in the city south of the confluence with a 2,997 m paved runway.",
+        "uk": "**Етап 13 — Мерое й злиття.** На південь від Атбари на низьких грядах на схід від річки рядами стоять гостроверхі піраміди Мерое — царський некрополь царства Куш тієї доби, коли його столиця була в Мерое, приблизно з III століття до н. е. до IV століття н. е. Маршрут іде Нілом далі повз Шенді й крізь ущелину Сабалока на Шостому порозі до Хартума. В Ель-Мограні сходяться Блакитний Ніл з Ефіопії та Білий Ніл від Великих озер, і їхні води ще якийсь час течуть поруч, різні на колір, перш ніж змішатися. Хартум був зупинкою Алана Кобема під час перельоту 1925–1926 років, а з 1937 року — летючих човнів Imperial Airways, які сідали просто тут, на річку.\n\n*Навігація:* ідіть річкою на південний захід до Мерое й далі повз Шенді, тоді крізь ущелину Сабалока до злиття. Крейсерська висота 4000 футів, щонайменше 1500 футів над містами. Аеропорт Хартума — у місті на південь від злиття, смуга 2997 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/EgyptAir",
+    "https://en.wikipedia.org/wiki/Almaza_Air_Base",
+    "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/first-flight-above-egypt-the-great-week-of-aviation-at-heliopolis-1910/3D9C83FB9AADCF515577E974ABFBEB1A",
+    "https://en.wikipedia.org/wiki/Imperial_Airways",
+    "https://en.wikipedia.org/wiki/Wadi_Halfa_Airport",
+    "https://en.wikipedia.org/wiki/Alan_Cobham",
+    "https://www.theheritageportal.co.za/plaque/first-trans-africa-flight-1920"
+  ]
+}

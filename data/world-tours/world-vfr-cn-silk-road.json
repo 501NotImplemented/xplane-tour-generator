@@ -1,0 +1,473 @@
+{
+  "id": "world-vfr-cn-silk-road",
+  "countries": ["CN", "KZ", "KG", "UZ", "TJ", "TM"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": false,
+  "title": {
+    "en": "The Silk Road: From Xi'an to Samarkand, Bukhara and Merv",
+    "uk": "Шовковий шлях: від Сіаня до Самарканда, Бухари й Мерва"
+  },
+  "summary": {
+    "en": "Twenty-five legs along the caravan road from Xi'an through the Hexi Corridor, Dunhuang, Turpan and the Tian Shan to Issyk-Kul, Tashkent, Khujand, Samarkand and Bukhara, ending at the ruins of Merv in the Karakum.",
+    "uk": "Двадцять п’ять етапів караванним шляхом від Сіаня через Хесійський коридор, Дуньхуан, Турфан і Тянь-Шань до Іссик-Кулю, Ташкента, Худжанда, Самарканда й Бухари, із фінішем біля руїн Мерва в Каракумах."
+  },
+  "story": {
+    "en": "For more than a thousand years caravans carried silk, paper, horses, glass and ideas between China and the West. This long tour follows the main overland road from Chang'an, today's Xi'an, to the oases of Central Asia, in twenty-five legs over six countries.\n\nIt begins beside the Terracotta Army and the Big Wild Goose Pagoda, built to keep the Buddhist scriptures that the monk Xuanzang brought back in 645 after sixteen years on this road. The route climbs onto the loess plateau, crosses the Liupan mountains and the Yellow River at Lanzhou, and enters the Hexi Corridor, a strip of oases between the Qilian mountains and the Gobi, guarded by the Great Wall up to the fort of Jiayuguan. Beyond it lie Dunhuang and the painted Mogao caves, then the desert to Hami and the Turpan depression, one of the lowest places on earth. North of the Tian Shan the road runs past Urumqi and Sayram Lake into the Ili valley and over into Kyrgyzstan, along Issyk-Kul and the Chu valley, then west through Taraz, Tashkent and Khujand to Samarkand and Bukhara, and across the Amu Darya to Merv.\n\nThe route is also part of the history of long-distance flying. In the early 1930s the Sino-German airline Eurasia, founded with Lufthansa, flew Junkers aircraft from Shanghai to Lanzhou and from Liangzhou, today's Wuwei, to Urumqi. From about 1939 a Sino-Soviet line, known as Hamiata from Hami and Alma-Ata, linked Hami and Urumqi with Central Asia, connecting with Chinese flights via Xi'an and Lanzhou. Along the way you also pass Xi'an's aircraft factory and flight test centre, the region of China's first space launches, and Tashkent, where the Il-76 transport was built.\n\nThis is a demanding expedition: high mountains on both sides, passes near 3,000 m, long desert legs with few alternates, heat in summer and strong winds. The leg from Hami to Turpan is longer than the others because there is no airfield between the two oases. Fly it in stages over many sessions, and only in good weather.",
+    "uk": "Понад тисячу років каравани возили шовк, папір, коней, скло й ідеї між Китаєм і Заходом. Цей довгий тур проходить головним сухопутним шляхом від Чан’аня, сучасного Сіаня, до оаз Центральної Азії — двадцять п’ять етапів через шість країн.\n\nВін починається біля Теракотового війська й Великої пагоди диких гусей, яку збудували для сутр, що їх чернець Сюаньцзан привіз 645 року після шістнадцяти років на цьому шляху. Маршрут піднімається на лесове плато, перетинає гори Люпаньшань і Хуанхе в Ланьчжоу та входить у Хесійський коридор — смугу оаз між горами Ціляньшань і Гобі, яку до фортеці Цзяюйгуань стереже Великий мур. Далі — Дуньхуан із розписаними печерами Моґао, пустеля до Хамі й Турфанська западина, одне з найнижчих місць на Землі. На північ від Тянь-Шаню шлях іде повз Урумчі й озеро Сайрам у долину Ілі й далі до Киргизстану, вздовж Іссик-Кулю й Чуйської долини, а тоді на захід через Тараз, Ташкент і Худжанд до Самарканда й Бухари та через Амудар’ю до Мерва.\n\nЦей маршрут — ще й частина історії далеких польотів. На початку 1930-х китайсько-німецька авіакомпанія «Євразія», заснована разом із Lufthansa, літала на «Юнкерсах» із Шанхая до Ланьчжоу та з Ляньчжоу, сучасного Увею, до Урумчі. Приблизно з 1939 року китайсько-радянська лінія, відома як «Хаміата» — від Хамі й Алма-Ати, — з’єднала Хамі й Урумчі із Центральною Азією, стикуючись із китайськими рейсами через Сіань і Ланьчжоу. Дорогою ви також минете авіазавод і льотно-випробувальний центр Сіаня, край перших китайських космічних запусків і Ташкент, де будували транспортний Іл-76.\n\nЦе вимоглива експедиція: високі гори з обох боків, перевали близько 3000 м, довгі пустельні етапи з малою кількістю запасних аеродромів, спека влітку й сильні вітри. Етап від Хамі до Турфана довший за інші, бо між двома оазами немає аеродрому. Летіть тур частинами за багато сесій і лише в добру погоду."
+  },
+  "legs": [
+    {
+      "from": "ZLYN",
+      "to": "XZ001N",
+      "via": [
+        {
+          "name": { "en": "Terracotta Army", "uk": "Теракотове військо" },
+          "lat": 34.3841,
+          "lon": 109.2785
+        },
+        {
+          "name": { "en": "Big Wild Goose Pagoda", "uk": "Велика пагода диких гусей" },
+          "lat": 34.2197,
+          "lon": 108.9642
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Terracotta Army and the Big Wild Goose Pagoda.** Yanliang, north-east of Xi'an, is the home of the Xi'an aircraft factory and China's flight test establishment; the factory built the Y-7 airliner, developed from the Antonov An-24, and its successor the MA60. South of the Wei River, at the foot of Mount Li, lies the mound of the first Qin emperor and the pits of the Terracotta Army, found by farmers digging a well in 1974. West of it rises the Big Wild Goose Pagoda, raised in 652 to keep the scriptures Xuanzang brought back from India along the Silk Road.\n\n*Navigation:* depart Yanliang to the south-east, cross the Wei River and find the Lintong museum halls at the foot of Mount Li. Turn west along the hills to the pagoda on the southern edge of the city. Cruise 3,500 ft, at least 1,500 ft above the city, and stay clear of the Xianyang airport zone. The small airfield south of Xi'an has an 801 m paved runway.",
+        "uk": "**Етап 1 — Теракотове військо й Велика пагода диких гусей.** Яньлян на північний схід від Сіаня — дім сіаньського авіазаводу й китайського льотно-випробувального центру; завод будував авіалайнер Y-7, розроблений на основі Ан-24, і його наступника MA60. На південь від річки Вейхе, біля підніжжя гори Лішань, лежить курган першого імператора Цінь і ями Теракотового війська, які 1974 року знайшли селяни, копаючи колодязь. На захід від нього здіймається Велика пагода диких гусей, зведена 652 року для сутр, які Сюаньцзан привіз з Індії Шовковим шляхом.\n\n*Навігація:* вилітайте з Яньляна на південний схід, перетніть Вейхе й знайдіть павільйони музею в Ліньтуні біля підніжжя Лішаню. Поверніть на захід уздовж пагорбів до пагоди на південному краю міста. Крейсерська висота 3500 футів, щонайменше 1500 футів над містом; тримайтеся осторонь зони аеропорту Сяньян. Невеликий аеродром на південь від Сіаня має смугу 801 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "XZ001N",
+      "to": "ZLQY",
+      "via": [
+        {
+          "name": {
+            "en": "Xi'an City Wall and Bell Tower",
+            "uk": "Міський мур і Дзвонова вежа Сіаня"
+          },
+          "lat": 34.261,
+          "lon": 108.9423
+        },
+        {
+          "name": {
+            "en": "Bin County Big Buddha Temple",
+            "uk": "Храм Великого Будди в повіті Біньсянь"
+          },
+          "lat": 35.035,
+          "lon": 108.035
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Chang'an and the Jing valley.** The Ming city wall of Xi'an, built in the 14th century on the line of the Tang palace city, still encloses the old centre in a rectangle about 14 km round, with the Bell Tower at its heart. Caravans left Tang Chang'an through its western gates, and in 629 Xuanzang set out from here. The road crossed the Wei plain and the imperial tombs of the Han and Tang on the loess terraces, then followed the Jing River into the plateau. At Bin County a Tang-era Buddha about 20 m tall is carved into the cliff of the valley, a site on the UNESCO list of the Silk Road routes.\n\n*Navigation:* overfly the walled centre at 3,500 ft, then fly north-west past Xianyang to the Jing valley and follow it upstream to Bin County. Continue north over the deep-cut loess plateau to Qingyang at 6,500 ft. Qingyang has a 2,799 m paved runway on the plateau.",
+        "uk": "**Етап 2 — Чан’ань і долина Цзіншуй.** Мінський мур Сіаня, зведений у XIV столітті по лінії танського палацового міста, і досі оточує старий центр прямокутником завдовжки близько 14 км, із Дзвоновою вежею посередині. Каравани виходили з танського Чан’аня через західні брами, і саме звідси 629 року вирушив Сюаньцзан. Шлях перетинав рівнину Вейхе й імператорські гробниці Хань і Тан на лесових терасах, а тоді йшов долиною річки Цзіншуй на плато. У повіті Біньсянь у скелі долини висічено танського Будду заввишки близько 20 м — пам’ятку зі списку ЮНЕСКО «Шовкові шляхи».\n\n*Навігація:* пролетіть над обнесеним муром центром на 3500 футах, тоді беріть на північний захід повз Сяньян до долини Цзіншуй і йдіть нею вгору до Біньсяня. Далі на північ над порізаним ярами лесовим плато до Ціньяна на 6500 футах. У Ціньяні смуга 2799 м із твердим покриттям на плато."
+      }
+    },
+    {
+      "from": "ZLQY",
+      "to": "ZLGY",
+      "via": [
+        {
+          "name": { "en": "Kongtong Mountain", "uk": "Гора Кунтуншань" },
+          "lat": 35.5767,
+          "lon": 106.5192,
+          "q": "Q14221224"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Kongtong Mountain and the Liupan range.** West of Qingyang the ravines of the loess plateau lead down to Pingliang on the upper Jing River. Above the town rises Kongtong Mountain, one of the sacred mountains of Taoism, its temples set on forested ridges. Behind it stand the Liupan mountains, the last barrier before the road reached Guyuan, the frontier town that guarded the Xiao pass for the Han and Tang. North of Guyuan, the Xumishan grottoes, carved from the 5th century onwards, are another station of Buddhist art along the road.\n\n*Navigation:* fly south-west to Pingliang at 7,500 ft and pass Kongtong Mountain on its north side, then climb to 10,500 ft to cross the Liupan range, whose crest rises to almost 3,000 m. Descend into the Guyuan basin. Liupanshan airport, south of Guyuan, has a 2,802 m paved runway at high elevation: check the density altitude.",
+        "uk": "**Етап 3 — Кунтуншань і хребет Люпаньшань.** На захід від Ціньяна яри лесового плато спускаються до Пінляна у верхів’ї Цзіншуй. Над містом здіймається Кунтуншань — одна зі священних гір даосизму з храмами на лісистих гребенях. За нею стоять гори Люпаньшань, остання перепона перед Гуюанем — прикордонним містом, яке за Хань і Тан стерегло перевал Сяо. На північ від Гуюаня печери Сюмішань, висічені від V століття, — ще одна станція буддійського мистецтва на шляху.\n\n*Навігація:* летіть на південний захід до Пінляна на 7500 футах і обійдіть Кунтуншань із півночі, тоді наберіть 10 500 футів, щоб перетнути хребет Люпаньшань, чий гребінь сягає майже 3000 м. Знижуйтеся в улоговину Гуюаня. Аеропорт Люпаньшань на південь від Гуюаня має смугу 2802 м із твердим покриттям на великій висоті: перевірте висоту за густиною."
+      }
+    },
+    {
+      "from": "ZLGY",
+      "to": "ZLLL",
+      "via": [
+        {
+          "name": { "en": "Yellow River at Jingyuan", "uk": "Хуанхе біля Цзін’юаня" },
+          "lat": 36.56,
+          "lon": 104.68
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The loess hills and the Yellow River.** West of Guyuan the land is a maze of terraced loess hills, bare and yellow in the dry season. The old road crossed the Yellow River where it winds through narrow valleys around Jingyuan, then went on to Lanzhou, the city that grew at the main river crossing; its Zhongshan Bridge of 1909 is often called the first iron bridge over the Yellow River. Lanzhou was also an early air station in the west: in the early 1930s the Sino-German airline Eurasia flew Junkers aircraft from Shanghai to Lanzhou.\n\n*Navigation:* fly west-north-west at 9,500 ft over the loess hills, which rise to 2,500 m, and pick up the Yellow River at Jingyuan. Continue west to Lanzhou Zhongchuan, which lies on a high plain about 40 km north of the city. It has a 4,011 m runway and airline traffic; the field elevation is high, so expect a long take-off roll on warm days.",
+        "uk": "**Етап 4 — лесові пагорби й Хуанхе.** На захід від Гуюаня земля — лабіринт терасованих лесових пагорбів, голих і жовтих у суху пору. Старий шлях перетинав Хуанхе там, де вона звивається вузькими долинами біля Цзін’юаня, і йшов далі до Ланьчжоу — міста, що виросло біля головної переправи; його міст Чжуншань 1909 року часто називають першим залізним мостом через Хуанхе. Ланьчжоу був і ранньою авіастанцією на заході: на початку 1930-х китайсько-німецька авіакомпанія «Євразія» літала на «Юнкерсах» із Шанхая до Ланьчжоу.\n\n*Навігація:* летіть на захід-північний захід на 9500 футах над лесовими пагорбами, які сягають 2500 м, і знайдіть Хуанхе біля Цзін’юаня. Далі на захід до Ланьчжоу Чжунчуань, що лежить на високій рівнині приблизно за 40 км на північ від міста. Смуга 4011 м, рух авіаліній; аеродром високо, тож у теплі дні розбіг буде довгим."
+      }
+    },
+    {
+      "from": "ZLLL",
+      "to": "ZWEI",
+      "via": [
+        {
+          "name": { "en": "Wushaoling Pass", "uk": "Перевал Ушаолін" },
+          "lat": 37.2,
+          "lon": 102.87
+        },
+        {
+          "name": { "en": "Leitai Han Tomb, Wuwei", "uk": "Ханьська гробниця Лейтай, Увей" },
+          "lat": 37.9447,
+          "lon": 102.6339
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Wushaoling pass and Wuwei.** North-west of Lanzhou the road climbed over the Wushaoling pass, almost 3,000 m high, the gateway to the Hexi Corridor. Below it lies Wuwei, the old Liangzhou, the first great oasis of the corridor. In 1969 a Han-dynasty tomb at Leitai, on the northern edge of the town, gave up the bronze Flying Horse of Gansu, a galloping horse with one hoof on a swallow, now a symbol of Chinese tourism. Liangzhou was also a terminus of the Eurasia airline's route to Urumqi in the 1930s.\n\n*Navigation:* climb to 11,500 ft and follow the railway and the G30 expressway north-west through the Wushaoling pass; the mountains on both sides rise much higher. Descend into the corridor and pass the Leitai park north of Wuwei at 6,500 ft. Wuwei airfield has a 2,803 m paved runway.",
+        "uk": "**Етап 5 — перевал Ушаолін і Увей.** На північний захід від Ланьчжоу шлях піднімався на перевал Ушаолін заввишки майже 3000 м — браму Хесійського коридору. Під ним лежить Увей, давній Ляньчжоу, перша велика оаза коридору. 1969 року з ханьської гробниці в Лейтаї на північній околиці міста дістали бронзового «Летючого коня з Ганьсу» — коня в галопі, що спирається одним копитом на ластівку; тепер це символ китайського туризму. У 1930-х Ляньчжоу був і кінцевою станцією лінії «Євразії» до Урумчі.\n\n*Навігація:* наберіть 11 500 футів і йдіть уздовж залізниці та траси G30 на північний захід через перевал Ушаолін; гори з обох боків значно вищі. Знижуйтеся в коридор і пройдіть над парком Лейтай на північ від Увея на 6500 футах. Аеродром Увей має смугу 2803 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ZWEI",
+      "to": "ZLZY",
+      "via": [
+        {
+          "name": { "en": "Yongchang", "uk": "Юнчан" },
+          "lat": 38.25,
+          "lon": 101.97
+        },
+        {
+          "name": { "en": "Great Wall at Shandan", "uk": "Великий мур біля Шаньданя" },
+          "lat": 38.78,
+          "lon": 101.08
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Yongchang, Shandan and the Great Wall.** Here the Hexi Corridor is a band of farmland and gravel desert, squeezed between the snow peaks of the Qilian mountains in the south and the low hills that border the Gobi in the north. The road and the railway run along its middle past the old walled town of Yongchang. Near Shandan long stretches of the Ming Great Wall, made of rammed earth, run beside the road, eroded into a line of mounds and towers. South of the town lie the grasslands where horses have been bred for armies since the Han.\n\n*Navigation:* follow the G30 expressway and the railway north-west at 7,500 ft; the corridor floor is about 1,500–2,000 m high and the Qilian peaks to the south exceed 4,500 m. Look for the earthen wall along the road near Shandan. Zhangye Ganzhou has a 2,991 m paved runway south of the city.",
+        "uk": "**Етап 6 — Юнчан, Шаньдань і Великий мур.** Тут Хесійський коридор — смуга полів і щебеневої пустелі, затиснута між засніженими вершинами Ціляньшаню на півдні та низькими горбами на межі Гобі на півночі. Дорога й залізниця йдуть його серединою повз старе обнесене муром місто Юнчан. Біля Шаньданя вздовж дороги тягнуться довгі ділянки мінського Великого муру з утрамбованої землі, розмиті в ланцюг пагорбів і веж. На південь від міста лежать пасовища, де ще з часів Хань розводили коней для війська.\n\n*Навігація:* ідіть уздовж траси G30 і залізниці на північний захід на 7500 футах; дно коридору лежить на висоті близько 1500–2000 м, а вершини Ціляньшаню на півдні вищі за 4500 м. Шукайте земляний мур уздовж дороги біля Шаньданя. Аеропорт Чжан’є Ганьчжоу має смугу 2991 м із твердим покриттям на південь від міста."
+      }
+    },
+    {
+      "from": "ZLZY",
+      "to": "ZLJQ",
+      "via": [
+        {
+          "name": { "en": "Giant Buddha Temple, Zhangye", "uk": "Храм Великого Будди, Чжан’є" },
+          "lat": 38.9306,
+          "lon": 100.4519
+        },
+        {
+          "name": { "en": "Zhangye Danxia landforms", "uk": "Кольорові гори Чжан’є Данься" },
+          "lat": 38.93,
+          "lon": 100.13
+        },
+        {
+          "name": { "en": "Jiuquan", "uk": "Цзюцюань" },
+          "lat": 39.74,
+          "lon": 98.5
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Zhangye, the Danxia hills and Jiuquan.** Zhangye, the old Ganzhou, keeps the Giant Buddha Temple with one of the largest reclining clay Buddhas in China, about 35 m long; Marco Polo's book says he stayed in the city for a year. West of it the Danxia hills are banded in red, yellow and white, among the most colourful landscapes of the corridor. Jiuquan was the next garrison town; some 200 km to the north-east, in the desert, lies the Jiuquan Satellite Launch Centre, from which China's first satellite was launched in 1970 and its first crewed spaceflight in 2003.\n\n*Navigation:* pass over the old centre of Zhangye, then fly west to the Danxia hills near Linze at 7,500 ft, keeping clear of the Qilian foothills to the south. Follow the railway west to Jiuquan. Jiayuguan airport, between the two cities, has a 3,027 m paved runway.",
+        "uk": "**Етап 7 — Чжан’є, гори Данься й Цзюцюань.** У Чжан’є, давньому Ганьчжоу, стоїть храм Великого Будди з одним із найбільших у Китаї глиняних лежачих Будд — близько 35 м завдовжки; за книгою Марко Поло, він прожив у цьому місті рік. На захід від нього гори Данься смугасті — червоні, жовті й білі, — одні з найбарвистіших краєвидів коридору. Наступним гарнізонним містом був Цзюцюань; приблизно за 200 км на північний схід від нього, в пустелі, лежить космодром Цзюцюань, звідки 1970 року запустили перший китайський супутник, а 2003 року — перший пілотований політ Китаю.\n\n*Навігація:* пролетіть над старим центром Чжан’є, тоді беріть на захід до гір Данься біля Ліньцзе на 7500 футах, тримаючись подалі від передгір’їв Ціляньшаню на півдні. Уздовж залізниці на захід до Цзюцюаня. Аеропорт Цзяюйгуань між двома містами має смугу 3027 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ZLJQ",
+      "to": "ZLDH",
+      "via": [
+        {
+          "name": { "en": "Jiayuguan Fort", "uk": "Фортеця Цзяюйгуань" },
+          "lat": 39.8018,
+          "lon": 98.2168
+        },
+        {
+          "name": { "en": "Mogao Caves", "uk": "Печери Моґао" },
+          "lat": 40.0372,
+          "lon": 94.8063
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Jiayuguan and the Mogao caves.** Jiayuguan, built from 1372, closes the gap between the Qilian mountains and the Black Mountains at the western end of the Ming Great Wall; beyond its gate travellers left China proper. The road then crossed a long gravel desert past Yumen and Guazhou to the oasis of Dunhuang. In the cliff of the Daquan river south-east of the town are the Mogao caves, nearly five hundred painted shrines of the 4th to 14th centuries, full of flying celestial figures. A sealed library cave, found in 1900, held the Diamond Sutra of 868, the oldest dated printed book.\n\n*Navigation:* pass the fort just west of the airport at 6,500 ft, then follow the railway and the G30 west across the desert for more than 150 NM, a long leg with no airfield on the way: start with full tanks. Pass the Mogao cliff at a respectful distance. Dunhuang has a 3,392 m paved runway east of the town; expect blowing dust.",
+        "uk": "**Етап 8 — Цзяюйгуань і печери Моґао.** Цзяюйгуань, зведена з 1372 року, перекриває прохід між Ціляньшанем і Чорними горами на західному кінці мінського Великого муру; за її брамою мандрівники залишали власне Китай. Далі шлях перетинав довгу щебеневу пустелю повз Юймень і Ґуачжоу до оази Дуньхуан. У скелі над річкою Дацюань на південний схід від міста — печери Моґао, майже п’ятсот розписаних святилищ IV–XIV століть, повних летючих небожителів. Замурована печера-бібліотека, знайдена 1900 року, зберігала Діамантову сутру 868 року — найдавнішу датовану друковану книгу.\n\n*Навігація:* пройдіть над фортецею одразу на захід від аеропорту на 6500 футах, тоді йдіть уздовж залізниці й траси G30 на захід через пустелю понад 150 морських миль — довгий етап без аеродромів дорогою, тож вилітайте з повними баками. Обійдіть скелю Моґао на шанобливій відстані. Дуньхуан має смугу 3392 м із твердим покриттям на схід від міста; можлива пилова буря."
+      }
+    },
+    {
+      "from": "ZLDH",
+      "to": "ZWHM",
+      "via": [
+        {
+          "name": { "en": "Beishan hills of the Gobi", "uk": "Горби Бейшань у Гобі" },
+          "lat": 41.5,
+          "lon": 94.24
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Across the Gobi to Hami.** North-west of Dunhuang stood the Jade Gate pass, where the Han frontier ended. From here the northern road struck out across the Gobi to Hami, the first oasis of the Tarim side, a crossing of several days for the caravans. Below you lie the bare, dark ridges of the Beishan hills and gravel plains without a village. Hami is famous for its sweet melons and for the tombs of its local kings. At the end of the 1930s it became a junction of air routes: Chinese flights from the east via Xi'an and Lanzhou met the Sino-Soviet Hamiata line, which flew on to Urumqi and Alma-Ata.\n\n*Navigation:* fly north-north-west at 8,500 ft over the Beishan hills, which rise to about 2,500 m; this is a long desert leg with no alternates, so carry full fuel and a margin. The Tian Shan appears ahead with snow on the Karlik peaks. Hami has a 2,395 m paved runway south of the city.",
+        "uk": "**Етап 9 — через Гобі до Хамі.** На північний захід від Дуньхуана стояла Нефритова брама, де закінчувався ханьський кордон. Звідси північний шлях ішов через Гобі до Хамі — першої оази з боку Таримської западини; караванам цей перехід забирав кілька днів. Під вами — голі темні гребені горбів Бейшань і щебеневі рівнини без жодного села. Хамі славиться солодкими динями й гробницями місцевих правителів. Наприкінці 1930-х місто стало вузлом повітряних шляхів: китайські рейси зі сходу через Сіань і Ланьчжоу зустрічалися тут із китайсько-радянською лінією «Хаміата», що летіла далі до Урумчі й Алма-Ати.\n\n*Навігація:* летіть на північ-північний захід на 8500 футах над горбами Бейшань, які сягають близько 2500 м; це довгий пустельний етап без запасних аеродромів, тож візьміть повне паливо із запасом. Попереду з’явиться Тянь-Шань зі сніговими вершинами Карлика. Хамі має смугу 2395 м із твердим покриттям на південь від міста."
+      }
+    },
+    {
+      "from": "ZWHM",
+      "to": "ZWTP",
+      "via": [
+        {
+          "name": { "en": "Kumtag dunes at Shanshan", "uk": "Дюни Кумтаг біля Шаньшаня" },
+          "lat": 42.84,
+          "lon": 90.25
+        },
+        {
+          "name": { "en": "Flaming Mountains", "uk": "Полум’яні гори" },
+          "lat": 42.93,
+          "lon": 89.7
+        },
+        {
+          "name": { "en": "Gaochang ruins", "uk": "Руїни Гаочана" },
+          "lat": 42.8519,
+          "lon": 89.5286
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Shanshan, the Flaming Mountains and Gaochang.** West of Hami the road skirts the southern foot of the Tian Shan across a long stony desert to the Turpan depression, where Ayding Lake lies about 150 m below sea level. At Shanshan the sand dunes of Kumtag reach the edge of the town. Then come the Flaming Mountains, red sandstone ridges that glow in the afternoon heat, and at their foot the mud-brick ruins of Gaochang, capital of a kingdom where Xuanzang stayed in 630 as the king's guest. The oases here are watered by karez, underground channels that bring meltwater from the mountains.\n\n*Navigation:* this is the longest leg of the tour, about 200 NM, because there is no airfield between Hami and Turpan: plan the fuel carefully. Fly west at 6,500 ft along the G30 and the railway, with the Bogda range to the north. Turpan Jiaohe has a 3,193 m paved runway in the depression; summer heat is extreme.",
+        "uk": "**Етап 10 — Шаньшань, Полум’яні гори й Гаочан.** На захід від Хамі шлях огинає південне підніжжя Тянь-Шаню через довгу кам’янисту пустелю до Турфанської западини, де озеро Айдинкьоль лежить приблизно на 150 м нижче рівня моря. У Шаньшані піщані дюни Кумтаг підходять до самого міста. Далі — Полум’яні гори, гребені червоного пісковику, що палають у пообідній спеці, а біля їхнього підніжжя — глинобитні руїни Гаочана, столиці царства, де 630 року гостював у царя Сюаньцзан. Оази тут живлять кяризи — підземні канали, що приводять талу воду з гір.\n\n*Навігація:* це найдовший етап туру, близько 200 морських миль, бо між Хамі й Турфаном немає аеродрому: ретельно розрахуйте паливо. Летіть на захід на 6500 футах уздовж траси G30 і залізниці, хребет Богдо — на півночі. Турфан Цзяохе має смугу 3193 м із твердим покриттям у западині; спека влітку надзвичайна."
+      }
+    },
+    {
+      "from": "ZWTP",
+      "to": "ZWWW",
+      "via": [
+        {
+          "name": { "en": "Jiaohe ruins", "uk": "Руїни Цзяохе" },
+          "lat": 42.9505,
+          "lon": 89.0639,
+          "q": "Q1330939"
+        },
+        {
+          "name": { "en": "Dabancheng gap", "uk": "Прохід Дабаньчен" },
+          "lat": 43.36,
+          "lon": 88.31
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Jiaohe and the Dabancheng gap.** West of Turpan, on a narrow island between two river gorges, stand the ruins of Jiaohe, a city carved down into the loess rather than built up, abandoned in the 14th century; from the air its streets read like a plan. The road to the north side of the Tian Shan crossed the range through the Dabancheng gap, a windy corridor now lined with hundreds of wind turbines. Beyond lie the salt lakes and the plain of Urumqi, which grew from a Qing fort into the capital of Xinjiang and is often described as the large city farthest from any sea.\n\n*Navigation:* pass over the Jiaohe island at 4,500 ft, then climb to 7,500 ft and follow the G30 north-west through the Dabancheng gap, with the Bogda massif, over 5,000 m, to the east. Expect strong, gusty winds in the gap. Urumqi Tianshan is a busy international airport with a 3,595 m runway.",
+        "uk": "**Етап 11 — Цзяохе й прохід Дабаньчен.** На захід від Турфана, на вузькому острові між двома річковими ущелинами, стоять руїни Цзяохе — міста, яке не будували вгору, а вирізали вглиб лесу; його покинули в XIV столітті, і з повітря вулиці читаються як план. Шлях на північний бік Тянь-Шаню перетинав хребет проходом Дабаньчен — вітряним коридором, де тепер стоять сотні вітрових турбін. За ним — солоні озера й рівнина Урумчі, що виріс із цінської фортеці до столиці Сіньцзяну й часто вважається великим містом, найвіддаленішим від будь-якого моря.\n\n*Навігація:* пройдіть над островом Цзяохе на 4500 футах, тоді наберіть 7500 футів і йдіть уздовж траси G30 на північний захід через прохід Дабаньчен, масив Богдо заввишки понад 5000 м — на сході. У проході чекайте сильного поривчастого вітру. Урумчі Тяньшань — завантажений міжнародний аеропорт зі смугою 3595 м."
+      }
+    },
+    {
+      "from": "ZWWW",
+      "to": "ZWHZ",
+      "via": [
+        {
+          "name": { "en": "Manas River", "uk": "Річка Манас" },
+          "lat": 44.32,
+          "lon": 86.15
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The northern foot of the Tian Shan.** West of Urumqi the road ran along the northern foot of the Tian Shan, where rivers fed by glaciers fan out onto the plain before they vanish into the Junggar desert. This belt of oases, today a wide strip of irrigated cotton fields, towns and orchards, carried the northern branch of the Silk Road towards the Ili valley. The Manas River, one of the largest of these rivers, comes down from peaks over 5,000 m. Shihezi, just beyond it, was founded in the 1950s as a planned farming town.\n\n*Navigation:* an easy leg over flat farmland: follow the G30 expressway west at 5,500 ft past Changji and Hutubi, cross the Manas River and continue to Shihezi. The Tian Shan stays on your left the whole way. Shihezi Huayuan has a 2,794 m paved runway.",
+        "uk": "**Етап 12 — північне підніжжя Тянь-Шаню.** На захід від Урумчі шлях ішов північним підніжжям Тянь-Шаню, де річки з льодовиків розтікаються віялами по рівнині, перш ніж зникнути в Джунгарській пустелі. Цей пояс оаз, тепер широка смуга зрошуваних бавовняних полів, міст і садів, вів північну гілку Шовкового шляху до долини Ілі. Річка Манас, одна з найбільших тут, стікає з вершин заввишки понад 5000 м. Шихецзи одразу за нею заснували в 1950-х як плановане сільськогосподарське місто.\n\n*Навігація:* легкий етап над рівними полями: ідіть уздовж траси G30 на захід на 5500 футах повз Чанцзі й Хутубі, перетніть річку Манас і летіть далі до Шихецзи. Тянь-Шань увесь час ліворуч. Шихецзи Хуаюань має смугу 2794 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ZWHZ",
+      "to": "ZWBL",
+      "via": [
+        {
+          "name": { "en": "Ebinur Lake", "uk": "Озеро Ебі-Нур" },
+          "lat": 44.9167,
+          "lon": 82.9167,
+          "q": "Q1922031"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Along the oases to Ebinur Lake.** The road continues west along the line of oases past Kuitun and Jinghe, between the Tian Shan and the Junggar basin. To the north lies Ebinur, a shallow salt lake in the lowest part of the basin, surrounded by salt flats, reeds and saxaul thickets; its size changes with the years as the rivers feeding it are drawn off for irrigation. Beyond it opens the Alataw pass, the Dzungarian Gate, the wind-swept gap through which nomad armies and later railways passed between Central Asia and China. Bole is the oasis town at its approach.\n\n*Navigation:* a long leg over flat land: follow the G30 and the railway west at 5,500 ft, then bear north-west over the southern shore of Ebinur. Strong winds from the Dzungarian Gate are common here. Bole Alashankou has a 2,594 m paved runway; with no airfield between Shihezi and Bole, carry ample fuel.",
+        "uk": "**Етап 13 — оазами до озера Ебі-Нур.** Шлях іде далі на захід лінією оаз повз Куйтун і Цзінхе, між Тянь-Шанем і Джунгарською западиною. На півночі лежить Ебі-Нур — мілке солоне озеро в найнижчій частині западини, оточене солончаками, очеретом і заростями саксаулу; його розмір змінюється з роками, бо річки, що його живлять, розбирають на зрошення. За ним відкривається прохід Алатау, Джунгарські ворота — продуваний вітрами прохід, яким між Центральною Азією й Китаєм ішли армії кочовиків, а пізніше залізниці. Боле — місто-оаза перед ним.\n\n*Навігація:* довгий етап над рівною землею: ідіть уздовж траси G30 і залізниці на захід на 5500 футах, тоді відхиліться на північний захід над південним берегом Ебі-Нуру. Сильні вітри з Джунгарських воріт тут звичні. Боле Алашанькоу має смугу 2594 м із твердим покриттям; між Шихецзи й Боле аеродромів немає, тож візьміть достатньо палива."
+      }
+    },
+    {
+      "from": "ZWBL",
+      "to": "ZWYN",
+      "via": [
+        {
+          "name": { "en": "Sayram Lake", "uk": "Озеро Сайрам" },
+          "lat": 44.5981,
+          "lon": 81.1647,
+          "q": "Q2410894"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Sayram Lake and the Talki pass.** West of Bole the road climbed into the mountains to Sayram Lake, a deep blue alpine lake at about 2,070 m, ringed by meadows and spruce forest where Kazakh herders summer their flocks. From its southern shore the route descends through the Talki gorge, now crossed by the high Guozigou bridge, into the Ili valley. The valley opens west towards Kazakhstan and is greener and wetter than the deserts behind you; Yining, the old Kulja, is its main town, with orchards along the Ili River.\n\n*Navigation:* fly west up the valley at 10,500 ft to Sayram Lake; peaks around it rise above 3,500 m. Cross the lake to its south shore and follow the G30 down the Talki gorge, staying well above the gorge walls, then descend over the valley floor. Yining has a 2,393 m paved runway north of the city.",
+        "uk": "**Етап 14 — озеро Сайрам і перевал Талкі.** На захід від Боле шлях піднімався в гори до озера Сайрам — глибоко-синього альпійського озера на висоті близько 2070 м, оточеного луками й ялиновим лісом, де казахські скотарі влітку випасають отари. Від його південного берега маршрут спускається ущелиною Талкі, яку тепер перетинає високий міст Ґоцзиґоу, у долину Ілі. Долина відкривається на захід до Казахстану й зеленіша та вологіша за пустелі позаду; Інін, давня Кульджа, — її головне місто з садами вздовж річки Ілі.\n\n*Навігація:* летіть на захід долиною на 10 500 футах до озера Сайрам; вершини навколо вищі за 3500 м. Перетніть озеро до південного берега й ідіть уздовж траси G30 униз ущелиною Талкі, тримаючись високо над її стінами, а тоді знижуйтеся над дном долини. Інін має смугу 2393 м із твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "ZWYN",
+      "to": "XZ002E",
+      "via": [
+        {
+          "name": { "en": "Ili River", "uk": "Річка Ілі" },
+          "lat": 43.8,
+          "lon": 81.3
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Ili River and the Wusun mountains.** South of Yining you cross the braided channels of the Ili, the river that carries the waters of the eastern Tian Shan west to Lake Balkhash. Beyond it rise the Wusun mountains, named after the nomad people who held these pastures in Han times and who traded the famous horses that the Chinese emperors sought from the west. On the far side lies the high Zhaosu basin, a wide grassland where horse breeding is still a way of life. To the south the main Tian Shan ridge carries permanent snow.\n\n*Navigation:* cross the Ili south of the city, then climb to 10,500 ft to cross the Wusun mountains, whose crest reaches about 3,000 m, and descend into the Zhaosu basin. The basin is high: check the density altitude. Zhaosu Tianma has a 2,794 m paved runway.",
+        "uk": "**Етап 15 — річка Ілі й гори Усунь.** На південь від Ініна ви перетинаєте розгалужені рукави Ілі — річки, що несе води східного Тянь-Шаню на захід до Балхашу. За нею здіймаються гори Усунь, названі на честь кочового народу, який за Хань володів цими пасовищами й продавав славетних коней, яких китайські імператори шукали на заході. По той бік лежить висока улоговина Чжаосу — широкий степ, де конярство досі спосіб життя. На півдні головний хребет Тянь-Шаню вкритий вічним снігом.\n\n*Навігація:* перетніть Ілі на південь від міста, тоді наберіть 10 500 футів, щоб перетнути гори Усунь, чий гребінь сягає близько 3000 м, і знижуйтеся в улоговину Чжаосу. Улоговина висока: перевірте висоту за густиною. Чжаосу Тяньма має смугу 2794 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "XZ002E",
+      "to": "UAFP",
+      "via": [
+        {
+          "name": { "en": "Narynkol, Tekes valley", "uk": "Наринкол, долина Текесу" },
+          "lat": 42.72,
+          "lon": 80.13
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The Tekes valley and Khan Tengri.** West of Zhaosu the Tekes River flows out of Kazakhstan through a broad valley at the foot of the central Tian Shan. Near Narynkol, on the Kazakh side, the view south opens to Khan Tengri, about 7,000 m, a marble pyramid near the meeting point of three countries. The valleys of the Tekes and the Karkara lead on to the eastern end of Issyk-Kul, a natural passage from the Ili lands to the lake. Karakol, at the lake's eastern end, is where the explorer Nikolai Przhevalsky died in 1888; his memorial stands on the shore nearby.\n\n*Navigation:* fly west-south-west up the Tekes valley at 11,500 ft to Narynkol, keeping Khan Tengri and the high ridges well to the south, then follow the Karkara valley west to the Issyk-Kul basin. Karakol has a 1,996 m paved runway at high elevation, with mountains close to the south.",
+        "uk": "**Етап 16 — долина Текесу й Хан-Тенгрі.** На захід від Чжаосу річка Текес витікає з Казахстану широкою долиною біля підніжжя центрального Тянь-Шаню. Біля Наринкола, на казахському боці, на півдні відкривається Хан-Тенгрі заввишки близько 7000 м — мармурова піраміда поблизу стику трьох країн. Долини Текесу й Каркари ведуть далі до східного краю Іссик-Кулю: це природний прохід з Ілійського краю до озера. У Караколі на східному краю озера 1888 року помер дослідник Микола Пржевальський; його меморіал стоїть неподалік на березі.\n\n*Навігація:* летіть на захід-південний захід долиною Текесу на 11 500 футах до Наринкола, тримаючи Хан-Тенгрі й високі хребти далеко на півдні, тоді йдіть долиною Каркари на захід до улоговини Іссик-Кулю. Каракол має смугу 1996 м із твердим покриттям на великій висоті, гори близько на півдні."
+      }
+    },
+    {
+      "from": "UAFP",
+      "to": "UCFL",
+      "via": [
+        {
+          "name": { "en": "Jeti-Oguz rocks", "uk": "Скелі Джети-Огуз" },
+          "lat": 42.33,
+          "lon": 78.23
+        },
+        {
+          "name": { "en": "Barskoon", "uk": "Барскоон" },
+          "lat": 42.15,
+          "lon": 77.6
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — The south shore of Issyk-Kul.** Issyk-Kul, about 1,600 m above sea level, is one of the largest mountain lakes in the world, and it does not freeze in winter despite its height. This leg follows its quieter southern shore, under the Terskey Ala-Too range. South-west of Karakol the red sandstone cliffs of Jeti-Oguz, the Seven Bulls, rise from the valley floor. Further west, at Barskoon, a valley leads up into the high Tian Shan; Xuanzang came down to the lake from these mountains in 630 after crossing the range by the Bedel pass. The leg ends by crossing the lake to its northern shore.\n\n*Navigation:* fly south-west to Jeti-Oguz at 8,500 ft, then follow the shore west past Barskoon, keeping the Terskey ridge, over 4,500 m, on your left. Turn north across the lake to Tamchy. Issyk-Kul International has a 3,790 m paved runway beside the lake.",
+        "uk": "**Етап 17 — південний берег Іссик-Кулю.** Іссик-Куль на висоті близько 1600 м — одне з найбільших гірських озер світу, і попри висоту воно взимку не замерзає. Цей етап іде його тихішим південним берегом під хребтом Терськей Ала-Тоо. На південний захід від Каракола з дна долини здіймаються скелі червоного пісковику Джети-Огуз — «Сім биків». Далі на захід, біля Барскоона, долина веде вгору, у високий Тянь-Шань; із цих гір 630 року спустився до озера Сюаньцзан, перетнувши хребет перевалом Бедель. Наприкінці етап перетинає озеро до північного берега.\n\n*Навігація:* летіть на південний захід до Джети-Огуза на 8500 футах, тоді вздовж берега на захід повз Барскоон, тримаючи хребет Терськей, вищий за 4500 м, ліворуч. Поверніть на північ через озеро до Тамчи. Аеропорт Іссик-Куль має смугу 3790 м із твердим покриттям біля озера."
+      }
+    },
+    {
+      "from": "UCFL",
+      "to": "UCFM",
+      "via": [
+        {
+          "name": { "en": "Boom Gorge", "uk": "Ущелина Боом" },
+          "lat": 42.63,
+          "lon": 75.85
+        },
+        {
+          "name": { "en": "Burana Tower", "uk": "Вежа Бурана" },
+          "lat": 42.7464,
+          "lon": 75.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — The Boom Gorge and the Burana Tower.** From the western end of Issyk-Kul the Chu River breaks out of the mountains through the Boom Gorge, the way the road went down to the Chu valley. On the plain near Tokmok stands the Burana Tower, the stump of an 11th-century minaret of Balasagun, a capital of the Karakhanids; carved gravestones are gathered around it. A few kilometres away lie the ruins of Ak-Beshim, the old Suyab, where in 630 Xuanzang met the khan of the Western Turks on his way west. Bishkek, the capital of Kyrgyzstan, spreads along the foot of the Kyrgyz Ala-Too.\n\n*Navigation:* fly west along the north shore to Balykchy at 8,500 ft and follow the river and the road down the Boom Gorge, staying in the middle; the walls are high and the wind can be strong. Descend over the Chu valley to Burana, then fly west past Bishkek. Manas International has a 4,204 m runway.",
+        "uk": "**Етап 18 — ущелина Боом і вежа Бурана.** Від західного краю Іссик-Кулю річка Чу проривається з гір ущелиною Боом — нею й спускався шлях до Чуйської долини. На рівнині біля Токмака стоїть вежа Бурана — рештки мінарету XI століття в Баласагуні, столиці Караханідів; довкола зібрано різьблені надгробки. За кілька кілометрів — руїни Ак-Бешима, давнього Суяба, де 630 року Сюаньцзан на шляху на захід зустрівся з каганом західних тюрків. Бішкек, столиця Киргизстану, розкинувся біля підніжжя Киргизького Ала-Тоо.\n\n*Навігація:* летіть на захід північним берегом до Баликчи на 8500 футах і йдіть уздовж річки й дороги вниз ущелиною Боом, тримаючись середини: стіни високі, вітер буває сильним. Знижуйтеся над Чуйською долиною до Бурани, тоді беріть на захід повз Бішкек. Аеропорт Манас має смугу 4204 м."
+      }
+    },
+    {
+      "from": "UCFM",
+      "to": "UADD",
+      "via": [
+        {
+          "name": { "en": "Merke", "uk": "Мерке" },
+          "lat": 42.87,
+          "lon": 73.18
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The Chu valley to Taraz.** West of Bishkek the road followed the northern foot of the Kyrgyz Ala-Too through a chain of farming towns into Kazakhstan. Merke was a station of the medieval road and has old Turkic stone figures in the hills above it. Taraz, on the Talas River, is one of the oldest cities of Kazakhstan, mentioned in sources from the 6th century; it celebrated its 2,000th anniversary in 2002. Just west of the city stands the mausoleum of Aisha Bibi, an 11th–12th-century tomb faced with finely carved terracotta.\n\n*Navigation:* follow the railway and the road west at 5,500 ft along the foot of the mountains, which rise above 4,000 m to the south. Cross into Kazakhstan near Merke and continue west over the farmland to Taraz. Taraz Aulie-Ata has a 3,496 m paved runway.",
+        "uk": "**Етап 19 — Чуйська долина до Тараза.** На захід від Бішкека шлях ішов північним підніжжям Киргизького Ала-Тоо ланцюгом хліборобських містечок до Казахстану. Мерке було станцією середньовічного шляху, а в горах над ним стоять давні тюркські кам’яні статуї. Тараз на річці Талас — одне з найдавніших міст Казахстану, згадане в джерелах VI століття; 2002 року воно відзначило 2000-ліття. Одразу на захід від міста стоїть мавзолей Айша-Бібі — гробниця XI–XII століть, облицьована тонко різьбленою теракотою.\n\n*Навігація:* ідіть уздовж залізниці й дороги на захід на 5500 футах біля підніжжя гір, що на півдні вищі за 4000 м. Перетніть кордон Казахстану біля Мерке й летіть далі на захід над полями до Тараза. Тараз Аулие-Ата має смугу 3496 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "UADD",
+      "to": "UA66",
+      "via": [
+        {
+          "name": { "en": "Sayram, ancient Isfijab", "uk": "Сайрам, давній Ісфіджаб" },
+          "lat": 42.3,
+          "lon": 69.77
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Sayram and the road to Tashkent.** South-west of Taraz the road ran along the foothills of the Karatau and the Talas Ala-Too to Isfijab, today the small town of Sayram beside Shymkent, one of the oldest settlements of southern Kazakhstan and a station on the caravan road for centuries. From there it turned south across the foothills of the western Tian Shan to Tashkent, the oasis of Chach, which Xuanzang also passed on his way to Samarkand. Chirchik, the destination, lies on the Chirchik River north-east of Tashkent, at the edge of the irrigated oasis.\n\n*Navigation:* fly south-west along the foothills at 6,500 ft to Sayram, keeping clear of the Shymkent airport zone, then turn south over the low ridges into Uzbekistan and follow the Chirchik River upstream. The Ugam and Chatkal ranges to the east rise above 3,000 m. Chirchik has a 2,488 m paved runway.",
+        "uk": "**Етап 20 — Сайрам і шлях до Ташкента.** На південний захід від Тараза шлях ішов передгір’ями Каратау й Таласького Ала-Тоо до Ісфіджаба — тепер невеликого містечка Сайрам біля Шимкента, одного з найдавніших поселень південного Казахстану, віками станції караванного шляху. Звідти він повертав на південь через передгір’я західного Тянь-Шаню до Ташкента, оази Чач, яку теж проминув Сюаньцзан дорогою до Самарканда. Чирчик, пункт призначення, лежить на річці Чирчик на північний схід від Ташкента, на краю зрошуваної оази.\n\n*Навігація:* летіть на південний захід передгір’ями на 6500 футах до Сайрама, тримаючись осторонь зони аеропорту Шимкента, тоді поверніть на південь над низькими хребтами до Узбекистану й ідіть уздовж Чирчика вгору за течією. Угамський і Чаткальський хребти на сході вищі за 3000 м. Чирчик має смугу 2488 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "UA66",
+      "to": "UTDL",
+      "via": [
+        {
+          "name": { "en": "Khast Imam, Tashkent", "uk": "Хаст-Імам, Ташкент" },
+          "lat": 41.3381,
+          "lon": 69.2406
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Tashkent and the Syr Darya.** Tashkent is the largest city of Central Asia. In the old town, the Khast Imam complex keeps a Quran manuscript of the 7th–8th centuries, and around it the mosques and madrasas of the old city. On the city's edge stood the Tashkent aircraft plant, which built the Ilyushin Il-76 heavy transport from the 1970s. South of the city the route crosses the Syr Darya, the ancient Jaxartes, and the Mogoltau hills to Khujand in Tajikistan, a city traditionally identified with Alexandria Eschate, Alexandria the Farthest, founded by Alexander the Great in 329 BC.\n\n*Navigation:* fly south-west past the old town at 3,500 ft, staying clear of the Tashkent International zone, then south across the cotton plain and the Syr Darya at 5,500 ft. Pass west of the Mogoltau hills and descend to Khujand. Khujand has a 3,180 m paved runway north of the city.",
+        "uk": "**Етап 21 — Ташкент і Сирдар’я.** Ташкент — найбільше місто Центральної Азії. У старому місті комплекс Хаст-Імам зберігає рукопис Корану VII–VIII століть, а довкола стоять мечеті й медресе старого міста. На околиці працював Ташкентський авіазавод, який від 1970-х будував важкий транспортний Іл-76. На південь від міста маршрут перетинає Сирдар’ю, давній Яксарт, і пагорби Моголтау до Худжанда в Таджикистані — міста, яке традиційно ототожнюють з Александрією Есхата, «Найдальшою Александрією», заснованою Александром Македонським 329 року до н. е.\n\n*Навігація:* летіть на південний захід повз старе місто на 3500 футах, тримаючись осторонь зони міжнародного аеропорту Ташкента, тоді на південь над бавовняною рівниною й Сирдар’єю на 5500 футах. Обійдіть пагорби Моголтау із заходу й знижуйтеся до Худжанда. Худжанд має смугу 3180 м із твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "UTDL",
+      "to": "UTSS",
+      "via": [
+        {
+          "name": { "en": "Istaravshan", "uk": "Істаравшан" },
+          "lat": 39.912,
+          "lon": 69.003
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Istaravshan and the road to Samarkand.** South-west of Khujand the road kept to the northern foot of the Turkestan range. Istaravshan, the old Ura-Tyube, is one of the oldest towns of Tajikistan, with the blue-domed Kok Gumbaz mosque and the citadel hill of Mug Tepe. Further west, at Jizzakh, the road passed the narrow gorge known as Tamerlane's Gate and entered the Zarafshan valley. Samarkand, the Sogdian Maracanda, was the greatest city of this part of the road; under Timur and his grandson Ulugh Beg, whose observatory of the 1420s stands on a hill north of the city, it became one of the capitals of Islamic science and art.\n\n*Navigation:* fly south-west to Istaravshan at 7,500 ft along the foot of the mountains, which rise above 4,000 m to the south, then follow the road west past Jizzakh to the Zarafshan valley. Samarkand International has a 3,097 m paved runway north of the city.",
+        "uk": "**Етап 22 — Істаравшан і шлях до Самарканда.** На південний захід від Худжанда шлях тримався північного підніжжя Туркестанського хребта. Істаравшан, давній Ура-Тюбе, — одне з найдавніших міст Таджикистану, із синьокупольною мечеттю Кок-Гумбаз і цитадельним пагорбом Муг-Тепе. Далі на захід, біля Джизака, шлях проходив вузькою ущелиною, відомою як Ворота Тамерлана, і входив у долину Зеравшану. Самарканд, согдійська Мараканда, був найбільшим містом цієї частини шляху; за Тимура та його онука Улугбека, чия обсерваторія 1420-х років стоїть на пагорбі на північ від міста, він став однією зі столиць ісламської науки й мистецтва.\n\n*Навігація:* летіть на південний захід до Істаравшана на 7500 футах уздовж підніжжя гір, що на півдні вищі за 4000 м, тоді йдіть дорогою на захід повз Джизак до долини Зеравшану. Міжнародний аеропорт Самарканда має смугу 3097 м із твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "UTSS",
+      "to": "UTSB",
+      "via": [
+        {
+          "name": { "en": "Zarafshan River at Kattakurgan", "uk": "Зеравшан біля Каттакургана" },
+          "lat": 39.9,
+          "lon": 66.26
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Samarkand and the Zarafshan valley.** Before departure, the Registan square with its three madrasas, the Bibi-Khanym mosque, the Shah-i-Zinda necropolis and Timur's tomb, the Gur-e-Amir, are all within a few kilometres of the airport, beside the ruined hill of Afrasiyab, the pre-Mongol city. The road to Bukhara followed the Zarafshan, the 'gold-strewing' river, downstream through a green ribbon of fields past Kattakurgan and Navoi; north of the river stands the 11th-century caravanserai gate of Rabati Malik. The river fades into the desert before Bukhara, an oasis city of the Samanids whose 10th-century mausoleum and the Kalyan minaret of 1127 still rise above the old town.\n\n*Navigation:* fly west along the Zarafshan at 4,500 ft, keeping clear of the Navoi airport zone, then follow the canals and the railway to Bukhara. Bukhara International has a 2,997 m paved runway east of the old town.",
+        "uk": "**Етап 23 — Самарканд і долина Зеравшану.** Перед вильотом: площа Регістан із трьома медресе, мечеть Бібі-Ханим, некрополь Шахі-Зінда й гробниця Тимура Гур-Емір — усе за кілька кілометрів від аеропорту, поруч із руїнами пагорба Афрасіаб, домонгольського міста. Шлях до Бухари йшов униз Зеравшаном, «річкою, що розсипає золото», зеленою стрічкою полів повз Каттакурган і Навої; на північ від річки стоїть брама караван-сараю XI століття Рабаті-Малік. Річка губиться в пустелі перед Бухарою — містом-оазою Саманідів, чий мавзолей X століття й мінарет Калян 1127 року досі здіймаються над старим містом.\n\n*Навігація:* летіть на захід уздовж Зеравшану на 4500 футах, тримаючись осторонь зони аеропорту Навої, тоді вздовж каналів і залізниці до Бухари. Міжнародний аеропорт Бухари має смугу 2997 м із твердим покриттям на схід від старого міста."
+      }
+    },
+    {
+      "from": "UTSB",
+      "to": "XUT0003",
+      "via": [
+        {
+          "name": { "en": "Amu Darya at Turkmenabat", "uk": "Амудар’я біля Туркменабата" },
+          "lat": 39.06,
+          "lon": 63.62
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Across the desert to the Amu Darya.** South-west of Bukhara the irrigated land ends abruptly in the sand of the Kyzylkum's southern edge. The caravans crossed this stretch to the Amu Darya, the Oxus of the Greeks, the great river that for centuries marked the boundary between the lands of Iran and Turan. They crossed it at Amul, near today's Turkmenabat, one of the main ferry points of the river, from where the road went on to Merv and Iran. From the air the river is a wide, braided band of channels and sandbanks in a green valley between the deserts.\n\n*Navigation:* fly south-west at 3,500 ft over the desert, following the railway and the road from Bukhara, and cross into Turkmenistan. Pick up the Amu Darya and its bridges at Turkmenabat and turn south to the airport. Turkmenabat has a 3,792 m paved runway; expect heat and dust in summer.",
+        "uk": "**Етап 24 — пустелею до Амудар’ї.** На південний захід від Бухари зрошувана земля різко закінчується пісками південного краю Кизилкуму. Каравани перетинали цю смугу до Амудар’ї — Оксу греків, великої ріки, що століттями була межею між землями Ірану й Турану. Переправлялися біля Амула, поблизу сучасного Туркменабата — однієї з головних переправ ріки, звідки шлях вів далі до Мерва й Ірану. З повітря ріка — широка заплетена смуга проток і мілин у зеленій долині між пустелями.\n\n*Навігація:* летіть на південний захід на 3500 футах над пустелею вздовж залізниці й дороги від Бухари та перетніть кордон Туркменістану. Знайдіть Амудар’ю та її мости біля Туркменабата й поверніть на південь до аеропорту. Туркменабат має смугу 3792 м із твердим покриттям; влітку спека й пил."
+      }
+    },
+    {
+      "from": "XUT0003",
+      "to": "UTAM",
+      "via": [
+        {
+          "name": { "en": "Ancient Merv", "uk": "Стародавній Мерв" },
+          "lat": 37.66,
+          "lon": 62.155
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — The Karakum and ancient Merv.** The last leg crosses the eastern Karakum, a desert of low dunes and saxaul, along the road and railway to the oasis of the Murghab River. In this oasis lies Merv, one of the great cities of the Silk Road and, in the 12th century under the Seljuks, among the largest cities of its time. From the air its walled cities sit side by side: the ancient Erk Kala and Gyaur Kala, and the medieval Sultan Kala with the mausoleum of Sultan Sanjar, built in the 1150s, still standing under its great brick dome. The ruins are on the UNESCO World Heritage list. Mary, the modern town, is the end of the tour.\n\n*Navigation:* fly south-west at 3,500 ft over the desert along the railway, which leads straight to the Murghab oasis. Circle the ruins of Merv east of Mary at a respectful height, then turn west to the airport. Mary has a 3,803 m paved runway.",
+        "uk": "**Етап 25 — Каракуми й стародавній Мерв.** Останній етап перетинає східні Каракуми — пустелю низьких дюн і саксаулу — уздовж дороги й залізниці до оази річки Мургаб. У цій оазі лежить Мерв, одне з великих міст Шовкового шляху, а в XII столітті за Сельджуків — одне з найбільших міст свого часу. З повітря його обнесені мурами міста видно поруч: давні Ерк-Кала й Гяур-Кала та середньовічна Султан-Кала з мавзолеєм султана Санджара 1150-х років, що досі стоїть під великою цегляною банею. Руїни внесено до Світової спадщини ЮНЕСКО. Сучасне місто Мари — фініш туру.\n\n*Навігація:* летіть на південний захід на 3500 футах над пустелею вздовж залізниці, що веде просто до оази Мургаба. Облетіть руїни Мерва на схід від Мари на шанобливій висоті, тоді поверніть на захід до аеропорту. Мари має смугу 3803 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eurasia_Aviation_Corporation",
+    "https://history.state.gov/historicaldocuments/frus1939v03/d744",
+    "https://aviation-safety.net/wikibase/340945",
+    "https://whc.unesco.org/en/list/1442",
+    "https://whc.unesco.org/en/list/886"
+  ]
+}

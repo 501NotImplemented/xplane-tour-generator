@@ -1,0 +1,484 @@
+{
+  "id": "world-vfr-gb-castles",
+  "countries": ["GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Great Britain: Castles of Wales and Scotland",
+    "uk": "Велика Британія: замки Вельсу й Шотландії"
+  },
+  "summary": {
+    "en": "Thirteen legs from the Welsh Marches to the Cairngorms: Caerphilly, Pembroke, Harlech, Caernarfon, Conwy and Beaumaris, then over the Lakes to Caerlaverock, Culzean, Kilchurn, Duart, Stirling, Edinburgh, Glamis and Dunnottar.",
+    "uk": "Тринадцять етапів від Вельської марки до Кернгормсу: Керфіллі, Пембрук, Гарлек, Карнарвон, Конві й Бомаріс, далі над Озерним краєм до Керлаверока, Калзіна, Кілхурна, Дуарта, Стерлінга, Единбурга, Гламіса й Данноттара."
+  },
+  "story": {
+    "en": "Wales and Scotland hold some of the finest castles in Europe, and many of them stand on coasts, crags and lochs where they are best seen from a light aircraft. This tour flies from the English border to the Cairngorms in thirteen legs.\n\nThe Welsh half circles the country clockwise. In the south are Raglan, Caerphilly — the largest castle in Wales — and Cardiff, then the Norman strongholds of Kidwelly, Carew and Pembroke, where Henry VII was born in 1457. Up the coast of Cardigan Bay come Aberystwyth and Harlech, and in the north the castles Edward I built after 1277: Flint, Rhuddlan, Conwy, Caernarfon and Beaumaris, the last four now a UNESCO World Heritage Site. The Welsh princes' own castles, Criccieth and Dolbadarn, stand among them under Snowdon.\n\nAviation history runs alongside. At Burry Port, beside Kidwelly, Amelia Earhart came ashore in June 1928 at the end of her first Atlantic crossing, as a passenger in the seaplane *Friendship*. RAF Mountain Rescue began during the war at Llandwrog, today's Caernarfon airfield. Over Windermere, on 25 November 1911, the *Waterbird* made the first successful seaplane flight in Britain.\n\nThe Scottish half starts on the Solway with the triangular Caerlaverock and Threave on its river island, then follows the west coast past Culzean to Prestwick, the airport founded in 1935 by the two pilots of the 1933 flight over Everest. Beyond come the lochs of Argyll with Inveraray, Kilchurn, Dunstaffnage, Duart on Mull and Castle Stalker, then Doune, Stirling, Linlithgow and Edinburgh Castle on its rock. On the east coast you pass Glamis, Montrose — Britain's first operational military air station in 1913 — and the cliff-top ruin of Dunnottar, before Royal Deeside and Strathdon lead to a gliding field in the Cairngorms.\n\nExpect controlled airspace around Cardiff, Liverpool, Glasgow, Edinburgh and Aberdeen, military ranges in Wales, and mountains and fast-changing weather in the Highlands. Fly the mountain legs only in good visibility.",
+    "uk": "У Вельсі й Шотландії стоять одні з найкращих замків Європи, і чимало з них — на узбережжях, скелях і берегах озер, де їх найкраще видно з легкомоторного літака. Цей тур веде від англійського кордону до Кернгормсу за тринадцять етапів.\n\nВельська половина обходить країну за годинниковою стрілкою. На півдні — Раглан, Керфіллі, найбільший замок Вельсу, і Кардіфф, далі нормандські твердині Кідвеллі, Кер’ю й Пембрук, де 1457 року народився Генріх VII. Уздовж затоки Кардіган — Аберистуіт і Гарлек, а на півночі замки, які Едуард I будував після 1277 року: Флінт, Ріддлан, Конві, Карнарвон і Бомаріс; останні чотири нині внесено до Світової спадщини ЮНЕСКО. Поміж них під Сноудоном стоять замки самих вельських князів — Крікіет і Долбадарн.\n\nПоруч іде історія авіації. У Беррі-Порті біля Кідвеллі в червні 1928 року завершила свій перший переліт через Атлантику Амелія Ергарт — пасажиркою гідролітака *Friendship*. Гірська рятувальна служба Королівських ВПС виникла під час війни в Ллан-Дуроґу, на нинішньому аеродромі Карнарвона. Над Віндерміром 25 листопада 1911 року *Waterbird* здійснив перший успішний у Британії політ гідролітака.\n\nШотландська половина починається на затоці Солвей трикутним Керлавероком і Тріві на річковому острові, далі йде західним узбережжям повз Калзін до Прествіка — аеропорту, який 1935 року заснували двоє пілотів польоту над Еверестом 1933 року. Потім озера Аргайлу з Інвераре, Кілхурном, Данстаффнеджем, Дуартом на острові Малл і замком Сталкер, далі Дун, Стерлінг, Лінлітгоу й Единбурзький замок на скелі. На східному узбережжі — Гламіс, Монтроуз, де 1913 року постала перша діюча військова авіабаза Британії, і руїни Данноттара на кручі, а Королівський Дісайд і долина Дону ведуть до планерного аеродрому в Кернгормсі.\n\nГотуйтеся до контрольованого простору біля Кардіффа, Ліверпуля, Глазго, Единбурга й Абердина, військових полігонів у Вельсі, гір і мінливої погоди у Гайлендсі. Гірські етапи летіть лише за доброї видимості."
+  },
+  "legs": [
+    {
+      "from": "EGBS",
+      "to": "EGDX",
+      "via": [
+        {
+          "name": {
+            "en": "Raglan Castle",
+            "uk": "Замок Раглан"
+          },
+          "lat": 51.7703,
+          "lon": -2.8501,
+          "q": "Q2630723"
+        },
+        {
+          "name": {
+            "en": "Caerphilly Castle",
+            "uk": "Замок Керфіллі"
+          },
+          "lat": 51.5761,
+          "lon": -3.2203,
+          "q": "Q682601"
+        },
+        {
+          "name": {
+            "en": "Cardiff Castle",
+            "uk": "Кардіффський замок"
+          },
+          "lat": 51.4823,
+          "lon": -3.1811,
+          "q": "Q1035742"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Marches to the Vale of Glamorgan.** Shobdon lies in the Herefordshire borderland the English called the Marches; from 1942 to 1945 it trained glider pilots for the airborne landings. South over the Wye and Monmouth you reach Raglan, a 15th-century castle of pale stone with a moated hexagonal great tower, one of the last great castles built in Wales. Beyond the mining valleys stands Caerphilly, begun by Gilbert de Clare in 1268 and ringed by artificial lakes; it is the largest castle in Wales, and one of its towers leans. Cardiff Castle, a Norman keep on its mound inside Roman walls, sits in the middle of the capital.\n\n*Navigation:* fly south, keeping Hereford to the east and the Black Mountains to the west, to Raglan beside the A40. Turn south-west across the valleys to the lakes of Caerphilly, then south to Cardiff. Cruise 3,000 ft; the valley ridges reach about 1,900 ft. Cardiff and St Athan lie inside the Cardiff control zone: call Cardiff for a transit. St Athan, a former RAF station, has a long paved runway of 1,824 m.",
+        "uk": "**Етап 1 — від Марки до Долини Гламорган.** Шобдон лежить у прикордонні Герефордширу, яке англійці називали Маркою; у 1942–1945 роках тут навчали пілотів планерів для повітряних десантів. На південь через річку Вай і Монмут — Раглан, замок XV століття зі світлого каменю з шестигранною головною вежею в ровах, один з останніх великих замків, збудованих у Вельсі. За шахтарськими долинами стоїть Керфіллі: його почав будувати Гілберт де Клер 1268 року й оточив штучними озерами; це найбільший замок Вельсу, а одна з його веж похилилася. Кардіффський замок — нормандська вежа на насипу всередині римських мурів — стоїть у центрі столиці.\n\n*Навігація:* летіть на південь, лишаючи Герефорд на сході, а Чорні гори на заході, до Раглана біля траси A40. Далі на південний захід через долини до озер Керфіллі, тоді на південь до Кардіффа. Крейсерська висота 3000 футів; хребти між долинами сягають близько 1900 футів. Кардіфф і Сент-Атан лежать у контрольованій зоні Кардіффа — запитайте транзит. Сент-Атан, колишня станція Королівських ВПС, має довгу смугу з твердим покриттям, 1824 м."
+      }
+    },
+    {
+      "from": "EGDX",
+      "to": "EGFE",
+      "via": [
+        {
+          "name": {
+            "en": "Kidwelly Castle",
+            "uk": "Замок Кідвеллі"
+          },
+          "lat": 51.7394,
+          "lon": -4.3057,
+          "q": "Q1585849"
+        },
+        {
+          "name": {
+            "en": "Carew Castle",
+            "uk": "Замок Кер’ю"
+          },
+          "lat": 51.6984,
+          "lon": -4.8307,
+          "q": "Q752721"
+        },
+        {
+          "name": {
+            "en": "Pembroke Castle",
+            "uk": "Замок Пембрук"
+          },
+          "lat": 51.6769,
+          "lon": -4.9206,
+          "q": "Q1422235"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Gower, Kidwelly and Pembroke.** West along the coast you pass Swansea Bay and the cliffs of the Gower peninsula, then the estuary of the Burry. At Burry Port, on 18 June 1928, the seaplane *Friendship* came down after crossing the Atlantic with Amelia Earhart on board, the first woman to make the crossing by air. Kidwelly, just beyond, is a Norman castle with a massive gatehouse above the river Gwendraeth. Carew stands beside a tidal millpond, and Pembroke, with its round great tower of about 1200, was the birthplace of Henry VII. Across the haven lies Pembroke Dock, a flying-boat base where Sunderlands flew in the Second World War.\n\n*Navigation:* follow the coast from St Athan past Swansea at 2,500 ft, then cross the Burry estuary to Kidwelly. The Pembrey Sands range lies on the coast beside it: check that the danger area is not active. Continue west to Carew and Pembroke, then north over Milford Haven to Haverfordwest. The airfield, a wartime RAF station, has a 1,524 m paved runway north of the town.",
+        "uk": "**Етап 2 — Гавер, Кідвеллі й Пембрук.** На захід уздовж узбережжя — затока Свонсі й скелі півострова Гавер, далі естуарій Беррі. У Беррі-Порті 18 червня 1928 року сів гідролітак *Friendship*, що перелетів Атлантику з Амелією Ергарт на борту, — першою жінкою, яка перетнула океан повітрям. Трохи далі — Кідвеллі, нормандський замок із масивною надбрамною вежею над річкою Гвендрайт. Кер’ю стоїть біля припливного млинового ставу, а Пембрук із круглою головною вежею близько 1200 року — місце народження Генріха VII. За гаванню лежить Пембрук-Док, база летючих човнів, звідки в Другу світову літали «Сандерленди».\n\n*Навігація:* ідіть уздовж узбережжя від Сент-Атана повз Свонсі на 2500 футах, тоді перетніть естуарій Беррі до Кідвеллі. Поруч на узбережжі — полігон Пембрі-Сендз: переконайтеся, що небезпечна зона не активна. Далі на захід до Кер’ю й Пембрука, тоді на північ через Мілфорд-Гейвен до Гаверфордвеста. Аеродром, колишня воєнна станція ВПС, має смугу 1524 м із твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "EGFE",
+      "to": "EGFD",
+      "via": [
+        {
+          "name": {
+            "en": "Cardigan Castle",
+            "uk": "Замок Кардіган"
+          },
+          "lat": 52.0815,
+          "lon": -4.6605,
+          "q": "Q3395294"
+        },
+        {
+          "name": {
+            "en": "Aberystwyth Castle",
+            "uk": "Замок Аберистуіт"
+          },
+          "lat": 52.4133,
+          "lon": -4.0895,
+          "q": "Q319745"
+        },
+        {
+          "name": {
+            "en": "Harlech Castle",
+            "uk": "Замок Гарлек"
+          },
+          "lat": 52.86,
+          "lon": -4.1092,
+          "q": "Q540964"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Cardigan Bay to Harlech.** North-east of Haverfordwest rise the Preseli Hills, thought to be the source of the bluestones of Stonehenge. At Cardigan, on the Teifi, the Lord Rhys held a gathering of poets and musicians in 1176 that is remembered as the first eisteddfod. The coast of Cardigan Bay leads to Aberystwyth, whose castle Edward I began in 1277. Harlech stands on a rock above the dunes, built from 1283 by Master James of St George; its long siege in the Wars of the Roses is linked with the song *Men of Harlech*. Llanbedr, just south, opened as an RAF station in 1941 and later flew target drones.\n\n*Navigation:* climb to 3,000 ft over the Preseli Hills (1,759 ft), then follow the coast north past Cardigan and Aberporth; the Aberporth range lies over the sea, so stay over the coast when it is active. From Aberystwyth cross the Dyfi estuary to Harlech, then turn back south for Llanbedr. The runway is long (2,308 m, paved); the Rhinog mountains rise just east.",
+        "uk": "**Етап 3 — від затоки Кардіган до Гарлека.** На північний схід від Гаверфордвеста здіймаються пагорби Преселі, звідки, як вважають, походять «блакитні камені» Стоунгенджа. У Кардігані на річці Тайві лорд Ріс 1176 року скликав поетів і музикантів — це зібрання вважають першим айстедводом. Узбережжя затоки Кардіган веде до Аберистуіта, чий замок Едуард I почав будувати 1277 року. Гарлек стоїть на скелі над дюнами; його зводив із 1283 року майстер Джеймс із Сент-Джорджа, а з довгою облогою у Війні Троянд пов’язують пісню *Men of Harlech*. Лланбедр трохи південніше відкрився як станція ВПС 1941 року, згодом звідти запускали безпілотні мішені.\n\n*Навігація:* наберіть 3000 футів над пагорбами Преселі (1759 футів), далі вздовж узбережжя на північ повз Кардіган і Аберпорт; над морем — полігон Аберпорт, тож коли він активний, тримайтеся берега. Від Аберистуіта перетніть естуарій Диві до Гарлека й поверніть назад на південь до Лланбедра. Смуга довга (2308 м, тверде покриття); одразу на схід здіймаються гори Ріног."
+      }
+    },
+    {
+      "from": "EGFD",
+      "to": "EGOQ",
+      "via": [
+        {
+          "name": {
+            "en": "Criccieth Castle",
+            "uk": "Замок Крікіет"
+          },
+          "lat": 52.9161,
+          "lon": -4.2325,
+          "q": "Q1139896"
+        },
+        {
+          "name": {
+            "en": "Dolbadarn Castle",
+            "uk": "Замок Долбадарн"
+          },
+          "lat": 53.1166,
+          "lon": -4.1142,
+          "q": "Q2078555"
+        },
+        {
+          "name": {
+            "en": "Caernarfon Castle",
+            "uk": "Замок Карнарвон"
+          },
+          "lat": 53.1393,
+          "lon": -4.2769,
+          "q": "Q275128"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Under Snowdon.** Criccieth, on a headland above Tremadog Bay, was built by the Welsh princes of Gwynedd before Edward I took it. Inland, Dolbadarn's round tower, raised by Llywelyn the Great, guards the Llanberis Pass beside Llyn Padarn, under the slate terraces of Dinorwic and the summit of Snowdon. Caernarfon, at the mouth of the Menai Strait, is the grandest of Edward's castles, with polygonal towers and banded stone; Edward II was born there in 1284. South of the town, Caernarfon airfield was wartime RAF Llandwrog, where the RAF Mountain Rescue service began. Across the strait lies Anglesey.\n\n*Navigation:* follow the coast to Criccieth at 2,500 ft, then turn north-east to Llanberis. Snowdon (3,560 ft) stands about 4 NM east of Dolbadarn: stay west of the high ground and do not enter the pass. Turn west down to Caernarfon and cross the Menai Strait to Mona. RAF Valley's busy training area is close: call Valley. Mona has a 1,650 m paved runway.",
+        "uk": "**Етап 4 — під Сноудоном.** Крікіет на мисі над затокою Тремадог збудували вельські князі Гвінеда, перш ніж його здобув Едуард I. Углиб суходолу кругла вежа Долбадарна, яку звів Лливелин Великий, стереже прохід Лланберіс біля озера Ллин-Падарн, під сланцевими терасами Дінорвіка й вершиною Сноудона. Карнарвон у гирлі протоки Менай — найвеличніший із замків Едуарда, з багатокутними вежами й смугастою кладкою; 1284 року тут народився Едуард II. На південь від міста — аеродром Карнарвона, воєнна станція Ллан-Дуроґ, де постала гірська рятувальна служба Королівських ВПС. За протокою лежить Англсі.\n\n*Навігація:* ідіть уздовж узбережжя до Крікіета на 2500 футах, тоді на північний схід до Лланберіса. Сноудон (3560 футів) — приблизно за 4 милі на схід від Долбадарна: тримайтеся західніше від високого рельєфу й не заходьте в прохід. Далі на захід до Карнарвона й через протоку Менай до Мони. Поруч жвава навчальна зона авіабази Валлі — виходьте на її частоту. Мона має смугу 1650 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EGOQ",
+      "to": "XEG7LP",
+      "via": [
+        {
+          "name": {
+            "en": "Beaumaris Castle",
+            "uk": "Замок Бомаріс"
+          },
+          "lat": 53.2649,
+          "lon": -4.0896,
+          "q": "Q756815"
+        },
+        {
+          "name": {
+            "en": "Conwy Castle",
+            "uk": "Замок Конві"
+          },
+          "lat": 53.2801,
+          "lon": -3.8256,
+          "q": "Q756830"
+        },
+        {
+          "name": {
+            "en": "Rhuddlan Castle",
+            "uk": "Замок Ріддлан"
+          },
+          "lat": 53.2892,
+          "lon": -3.4642,
+          "q": "Q1585938"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Beaumaris, Conwy and Rhuddlan.** East along the Menai Strait you cross Telford's suspension bridge of 1826 and reach Beaumaris, begun in 1295, the last of Edward I's Welsh castles: a near-perfect concentric plan with a moat, never finished. Across Conwy Bay, beyond the Great Orme, Conwy Castle and its complete town walls stand where Telford built another suspension bridge. Further east, Rhuddlan rises above the river Clwyd, which Edward had straightened so that ships could reach the castle. The Vale of Clwyd then opens south towards Denbigh.\n\n*Navigation:* fly east along the strait at 2,000 ft past Beaumaris, cross Conwy Bay to Conwy with the Great Orme to the left, then follow the coast past Abergele to Rhuddlan. Turn south up the Vale of Clwyd. Lleweni Parc is a private paved strip of 862 m near Denbigh; check the wind and the approach over the trees.",
+        "uk": "**Етап 5 — Бомаріс, Конві й Ріддлан.** На схід уздовж протоки Менай — підвісний міст Телфорда 1826 року, а за ним Бомаріс, закладений 1295 року, останній із вельських замків Едуарда I: майже бездоганне концентричне планування з ровом, але будову так і не завершили. За затокою Конві, по той бік мису Грейт-Орм, стоять замок Конві й повністю збережені міські мури, а поруч Телфорд збудував ще один підвісний міст. Далі на схід Ріддлан височіє над річкою Клуїд, яку за Едуарда випрямили, щоб кораблі могли підходити до замку. Тоді на південь відкривається Долина Клуїд у бік Денбі.\n\n*Навігація:* ідіть на схід уздовж протоки на 2000 футах повз Бомаріс, перетніть затоку до Конві, лишаючи Грейт-Орм ліворуч, далі вздовж узбережжя повз Абергелі до Ріддлана. Поверніть на південь у Долину Клуїд. Ллевені-Парк — приватна смуга 862 м із твердим покриттям біля Денбі; зважайте на вітер і захід над деревами."
+      }
+    },
+    {
+      "from": "XEG7LP",
+      "to": "EGNL",
+      "via": [
+        {
+          "name": {
+            "en": "Flint Castle",
+            "uk": "Замок Флінт"
+          },
+          "lat": 53.2517,
+          "lon": -3.1299,
+          "q": "Q1428846"
+        },
+        {
+          "name": {
+            "en": "Blackpool Tower",
+            "uk": "Блекпульська вежа"
+          },
+          "lat": 53.8159,
+          "lon": -3.0553
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Flint and the Lancashire coast.** Flint, begun in 1277, was the first castle of Edward I's Welsh campaigns; its great tower stands apart from the rest, and in 1399 Richard II was taken there. A few miles east lies Hawarden, where Vickers built Wellington bombers in the war and where wings for Airbus airliners are made today. Across Liverpool Bay come Southport and Blackpool, whose tower has stood since 1894; in October 1909 Blackpool held one of the first aviation meetings in Britain. Over Morecambe Bay lies Barrow-in-Furness, where Vickers built Britain's first rigid airship, the *Mayfly*, wrecked in 1911.\n\n*Navigation:* fly north-east to Flint and cross the Dee estuary and the Wirral at 2,000 ft, keeping below and clear of the Liverpool zone. Follow the coast past Southport to Blackpool, talking to Blackpool and Warton, then cross Morecambe Bay to Walney Island. Barrow Walney has a 1,046 m paved runway; the island is exposed to the wind.",
+        "uk": "**Етап 6 — Флінт і узбережжя Ланкаширу.** Флінт, закладений 1277 року, став першим замком вельських походів Едуарда I; його головна вежа стоїть окремо від решти, а 1399 року тут захопили Річарда II. За кілька миль на схід лежить Гаварден, де під час війни Vickers будувала бомбардувальники «Веллінгтон» і де сьогодні роблять крила для літаків Airbus. По той бік Ліверпульської затоки — Саутпорт і Блекпул, чия вежа стоїть із 1894 року; у жовтні 1909 року в Блекпулі відбувся один із перших авіаційних мітингів у Британії. За затокою Моркам — Барроу-ін-Фернесс, де Vickers збудувала перший британський жорсткий дирижабль *Mayfly*, зруйнований 1911 року.\n\n*Навігація:* летіть на північний схід до Флінта, перетніть естуарій Ді й півострів Віррал на 2000 футах, нижче й осторонь зони Ліверпуля. Далі вздовж узбережжя повз Саутпорт до Блекпула на зв’язку з Блекпулом і Вортоном, тоді через затоку Моркам до острова Волні. Барроу-Волні має смугу 1046 м із твердим покриттям; острів відкритий вітрам."
+      }
+    },
+    {
+      "from": "EGNL",
+      "to": "EGNC",
+      "via": [
+        {
+          "name": {
+            "en": "Piel Castle",
+            "uk": "Замок Піл"
+          },
+          "lat": 54.0623,
+          "lon": -3.1731
+        },
+        {
+          "name": {
+            "en": "Windermere",
+            "uk": "Віндермір"
+          },
+          "lat": 54.3583,
+          "lon": -2.9361,
+          "q": "Q390370"
+        },
+        {
+          "name": {
+            "en": "Brougham Castle",
+            "uk": "Замок Бругем"
+          },
+          "lat": 54.6533,
+          "lon": -2.718,
+          "q": "Q2968700"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Across the Lakes to Carlisle.** Piel Castle, a 14th-century tower of the monks of Furness Abbey, stands on its island at the tip of Walney. North of Morecambe Bay lies Windermere, the largest natural lake in England. From its water, on 25 November 1911, Edward Wakefield's *Waterbird* made the first successful seaplane flight in Britain, and in the Second World War Short Brothers built Sunderland flying boats on its shore. The fells rise to the west, with Scafell Pike, the highest point in England. Brougham Castle stands by the river Eamont near Penrith, and Carlisle Castle has guarded the border for over nine centuries.\n\n*Navigation:* pass Piel at 2,000 ft, then climb to 4,000 ft and follow Windermere north. Keep the high fells (Scafell Pike 3,209 ft, Helvellyn 3,118 ft) to the west, or in poor weather route east by Kendal and the Shap road. From Penrith follow the M6 north to Carlisle. Carlisle Lake District Airport lies east of the city with a 1,824 m paved runway.",
+        "uk": "**Етап 7 — через Озерний край до Карлайла.** Замок Піл, вежа XIV століття, яку звели ченці абатства Фернесс, стоїть на острівці біля краю Волні. На північ від затоки Моркам — Віндермір, найбільше природне озеро Англії. З його води 25 листопада 1911 року *Waterbird* Едварда Вейкфілда здійснив перший успішний політ гідролітака в Британії, а в Другу світову Short Brothers будувала на його березі летючі човни «Сандерленд». На заході здіймаються гори з Скофелл-Пайком, найвищою точкою Англії. Замок Бругем стоїть над річкою Імонт біля Пенріта, а Карлайлський замок стереже кордон понад дев’ять століть.\n\n*Навігація:* пройдіть Піл на 2000 футах, далі наберіть 4000 футів і летіть на північ уздовж Віндерміру. Тримайте високі гори (Скофелл-Пайк 3209 футів, Гелвеллін 3118 футів) на заході, а в погану погоду обходьте сходом через Кендал і дорогу через Шап. Від Пенріта на північ уздовж траси M6 до Карлайла. Аеропорт Карлайл-Лейк-Дістрікт — на схід від міста, смуга 1824 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EGNC",
+      "to": "EGPK",
+      "via": [
+        {
+          "name": {
+            "en": "Caerlaverock Castle",
+            "uk": "Замок Керлаверок"
+          },
+          "lat": 54.9756,
+          "lon": -3.524,
+          "q": "Q1025398"
+        },
+        {
+          "name": {
+            "en": "Threave Castle",
+            "uk": "Замок Тріві"
+          },
+          "lat": 54.9396,
+          "lon": -3.9706
+        },
+        {
+          "name": {
+            "en": "Culzean Castle",
+            "uk": "Замок Калзін"
+          },
+          "lat": 55.3546,
+          "lon": -4.7893,
+          "q": "Q899545"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Solway, Galloway and the Ayrshire coast.** Across the Solway Firth, Caerlaverock is a triangular castle in a wide moat among the salt marshes; Edward I besieged it in 1300. Threave, a tall tower on an island in the river Dee near Castle Douglas, was built by Archibald the Grim, Lord of Galloway, in the late 14th century. The Galloway hills follow, with the Merrick, the highest summit of southern Scotland, and then the Firth of Clyde with Ailsa Craig and Arran. Culzean, rebuilt by Robert Adam above the cliffs from 1777, ends the leg. Prestwick airport was founded by Scottish Aviation in 1935 and in the Second World War was the eastern end of the Atlantic ferry route.\n\n*Navigation:* follow the Solway coast west at 2,500 ft past Caerlaverock to Threave, then climb to 4,000 ft and cross Galloway north-west, keeping the Merrick (2,766 ft) about 3 NM to the west. Reach the coast at Culzean and follow it north to Prestwick. Prestwick is a controlled airport with a 2,986 m runway: call well before the zone.",
+        "uk": "**Етап 8 — Солвей, Галловей і узбережжя Ершира.** За затокою Солвей — Керлаверок, трикутний замок у широкому рові серед солончаків; 1300 року його брав в облогу Едуард I. Тріві, висока вежа на острові посеред річки Ді біля Касл-Дугласа, збудував наприкінці XIV століття Арчибальд Похмурий, лорд Галловею. Далі пагорби Галловею з Мерріком, найвищою вершиною південної Шотландії, а тоді затока Ферт-оф-Клайд зі скелею Ейлса-Крейг і островом Арран. Етап завершує Калзін, перебудований Робертом Адамом над кручами від 1777 року. Аеропорт Прествік заснувала компанія Scottish Aviation 1935 року, а в Другу світову він був східним кінцем трансатлантичного перегінного маршруту.\n\n*Навігація:* ідіть на захід уздовж узбережжя Солвею на 2500 футах повз Керлаверок до Тріві, далі наберіть 4000 футів і перетніть Галловей на північний захід, лишаючи Меррік (2766 футів) приблизно за 3 милі на заході. Вийдіть до берега біля Калзіна й ідіть уздовж нього на північ до Прествіка. Прествік — контрольований аеропорт зі смугою 2986 м: викликайте його заздалегідь до зони."
+      }
+    },
+    {
+      "from": "EGPK",
+      "to": "X6MU",
+      "via": [
+        {
+          "name": {
+            "en": "Dumbarton Castle",
+            "uk": "Замок Дамбартон"
+          },
+          "lat": 55.936,
+          "lon": -4.5628,
+          "q": "Q2177200"
+        },
+        {
+          "name": {
+            "en": "Inveraray Castle",
+            "uk": "Замок Інвераре"
+          },
+          "lat": 56.2372,
+          "lon": -5.0733
+        },
+        {
+          "name": {
+            "en": "Kilchurn Castle",
+            "uk": "Замок Кілхурн"
+          },
+          "lat": 56.4037,
+          "lon": -5.0274,
+          "q": "Q1741258"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Clyde, Loch Fyne and Loch Awe to Mull.** Dumbarton Castle stands on a volcanic rock on the north bank of the Clyde, a stronghold since the early Middle Ages. North of it Loch Lomond opens among the hills, with Ben Lomond on its eastern shore. Over the pass at the Rest and Be Thankful you come down to Loch Fyne and Inveraray, the turreted seat of the Dukes of Argyll, built from the 1740s. Kilchurn, a Campbell castle of the 15th century, lies in ruins on a spit at the head of Loch Awe under Ben Cruachan. Past Oban, whose bay was a base for Sunderland and Catalina flying boats in the Second World War, and the MacDougall castle of Dunstaffnage at the mouth of Loch Etive, you cross to Mull.\n\n*Navigation:* Dumbarton lies in the Glasgow zone: ask for a transit at 2,000 ft. Follow the west shore of Loch Lomond to Tarbet, cross to Arrochar and over the Rest and Be Thankful at 3,500 ft, then down Loch Fyne to Inveraray. Fly north to Loch Awe and through the Pass of Brander, keeping Ben Cruachan (3,694 ft) to the north, then past Connel and across the Firth of Lorn and the Sound of Mull at 2,000 ft. Glenforsa is a 791 m grass strip beside the Sound near Salen; check the surface after rain and expect turbulence off the hills.",
+        "uk": "**Етап 9 — Клайд, Лох-Файн і Лох-Ейв до Маллу.** Замок Дамбартон стоїть на вулканічній скелі на північному березі Клайду; це твердиня ще з раннього Середньовіччя. На північ від нього серед гір відкривається Лох-Ломонд із Бен-Ломондом на східному березі. За перевалом Рест-енд-Бі-Сенкфул ви спускаєтеся до Лох-Файну й Інвераре — башточкової резиденції герцогів Аргайлів, збудованої від 1740-х років. Кілхурн, замок Кемпбеллів XV століття, лежить у руїнах на косі в голові Лох-Ейву під горою Бен-Круахан. Повз Обан, чия затока в Другу світову була базою летючих човнів «Сандерленд» і «Каталіна», і замок Макдугаллів Данстаффнедж у гирлі Лох-Етіву ви перелітаєте на Малл.\n\n*Навігація:* Дамбартон лежить у зоні Глазго — запитайте транзит на 2000 футах. Ідіть західним берегом Лох-Ломонду до Тарбета, перейдіть до Аррохара й через перевал Рест-енд-Бі-Сенкфул на 3500 футах, тоді вниз Лох-Файном до Інвераре. Далі на північ до Лох-Ейву й через прохід Брандер, лишаючи Бен-Круахан (3694 фути) на півночі, тоді повз Коннел через Ферт-оф-Лорн і протоку Саунд-оф-Малл на 2000 футах. Гленфорса — трав’яна смуга 791 м над протокою біля Салена; після дощу зважайте на стан ґрунту й чекайте турбулентності від гір."
+      }
+    },
+    {
+      "from": "X6MU",
+      "to": "EGPG",
+      "via": [
+        {
+          "name": {
+            "en": "Duart Castle",
+            "uk": "Замок Дуарт"
+          },
+          "lat": 56.4562,
+          "lon": -5.6549,
+          "q": "Q1262718"
+        },
+        {
+          "name": {
+            "en": "Castle Stalker",
+            "uk": "Замок Сталкер"
+          },
+          "lat": 56.5715,
+          "lon": -5.3862,
+          "q": "Q217058"
+        },
+        {
+          "name": {
+            "en": "Doune Castle",
+            "uk": "Замок Дун"
+          },
+          "lat": 56.1852,
+          "lon": -4.0503,
+          "q": "Q1252715"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Duart, Castle Stalker, Doune and Stirling.** On the point of Mull at the entrance to the Sound stands Duart, the seat of the Clan Maclean, restored from ruin in 1911. Across the Lynn of Lorn, Castle Stalker, a tower house of the Stewarts of Appin, stands alone on a tidal islet in Loch Laich. East of Loch Awe the route follows the glens past Tyndrum and Crianlarich, under Ben More and Ben Lui, to Loch Earn and Callander. Doune, a late 14th-century castle of Robert Stewart, Duke of Albany, stands above the river Teith. Just beyond, Stirling Castle crowns a volcanic crag over the Forth, with the Wallace Monument and the battlefields of Stirling Bridge (1297) and Bannockburn (1314) around it.\n\n*Navigation:* fly down the Sound of Mull to Duart at 2,000 ft, cross to Castle Stalker, then turn south to Connel and follow the A85 east through the Pass of Brander, Dalmally, Tyndrum, Crianlarich and Lochearnhead at 4,500 ft, keeping the peaks beside the route. Descend past Callander to Doune and pass Stirling. Cumbernauld has an 817 m paved runway; the Glasgow and Edinburgh zones lie close on either side.",
+        "uk": "**Етап 10 — Дуарт, замок Сталкер, Дун і Стерлінг.** На мисі Маллу біля входу до протоки стоїть Дуарт, резиденція клану Маклейнів, відновлений із руїн 1911 року. За протокою Лінн-оф-Лорн самотньо стоїть на припливному острівці в Лох-Лайху замок Сталкер, вежа Стюартів з Аппіна. На схід від Лох-Ейву маршрут іде долинами повз Тайндрум і Крінларіх, під горами Бен-Мор і Бен-Луї, до Лох-Ерну й Каллендера. Дун, замок кінця XIV століття, який звів Роберт Стюарт, герцог Олбані, височіє над річкою Тіт. Трохи далі Стерлінгський замок вінчає вулканічну скелю над Фортом; довкола — монумент Воллесу й поля битв біля Стерлінгського мосту (1297) і під Беннокберном (1314).\n\n*Навігація:* ідіть протокою Саунд-оф-Малл до Дуарта на 2000 футах, перетніть протоку до замку Сталкер, тоді на південь до Коннела й на схід уздовж траси A85 через прохід Брандер, Далмаллі, Тайндрум, Крінларіх і Лохернгед на 4500 футах, лишаючи вершини обабіч маршруту. Знижуйтеся повз Каллендер до Дуна й пройдіть Стерлінг. Камбернолд має смугу 817 м із твердим покриттям; зони Глазго й Единбурга — зовсім поруч з обох боків."
+      }
+    },
+    {
+      "from": "EGPG",
+      "to": "EG59",
+      "via": [
+        {
+          "name": {
+            "en": "Linlithgow Palace",
+            "uk": "Палац Лінлітгоу"
+          },
+          "lat": 55.9785,
+          "lon": -3.601,
+          "q": "Q564868"
+        },
+        {
+          "name": {
+            "en": "Edinburgh Castle",
+            "uk": "Единбурзький замок"
+          },
+          "lat": 55.9487,
+          "lon": -3.2007,
+          "q": "Q212065"
+        },
+        {
+          "name": {
+            "en": "St Andrews Castle",
+            "uk": "Замок Сент-Ендрюс"
+          },
+          "lat": 56.3422,
+          "lon": -2.7901,
+          "q": "Q2287936"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Linlithgow, Edinburgh and Fife.** Linlithgow Palace, the roofless royal palace by its loch where Mary, Queen of Scots, was born in 1542, opens the leg. Edinburgh Castle crowns its volcanic rock above the Old Town and the Royal Mile, with Arthur's Seat beyond. Some 20 NM east lies East Fortune, from where the airship R34 left on 2 July 1919 to make the first east-to-west crossing of the Atlantic by air. North across the Firth of Forth, with the red cantilevers of the Forth Bridge to the west, you cross Fife to St Andrews, where the ruined bishops' castle stands on the cliffs beside the cathedral and the golf links.\n\n*Navigation:* Linlithgow and Edinburgh lie inside the Edinburgh control zone: ask for a transit at 2,000 ft or follow the routing ATC gives. Cross the Forth, about 8 NM of water, then fly north-east over Fife at 2,500 ft to St Andrews, keeping clear of Leuchars. Kingsmuir is a farm strip of 592 m, grass; look out for crops and livestock.",
+        "uk": "**Етап 11 — Лінлітгоу, Единбург і Файф.** Етап починається з Лінлітгоу — королівського палацу без даху біля озера, де 1542 року народилася Марія Стюарт. Единбурзький замок вінчає вулканічну скелю над Старим містом і Королівською милею, а за ним — пагорб Трон Артура. Приблизно за 20 миль на схід лежить Іст-Форчун, звідки 2 липня 1919 року вирушив дирижабль R34 і здійснив перший переліт через Атлантику зі сходу на захід. На північ через Ферт-оф-Форт, лишаючи на заході червоні консолі Фортського мосту, ви перетинаєте Файф до Сент-Ендрюса, де на кручах біля собору й гольфових полів стоять руїни єпископського замку.\n\n*Навігація:* Лінлітгоу й Единбург лежать у контрольованій зоні Единбурга — запитайте транзит на 2000 футах або летіть за вказівками диспетчера. Перетніть Форт, близько 8 миль над водою, далі на північний схід над Файфом на 2500 футах до Сент-Ендрюса, оминаючи Лухарс. Кінгсмюїр — фермерська трав’яна смуга 592 м; зважайте на посіви й худобу."
+      }
+    },
+    {
+      "from": "EG59",
+      "to": "EGPD",
+      "via": [
+        {
+          "name": {
+            "en": "Glamis Castle",
+            "uk": "Замок Гламіс"
+          },
+          "lat": 56.6203,
+          "lon": -3.0024,
+          "q": "Q1529151"
+        },
+        {
+          "name": {
+            "en": "Montrose Air Station",
+            "uk": "Авіабаза Монтроуз"
+          },
+          "lat": 56.729,
+          "lon": -2.459
+        },
+        {
+          "name": {
+            "en": "Dunnottar Castle",
+            "uk": "Замок Данноттар"
+          },
+          "lat": 56.9457,
+          "lon": -2.1968,
+          "q": "Q746983"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Glamis, Montrose and Dunnottar.** Across the Firth of Tay and its long railway bridge lies Strathmore and Glamis Castle, a turreted tower house that was the childhood home of Queen Elizabeth the Queen Mother. On the coast at Montrose the Royal Flying Corps opened its first operational air station in 1913; the heritage centre keeps its original hangars. North along the cliffs the ruins of Dunnottar cover a flat rock almost cut off from the land; in 1651–52 the Honours of Scotland were hidden here from Cromwell's army. Aberdeen's airport at Dyce was opened in 1934 by Eric Gandar Dower for his airline and flying school.\n\n*Navigation:* cross the Tay at 2,500 ft west of Dundee, call Dundee, and fly north-east to Glamis. Head east to Montrose and follow the coast north past Stonehaven to Dunnottar. Aberdeen is a busy controlled airport with frequent helicopters: call early and follow the VFR routing. The runway is 1,950 m, paved.",
+        "uk": "**Етап 12 — Гламіс, Монтроуз і Данноттар.** За затокою Ферт-оф-Тей і її довгим залізничним мостом лежить долина Стратмор і замок Гламіс — башточкова вежа, де минуло дитинство королеви Єлизавети, королеви-матері. На узбережжі в Монтроузі Королівський льотний корпус 1913 року відкрив свою першу діючу авіабазу; меморіальний центр зберігає її первісні ангари. Далі на північ уздовж круч руїни Данноттара вкривають пласку скелю, майже відрізану від суходолу; 1651–1652 року тут ховали від війська Кромвеля шотландські королівські регалії. Аеропорт Абердина в Дайсі відкрив 1934 року Ерік Гандар Дауер для своєї авіакомпанії й льотної школи.\n\n*Навігація:* перетніть Тей на 2500 футах західніше від Данді, вийдіть на зв’язок із Данді й летіть на північний схід до Гламіса. Далі на схід до Монтроуза й уздовж узбережжя на північ повз Стонгейвен до Данноттара. Абердин — жвавий контрольований аеропорт із частими гелікоптерами: викликайте заздалегідь і дотримуйтеся маршруту ПВП. Смуга 1950 м, тверде покриття."
+      }
+    },
+    {
+      "from": "EGPD",
+      "to": "EG38",
+      "via": [
+        {
+          "name": {
+            "en": "Craigievar Castle",
+            "uk": "Замок Крейгівар"
+          },
+          "lat": 57.1742,
+          "lon": -2.7181,
+          "q": "Q1138741"
+        },
+        {
+          "name": {
+            "en": "Kildrummy Castle",
+            "uk": "Замок Кілдраммі"
+          },
+          "lat": 57.2348,
+          "lon": -2.9046,
+          "q": "Q1741270"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Craigievar, Kildrummy and the Cairngorms.** West of Aberdeen the farmland rises towards the hills. Craigievar, a pink-harled tower house finished in 1626, is crowned with turrets and corbelled cap-houses above plain walls. Kildrummy, in Strathdon, is the ruin of a great 13th-century castle; in 1306 it sheltered the family of Robert the Bruce and fell to an English siege. Beyond the high moors of the Lecht you come down into Strathspey, with the Cairngorm plateau and Ben Macdui, the second-highest mountain in Britain, to the south. Feshiebridge is the home of the Cairngorm Gliding Club, known for wave soaring in the lee of the mountains.\n\n*Navigation:* leave the Aberdeen zone to the west and climb to 4,500 ft. Follow the Don past Craigievar to Kildrummy, then cross the moors by the Lecht and Tomintoul into Strathspey, keeping the Cairngorms well to the south. Descend along the Spey towards Kincraig. Feshiebridge is a 905 m grass strip at about 900 ft; expect gliders and winch launches.",
+        "uk": "**Етап 13 — Крейгівар, Кілдраммі й Кернгормс.** На захід від Абердина поля піднімаються до пагорбів. Крейгівар — рожева тинькована вежа, завершена 1626 року, з башточками й виступними надбудовами над простими мурами. Кілдраммі в долині Дону — руїни великого замку XIII століття; 1306 року тут переховувалася родина Роберта Брюса, і замок упав після англійської облоги. За високими пустищами Лехту ви спускаєтеся в долину Спею; на півдні — плато Кернгормс і Бен-Макдуї, друга за висотою гора Британії. Фешібрідж — домівка Кернгормського планерного клубу, відомого польотами на хвилі за горами.\n\n*Навігація:* вийдіть із зони Абердина на захід і наберіть 4500 футів. Ідіть уздовж Дону повз Крейгівар до Кілдраммі, далі через пустища біля Лехту й Томінтула в долину Спею, тримаючи Кернгормс далеко на півдні. Знижуйтеся вздовж Спею до Кінкрейга. Фешібрідж — трав’яна смуга 905 м на висоті близько 900 футів; зважайте на планери й лебідкові запуски."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lakes_Water_Bird",
+    "https://en.wikipedia.org/wiki/Aberdeen_Airport",
+    "https://en.wikipedia.org/wiki/Shobdon_Airfield"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "world-vfr-us-new-england",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: New England Lighthouses and the White Mountains",
+    "uk": "США: маяки Нової Англії та Білі гори"
+  },
+  "summary": {
+    "en": "Eleven legs from Nantucket to Presque Isle: the lighthouses of Cape Cod, Boston Light, the Maine beach where transatlantic flights took off, the White Mountains, the rocky Maine coast to West Quoddy Head, and the potato field where the first balloon crossing of the Atlantic began.",
+    "uk": "Одинадцять етапів від Нантакета до Преск-Айла: маяки Кейп-Коду, Бостонський маяк, пляж у Мені, звідки стартували трансатлантичні перельоти, Білі гори, скелясте узбережжя Мену до Вест-Кводді-Геда й картопляне поле, звідки почався перший переліт через Атлантику на аеростаті."
+  },
+  "story": {
+    "en": "New England is the oldest corner of the United States seen from a light aircraft: a coast of capes, islands and lighthouses, and behind it the granite White Mountains. This tour flies it from south to north in eleven legs, from the whaling island of Nantucket to the far north of Maine.\n\nThe first legs follow Cape Cod. At Chatham, in May 1919, the Navy flying boat NC-4 came in for repairs on the first stage of its flight from New York; it went on through Halifax, Newfoundland, the Azores and Lisbon and in the end became the first aircraft to cross the Atlantic. Across Massachusetts Bay stands Boston Light, the oldest light station in the country. In September 1910 the Harvard-Boston aviation meet was held on the Squantum peninsula nearby, and Claude Grahame-White won the Boston Globe prize for the fastest flight twice around this lighthouse.\n\nIn Maine the long sands of Old Orchard Beach served as a runway for heavy transatlantic aircraft in the late 1920s. Old Glory left from here for Rome in 1927 and was lost at sea; in 1929 the French Oiseau Canari took off from the same beach with a stowaway on board and reached Spain.\n\nInland, the route crosses Lake Winnipesaukee and Franconia Notch and passes beside Mount Washington, where observers measured a wind gust of 231 mph in April 1934, for decades the strongest ever recorded. Back on the coast come Portland Head, Pemaquid Point, Owls Head and Bass Harbor Head lights, Mount Desert Island and West Quoddy Head, the easternmost point of the lower 48 states.\n\nThe last legs follow the St. Croix River north to Aroostook County. From a potato field at Presque Isle, on 11 August 1978, the balloon Double Eagle II lifted off and six days later landed near Miserey in France, the first balloon to cross the Atlantic.\n\nExpect busy airspace around Boston and Portland, sea fog on the coast in summer and fast-changing weather in the mountains.",
+    "uk": "Нова Англія — найстаріший куточок Сполучених Штатів, і з легкомоторного літака він виглядає як узбережжя мисів, островів і маяків, за яким здіймаються гранітні Білі гори. Цей тур проходить його з півдня на північ за одинадцять етапів — від китобійного острова Нантакет до далекої півночі Мену.\n\nПерші етапи йдуть уздовж Кейп-Коду. У Чатемі в травні 1919 року на ремонт зайшов флотський літальний човен NC-4, що виконував перший відрізок польоту з Нью-Йорка; далі він пролетів через Галіфакс, Ньюфаундленд, Азори й Лісабон і зрештою став першим літаком, що перетнув Атлантику. По той бік Массачусетської затоки стоїть Бостонський маяк — найстаріша маякова станція країни. У вересні 1910 року неподалік, на півострові Сквонтум, відбулися Гарвардсько-Бостонські авіаційні змагання, і Клод Грем-Вайт виграв приз газети Boston Globe за найшвидший політ двічі навколо цього маяка.\n\nУ Мені довгі піски Олд-Орчард-Біча наприкінці 1920-х слугували злітною смугою для важких трансатлантичних літаків. 1927 року звідси вилетів на Рим Old Glory і зник над океаном; 1929 року з того самого пляжу злетів французький Oiseau Canari («Канарка») із «зайцем» на борту й долетів до Іспанії.\n\nУглиб суходолу маршрут перетинає озеро Вінніпесокі й ущелину Франконія та проходить повз гору Вашингтон, де у квітні 1934 року спостерігачі виміряли порив вітру 231 милю на годину — десятиліттями найсильніший із коли-небудь зафіксованих. Потім знову узбережжя: маяки Портленд-Гед, Пемаквід-Пойнт, Оулз-Гед і Басс-Гарбор-Гед, острів Маунт-Дезерт і Вест-Кводді-Гед — найсхідніша точка 48 континентальних штатів.\n\nОстанні етапи йдуть на північ уздовж річки Сент-Круа до округу Арустук. З картопляного поля біля Преск-Айла 11 серпня 1978 року піднявся аеростат Double Eagle II і за шість днів приземлився біля Мізере у Франції — це був перший аеростат, що перетнув Атлантику.\n\nГотуйтеся до щільного повітряного простору біля Бостона й Портленда, літніх морських туманів на узбережжі й мінливої погоди в горах."
+  },
+  "legs": [
+    {
+      "from": "KACK",
+      "to": "KPVC",
+      "via": [
+        {
+          "name": { "en": "Chatham Light", "uk": "Маяк Чатем" },
+          "lat": 41.6712,
+          "lon": -69.9499
+        },
+        {
+          "name": { "en": "Highland Light", "uk": "Маяк Гайленд" },
+          "lat": 42.0394,
+          "lon": -70.0617
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Nantucket, Chatham and the outer Cape.** Nantucket was one of the great whaling ports of the 18th and 19th centuries, and its grey-shingled town still faces the harbour. North across Nantucket Sound lies the elbow of Cape Cod at Chatham, with its lighthouse on the bluff. The Navy air station at Chatham, opened in 1917, received the flying boat NC-4 for repairs in May 1919 before it set off on the first flight across the Atlantic. Beyond, the outer Cape is one long line of sand cliffs and beaches; near South Wellfleet stood the Marconi station that sent a radio message across the Atlantic in 1903, and at Truro Highland Light stands above the dunes. The flight ends at the tip of the Cape, with the Pilgrim Monument above Provincetown.\n\n*Navigation:* depart Nantucket to the north, cross Nantucket Sound to Chatham Light, then follow the Atlantic beach of the outer Cape to Highland Light and round the tip to Provincetown. Cruise 2,000 ft, at least 1,500 ft above the towns. Provincetown has a 1,066 m paved runway close to the dunes; expect sea fog in summer.",
+        "uk": "**Етап 1 — Нантакет, Чатем і зовнішній Кейп.** Нантакет був одним із найбільших китобійних портів XVIII–XIX століть, і його місто із сірих гонтових будинків досі дивиться на гавань. На північ через протоку Нантакет лежить «лікоть» Кейп-Коду біля Чатема з маяком на кручі. Флотська авіастанція в Чатемі, відкрита 1917 року, у травні 1919-го прийняла на ремонт літальний човен NC-4, перш ніж той вирушив у перший переліт через Атлантику. Далі зовнішній Кейп — одна довга лінія піщаних урвищ і пляжів; біля Саут-Веллфліта стояла станція Марконі, яка 1903 року передала радіоповідомлення через Атлантику, а в Труро над дюнами височіє маяк Гайленд. Політ закінчується на кінчику Кейпу, де над Провінстауном стоїть Монумент пілігримам.\n\n*Навігація:* вилітайте з Нантакета на північ, перетніть протоку до маяка Чатем, тоді йдіть уздовж атлантичного пляжу зовнішнього Кейпу до маяка Гайленд і обігніть кінчик мису до Провінстауна. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. У Провінстауні смуга 1066 м з твердим покриттям біля самих дюн; улітку можливий морський туман."
+      }
+    },
+    {
+      "from": "KPVC",
+      "to": "KBVY",
+      "via": [
+        {
+          "name": { "en": "Boston Light", "uk": "Бостонський маяк" },
+          "lat": 42.3279,
+          "lon": -70.89
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Massachusetts Bay and Boston Light.** From Provincetown the route crosses the open water of Massachusetts Bay, where the Mayflower anchored in November 1620 before the Pilgrims moved on to Plymouth. Ahead, the islands of Boston Harbor rise from the sea, and on Little Brewster Island stands Boston Light; the first lighthouse here was lit in 1716, the oldest light station in the United States. Just inside the harbour lies the Squantum peninsula, where the Harvard-Boston aviation meet of September 1910 drew huge crowds, and Claude Grahame-White won the Boston Globe prize with the fastest flight twice around Boston Light. North of the harbour the rocky shore runs past Nahant, Marblehead and Salem to Beverly.\n\n*Navigation:* fly north-west across the bay to Boston Light, staying below the Boston Class B airspace, then follow the North Shore past Marblehead and Salem to Beverly. Cruise 1,500–2,000 ft over the water and check the Class B floors on the chart. Beverly Regional has a 1,525 m paved runway and a control tower; call early.",
+        "uk": "**Етап 2 — Массачусетська затока й Бостонський маяк.** Від Провінстауна маршрут перетинає відкриту воду Массачусетської затоки, де в листопаді 1620 року стояв на якорі «Мейфлавер», перш ніж пілігрими перебралися до Плімута. Попереду з моря постають острови Бостонської гавані, а на острові Літл-Брюстер стоїть Бостонський маяк: перший маяк тут засвітили 1716 року, і це найстаріша маякова станція Сполучених Штатів. Трохи всередині гавані лежить півострів Сквонтум, де у вересні 1910 року Гарвардсько-Бостонські авіаційні змагання зібрали величезні натовпи, а Клод Грем-Вайт виграв приз газети Boston Globe за найшвидший політ двічі навколо Бостонського маяка. На північ від гавані скелястий берег тягнеться повз Нагант, Марблгед і Сейлем до Беверлі.\n\n*Навігація:* летіть на північний захід через затоку до Бостонського маяка, тримаючись під повітряним простором класу B Бостона, тоді йдіть уздовж Північного берега повз Марблгед і Сейлем до Беверлі. Крейсерська висота 1500–2000 футів над водою; звірте нижні межі класу B на карті. У Беверлі смуга 1525 м з твердим покриттям і диспетчерська вежа; виходьте на зв’язок заздалегідь."
+      }
+    },
+    {
+      "from": "KBVY",
+      "to": "B19",
+      "via": [
+        {
+          "name": { "en": "Nubble Light", "uk": "Маяк Наббл" },
+          "lat": 43.1653,
+          "lon": -70.5911
+        },
+        {
+          "name": { "en": "Old Orchard Beach", "uk": "Олд-Орчард-Біч" },
+          "lat": 43.5146,
+          "lon": -70.3756
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Cape Ann, Portsmouth and Old Orchard Beach.** North of Beverly the coast passes Cape Ann and the long beaches of Plum Island, and then the mouth of the Piscataqua at Portsmouth, with the runway of the former Pease Air Force Base inland. Off Cape Neddick in Maine, Nubble Light, lit in 1879, sits on its own small island a few yards from the shore. Further north the seven miles of hard sand at Old Orchard Beach were used as a runway by heavy transatlantic aircraft: Old Glory left here for Rome in September 1927 and disappeared over the ocean, and in June 1929 the French Oiseau Canari took off with a stowaway found aboard and came down on the coast of northern Spain.\n\n*Navigation:* follow the coast north from Beverly past Cape Ann and Portsmouth, keeping clear of the Pease Class C airspace or calling Portsmouth approach. Circle Nubble Light, then continue along the shore to Old Orchard Beach and turn inland to Biddeford. Cruise 2,000 ft, at least 1,500 ft above the towns. Biddeford has a 917 m paved runway.",
+        "uk": "**Етап 3 — Кейп-Енн, Портсмут і Олд-Орчард-Біч.** На північ від Беверлі берег минає Кейп-Енн і довгі пляжі острова Плам-Айленд, а тоді гирло Піскатаква біля Портсмута, з колишньою базою ВПС Піз углиб суходолу. Біля мису Кейп-Неддік у Мені на окремому острівці за кілька метрів від берега стоїть маяк Наббл, засвічений 1879 року. Далі на північ одинадцять кілометрів твердого піску Олд-Орчард-Біча слугували злітною смугою важким трансатлантичним літакам: у вересні 1927 року звідси вилетів на Рим Old Glory і зник над океаном, а в червні 1929 року злетів французький Oiseau Canari зі знайденим на борту «зайцем» і сів на узбережжі Північної Іспанії.\n\n*Навігація:* ідіть уздовж берега на північ від Беверлі повз Кейп-Енн і Портсмут, оминаючи повітряний простір класу C Піза або виходячи на зв’язок із портсмутським підходом. Облетіть маяк Наббл, далі вздовж берега до Олд-Орчард-Біча й поверніть углиб суходолу до Біддефорда. Крейсерська висота 2000 футів, щонайменше 1500 футів над містами. У Біддефорді смуга 917 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "B19",
+      "to": "KLCI",
+      "via": [
+        {
+          "name": { "en": "Lake Winnipesaukee", "uk": "Озеро Вінніпесокі" },
+          "lat": 43.5989,
+          "lon": -71.3231,
+          "q": "Q224872"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Into New Hampshire and Lake Winnipesaukee.** The route leaves the coast and heads west over the wooded hills of southern Maine and New Hampshire, a landscape of small mill towns, stone walls and church steeples among the trees. In autumn this is some of the most colourful forest in North America. Ahead lies Lake Winnipesaukee, the largest lake in New Hampshire, with well over two hundred islands and long fingers of water reaching into the hills; to the north the first ridges of the White Mountains appear on the horizon. Laconia stands at the south-western corner of the lake, between Winnipesaukee and the smaller Lake Winnisquam.\n\n*Navigation:* head west-north-west from Biddeford over the hills, crossing the Salmon Falls River into New Hampshire, and reach the eastern shore of Lake Winnipesaukee near Wolfeboro. Fly down the lake to Laconia. Cruise 3,000 ft, at least 1,500 ft above the towns. Laconia Municipal has a 1,796 m paved runway on the shore near Gilford; watch for seaplanes on the lake.",
+        "uk": "**Етап 4 — У Нью-Гемпшир, до озера Вінніпесокі.** Маршрут залишає узбережжя й іде на захід над лісистими пагорбами південного Мену й Нью-Гемпширу — краєм невеликих фабричних містечок, кам’яних огорож і церковних шпилів серед дерев. Восени це один із найбарвистіших лісів Північної Америки. Попереду — озеро Вінніпесокі, найбільше в Нью-Гемпширі, з понад двома сотнями островів і довгими затоками, що врізаються в пагорби; на півночі на обрії з’являються перші хребти Білих гір. Лаконія стоїть у південно-західному куті озера, між Вінніпесокі й меншим озером Віннісквам.\n\n*Навігація:* летіть на захід-північний захід від Біддефорда над пагорбами, перетніть річку Салмон-Фоллз у Нью-Гемпшир і вийдіть до східного берега Вінніпесокі біля Вулфборо. Пройдіть уздовж озера до Лаконії. Крейсерська висота 3000 футів, щонайменше 1500 футів над містами. У Лаконії смуга 1796 м з твердим покриттям на березі біля Гілфорда; зважайте на гідролітаки на озері."
+      }
+    },
+    {
+      "from": "KLCI",
+      "to": "KHIE",
+      "via": [
+        {
+          "name": { "en": "Franconia Notch", "uk": "Ущелина Франконія" },
+          "lat": 44.1606,
+          "lon": -71.6834
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Pemigewasset valley and Franconia Notch.** North of Laconia the land climbs into the White Mountains. The route follows the Pemigewasset River past Plymouth and Lincoln, with the Sandwich Range and the Pemigewasset Wilderness to the right. At its head lies Franconia Notch, a deep pass between the Kinsman Range and the Franconia Ridge, where Mount Lafayette rises above 5,200 ft. On the cliff of Cannon Mountain, at the west side of the notch, stood the granite profile called the Old Man of the Mountain, the state symbol of New Hampshire, until it collapsed in May 2003. Beyond the notch the valleys open towards Whitefield, with the Presidential Range to the east.\n\n*Navigation:* follow Interstate 93 and the Pemigewasset River north from Laconia to Lincoln, then through Franconia Notch, keeping in the middle of the pass with the ridges on both sides. Cruise 5,500 ft and fly the notch only with a clear ceiling well above the ridges; turbulence is common in wind. Whitefield has a 1,220 m paved runway in a wide valley with mountains around.",
+        "uk": "**Етап 5 — Долина Пемігевассет і ущелина Франконія.** На північ від Лаконії земля піднімається в Білі гори. Маршрут іде річкою Пемігевассет повз Плімут і Лінкольн, праворуч — хребет Сендвіч і дика місцевість Пемігевассет. У верхів’ї долини лежить ущелина Франконія — глибокий перевал між хребтом Кінсман і хребтом Франконія, де гора Лафаєтт здіймається вище 5200 футів. На скелі гори Кеннон, на західному боці ущелини, стояв гранітний профіль «Старий у горах», символ Нью-Гемпширу, доки не обвалився в травні 2003 року. За ущелиною долини відкриваються до Вайтфілда, а на сході видно Президентський хребет.\n\n*Навігація:* ідіть уздовж автостради I-93 і річки Пемігевассет на північ від Лаконії до Лінкольна, тоді через ущелину Франконія посередині перевалу, з хребтами з обох боків. Крейсерська висота 5500 футів; ущелину летіть лише з ясною нижньою межею хмар значно вище хребтів, при вітрі часта турбулентність. У Вайтфілді смуга 1220 м з твердим покриттям у широкій долині серед гір."
+      }
+    },
+    {
+      "from": "KHIE",
+      "to": "KIZG",
+      "via": [
+        {
+          "name": { "en": "Mount Washington Hotel", "uk": "Готель «Маунт-Вашингтон»" },
+          "lat": 44.2583,
+          "lon": -71.4414
+        },
+        {
+          "name": { "en": "Crawford Notch", "uk": "Ущелина Кроуфорд" },
+          "lat": 44.2,
+          "lon": -71.405
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Bretton Woods, Mount Washington and Crawford Notch.** South-east of Whitefield the white Mount Washington Hotel stands at Bretton Woods; in July 1944 it hosted the international monetary conference that gave the place its fame. Above it to the east rises Mount Washington, 6,288 ft, the highest peak in the north-east of the United States. The Cog Railway, opened in 1869, climbs its western slope, and on 12 April 1934 the observers of the summit observatory measured a gust of 231 mph, for decades the strongest wind ever recorded on Earth. The route turns south through Crawford Notch, a steep valley cut by the Saco River, and follows the river down to the flat farmland around Fryeburg on the Maine border.\n\n*Navigation:* fly south-east from Whitefield to Bretton Woods, keeping Mount Washington well to your left — do not fly over the summit, where the weather is often severe. Enter Crawford Notch from the north and follow the Saco River and US 302 south-east to Fryeburg. Cruise 5,500 ft. Eastern Slopes Regional at Fryeburg has a 1,279 m paved runway.",
+        "uk": "**Етап 6 — Бреттон-Вудс, гора Вашингтон і ущелина Кроуфорд.** На південний схід від Вайтфілда в Бреттон-Вудсі стоїть білий готель «Маунт-Вашингтон»; у липні 1944 року тут відбулася міжнародна валютна конференція, що прославила це місце. Над ним на сході височіє гора Вашингтон, 6288 футів, — найвища вершина північного сходу США. Її західним схилом піднімається зубчаста залізниця, відкрита 1869 року, а 12 квітня 1934 року спостерігачі обсерваторії на вершині виміряли порив вітру 231 милю на годину — десятиліттями найсильніший вітер, коли-небудь зафіксований на Землі. Маршрут повертає на південь через ущелину Кроуфорд, круту долину, прорізану річкою Сако, і йде річкою вниз до рівнинних полів довкола Фрайбурга на кордоні з Меном.\n\n*Навігація:* летіть на південний схід від Вайтфілда до Бреттон-Вудса, тримаючи гору Вашингтон далеко ліворуч, — над вершиною не летіть, погода там часто дуже сувора. Увійдіть в ущелину Кроуфорд з півночі й ідіть річкою Сако та трасою US 302 на південний схід до Фрайбурга. Крейсерська висота 5500 футів. В аеропорту Істерн-Слоупс у Фрайбурзі смуга 1279 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "KIZG",
+      "to": "KIWI",
+      "via": [
+        {
+          "name": { "en": "Sebago Lake", "uk": "Озеро Себаго" },
+          "lat": 43.85,
+          "lon": -70.57
+        },
+        {
+          "name": { "en": "Portland Head Light", "uk": "Маяк Портленд-Гед" },
+          "lat": 43.6231,
+          "lon": -70.2078
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Sebago Lake, Portland Head and Casco Bay.** From Fryeburg the route descends over the lakes and forests of western Maine to Sebago Lake, the second-largest lake in the state and the water supply of Portland. Beyond it lies Portland on its peninsula, and at the entrance to its harbour, on the rocks of Cape Elizabeth, stands Portland Head Light, first lit in January 1791 and one of the most photographed lighthouses in the country. The coast then breaks up into the countless islands and inlets of Casco Bay, past Freeport and Brunswick, the former naval air station, to the Sheepscot River at Wiscasset.\n\n*Navigation:* fly south-east from Fryeburg to Sebago Lake, then to Portland Head Light, staying clear of the Portland Class C airspace or calling Portland approach. Turn north-east along Casco Bay, past Brunswick, to Wiscasset on the Sheepscot River. Cruise 2,500 ft, at least 1,500 ft above Portland. Wiscasset has a 1,036 m paved runway; summer sea fog can close the coast in minutes.",
+        "uk": "**Етап 7 — Озеро Себаго, Портленд-Гед і затока Каско.** Від Фрайбурга маршрут спускається над озерами й лісами західного Мену до озера Себаго — другого за величиною в штаті й джерела води для Портленда. За ним на півострові лежить Портленд, а при вході в його гавань, на скелях мису Елізабет, стоїть маяк Портленд-Гед, уперше засвічений у січні 1791 року, — один із найчастіше фотографованих маяків країни. Далі берег розсипається безліччю островів і заток затоки Каско, повз Фріпорт і Брансвік з колишньою авіастанцією флоту, до річки Шипскот біля Віскассета.\n\n*Навігація:* летіть на південний схід від Фрайбурга до озера Себаго, тоді до маяка Портленд-Гед, оминаючи повітряний простір класу C Портленда або виходячи на зв’язок із портлендським підходом. Поверніть на північний схід уздовж затоки Каско, повз Брансвік, до Віскассета на річці Шипскот. Крейсерська висота 2500 футів, щонайменше 1500 футів над Портлендом. У Віскассеті смуга 1036 м з твердим покриттям; улітку морський туман може закрити узбережжя за лічені хвилини."
+      }
+    },
+    {
+      "from": "KIWI",
+      "to": "93B",
+      "via": [
+        {
+          "name": { "en": "Pemaquid Point Light", "uk": "Маяк Пемаквід-Пойнт" },
+          "lat": 43.8367,
+          "lon": -69.506
+        },
+        {
+          "name": { "en": "Owls Head Light", "uk": "Маяк Оулз-Гед" },
+          "lat": 44.0921,
+          "lon": -69.044
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Pemaquid Point, Penobscot Bay and Deer Isle.** East of Wiscasset the coast of Maine becomes a maze of long rocky peninsulas reaching into the sea. At the tip of one of them stands Pemaquid Point Light, its white tower on a sloping ledge of striped rock. Across Muscongus Bay lie Port Clyde and the islands off Tenants Harbor, then the harbour of Rockland, guarded by Owls Head Light on its headland. Ahead opens Penobscot Bay, the largest bay on the Maine coast, full of spruce-covered islands such as Vinalhaven and North Haven. The leg ends on Deer Isle at Stonington, a working lobster port among granite quarries.\n\n*Navigation:* follow the coast south-east from Wiscasset to Pemaquid Point, then north-east past Port Clyde to Owls Head and across Penobscot Bay to Stonington. Cruise 2,000 ft and stay within gliding distance of land over the bay. Stonington has a short paved runway of only 643 m among trees: plan a stabilised short-field approach and check the wind.",
+        "uk": "**Етап 8 — Пемаквід-Пойнт, затока Пенобскот і Дір-Айл.** На схід від Віскассета узбережжя Мену стає лабіринтом довгих скелястих півостровів, що сягають у море. На кінці одного з них стоїть маяк Пемаквід-Пойнт — біла вежа на похилому уступі смугастої скелі. За затокою Масконгус лежать Порт-Клайд і острови біля Тенантс-Гарбора, а далі гавань Рокленда, яку стереже маяк Оулз-Гед на своєму мисі. Попереду відкривається Пенобскот — найбільша затока узбережжя Мену, повна вкритих ялинами островів, як-от Віналгейвен і Норт-Гейвен. Етап закінчується на острові Дір-Айл у Стонінгтоні — робочому порту ловців омарів серед гранітних кар’єрів.\n\n*Навігація:* ідіть уздовж берега на південний схід від Віскассета до Пемаквід-Пойнта, тоді на північний схід повз Порт-Клайд до Оулз-Геда й через затоку Пенобскот до Стонінгтона. Крейсерська висота 2000 футів; над затокою тримайтеся в межах планерування до суходолу. У Стонінгтоні коротка смуга з твердим покриттям лише 643 м серед дерев: плануйте стабілізований захід на коротку смугу й перевірте вітер."
+      }
+    },
+    {
+      "from": "93B",
+      "to": "KEPM",
+      "via": [
+        {
+          "name": { "en": "Bass Harbor Head Light", "uk": "Маяк Басс-Гарбор-Гед" },
+          "lat": 44.2219,
+          "lon": -68.3372
+        },
+        {
+          "name": { "en": "Cadillac Mountain", "uk": "Гора Кадиллак" },
+          "lat": 44.3528,
+          "lon": -68.2244,
+          "q": "Q1025202"
+        },
+        {
+          "name": { "en": "West Quoddy Head Light", "uk": "Маяк Вест-Кводді-Гед" },
+          "lat": 44.815,
+          "lon": -66.9503
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Mount Desert Island and the Bold Coast.** East of Deer Isle rises Mount Desert Island, the heart of Acadia National Park. Bass Harbor Head Light, built in 1858, stands on the cliffs of its south-western corner, and above the island's lakes and fjord-like Somes Sound rises Cadillac Mountain, at 1,530 ft the highest point on the Atlantic coast of the United States. Beyond Schoodic Point the coast becomes wilder and emptier: blueberry barrens, the Bold Coast cliffs and the high tides of the Bay of Fundy. At West Quoddy Head, the easternmost point of the lower 48 states, a red-and-white striped lighthouse looks across to Canada's Grand Manan Island. Eastport, on Moose Island, is the easternmost city of the United States.\n\n*Navigation:* fly east to Bass Harbor Head, then pass beside Cadillac Mountain, keeping it to your left, and follow the coast north-east past Schoodic Point and Machias to West Quoddy Head. Turn north across Lubec to Eastport and stay on the US side of the border. Cruise 2,500 ft. Eastport has a 1,219 m paved runway; fog is frequent.",
+        "uk": "**Етап 9 — Острів Маунт-Дезерт і Болд-Кост.** На схід від Дір-Айла здіймається острів Маунт-Дезерт — серце національного парку Акадія. Маяк Басс-Гарбор-Гед, збудований 1858 року, стоїть на скелях його південно-західного кута, а над озерами острова й схожою на фіорд затокою Сомс-Саунд височіє гора Кадиллак — 1530 футів, найвища точка атлантичного узбережжя США. За мисом Скудік берег стає диким і безлюдним: чорничні пустища, скелі Болд-Кост і високі припливи затоки Фанді. На Вест-Кводді-Геді, найсхіднішій точці 48 континентальних штатів, червоно-білий смугастий маяк дивиться на канадський острів Гранд-Манан. Істпорт на острові Мус-Айленд — найсхідніше місто Сполучених Штатів.\n\n*Навігація:* летіть на схід до Басс-Гарбор-Геда, тоді пройдіть повз гору Кадиллак, тримаючи її ліворуч, і йдіть уздовж берега на північний схід повз мис Скудік і Мачайас до Вест-Кводді-Геда. Поверніть на північ через Любек до Істпорта й тримайтеся американського боку кордону. Крейсерська висота 2500 футів. В Істпорті смуга 1219 м з твердим покриттям; тумани тут часті."
+      }
+    },
+    {
+      "from": "KEPM",
+      "to": "KHUL",
+      "via": [
+        {
+          "name": { "en": "Saint Croix Island", "uk": "Острів Сент-Круа" },
+          "lat": 45.1283,
+          "lon": -67.1333,
+          "q": "Q1026700"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The St. Croix River to Houlton.** From Eastport the route follows the St. Croix River, the border between Maine and the Canadian province of New Brunswick. In the river near Calais lies small Saint Croix Island, where in 1604 a French expedition with Pierre Dugua and Samuel de Champlain spent a hard winter, one of the first European settlements in this part of North America. North of Calais the coast is left behind for good: the land becomes an endless forest of spruce and fir with chains of lakes such as the Chiputneticook Lakes along the border, and small logging towns along the roads. Houlton, the seat of Aroostook County, stands at the end of Interstate 95.\n\n*Navigation:* fly north-west up the St. Croix River to Saint Croix Island and Calais, then north over the forest along US 1, staying on the US side of the border. Cruise 3,000 ft; there are few landing places, so keep the roads and Princeton airfield in mind. Houlton International has a 1,530 m paved runway right beside the Canadian border.",
+        "uk": "**Етап 10 — Річкою Сент-Круа до Голтона.** Від Істпорта маршрут іде річкою Сент-Круа — кордоном між Меном і канадською провінцією Нью-Брансвік. Посеред річки біля Кале лежить маленький острів Сент-Круа, де 1604 року французька експедиція з П’єром Дюга й Самюелем де Шамплейном пережила важку зиму — одне з перших європейських поселень у цій частині Північної Америки. На північ від Кале узбережжя залишається позаду: земля стає безкраїм лісом ялин і ялиць з ланцюгами озер, як-от озера Чипутнетікук уздовж кордону, і невеликими лісорубськими містечками при дорогах. Голтон, центр округу Арустук, стоїть у кінці автостради I-95.\n\n*Навігація:* летіть на північний захід угору річкою Сент-Круа до острова Сент-Круа й Кале, тоді на північ над лісом уздовж траси US 1, тримаючись американського боку кордону. Крейсерська висота 3000 футів; місць для посадки мало, тож тримайте в пам’яті дороги й аеродром Принстон. У Голтоні смуга 1530 м з твердим покриттям біля самого канадського кордону."
+      }
+    },
+    {
+      "from": "KHUL",
+      "to": "KPQI",
+      "via": [{ "airport": "ME38", "action": "low-pass", "lat": 46.5289, "lon": -67.8767 }],
+      "briefing": {
+        "en": "**Leg 11 — Aroostook County and Presque Isle.** The last leg crosses Aroostook County, the potato country of northern Maine: a rolling patchwork of fields, forest and farm towns. On the way the route passes Mars Hill, a lone mountain beside the border with a ski area on its slope. Presque Isle lies on the Aroostook River. During the Second World War its army airfield was a starting point for aircraft ferried to Europe across the North Atlantic. On the evening of 11 August 1978 Ben Abruzzo, Maxie Anderson and Larry Newman lifted off from a field near Presque Isle in the helium balloon Double Eagle II; six days later they landed in a wheat field near Miserey in France, the first balloon crossing of the Atlantic.\n\n*Navigation:* fly north from Houlton along US 1, make a low pass at the Mars Hill airstrip with the mountain to your right, and continue to Presque Isle. Cruise 2,500 ft, at least 1,500 ft above the towns. Presque Isle International has a 2,266 m paved runway.",
+        "uk": "**Етап 11 — Округ Арустук і Преск-Айл.** Останній етап перетинає округ Арустук, картопляний край північного Мену: хвиляста мозаїка полів, лісів і фермерських містечок. Дорогою маршрут минає Марс-Гілл — самотню гору біля кордону з гірськолижним схилом. Преск-Айл лежить на річці Арустук. Під час Другої світової війни його армійський аеродром був однією з точок, звідки літаки переганяли до Європи через Північну Атлантику. Увечері 11 серпня 1978 року Бен Абруццо, Максі Андерсон і Ларрі Ньюмен піднялися з поля біля Преск-Айла на гелієвому аеростаті Double Eagle II; за шість днів вони приземлилися на пшеничному полі біля Мізере у Франції — це був перший переліт через Атлантику на аеростаті.\n\n*Навігація:* летіть на північ від Голтона вздовж траси US 1, виконайте прохід на малій висоті над злітною смугою Марс-Гілл, тримаючи гору праворуч, і продовжуйте до Преск-Айла. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. У Преск-Айлі смуга 2266 м з твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-030/h-030-2.html",
+    "https://m.washingtontimes.com/news/2019/may/16/chatham-departure-of-first-trans-atlantic-flight-r/",
+    "https://www.harvardmagazine.com/2003/05/conquest-of-the-air-html",
+    "https://en.wikipedia.org/wiki/Old_Glory_(aircraft)",
+    "https://historynet.com/flight-of-the-yellow-bird-and-the-first-transatlantic-stowaway/",
+    "https://www.airandspace.si.edu/stories/editorial/august-11-1978-crossing-atlantic-balloon",
+    "https://en.wikipedia.org/wiki/Double_Eagle_II"
+  ]
+}

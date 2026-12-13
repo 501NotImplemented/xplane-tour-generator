@@ -1,0 +1,358 @@
+{
+  "id": "world-vfr-us-pacific-coast",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: The Pacific Coast from Seattle to San Diego",
+    "uk": "США: Тихоокеанське узбережжя від Сіетла до Сан-Дієго"
+  },
+  "summary": {
+    "en": "Seventeen legs down the Pacific coast from Boeing Field in Seattle to San Diego: the Olympic Peninsula, the Oregon capes and dunes, the redwoods, the Lost Coast, the Golden Gate, Big Sur and the beaches of Southern California.",
+    "uk": "Сімнадцять етапів уздовж Тихоокеанського узбережжя від Боїнг-Філд у Сіетлі до Сан-Дієго: півострів Олімпік, мисі й дюни Орегону, секвойї, Загублене узбережжя, Золоті Ворота, Біг-Сур і пляжі Південної Каліфорнії."
+  },
+  "story": {
+    "en": "The west coast of the United States runs for more than a thousand miles from Puget Sound to the Mexican border, and this tour follows it almost all the way, in seventeen legs between small coastal airfields.\n\nIt starts at Boeing Field in Seattle. William Boeing's first aircraft, the B&W seaplane, flew from Lake Union in June 1916, and Seattle has built airliners ever since; the first Boeing 747 took off from Paine Field, north of the city, in February 1969. Seattle was also the official start and finish of the first flight around the world: four Douglas World Cruisers of the US Army Air Service left Sand Point on Lake Washington on 6 April 1924, and two of them, *Chicago* and *New Orleans*, completed the circuit and landed back in Seattle on 28 September.\n\nFrom the Olympic Peninsula the route follows the wild Washington and Oregon coast: sea stacks, lighthouses on headlands, the mouth of the Columbia and the long Oregon Dunes. At Tillamook a wartime blimp hangar of 1943, one of the largest wooden buildings ever built, houses an air museum. Near Brookings, on 9 September 1942, a Japanese floatplane launched from a submarine dropped incendiary bombs on the forest, the only aerial bombing of the mainland United States in the Second World War.\n\nIn California the coast passes the tallest trees on Earth, the roadless Lost Coast and the Golden Gate. From Alameda, across the bay, Pan American's *China Clipper* left in November 1935 for Manila, opening airmail across the Pacific. Further south come Big Sur, Hearst Castle and the Santa Barbara coast, where the Loughead brothers built flying boats before their company became Lockheed. At Santa Monica's Clover Field Douglas built the World Cruisers and flew the first DC-3 in 1935, and in San Diego Ryan built the *Spirit of St. Louis* in 1927.\n\nExpect coastal fog, especially in summer mornings, and busy airspace around Seattle, San Francisco and Los Angeles.",
+    "uk": "Західне узбережжя США тягнеться понад тисячу миль від затоки П'юджет-Саунд до мексиканського кордону, і цей тур проходить його майже повністю — сімнадцятьма етапами між невеликими прибережними аеродромами.\n\nВін починається на Боїнг-Філд у Сіетлі. Перший літак Вільяма Боїнга, гідроплан B&W, злетів з озера Юніон у червні 1916 року, і відтоді Сіетл будує авіалайнери; перший Boeing 747 піднявся в повітря з Пейн-Філд на північ від міста в лютому 1969 року. Сіетл був також офіційним стартом і фінішем першого навколосвітнього перельоту: чотири Douglas World Cruiser повітряного корпусу армії США вилетіли із Сенд-Пойнт на озері Вашингтон 6 квітня 1924 року, а 28 вересня двоє з них, *Chicago* і *New Orleans*, завершили облет і сіли в Сіетлі.\n\nВід півострова Олімпік маршрут іде диким узбережжям Вашингтону й Орегону: скелі-кекури в морі, маяки на мисах, гирло Колумбії й довгі Орегонські дюни. У Тілламуку воєнний ангар для дирижаблів 1943 року — одна з найбільших дерев'яних будівель, які будь-коли зводили, — тепер містить авіамузей. Біля Брукінгса 9 вересня 1942 року японський гідролітак, запущений з підводного човна, скинув запалювальні бомби на ліс — це було єдине бомбардування з повітря материкової частини США в Другу світову війну.\n\nУ Каліфорнії узбережжя проходить повз найвищі дерева на Землі, бездорожнє Загублене узбережжя й Золоті Ворота. З Аламіди по той бік затоки в листопаді 1935 року «China Clipper» компанії Pan American вирушив до Маніли й відкрив авіапошту через Тихий океан. Далі на південь — Біг-Сур, замок Херста й узбережжя Санта-Барбари, де брати Лоухід будували летючі човни, перш ніж їхня компанія стала Lockheed. На Кловер-Філд у Санта-Моніці Douglas збудував World Cruiser і 1935 року підняв у повітря перший DC-3, а в Сан-Дієго 1927 року компанія Ryan збудувала «Spirit of St. Louis».\n\nГотуйтеся до прибережного туману, особливо влітку вранці, і щільного повітряного простору біля Сіетла, Сан-Франциско й Лос-Анджелеса."
+  },
+  "legs": [
+    {
+      "from": "KBFI",
+      "to": "KCLM",
+      "via": [
+        {
+          "name": { "en": "Lake Union", "uk": "Озеро Юніон" },
+          "lat": 47.6392,
+          "lon": -122.3337,
+          "q": "Q1993203"
+        },
+        { "airport": "KPAE", "action": "low-pass", "lat": 47.907, "lon": -122.2816 }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Seattle, Paine Field and Puget Sound.** Boeing Field lies in the Duwamish valley south of downtown Seattle, with the Museum of Flight and Boeing's original Red Barn factory on its west side. North of the city centre is Lake Union, where the first Boeing seaplane flew in 1916 and floatplanes still operate. Further north, Paine Field at Everett is the home of Boeing's widebody plant, one of the largest buildings in the world by volume, where the 747 was built. From there the route crosses Puget Sound and Whidbey Island to the Strait of Juan de Fuca and Port Angeles, under the northern wall of the Olympic Mountains.\n\n*Navigation:* depart Boeing Field north with the Seattle Class B above you; follow ATC instructions past downtown and Lake Union, then the shoreline to Paine Field for a low pass if traffic allows. Cross the Sound and Whidbey Island westward along the strait. Cruise 2,500 ft, at least 1,500 ft above the towns. Port Angeles (Fairchild) has a 6,300 ft paved runway on the bluff above the harbour.",
+        "uk": "**Етап 1 — Сіетл, Пейн-Філд і П'юджет-Саунд.** Боїнг-Філд лежить у долині Дувоміш на південь від центру Сіетла; на його західному боці — Музей польоту й перший завод Боїнга, «Червоний сарай». На північ від центру — озеро Юніон, з якого 1916 року злетів перший гідроплан Боїнга і де досі літають гідролітаки. Далі на північ, в Еверетті, — Пейн-Філд із заводом широкофюзеляжних літаків Boeing, однією з найбільших за об'ємом будівель світу, де будували 747. Звідти маршрут перетинає П'юджет-Саунд і острів Відбі до протоки Хуан-де-Фука й Порт-Анджелеса під північною стіною Олімпійських гір.\n\n*Навігація:* вилітайте з Боїнг-Філд на північ під зоною Class B Сіетла; за вказівками диспетчера пройдіть повз центр і озеро Юніон, далі берегом до Пейн-Філд на проліт над смугою, якщо дозволяє рух. На захід через затоку й острів Відбі вздовж протоки. Висота 2500 футів, щонайменше 1500 футів над містами. У Порт-Анджелесі (Фейрчайлд) — смуга 6300 футів із твердим покриттям на кручі над гаванню."
+      }
+    },
+    {
+      "from": "KCLM",
+      "to": "KHQM",
+      "via": [
+        {
+          "name": { "en": "Lake Crescent", "uk": "Озеро Кресент" },
+          "lat": 48.0596,
+          "lon": -123.8291,
+          "q": "Q1368080"
+        },
+        {
+          "name": { "en": "Ruby Beach", "uk": "Пляж Рубі-Біч" },
+          "lat": 47.7106,
+          "lon": -124.4155
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Olympic Peninsula.** Olympic National Park covers the mountains, rain forests and wild coast of the peninsula. West of Port Angeles the deep glacial Lake Crescent lies between forested ridges; to the south the glaciers of Mount Olympus, at 7,980 ft the highest summit of the range, stand above the Hoh rain forest, one of the wettest places in the continental United States. At Ruby Beach the route reaches the Pacific: sea stacks and drift logs line a coast with no town for miles. South of the Quinault reservation the land flattens towards Grays Harbor and the timber towns of Aberdeen and Hoquiam.\n\n*Navigation:* fly west along the strait shore to Lake Crescent, then south-west down the Sol Duc valley to the coast at Ruby Beach, keeping Mount Olympus well to your left. Follow the shoreline south, then turn south-east to Grays Harbor. Cruise 3,500 ft over the forest, lower along the beach only where permitted. Bowerman at Hoquiam has a 5,000 ft paved runway beside the harbour; watch for fog off the sea.",
+        "uk": "**Етап 2 — Півострів Олімпік.** Національний парк Олімпік охоплює гори, дощові ліси й дике узбережжя півострова. На захід від Порт-Анджелеса між лісистими хребтами лежить глибоке льодовикове озеро Кресент; на півдні над дощовим лісом Го, одним із найвологіших місць материкових США, здіймаються льодовики гори Олімп — найвищої вершини хребта, 7980 футів. На пляжі Рубі-Біч маршрут виходить до Тихого океану: кекури й викинуті морем колоди на березі, де на милі немає жодного містечка. На південь від резервації Квінолт земля вирівнюється до затоки Грейс-Гарбор і лісопромислових міст Абердин і Гоквіям.\n\n*Навігація:* на захід уздовж берега протоки до озера Кресент, далі на південний захід долиною Сол-Дак до узбережжя біля Рубі-Біч, залишаючи гору Олімп далеко ліворуч. Берегом на південь, потім на південний схід до Грейс-Гарбор. Висота 3500 футів над лісом, нижче над пляжем лише там, де дозволено. Бауермен у Гоквіямі має смугу 5000 футів із твердим покриттям біля гавані; зважайте на туман з моря."
+      }
+    },
+    {
+      "from": "KHQM",
+      "to": "KAST",
+      "via": [
+        {
+          "name": { "en": "Willapa Bay", "uk": "Затока Вілапа" },
+          "lat": 46.55,
+          "lon": -123.98
+        },
+        {
+          "name": { "en": "Cape Disappointment", "uk": "Мис Дісапойнтмент" },
+          "lat": 46.2758,
+          "lon": -124.052
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Willapa Bay and the mouth of the Columbia.** South of Grays Harbor the coast is a chain of long sandy spits enclosing Willapa Bay, a shallow estuary of oyster beds and tidal flats behind the Long Beach Peninsula. At its southern tip Cape Disappointment and its lighthouse guard the mouth of the Columbia River, where the shifting Columbia Bar has wrecked many ships. Lewis and Clark reached the Pacific here in November 1805 and wintered across the river at Fort Clatsop. Astoria, founded in 1811 as a fur-trading post, climbs the hills on the Oregon bank, crowned by the Astoria Column.\n\n*Navigation:* follow the coast south from Hoquiam over Willapa Bay and the Long Beach Peninsula to Cape Disappointment, then cross the Columbia estuary to Astoria. Cruise 2,000 ft over the water, 1,500 ft above the towns. Astoria Regional lies on the river flats south-west of the city, with a 5,800 ft paved runway; expect crosswinds and fog from the river mouth.",
+        "uk": "**Етап 3 — Затока Вілапа й гирло Колумбії.** На південь від Грейс-Гарбор узбережжя — ланцюг довгих піщаних кіс, що відгороджують затоку Вілапа, мілкий лиман з устричними банками й припливними мілинами за півостровом Лонг-Біч. На його південному кінці мис Дісапойнтмент зі своїм маяком стереже гирло річки Колумбія, де мінлива Колумбійська мілина погубила багато кораблів. Льюїс і Кларк вийшли тут до Тихого океану в листопаді 1805 року й зимували на іншому березі, у форті Клетсоп. Асторія, заснована 1811 року як факторія хутряної торгівлі, піднімається на пагорби орегонського берега, увінчані Асторійською колоною.\n\n*Навігація:* узбережжям на південь від Гоквіяма над затокою Вілапа й півостровом Лонг-Біч до мису Дісапойнтмент, далі через лиман Колумбії до Асторії. Висота 2000 футів над водою, 1500 футів над містами. Аеропорт Асторії лежить на річкових рівнинах на південний захід від міста, смуга 5800 футів із твердим покриттям; чекайте бічного вітру й туману з гирла."
+      }
+    },
+    {
+      "from": "KAST",
+      "to": "KTMK",
+      "via": [
+        {
+          "name": { "en": "Haystack Rock, Cannon Beach", "uk": "Скеля Гейстек, Кеннон-Біч" },
+          "lat": 45.884,
+          "lon": -123.9686
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The north Oregon coast.** South of the Columbia the coast turns into wide sandy beaches between rocky headlands. Seaside lies at the end of the Lewis and Clark trail, and at Cannon Beach the basalt monolith of Haystack Rock, about 235 ft tall, stands in the surf with its colonies of seabirds. Beyond the forested bulk of Neahkahnie Mountain come Nehalem Bay and Tillamook Bay, a dairy country of green pastures. At Tillamook airport you see one of the most striking buildings on the coast: Hangar B, a wooden blimp hangar built in 1943 for Navy airships hunting submarines, now the Tillamook Air Museum.\n\n*Navigation:* follow the coastline south from Astoria past Seaside and Cannon Beach, staying offshore of Neahkahnie Mountain, then along Nehalem and Tillamook bays. Cruise 2,000 ft, at least 1,500 ft above the towns. Tillamook has a 5,000 ft paved runway south of the town; the giant hangar beside it is a good landmark.",
+        "uk": "**Етап 4 — Північне узбережжя Орегону.** На південь від Колумбії узбережжя переходить у широкі піщані пляжі між скелястими мисами. Сісайд лежить у кінці шляху Льюїса й Кларка, а в Кеннон-Біч базальтовий моноліт скелі Гейстек заввишки близько 235 футів стоїть у прибої з колоніями морських птахів. За лісистим масивом гори Ніакані — затоки Ніейлем і Тілламук, молочний край зелених пасовищ. В аеропорту Тілламука видно одну з найпримітніших будівель узбережжя — ангар B, дерев'яний ангар, збудований 1943 року для дирижаблів флоту, що полювали на підводні човни; тепер це Авіамузей Тілламука.\n\n*Навігація:* берегом на південь від Асторії повз Сісайд і Кеннон-Біч, обходячи гору Ніакані з боку моря, далі вздовж заток Ніейлем і Тілламук. Висота 2000 футів, щонайменше 1500 футів над містами. Тілламук має смугу 5000 футів із твердим покриттям на південь від міста; велетенський ангар поруч — добрий орієнтир."
+      }
+    },
+    {
+      "from": "KTMK",
+      "to": "KONP",
+      "via": [
+        {
+          "name": { "en": "Cape Kiwanda", "uk": "Мис Ківанда" },
+          "lat": 45.2156,
+          "lon": -123.9731
+        },
+        {
+          "name": { "en": "Yaquina Head Lighthouse", "uk": "Маяк Якуїна-Гед" },
+          "lat": 44.6768,
+          "lon": -124.0795
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Three Capes to Yaquina Head.** South of Tillamook the Three Capes — Meares, Lookout and Kiwanda — push into the Pacific. Cape Lookout is a narrow forested ridge running two miles out to sea; at Cape Kiwanda, near Pacific City, wind-carved sandstone and a large dune stand beside another Haystack Rock offshore. The coast then becomes a line of resort towns: Lincoln City, Depoe Bay with one of the smallest harbours in the world, and Otter Rock. On Yaquina Head the tallest lighthouse in Oregon, lit in 1873, stands on a basalt point, and beyond it Newport sits on Yaquina Bay with its arched bridge.\n\n*Navigation:* follow the shoreline south from Tillamook past the Three Capes and Pacific City, then along Highway 101 to Yaquina Head and Newport. Cruise 2,000 ft, at least 1,500 ft above the towns. Newport Municipal lies south of the bay on a coastal terrace with a 5,400 ft paved runway; sea fog can roll in quickly.",
+        "uk": "**Етап 5 — Три миси до Якуїна-Гед.** На південь від Тілламука в океан врізаються Три миси — Мірс, Лукаут і Ківанда. Мис Лукаут — вузький лісистий гребінь, що тягнеться на дві милі в море; на мисі Ківанда біля Пасифік-Сіті вивітрений вітром пісковик і велика дюна стоять навпроти ще однієї скелі Гейстек у морі. Далі узбережжя — низка курортних містечок: Лінкольн-Сіті, Дипо-Бей з однією з найменших гаваней у світі й Оттер-Рок. На мисі Якуїна-Гед на базальтовому виступі стоїть найвищий маяк Орегону, запалений 1873 року, а за ним над затокою Якуїна з її арковим мостом лежить Ньюпорт.\n\n*Навігація:* берегом на південь від Тілламука повз Три миси й Пасифік-Сіті, далі вздовж шосе 101 до Якуїна-Гед і Ньюпорта. Висота 2000 футів, щонайменше 1500 футів над містами. Аеропорт Ньюпорта — на прибережній терасі на південь від затоки, смуга 5400 футів із твердим покриттям; морський туман може насунути швидко."
+      }
+    },
+    {
+      "from": "KONP",
+      "to": "KOTH",
+      "via": [
+        {
+          "name": { "en": "Heceta Head Lighthouse", "uk": "Маяк Гесета-Гед" },
+          "lat": 44.1373,
+          "lon": -124.1282
+        },
+        {
+          "name": { "en": "Umpqua River Lighthouse", "uk": "Маяк річки Ампква" },
+          "lat": 43.662,
+          "lon": -124.1983
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Heceta Head and the Oregon Dunes.** South of Newport the Coast Range comes down to the sea again at Cape Perpetua and Heceta Head, where a white lighthouse of 1894 stands on a steep headland above the surf. Then the cliffs give way to the Oregon Dunes, a strip of open sand up to 2 miles wide and about 40 miles long between Florence and Coos Bay, with forest and lakes behind it. Near Winchester Bay the Umpqua River Lighthouse marks the river mouth. The leg ends at Coos Bay and North Bend, the largest harbour on the Oregon coast, once a great timber port.\n\n*Navigation:* follow the coast south from Newport past Cape Perpetua and Heceta Head, then over the Siuslaw at Florence and along the dunes to the Umpqua River Light. Continue south to the Coos Bay estuary. Cruise 2,500 ft, at least 1,500 ft above the towns. Southwest Oregon Regional at North Bend has a 6,000 ft paved runway on the bay shore; the airport has a control tower.",
+        "uk": "**Етап 6 — Гесета-Гед і Орегонські дюни.** На південь від Ньюпорта Береговий хребет знову спускається до моря біля мису Перпетуя й мису Гесета-Гед, де на крутому виступі над прибоєм стоїть білий маяк 1894 року. Далі скелі поступаються Орегонським дюнам — смузі відкритого піску до 2 миль завширшки й близько 40 миль завдовжки між Флоренсом і Кус-Бей, з лісом і озерами позаду. Біля Вінчестер-Бей маяк річки Ампква позначає її гирло. Етап закінчується в Кус-Бей і Норт-Бенді — найбільшій гавані узбережжя Орегону, колись великому лісовому порту.\n\n*Навігація:* берегом на південь від Ньюпорта повз мис Перпетуя й Гесета-Гед, далі над річкою Сайюслоу біля Флоренса й уздовж дюн до маяка Ампкви. Далі на південь до лиману Кус-Бей. Висота 2500 футів, щонайменше 1500 футів над містами. Аеропорт Південно-Західного Орегону в Норт-Бенді має смугу 6000 футів із твердим покриттям на березі затоки й диспетчерську вежу."
+      }
+    },
+    {
+      "from": "KOTH",
+      "to": "KBOK",
+      "via": [
+        {
+          "name": { "en": "Cape Blanco Lighthouse", "uk": "Маяк мису Бланко" },
+          "lat": 42.8371,
+          "lon": -124.5636
+        },
+        { "airport": "4S1", "action": "low-pass", "lat": 42.4153, "lon": -124.4249 }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Cape Blanco and the Rogue River.** South of Coos Bay the coast grows wilder. Cape Blanco, among the westernmost points of the contiguous United States, carries a lighthouse first lit in 1870. Beyond Port Orford the Coast Range drops straight into the sea, and at Gold Beach the Rogue River comes out of its canyon. Brookings, near the California border, has a place in aviation history: on 9 September 1942 the Japanese pilot Nobuo Fujita, flying a small floatplane launched from the submarine I-25, dropped incendiary bombs on the forest near Mount Emily, north-east of the town. The fires were small, but it remains the only aerial bombing of the mainland United States during the war. Fujita later returned to Brookings as a guest of the town.\n\n*Navigation:* follow the coast south-west to Cape Blanco, then south past Port Orford and Humbug Mountain to Gold Beach for a low pass, and on to Brookings. Cruise 3,000 ft. Brookings has a 2,900 ft paved runway on a bluff above the sea; expect turbulence near the ridges.",
+        "uk": "**Етап 7 — Мис Бланко й річка Рог.** На південь від Кус-Бей узбережжя стає диким. Мис Бланко, одна з найзахідніших точок суміжних штатів США, має маяк, уперше запалений 1870 року. За Порт-Орфордом Береговий хребет обривається просто в море, а біля Голд-Біч із каньйону виходить річка Рог. Брукінгс біля кордону з Каліфорнією має своє місце в історії авіації: 9 вересня 1942 року японський льотчик Нобуо Фудзіта на невеликому гідролітаку, запущеному з підводного човна I-25, скинув запалювальні бомби на ліс біля гори Емілі на північний схід від міста. Пожежі були невеликі, але це досі єдине бомбардування з повітря материкової частини США під час війни. Згодом Фудзіта приїжджав до Брукінгса як гість міста.\n\n*Навігація:* берегом на південний захід до мису Бланко, далі на південь повз Порт-Орфорд і гору Гамбаг до Голд-Біч на проліт над смугою і далі до Брукінгса. Висота 3000 футів. Брукінгс має смугу 2900 футів із твердим покриттям на кручі над морем; біля хребтів чекайте турбулентності."
+      }
+    },
+    {
+      "from": "KBOK",
+      "to": "KACV",
+      "via": [
+        { "airport": "KCEC", "action": "low-pass", "lat": 41.7802, "lon": -124.2365 },
+        {
+          "name": { "en": "Redwood National Park", "uk": "Національний парк Редвуд" },
+          "lat": 41.5292,
+          "lon": -124.0583,
+          "q": "Q191824"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Crescent City and the redwoods.** Across the California line lies Crescent City, its harbour sheltered by a breakwater, with the Battery Point lighthouse on a tidal island. South of the town begin the coast redwood forests of Redwood National and State Parks: the tallest trees on Earth, some well over 350 ft, growing in the fog belt along the coast. The Klamath River meets the sea between forested hills, and further south the coast opens into lagoons and the Humboldt Bay region around Arcata and Eureka, with its Victorian houses and old timber mills.\n\n*Navigation:* follow the coast south from Brookings to Crescent City for a low pass, then along the shore over Redwood National Park, the Klamath River mouth and the lagoons to Arcata. Cruise 2,500 ft, at least 1,500 ft above the towns and the forest canopy. California Redwood Coast–Humboldt County Airport, near McKinleyville north of Arcata, has a 6,000 ft paved runway on a coastal terrace and is often in fog.",
+        "uk": "**Етап 8 — Кресент-Сіті й секвойї.** За кордоном Каліфорнії лежить Кресент-Сіті з гаванню за хвилерізом і маяком Баттері-Пойнт на острівці, що на відпливі з'єднується з берегом. На південь від міста починаються ліси прибережних секвой Національного й державних парків Редвуд: найвищі дерева на Землі, деякі значно вищі за 350 футів, ростуть у смузі туманів уздовж узбережжя. Річка Кламат впадає в море між лісистими пагорбами, а далі на південь узбережжя відкривається лагунами й районом затоки Гумбольдт навколо Аркати та Юріки з вікторіанськими будинками й старими лісопилками.\n\n*Навігація:* берегом на південь від Брукінгса до Кресент-Сіті на проліт над смугою, далі над національним парком Редвуд, гирлом Кламату й лагунами до Аркати. Висота 2500 футів, щонайменше 1500 футів над містами й кронами лісу. Аеропорт Каліфорнійського узбережжя секвой (округ Гумбольдт) біля Мак-Кінлівілла на північ від Аркати має смугу 6000 футів із твердим покриттям на прибережній терасі й часто буває в тумані."
+      }
+    },
+    {
+      "from": "KACV",
+      "to": "0Q5",
+      "via": [
+        {
+          "name": { "en": "Cape Mendocino", "uk": "Мис Мендосіно" },
+          "lat": 40.4402,
+          "lon": -124.4094
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Cape Mendocino and the Lost Coast.** South of Humboldt Bay the route passes the Eel River delta and the dairy town of Ferndale, then reaches Cape Mendocino, the westernmost point of California, where three tectonic plates meet offshore. South of the cape begins the Lost Coast, a stretch so steep that the coast highway turns inland around it: the King Range rises more than 4,000 ft straight out of the ocean within a few miles of the beach. Black sand beaches and empty river mouths lie below. Shelter Cove, a small community on a marine terrace, is one of the few places where a road reaches the sea.\n\n*Navigation:* fly south from Arcata past Eureka and the Eel River mouth to Cape Mendocino, then follow the Lost Coast south-east, staying offshore of the King Range. Cruise 3,500 ft and keep clear of the ridge tops. Shelter Cove has a 3,400 ft paved runway on a terrace right above the sea, with the mountains behind: plan the approach carefully and expect gusty winds.",
+        "uk": "**Етап 9 — Мис Мендосіно й Загублене узбережжя.** На південь від затоки Гумбольдт маршрут проходить над дельтою річки Іл і молочним містечком Ферндейл до мису Мендосіно — найзахіднішої точки Каліфорнії, біля якої в морі сходяться три тектонічні плити. На південь від мису починається Загублене узбережжя, таке круте, що прибережне шосе обходить його вглиб суходолу: хребет Кінг піднімається на понад 4000 футів просто з океану за кілька миль від пляжу. Унизу — пляжі з чорним піском і безлюдні гирла річок. Шелтер-Ков, невелике селище на морській терасі, — одне з небагатьох місць, де дорога виходить до моря.\n\n*Навігація:* на південь від Аркати повз Юріку й гирло Іла до мису Мендосіно, далі Загубленим узбережжям на південний схід, тримаючись моря від хребта Кінг. Висота 3500 футів, обходьте вершини хребта. Шелтер-Ков має смугу 3400 футів із твердим покриттям на терасі просто над морем, з горами позаду: ретельно сплануйте захід і чекайте поривчастого вітру."
+      }
+    },
+    {
+      "from": "0Q5",
+      "to": "KLLR",
+      "via": [
+        {
+          "name": { "en": "Point Cabrillo Light", "uk": "Маяк Пойнт-Кабрійо" },
+          "lat": 39.3488,
+          "lon": -123.8261
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Mendocino coast.** South of Shelter Cove the Lost Coast continues past the Sinkyone Wilderness, then gives way to the gentler Mendocino coast at Westport. Fort Bragg grew up around a redwood sawmill; its Glass Beach is famous for sea-polished glass. Point Cabrillo Light, built in 1909 to guide the lumber schooners of this coast, stands on a grassy headland, and just south of it the village of Mendocino, with its water towers and wooden New England-style houses, sits on a headland above the mouth of Big River.\n\n*Navigation:* follow the coast south-east from Shelter Cove, staying offshore of the Sinkyone ridges, then down the shore past Westport and Fort Bragg to Point Cabrillo. Little River lies a few miles south of Mendocino on the plateau above the coast. Cruise 3,000 ft, at least 1,500 ft above the towns. Little River has a 5,200 ft paved runway among pine forest; coastal fog often sits over it on summer mornings.",
+        "uk": "**Етап 10 — Узбережжя Мендосіно.** На південь від Шелтер-Ков Загублене узбережжя тягнеться повз заповідну пустку Сінкіоні, а біля Вестпорта поступається лагіднішому узбережжю Мендосіно. Форт-Брегг виріс навколо лісопилки, що різала секвойю; його Скляний пляж відомий обточеним морем склом. Маяк Пойнт-Кабрійо, збудований 1909 року для лісовозних шхун цього узбережжя, стоїть на трав'янистому мисі, а трохи південніше на мисі над гирлом річки Біг лежить селище Мендосіно з водонапірними вежами й дерев'яними будинками в стилі Нової Англії.\n\n*Навігація:* берегом на південний схід від Шелтер-Ков, тримаючись моря від хребтів Сінкіоні, далі вздовж берега повз Вестпорт і Форт-Брегг до Пойнт-Кабрійо. Літл-Рівер лежить за кілька миль на південь від Мендосіно на плато над узбережжям. Висота 3000 футів, щонайменше 1500 футів над містами. Літл-Рівер має смугу 5200 футів із твердим покриттям серед соснового лісу; влітку вранці над ним часто стоїть туман."
+      }
+    },
+    {
+      "from": "KLLR",
+      "to": "KDVO",
+      "via": [
+        {
+          "name": { "en": "Point Arena Light", "uk": "Маяк Пойнт-Арена" },
+          "lat": 38.9547,
+          "lon": -123.7404
+        },
+        {
+          "name": { "en": "Bodega Head", "uk": "Мис Бодега-Гед" },
+          "lat": 38.3048,
+          "lon": -123.0656
+        },
+        {
+          "name": { "en": "Point Reyes Lighthouse", "uk": "Маяк Пойнт-Реєс" },
+          "lat": 37.9955,
+          "lon": -123.023
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Point Arena, Bodega and Point Reyes.** The Point Arena lighthouse, rebuilt after the 1906 earthquake, stands on a narrow point close to where the San Andreas Fault leaves the coast and runs out to sea. South of it the Sonoma coast passes the old Russian trading post of Fort Ross, founded in 1812, and the mouth of the Russian River, then Bodega Bay and Bodega Head. The fault comes ashore again in Tomales Bay, which separates the Point Reyes Peninsula from the mainland. At the tip of the peninsula the Point Reyes lighthouse sits on a windswept headland, one of the foggiest places on the Pacific coast.\n\n*Navigation:* follow the coast south from Little River to Point Arena, then along the Sonoma coast past Fort Ross and the Russian River to Bodega Head. Cross Tomales Bay to Point Reyes, then turn east across Marin County to Novato. Cruise 2,500 ft, 3,500 ft over the inland hills. Gnoss Field has a 3,300 ft paved runway beside the Petaluma River marshes; stay below the San Francisco Class B.",
+        "uk": "**Етап 11 — Пойнт-Арена, Бодега й Пойнт-Реєс.** Маяк Пойнт-Арена, відбудований після землетрусу 1906 року, стоїть на вузькому мисі неподалік місця, де розлом Сан-Андреас залишає узбережжя й іде в море. На південь від нього узбережжя Сонома проходить повз колишню російську факторію Форт-Росс, засновану 1812 року, і гирло Рашен-Рівер, далі — затока Бодега й мис Бодега-Гед. Розлом знову виходить на сушу в затоці Томалес, що відділяє півострів Пойнт-Реєс від материка. На кінці півострова на вітряному мисі стоїть маяк Пойнт-Реєс — одне з найтуманніших місць Тихоокеанського узбережжя.\n\n*Навігація:* берегом на південь від Літл-Рівер до Пойнт-Арена, далі вздовж узбережжя Сонома повз Форт-Росс і Рашен-Рівер до Бодега-Гед. Через затоку Томалес до Пойнт-Реєс, потім на схід через округ Марін до Новато. Висота 2500 футів, 3500 футів над пагорбами в глибині суходолу. Гносс-Філд має смугу 3300 футів із твердим покриттям біля боліт річки Петалума; тримайтеся нижче зони Class B Сан-Франциско."
+      }
+    },
+    {
+      "from": "KDVO",
+      "to": "KMRY",
+      "via": [
+        {
+          "name": { "en": "Golden Gate Bridge", "uk": "Міст Золоті Ворота" },
+          "lat": 37.8199,
+          "lon": -122.4783
+        },
+        { "airport": "KHAF", "action": "low-pass", "lat": 37.5134, "lon": -122.5012 },
+        {
+          "name": { "en": "Santa Cruz Beach Boardwalk", "uk": "Набережна Санта-Круза" },
+          "lat": 36.9643,
+          "lon": -122.0177
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Golden Gate to Monterey Bay.** South of Novato the route crosses the Marin hills to the Golden Gate. The bridge, opened in 1937, spans the strait between the ocean and San Francisco Bay, with Alcatraz and the city beyond. Across the bay lies Alameda, from where Pan American's Martin flying boat *China Clipper* left on 22 November 1935 with the first transpacific airmail, and Oakland, where Maitland and Hegenberger took off in June 1927 for the first flight to Hawaii. South of the city the coast passes Pacifica and the old wartime field at Half Moon Bay, then the redwood hills of the Santa Cruz Mountains, the Santa Cruz boardwalk and the wide curve of Monterey Bay.\n\n*Navigation:* fly south from Gnoss Field over the Marin Headlands to the Golden Gate, following the published VFR flyways below the San Francisco Class B or requesting a transition. Continue down the coast to Half Moon Bay for a low pass, then to Santa Cruz and across Monterey Bay. Cruise below the Class B shelves along the shore, then 2,500 ft. Monterey Regional has a 7,200 ft paved runway with a control tower and rising terrain to the south.",
+        "uk": "**Етап 12 — Від Золотих Воріт до затоки Монтерей.** На південь від Новато маршрут перетинає пагорби Маріна до Золотих Воріт. Міст, відкритий 1937 року, перекинутий через протоку між океаном і затокою Сан-Франциско; за ним — Алькатрас і місто. По той бік затоки лежить Аламіда, звідки 22 листопада 1935 року летючий човен Martin «China Clipper» компанії Pan American вирушив з першою транстихоокеанською авіапоштою, та Окленд, де в червні 1927 року Мейтленд і Гегенбергер злетіли в перший переліт на Гаваї. На південь від міста узбережжя проходить повз Пасифіку й старе воєнне летовище Гаф-Мун-Бей, далі — повз вкриті секвоями гори Санта-Круз, набережну Санта-Круза й широку дугу затоки Монтерей.\n\n*Навігація:* на південь від Гносс-Філд над мисами Маріна до Золотих Воріт опублікованими VFR-коридорами під зоною Class B Сан-Франциско або із запитом на транзит. Далі узбережжям до Гаф-Мун-Бей на проліт над смугою, потім до Санта-Круза й через затоку Монтерей. Висота — нижче меж Class B уздовж берега, далі 2500 футів. Аеропорт Монтерея має смугу 7200 футів із твердим покриттям, диспетчерську вежу й підйом рельєфу на південь."
+      }
+    },
+    {
+      "from": "KMRY",
+      "to": "KSBP",
+      "via": [
+        {
+          "name": { "en": "Bixby Creek Bridge", "uk": "Міст Біксбі-Крік" },
+          "lat": 36.3715,
+          "lon": -121.9017
+        },
+        {
+          "name": { "en": "Hearst Castle", "uk": "Замок Херста" },
+          "lat": 35.6852,
+          "lon": -121.1682
+        },
+        {
+          "name": { "en": "Morro Rock", "uk": "Скеля Морро" },
+          "lat": 35.3698,
+          "lon": -120.8676
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Big Sur.** South of Carmel and Point Lobos the Santa Lucia Range rises straight from the sea, and Highway 1 clings to its flank on bridges and cuttings. The Bixby Creek Bridge, a single concrete arch of 1932, is the best-known of them; beyond it Point Sur lighthouse sits on a volcanic rock joined to the shore by a sandbar. For some 70 miles there are only scattered houses, redwood canyons and cliffs. Near San Simeon the hills open again, and on a hilltop above the coast stands Hearst Castle, the estate William Randolph Hearst built between 1919 and 1947. The leg ends at Morro Bay, guarded by the volcanic plug of Morro Rock, and San Luis Obispo.\n\n*Navigation:* fly south from Monterey past Carmel and Point Lobos, then follow the Big Sur coast offshore of the Santa Lucia Range, whose ridges reach about 5,800 ft. Continue past Piedras Blancas to Hearst Castle and Morro Rock, then turn inland to San Luis Obispo. Cruise 3,500 ft, keeping the cliffs to your left. San Luis County Regional has a 6,100 ft paved runway and a control tower.",
+        "uk": "**Етап 13 — Біг-Сур.** На південь від Кармела й Пойнт-Лобос хребет Санта-Лусія піднімається просто з моря, а шосе 1 чіпляється за його схил мостами й виїмками. Найвідоміший із мостів — Біксбі-Крік, одна бетонна арка 1932 року; за ним маяк Пойнт-Сур стоїть на вулканічній скелі, з'єднаній з берегом піщаною косою. Миль на 70 тут лише поодинокі будинки, секвоєві каньйони й кручі. Біля Сан-Сімеона пагорби знову розступаються, і на вершині над узбережжям стоїть замок Херста — маєток, який Вільям Рендолф Херст будував з 1919 по 1947 рік. Етап закінчується біля затоки Морро, яку стереже вулканічний останець скелі Морро, і в Сан-Луїс-Обіспо.\n\n*Навігація:* на південь від Монтерея повз Кармел і Пойнт-Лобос, далі уздовж Біг-Суру з боку моря від хребта Санта-Лусія, чиї гребені сягають близько 5800 футів. Далі повз Пьєдрас-Бланкас до замку Херста й скелі Морро, тоді вглиб суходолу до Сан-Луїс-Обіспо. Висота 3500 футів, кручі ліворуч. Аеропорт округу Сан-Луїс має смугу 6100 футів із твердим покриттям і диспетчерську вежу."
+      }
+    },
+    {
+      "from": "KSBP",
+      "to": "KIZA",
+      "via": [
+        {
+          "name": { "en": "Guadalupe-Nipomo Dunes", "uk": "Дюни Гвадалупе-Ніпомо" },
+          "lat": 34.98,
+          "lon": -120.63
+        },
+        {
+          "name": { "en": "La Purísima Mission", "uk": "Місія Ла-Пурісима" },
+          "lat": 34.6703,
+          "lon": -120.4214
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The dunes and La Purísima.** South of San Luis Obispo the coast becomes a long line of beach and dunes from Pismo Beach to Point Sal: the Guadalupe-Nipomo Dunes, where the sets of the 1923 silent film *The Ten Commandments* were left buried in the sand. Inland lies the Santa Maria valley, a country of vineyards and vegetable fields. Near Lompoc, known for its flower fields, the mission of La Purísima Concepción, founded in 1787 and restored in the 1930s, stands in a quiet valley. Beyond the hills is the Santa Ynez Valley with Solvang, a town of Danish-style houses.\n\n*Navigation:* fly south from San Luis Obispo to Pismo Beach and along the dunes, then inland past Santa Maria to Lompoc and La Purísima. Stay clear of the Vandenberg restricted areas along the coast to the west. Cruise 3,500 ft, at least 1,500 ft above the towns. Santa Ynez has a 2,800 ft paved runway near Solvang, with hills on both sides of the valley.",
+        "uk": "**Етап 14 — Дюни й Ла-Пурісима.** На південь від Сан-Луїс-Обіспо узбережжя перетворюється на довгу смугу пляжів і дюн від Пізмо-Біч до Пойнт-Сал: це дюни Гвадалупе-Ніпомо, де в піску залишили поховані декорації німого фільму «Десять заповідей» 1923 року. Углиб суходолу лежить долина Санта-Марія — край виноградників і городини. Біля Ломпока, відомого квітковими полями, у тихій долині стоїть місія Ла-Пурісима-Консепсьйон, заснована 1787 року й відновлена в 1930-х. За пагорбами — долина Санта-Інес із Солвангом, містечком будинків у данському стилі.\n\n*Навігація:* на південь від Сан-Луїс-Обіспо до Пізмо-Біч і вздовж дюн, далі вглиб суходолу повз Санта-Марію до Ломпока й Ла-Пурісими. Тримайтеся осторонь заборонених зон Ванденберга на узбережжі західніше. Висота 3500 футів, щонайменше 1500 футів над містами. Санта-Інес має смугу 2800 футів із твердим покриттям біля Солванга, з пагорбами по обидва боки долини."
+      }
+    },
+    {
+      "from": "KIZA",
+      "to": "KSZP",
+      "via": [
+        {
+          "name": { "en": "Mission Santa Barbara", "uk": "Місія Санта-Барбара" },
+          "lat": 34.4384,
+          "lon": -119.7135
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Santa Barbara and the Ventura coast.** From the Santa Ynez Valley the route crosses the Santa Ynez Mountains near San Marcos Pass and comes down to Santa Barbara, a city of red-tiled roofs below the mountains, with its mission of 1786 and the long Stearns Wharf. Here, from 1916, the brothers Allan and Malcolm Loughead built seaplanes and flying boats in a garage-workshop near the waterfront, with the young Jack Northrop as designer; the brothers later spelled their name Lockheed. East of the city the coast runs past Carpinteria to Ventura, and the route turns inland up the Santa Clara River valley, among citrus orchards, to Santa Paula.\n\n*Navigation:* climb east out of the Santa Ynez Valley and cross the mountains at about 5,500 ft near San Marcos Pass, then descend over Santa Barbara and follow the coast to Ventura. Turn inland up the Santa Clara River to Santa Paula. Cruise 2,500 ft along the coast, at least 1,500 ft above the towns. Santa Paula, a historic field known for its vintage aircraft, has a short 2,660 ft paved runway between the river and the hills.",
+        "uk": "**Етап 15 — Санта-Барбара й узбережжя Вентури.** З долини Санта-Інес маршрут перетинає гори Санта-Інес біля перевалу Сан-Маркос і спускається до Санта-Барбари — міста червоних черепичних дахів під горами з місією 1786 року й довгим причалом Стернс. Тут з 1916 року брати Аллан і Малкольм Лоухід будували гідролітаки й летючі човни в майстерні неподалік набережної, а конструктором у них працював молодий Джек Нортроп; згодом брати почали писати своє прізвище як Lockheed. На схід від міста узбережжя тягнеться повз Карпінтерію до Вентури, а маршрут повертає вглиб суходолу долиною річки Санта-Клара, серед цитрусових садів, до Санта-Поли.\n\n*Навігація:* наберіть висоту на схід із долини Санта-Інес і перетніть гори на висоті близько 5500 футів біля перевалу Сан-Маркос, потім знижуйтеся над Санта-Барбарою й ідіть берегом до Вентури. Далі вглиб суходолу вздовж річки Санта-Клара до Санта-Поли. Висота 2500 футів уздовж берега, щонайменше 1500 футів над містами. Санта-Пола — історичне летовище, відоме старовинними літаками, має коротку смугу 2660 футів із твердим покриттям між річкою й пагорбами."
+      }
+    },
+    {
+      "from": "KSZP",
+      "to": "KTOA",
+      "via": [
+        {
+          "name": { "en": "Point Dume", "uk": "Мис Дюм" },
+          "lat": 34.001,
+          "lon": -118.8065
+        },
+        {
+          "name": {
+            "en": "Santa Monica Airport (Clover Field)",
+            "uk": "Аеропорт Санта-Моніки (Кловер-Філд)"
+          },
+          "lat": 34.0158,
+          "lon": -118.4513
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Malibu and Santa Monica.** From Santa Paula the route crosses the Oxnard plain to the coast at Point Mugu and follows the Santa Monica Mountains along Malibu, past the headland of Point Dume. At Santa Monica the coast meets the Los Angeles basin. Its airport, Clover Field, is where Donald Douglas built aircraft from the 1920s: the four Douglas World Cruisers left here in March 1924 for Seattle and the round-the-world flight, and the first DC-3 flew from here on 17 December 1935. South of it the beach cities line Santa Monica Bay to the Palos Verdes hills and Torrance, whose airport is named after the Olympic runner and wartime airman Louis Zamperini.\n\n*Navigation:* fly south-east from Santa Paula to the coast west of Point Mugu, keeping clear of the Point Mugu naval air station, then along the Malibu shore past Point Dume. Cross the Los Angeles Class B by the published Special Flight Rules Area over LAX or with a clearance, passing Santa Monica, then continue down the bay to Torrance. Cruise as the charts require. Torrance has a 5,000 ft paved runway and a control tower.",
+        "uk": "**Етап 16 — Малібу й Санта-Моніка.** Від Санта-Поли маршрут перетинає рівнину Окснард до узбережжя біля Пойнт-Мугу й іде вздовж гір Санта-Моніка над Малібу повз мис Дюм. У Санта-Моніці узбережжя сходиться з басейном Лос-Анджелеса. Її аеропорт, Кловер-Філд, — місце, де Дональд Дуглас будував літаки з 1920-х: звідси в березні 1924 року чотири Douglas World Cruiser вилетіли до Сіетла на старт навколосвітнього перельоту, а 17 грудня 1935 року тут уперше злетів DC-3. На південь від нього пляжні міста тягнуться вздовж затоки Санта-Моніка до пагорбів Палос-Вердес і Торренса, чий аеропорт названо на честь олімпійського бігуна й воєнного льотчика Луїса Замперіні.\n\n*Навігація:* на південний схід від Санта-Поли до узбережжя на захід від Пойнт-Мугу, оминаючи військово-морську авіабазу Пойнт-Мугу, далі вздовж берега Малібу повз мис Дюм. Зону Class B Лос-Анджелеса перетинайте через опубліковану зону особливих правил над LAX (SFRA) або з дозволом, повз Санта-Моніку, далі вздовж затоки до Торренса. Висота — як вимагають карти. Торренс має смугу 5000 футів із твердим покриттям і диспетчерську вежу."
+      }
+    },
+    {
+      "from": "KTOA",
+      "to": "KMYF",
+      "via": [
+        {
+          "name": { "en": "Dana Point", "uk": "Дейна-Пойнт" },
+          "lat": 33.46,
+          "lon": -117.698
+        },
+        {
+          "name": { "en": "La Jolla Cove", "uk": "Бухта Ла-Хойя" },
+          "lat": 32.8505,
+          "lon": -117.2713
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Orange County to San Diego.** South of Palos Verdes the route passes the ports of Los Angeles and Long Beach, then the beaches of Huntington, Newport and Laguna to the harbour of Dana Point. Beyond San Clemente the coast is open hills of the Camp Pendleton base, then Oceanside, Carlsbad and the sandstone cliffs of Torrey Pines above La Jolla. San Diego is where naval aviation in the United States began: Glenn Curtiss opened a flying school on North Island in 1911 and flew the first practical seaplane on the bay that year. In 1927 Ryan Airlines built the *Spirit of St. Louis* here in about two months, and Charles Lindbergh flew it from North Island to St. Louis and New York before crossing the Atlantic.\n\n*Navigation:* fly south-east along the coast from Torrance under the Los Angeles Class B, past Long Beach and Newport to Dana Point, then along the Camp Pendleton shore as the charts allow to La Jolla. Turn inland to Montgomery Field, staying clear of the San Diego Class B and Miramar. Cruise 2,500 ft, at least 1,500 ft above the towns. Montgomery-Gibbs has a 4,600 ft paved runway and a control tower.",
+        "uk": "**Етап 17 — Від округу Орандж до Сан-Дієго.** На південь від Палос-Вердес маршрут проходить повз порти Лос-Анджелеса й Лонг-Біч, далі — пляжі Гантінгтона, Ньюпорта й Лагуни до гавані Дейна-Пойнт. За Сан-Клементе узбережжя — це відкриті пагорби бази Кемп-Пендлтон, далі Оушенсайд, Карлсбад і пісковикові кручі Торрі-Пайнс над Ла-Хойєю. Сан-Дієго — місце, де почалася морська авіація США: 1911 року Гленн Кертіс відкрив льотну школу на острові Норт-Айленд і того ж року підняв у повітря над затокою перший придатний до використання гідролітак. 1927 року компанія Ryan Airlines збудувала тут «Spirit of St. Louis» приблизно за два місяці, і Чарльз Ліндберг перелетів на ньому з Норт-Айленда до Сент-Луїса й Нью-Йорка, перш ніж перетнути Атлантику.\n\n*Навігація:* на південний схід уздовж узбережжя від Торренса під зоною Class B Лос-Анджелеса, повз Лонг-Біч і Ньюпорт до Дейна-Пойнт, далі вздовж берега Кемп-Пендлтона, як дозволяють карти, до Ла-Хойї. Потім углиб суходолу до Монтгомері-Філд, оминаючи зону Class B Сан-Дієго й авіабазу Мірамар. Висота 2500 футів, щонайменше 1500 футів над містами. Монтгомері-Гіббс має смугу 4600 футів із твердим покриттям і диспетчерську вежу."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Boeing_Model_1",
+    "https://en.wikipedia.org/wiki/Douglas_World_Cruiser",
+    "https://en.wikipedia.org/wiki/Lookout_Air_Raids",
+    "https://en.wikipedia.org/wiki/Tillamook_Air_Museum",
+    "https://en.wikipedia.org/wiki/China_Clipper",
+    "https://en.wikipedia.org/wiki/Bird_of_Paradise_(aircraft)",
+    "https://en.wikipedia.org/wiki/Lockheed_Corporation",
+    "https://en.wikipedia.org/wiki/Douglas_DC-3",
+    "https://en.wikipedia.org/wiki/Ryan_NYP_%22Spirit_of_St._Louis%22",
+    "https://en.wikipedia.org/wiki/Naval_Air_Station_North_Island"
+  ]
+}

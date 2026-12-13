@@ -1,0 +1,291 @@
+{
+  "id": "world-vfr-es-camino",
+  "countries": ["FR", "ES"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Way of Saint James: From the Pyrenees to Santiago",
+    "uk": "Шлях святого Якова: від Піренеїв до Сантьяго"
+  },
+  "summary": {
+    "en": "Eight legs along the French Way of the Camino de Santiago, from Pau, where Wilbur Wright opened his flying school in 1909, over Roncesvalles, Pamplona, Burgos, the Meseta, León, Astorga and O Cebreiro to the cathedral of Santiago de Compostela.",
+    "uk": "Вісім етапів уздовж Французького шляху до Сантьяго — від По, де 1909 року Вілбур Райт відкрив свою льотну школу, через Ронсесвальєс, Памплону, Бургос, Месету, Леон, Асторгу й О-Себрейро до собору в Сантьяго-де-Компостела."
+  },
+  "story": {
+    "en": "For more than a thousand years pilgrims have walked to the tomb of the apostle James in Santiago de Compostela. The most travelled route, the Camino Francés, crosses the western Pyrenees and runs some 800 km across northern Spain; in 1987 it became the first Cultural Route of the Council of Europe, and the Spanish routes have been a UNESCO World Heritage Site since 1993. This tour follows it from the air, stage by stage, in eight legs of light-aircraft flying.\n\nIt starts in Pau, at the foot of the Pyrenees. Early in 1909 Wilbur Wright set up a flying school on the Pont-Long heath north of the town, trained the first French pilots of the Wright aircraft there, and in February flew in front of King Alfonso XIII of Spain, who had come to watch. From Pau the route follows the French pilgrim roads to Navarrenx and Ostabat, where the ways from Tours, Vézelay and Le Puy come together, and to Saint-Jean-Pied-de-Port.\n\nThe Pyrenees are crossed by the pass above Roncesvalles. Then come Pamplona, the Romanesque bridge of Puente la Reina, the vineyards of La Rioja, the hen and rooster kept inside the cathedral of Santo Domingo de la Calzada, and the Gothic cathedral of Burgos. West of Burgos the Meseta begins: a high, open plateau of wheat with Castrojeriz under its castle, the church of Frómista and the brick churches of Sahagún. León has one of the great stained-glass cathedrals of Europe, and its airport at La Virgen del Camino shares the field with the Spanish Air Force's basic flying academy.\n\nAfter Astorga the Camino climbs past the Cruz de Ferro, its highest point, drops to the Templar castle of Ponferrada and climbs again to O Cebreiro at the gate of Galicia. The last leg follows the green hills by Portomarín and Melide to Santiago. Its airport stands at Lavacolla, where medieval pilgrims washed in the stream before entering the city.\n\nExpect mountain flying over the Pyrenees and the hills of León and Galicia, high field elevations on the Meseta and frequent low cloud in Galicia.",
+    "uk": "Понад тисячу років прочани йдуть до гробниці апостола Якова в Сантьяго-де-Компостела. Найпопулярніший маршрут, Французький шлях, перетинає західні Піренеї й тягнеться близько 800 км північною Іспанією; 1987 року він став першим Культурним маршрутом Ради Європи, а іспанські шляхи з 1993 року входять до Світової спадщини ЮНЕСКО. Цей тур проходить ним із повітря, етап за етапом, — вісім перельотів на легкомоторному літаку.\n\nПочаток — у По, біля підніжжя Піренеїв. На початку 1909 року Вілбур Райт облаштував льотну школу на пустищі Пон-Лон на північ від міста, навчав там перших французьких пілотів літаків Райта, а в лютому літав перед королем Іспанії Альфонсом XIII, який приїхав подивитися. З По маршрут іде французькими дорогами прочан до Наваррана й Остабата, де сходяться шляхи з Тура, Везле й Ле-Пюї, і до Сен-Жан-П’є-де-Пора.\n\nПіренеї долаються перевалом над Ронсесвальєсом. Далі — Памплона, романський міст Пуенте-ла-Рейна, виноградники Ріохи, півень і курка, яких тримають просто в соборі Санто-Домінго-де-ла-Кальсада, і готичний собор Бургоса. На захід від Бургоса починається Месета — високе відкрите плато пшеничних полів: Кастрохеріс під замковим пагорбом, церква у Фроміста й цегляні церкви Саагуна. У Леоні — один із найбільших вітражних соборів Європи, а його аеропорт у Ла-Вірхен-дель-Каміно ділить летовище з базовою льотною академією ВПС Іспанії.\n\nЗа Асторгою шлях підіймається повз Крус-де-Ферро, свою найвищу точку, спускається до замку тамплієрів у Понферраді й знову підіймається до О-Себрейро на порозі Галісії. Останній етап іде зеленими пагорбами повз Портомарін і Меліде до Сантьяго. Аеропорт міста стоїть у Лаваколлі, де середньовічні прочани милися в струмку перед входом до міста.\n\nГотуйтеся до гірських польотів над Піренеями й пагорбами Леону та Галісії, високих перевищень аеродромів на Месеті й частої низької хмарності в Галісії."
+  },
+  "legs": [
+    {
+      "from": "LFBP",
+      "to": "LFIX",
+      "via": [
+        {
+          "name": {
+            "en": "Navarrenx",
+            "uk": "Наварранс"
+          },
+          "lat": 43.3206,
+          "lon": -0.7597
+        },
+        {
+          "name": {
+            "en": "Ostabat",
+            "uk": "Остабат"
+          },
+          "lat": 43.2617,
+          "lon": -1.0789
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Pau, Navarrenx and Ostabat.** Pau looks south across the Gave de Pau to the wall of the Pyrenees. In 1909 the plain of Pont-Long to the north of the town was the field of Wilbur Wright's flying school, one of the first in Europe. Westward the route crosses the rolling farmland of Béarn to Navarrenx, a walled bastide town on the Gave d'Oloron and a stage of the pilgrim road from Le Puy. Beyond it, near Ostabat in the Basque hills, the roads from Tours, Vézelay and Le Puy join into one, and the leg ends among the green hills of Labourd.\n\n*Navigation:* depart Pau to the west, clear of its control zone, and follow the Gave d'Oloron to Navarrenx, then the D933 over Saint-Palais to Ostabat. Turn north-west over the hills to Itxassou. Cruise 3,000 ft. Itxassou has a short 606 m grass strip in a valley with rising ground on both sides; plan a careful approach.",
+        "uk": "**Етап 1 — По, Наварранс і Остабат.** По дивиться на південь через Гав-де-По на стіну Піренеїв. 1909 року на рівнині Пон-Лон на північ від міста було летовище льотної школи Вілбура Райта, однієї з перших у Європі. На захід маршрут перетинає горбисті поля Беарну до Наварранса — обнесеного мурами міста-бастиди на Гав-д’Олорон і одного з етапів дороги прочан із Ле-Пюї. Далі, біля Остабата серед баскських пагорбів, дороги з Тура, Везле й Ле-Пюї зливаються в одну, а етап закінчується серед зелених пагорбів Лабурду.\n\n*Навігація:* вилітайте з По на захід, поза його контрольованою зоною, і йдіть уздовж Гав-д’Олорон до Наварранса, далі дорогою D933 через Сен-Пале до Остабата. Тоді беріть на північний захід над пагорбами до Іцасу. Крейсерська висота 3000 футів. Іцасу має коротку трав’яну смугу 606 м у долині, з обох боків місцевість підіймається; плануйте захід обережно."
+      }
+    },
+    {
+      "from": "LFIX",
+      "to": "LEPP",
+      "via": [
+        {
+          "name": {
+            "en": "Saint-Jean-Pied-de-Port",
+            "uk": "Сен-Жан-П’є-де-Пор"
+          },
+          "lat": 43.1636,
+          "lon": -1.2369
+        },
+        {
+          "name": {
+            "en": "Roncesvalles",
+            "uk": "Ронсесвальєс"
+          },
+          "lat": 43.0094,
+          "lon": -1.3197
+        },
+        {
+          "name": {
+            "en": "Pamplona Cathedral",
+            "uk": "Собор Памплони"
+          },
+          "lat": 42.8197,
+          "lon": -1.6411,
+          "q": "Q389210"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Over the Pyrenees to Pamplona.** Saint-Jean-Pied-de-Port, with its citadel and red sandstone walls on the Nive, is where most pilgrims begin the crossing. The old route climbs over the Col de Lepoeder at about 1,450 m, the road takes the lower Ibañeta pass, and both come down to Roncesvalles, a cluster of grey roofs around its collegiate church in the beech forest. The pass is traditionally linked with the battle of 778 told in the Song of Roland. South of the mountains the land opens into the basin of Pamplona, capital of Navarre, with its cathedral and ramparts.\n\n*Navigation:* from Itxassou follow the Nive valley south-east to Saint-Jean-Pied-de-Port, then the valley of Valcarlos to the Ibañeta pass and Roncesvalles. Cross at 6,000 ft or higher and only in good weather; peaks of 1,400–1,500 m lie on both sides. Descend over the Arga valley to Pamplona, a 2,407 m paved runway south-east of the city.",
+        "uk": "**Етап 2 — Через Піренеї до Памплони.** Сен-Жан-П’є-де-Пор із цитаделлю й мурами з червоного пісковику на річці Нів — місце, звідки більшість прочан починає перехід. Стара стежка піднімається через перевал Лепоедер на висоті близько 1450 м, дорога йде нижчим перевалом Ібаньєта, і обидві спускаються до Ронсесвальєса — купки сірих дахів довкола колегіальної церкви в буковому лісі. Перевал традиційно пов’язують із битвою 778 року, оспіваною в «Пісні про Роланда». На південь від гір відкривається улоговина Памплони, столиці Наварри, з собором і бастіонами.\n\n*Навігація:* з Іцасу йдіть долиною Ніва на південний схід до Сен-Жан-П’є-де-Пора, далі долиною Валькарлос до перевалу Ібаньєта й Ронсесвальєса. Перетинайте гори на висоті 6000 футів або вище й лише в добру погоду: з обох боків вершини 1400–1500 м. Знижуйтеся над долиною Арги до Памплони — смуга з твердим покриттям 2407 м на південний схід від міста."
+      }
+    },
+    {
+      "from": "LEPP",
+      "to": "LERJ",
+      "via": [
+        {
+          "name": {
+            "en": "Puente la Reina",
+            "uk": "Пуенте-ла-Рейна"
+          },
+          "lat": 42.6719,
+          "lon": -1.8144
+        },
+        {
+          "name": {
+            "en": "Monastery of Irache",
+            "uk": "Монастир Іраче"
+          },
+          "lat": 42.6501,
+          "lon": -2.0432,
+          "q": "Q1725740"
+        },
+        {
+          "name": {
+            "en": "Santa María de la Redonda, Logroño",
+            "uk": "Санта-Марія-де-ла-Редонда, Логроньо"
+          },
+          "lat": 42.4665,
+          "lon": -2.4455,
+          "q": "Q1627991"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Puente la Reina, Estella and Logroño.** South-west of Pamplona the wind farms of the Sierra del Perdón line the ridge, and beyond it Puente la Reina, where the route from the Somport pass joins the French Way; its six-arched Romanesque bridge over the Arga was built for the pilgrims in the 11th century. Past Estella lies the monastery of Irache, below the cone of Montejurra, where a fountain by the road offers pilgrims wine as well as water. The land then falls through vineyards to the Ebro and Logroño, capital of La Rioja, marked by the twin towers of Santa María de la Redonda.\n\n*Navigation:* depart Pamplona to the south-west, pass west of the Sierra del Perdón and follow the Arga to Puente la Reina, then the A-12 motorway to Estella and Irache. Keep Montejurra on your left. Follow the road on to Logroño, then turn east along the Ebro. Cruise 3,500 ft. Logroño-Agoncillo has a 2,196 m paved runway east of the city.",
+        "uk": "**Етап 3 — Пуенте-ла-Рейна, Естелья й Логроньо.** На південний захід від Памплони хребет Сьєрра-дель-Пердон уставлений вітряками, а за ним — Пуенте-ла-Рейна, де шлях із перевалу Сомпорт зливається з Французьким шляхом; шестиарковий романський міст через Аргу збудували для прочан у XI столітті. За Естельєю, під конусом Монтехурри, лежить монастир Іраче, де фонтан біля дороги пропонує прочанам не лише воду, а й вино. Далі місцевість спускається виноградниками до Ебро й Логроньо, столиці Ріохи, яку видно за двома вежами Санта-Марія-де-ла-Редонда.\n\n*Навігація:* вилітайте з Памплони на південний захід, обійдіть Сьєрра-дель-Пердон із заходу й ідіть уздовж Арги до Пуенте-ла-Рейна, далі автомагістраллю A-12 до Естельї та Іраче. Монтехурра залишається ліворуч. Дорогою продовжуйте до Логроньо, тоді поверніть на схід уздовж Ебро. Крейсерська висота 3500 футів. Логроньо-Агонсільйо має смугу з твердим покриттям 2196 м на схід від міста."
+      }
+    },
+    {
+      "from": "LERJ",
+      "to": "LEBG",
+      "via": [
+        {
+          "name": {
+            "en": "Santa María la Real, Nájera",
+            "uk": "Санта-Марія-ла-Реаль, Нахера"
+          },
+          "lat": 42.4161,
+          "lon": -2.7356,
+          "q": "Q3320252"
+        },
+        {
+          "name": {
+            "en": "Cathedral of Santo Domingo de la Calzada",
+            "uk": "Собор Санто-Домінго-де-ла-Кальсада"
+          },
+          "lat": 42.4411,
+          "lon": -2.9535,
+          "q": "Q2942804"
+        },
+        {
+          "name": {
+            "en": "Burgos Cathedral",
+            "uk": "Бургоський собор"
+          },
+          "lat": 42.3408,
+          "lon": -3.7045,
+          "q": "Q744420"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Nájera, Santo Domingo and Burgos.** West of Logroño the Camino runs through the vineyards of La Rioja to Nájera, where the monastery of Santa María la Real, burial place of kings of Navarre, stands against red sandstone cliffs. Santo Domingo de la Calzada grew around the 11th-century saint who built a bridge and a road for the pilgrims; a live hen and rooster are kept in its cathedral in memory of a medieval miracle story. Then the route climbs over the wooded Montes de Oca, passes Atapuerca, where some of the oldest human remains in western Europe were found, and reaches Burgos and its Gothic cathedral, begun in 1221.\n\n*Navigation:* follow the N-120 road west from Logroño to Nájera and Santo Domingo, then over the Montes de Oca, which rise above 1,100 m, to Burgos. Cruise 5,500 ft. Pass the cathedral west of the field, then return to Burgos-Villafría, a 2,096 m paved runway at about 2,900 ft elevation, east of the city.",
+        "uk": "**Етап 4 — Нахера, Санто-Домінго й Бургос.** На захід від Логроньо шлях іде виноградниками Ріохи до Нахери, де під червоними скелями з пісковику стоїть монастир Санта-Марія-ла-Реаль — усипальня наваррських королів. Санто-Домінго-де-ла-Кальсада виріс довкола святого XI століття, який збудував для прочан міст і дорогу; у місцевому соборі досі тримають живих півня й курку на пам’ять про середньовічну легенду про диво. Далі маршрут піднімається над лісистими горами Монтес-де-Ока, минає Атапуерку, де знайшли одні з найдавніших людських решток у Західній Європі, і виходить до Бургоса з його готичним собором, закладеним 1221 року.\n\n*Навігація:* ідіть дорогою N-120 на захід від Логроньо до Нахери й Санто-Домінго, далі над Монтес-де-Ока, вищими за 1100 м, до Бургоса. Крейсерська висота 5500 футів. Пройдіть собор на захід від аеродрому й поверніться до Бургос-Вільяфріа — смуга з твердим покриттям 2096 м на висоті близько 2900 футів, на схід від міста."
+      }
+    },
+    {
+      "from": "LEBG",
+      "to": "XLE002N",
+      "via": [
+        {
+          "name": {
+            "en": "Castrojeriz",
+            "uk": "Кастрохеріс"
+          },
+          "lat": 42.2883,
+          "lon": -4.1389
+        },
+        {
+          "name": {
+            "en": "Church of San Martín, Frómista",
+            "uk": "Церква Сан-Мартін, Фроміста"
+          },
+          "lat": 42.2669,
+          "lon": -4.4058
+        },
+        {
+          "name": {
+            "en": "Sahagún",
+            "uk": "Саагун"
+          },
+          "lat": 42.3711,
+          "lon": -5.0294
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Across the Meseta.** West of Burgos the land rises onto the Meseta, a plateau of wheat fields at some 800 m with very few trees, where the Camino is visible as a pale track between the fields. Castrojeriz stretches along the foot of a hill crowned by its ruined castle. Frómista lies beside the locks of the 18th-century Canal de Castilla, and its church of San Martín, from the 11th century, is one of the purest Romanesque buildings in Spain. Past Carrión de los Condes comes Sahagún, once the seat of a powerful abbey, known for its Mudéjar churches built of brick.\n\n*Navigation:* fly west from Burgos to Castrojeriz, then follow the Canal de Castilla to Frómista and the N-120 road through Carrión de los Condes to Sahagún. The ground is flat at 2,500–3,000 ft; cruise 4,500 ft. Villamarco has a 960 m unpaved runway on the plateau north-west of Sahagún; expect a high field elevation and strong winds across the open plain.",
+        "uk": "**Етап 5 — Через Месету.** На захід від Бургоса місцевість піднімається на Месету — плато пшеничних полів на висоті близько 800 м майже без дерев, де шлях видно як світлу стежку між ланами. Кастрохеріс тягнеться попід пагорбом, увінчаним руїнами замку. Фроміста лежить біля шлюзів Кастильського каналу XVIII століття, а її церква Сан-Мартін XI століття — одна з найчистіших романських будівель Іспанії. За Карріон-де-лос-Кондес — Саагун, колись осідок могутнього абатства, відомий цегляними церквами в стилі мудехар.\n\n*Навігація:* летіть на захід від Бургоса до Кастрохеріса, далі вздовж Кастильського каналу до Фроміста й дорогою N-120 через Карріон-де-лос-Кондес до Саагуна. Рельєф рівний, 2500–3000 футів; крейсерська висота 4500 футів. Вільямарко має ґрунтову смугу 960 м на плато на північний захід від Саагуна; зважайте на високе перевищення аеродрому й сильний вітер над відкритою рівниною."
+      }
+    },
+    {
+      "from": "XLE002N",
+      "to": "XLE000K",
+      "via": [
+        {
+          "name": {
+            "en": "León Cathedral",
+            "uk": "Леонський собор"
+          },
+          "lat": 42.5994,
+          "lon": -5.5667,
+          "q": "Q175874"
+        },
+        {
+          "name": {
+            "en": "Bridge of Hospital de Órbigo",
+            "uk": "Міст в Оспіталь-де-Орбіго"
+          },
+          "lat": 42.4636,
+          "lon": -5.8772
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — León and the Órbigo.** León, once a royal capital, has a Gothic cathedral with some 1,800 m² of medieval stained glass, the Romanesque royal pantheon of San Isidoro, the long façade of San Marcos and Gaudí's Casa Botines. West of the city, at La Virgen del Camino, the civil airport shares its runway with the Spanish Air Force's basic flying academy. Beyond it the Camino reaches Hospital de Órbigo and its long medieval bridge, scene of a famous knightly tournament in 1434, and ends at Astorga, the Roman town of Asturica Augusta, with its cathedral and Gaudí's Episcopal Palace.\n\n*Navigation:* fly north-west to León, keeping clear of the León control zone, then follow the N-120 road south-west to Hospital de Órbigo and on to Astorga. Cruise 4,500 ft, at least 1,500 ft above the city. Astorga has a 769 m unpaved runway at a high elevation, with the Montes de León rising to the west.",
+        "uk": "**Етап 6 — Леон і Орбіго.** Леон, колишня королівська столиця, має готичний собор із близько 1800 м² середньовічних вітражів, романський королівський пантеон Сан-Ісідоро, довгий фасад Сан-Маркоса й будинок Ботінес роботи Гауді. На захід від міста, у Ла-Вірхен-дель-Каміно, цивільний аеропорт ділить смугу з базовою льотною академією ВПС Іспанії. Далі шлях доходить до Оспіталь-де-Орбіго з довгим середньовічним мостом, де 1434 року відбувся славетний лицарський турнір, і закінчується в Асторзі — римській Астурика-Августа — з собором і Єпископським палацом Гауді.\n\n*Навігація:* летіть на північний захід до Леона, тримаючись поза його контрольованою зоною, далі дорогою N-120 на південний захід до Оспіталь-де-Орбіго й Асторги. Крейсерська висота 4500 футів, щонайменше 1500 футів над містом. Асторга має ґрунтову смугу 769 м на значній висоті; на захід підіймаються гори Монтес-де-Леон."
+      }
+    },
+    {
+      "from": "XLE000K",
+      "to": "LENF",
+      "via": [
+        {
+          "name": {
+            "en": "Cruz de Ferro",
+            "uk": "Крус-де-Ферро"
+          },
+          "lat": 42.4886,
+          "lon": -6.3614
+        },
+        {
+          "name": {
+            "en": "Ponferrada Castle",
+            "uk": "Замок Понферради"
+          },
+          "lat": 42.5442,
+          "lon": -6.5936,
+          "q": "Q1049270"
+        },
+        {
+          "name": {
+            "en": "O Cebreiro",
+            "uk": "О-Себрейро"
+          },
+          "lat": 42.7078,
+          "lon": -7.0431
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Cruz de Ferro, Ponferrada and O Cebreiro.** West of Astorga the Camino climbs into the Montes de León to the Cruz de Ferro, a small iron cross on a tall wooden pole at about 1,500 m, the highest point of the French Way, where pilgrims leave a stone carried from home. It then drops into the basin of El Bierzo and Ponferrada, whose castle was held by the Knights Templar; the red Roman gold mines of Las Médulas lie to the south-west. The last climb leads to O Cebreiro at some 1,300 m, the first village of Galicia, with its round stone and thatch houses, the pallozas.\n\n*Navigation:* climb to 7,000 ft before leaving Astorga and follow the LE-142 road over the pass by the Cruz de Ferro; the ridges reach 2,000 m to the south. Descend over Ponferrada, then follow the A-6 motorway up the valley to O Cebreiro and cross into the Lemos valley. Monforte de Lemos has a short 557 m grass strip; expect low cloud on the Galician hills.",
+        "uk": "**Етап 7 — Крус-де-Ферро, Понферрада й О-Себрейро.** На захід від Асторги шлях підіймається в гори Монтес-де-Леон до Крус-де-Ферро — невеликого залізного хреста на високій дерев’яній жердині на висоті близько 1500 м, найвищої точки Французького шляху, де прочани залишають камінь, принесений із дому. Далі він спускається в улоговину Б’єрсо до Понферради, замком якої колись володіли тамплієри; на південний захід лежать червоні римські золоті копальні Лас-Медулас. Останній підйом веде до О-Себрейро на висоті близько 1300 м — першого села Галісії з круглими кам’яними хатами під соломою, пальосами.\n\n*Навігація:* наберіть 7000 футів ще над Асторгою й ідіть дорогою LE-142 через перевал біля Крус-де-Ферро; на південь хребти сягають 2000 м. Знижуйтеся над Понферрадою, далі автомагістраллю A-6 угору долиною до О-Себрейро й переходьте в долину Лемос. Монфорте-де-Лемос має коротку трав’яну смугу 557 м; на галісійських пагорбах зважайте на низьку хмарність."
+      }
+    },
+    {
+      "from": "LENF",
+      "to": "LEST",
+      "via": [
+        {
+          "name": {
+            "en": "Portomarín",
+            "uk": "Портомарін"
+          },
+          "lat": 42.8075,
+          "lon": -7.6158
+        },
+        {
+          "name": {
+            "en": "Melide",
+            "uk": "Меліде"
+          },
+          "lat": 42.914,
+          "lon": -8.014
+        },
+        {
+          "name": {
+            "en": "Monte do Gozo",
+            "uk": "Монте-до-Гозо"
+          },
+          "lat": 42.8893,
+          "lon": -8.4937,
+          "q": "Q1568704"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Portomarín, Melide and Santiago.** North of Monforte lies Sarria, where many pilgrims start the last 100 km needed for the Compostela certificate. Portomarín stands above the Belesar reservoir: when the valley was flooded in the 1960s, the town was rebuilt on the hill and its fortress church of San Nicolás was moved stone by stone. The Camino then crosses green hills of small fields and oak woods to Melide and on to Monte do Gozo, the hill from which pilgrims first see the towers of the cathedral of Santiago, built over the tomb of the apostle and finished in its Baroque façade of the Obradoiro.\n\n*Navigation:* follow the Miño north to Portomarín, then the N-547 road west through Melide and Arzúa. Cruise 3,500 ft, at least 1,500 ft above the city. From Monte do Gozo the cathedral is in sight 2 NM to the west; ask Santiago for clearance before any turn towards the city, then land at Santiago-Rosalía de Castro at Lavacolla, a 3,205 m paved runway east of the city. Fog and low cloud are common.",
+        "uk": "**Етап 8 — Портомарін, Меліде і Сантьяго.** На північ від Монфорте лежить Сарріа, звідки багато прочан починають останні 100 км, потрібні для сертифіката «Компостела». Портомарін стоїть над водосховищем Белесар: коли долину затопили в 1960-х, місто відбудували на пагорбі, а церкву-фортецю Сан-Ніколас перенесли камінь за каменем. Далі шлях іде зеленими пагорбами з дрібними полями й дубовими гаями до Меліде і до Монте-до-Гозо — пагорба, з якого прочани вперше бачать вежі собору Сантьяго, збудованого над гробницею апостола й увінчаного бароковим фасадом Обрадойро.\n\n*Навігація:* ідіть уздовж Міньо на північ до Портомаріна, далі дорогою N-547 на захід через Меліде й Арсуа. Крейсерська висота 3500 футів, щонайменше 1500 футів над містом. З Монте-до-Гозо собор видно за 2 милі на захід; перш ніж повертати до міста, попросіть дозволу в диспетчера Сантьяго, тоді сідайте в аеропорту Сантьяго-Росалія-де-Кастро в Лаваколлі — смуга з твердим покриттям 3205 м на схід від міста. Тумани й низька хмарність тут часті."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+    "https://www.air-journal.fr/2019-02-20-le-20-fevrier-1909-dans-le-ciel-le-roi-despagne-rencontre-les-freres-wright-5210448.html",
+    "https://corescholar.libraries.wright.edu/special_ms1_photographs/326"
+  ]
+}

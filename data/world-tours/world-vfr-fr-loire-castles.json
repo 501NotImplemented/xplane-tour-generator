@@ -1,0 +1,334 @@
+{
+  "id": "world-vfr-fr-loire-castles",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "France: The Châteaux of the Loire, from Orléans to the Atlantic",
+    "uk": "Франція: замки Луари від Орлеана до Атлантики"
+  },
+  "summary": {
+    "en": "Ten legs down the Loire valley and its tributaries, from Orléans to the beach of La Baule: Chambord, Cheverny, Chenonceau, Amboise, Villandry, Azay-le-Rideau, Chinon, Saumur, Angers and Nantes, with Wilbur Wright's Le Mans and the American air bases of 1918 on the way.",
+    "uk": "Десять етапів долиною Луари та її приток, від Орлеана до пляжу Ла-Боль: Шамбор, Шеверні, Шенонсо, Амбуаз, Вілландрі, Азе-ле-Рідо, Шинон, Сомюр, Анже й Нант, а дорогою — Ле-Ман Вілбура Райта й американські авіабази 1918 року."
+  },
+  "story": {
+    "en": "The Loire valley between Sully and Chalonnes is a UNESCO World Heritage cultural landscape, and from the air it is easy to see why: a wide, sandy river lined with towns, vineyards and the white limestone castles of the French kings and their courtiers. This tour follows the river from Orléans to the ocean in ten short legs, turning aside up the Cher, the Indre, the Vienne and the Loir wherever a famous château stands on a tributary.\n\nIt starts at Orléans, the city Joan of Arc freed from siege in 1429, and passes the great royal houses of the Renaissance: Chambord, begun for Francis I in 1519, Blois, Chaumont and Cheverny. South of the river it crosses the Sologne to Romorantin, where in 1918 the American Expeditionary Forces assembled DH-4 aircraft at Air Service Production Center No. 2. Then come Valençay, the royal town of Loches, Chenonceau on its arches over the Cher, and Amboise, where Leonardo da Vinci spent his last years.\n\nA detour north leads to Le Mans. There, on 8 August 1908, Wilbur Wright made the first public flight of a Wright aeroplane in Europe, at the Hunaudières racecourse south of the city; on 31 December, at the Camp d'Auvours east of it, he flew for 2 hours 20 minutes and won the first Michelin prize. Tours, which the route passes next, was the site of the American observers' school from January 1918.\n\nThe second half follows the river past Villandry, Azay-le-Rideau, Ussé and Chinon, the abbey of Fontevraud, Saumur and Angers, whose regional air museum at Marcé keeps the René Gasnier biplane of 1908 associated with the first flight in Anjou. The last leg crosses Nantes, home of the dukes of Brittany, and the bridge of Saint-Nazaire to the Atlantic beach of La Baule.\n\nThe terrain is low everywhere. Watch for the controlled airspace of Tours, Angers and Nantes and for the prohibited areas around the nuclear power plants on the river.",
+    "uk": "Долина Луари між Сюллі й Шалонном — культурний ландшафт зі списку Світової спадщини ЮНЕСКО, і з повітря зрозуміло чому: широка піщана ріка, а вздовж неї міста, виноградники й білі вапнякові замки французьких королів та їхніх придворних. Цей тур іде за рікою від Орлеана до океану за десять коротких етапів і звертає вгору Шером, Ендром, В'єнною та Луаром усюди, де на притоці стоїть знаменитий замок.\n\nВін починається в Орлеані — місті, яке Жанна д'Арк 1429 року звільнила від облоги, — і минає великі королівські резиденції Відродження: Шамбор, закладений для Франциска I 1519 року, Блуа, Шомон і Шеверні. На південь від ріки маршрут перетинає Солонь до Роморантена, де 1918 року Американські експедиційні сили складали літаки DH-4 у Виробничому центрі авіаційної служби № 2. Далі — Валансе, королівське місто Лош, Шенонсо на арках над Шером і Амбуаз, де провів останні роки Леонардо да Вінчі.\n\nВідхилення на північ веде до Ле-Мана. Там 8 серпня 1908 року на іподромі Юнодьєр на південь від міста Вілбур Райт уперше публічно показав у Європі літак братів Райт, а 31 грудня в таборі Овур на схід від міста протримався в повітрі 2 години 20 хвилин і виграв перший приз Мішлена. У Турі, повз який маршрут іде далі, з січня 1918 року працювала американська школа льотчиків-спостерігачів.\n\nДруга половина туру йде за рікою повз Вілландрі, Азе-ле-Рідо, Юссе й Шинон, абатство Фонтевро, Сомюр і Анже, чий регіональний музей авіації в Марсе зберігає біплан Рене Гаснье 1908 року, пов'язаний із першим польотом в Анжу. Останній етап перетинає Нант, місто герцогів Бретані, і міст Сен-Назера до атлантичного пляжу Ла-Боль.\n\nРельєф усюди низький. Зважайте на контрольований простір Тура, Анже й Нанта та на заборонені зони навколо атомних електростанцій на ріці."
+  },
+  "legs": [
+    {
+      "from": "LFOZ",
+      "to": "LFOQ",
+      "via": [
+        {
+          "name": {
+            "en": "Orléans Cathedral",
+            "uk": "Орлеанський собор"
+          },
+          "lat": 47.9017,
+          "lon": 1.9094
+        },
+        {
+          "name": {
+            "en": "Beaugency",
+            "uk": "Божансі"
+          },
+          "lat": 47.7775,
+          "lon": 1.6325
+        },
+        {
+          "name": {
+            "en": "Château de Chambord",
+            "uk": "Замок Шамбор"
+          },
+          "lat": 47.6161,
+          "lon": 1.517
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Orléans, Beaugency and Chambord.** Orléans Saint-Denis-de-l'Hôtel lies east of the city, close to the river. Westward the towers of Sainte-Croix cathedral mark the old town that Joan of Arc relieved in May 1429. Downstream the Loire runs wide between sandbanks; Meung-sur-Loire and Beaugency, with its square medieval keep and long stone bridge, follow on the right bank. Beyond the river lies the forest of Chambord, and in its middle the largest of the Loire castles, begun for Francis I in 1519, with its famous roofscape of towers, chimneys and lanterns around a double-spiral staircase.\n\n*Navigation:* depart west along the river, keeping south of Orléans and of the military zone of Bricy to the north-west. Follow the Loire to Beaugency, then turn south-west over the forest to Chambord. The Saint-Laurent nuclear power plant stands on the river just downstream of Beaugency: keep clear of its prohibited area. Cruise 2,500 ft, at least 1,500 ft above the towns. Blois Le Breuil is north of Blois with a 1,250 m paved runway.",
+        "uk": "**Етап 1 — Орлеан, Божансі й Шамбор.** Аеродром Орлеан-Сен-Дені-де-л'Отель лежить на схід від міста, біля ріки. На заході вежі собору Святого Хреста позначають старе місто, яке Жанна д'Арк звільнила від облоги в травні 1429 року. Нижче за течією Луара широко тече між піщаними косами; на правому березі — Мен-сюр-Луар і Божансі з квадратним середньовічним донжоном і довгим кам'яним мостом. За рікою лежить ліс Шамбор, а посеред нього — найбільший із замків Луари, закладений для Франциска I 1519 року, з відомим дахом із веж, димарів і ліхтарів довкола подвійних гвинтових сходів.\n\n*Навігація:* вилітайте на захід уздовж ріки, тримаючись південніше від Орлеана й від військової зони Брісі на північному заході. Ідіть Луарою до Божансі, потім поверніть на південний захід над лісом до Шамбора. Одразу нижче Божансі на ріці стоїть АЕС Сен-Лоран — обходьте її заборонену зону. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Блуа-Ле-Бройль — на північ від Блуа, смуга з твердим покриттям 1250 м."
+      }
+    },
+    {
+      "from": "LFOQ",
+      "to": "LFYR",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Chaumont",
+            "uk": "Замок Шомон"
+          },
+          "lat": 47.4797,
+          "lon": 1.1828
+        },
+        {
+          "name": {
+            "en": "Château de Cheverny",
+            "uk": "Замок Шеверні"
+          },
+          "lat": 47.5003,
+          "lon": 1.4581
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Blois, Chaumont and Cheverny.** The royal château of Blois rises above the river in the middle of the town; its Francis I wing with the open spiral staircase faces the old streets. Downstream, Chaumont stands high on the left bank. Catherine de' Medici bought it in 1550, and today its park holds an international garden festival every year. The route then turns east across woods and fields to Cheverny, a symmetrical classical house of the 17th century, still lived in by the family that built it. South-east of it begin the ponds and pine woods of the Sologne.\n\n*Navigation:* from Blois follow the Loire south-west to Chaumont, about 12 NM, then turn east to Cheverny and on south-east over the Sologne to Romorantin. Cruise 2,500 ft, at least 1,500 ft above Blois. Romorantin-Pruniers has a 1,100 m grass runway south-west of the town; expect gliders and light aircraft.",
+        "uk": "**Етап 2 — Блуа, Шомон і Шеверні.** Королівський замок Блуа здіймається над рікою посеред міста; крило Франциска I з відкритими гвинтовими сходами дивиться на старі вулиці. Нижче за течією на високому лівому березі стоїть Шомон. Катерина Медічі купила його 1550 року, а нині в його парку щороку проходить міжнародний фестиваль садів. Далі маршрут повертає на схід над лісами й полями до Шеверні — симетричного класичного палацу XVII століття, де досі живе рід, що його збудував. На південний схід від нього починаються ставки й соснові ліси Солоні.\n\n*Навігація:* з Блуа йдіть Луарою на південний захід до Шомона, близько 12 миль, потім поверніть на схід до Шеверні й далі на південний схід над Солонню до Роморантена. Крейсерська висота 2500 футів, щонайменше 1500 футів над Блуа. Роморантен-Прюньє має трав'яну смугу 1100 м на південний захід від міста; зважайте на планери й легкі літаки."
+      }
+    },
+    {
+      "from": "LFYR",
+      "to": "LFJT",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Valençay",
+            "uk": "Замок Валансе"
+          },
+          "lat": 47.1573,
+          "lon": 1.5653
+        },
+        {
+          "name": {
+            "en": "Château de Loches",
+            "uk": "Замок Лош"
+          },
+          "lat": 47.1248,
+          "lon": 0.9969,
+          "q": "Q1061061"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Romorantin, Valençay and Loches.** Romorantin-Pruniers has its own place in aviation history: in 1917–1918 the American Expeditionary Forces built a vast depot here, Air Service Production Center No. 2, where DH-4 aircraft shipped from the United States were assembled and repaired. South of it lies Valençay, a Renaissance château with a great domed tower, bought in 1803 by the statesman Talleyrand. West across farmland and woods the Indre valley leads to Loches, a royal town on a rock: its tall 11th-century keep and the walls of the castle where Charles VII lived stand above the river.\n\n*Navigation:* fly south to Valençay, about 11 NM, then west along the Indre valley to Loches and on north-west to Le Louroux. Cruise 2,500 ft, at least 1,500 ft above the towns. Tours Le Louroux is a 900 m grass strip in open country south of Tours; land with care after rain.",
+        "uk": "**Етап 3 — Роморантен, Валансе й Лош.** Роморантен-Прюньє має власне місце в історії авіації: у 1917–1918 роках Американські експедиційні сили збудували тут величезне депо, Виробничий центр авіаційної служби № 2, де складали й ремонтували літаки DH-4, привезені зі США. На південь від нього лежить Валансе — ренесансний замок із великою вежею під куполом, який 1803 року купив державний діяч Талейран. На захід, над полями й лісами, долина Ендру веде до Лоша — королівського міста на скелі: високий донжон XI століття й мури замку, де жив Карл VII, стоять над рікою.\n\n*Навігація:* летіть на південь до Валансе, близько 11 миль, потім на захід долиною Ендру до Лоша й далі на північний захід до Ле-Лура. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Тур-Ле-Лура — трав'яна смуга 900 м серед полів на південь від Тура; після дощу сідайте обережно."
+      }
+    },
+    {
+      "from": "LFJT",
+      "to": "XLF0065",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Chenonceau",
+            "uk": "Замок Шенонсо"
+          },
+          "lat": 47.3249,
+          "lon": 1.0703
+        },
+        {
+          "name": {
+            "en": "Château d'Amboise",
+            "uk": "Замок Амбуаз"
+          },
+          "lat": 47.4131,
+          "lon": 0.9861
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Chenonceau and Amboise.** North-east of Le Louroux the Cher flows under the arches of Chenonceau, the château built across the river in the 16th century. Diane de Poitiers laid out its gardens, and Catherine de' Medici added the long gallery that crosses the water, a shape that is unmistakable from above. A few miles north stands the royal château of Amboise on its terrace above the Loire. Leonardo da Vinci, invited by Francis I, lived at the nearby manor of Clos Lucé from 1516 until his death in 1519 and lies in the castle's chapel of Saint-Hubert. Beyond the river the plateau of the Gâtine leads north to the Loir valley.\n\n*Navigation:* fly north-east to Chenonceau, about 18 NM, and pass the château at a respectful distance, then north to Amboise. Stay east of the Tours controlled airspace. Continue north over the plateau to Sougé on the Loir. Cruise 2,500 ft, at least 1,500 ft above Amboise. Sougé is a 760 m grass strip; check the surface and look out for microlights.",
+        "uk": "**Етап 4 — Шенонсо й Амбуаз.** На північний схід від Ле-Лура річка Шер тече під арками Шенонсо — замку, збудованого просто через ріку в XVI столітті. Діана де Пуатьє заклала його сади, а Катерина Медічі додала довгу галерею над водою, і з висоти цю форму ні з чим не сплутаєш. За кілька миль на північ на терасі над Луарою стоїть королівський замок Амбуаз. Леонардо да Вінчі на запрошення Франциска I жив у сусідньому маєтку Кло-Люсе з 1516 року до смерті 1519 року й похований у замковій каплиці Святого Губерта. За рікою плато Гатін веде на північ до долини Луару.\n\n*Навігація:* летіть на північний схід до Шенонсо, близько 18 миль, проходьте замок на шанобливій відстані, тоді на північ до Амбуаза. Тримайтеся східніше від контрольованого простору Тура. Далі на північ над плато до Суже на Луарі. Крейсерська висота 2500 футів, щонайменше 1500 футів над Амбуазом. Суже — трав'яна смуга 760 м; перевірте покриття й зважайте на мотодельтаплани."
+      }
+    },
+    {
+      "from": "XLF0065",
+      "to": "LFRM",
+      "via": [
+        {
+          "name": {
+            "en": "Le Mans Cathedral",
+            "uk": "Собор Ле-Мана"
+          },
+          "lat": 48.0078,
+          "lon": 0.1983
+        },
+        {
+          "name": {
+            "en": "Hunaudières straight, Le Mans circuit",
+            "uk": "Пряма Юнодьєр, траса Ле-Мана"
+          },
+          "lat": 47.925,
+          "lon": 0.222
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Loir and Le Mans.** This short leg leaves the castles for the cradle of aviation in western France. North-west of Sougé the Loir winds past cliffs with cave dwellings, and the land rises gently to the Sarthe. Le Mans keeps its Gallo-Roman walls and the Gothic choir of Saint-Julien cathedral above the river. In August 1908 Wilbur Wright assembled his Flyer here with the help of the motor builder Léon Bollée and, on the 8th, made the first public flight of a Wright aeroplane in Europe at the Hunaudières racecourse south of the city. He then moved to the military Camp d'Auvours east of Le Mans, where on 31 December 1908 he flew 124.7 km in 2 hours 20 minutes and won the first Michelin prize.\n\n*Navigation:* fly north-west to Le Mans, keeping the cathedral in sight, then descend south past Arnage to the long Hunaudières straight of the 24-hour circuit, which takes its name from the same district, and turn back north to the field. Le Mans airspace is controlled; call early. Cruise 2,500 ft, at least 1,500 ft above the city. Le Mans Arnage has a 1,420 m paved runway beside the motor-racing circuit.",
+        "uk": "**Етап 5 — Луар і Ле-Ман.** Цей короткий етап лишає замки заради колиски авіації на заході Франції. На північний захід від Суже Луар звивається попід скелями з печерними житлами, і місцевість поволі піднімається до Сарти. Ле-Ман зберіг галло-римські мури й готичний хор собору Святого Юліана над рікою. У серпні 1908 року Вілбур Райт зібрав тут свій «Флаєр» за допомогою виробника моторів Леона Болле і 8 серпня на іподромі Юнодьєр на південь від міста вперше публічно показав у Європі літак братів Райт. Потім він перебрався до військового табору Овур на схід від Ле-Мана, де 31 грудня 1908 року пролетів 124,7 км за 2 години 20 хвилин і виграв перший приз Мішлена.\n\n*Навігація:* летіть на північний захід до Ле-Мана, тримаючи собор у полі зору, потім знижуйтеся на південь повз Арнаж до довгої прямої Юнодьєр на трасі 24-годинних перегонів, названої за тією самою місцевістю, і поверніть назад на північ до аеродрому. Простір Ле-Мана контрольований — виходьте на зв'язок заздалегідь. Крейсерська висота 2500 футів, щонайменше 1500 футів над містом. Ле-Ман-Арнаж має смугу з твердим покриттям 1420 м поруч з автогоночною трасою."
+      }
+    },
+    {
+      "from": "LFRM",
+      "to": "LFEN",
+      "via": [
+        {
+          "name": {
+            "en": "Château du Lude",
+            "uk": "Замок Люд"
+          },
+          "lat": 47.6475,
+          "lon": 0.1589,
+          "q": "Q657892"
+        },
+        {
+          "name": {
+            "en": "Château de Langeais",
+            "uk": "Замок Ланже"
+          },
+          "lat": 47.3253,
+          "lon": 0.4064
+        },
+        {
+          "name": {
+            "en": "Château de Villandry",
+            "uk": "Замок Вілландрі"
+          },
+          "lat": 47.3406,
+          "lon": 0.5144
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Le Lude, Langeais and Villandry.** South of Le Mans the woods of the Bercé forest lead back to the Loir, where the château du Lude stands with round towers above the river. Further south the route returns to the Loire at Langeais: the castle built for Louis XI, where Charles VIII married Anne of Brittany in 1491, stands in the town, and behind it rise the ruins of a much older stone keep from around the year 1000. A few miles upstream Villandry, the last great Renaissance château built on the Loire, is famous for its geometric gardens, restored early in the 20th century and best seen from the air.\n\n*Navigation:* fly south over the forest to Le Lude, then south-east to Langeais and east along the river to Villandry. Tours lies just to the east: stay clear of its controlled airspace and of the military zone, or ask for a transit. Cruise 2,500 ft, at least 1,500 ft above the towns. Tours Sorigny has a short 640 m paved runway; plan a careful approach.",
+        "uk": "**Етап 6 — Люд, Ланже й Вілландрі.** На південь від Ле-Мана ліси Берсе ведуть назад до Луару, де над рікою стоїть замок Люд із круглими вежами. Далі на південь маршрут повертається до Луари в Ланже: замок, збудований для Людовика XI, де 1491 року Карл VIII одружився з Анною Бретонською, стоїть у місті, а за ним видніють руїни значно давнішого кам'яного донжона приблизно 1000 року. За кілька миль вище за течією — Вілландрі, останній великий ренесансний замок на Луарі, відомий геометричними садами, відновленими на початку XX століття; найкраще їх видно з повітря.\n\n*Навігація:* летіть на південь над лісом до Люда, потім на південний схід до Ланже й на схід уздовж ріки до Вілландрі. Тур лежить одразу на схід: обходьте його контрольований простір і військову зону або запросіть транзит. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Тур-Соріньї має коротку смугу з твердим покриттям 640 м; плануйте захід уважно."
+      }
+    },
+    {
+      "from": "LFEN",
+      "to": "LFDL",
+      "via": [
+        {
+          "name": {
+            "en": "Château d'Azay-le-Rideau",
+            "uk": "Замок Азе-ле-Рідо"
+          },
+          "lat": 47.2591,
+          "lon": 0.4664
+        },
+        {
+          "name": {
+            "en": "Château d'Ussé",
+            "uk": "Замок Юссе"
+          },
+          "lat": 47.25,
+          "lon": 0.2911
+        },
+        {
+          "name": {
+            "en": "Chinon Castle",
+            "uk": "Замок Шинон"
+          },
+          "lat": 47.1681,
+          "lon": 0.2361,
+          "q": "Q912447"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Azay-le-Rideau, Ussé and Chinon.** Tours, a few miles to the north-east, was the 2nd Aviation Instruction Center of the American Air Service, where the observers' school opened in January 1918. West of Sorigny, Azay-le-Rideau stands on an island in the Indre, its white walls reflected in the water; it was built in the 1520s for a royal treasurer. Ussé, on the edge of the Chinon forest, is a romantic cluster of towers often said to have inspired the tale of Sleeping Beauty. The long royal fortress of Chinon crowns the hill above the Vienne; here, in 1429, Joan of Arc met the future Charles VII.\n\n*Navigation:* fly west to Azay-le-Rideau and Ussé, then south-west to Chinon. The Chinon nuclear power plant lies by the Loire north-west of Chinon: keep clear of its prohibited area. From Chinon fly south-west to Loudun. Cruise 2,500 ft, at least 1,500 ft above the towns. Loudun has a 790 m grass runway.",
+        "uk": "**Етап 7 — Азе-ле-Рідо, Юссе й Шинон.** Тур, за кілька миль на північний схід, був 2-м авіаційним навчальним центром американської авіаційної служби: тут у січні 1918 року відкрилася школа льотчиків-спостерігачів. На захід від Соріньї на острові посеред Ендру стоїть Азе-ле-Рідо, і його білі мури відбиваються у воді; його збудували в 1520-х роках для королівського скарбника. Юссе на краю Шинонського лісу — романтичне скупчення веж; часто кажуть, що воно надихнуло казку про Сплячу красуню. Довга королівська фортеця Шинона вінчає пагорб над В'єнною; тут 1429 року Жанна д'Арк зустрілася з майбутнім Карлом VII.\n\n*Навігація:* летіть на захід до Азе-ле-Рідо та Юссе, потім на південний захід до Шинона. АЕС Шинон стоїть біля Луари на північний захід від Шинона — обходьте її заборонену зону. Від Шинона летіть на південний захід до Лудена. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Луден має трав'яну смугу 790 м."
+      }
+    },
+    {
+      "from": "LFDL",
+      "to": "LFJR",
+      "via": [
+        {
+          "name": {
+            "en": "Fontevraud Abbey",
+            "uk": "Абатство Фонтевро"
+          },
+          "lat": 47.1811,
+          "lon": 0.0511
+        },
+        {
+          "name": {
+            "en": "Château de Saumur",
+            "uk": "Замок Сомюр"
+          },
+          "lat": 47.2568,
+          "lon": -0.0735
+        },
+        {
+          "name": {
+            "en": "Château de Brissac",
+            "uk": "Замок Бріссак"
+          },
+          "lat": 47.3531,
+          "lon": -0.4497,
+          "q": "Q786075"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Fontevraud, Saumur and Brissac.** North of Loudun the great abbey of Fontevraud lies in a wooded valley; its church holds the tombs of Henry II of England, Eleanor of Aquitaine and Richard the Lionheart. Just beyond, the white castle of Montsoreau stands at the meeting of the Vienne and the Loire. Downstream, the château of Saumur rises on its hill above the river and the town of the famous cavalry school; the soft white tuffeau stone of all these castles was quarried from the cliffs along this valley. North-west over vineyards stands Brissac, often called the tallest château in France, with seven floors.\n\n*Navigation:* fly north to Fontevraud, then along the Loire past Montsoreau to Saumur and north-west to Brissac and Angers. Angers airspace is controlled; call early. Cruise 2,500 ft, at least 1,500 ft above Saumur. Angers Marcé is north-east of the city with a 1,790 m paved runway; its regional air museum is beside the field.",
+        "uk": "**Етап 8 — Фонтевро, Сомюр і Бріссак.** На північ від Лудена в лісистій долині лежить велике абатство Фонтевро; у його церкві поховані англійський король Генріх II, Елеонора Аквітанська й Річард Левове Серце. Трохи далі на злитті В'єнни й Луари стоїть білий замок Монсоро. Нижче за течією на пагорбі над рікою здіймається замок Сомюра — міста знаменитої кавалерійської школи; м'який білий камінь туф для всіх цих замків добували в скелях уздовж цієї долини. На північний захід над виноградниками стоїть Бріссак, який часто називають найвищим замком Франції: у ньому сім поверхів.\n\n*Навігація:* летіть на північ до Фонтевро, потім уздовж Луари повз Монсоро до Сомюра й на північний захід до Бріссака та Анже. Простір Анже контрольований — виходьте на зв'язок заздалегідь. Крейсерська висота 2500 футів, щонайменше 1500 футів над Сомюром. Анже-Марсе — на північний схід від міста, смуга з твердим покриттям 1790 м; поруч з аеродромом — регіональний музей авіації."
+      }
+    },
+    {
+      "from": "LFJR",
+      "to": "LFFI",
+      "via": [
+        {
+          "name": {
+            "en": "Château du Plessis-Bourré",
+            "uk": "Замок Плессі-Бурре"
+          },
+          "lat": 47.601,
+          "lon": -0.5444,
+          "q": "Q1377160"
+        },
+        {
+          "name": {
+            "en": "Château d'Angers",
+            "uk": "Замок Анже"
+          },
+          "lat": 47.47,
+          "lon": -0.56
+        },
+        {
+          "name": {
+            "en": "Château de Serrant",
+            "uk": "Замок Серран"
+          },
+          "lat": 47.4092,
+          "lon": -0.7461
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Plessis-Bourré, Angers and Serrant.** The air museum at Marcé, run by volunteers since the 1980s, keeps the René Gasnier No. III biplane of 1908, associated with the first flight in Anjou. West of the field, Plessis-Bourré is a white castle of the 1460s in a wide square moat, very clear from above. Angers is dominated by its fortress of dark schist with seventeen round towers, built in the 13th century; inside hangs the Apocalypse Tapestry. Downstream, past the junction of the Maine and the Loire, the Renaissance château of Serrant stands in its moat among the vineyards.\n\n*Navigation:* depart west to Plessis-Bourré, then south to Angers with a clearance through its controlled airspace, and on south-west to Serrant. Follow the Loire west to Ancenis. Cruise 2,500 ft, at least 1,500 ft above Angers. Ancenis has a 1,200 m paved runway north of the river.",
+        "uk": "**Етап 9 — Плессі-Бурре, Анже й Серран.** Музей авіації в Марсе, який волонтери ведуть із 1980-х років, зберігає біплан «Рене Гаснье № III» 1908 року, пов'язаний із першим польотом в Анжу. На захід від аеродрому стоїть Плессі-Бурре — білий замок 1460-х років у широкому квадратному рові, дуже помітний згори. Над Анже панує фортеця з темного сланцю із сімнадцятьма круглими вежами, збудована в XIII столітті; усередині зберігається гобелен «Апокаліпсис». Нижче за течією, за злиттям Мена й Луари, серед виноградників стоїть у рові ренесансний замок Серран.\n\n*Навігація:* вилітайте на захід до Плессі-Бурре, потім на південь до Анже з дозволом на прохід через його контрольований простір і далі на південний захід до Серрана. Ідіть Луарою на захід до Ансені. Крейсерська висота 2500 футів, щонайменше 1500 футів над Анже. Ансені має смугу з твердим покриттям 1200 м на північ від ріки."
+      }
+    },
+    {
+      "from": "LFFI",
+      "to": "LFRE",
+      "via": [
+        {
+          "name": {
+            "en": "Château des ducs de Bretagne, Nantes",
+            "uk": "Замок герцогів Бретані, Нант"
+          },
+          "lat": 47.2161,
+          "lon": -1.5491,
+          "q": "Q1289258"
+        },
+        {
+          "name": {
+            "en": "Saint-Nazaire Bridge",
+            "uk": "Міст Сен-Назер"
+          },
+          "lat": 47.285,
+          "lon": -2.17
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Nantes and the estuary.** The last castle of the tour is the moated Château des ducs de Bretagne in the heart of Nantes, where Anne of Brittany was born in 1477. Below the city the Loire becomes a tidal estuary lined with docks; at Bouguenais, beside Nantes Atlantique airport, and at Saint-Nazaire, Airbus builds major sections of its airliners. The Saint-Nazaire bridge, opened in 1975, crosses the mouth of the river in a long curve, and the shipyards beside it built great ocean liners, among them the *Normandie*. Beyond lies the ocean and the long sandy bay of La Baule.\n\n*Navigation:* follow the Loire west to Nantes and ask Nantes approach for a transit over the city, then follow the north bank of the estuary to Saint-Nazaire, under Saint-Nazaire control, and the bridge. Cruise 2,000 ft, at least 1,500 ft above Nantes. La Baule-Escoublac has a 950 m paved runway close to the coast; expect sea breezes.",
+        "uk": "**Етап 10 — Нант і естуарій.** Останній замок туру — оточений ровом Замок герцогів Бретані в самому серці Нанта, де 1477 року народилася Анна Бретонська. Нижче міста Луара стає припливним естуарієм із доками вздовж берегів; у Бугене, поруч з аеропортом Нант-Атлантик, і в Сен-Назері Airbus будує великі секції своїх лайнерів. Міст Сен-Назер, відкритий 1975 року, довгою дугою перетинає гирло ріки, а верфі поруч будували великі океанські лайнери, серед них «Нормандію». Далі — океан і довга піщана затока Ла-Боль.\n\n*Навігація:* ідіть Луарою на захід до Нанта й попросіть підхід Нанта про транзит над містом, далі вздовж північного берега естуарію до Сен-Назера під контролем Сен-Назера і до мосту. Крейсерська висота 2000 футів, щонайменше 1500 футів над Нантом. Ла-Боль-Ескублак має смугу з твердим покриттям 950 м біля узбережжя; зважайте на морський бриз."
+      }
+    }
+  ],
+  "sources": [
+    "https://airandspace.si.edu/stories/editorial/day-wilbur-wright-flies-europe",
+    "https://www.thisdayinaviation.com/tag/camp-dauvours/",
+    "https://en.wikipedia.org/wiki/Romorantin_-_Pruniers_Air_Detachment",
+    "https://en.wikipedia.org/wiki/Tours_Aerodrome",
+    "https://www.musee-aviation-angers.fr/"
+  ]
+}

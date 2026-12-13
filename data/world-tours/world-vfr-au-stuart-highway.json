@@ -1,0 +1,392 @@
+{
+  "id": "world-vfr-au-stuart-highway",
+  "countries": ["AU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Australia: The Stuart Highway, Darwin to Adelaide",
+    "uk": "Австралія: шосе Стюарта, від Дарвіна до Аделаїди"
+  },
+  "summary": {
+    "en": "Twenty-two legs down the length of the continent along the Stuart Highway and the Overland Telegraph: Katherine, Daly Waters, Tennant Creek, the Devils Marbles, Alice Springs, a side trip to Uluru and Kata Tjuta, Coober Pedy, Woomera and Port Augusta to Adelaide.",
+    "uk": "Двадцять два етапи через увесь континент уздовж шосе Стюарта й Трансконтинентального телеграфу: Кетрін, Дейлі-Вотерс, Теннант-Крік, «Чортові кульки», Аліс-Спрінгс, відхилення до Улуру й Ката-Тьюти, Кубер-Педі, Вумера й Порт-Огаста до Аделаїди."
+  },
+  "story": {
+    "en": "The Stuart Highway crosses Australia from north to south, about 2,700 km from Darwin on the Timor Sea to Port Augusta at the head of Spencer Gulf, and the road on to Adelaide completes the crossing. It follows the line of John McDouall Stuart, whose expedition reached the north coast in 1862, and of the Overland Telegraph, finished in 1872, which linked Adelaide with Darwin and through an undersea cable with Europe. In the Second World War the track became a military supply road, and old airstrips still line it in the Top End.\n\nThe route is also a chapter of aviation history. On 10 December 1919 Ross and Keith Smith landed their Vickers Vimy at Darwin, the first flight from England to Australia; Bert Hinkler arrived there alone in 1928, Amy Johnson in 1930. In the 1930s the international air route ran on to Daly Waters, whose hangar of 1930 still stands. In 1939 Eddie Connellan began air services from Alice Springs, a town that is also a base of the Royal Flying Doctor Service and the home of the School of the Air. Further south, Woomera launched Australia's first satellite in 1967.\n\nThe tour starts in the tropical Top End, with its gorges, hot springs and wartime fields, and crosses the cattle country of the Barkly to Tennant Creek and the granite boulders of Karlu Karlu. After Alice Springs and the MacDonnell Ranges it turns west to Uluru and Kata Tjuta, then rejoins the highway into South Australia: the opal town of Coober Pedy, the salt lakes, Woomera and Port Augusta, and finally the wheat country and the coast of Gulf St Vincent to Adelaide's Parafield.\n\nDistances are long and fields far apart: carry fuel reserves well beyond the usual, check fuel availability, fly early in the day to avoid heat and turbulence, and respect the restricted areas around Darwin, Tindal and Woomera. Uluru and Kata Tjuta are sacred to the Anangu; pass them beside, never over.",
+    "uk": "Шосе Стюарта перетинає Австралію з півночі на південь — близько 2700 км від Дарвіна на Тиморському морі до Порт-Огасти у верхів'ї затоки Спенсер, а дорога до Аделаїди завершує перетин. Воно йде лінією Джона Макдуела Стюарта, експедиція якого 1862 року дійшла до північного узбережжя, і Трансконтинентального телеграфу, завершеного 1872 року: він з'єднав Аделаїду з Дарвіном, а через підводний кабель — із Європою. У Другу світову війну ця путівка стала військовою дорогою постачання, і вздовж неї на Топ-Енді досі видно старі злітні смуги.\n\nМаршрут — це також розділ історії авіації. 10 грудня 1919 року Росс і Кіт Сміти посадили свій Vickers Vimy в Дарвіні — це був перший переліт з Англії до Австралії; 1928 року туди наодинці прилетів Берт Гінклер, 1930-го — Емі Джонсон. У 1930-ті міжнародна повітряна траса йшла далі через Дейлі-Вотерс, де досі стоїть ангар 1930 року. 1939 року Едді Коннеллан відкрив авіасполучення з Аліс-Спрінгс — міста, де також є база Королівської служби літаючих лікарів і звідки веде уроки Школа в ефірі. Південніше, з Вумери, 1967 року запустили перший австралійський супутник.\n\nТур починається в тропічному Топ-Енді з його ущелинами, гарячими джерелами й аеродромами воєнної доби й перетинає скотарські рівнини Барклі до Теннант-Кріка та гранітних брил Карлу-Карлу. Після Аліс-Спрінгс і хребтів Макдоннелл він повертає на захід до Улуру й Ката-Тьюти, а тоді знову виходить на шосе в Південну Австралію: опалове містечко Кубер-Педі, солоні озера, Вумера й Порт-Огаста, і нарешті пшеничний край та узбережжя затоки Сент-Вінсент до аделаїдського Парафілда.\n\nВідстані великі, аеродроми далеко один від одного: беріть запас пального значно більший за звичайний, перевіряйте, де можна заправитися, летіть зранку, щоб уникнути спеки й бовтанки, і зважайте на заборонені зони біля Дарвіна, Тіндала й Вумери. Улуру й Ката-Тьюта священні для анангу; проходьте їх збоку, ніколи над ними."
+  },
+  "legs": [
+    {
+      "from": "YPDN",
+      "to": "YBCR",
+      "via": [
+        {
+          "name": { "en": "Palmerston", "uk": "Палмерстон" },
+          "lat": -12.48,
+          "lon": 130.9833
+        },
+        {
+          "name": { "en": "Noonamah", "uk": "Нунама" },
+          "lat": -12.63,
+          "lon": 131.07
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Darwin to Batchelor.** Darwin is where the long-distance flights from England first reached Australia: Ross and Keith Smith landed their Vimy at the Fannie Bay aerodrome on 10 December 1919, and Bert Hinkler and Amy Johnson followed. The city was bombed on 19 February 1942, the first of many raids on northern Australia. South-east the Stuart Highway runs past Palmerston and Noonamah through savanna woodland and termite mounds. Batchelor was one of the main Allied airfields of 1942; General MacArthur landed there in March 1942 after leaving the Philippines. Today it is the gateway to Litchfield National Park.\n\n*Navigation:* depart Darwin as cleared by the tower and follow the Stuart Highway south-east past Palmerston at 2,000 ft, at least 1,500 ft above the town. Past Noonamah keep the highway to the left and head south to Batchelor. Batchelor has a 1,532 m paved runway; check for parachuting.",
+        "uk": "**Етап 1 — Від Дарвіна до Батчелора.** Саме в Дарвіні далекі перельоти з Англії вперше досягли Австралії: 10 грудня 1919 року Росс і Кіт Сміти посадили свій Vimy на аеродромі Фанні-Бей, а за ними прилетіли Берт Гінклер і Емі Джонсон. 19 лютого 1942 року місто зазнало бомбардування — першого з багатьох нальотів на північ Австралії. На південний схід шосе Стюарта йде повз Палмерстон і Нунаму крізь саванове рідколісся й термітники. Батчелор був одним із головних аеродромів союзників 1942 року; у березні 1942-го тут приземлився генерал Макартур, залишивши Філіппіни. Нині це ворота до національного парку Litchfield.\n\n*Навігація:* вилітайте з Дарвіна за дозволом вежі й ідіть шосе Стюарта на південний схід повз Палмерстон на 2000 футах, щонайменше 1500 футів над містом. За Нунамою залиште шосе ліворуч і беріть на південь до Батчелора. У Батчелорі — бетонна смуга 1532 м; зважайте на стрибки з парашутом."
+      }
+    },
+    {
+      "from": "YBCR",
+      "to": "YPTN",
+      "via": [
+        {
+          "name": { "en": "Adelaide River", "uk": "Аделейд-Рівер" },
+          "lat": -13.239,
+          "lon": 131.105
+        },
+        {
+          "name": { "en": "Pine Creek", "uk": "Пайн-Крік" },
+          "lat": -13.822,
+          "lon": 131.833
+        },
+        {
+          "name": { "en": "Nitmiluk (Katherine Gorge)", "uk": "Нітмілук (ущелина Кетрін)" },
+          "lat": -14.3122,
+          "lon": 132.423,
+          "q": "Q1993949"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Adelaide River, Pine Creek and Nitmiluk.** Adelaide River has a war cemetery where many of those killed in the air raids on Darwin rest. South-east the highway climbs into low hills to Pine Creek, a town of the gold rush that began in the 1870s, when the telegraph builders found gold here. Beyond, the Katherine River has cut the deep sandstone gorges of Nitmiluk National Park. RAAF Base Tindal, south-east of Katherine, is named after Wing Commander Archibald Tindal, killed in the first raid on Darwin, and also serves Katherine's airline flights.\n\n*Navigation:* rejoin the Stuart Highway at Adelaide River and follow it south-east at 3,500 ft past Pine Creek. Turn east to see the gorge from beside it, then descend south to Tindal. Tindal is a military base with a 2,749 m paved runway; contact Tindal well before its restricted area and expect military traffic.",
+        "uk": "**Етап 2 — Аделейд-Рівер, Пайн-Крік і Нітмілук.** В Аделейд-Рівер є військовий цвинтар, де поховано багатьох загиблих під час нальотів на Дарвін. На південний схід шосе піднімається серед невисоких пагорбів до Пайн-Кріка — містечка золотої лихоманки, що почалася в 1870-х, коли будівельники телеграфу знайшли тут золото. Далі річка Кетрін прорізала глибокі пісковикові ущелини національного парку Нітмілук. База ВПС Тіндал на південний схід від Кетріна носить ім'я винг-командера Арчибальда Тіндала, загиблого під час першого нальоту на Дарвін, і приймає також рейси до Кетріна.\n\n*Навігація:* поверніться на шосе Стюарта в Аделейд-Рівер і йдіть ним на південний схід на 3500 футах повз Пайн-Крік. Поверніть на схід, щоб оглянути ущелину збоку, тоді знижуйтеся на південь до Тіндала. Тіндал — військова база з бетонною смугою 2749 м; викличте Тіндал задовго до його забороненої зони й зважайте на військові літаки."
+      }
+    },
+    {
+      "from": "YPTN",
+      "to": "YMKA",
+      "via": [
+        {
+          "name": { "en": "Elsey National Park", "uk": "Національний парк Елсі" },
+          "lat": -14.9531,
+          "lon": 133.193,
+          "q": "Q1333816"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — To Mataranka and the Never Never.** South-east of Katherine the highway runs through flat woodland towards the Roper River. Elsey National Park follows the river, with paperbark and pandanus along its banks and the warm thermal pools of Mataranka, which flow clear and constant all year. This is the country of Elsey Station, described by Jeannie Gunn in her book *We of the Never Never* of 1908; a replica of the old homestead stands near the springs. The resort airstrip lies right beside the pools.\n\n*Navigation:* leave the Tindal zone to the south-east as cleared and pick up the Stuart Highway, following it at 2,500 ft to Mataranka. Turn east along the green line of the Roper River into Elsey National Park, then back west to the strip. Mataranka Homestead has an 804 m unsealed runway; inspect it from overhead before landing and watch for wildlife.",
+        "uk": "**Етап 3 — До Матаранки й «Ніколи-Ніколи».** На південний схід від Кетріна шосе тягнеться пласким рідколіссям до річки Ропер. Національний парк Елсі йде вздовж річки: на берегах — паперова кора й пандануси, а теплі термальні басейни Матаранки течуть прозорими й рівними цілий рік. Це край станції Елсі, яку описала Джинні Ганн у книжці «Ми з Ніколи-Ніколи» 1908 року; біля джерел стоїть копія старої садиби. Злітна смуга курорту лежить поруч із басейнами.\n\n*Навігація:* виходьте з зони Тіндала на південний схід за дозволом і беріть шосе Стюарта, ідучи ним на 2500 футах до Матаранки. Поверніть на схід уздовж зеленої смуги річки Ропер до парку Елсі, тоді назад на захід до смуги. Матаранка-Гоумстед має ґрунтову смугу 804 м; огляньте її згори перед посадкою й стережіться тварин."
+      }
+    },
+    {
+      "from": "YMKA",
+      "to": "YDLW",
+      "via": [
+        { "airport": "YGOR", "action": "low-pass", "lat": -15.486, "lon": 133.1794 },
+        {
+          "name": { "en": "Larrimah", "uk": "Ларріма" },
+          "lat": -15.575,
+          "lon": 133.215
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Gorrie, Larrimah and Daly Waters.** South of Mataranka the land dries out into scrub. Gorrie was one of the largest Second World War airfields of the Northern Territory, and its long strips are still visible in the bush. Larrimah, a small roadside settlement, stands where the old North Australia Railway from Darwin came to an end. Daly Waters was a telegraph station and then, in the 1930s, a busy refuelling stop on the air route from overseas, served by Qantas and other airlines; its hangar, erected in 1930, is the oldest in the Territory and keeps a display on the field's history.\n\n*Navigation:* follow the Stuart Highway south at 2,500 ft, make a low pass over the disused Gorrie strip only if it is clear, and continue past Larrimah. Daly Waters lies just west of the highway; the 2,168 m sealed runway is a heritage airfield with no services, so arrive with enough fuel to go on.",
+        "uk": "**Етап 4 — Горрі, Ларріма і Дейлі-Вотерс.** На південь від Матаранки земля пересихає й переходить у чагарники. Горрі був одним із найбільших аеродромів Другої світової війни на Північній території, і його довгі смуги досі видно серед бушу. Невелике придорожнє поселення Ларріма стоїть там, де закінчувалася стара Північноавстралійська залізниця з Дарвіна. Дейлі-Вотерс був телеграфною станцією, а в 1930-ті — жвавим пунктом дозаправки на повітряній трасі з-за кордону, де сідали Qantas та інші авіакомпанії; його ангар, поставлений 1930 року, найстаріший на Північній території, і в ньому є виставка з історії аеродрому.\n\n*Навігація:* ідіть шосе Стюарта на південь на 2500 футах; низький проліт над покинутою смугою Горрі робіть лише тоді, коли вона вільна, і продовжуйте повз Ларріму. Дейлі-Вотерс — трохи на захід від шосе; бетонна смуга 2168 м — історичний аеродром без обслуговування, тож прилітайте з пальним на подальший шлях."
+      }
+    },
+    {
+      "from": "YDLW",
+      "to": "YELL",
+      "via": [
+        {
+          "name": { "en": "Dunmarra", "uk": "Данмарра" },
+          "lat": -16.679,
+          "lon": 133.412
+        },
+        {
+          "name": { "en": "Newcastle Waters", "uk": "Ньюкасл-Вотерс" },
+          "lat": -17.377,
+          "lon": 133.405
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Dunmarra and Newcastle Waters.** The highway now runs almost due south across the cattle country of the northern Barkly, with the roadhouse of Dunmarra the only sign of people for a long way. Newcastle Waters, a few kilometres off the road, was a drovers' town where the great stock routes met, among them the Murranji track from the Victoria River; its old store and hotel are kept as a heritage site. Elliott, the next town, lies on the highway beside the waterholes of Newcastle Creek.\n\n*Navigation:* follow the Stuart Highway south at 3,000 ft; it is the only clear line feature in a flat land, so keep it in sight. Pass beside the old buildings of Newcastle Waters and continue to Elliott. Elliott has a 1,266 m sealed runway east of the town; watch for cattle and kangaroos near the strip.",
+        "uk": "**Етап 5 — Данмарра і Ньюкасл-Вотерс.** Шосе тепер іде майже строго на південь скотарським краєм північного Барклі, і придорожня заправка Данмарри — єдиний знак людей на довгому відтинку. Ньюкасл-Вотерс, за кілька кілометрів від дороги, було містечком гуртоправів, де сходилися великі скотопрогінні шляхи, серед них стежка Мурранджі від річки Вікторія; його стара крамниця й готель збережені як пам'ятка. Наступне містечко, Елліотт, лежить на шосе біля водойм Ньюкасл-Кріка.\n\n*Навігація:* ідіть шосе Стюарта на південь на 3000 футах; це єдиний чіткий лінійний орієнтир на пласкій землі, тож не втрачайте його з поля зору. Пройдіть збоку від старих будівель Ньюкасл-Вотерс і продовжуйте до Елліотта. Елліотт має бетонну смугу 1266 м на схід від містечка; стережіться худоби й кенгуру біля смуги."
+      }
+    },
+    {
+      "from": "YELL",
+      "to": "YHLN",
+      "via": [
+        {
+          "name": { "en": "Renner Springs", "uk": "Реннер-Спрінгс" },
+          "lat": -18.32,
+          "lon": 133.798
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Renner Springs.** South of Elliott the highway passes the low ridges of the Ashburton Range and comes to Renner Springs, a roadhouse often taken as the rough boundary between the monsoon country of the Top End and the dry Centre. The trees thin out, the soil turns red and the grass gives way to spinifex. The Overland Telegraph line ran close to the road here, and its repeater stations stood every few hundred kilometres. Helen Springs is a cattle station just west of the highway, with its own strip.\n\n*Navigation:* follow the Stuart Highway south-south-east at 3,000 ft, with the Ashburton Range on the right. Past Renner Springs keep the highway in sight and look for the station buildings of Helen Springs to the west. The station strip is 946 m of gravel; ask permission before landing, overfly to check it and watch for stock.",
+        "uk": "**Етап 6 — Реннер-Спрінгс.** На південь від Елліотта шосе минає низькі гряди хребта Ешбертон і доходить до Реннер-Спрінгс — заправки, яку часто вважають приблизною межею між мусонним Топ-Ендом і сухим Центром. Дерев меншає, ґрунт червоніє, а траву змінює спініфекс. Лінія Трансконтинентального телеграфу йшла тут поруч із дорогою, і її ретрансляційні станції стояли через кожні кілька сотень кілометрів. Гелен-Спрінгс — скотарська станція трохи на захід від шосе з власною смугою.\n\n*Навігація:* ідіть шосе Стюарта на південь-південний схід на 3000 футах, тримаючи хребет Ешбертон праворуч. За Реннер-Спрінгс не втрачайте шосе й шукайте будівлі станції Гелен-Спрінгс на заході. Смуга станції — 946 м гравію; попросіть дозволу на посадку, огляньте її з прольоту й стережіться худоби."
+      }
+    },
+    {
+      "from": "YHLN",
+      "to": "YTNK",
+      "via": [
+        {
+          "name": {
+            "en": "Tennant Creek Telegraph Station",
+            "uk": "Телеграфна станція Теннант-Крік"
+          },
+          "lat": -19.565,
+          "lon": 134.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Tennant Creek.** The highway crosses open spinifex plains and low stony hills to Tennant Creek. North of the town stands the old stone Telegraph Station of 1872, one of the original stations of the Overland Telegraph, now a heritage site. The town itself grew from the gold rush of the 1930s, one of the last in Australia, and its mines and battery are still part of the scene. It lies on the land of the Warumungu people and is the main centre of the Barkly region.\n\n*Navigation:* follow the Stuart Highway south-east at 3,000 ft; the Telegraph Station appears just west of the road before the town. Keep 1,500 ft above Tennant Creek and join the circuit for the airport south-west of the town. Tennant Creek has a 1,955 m sealed runway and fuel; expect strong crosswinds on hot afternoons.",
+        "uk": "**Етап 7 — Теннант-Крік.** Шосе перетинає відкриті рівнини спініфексу й низькі кам'янисті пагорби до Теннант-Кріка. На північ від міста стоїть стара кам'яна телеграфна станція 1872 року, одна з первісних станцій Трансконтинентального телеграфу, нині пам'ятка. Саме місто виросло із золотої лихоманки 1930-х, однієї з останніх в Австралії, і його копальні й рудодробарка досі є частиною краєвиду. Воно лежить на землі народу варумунгу й є головним центром регіону Барклі.\n\n*Навігація:* ідіть шосе Стюарта на південний схід на 3000 футах; телеграфна станція з'явиться трохи на захід від дороги перед містом. Тримайтеся 1500 футів над Теннант-Кріком і входьте в коло аеропорту на південний захід від міста. Теннант-Крік має бетонну смугу 1955 м і пальне; спекотного пообіддя чекайте сильного бічного вітру."
+      }
+    },
+    {
+      "from": "YTNK",
+      "to": "YWAC",
+      "via": [
+        {
+          "name": { "en": "Karlu Karlu (Devils Marbles)", "uk": "Карлу-Карлу («Чортові кульки»)" },
+          "lat": -20.5667,
+          "lon": 134.2667,
+          "q": "Q194688"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Karlu Karlu.** South of Tennant Creek the highway runs straight through red sand and spinifex towards the Davenport Ranges in the east. Then, right beside the road, appear the granite boulders of Karlu Karlu, the Devils Marbles: huge rounded blocks, some balanced on one another, shaped by weathering over a very long time. The site is sacred to the Aboriginal traditional owners and is a protected reserve. A few minutes further south lies Wauchope, an old wolfram-mining settlement with a roadhouse and a strip.\n\n*Navigation:* follow the Stuart Highway south at 2,500 ft. View Karlu Karlu from beside the reserve at no less than 1,500 ft above the ground and do not circle low over it. Continue south to Wauchope. The strip is 1,190 m of gravel; overfly to check its condition and look out for animals.",
+        "uk": "**Етап 8 — Карлу-Карлу.** На південь від Теннант-Кріка шосе йде прямо крізь червоний пісок і спініфекс; на сході видно хребет Девенпорт. Потім просто біля дороги з'являються гранітні брили Карлу-Карлу, «Чортові кульки»: величезні округлі блоки, деякі балансують одна на одній, обточені вивітрюванням упродовж дуже довгого часу. Це місце священне для аборигенних традиційних власників і є заповідником. Кілька хвилин на південь лежить Вошоуп — старе поселення видобувачів вольфраму із заправкою та смугою.\n\n*Навігація:* ідіть шосе Стюарта на південь на 2500 футах. Оглядайте Карлу-Карлу збоку від заповідника, не нижче 1500 футів над землею, і не кружляйте над ним низько. Продовжуйте на південь до Вошоупа. Смуга — 1190 м гравію; огляньте її з прольоту й стережіться тварин."
+      }
+    },
+    {
+      "from": "YWAC",
+      "to": "YTIT",
+      "via": [
+        {
+          "name": {
+            "en": "Barrow Creek Telegraph Station",
+            "uk": "Телеграфна станція Барроу-Крік"
+          },
+          "lat": -21.53,
+          "lon": 133.888
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Barrow Creek and Ti Tree.** The road continues south between low ranges, with long views over red plains. Barrow Creek keeps one of the best-preserved stations of the Overland Telegraph, a stone building of the 1870s beside the highway, and a roadhouse next to it. South-west the land becomes flatter towards the Hanson River, and Ti Tree, a small town and community, lies in a district of farms watered from bores, where mangoes and table grapes are grown in the desert.\n\n*Navigation:* follow the Stuart Highway south at 3,500 ft through the gap of the ranges at Barrow Creek, keeping the telegraph station to one side. Continue south-west along the highway to Ti Tree. Ti Tree has a 1,320 m sealed runway; there are no services, so plan fuel for the leg to Alice Springs.",
+        "uk": "**Етап 9 — Барроу-Крік і Ті-Трі.** Дорога йде далі на південь між низькими хребтами, з далекими краєвидами на червоні рівнини. У Барроу-Кріку збереглася одна з найкраще збережених станцій Трансконтинентального телеграфу — кам'яний будинок 1870-х поруч із шосе, а біля нього заправка. На південний захід земля стає ще рівнішою до річки Генсон, а Ті-Трі — невелике містечко й громада серед ферм, які зрошують зі свердловин: тут посеред пустелі вирощують манго й столовий виноград.\n\n*Навігація:* ідіть шосе Стюарта на південь на 3500 футах крізь прохід між хребтами біля Барроу-Кріка, тримаючи телеграфну станцію збоку. Продовжуйте на південний захід уздовж шосе до Ті-Трі. Ті-Трі має бетонну смугу 1320 м; обслуговування немає, тож розрахуйте пальне на етап до Аліс-Спрінгс."
+      }
+    },
+    {
+      "from": "YTIT",
+      "to": "YBAS",
+      "via": [
+        {
+          "name": { "en": "Aileron", "uk": "Ейлерон" },
+          "lat": -22.645,
+          "lon": 133.352
+        },
+        {
+          "name": { "en": "Tropic of Capricorn marker", "uk": "Знак тропіка Козерога" },
+          "lat": -23.437,
+          "lon": 133.834
+        },
+        {
+          "name": {
+            "en": "Alice Springs Telegraph Station",
+            "uk": "Телеграфна станція Аліс-Спрінгс"
+          },
+          "lat": -23.665,
+          "lon": 133.885
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Over the Tropic to Alice Springs.** Aileron is a roadhouse with large metal sculptures of an Aboriginal family on the hill behind it. South of it the highway crosses the Tropic of Capricorn, marked by a roadside monument, and the long red walls of the MacDonnell Ranges rise ahead. The Telegraph Station, by a waterhole on the Todd River, is where Alice Springs began in 1872. The town grew into the capital of the Centre: a base of the Royal Flying Doctor Service, the home of the School of the Air since 1951, and the town where Eddie Connellan started his airline; the Central Australian Aviation Museum keeps its history.\n\n*Navigation:* follow the Stuart Highway south at 4,000 ft past Aileron and the Tropic. Contact Alice Springs early; pass the Telegraph Station and the town at least 1,500 ft above them and go through Heavitree Gap as cleared. Alice Springs has a 2,436 m sealed runway and fuel.",
+        "uk": "**Етап 10 — Через тропік до Аліс-Спрінгс.** Ейлерон — заправка з великими металевими скульптурами аборигенної родини на пагорбі позаду. На південь від неї шосе перетинає тропік Козерога, позначений придорожнім пам'ятним знаком, а попереду встають довгі червоні стіни хребтів Макдоннелл. Телеграфна станція біля водойми на річці Тодд — місце, де 1872 року почалося Аліс-Спрінгс. Місто виросло в столицю Центру: тут база Королівської служби літаючих лікарів, із 1951 року — Школа в ефірі, і саме тут Едді Коннеллан заснував свою авіакомпанію; її історію зберігає Центральноавстралійський авіаційний музей.\n\n*Навігація:* ідіть шосе Стюарта на південь на 4000 футах повз Ейлерон і тропік. Завчасно викличте Аліс-Спрінгс; телеграфну станцію й місто проходьте щонайменше 1500 футів над ними й ідіть крізь ущелину Гевітрі-Геп за дозволом. Аліс-Спрінгс має бетонну смугу 2436 м і пальне."
+      }
+    },
+    {
+      "from": "YBAS",
+      "to": "YERL",
+      "via": [
+        {
+          "name": { "en": "Henbury Meteorite Craters", "uk": "Метеоритні кратери Генбері" },
+          "lat": -24.572,
+          "lon": 133.148
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Henbury craters to Erldunda.** South of Alice Springs the highway leaves the MacDonnell Ranges behind and crosses sand plains, desert oaks and the dry bed of the Finke, one of the oldest river courses in the world. A short way west of the road lie the Henbury Meteorite Craters, a group of a dozen or so craters made when a meteorite broke up and struck the ground a few thousand years ago; from the air they look like shallow rings in the red earth. Erldunda is the roadhouse at the junction with the Lasseter Highway, the road west to Uluru.\n\n*Navigation:* depart Alice Springs to the south as cleared and follow the Stuart Highway at 3,500 ft. Divert a few miles west to see the craters from beside them, then return to the highway and continue to Erldunda. The strip is 1,245 m of gravel beside the roadhouse; overfly to check it.",
+        "uk": "**Етап 11 — Кратери Генбері до Ерлдунди.** На південь від Аліс-Спрінгс шосе залишає позаду хребти Макдоннелл і перетинає піщані рівнини, пустельні казуарини й сухе русло Фінке — одного з найдавніших річкових русел світу. Трохи на захід від дороги лежать метеоритні кратери Генбері — група з десятка кратерів, що утворилися, коли метеорит розпався й ударив у землю кілька тисяч років тому; згори вони схожі на неглибокі кільця в червоній землі. Ерлдунда — заправка на розвилці з шосе Лассетера, дорогою на захід до Улуру.\n\n*Навігація:* вилітайте з Аліс-Спрінгс на південь за дозволом і йдіть шосе Стюарта на 3500 футах. Відхиліться на кілька миль на захід, щоб оглянути кратери збоку, тоді поверніться до шосе й продовжуйте до Ерлдунди. Смуга — 1245 м гравію біля заправки; огляньте її з прольоту."
+      }
+    },
+    {
+      "from": "YERL",
+      "to": "YCSP",
+      "via": [
+        {
+          "name": { "en": "Mount Conner", "uk": "Гора Коннер" },
+          "lat": -25.4928,
+          "lon": 131.8978,
+          "q": "Q1419721"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — West to Mount Conner.** The tour leaves the Stuart Highway for a side trip along the Lasseter Highway, west over red sand dunes and desert oak country. South of the road rises Mount Conner, a flat-topped mesa with steep sides, which travellers often take at first for Uluru. Around it lie salt lakes that shine white in the sun. Curtin Springs, a cattle station with a roadhouse, is the last stop before the national park.\n\n*Navigation:* follow the Lasseter Highway west at 4,000 ft. Pass Mount Conner on its northern side at a distance, keeping at least 1,500 ft above the terrain, then rejoin the road to Curtin Springs. The station strip is 1,245 m of gravel; ask permission, check the surface and watch for cattle.",
+        "uk": "**Етап 12 — На захід до гори Коннер.** Тур залишає шосе Стюарта для відхилення шосе Лассетера на захід, над червоними піщаними дюнами й заростями пустельних казуарин. На південь від дороги здіймається гора Коннер — столова гора зі стрімкими схилами, яку мандрівники часто спершу приймають за Улуру. Довкола неї лежать солоні озера, що біліють на сонці. Куртін-Спрінгс — скотарська станція із заправкою, остання зупинка перед національним парком.\n\n*Навігація:* ідіть шосе Лассетера на захід на 4000 футах. Пройдіть гору Коннер з північного боку на відстані, щонайменше 1500 футів над рельєфом, тоді поверніться до дороги до Куртін-Спрінгс. Смуга станції — 1245 м гравію; попросіть дозволу, перевірте покриття й стережіться худоби."
+      }
+    },
+    {
+      "from": "YCSP",
+      "to": "YAYE",
+      "via": [
+        {
+          "name": { "en": "Uluru", "uk": "Улуру" },
+          "lat": -25.3444,
+          "lon": 131.0369
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Uluru.** Westward the dunes run in long parallel lines, and Uluru appears long before you reach it: a single sandstone monolith rising about 350 m above the plain, its colour changing with the light. With Kata Tjuta it forms Uluru-Kata Tjuta National Park, a World Heritage site for both its landscape and its living Aboriginal culture, and it is the sacred heart of the Anangu country. The resort town of Yulara and its airport lie north of the rock; the airport has also been known as Connellan Airport, after the pioneer of Central Australian air services.\n\n*Navigation:* follow the Lasseter Highway west at 4,500 ft and contact Ayers Rock early. Stay outside the park's flight restrictions, passing Uluru well to one side and never over it; follow the published local procedures. Ayers Rock has a 2,599 m sealed runway with airline traffic.",
+        "uk": "**Етап 13 — Улуру.** На захід дюни тягнуться довгими паралельними грядами, і Улуру видно задовго до того, як до нього долетите: єдиний пісковиковий моноліт, що здіймається приблизно на 350 м над рівниною й змінює колір разом зі світлом. Разом із Ката-Тьютою він утворює національний парк Улуру-Ката-Тьюта — об'єкт Світової спадщини і за краєвид, і за живу аборигенну культуру, — і це священне серце землі анангу. Курортне містечко Юлара та його аеропорт лежать на північ від скелі; аеропорт також називали аеропортом Коннеллана — на честь піонера авіасполучення Центральної Австралії.\n\n*Навігація:* ідіть шосе Лассетера на захід на 4500 футах і завчасно викличте Ейрс-Рок. Тримайтеся поза обмеженнями польотів над парком, проходьте Улуру далеко збоку й ніколи над ним; виконуйте опубліковані місцеві процедури. Ейрс-Рок має бетонну смугу 2599 м і рейсовий рух."
+      }
+    },
+    {
+      "from": "YAYE",
+      "to": "YMUP",
+      "via": [
+        {
+          "name": { "en": "Kata Tjuta", "uk": "Ката-Тьюта" },
+          "lat": -25.3,
+          "lon": 130.7593,
+          "q": "Q279980"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Kata Tjuta and Mulga Park.** West of Yulara rise the 36 great domes of Kata Tjuta, also called the Olgas, red conglomerate rounded by erosion, their highest dome taller than Uluru. Like Uluru they are a sacred place of the Anangu. The route then turns south-east over dunes and mulga scrub towards the line of the Musgrave Ranges on the horizon, which mark the South Australian border. Mulga Park is a remote cattle station on the edge of this country.\n\n*Navigation:* depart Ayers Rock as cleared and pass Kata Tjuta from beside, outside the park restrictions, at no less than 1,500 ft above the terrain. Turn south-east at 4,500 ft and navigate by the Musgrave Ranges ahead. Mulga Park has a 990 m gravel strip; ask permission, overfly first and watch for stock and camels.",
+        "uk": "**Етап 14 — Ката-Тьюта і Мулга-Парк.** На захід від Юлари здіймаються 36 величезних куполів Ката-Тьюти, яку ще називають Ольгами: червоний конгломерат, заокруглений ерозією, а найвищий купол вищий за Улуру. Як і Улуру, вони є священним місцем анангу. Далі маршрут повертає на південний схід над дюнами й заростями мулги до лінії хребтів Масгрейв на обрії, що позначають кордон Південної Австралії. Мулга-Парк — віддалена скотарська станція на краю цього краю.\n\n*Навігація:* вилітайте з Ейрс-Рок за дозволом і проходьте Ката-Тьюту збоку, поза обмеженнями парку, не нижче 1500 футів над рельєфом. Поверніть на південний схід на 4500 футах і орієнтуйтеся на хребти Масгрейв попереду. Мулга-Парк має гравійну смугу 990 м; попросіть дозволу, спершу огляньте її з прольоту й стережіться худоби та верблюдів."
+      }
+    },
+    {
+      "from": "YMUP",
+      "to": "YKUL",
+      "via": [{ "airport": "YMVG", "action": "low-pass", "lat": -25.9659, "lon": 133.209 }],
+      "briefing": {
+        "en": "**Leg 15 — Back east to Kulgera.** This leg returns to the Stuart Highway across empty desert: parallel red dunes, spinifex and the occasional dry creek lined with river red gums, with the Musgrave Ranges on the right. Camels, brought to Australia in the nineteenth century to carry goods across the inland, now live wild here in large numbers. Mount Cavenagh station lies near the highway just south of Kulgera, and Kulgera itself, a roadhouse a short way north of the South Australian border, is the last settlement of the Northern Territory on the road south.\n\n*Navigation:* fly east at 4,500 ft, keeping the Musgrave Ranges to the right; with few landmarks, track carefully by compass and GPS. Pick up the Stuart Highway near Mount Cavenagh and turn north to Kulgera. The strip is 1,203 m of gravel; overfly to check it and look out for animals.",
+        "uk": "**Етап 15 — Назад на схід до Кулгери.** Цей етап повертає до шосе Стюарта через порожню пустелю: паралельні червоні дюни, спініфекс і зрідка сухі русла, обсаджені річковими червоними евкаліптами, а праворуч — хребти Масгрейв. Верблюди, яких привезли до Австралії в XIX столітті, щоб возити вантажі через внутрішні райони, тепер живуть тут на волі у великій кількості. Станція Маунт-Кавена лежить біля шосе трохи на південь від Кулгери, а сама Кулгера — заправка неподалік на північ від кордону Південної Австралії, останнє поселення Північної території на дорозі на південь.\n\n*Навігація:* летіть на схід на 4500 футах, тримаючи хребти Масгрейв праворуч; орієнтирів мало, тож уважно витримуйте курс за компасом і GPS. Вийдіть на шосе Стюарта біля Маунт-Кавени й поверніть на північ до Кулгери. Смуга — 1203 м гравію; огляньте її з прольоту й стережіться тварин."
+      }
+    },
+    {
+      "from": "YKUL",
+      "to": "YALA",
+      "via": [
+        {
+          "name": {
+            "en": "Northern Territory–South Australia border",
+            "uk": "Кордон Північної території й Південної Австралії"
+          },
+          "lat": -26.0,
+          "lon": 133.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Into South Australia to Marla.** Just south of Kulgera the highway crosses the 26th parallel, the straight border between the Northern Territory and South Australia, and runs on through gibber plains and mulga with low tablelands on either side. Here the land is even drier, and creeks run only after rare heavy rain. Marla is a small town built in the 1980s as a service centre for the highway and for the new Adelaide–Darwin railway line, which runs nearby; the opal field of Mintabie lies to the west.\n\n*Navigation:* follow the Stuart Highway south-east at 3,500 ft across the border and keep the road in sight; the railway converges with it towards Marla. Marla has a 1,697 m sealed runway close to the town and roadhouse. Check fuel availability before you go, as the next leg is long.",
+        "uk": "**Етап 16 — До Південної Австралії, до Марли.** Трохи на південь від Кулгери шосе перетинає 26-ту паралель — прямий кордон між Північною територією й Південною Австралією — і йде далі кам'янистими рівнинами й мулгою з низькими столовими височинами з обох боків. Тут ще сухіше, і струмки течуть лише після рідкісних сильних дощів. Марла — невелике містечко, збудоване в 1980-х як центр обслуговування шосе й нової залізниці Аделаїда — Дарвін, що проходить поруч; на захід лежить опалове родовище Мінтабі.\n\n*Навігація:* ідіть шосе Стюарта на південний схід на 3500 футах через кордон, не втрачаючи дороги; до Марли до неї наближається залізниця. Марла має бетонну смугу 1697 м поруч із містечком і заправкою. Перевірте, чи є пальне, — наступний етап довгий."
+      }
+    },
+    {
+      "from": "YALA",
+      "to": "YCBP",
+      "via": [{ "airport": "YCDH", "action": "low-pass", "lat": -27.9067, "lon": 134.0558 }],
+      "briefing": {
+        "en": "**Leg 17 — Cadney Park to Coober Pedy.** South-east of Marla the highway crosses some of the emptiest country of the tour. Cadney Park is a roadhouse and station; to the east lies the Painted Desert, low hills banded in white, ochre and red. Then the ground ahead starts to look pock-marked: thousands of white and grey spoil heaps of the opal diggings surround Coober Pedy, a town that has produced opal since 1915. Many of its people live underground in dugouts, cut into the hillsides to escape the summer heat, and there are underground churches and hotels as well.\n\n*Navigation:* follow the Stuart Highway south-east at 3,500 ft, with a low pass at Cadney Park only if the strip is clear. Approaching Coober Pedy stay at least 1,500 ft above the town and the opal fields; open mine shafts make any off-field landing dangerous. Coober Pedy has a 1,427 m sealed runway and fuel.",
+        "uk": "**Етап 17 — Кедні-Парк до Кубер-Педі.** На південний схід від Марли шосе перетинає один із найпорожніших країв туру. Кедні-Парк — заправка й станція; на схід лежить Розписана пустеля — низькі пагорби в білих, охристих і червоних смугах. Потім земля попереду ніби вкривається віспинами: тисячі білих і сірих відвалів опалових розкопок оточують Кубер-Педі, містечко, де видобувають опал із 1915 року. Багато його мешканців живуть під землею в «дагаутах», вирубаних у схилах пагорбів, щоб сховатися від літньої спеки; є тут і підземні церкви та готелі.\n\n*Навігація:* ідіть шосе Стюарта на південний схід на 3500 футах; низький проліт у Кедні-Парку — лише тоді, коли смуга вільна. На підході до Кубер-Педі тримайтеся щонайменше 1500 футів над містечком і опаловими полями: відкриті шахтні стовбури роблять будь-яку посадку поза аеродромом небезпечною. Кубер-Педі має бетонну смугу 1427 м і пальне."
+      }
+    },
+    {
+      "from": "YCBP",
+      "to": "YBBO",
+      "via": [{ "airport": "YIGR", "action": "low-pass", "lat": -29.6278, "lon": 134.7877 }],
+      "briefing": {
+        "en": "**Leg 18 — Ingomar and Bon Bon.** South of Coober Pedy the highway crosses the Dog Fence, a barrier more than 5,000 km long built to keep dingoes out of the sheep country of the south. Beyond it the land is flat gibber and saltbush with scattered stations such as Ingomar, and to the west the great dry lakes of the interior shine on the horizon. Bon Bon is a former sheep station beside the highway, now managed as a nature reserve to restore the native vegetation; its strip lies near the old homestead.\n\n*Navigation:* follow the Stuart Highway south at 3,500 ft and make a low pass at Ingomar only if the strip is clear. Continue south-east along the highway to Bon Bon. The strip is 1,316 m of gravel; ask permission, check the surface from overhead and watch for kangaroos and emus.",
+        "uk": "**Етап 18 — Інгомар і Бон-Бон.** На південь від Кубер-Педі шосе перетинає Собачий паркан — загороду завдовжки понад 5000 км, збудовану, щоб не пускати дінго до вівчарських країв на півдні. За ним — рівна кам'яниста земля й лобода із розкиданими станціями на кшталт Інгомара, а на заході на обрії блищать великі висохлі озера внутрішніх районів. Бон-Бон — колишня вівчарська станція біля шосе, яку тепер ведуть як заповідник, щоб відновити місцеву рослинність; її смуга лежить біля старої садиби.\n\n*Навігація:* ідіть шосе Стюарта на південь на 3500 футах; низький проліт в Інгомарі — лише коли смуга вільна. Продовжуйте на південний схід уздовж шосе до Бон-Бона. Смуга — 1316 м гравію; попросіть дозволу, перевірте покриття згори й стережіться кенгуру та ему."
+      }
+    },
+    {
+      "from": "YBBO",
+      "to": "YPWR",
+      "via": [
+        {
+          "name": { "en": "Glendambo", "uk": "Глендамбо" },
+          "lat": -30.97,
+          "lon": 135.75
+        },
+        {
+          "name": { "en": "Lake Hart", "uk": "Озеро Гарт" },
+          "lat": -31.17,
+          "lon": 136.4
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Glendambo, Lake Hart and Woomera.** Glendambo is a roadhouse in the sheep country north of the Gawler Ranges. East of it the highway and the transcontinental railway run beside Lake Hart, a salt lake whose white crust stretches to the horizon. Woomera was founded in 1947 as the base of a joint British and Australian rocket range, the largest land range of its kind; Blue Streak and Europa rockets flew from here, and on 29 November 1967 the WRESAT satellite was launched, making Australia one of the first countries to put a satellite into orbit from its own territory. The town keeps a heritage centre and a park of rockets and aircraft.\n\n*Navigation:* follow the Stuart Highway south-east at 3,500 ft past Glendambo and along the northern shore of Lake Hart. Woomera lies inside a prohibited area with restricted airspace: check that the restrictions are not active, obtain any permission required and follow ATC instructions. Woomera has a 2,381 m sealed runway.",
+        "uk": "**Етап 19 — Глендамбо, озеро Гарт і Вумера.** Глендамбо — заправка у вівчарському краї на північ від хребтів Гоулер. На схід від неї шосе й трансконтинентальна залізниця тягнуться вздовж озера Гарт — солоного озера, біла кірка якого сягає обрію. Вумеру заснували 1947 року як базу спільного британсько-австралійського ракетного полігона, найбільшого наземного полігона такого роду; звідси літали ракети Blue Streak і Europa, а 29 листопада 1967 року тут запустили супутник WRESAT, і Австралія стала однією з перших країн, що вивели супутник на орбіту зі своєї території. У містечку є музей історії й парк ракет і літаків.\n\n*Навігація:* ідіть шосе Стюарта на південний схід на 3500 футах повз Глендамбо й уздовж північного берега озера Гарт. Вумера лежить у забороненій зоні з обмеженим повітряним простором: перевірте, що обмеження не діють, отримайте потрібний дозвіл і виконуйте вказівки диспетчера. Вумера має бетонну смугу 2381 м."
+      }
+    },
+    {
+      "from": "YPWR",
+      "to": "YPAG",
+      "via": [
+        {
+          "name": { "en": "Pimba", "uk": "Пімба" },
+          "lat": -31.255,
+          "lon": 136.802
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Pimba to Port Augusta.** At Pimba, a small roadside settlement on the railway, the road from Woomera rejoins the Stuart Highway. To the east lies the long salt bed of Lake Torrens, and the highway runs south across gibber and saltbush plains towards the ranges. Then the dark line of the Flinders Ranges appears on the left, and the land drops to the head of Spencer Gulf, where Port Augusta stands at the crossroads of the routes to Darwin, Perth and Sydney. Here the Stuart Highway ends, about 2,700 km from Darwin.\n\n*Navigation:* leave the Woomera area to the south as cleared, pick up the highway at Pimba and follow it south-south-east at 3,500 ft with Lake Torrens to the left. Keep at least 1,500 ft above Port Augusta. The airport, west of the town, has a 1,653 m sealed runway; expect strong winds funnelling down the gulf.",
+        "uk": "**Етап 20 — Пімба до Порт-Огасти.** У Пімбі, невеликому придорожньому поселенні на залізниці, дорога з Вумери знову сходиться з шосе Стюарта. На схід лежить довге солоне дно озера Торренс, а шосе йде на південь кам'янистими рівнинами й лободою до гір. Потім ліворуч з'являється темна лінія хребтів Фліндерс, і земля спускається до верхів'я затоки Спенсер, де Порт-Огаста стоїть на перехресті шляхів до Дарвіна, Перта й Сіднея. Тут шосе Стюарта закінчується, близько 2700 км від Дарвіна.\n\n*Навігація:* виходьте з району Вумери на південь за дозволом, беріть шосе біля Пімби й ідіть ним на південь-південний схід на 3500 футах, тримаючи озеро Торренс ліворуч. Над Порт-Огастою тримайтеся щонайменше 1500 футів. Аеропорт на захід від міста має бетонну смугу 1653 м; зважайте на сильні вітри, що дмуть уздовж затоки."
+      }
+    },
+    {
+      "from": "YPAG",
+      "to": "YPIR",
+      "via": [
+        {
+          "name": { "en": "Port Germein", "uk": "Порт-Джермейн" },
+          "lat": -33.022,
+          "lon": 138.0
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Along Spencer Gulf to Port Pirie.** From Port Augusta the road to Adelaide follows the eastern shore of Spencer Gulf, with the southern Flinders Ranges rising close on the left, among them Mount Remarkable. Port Germein, a small grain port of the nineteenth century, still has its long wooden jetty reaching far out over the shallow water to where the sailing ships once loaded wheat. Port Pirie, further south, is an industrial town whose smelter stacks are visible from a long way off.\n\n*Navigation:* follow the coast south at 2,500 ft, keeping the ranges to the left and staying at least 1,500 ft above the towns. Pass Port Germein and its jetty and continue to Port Pirie. The airfield, south of the town, has a 1,093 m gravel runway.",
+        "uk": "**Етап 21 — Уздовж затоки Спенсер до Порт-Пірі.** Від Порт-Огасти дорога до Аделаїди йде східним берегом затоки Спенсер, а ліворуч близько здіймаються південні хребти Фліндерс, серед них гора Ремаркабл. Порт-Джермейн, невеликий зерновий порт XIX століття, досі має довгий дерев'яний пірс, що тягнеться далеко над мілководдям туди, де колись вітрильники вантажили пшеницю. Порт-Пірі, південніше, — промислове місто, труби його металургійного заводу видно здалеку.\n\n*Навігація:* ідіть уздовж узбережжя на південь на 2500 футах, тримаючи хребти ліворуч і щонайменше 1500 футів над містами. Пройдіть Порт-Джермейн із його пірсом і продовжуйте до Порт-Пірі. Аеродром на південь від міста має гравійну смугу 1093 м."
+      }
+    },
+    {
+      "from": "YPIR",
+      "to": "YPPF",
+      "via": [
+        {
+          "name": { "en": "Port Wakefield", "uk": "Порт-Вейкфілд" },
+          "lat": -34.185,
+          "lon": 138.145
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Port Wakefield to Adelaide.** The last leg crosses the wheat and barley country of the mid-north to Port Wakefield at the head of Gulf St Vincent, then follows the low mangrove and samphire shore south towards Adelaide, with the Mount Lofty Ranges on the left. Adelaide is the home city of Ross and Keith Smith; their Vickers Vimy, the aircraft of the first flight from England to Australia, which landed in Darwin at the start of this tour, is kept in a memorial building at Adelaide Airport. Parafield, north of the city, has been a centre of flight training for generations.\n\n*Navigation:* follow the highway south-east at 2,500 ft to Port Wakefield, then the coast towards Adelaide. Stay below the Adelaide control area steps and clear of the Edinburgh military zone; contact Parafield in good time. Parafield has a 1,350 m sealed runway and busy training traffic.",
+        "uk": "**Етап 22 — Порт-Вейкфілд до Аделаїди.** Останній етап перетинає пшеничні й ячмінні поля середньої півночі до Порт-Вейкфілда у верхів'ї затоки Сент-Вінсент, а тоді йде на південь низьким узбережжям із манграми й солеросом до Аделаїди, з хребтами Маунт-Лофті ліворуч. Аделаїда — рідне місто Росса й Кіта Смітів; їхній Vickers Vimy, літак першого перельоту з Англії до Австралії, що сів у Дарвіні на початку цього туру, зберігається в меморіальному павільйоні аеропорту Аделаїди. Парафілд на північ від міста вже кілька поколінь є центром льотного навчання.\n\n*Навігація:* ідіть шосе на південний схід на 2500 футах до Порт-Вейкфілда, далі узбережжям до Аделаїди. Тримайтеся нижче східців контрольованого району Аделаїди й поза військовою зоною Единбурга; завчасно викличте Парафілд. Парафілд має бетонну смугу 1350 м і інтенсивний навчальний рух."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daly_Waters_Airfield",
+    "https://northernterritory.com/katherine-and-surrounds/see-and-do/daly-waters-aviation-complex",
+    "https://adb.anu.edu.au/biography/connellan-edward-john-eddie-12341",
+    "https://nt.gov.au/leisure/arts-culture-heritage/museums-galleries-art-centres/alice-springs/central-australian-aviation-museum"
+  ]
+}

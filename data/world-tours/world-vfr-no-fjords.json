@@ -1,0 +1,225 @@
+{
+  "id": "world-vfr-no-fjords",
+  "countries": ["NO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Norway: The Fjords from Bergen to Lofoten",
+    "uk": "Норвегія: фіорди від Бергена до Лофотенів"
+  },
+  "summary": {
+    "en": "Ten legs up the west coast from Bergen to Svolvær: the Hardangerfjord, Vøringsfossen, the Nærøyfjord and the Sognefjord, Hornelen, the Geirangerfjord, Kristiansund, Torghatten and Vega, the Svartisen glacier, the Vestfjorden crossing and the Lofoten wall.",
+    "uk": "Десять етапів західним узбережжям від Бергена до Сволвера: Гардангер-фіорд, Ворінгфоссен, Нерейфіорд і Согнефіорд, Горнелен, Ґейранґер-фіорд, Крістіансунн, Торґгаттен і Вега, льодовик Свартісен, переліт через Вестфіорд і стіна Лофотенів."
+  },
+  "story": {
+    "en": "Norway's west coast is cut by fjords that reach a hundred miles and more into the mountains, and seen from a light aircraft they are among the finest landscapes in Europe. This tour follows them north from Bergen, the old Hanseatic port, to the Lofoten Islands, in ten legs of fjord and coastal flying.\n\nThe first legs go deep inland: up the Hardangerfjord to the Vøringsfossen falls, across the edge of the Hardangervidda plateau and down the narrow Nærøyfjord into the Sognefjord, the longest and deepest fjord in the country. Then the route works north past the sea cliff of Hornelen and the island of Selja, over the Hjørundfjord and the Geirangerfjord, through the waterfalls of Eikesdalen and Sunndalen, and out to the coast at Kristiansund. North of Trondheimsleia it follows the low skerries of Fosen, Vikna and Helgeland: Torghatten with the hole through its summit, the Vega islands, the Svartisen glacier just north of the Arctic Circle. The last legs cross the Vestfjorden from Bodø to the outer islands of Røst and run up the jagged wall of Lofoten to Svolvær.\n\nAviation came late to this coast and shaped it more than almost anywhere. Its first great moment was the North Sea crossing of Tryggve Gran, who flew from Cruden Bay in Scotland to Jæren, south of Bergen, on 30 July 1914. Widerøe, founded in 1934, flew seaplanes and small aircraft along the coast for decades, and on 30 June 1968 it opened the network of short-runway regional airports with de Havilland Canada Twin Otters; most of the small airfields on this tour were built for that network in the following years. In Bodø the Norwegian Aviation Museum tells the whole story.\n\nExpect steep terrain, sudden cloud and strong winds funnelled by the fjords. Each briefing gives a suggested altitude; fly the mountain legs only in good weather.",
+    "uk": "Західне узбережжя Норвегії розрізають фіорди, що на сотню миль і більше заходять у гори, і з легкомоторного літака це одні з найкращих краєвидів Європи. Тур іде ними на північ від Бергена, давнього ганзейського порту, до Лофотенських островів — десять етапів над фіордами й узбережжям.\n\nПерші етапи заходять далеко вглиб суходолу: угору Гардангер-фіордом до водоспаду Ворінгфоссен, через край плато Гардангервідда і вниз вузьким Нерейфіордом до Согнефіорду — найдовшого й найглибшого фіорду країни. Далі маршрут прямує на північ повз морську скелю Горнелен і острів Селья, над Х'єрундфіордом і Ґейранґер-фіордом, повз водоспади долин Ейксдал і Сунндал, і виходить до моря біля Крістіансунна. На північ від Тронгеймслеї він іде над низькими шхерами Фосена, Вікни й Гельгеланну: Торґгаттен із наскрізною дірою у вершині, острови Вега, льодовик Свартісен одразу за Полярним колом. Останні етапи перетинають Вестфіорд від Буде до зовнішніх островів Рест і тягнуться вздовж зубчастої стіни Лофотенів до Сволвера.\n\nАвіація прийшла на це узбережжя пізно, але змінила його більше, ніж будь-де. Її першою великою подією став переліт Тр'югве Ґрана через Північне море: 30 липня 1914 року він долетів із Круден-Бею в Шотландії до Єрена, на південь від Бергена. Widerøe, заснована 1934 року, десятиліттями літала вздовж узбережжя на гідролітаках і малих літаках, а 30 червня 1968 року відкрила мережу регіональних аеропортів із короткими смугами, на яких працювали канадські Twin Otter; більшість малих аеродромів цього туру збудували для тієї мережі в наступні роки. У Буде всю цю історію розповідає Норвезький авіаційний музей.\n\nГотуйтеся до крутого рельєфу, раптової хмарності й сильного вітру, який фіорди спрямовують і підсилюють. У кожному брифінгу вказано рекомендовану висоту; гірські етапи летіть лише в добру погоду."
+  },
+  "legs": [
+    {
+      "from": "ENBR",
+      "to": "ENDI",
+      "via": [
+        {
+          "name": { "en": "Bryggen, Bergen", "uk": "Брюґґен, Берген" },
+          "lat": 60.3975,
+          "lon": 5.3233
+        },
+        {
+          "name": { "en": "Hardangerfjord at Utne", "uk": "Гардангер-фіорд біля Утне" },
+          "lat": 60.4167,
+          "lon": 6.6
+        },
+        {
+          "name": { "en": "Vøringsfossen", "uk": "Водоспад Ворінгфоссен" },
+          "lat": 60.4269,
+          "lon": 7.2511,
+          "q": "Q38588"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Bergen and the Hardangerfjord.** From Flesland the route passes over Bergen, where the gabled wooden warehouses of Bryggen, the old Hanseatic wharf, line the harbour below Mount Fløyen; they are a World Heritage Site. East of the city it crosses the hills to the Hardangerfjord, one of the longest fjords in Norway, famous for the orchards that blossom along its shores in May, with the Folgefonna glacier on the heights to the south. At Utne the fjord divides; the route follows the Eidfjord arm to its end, where Vøringsfossen drops about 180 m from the edge of the Hardangervidda plateau into the Måbø valley.\n\n*Navigation:* depart Flesland north to Bergen as cleared by Bergen approach, then east over the hills to the Hardangerfjord and along it past Utne to Eidfjord. Climb out of the fjord beside Vøringsfossen onto the plateau and continue east to Dagali. Cruise 2,500 ft in the fjord, 6,500 ft over the plateau. Dagali lies at about 2,600 ft with a paved runway of about 1,080 m.",
+        "uk": "**Етап 1 — Берген і Гардангер-фіорд.** Із Флесланна маршрут проходить над Бергеном, де дерев'яні склади з гостроверхими фасадами на Брюґґені, давній ганзейській пристані, вишикувалися вздовж гавані під горою Флеєн; вони внесені до списку Світової спадщини. На схід від міста маршрут перетинає пагорби до Гардангер-фіорду — одного з найдовших фіордів Норвегії, відомого садами, що квітнуть на його берегах у травні, — з льодовиком Фолгефонна на висотах на півдні. Біля Утне фіорд розгалужується; маршрут іде рукавом Ейдфіорд до самого кінця, де Ворінгфоссен падає приблизно на 180 м із краю плато Гардангервідда в долину Мобе.\n\n*Навігація:* вилітайте з Флесланна на північ до Бергена за дозволом диспетчера підходу Бергена, далі на схід над пагорбами до Гардангер-фіорду і вздовж нього повз Утне до Ейдфіорду. Набирайте висоту з фіорду поряд із Ворінгфоссеном на плато й ідіть на схід до Даґалі. Крейсерська висота 2500 футів у фіорді, 6500 футів над плато. Даґалі лежить на висоті близько 2600 футів, бетонна смуга близько 1080 м."
+      }
+    },
+    {
+      "from": "ENDI",
+      "to": "ENBL",
+      "via": [
+        {
+          "name": { "en": "Flåm and the Aurlandsfjord", "uk": "Флом і Аурланнсфіорд" },
+          "lat": 60.86,
+          "lon": 7.1119
+        },
+        {
+          "name": { "en": "Nærøyfjord", "uk": "Нерейфіорд" },
+          "lat": 60.9436,
+          "lon": 6.9314
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Nærøyfjord and the Sognefjord.** North-west of Dagali the route crosses the high mountains around Hallingskarvet and drops into the valley of Flåm, where the Flåm Railway climbs from the fjord to Myrdal on one of the steepest standard-gauge lines in the world. From the head of the Aurlandsfjord you fly out to the Nærøyfjord, only a few hundred metres wide between walls more than 1,000 m high; together with the Geirangerfjord it has been a World Heritage Site since 2005. Both open into the Sognefjord, the longest and deepest fjord in Norway, which the route follows west towards the coast before turning north to Førde.\n\n*Navigation:* north-west from Dagali, giving the Hallingskarvet ridge a wide berth, to Flåm; descend along the Aurlandsfjord, turn into the Nærøyfjord, then follow the Sognefjord west and cross the hills north to Førde. Cruise 7,500 ft over the mountains, 3,000 ft in the fjords. Bringeland lies on a ridge above Førde with a paved runway of about 1,100 m; expect turbulence in a westerly wind.",
+        "uk": "**Етап 2 — Нерейфіорд і Согнефіорд.** На північний захід від Даґалі маршрут перетинає високі гори довкола Галлінгскарве й спускається в долину Флому, де Фломська залізниця піднімається від фіорду до Мюрдала однією з найкрутіших ширококолійних ліній світу. Від вершини Аурланнсфіорду ви летите до Нерейфіорду — лише кілька сотень метрів завширшки між стінами понад 1000 м заввишки; разом із Ґейранґер-фіордом він з 2005 року є пам'яткою Світової спадщини. Обидва виходять у Согнефіорд, найдовший і найглибший фіорд Норвегії, і маршрут іде ним на захід до узбережжя, а тоді повертає на північ до Ферде.\n\n*Навігація:* з Даґалі на північний захід, далеко оминаючи хребет Галлінгскарве, до Флому; знижуйтеся над Аурланнсфіордом, поверніть у Нерейфіорд, далі йдіть Согнефіордом на захід і перетніть пагорби на північ до Ферде. Крейсерська висота 7500 футів над горами, 3000 футів у фіордах. Брінгеланн лежить на гребені над Ферде, бетонна смуга близько 1100 м; при західному вітрі чекайте турбулентності."
+      }
+    },
+    {
+      "from": "ENBL",
+      "to": "ENOV",
+      "via": [
+        {
+          "name": { "en": "Hornelen", "uk": "Скеля Горнелен" },
+          "lat": 61.8417,
+          "lon": 5.2472,
+          "q": "Q1780789"
+        },
+        {
+          "name": { "en": "Selja island", "uk": "Острів Селья" },
+          "lat": 62.0487,
+          "lon": 5.2952
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Hornelen and Selja.** North of Førde the route reaches the outer coast. On the island of Bremangerlandet, Hornelen rises about 860 m almost straight out of the sea, one of the highest sea cliffs in Europe. Across the mouth of the Nordfjord lies the small island of Selja, with the ruins of a medieval Benedictine monastery and the cave linked with the legend of St Sunniva; beyond it the Stad peninsula juts into one of the roughest sea areas of the Norwegian coast. From there the route turns inland over the islands of Sunnmøre to Ørsta and Volda.\n\n*Navigation:* north-west from Førde to the coast, pass Hornelen on its seaward side at a safe distance, cross the mouth of the Nordfjord to Selja, then north-east to Ørsta-Volda. Cruise 2,500 ft along the coast and at least 1,000 ft above the ridges inland. Ørsta-Volda Hovden lies by the fjord with a paved runway of about 1,070 m and high ground close by.",
+        "uk": "**Етап 3 — Горнелен і Селья.** На північ від Ферде маршрут виходить до зовнішнього узбережжя. На острові Бремангерланне Горнелен здіймається приблизно на 860 м майже прямо з моря — одна з найвищих морських скель Європи. Через гирло Нурфіорду лежить острівець Селья з руїнами середньовічного бенедиктинського монастиря й печерою, пов'язаною з легендою про святу Сунніву; за ним півострів Стад врізається в одну з найнебезпечніших морських акваторій норвезького узбережжя. Звідти маршрут повертає вглиб суходолу над островами Суннмере до Ерсти й Вольди.\n\n*Навігація:* з Ферде на північний захід до узбережжя, пройдіть Горнелен з боку моря на безпечній відстані, перетніть гирло Нурфіорду до Сельї, тоді на північний схід до Ерсти-Вольди. Крейсерська висота 2500 футів над узбережжям і не менше 1000 футів над хребтами вглибині. Аеродром Ерста-Вольда Говден лежить біля фіорду, бетонна смуга близько 1070 м, поруч високий рельєф."
+      }
+    },
+    {
+      "from": "ENOV",
+      "to": "ENSU",
+      "via": [
+        {
+          "name": { "en": "Geirangerfjord", "uk": "Ґейранґер-фіорд" },
+          "lat": 62.0944,
+          "lon": 7.0806
+        },
+        {
+          "name": { "en": "Mardalsfossen", "uk": "Водоспад Мардалсфоссен" },
+          "lat": 62.4714,
+          "lon": 8.1199,
+          "q": "Q1471951"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Geirangerfjord and Mardalsfossen.** East of Ørsta the route crosses the Hjørundfjord, where the peaks of the Sunnmøre Alps rise straight from the water, and reaches the Geirangerfjord. Its steep walls carry the waterfalls of the Seven Sisters and, opposite them, the Suitor, with old mountain farms clinging to ledges high above the fjord. North-east the route crosses the high plateau into Eikesdalen, where Mardalsfossen falls in two great steps down the valley wall, one of the tallest waterfalls in Europe; today it is regulated for hydropower and runs freely only in summer. Beyond the next ridge lies Sunndalen and the strip at Vinnu.\n\n*Navigation:* east from Ørsta-Volda over the Hjørundfjord to the Geirangerfjord, then north-east over the mountains to Eikesdalen and Mardalsfossen, and over the last ridge into Sunndalen. Cruise 7,500 ft over the mountains; the peaks reach more than 6,000 ft. Vinnu is a soft strip of about 600 m deep in the valley below Vinnufossen: fly the valley first, check the wind and plan the approach early.",
+        "uk": "**Етап 4 — Ґейранґер-фіорд і Мардалсфоссен.** На схід від Ерсти маршрут перетинає Х'єрундфіорд, де вершини Суннмерських Альп здіймаються просто з води, і виходить до Ґейранґер-фіорду. На його стрімких стінах — водоспади «Сім сестер», а навпроти них — «Наречений», і старі гірські хутори, що чіпляються за уступи високо над фіордом. На північний схід маршрут перетинає високе плато до долини Ейксдал, де Мардалсфоссен двома великими уступами падає зі стіни долини — один із найвищих водоспадів Європи; сьогодні його вода йде на гідроенергетику, і вільно він тече лише влітку. За наступним хребтом лежить долина Сунндал і смуга у Вінну.\n\n*Навігація:* з Ерсти-Вольди на схід над Х'єрундфіордом до Ґейранґер-фіорду, тоді на північний схід над горами до Ейксдала й Мардалсфоссена, і через останній хребет у Сунндал. Крейсерська висота 7500 футів над горами; вершини тут вищі за 6000 футів. Вінну — ґрунтова смуга близько 600 м глибоко в долині під водоспадом Віннуфоссен: спершу пролетіть долиною, перевірте вітер і плануйте заходження заздалегідь."
+      }
+    },
+    {
+      "from": "ENSU",
+      "to": "ENFA",
+      "via": [
+        {
+          "name": { "en": "Sunndalsfjord", "uk": "Сунндалсфіорд" },
+          "lat": 62.7889,
+          "lon": 8.3285
+        },
+        {
+          "name": { "en": "Kristiansund", "uk": "Крістіансунн" },
+          "lat": 63.1105,
+          "lon": 7.728
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Sunndalsfjord and Kristiansund.** Above the strip at Vinnu, Vinnufossen tumbles down the valley side, often counted among the tallest waterfalls in Europe. The route follows the Sunndalsfjord out of the mountains, past Sunndalsøra and its aluminium works, and through the widening fjords to the open coast. Kristiansund is built on several islands around a sheltered harbour; for centuries it lived on klippfisk, salted and dried cod sent to Spain and Portugal. The Atlantic Ocean Road lies a few miles to the west. North of the town the route crosses the open water of Trondheimsleia to the low, rocky islands of Hitra and Frøya.\n\n*Navigation:* climb out of Sunndalen along the fjord, follow the fjords north-west to Kristiansund, then north-east over the sea to Frøya. Cruise 3,500 ft in the fjord, 2,000 ft over the sea, at least 1,500 ft above Kristiansund. Frøya Flatval has a paved runway of about 800 m on flat, exposed terrain; expect crosswinds.",
+        "uk": "**Етап 5 — Сунндалсфіорд і Крістіансунн.** Над смугою у Вінну зі схилу долини спадає Віннуфоссен, який часто зараховують до найвищих водоспадів Європи. Маршрут іде Сунндалсфіордом із гір, повз Сунндалсеру з її алюмінієвим заводом, і крізь дедалі ширші фіорди до відкритого моря. Крістіансунн збудований на кількох островах довкола захищеної гавані; століттями він жив із клипфіску — соленої й сушеної тріски, яку везли до Іспанії та Португалії. Атлантична дорога — за кілька миль на захід. На північ від міста маршрут перетинає відкриту воду Тронгеймслеї до низьких скелястих островів Гітра й Фрея.\n\n*Навігація:* набирайте висоту з Сунндала вздовж фіорду, йдіть фіордами на північний захід до Крістіансунна, тоді на північний схід над морем до Фреї. Крейсерська висота 3500 футів у фіорді, 2000 футів над морем, не нижче 1500 футів над Крістіансунном. Фрея Флатвал має бетонну смугу близько 800 м на пласкій відкритій місцевості; чекайте бокового вітру."
+      }
+    },
+    {
+      "from": "ENFA",
+      "to": "ENRM",
+      "via": [
+        {
+          "name": { "en": "Jøa", "uk": "Острів Єа" },
+          "lat": 64.6481,
+          "lon": 11.2096,
+          "q": "Q1789866"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Fosen and Jøa.** From Frøya the route runs north-east along the outer coast of the Fosen peninsula, past the mouth of the Trondheimsfjord and countless skerries, lighthouses and small fishing harbours. The mountains here are lower and rounder than in the south, and the coast breaks up into a maze of islands and sounds. Jøa, an island at the mouth of the Namsen fjords, was the home of the novelist Olav Duun, who set his great family chronicle on these islands. Just north lies the Vikna archipelago and its main town, Rørvik.\n\n*Navigation:* north-east along the coast of Fosen, staying over the islands and sounds, to Jøa, then north to Rørvik. Cruise 2,000 ft, at least 1,500 ft above the villages. Stay clear of the military airspace around Ørland to the east unless cleared. Rørvik Ryum has a paved runway of about 950 m, exposed to the sea wind.",
+        "uk": "**Етап 6 — Фосен і Єа.** Із Фреї маршрут іде на північний схід уздовж зовнішнього узбережжя півострова Фосен, повз гирло Тронгейм-фіорду й безліч шхер, маяків і маленьких рибальських гаваней. Гори тут нижчі й округліші, ніж на півдні, а берег розсипається на лабіринт островів і проток. Єа, острів біля входу до фіордів Намсена, був домом письменника Улава Дууна, який розгорнув на цих островах свою велику родинну хроніку. Одразу на північ — архіпелаг Вікна і його головне містечко Рервік.\n\n*Навігація:* на північний схід уздовж узбережжя Фосена, над островами й протоками, до Єа, тоді на північ до Рервіка. Крейсерська висота 2000 футів, не нижче 1500 футів над селищами. Без дозволу тримайтеся осторонь військового повітряного простору довкола Ерланна на сході. Рервік Рюум має бетонну смугу близько 950 м, відкриту морському вітру."
+      }
+    },
+    {
+      "from": "ENRM",
+      "to": "ENST",
+      "via": [
+        {
+          "name": { "en": "Torghatten", "uk": "Гора Торґгаттен" },
+          "lat": 65.3983,
+          "lon": 12.0897
+        },
+        {
+          "name": { "en": "Vega Archipelago", "uk": "Архіпелаг Вега" },
+          "lat": 65.6333,
+          "lon": 11.9
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Torghatten and Vega.** North of Vikna the coast of Helgeland begins, a strip of thousands of islands in front of a wall of mountains. Near Brønnøysund stands Torghatten, a hill shaped like a hat with a natural tunnel about 160 m long right through it; in good light you can see the sky through the hole. North-west lie the Vega islands, a World Heritage Site since 2004 for the way of life of their fishing and farming people and their tradition of gathering eider down from nesting ducks. Beyond them, Sandnessjøen sits on the island of Alsta beneath the seven peaks of the Seven Sisters.\n\n*Navigation:* north-east from Rørvik along the coast to Torghatten, pass it on the seaward side, then north over the islands of Vega and north-east to Sandnessjøen. Cruise 2,000 ft over the islands. Sandnessjøen Stokka has a paved runway of about 1,400 m, with the Seven Sisters range close to the east.",
+        "uk": "**Етап 7 — Торґгаттен і Вега.** На північ від Вікни починається узбережжя Гельгеланну — смуга з тисяч островів перед стіною гір. Біля Бреннейсунна стоїть Торґгаттен, гора у формі капелюха з природним тунелем близько 160 м завдовжки наскрізь; при доброму світлі крізь діру видно небо. На північному заході лежать острови Вега, пам'ятка Світової спадщини з 2004 року завдяки способу життя їхніх рибалок і хліборобів і давній традиції збирати гагачий пух із гнізд качок. За ними Саннессьєн стоїть на острові Алста під сімома вершинами гір Сім сестер.\n\n*Навігація:* з Рервіка на північний схід уздовж узбережжя до Торґгаттена, пройдіть його з боку моря, далі на північ над островами Веги й на північний схід до Саннессьєна. Крейсерська висота 2000 футів над островами. Саннессьєн Стокка має бетонну смугу близько 1400 м, а одразу на схід — хребет Сім сестер."
+      }
+    },
+    {
+      "from": "ENST",
+      "to": "ENBO",
+      "via": [
+        {
+          "name": { "en": "Lovund", "uk": "Острів Ловунн" },
+          "lat": 66.3688,
+          "lon": 12.3649
+        },
+        {
+          "name": { "en": "Engabreen, Svartisen", "uk": "Енгабреен, льодовик Свартісен" },
+          "lat": 66.6824,
+          "lon": 13.7708
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Lovund, the Arctic Circle and Svartisen.** The route runs north over the outer islands of Helgeland. Lovund is a steep island known for its colony of puffins, which return to its cliffs every spring. A little further on you cross the Arctic Circle, at about 66°34′ N. Inland, Engabreen, an arm of Svartisen, the second-largest glacier in mainland Norway, flows down towards the Holandsfjord, reaching lower than almost any other glacier in mainland Europe. North of it the coast leads past the Saltfjord to Bodø, home of the Norwegian Aviation Museum and a major air force base.\n\n*Navigation:* north from Sandnessjøen over the islands to Lovund, then north-east across the Arctic Circle to the Holandsfjord and Engabreen, and north along the coast to Bodø. Cruise 2,500 ft over the sea, 4,500 ft near the glacier. Bodø is a busy civil and military airport with a long paved runway; call Bodø approach early.",
+        "uk": "**Етап 8 — Ловунн, Полярне коло і Свартісен.** Маршрут іде на північ над зовнішніми островами Гельгеланну. Ловунн — стрімкий острів, відомий колонією тупиків, які щовесни повертаються на його скелі. Трохи далі ви перетинаєте Полярне коло, приблизно на 66°34′ пн. ш. Углибині суходолу Енгабреен, рукав Свартісена, другого за величиною льодовика материкової Норвегії, спускається до Голандсфіорду і сягає нижче, ніж майже будь-який інший льодовик материкової Європи. На північ від нього узбережжя веде повз Салтфіорд до Буде, де розташовані Норвезький авіаційний музей і велика база військово-повітряних сил.\n\n*Навігація:* із Саннессьєна на північ над островами до Ловунна, тоді на північний схід через Полярне коло до Голандсфіорду й Енгабреена, і на північ уздовж узбережжя до Буде. Крейсерська висота 2500 футів над морем, 4500 футів біля льодовика. Буде — завантажений цивільний і військовий аеропорт із довгою бетонною смугою; заздалегідь виходьте на зв'язок із диспетчером підходу Буде."
+      }
+    },
+    {
+      "from": "ENBO",
+      "to": "ENRS",
+      "via": [
+        {
+          "name": { "en": "Værøy", "uk": "Острів Верей" },
+          "lat": 67.6778,
+          "lon": 12.664
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Across the Vestfjorden to Værøy and Røst.** West of Bodø the route crosses the Vestfjorden, the wide sound between the mainland and Lofoten. Værøy rises steeply from the sea with great bird cliffs; it had a short airstrip until 1990, when the airport was closed and replaced by a heliport. North of the island runs the Moskstraumen, the tidal current that inspired Edgar Allan Poe's *A Descent into the Maelström*. Røst, at the tip of the chain, is the opposite: hundreds of low, flat islets. In 1432 the Venetian merchant Pietro Querini was shipwrecked here and spent the winter with the islanders; he is often credited with bringing their dried stockfish to Venice.\n\n*Navigation:* west from Bodø across the open water of the Vestfjorden to Værøy, pass the island at a safe height above its cliffs, then south-west to Røst. Cruise 3,000 ft over the sea; carry life jackets and watch the weather, which changes fast out here. Røst has a paved runway of about 1,000 m, flat and exposed to the wind.",
+        "uk": "**Етап 9 — Через Вестфіорд до Верея й Реста.** На захід від Буде маршрут перетинає Вестфіорд — широку протоку між материком і Лофотенами. Верей круто здіймається з моря з великими пташиними скелями; до 1990 року тут була коротка смуга, а тоді аеропорт закрили й замінили вертодромом. На північ від острова тече Москстраумен — припливна течія, що надихнула Едгара Аллана По на оповідання «Низвергнення в Мальстрем». Рест на краю ланцюга — повна протилежність: сотні низьких пласких острівців. 1432 року тут зазнав корабельної аварії венеційський купець П'єтро Квіріні й перезимував з остров'янами; йому часто приписують, що він привіз їхню сушену тріску-стокфіск до Венеції.\n\n*Навігація:* з Буде на захід над відкритою водою Вестфіорду до Верея, пройдіть острів на безпечній висоті над скелями, тоді на південний захід до Реста. Крейсерська висота 3000 футів над морем; майте рятувальні жилети й стежте за погодою, що тут швидко змінюється. Рест має бетонну смугу близько 1000 м, пласку й відкриту вітру."
+      }
+    },
+    {
+      "from": "ENRS",
+      "to": "ENSH",
+      "via": [
+        {
+          "name": { "en": "Reine, Moskenesøya", "uk": "Рейне, острів Москенесея" },
+          "lat": 67.932,
+          "lon": 13.089
+        },
+        {
+          "name": { "en": "Henningsvær", "uk": "Геннінгсвер" },
+          "lat": 68.1529,
+          "lon": 14.2008
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Lofoten wall.** From Røst the route heads north-east to the jagged peaks of Moskenesøya. Reine, with its red fishermen's cabins on stilts at the foot of sheer mountains, is one of the best-known views in Norway. The route then follows the southern side of the Lofoten wall, past Flakstad and Vestvågøy, to Henningsvær, a fishing village spread over small islands joined by bridges. Behind it rises Vågakallen, and a few minutes on lies Svolvær, the main town of Lofoten, with the rock pinnacle of Svolværgeita above the harbour. The winter cod fishery along this shore has drawn boats from the whole coast for centuries.\n\n*Navigation:* north-east from Røst over the sea to Reine, then along the southern side of the islands past Leknes to Henningsvær and on to Svolvær. Cruise 2,500 ft, keeping clear of the steep walls, where wind can cause strong downdraughts. Svolvær Helle has a paved runway of about 800 m right by the sea: plan a careful approach in gusty winds.",
+        "uk": "**Етап 10 — Стіна Лофотенів.** Від Реста маршрут іде на північний схід до зубчастих вершин Москенесеї. Рейне з червоними рибальськими будиночками на палях біля підніжжя прямовисних гір — один із найвідоміших краєвидів Норвегії. Далі маршрут іде південною стороною стіни Лофотенів, повз Флакстад і Вествогею, до Геннінгсвера — рибальського селища на маленьких островах, з'єднаних мостами. За ним здіймається Вогакаллен, а за кілька хвилин — Сволвер, головне місто Лофотенів, зі скельним стовпом Сволвергейта над гаванню. Зимовий лов тріски біля цих берегів століттями збирав човни з усього узбережжя.\n\n*Навігація:* з Реста на північний схід над морем до Рейне, тоді південною стороною островів повз Лекнес до Геннінгсвера і далі до Сволвера. Крейсерська висота 2500 футів; тримайтеся осторонь стрімких стін, де вітер може давати сильні низхідні потоки. Сволвер Гелле має бетонну смугу близько 800 м біля самого моря: при поривчастому вітрі заходьте уважно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/STOLports_in_Norway",
+    "https://en.wikipedia.org/wiki/Wider%C3%B8e",
+    "https://en.wikipedia.org/wiki/Tryggve_Gran"
+  ]
+}

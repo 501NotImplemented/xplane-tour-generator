@@ -1,0 +1,286 @@
+{
+  "id": "world-vfr-nz-south-island",
+  "countries": ["NZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "New Zealand: Around the South Island",
+    "uk": "Нова Зеландія: довкола Південного острова"
+  },
+  "summary": {
+    "en": "Fifteen legs around the South Island from the heritage airfield of Omaka: Abel Tasman, the wild West Coast, the glaciers, the Fiordland coast to Milford Sound, Queenstown, the Southern Alps and Aoraki, the Canterbury Plains and Kaikōura.",
+    "uk": "П'ятнадцять етапів довкола Південного острова від історичного аеродрому Омака: Абель-Тасман, дике Західне узбережжя, льодовики, берег Фіордленду до Мілфорд-Саунду, Квінстаун, Південні Альпи й Аоракі, Кентерберійська рівнина й Кайкоура."
+  },
+  "story": {
+    "en": "This tour flies a loop around New Zealand's South Island, the other way round from the country's main tour: first west and south along the Tasman Sea, then back north through the high country and the plains on the eastern side of the Southern Alps.\n\nIt starts at Omaka near Blenheim, where a heritage centre keeps a large collection of First World War aircraft, and crosses to Nelson, from where Cook Strait Airways began flying to Blenheim and Wellington on 30 December 1935. After the golden beaches of Abel Tasman and the forests of Kahurangi, the route turns down the West Coast: the Pancake Rocks, Greymouth and Hokitika. From Hokitika, on 18 December 1934, Bert Mercer's Air Travel (NZ) flew its first scheduled service with a de Havilland Fox Moth, the beginning of New Zealand's first licensed airline; its aircraft served the isolated settlements of South Westland and often landed on riverbeds and beaches.\n\nSouth of the glaciers of Franz Josef and Fox, the coast leads past Haast and Martins Bay to Milford Sound, where the fiord opens between walls more than a thousand metres high. A crossing of the Main Divide brings you to Queenstown on Lake Wakatipu, then the Lindis Pass leads to Omarama, one of the world's great gliding sites, which hosted the World Gliding Championships in January 1995. Aoraki / Mount Cook rises at the head of Lake Pukaki; on its Tasman Glacier Harry Wigley landed a ski-equipped aircraft in 1955.\n\nThe last legs cross the Canterbury Plains, past Temuka, where the farmer Richard Pearse built a powered aeroplane in the early 1900s (the date and length of his first hop are still debated), and the Ashburton Aviation Museum, to Hanmer Springs and Kaikōura, and back inland to Omaka.\n\nThe West Coast and Fiordland are among the wettest places in the country: fly them only in settled weather, with a plan to turn back, and expect turbulence near the mountains.",
+    "uk": "Цей тур облітає Південний острів Нової Зеландії по колу, в напрямку, протилежному головному туру країни: спершу на захід і південь уздовж Тасманового моря, а потім назад на північ через нагір'я й рівнини на схід від Південних Альп.\n\nВін починається в Омаці біля Бленема, де історичний центр зберігає велику колекцію літаків Першої світової війни, і переходить до Нельсона, звідки 30 грудня 1935 року авіакомпанія Cook Strait Airways почала польоти до Бленема й Веллінгтона. Після золотих пляжів Абель-Тасмана й лісів Кахурангі маршрут повертає вниз Західним узбережжям: Млинцеві скелі, Греймут і Гокітіка. З Гокітіки 18 грудня 1934 року компанія Берта Мерсера Air Travel (NZ) виконала перший регулярний рейс на de Havilland Fox Moth — так почалася перша ліцензована авіакомпанія Нової Зеландії; її літаки обслуговували відрізані від світу поселення Південного Вестленду й часто сідали на річкові русла та пляжі.\n\nНа південь від льодовиків Франца-Йосифа й Фокс узбережжя веде повз Гааст і бухту Мартінс до Мілфорд-Саунду, де фіорд відкривається між стінами заввишки понад тисячу метрів. Переліт через Головний вододіл приводить до Квінстауна на озері Вакатіпу, а перевал Лінділ — до Омарами, одного з найкращих планерних районів світу, де в січні 1995 року відбувся чемпіонат світу з планерного спорту. Аоракі / гора Кука здіймається над верхів'ям озера Пукакі; на її льодовик Тасмана Гаррі Віглі 1955 року посадив літак на лижах.\n\nОстанні етапи перетинають Кентерберійську рівнину — повз Темуку, де фермер Річард Пірс на початку 1900-х збудував моторний літак (дата й довжина його першого підскоку досі дискусійні), і Ашбертонський авіамузей — до Гамнер-Спрінгс і Кайкоури, а звідти вглиб суходолу назад до Омаки.\n\nЗахідне узбережжя й Фіордленд — одні з найдощовіших місць країни: летіть ними лише в стійку погоду, з планом повернення, і чекайте турбулентності біля гір."
+  },
+  "legs": [
+    {
+      "from": "NZOM",
+      "to": "NZNS",
+      "via": [
+        {
+          "name": {
+            "en": "Havelock, head of Pelorus Sound",
+            "uk": "Гавелок, верхів'я затоки Пелорус"
+          },
+          "lat": -41.2817,
+          "lon": 173.7667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Pelorus Sound to Nelson.** Omaka is a grass aerodrome on the southern edge of Blenheim, among the vineyards of the Wairau Plain, and home of the Omaka Aviation Heritage Centre with its First World War aircraft. The route turns north-west over the Richmond Range to Havelock, a small town at the head of Pelorus Sound, one of the drowned valleys of the Marlborough Sounds. Beyond the forested ranges of the Bryant Range lies Tasman Bay and the city of Nelson. In December 1935 Cook Strait Airways opened its service from Nelson to Blenheim and Wellington with de Havilland Rapides.\n\n*Navigation:* depart Omaka clear of Woodbourne's control zone, follow the Wairau valley west, then the State Highway 6 valley north to Havelock. From there cross the Bryant Range and descend over Tasman Bay. Cruise 4,500 ft over the ranges, at least 1,500 ft above the towns. Nelson is a controlled aerodrome on the shore with a paved runway of about 1,350 m; contact the tower early.",
+        "uk": "**Етап 1 — затока Пелорус і Нельсон.** Омака — трав'яний аеродром на південному краю Бленема, серед виноградників рівнини Вайрау; тут розташований авіаційний історичний центр Омаки з літаками Першої світової війни. Маршрут повертає на північний захід через хребет Річмонд до Гавелока — містечка у верхів'ї затоки Пелорус, однієї з затоплених долин Марлборо-Саундс. За лісистим хребтом Браянт лежать затока Тасман і місто Нельсон. У грудні 1935 року Cook Strait Airways відкрила звідси рейси до Бленема й Веллінгтона на літаках de Havilland Rapide.\n\n*Навігація:* вилітайте з Омаки, оминаючи контрольовану зону Вудборна, йдіть долиною Вайрау на захід, а тоді долиною шосе №6 на північ до Гавелока. Звідти перетніть хребет Браянт і знижуйтеся над затокою Тасман. Крейсерська висота 4500 футів над хребтами, щонайменше 1500 футів над містами. Нельсон — контрольований аеродром на березі, смуга з твердим покриттям близько 1350 м; завчасно зв'яжіться з вежею."
+      }
+    },
+    {
+      "from": "NZNS",
+      "to": "NZTK",
+      "via": [
+        {
+          "name": { "en": "Split Apple Rock", "uk": "Скеля Розколоте Яблуко" },
+          "lat": -41.0067,
+          "lon": 173.0325
+        },
+        {
+          "name": {
+            "en": "Separation Point, Abel Tasman National Park",
+            "uk": "Мис Сепарейшн, національний парк Абель-Тасман"
+          },
+          "lat": -40.7833,
+          "lon": 172.9967
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Abel Tasman coast.** North of Nelson the route follows the western shore of Tasman Bay past Motueka to the Abel Tasman National Park, the smallest of New Zealand's national parks, named after the Dutch navigator who anchored in Golden Bay in December 1642. Its coast is a chain of golden beaches, granite headlands and tidal inlets; off Kaiteriteri sits Split Apple Rock, a granite boulder cleanly split in two. At Separation Point, the park's northern tip, the coast turns west into Golden Bay, and the Takaka valley opens between the marble hills.\n\n*Navigation:* leave Nelson's control zone to the west, follow the coast past Motueka and along the park shoreline to Separation Point, then turn south-west over Golden Bay to Takaka. Cruise 2,000 ft over the coast. Takaka is a small country aerodrome with a paved runway of about 820 m in a valley; mind the Takaka Hill ridge to the east on the approach.",
+        "uk": "**Етап 2 — узбережжя Абель-Тасман.** На північ від Нельсона маршрут іде західним берегом затоки Тасман повз Мотуеку до національного парку Абель-Тасман — найменшого в Новій Зеландії, названого на честь голландського мореплавця, що в грудні 1642 року став на якір у Золотій затоці. Його береги — низка золотих пляжів, гранітних мисів і припливних заток; біля Кайтерітері лежить скеля Розколоте Яблуко, гранітна брила, рівно розколота навпіл. Біля мису Сепарейшн, північного краю парку, берег повертає на захід у Золоту затоку, і між мармуровими пагорбами відкривається долина Такаки.\n\n*Навігація:* виходьте з контрольованої зони Нельсона на захід, ідіть уздовж берега повз Мотуеку й парком до мису Сепарейшн, тоді поверніть на південний захід через Золоту затоку до Такаки. Крейсерська висота 2000 футів над узбережжям. Такака — невеликий сільський аеродром у долині зі смугою з твердим покриттям близько 820 м; на заході на посадку зважайте на хребет Такака-Гілл на сході."
+      }
+    },
+    {
+      "from": "NZTK",
+      "to": "NZKM",
+      "via": [
+        {
+          "name": {
+            "en": "Heaphy River mouth, Kahurangi National Park",
+            "uk": "Гирло річки Гіфі, національний парк Кахурангі"
+          },
+          "lat": -40.9917,
+          "lon": 172.1083
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Kahurangi to Karamea.** From Golden Bay the route crosses the Kahurangi National Park, New Zealand's second largest, a wilderness of beech forest, tussock tops and limestone country with deep cave systems. The Heaphy Track, one of the country's Great Walks, runs from the Aorere valley across the Gouland Downs to the Tasman coast at the mouth of the Heaphy River, where nikau palms grow down to the surf. Southward along the wild coast lies Karamea, the last settlement at the northern end of the West Coast road.\n\n*Navigation:* climb out of Takaka to the west, follow the Aorere valley and cross the tops of the park towards the Heaphy mouth, then follow the coast south to Karamea. Cruise 6,500 ft over the park, where the ridges reach about 1,800 m; descend to 1,500 ft over the sea for the coast. Karamea has an unpaved runway of about 890 m close to the beach; expect crosswinds from the sea.",
+        "uk": "**Етап 3 — Кахурангі й Карамеа.** Від Золотої затоки маршрут перетинає національний парк Кахурангі, другий за величиною в Новій Зеландії, — пустку букових лісів, вкритих травою вершин і вапнякового краю з глибокими печерами. Стежка Гіфі, один із Великих маршрутів країни, веде з долини Аорере через рівнину Гоуленд-Даунс до берега Тасманового моря в гирлі річки Гіфі, де пальми нікау ростуть аж до прибою. На південь уздовж дикого берега лежить Карамеа — останнє поселення на північному кінці дороги Західного узбережжя.\n\n*Навігація:* набирайте висоту з Такаки на захід, ідіть долиною Аорере й перетніть вершини парку до гирла Гіфі, тоді вздовж берега на південь до Карамеа. Крейсерська висота 6500 футів над парком, де хребти сягають близько 1800 м; над морем уздовж берега знижуйтеся до 1500 футів. Карамеа має ґрунтову смугу близько 890 м біля пляжу; чекайте бокового вітру з моря."
+      }
+    },
+    {
+      "from": "NZKM",
+      "to": "NZGM",
+      "via": [
+        { "airport": "NZWS", "action": "low-pass", "lat": -41.7381, "lon": 171.5808 },
+        {
+          "name": { "en": "Pancake Rocks, Punakaiki", "uk": "Млинцеві скелі, Пунакаїкі" },
+          "lat": -42.1133,
+          "lon": 171.3267
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Westport and the Pancake Rocks.** South of Karamea the coast runs past the mouth of the Mokihinui River to Westport at the mouth of the Buller, a coal port since the nineteenth century, with the Denniston plateau and its old incline railway on the hills behind. Further south the Paparoa National Park comes down to the sea. At Punakaiki the limestone of Dolomite Point has weathered into the Pancake Rocks, stacked layers like piles of pancakes, with blowholes that spout at high tide. The coast then leads to Greymouth at the mouth of the Grey River.\n\n*Navigation:* follow the coastline south from Karamea, make a low pass at Westport's paved runway if traffic allows, then continue along the coast past Cape Foulwind to Punakaiki and Greymouth. Cruise 1,500 ft over the sea, keeping the Paparoa Range on your left. Greymouth has a paved runway of about 1,150 m just north of the town and the river mouth.",
+        "uk": "**Етап 4 — Вестпорт і Млинцеві скелі.** На південь від Карамеа берег тягнеться повз гирло річки Мокіхінуї до Вестпорта в гирлі Буллера — вугільного порту ще з XIX століття, з плато Деннісон і його старою похилою залізницею на пагорбах позаду. Далі на південь до моря спускається національний парк Папароа. У Пунакаїкі вапняк мису Доломіт вивітрився в Млинцеві скелі — шари, складені, мов стоси млинців, із гейзерами-продухами, що б'ють під час припливу. Далі берег веде до Греймута в гирлі річки Грей.\n\n*Навігація:* ідіть уздовж берега на південь від Карамеа, пройдіть низько над смугою Вестпорта, якщо дозволяє рух, і далі берегом повз мис Фаулвінд до Пунакаїкі й Греймута. Крейсерська висота 1500 футів над морем, хребет Папароа тримайте ліворуч. Греймут має смугу з твердим покриттям близько 1150 м одразу на північ від міста й гирла річки."
+      }
+    },
+    {
+      "from": "NZGM",
+      "to": "NZFJ",
+      "via": [
+        { "airport": "NZHK", "action": "low-pass", "lat": -42.7136, "lon": 170.9853 },
+        {
+          "name": { "en": "Lake Mapourika", "uk": "Озеро Мапоуріка" },
+          "lat": -43.3167,
+          "lon": 170.2,
+          "q": "Q1898689"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Hokitika and Westland.** The coast south of Greymouth is a narrow strip of farmland and rainforest between the Tasman Sea and the Southern Alps. Hokitika, a gold-rush town of the 1860s, is where New Zealand's airline history began: on 18 December 1934 Bert Mercer's Air Travel (NZ) flew its first scheduled service from here to South Westland with a de Havilland Fox Moth. Mercer's pilots carried mail, passengers and supplies to settlements without roads. Beyond Ross the mountains come closer, and Lake Mapourika lies in dark rainforest just north of the Franz Josef Glacier.\n\n*Navigation:* follow the coast south-west from Greymouth, low pass at Hokitika's paved runway, then continue past Ross and Harihari along State Highway 6 to Lake Mapourika and Franz Josef. Cruise 2,000 ft along the coast; the Alps rise steeply to the east. Franz Josef has a paved runway of about 800 m on the valley floor; expect helicopter and ski-plane traffic for the glacier.",
+        "uk": "**Етап 5 — Гокітіка й Вестленд.** Берег на південь від Греймута — вузька смуга пасовищ і дощового лісу між Тасмановим морем і Південними Альпами. Гокітіка, місто золотої лихоманки 1860-х, — місце, де почалася історія новозеландських авіаліній: 18 грудня 1934 року Air Travel (NZ) Берта Мерсера виконала звідси перший регулярний рейс до Південного Вестленду на de Havilland Fox Moth. Пілоти Мерсера возили пошту, пасажирів і вантажі до поселень, куди не було доріг. За Россом гори підходять ближче, а озеро Мапоуріка лежить у темному дощовому лісі трохи на північ від льодовика Франца-Йосифа.\n\n*Навігація:* ідіть берегом на південний захід від Греймута, пройдіть низько над смугою Гокітіки, далі повз Росс і Гаріхарі вздовж шосе №6 до озера Мапоуріка й Франц-Йосифа. Крейсерська висота 2000 футів уздовж берега; на сході круто здіймаються Альпи. Франц-Йосиф має смугу з твердим покриттям близько 800 м на дні долини; чекайте гелікоптерів і літаків на лижах, що летять до льодовика."
+      }
+    },
+    {
+      "from": "NZFJ",
+      "to": "NZHT",
+      "via": [
+        {
+          "name": { "en": "Lake Matheson", "uk": "Озеро Метісон" },
+          "lat": -43.4415,
+          "lon": 169.9666
+        },
+        {
+          "name": { "en": "Bruce Bay", "uk": "Затока Брюс" },
+          "lat": -43.5933,
+          "lon": 169.6017
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The glaciers to Haast.** Franz Josef and Fox glaciers flow from the névés of the Main Divide down into the rainforest, only a few hundred metres above the sea. Above them stand Aoraki / Mount Cook and Mount Tasman, the two highest peaks of the country. Near Fox lies Lake Matheson, whose still water mirrors both mountains on a calm morning. South of it the coast is almost empty: Bruce Bay, a long beach where the road touches the sea, then the river flats of the Paringa and the Haast. Bruce Bay was one of the landing grounds of Mercer's South Westland service.\n\n*Navigation:* from Franz Josef follow the foothills south-west past Fox and Lake Matheson, then the coast past Bruce Bay to the Haast River mouth. Cruise 2,500 ft; do not enter the glacier valleys in cloud. Haast has a paved runway of about 780 m on the flats near the river mouth; strong sea breezes are common.",
+        "uk": "**Етап 6 — льодовики й Гааст.** Льодовики Франца-Йосифа й Фокс стікають із фірнових полів Головного вододілу в дощовий ліс, лише за кілька сотень метрів над морем. Над ними стоять Аоракі / гора Кука й гора Тасман — дві найвищі вершини країни. Біля Фокса лежить озеро Метісон, тиха вода якого тихого ранку віддзеркалює обидві гори. На південь від нього берег майже порожній: затока Брюс — довгий пляж, де дорога торкається моря, а далі річкові рівнини Парінги й Гааста. Затока Брюс була одним із посадкових майданчиків південновестлендської лінії Мерсера.\n\n*Навігація:* від Франц-Йосифа ідіть уздовж передгір'їв на південний захід повз Фокс і озеро Метісон, далі берегом повз затоку Брюс до гирла річки Гааст. Крейсерська висота 2500 футів; не заходьте в долини льодовиків у хмарах. Гааст має смугу з твердим покриттям близько 780 м на рівнині біля гирла річки; часто дме сильний бриз із моря."
+      }
+    },
+    {
+      "from": "NZHT",
+      "to": "NZMF",
+      "via": [
+        {
+          "name": { "en": "Jackson Bay", "uk": "Затока Джексон" },
+          "lat": -43.97,
+          "lon": 168.62
+        },
+        { "airport": "NZMJ", "action": "low-pass", "lat": -44.3636, "lon": 168.0192 },
+        {
+          "name": {
+            "en": "Entrance to Milford Sound / Piopiotahi",
+            "uk": "Вхід до Мілфорд-Саунду / Піопіотахі"
+          },
+          "lat": -44.57,
+          "lon": 167.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Fiordland coast to Milford Sound.** South of Haast the road ends at Jackson Bay, a tiny fishing settlement under forested hills. From there the coast belongs to Fiordland National Park, part of the Te Wāhipounamu World Heritage Area, with no road at all. Martins Bay at the mouth of the Hollyford River has a remote airstrip used by fishermen and trampers. Then the cliffs open into Milford Sound, a fiord about 15 km long, with Mitre Peak rising almost straight from the water and waterfalls pouring down the walls after rain.\n\n*Navigation:* follow the coast south-west from Haast past Jackson Bay and Big Bay, low pass over the Martins Bay strip, then enter Milford Sound from the sea and fly up the fiord to its head. Cruise 2,000 ft along the coast; inside the sound stay to the right and listen on the local frequency for sightseeing traffic. Milford Sound has a paved runway of about 770 m between steep walls: a one-way approach in practice, with no go-around once committed.",
+        "uk": "**Етап 7 — берег Фіордленду й Мілфорд-Саунд.** На південь від Гааста дорога закінчується в затоці Джексон — крихітному рибальському поселенні під лісистими пагорбами. Далі узбережжя належить національному парку Фіордленд, частині об'єкта Світової спадщини Те Вахіпоунаму, і доріг тут немає зовсім. У бухті Мартінс у гирлі річки Голліфорд є віддалена злітна смуга, якою користуються рибалки й мандрівники. Потім скелі розступаються, відкриваючи Мілфорд-Саунд — фіорд близько 15 км завдовжки, над яким майже прямо з води здіймається пік Мітра, а після дощу стінами стікають водоспади.\n\n*Навігація:* ідіть берегом на південний захід від Гааста повз затоки Джексон і Біг-Бей, пройдіть низько над смугою бухти Мартінс, тоді увійдіть у Мілфорд-Саунд із моря й летіть фіордом до його верхів'я. Крейсерська висота 2000 футів уздовж берега; у фіорді тримайтеся правого боку й слухайте місцеву частоту — тут багато екскурсійних літаків. Мілфорд-Саунд має смугу з твердим покриттям близько 770 м між крутими стінами: фактично захід з одного боку, без можливості піти на друге коло після рішення сідати."
+      }
+    },
+    {
+      "from": "NZMF",
+      "to": "NZQN",
+      "via": [
+        { "airport": "NZGY", "action": "low-pass", "lat": -44.8717, "lon": 168.3975 },
+        {
+          "name": { "en": "Lake Wakatipu", "uk": "Озеро Вакатіпу" },
+          "lat": -44.95,
+          "lon": 168.55
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Across the Main Divide to Queenstown.** This short leg is the most spectacular of the tour. From Milford Sound the route climbs over the Darran Mountains, rugged peaks around 2,000 m with hanging glaciers, and crosses the upper Hollyford valley and the Routeburn country into the Dart and Rees valleys. Glenorchy lies on the flats at the head of Lake Wakatipu, a long, narrow lake carved by glaciers in the shape of a lightning bolt. Down the lake, between the Remarkables and Cecil Peak, sits Queenstown, the centre of the region's scenic-flight and adventure industry.\n\n*Navigation:* climb in the sound before setting course, cross the divide by the usual sightseeing route north of the Darrans' highest peaks, low pass at Glenorchy, then follow the lake south-east to Queenstown. Cruise 8,500 ft over the divide, only in clear weather. Queenstown is a busy controlled airport with a paved runway of about 1,780 m surrounded by mountains; follow the published VFR arrival.",
+        "uk": "**Етап 8 — через Головний вододіл до Квінстауна.** Цей короткий етап — найвидовищніший у турі. Від Мілфорд-Саунду маршрут піднімається над горами Дарран — зубчастими вершинами близько 2000 м із висячими льодовиками — і перетинає верхню долину Голліфорда й край Рутберн у долини Дарт і Ріс. Гленоркі лежить на рівнині у верхів'ї озера Вакатіпу — довгого вузького озера, вирізаного льодовиками у формі блискавки. Нижче по озеру, між хребтом Ремаркаблс і піком Сесіл, стоїть Квінстаун — центр оглядових польотів і пригодницького туризму регіону.\n\n*Навігація:* наберіть висоту у фіорді, перш ніж лягти на курс, перетніть вододіл звичним екскурсійним маршрутом на північ від найвищих вершин Дарранів, пройдіть низько над Гленоркі, тоді озером на південний схід до Квінстауна. Крейсерська висота 8500 футів над вододілом, лише в ясну погоду. Квінстаун — жвавий контрольований аеропорт зі смугою з твердим покриттям близько 1780 м серед гір; виконуйте опублікований ПВП-прибуття."
+      }
+    },
+    {
+      "from": "NZQN",
+      "to": "NZOA",
+      "via": [
+        {
+          "name": { "en": "Cromwell and Lake Dunstan", "uk": "Кромвель і озеро Данстан" },
+          "lat": -45.04,
+          "lon": 169.2
+        },
+        {
+          "name": { "en": "Lindis Pass", "uk": "Перевал Лінділ" },
+          "lat": -44.5883,
+          "lon": 169.6567
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Central Otago and the Lindis Pass.** East of Queenstown the Kawarau River runs through a rocky gorge to Cromwell, where the Clyde Dam has turned the Clutha into Lake Dunstan. This is Central Otago, dry, brown country of schist tors, orchards and vineyards, and old gold-mining sluicings. North of Cromwell the Lindis valley climbs between tussock hills to the Lindis Pass, at about 970 m the road link between Otago and the Mackenzie Country. Beyond it lies Omarama, whose thermals, ridge lift and lee waves have made it a world-renowned gliding site; the World Gliding Championships were held here in January 1995.\n\n*Navigation:* leave Queenstown eastward by the Kawarau Gorge route, follow Lake Dunstan north past Cromwell and the Lindis valley to the pass, then descend into the Ahuriri basin. Cruise 6,500 ft. Omarama has a long grass runway of about 1,550 m; expect many gliders and tow planes, and strong lee-wave turbulence on windy days.",
+        "uk": "**Етап 9 — Центральний Отаго й перевал Лінділ.** На схід від Квінстауна річка Каварау тече скелястою ущелиною до Кромвеля, де гребля Клайд перетворила Клуту на озеро Данстан. Це Центральний Отаго — сухий бурий край сланцевих останців, садів і виноградників та старих розмивів золотокопів. На північ від Кромвеля долина Лінділ піднімається між трав'янистими пагорбами до перевалу Лінділ, близько 970 м, — дорожнього зв'язку між Отаго й краєм Маккензі. За ним лежить Омарама, чиї терміки, динамічні потоки над схилами й хвилі за горами зробили її всесвітньо відомим планерним районом; у січні 1995 року тут відбувся чемпіонат світу з планерного спорту.\n\n*Навігація:* вилітайте з Квінстауна на схід маршрутом через ущелину Каварау, ідіть уздовж озера Данстан на північ повз Кромвель і долиною Лінділ до перевалу, тоді знижуйтеся в улоговину Агуріри. Крейсерська висота 6500 футів. Омарама має довгу трав'яну смугу близько 1550 м; чекайте багато планерів і буксирувальників, а у вітряні дні — сильної турбулентності від хвиль за горами."
+      }
+    },
+    {
+      "from": "NZOA",
+      "to": "NZMC",
+      "via": [
+        {
+          "name": { "en": "Lake Pukaki", "uk": "Озеро Пукакі" },
+          "lat": -44.1167,
+          "lon": 170.1667,
+          "q": "Q1347588"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Lake Pukaki and Aoraki.** North of Omarama the Mackenzie Basin opens wide, a plain of golden tussock crossed by the hydro canals that link its glacial lakes. Lake Pukaki is coloured a milky turquoise by fine rock flour from the glaciers, and at its head, straight ahead along the Tasman valley, rises Aoraki / Mount Cook, at 3,724 m the highest mountain of New Zealand. Mount Cook aerodrome lies at the foot of the range; from here ski-planes have landed on the Tasman Glacier since Harry Wigley's first landing in 1955.\n\n*Navigation:* follow State Highway 8 north from Omarama to Twizel and the southern shore of Lake Pukaki, then fly up the western side of the lake and the Tasman valley. Cruise 5,500 ft; the peaks around the valley reach over 3,000 m. Mount Cook has a paved runway of about 1,470 m at about 2,150 ft elevation; expect scenic-flight traffic and strong valley winds.",
+        "uk": "**Етап 10 — озеро Пукакі й Аоракі.** На північ від Омарами широко відкривається улоговина Маккензі — рівнина золотистої трави, перетята гідроканалами, що з'єднують її льодовикові озера. Озеро Пукакі має молочно-бірюзовий колір від дрібного кам'яного борошна з льодовиків, а над його верхів'ям, просто попереду долиною Тасмана, здіймається Аоракі / гора Кука — 3724 м, найвища гора Нової Зеландії. Аеродром Маунт-Кук лежить біля підніжжя хребта; звідси літаки на лижах сідають на льодовик Тасмана з часу першої посадки Гаррі Віглі 1955 року.\n\n*Навігація:* ідіть уздовж шосе №8 на північ від Омарами до Твайзела й південного берега озера Пукакі, тоді західним берегом озера й долиною Тасмана. Крейсерська висота 5500 футів; вершини довкола долини перевищують 3000 м. Маунт-Кук має смугу з твердим покриттям близько 1470 м на висоті близько 2150 футів; чекайте екскурсійних літаків і сильних долинних вітрів."
+      }
+    },
+    {
+      "from": "NZMC",
+      "to": "NZTU",
+      "via": [
+        {
+          "name": { "en": "Fairlie", "uk": "Ферлі" },
+          "lat": -44.1,
+          "lon": 170.83
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Down to the Canterbury coast.** The route leaves the mountains eastward across the southern end of the Mackenzie Basin and over Burkes Pass, where the tussock gives way to green farmland. Fairlie, a small service town known for its pies and its sheep sales, lies at the junction of the valleys below the pass. From there the foothills fall away to the Canterbury coast and the port city of Timaru, built on old lava flows from the Mount Horrible volcano, with Caroline Bay beside the harbour.\n\n*Navigation:* from Mount Cook fly south down the valley, then east across the basin to Burkes Pass and Fairlie, and follow State Highway 8 and the Opihi valley to Timaru. Cruise 6,500 ft over the basin, descending to 3,000 ft over the foothills. Timaru Richard Pearse Airport, named after the aviation pioneer of nearby Temuka, has a paved runway of about 1,280 m north of the city.",
+        "uk": "**Етап 11 — униз до кентерберійського берега.** Маршрут виходить із гір на схід через південний край улоговини Маккензі й перевал Беркс, де трава поступається зеленим пасовищам. Ферлі — невелике містечко, відоме пирогами й ярмарками овець, — лежить на перехресті долин під перевалом. Звідти передгір'я спадають до кентерберійського узбережжя й портового міста Тімару, збудованого на давніх лавових потоках вулкана Маунт-Горрібл, із затокою Керолайн біля гавані.\n\n*Навігація:* з Маунт-Кука летіть долиною на південь, тоді на схід через улоговину до перевалу Беркс і Ферлі, далі вздовж шосе №8 і долини Опігі до Тімару. Крейсерська висота 6500 футів над улоговиною зі зниженням до 3000 футів над передгір'ям. Аеропорт Тімару імені Річарда Пірса, названий на честь піонера авіації з недалекої Темуки, має смугу з твердим покриттям близько 1280 м на північ від міста."
+      }
+    },
+    {
+      "from": "NZTU",
+      "to": "NZAS",
+      "via": [
+        {
+          "name": { "en": "Temuka", "uk": "Темука" },
+          "lat": -44.2433,
+          "lon": 171.2783
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Temuka and the Canterbury Plains.** Just north of Timaru lies Temuka, and inland of it the farming district of Waitohi, where Richard Pearse built a monoplane with his own engine in the early 1900s. Witnesses later recalled that he made short powered hops there, perhaps as early as 1903, but the dates and how controlled they were remain debated; a memorial with a replica stands at Waitohi. North of Temuka the braided bed of the Rangitata River crosses the plains, a patchwork of green paddocks and shelter belts, to the town of Ashburton. Its airfield was a wartime flying training station and today houses the Ashburton Aviation Museum, founded in 1974.\n\n*Navigation:* leave Timaru to the north, pass Temuka, cross the Rangitata and follow State Highway 1 and the railway north-east to Ashburton. Cruise 2,500 ft, at least 1,500 ft above the towns. Ashburton has a grass runway of about 1,370 m east of the town; watch for agricultural and training aircraft.",
+        "uk": "**Етап 12 — Темука й Кентерберійська рівнина.** Трохи на північ від Тімару лежить Темука, а вглиб суходолу від неї — фермерський округ Вайтогі, де Річард Пірс на початку 1900-х збудував моноплан із власним двигуном. Свідки згодом згадували, що він робив там короткі моторні підскоки, можливо, ще 1903 року, але дати й те, наскільки керованими вони були, досі дискусійні; у Вайтогі стоїть пам'ятник із копією літака. На північ від Темуки рівнину перетинає розгалужене русло річки Рангітата — клаптикова ковдра зелених пасовищ і лісосмуг — аж до міста Ашбертон. Його аеродром у війну був станцією льотної підготовки, а сьогодні тут працює Ашбертонський авіамузей, заснований 1974 року.\n\n*Навігація:* вилітайте з Тімару на північ, пройдіть Темуку, перетніть Рангітату й ідіть уздовж шосе №1 і залізниці на північний схід до Ашбертона. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами. Ашбертон має трав'яну смугу близько 1370 м на схід від міста; зважайте на сільськогосподарські й навчальні літаки."
+      }
+    },
+    {
+      "from": "NZAS",
+      "to": "NZWL",
+      "via": [
+        {
+          "name": { "en": "Rakaia River bridge", "uk": "Міст через Ракаю" },
+          "lat": -43.75,
+          "lon": 172.02
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Across the Rakaia to West Melton.** North of Ashburton the plains continue, flat and irrigated, to the Rakaia River, one of the great braided rivers of Canterbury, crossed here by one of the longest road bridges in the country. To the west the snow of Mount Hutt marks the front range of the Alps. Ahead lies the edge of Christchurch, where Wigram aerodrome, now closed, was the birthplace of military aviation in New Zealand and the landing place of the Southern Cross after the first flight across the Tasman Sea on 11 September 1928; the Air Force Museum of New Zealand stands there today.\n\n*Navigation:* follow State Highway 1 north-east from Ashburton to the Rakaia bridge, then turn north across the plains to West Melton, staying west of the Christchurch control zone. Cruise 2,500 ft. West Melton is a grass aerodrome of about 960 m used by clubs and microlights; check the circuit direction.",
+        "uk": "**Етап 13 — через Ракаю до Вест-Мелтона.** На північ від Ашбертона тягнеться рівна зрошувана рівнина до річки Ракая — однієї з великих розгалужених річок Кентербері, яку тут перетинає один із найдовших автомобільних мостів країни. На заході сніги гори Гатт позначають передній хребет Альп. Попереду край Крайстчерча, де аеродром Віграм, нині закритий, був колискою військової авіації Нової Зеландії й місцем посадки «Південного Хреста» після першого перельоту через Тасманове море 11 вересня 1928 року; сьогодні там стоїть Музей військово-повітряних сил Нової Зеландії.\n\n*Навігація:* ідіть уздовж шосе №1 на північний схід від Ашбертона до мосту через Ракаю, тоді поверніть на північ через рівнину до Вест-Мелтона, тримаючись заходу від контрольованої зони Крайстчерча. Крейсерська висота 2500 футів. Вест-Мелтон — трав'яний аеродром близько 960 м для клубів і мікролайтів; уточніть напрямок кола."
+      }
+    },
+    {
+      "from": "NZWL",
+      "to": "NZKI",
+      "via": [
+        {
+          "name": { "en": "Hanmer Springs", "uk": "Гамнер-Спрінгс" },
+          "lat": -42.5233,
+          "lon": 172.8292
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Hanmer Springs to Kaikōura.** North of Christchurch the route crosses the Waimakariri and the North Canterbury downs to the Waiau valley and Hanmer Springs, a spa village of hot pools in a basin ringed by forested hills. From Hanmer the way to the coast runs east through the hills to the Kaikōura coast, where the Seaward Kaikōura Range rises to more than 2,500 m only a few kilometres from the sea. Offshore, the deep Kaikōura Canyon brings sperm whales close to the coast all year round, and whale-watching flights circle above them.\n\n*Navigation:* from West Melton head north past Oxford and Culverden to Hanmer Springs, then turn east along the Inland Kaikōura road valley towards the coast and the Kaikōura peninsula. Cruise 5,500 ft, keeping the high ranges in sight on your left. Kaikōura has a paved runway of only about 700 m near the coast south of the town; give way to whale-watching aircraft orbiting offshore.",
+        "uk": "**Етап 14 — Гамнер-Спрінгс і Кайкоура.** На північ від Крайстчерча маршрут перетинає Ваймакаріри й пагорби Північного Кентербері до долини Ваяу й Гамнер-Спрінгс — курортного селища з гарячими басейнами в улоговині серед лісистих пагорбів. Від Гамнера шлях до берега йде на схід крізь пагорби до узбережжя Кайкоури, де Приморський хребет Кайкоура здіймається понад 2500 м лише за кілька кілометрів від моря. У морі глибокий каньйон Кайкоура цілий рік приваблює до берега кашалотів, і над ними кружляють літаки зі спостерігачами китів.\n\n*Навігація:* з Вест-Мелтона летіть на північ повз Оксфорд і Калвердін до Гамнер-Спрінгс, тоді поверніть на схід долиною внутрішньої кайкоурської дороги до берега й півострова Кайкоура. Крейсерська висота 5500 футів, високі хребти тримайте в полі зору ліворуч. Кайкоура має смугу з твердим покриттям лише близько 700 м біля берега на південь від міста; поступайтеся літакам, що кружляють над китами в морі."
+      }
+    },
+    {
+      "from": "NZKI",
+      "to": "NZOM",
+      "via": [{ "airport": "XNZM1", "action": "low-pass", "lat": -42.0888, "lon": 173.2795 }],
+      "briefing": {
+        "en": "**Leg 15 — Molesworth and back to Omaka.** The final leg goes inland instead of along the coast. From Kaikōura the route climbs into the Clarence valley, between the Seaward and Inland Kaikōura ranges, and reaches Molesworth Station, the country's largest farm, a vast high-country run of tussock and scree now managed as a public conservation area. Northward the Awatere valley leads down past Tapuae-o-Uenuku, at about 2,885 m the highest peak of the Inland Kaikōura Range, to the dry hills of Marlborough and the vineyards of the Wairau Plain, back to Omaka.\n\n*Navigation:* climb west out of Kaikōura into the Clarence valley, low pass over the Molesworth strip, then follow the Awatere valley north-east, keeping Tapuae-o-Uenuku well to your right, and cross the last ridge to Blenheim. Cruise 7,500 ft; mountain turbulence is common in north-westerly winds. Omaka has a grass runway of about 920 m beside Woodbourne's control zone; join the Omaka circuit as published.",
+        "uk": "**Етап 15 — Молсворт і назад до Омаки.** Останній етап іде вглиб суходолу, а не вздовж берега. Від Кайкоури маршрут піднімається в долину Кларенс між Приморським і Внутрішнім хребтами Кайкоура й досягає ферми Молсворт — найбільшої в країні, величезного нагірного пасовища з травою й осипами, яке нині є громадською природоохоронною територією. На північ долина Аватере спускається повз Тапуає-о-Уенуку, близько 2885 м, найвищу вершину Внутрішнього хребта Кайкоура, до сухих пагорбів Марлборо й виноградників рівнини Вайрау — назад до Омаки.\n\n*Навігація:* набирайте висоту на захід від Кайкоури в долину Кларенс, пройдіть низько над смугою Молсворта, тоді ідіть долиною Аватере на північний схід, тримаючи Тапуає-о-Уенуку далеко праворуч, і перетніть останній хребет до Бленема. Крейсерська висота 7500 футів; при північно-західних вітрах часта гірська турбулентність. Омака має трав'яну смугу близько 920 м поруч із контрольованою зоною Вудборна; входьте в коло Омаки за опублікованою схемою."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Air_Travel_(NZ)_Ltd",
+    "https://teara.govt.nz/en/biographies/4m51/mercer-james-cuthbert",
+    "https://paperspast.natlib.govt.nz/newspapers/TDN19351231.2.91",
+    "https://teara.govt.nz/en/aerial-recreation/page-3",
+    "https://www.aviationmuseum.co.nz/our-history/",
+    "https://en.wikipedia.org/wiki/Richard_Pearse"
+  ]
+}

@@ -32,7 +32,7 @@ const Rules = {
   languages: ['en', 'uk'],
   excludedCountries: ['RU', 'BY'],
   minLegs: 5,
-  maxLegs: 20,
+  maxLegs: 60,
   minRunwayM: 500,
   legNm: { min: 30, max: 130, hardMin: 12, hardMax: 180 },
   detour: { warn: 1.4, max: 1.7 },
@@ -77,8 +77,8 @@ for (const file of files) {
     if (Rules.excludedCountries.includes(cc)) err(`country ${cc} is excluded`);
   }
   const oceanic = tour.oceanic === true;
-  if (!['light-piston', 'stol', ...(oceanic ? ['turboprop'] : [])].includes(tour.aircraftClass))
-    err(`aircraftClass ${tour.aircraftClass} (light-piston or stol; turboprop only when oceanic)`);
+  if (!['light-piston', 'stol', 'turboprop'].includes(tour.aircraftClass))
+    err(`aircraftClass ${tour.aircraftClass} (light-piston, stol or turboprop)`);
   for (const lang of Rules.languages) {
     const title = tour.title?.[lang];
     if (!title) err(`title.${lang} missing`);
@@ -162,7 +162,12 @@ for (const file of files) {
       for (let k = 1; k < path.length; k++) length += nm(path[k - 1], path[k]);
       const direct = nm(ends[0], ends[1]);
       total += length;
-      const r = oceanic ? { ...Rules.legNm, max: 250, hardMax: 1300 } : Rules.legNm;
+      // A turboprop land tour may cross a gap with no airfield (a desert).
+      const r = oceanic
+        ? { ...Rules.legNm, max: 250, hardMax: 1300 }
+        : tour.aircraftClass === 'turboprop'
+          ? { ...Rules.legNm, hardMax: 250 }
+          : Rules.legNm;
       if (length < r.hardMin || length > r.hardMax) err(`${tag}: ${length.toFixed(0)} NM`);
       else if (length < r.min || length > r.max) warn(`${tag}: ${length.toFixed(0)} NM`);
       if (direct > 5) {

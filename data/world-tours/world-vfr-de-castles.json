@@ -1,0 +1,293 @@
+{
+  "id": "world-vfr-de-castles",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Germany: The Romantic Road and the Castles of Bavaria and Swabia",
+    "uk": "Німеччина: Романтична дорога й замки Баварії та Швабії"
+  },
+  "summary": {
+    "en": "Eleven legs from Aschaffenburg down the Romantic Road by Würzburg, Rothenburg, Nördlingen and Augsburg, to the palaces of King Ludwig II at Herrenchiemsee, Linderhof and Neuschwanstein, then over Lake Constance and the Danube gorge to Hohenzollern Castle and the edge of the Swabian Alb.",
+    "uk": "Одинадцять етапів з Ашаффенбурга Романтичною дорогою повз Вюрцбург, Ротенбург, Нердлінген і Аугсбург до палаців короля Людвіга II — Герренкімзее, Ліндергофа й Нойшванштайна, — а тоді над Боденським озером і ущелиною Дунаю до замку Гогенцоллерн і краю Швабського Альбу."
+  },
+  "story": {
+    "en": "The Romantic Road was laid out in 1950 to link the old towns of Franconia and Swabia from Würzburg on the Main to Füssen at the foot of the Alps, and it remains one of the best-known holiday routes in Germany. From the air it is a chain of walled towns, river valleys and baroque churches, ending at the most famous castle of all, Neuschwanstein.\n\nThis tour follows that road and then the castles beyond it. It starts in the Spessart with the moated castle of Mespelbrunn, reaches the Würzburg Residence, then flies the Tauber valley to Rothenburg and on to Dinkelsbühl and Nördlingen, a round walled town inside a meteorite crater where the Apollo 14 and Apollo 17 astronauts trained in geology in 1970. After Harburg and Augsburg, a city that has built aircraft since the 1920s, the route turns to King Ludwig II of Bavaria: Lake Starnberg, where he died in 1886, his unfinished copy of Versailles at Herrenchiemsee, Linderhof, the only one of his palaces completed in his lifetime, and Neuschwanstein, begun in 1869 above the gorge of the Pöllat.\n\nThe second half crosses Lake Constance, where Count Zeppelin's first airship, the LZ 1, rose from a floating hangar off Friedrichshafen on 2 July 1900, and where Claude Dornier began building aircraft in the Zeppelin works. It continues past Meersburg and up the Danube to the princely castle of Sigmaringen and the abbey of Beuron, to Hohenzollern Castle on its lone hill, and to Lichtenstein, a 19th-century castle built after a romantic novel. The tour ends at Hahnweide, a gliding field below the Teck known for its vintage aircraft meetings.\n\nExpect busy airspace around Munich, Stuttgart and Friedrichshafen, small grass fields, and the Alps close to the south on the middle legs: fly them in good weather and pass the mountains beside, never over the high ridges.",
+    "uk": "Романтичну дорогу проклали 1950 року, щоб з'єднати старі міста Франконії й Швабії від Вюрцбурга на Майні до Фюссена біля підніжжя Альп, і вона досі одна з найвідоміших туристичних доріг Німеччини. З повітря це ланцюг обнесених мурами міст, річкових долин і барокових церков, що закінчується найславетнішим замком — Нойшванштайном.\n\nЦей тур іде цією дорогою, а потім до замків поза нею. Він починається в Шпессарті з оточеного водою замку Меспельбрунн, сягає Вюрцбурзької резиденції, далі летить долиною Таубера до Ротенбурга й до Дінкельсбюля та Нердлінгена — круглого міста в мурах усередині метеоритного кратера, де 1970 року астронавти «Аполлона-14» і «Аполлона-17» вчилися геології. Після Гарбурга й Аугсбурга, міста, що будує літаки з 1920-х років, маршрут повертає до короля Баварії Людвіга II: Штарнберзьке озеро, де він загинув 1886 року, його недобудована копія Версаля на Герренкімзее, Ліндергоф — єдиний із його палаців, завершений за його життя, — і Нойшванштайн, розпочатий 1869 року над ущелиною Пеллата.\n\nДруга половина перетинає Боденське озеро, де 2 липня 1900 року перший дирижабль графа Цеппеліна, LZ 1, піднявся з плавучого ангара біля Фрідріхсгафена і де Клод Дорньє почав будувати літаки на заводах Цеппеліна. Далі — повз Меерсбург і вгору Дунаєм до князівського замку Зігмаринген і абатства Бойрон, до замку Гогенцоллерн на самотній горі й до Ліхтенштайна, замку XIX століття, збудованого за мотивами романтичного роману. Тур закінчується на Ганвайде — планерному аеродромі під горою Тек, відомому зльотами старовинних літаків.\n\nГотуйтеся до щільного повітряного простору біля Мюнхена, Штутгарта й Фрідріхсгафена, невеликих трав'яних аеродромів і Альп зовсім близько на півдні на середніх етапах: летіть їх у добру погоду й минайте гори збоку, ніколи не над високими хребтами."
+  },
+  "legs": [
+    {
+      "from": "EDFC",
+      "to": "EDFW",
+      "via": [
+        {
+          "name": { "en": "Mespelbrunn Castle", "uk": "Замок Меспельбрунн" },
+          "lat": 49.9147,
+          "lon": 9.2919
+        },
+        {
+          "name": { "en": "Wertheim Castle", "uk": "Замок Вертгайм" },
+          "lat": 49.759,
+          "lon": 9.517
+        },
+        {
+          "name": { "en": "Würzburg Residence", "uk": "Вюрцбурзька резиденція" },
+          "lat": 49.7928,
+          "lon": 9.9389,
+          "q": "Q156316"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Spessart, Wertheim and Würzburg.** East of Aschaffenburg the wooded hills of the Spessart close in, and in a narrow side valley lies Mespelbrunn, a Renaissance castle standing in its own pond, one of the most photographed in Germany. Further on, the red sandstone ruin of Wertheim Castle rises above the town where the Tauber flows into the Main. Würzburg, the start of the Romantic Road, spreads along the Main below the Marienberg fortress; across the river stands the Residence of the prince-bishops by Balthasar Neumann, with Tiepolo's huge ceiling fresco over its staircase, a World Heritage Site. North of here lies the Rhön, where the Wasserkuppe became the cradle of German gliding in the 1920s.\n\n*Navigation:* fly east over the Spessart at 2,500 ft, find Mespelbrunn in its valley, then follow the Main past Wertheim to Würzburg at 2,500 ft, at least 1,500 ft above the city. Schenkenturm lies on the hill north-west of the city with a short 667 m paved runway.",
+        "uk": "**Етап 1 — Шпессарт, Вертгайм і Вюрцбург.** На схід від Ашаффенбурга підступають лісисті пагорби Шпессарту, а у вузькій бічній долині лежить Меспельбрунн — ренесансний замок посеред власного ставу, один із найфотографованіших у Німеччині. Далі над містом, де Таубер впадає в Майн, здіймаються руїни замку Вертгайм з червоного пісковику. Вюрцбург, початок Романтичної дороги, розкинувся вздовж Майну під фортецею Марієнберг; за річкою стоїть резиденція князів-єпископів роботи Бальтазара Ноймана з величезною стельовою фрескою Тьєполо над сходами — об'єкт Світової спадщини. На північ звідси лежить Рен, де гора Вассеркуппе у 1920-х стала колискою німецького планеризму.\n\n*Навігація:* летіть на схід над Шпессартом на 2500 футах, знайдіть Меспельбрунн у його долині, тоді йдіть уздовж Майну повз Вертгайм до Вюрцбурга на 2500 футах, щонайменше 1500 футів над містом. Шенкентурм — на пагорбі на північний захід від міста, коротка смуга 667 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "EDFW",
+      "to": "EDFR",
+      "via": [
+        {
+          "name": { "en": "Bad Mergentheim Palace", "uk": "Палац Бад-Мергентгайм" },
+          "lat": 49.4925,
+          "lon": 9.7745
+        },
+        {
+          "name": { "en": "Weikersheim Palace", "uk": "Палац Вайкерсгайм" },
+          "lat": 49.4797,
+          "lon": 9.8986
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Tauber valley.** South of Würzburg the Romantic Road drops into the valley of the Tauber, a winding river among vineyards and wooded slopes. Bad Mergentheim was for almost three centuries the seat of the Grand Masters of the Teutonic Order, and their palace still stands at the edge of the old town. A few miles upstream, Weikersheim Palace of the counts of Hohenlohe keeps its Renaissance hall and a formal baroque garden that runs down to the river. Beyond Creglingen the valley narrows, and Rothenburg appears on its spur high above the Tauber.\n\n*Navigation:* fly south over the Franconian plateau at 2,500 ft to Bad Mergentheim, then follow the Tauber upstream past Weikersheim, at least 1,500 ft above the towns. Leave Niederstetten military field to your right. Rothenburg airfield lies east of the town with a 996 m paved runway.",
+        "uk": "**Етап 2 — Долина Таубера.** На південь від Вюрцбурга Романтична дорога спускається в долину Таубера — звивистої річки серед виноградників і лісистих схилів. Бад-Мергентгайм майже три століття був резиденцією великих магістрів Тевтонського ордену, і їхній палац досі стоїть на краю старого міста. За кілька миль вгору за течією палац графів Гогенлое у Вайкерсгаймі зберіг ренесансну залу й регулярний бароковий сад, що спускається до річки. За Креглінгеном долина звужується, і Ротенбург з'являється на своєму виступі високо над Таубером.\n\n*Навігація:* летіть на південь над Франконським плато на 2500 футах до Бад-Мергентгайма, тоді вгору Таубером повз Вайкерсгайм, щонайменше 1500 футів над містами. Військовий аеродром Нідерштеттен залиште праворуч. Аеродром Ротенбурга — на схід від міста, смуга 996 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "EDFR",
+      "to": "EDNO",
+      "via": [
+        {
+          "name": { "en": "Rothenburg ob der Tauber", "uk": "Ротенбург-об-дер-Таубер" },
+          "lat": 49.3772,
+          "lon": 10.1792
+        },
+        {
+          "name": { "en": "Dinkelsbühl", "uk": "Дінкельсбюль" },
+          "lat": 49.0697,
+          "lon": 10.3194
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Rothenburg, Dinkelsbühl and the Ries.** Rothenburg ob der Tauber is the picture of a medieval German town: a ring of walls with a covered walkway, gate towers and steep red roofs on a spur above the river. South along the Romantic Road, Dinkelsbühl on the Wörnitz has kept its walls, towers and moat just as complete. Then the land opens into the Ries, a round, flat basin about 25 km across, left by a meteorite impact some 15 million years ago. In its middle Nördlingen is a perfect circle of walls around the tall tower of St George's church; Apollo astronauts studied the crater's rocks here in 1970.\n\n*Navigation:* circle Rothenburg at 2,500 ft, at least 1,500 ft above the old town, then fly south-south-east to Dinkelsbühl and on into the Ries; the crater rim is a low ring of wooded hills. Nördlingen airfield lies north-east of the town with a 753 m paved runway.",
+        "uk": "**Етап 3 — Ротенбург, Дінкельсбюль і Ріс.** Ротенбург-об-дер-Таубер — це взірець середньовічного німецького міста: кільце мурів із критою галереєю, брамні вежі й круті червоні дахи на виступі над річкою. На південь Романтичною дорогою Дінкельсбюль на Верніці так само повно зберіг мури, вежі й рів. Далі земля відкривається в Ріс — круглу пласку улоговину близько 25 км у поперечнику, що лишилася від падіння метеорита приблизно 15 мільйонів років тому. Посередині Нердлінген — ідеальне коло мурів довкола високої вежі церкви Святого Георгія; 1970 року астронавти «Аполлонів» вивчали тут породи кратера.\n\n*Навігація:* облетіть Ротенбург на 2500 футах, щонайменше 1500 футів над старим містом, тоді летіть на південь-південний схід до Дінкельсбюля й далі в Ріс; край кратера — низьке кільце лісистих пагорбів. Аеродром Нердлінгена — на північний схід від міста, смуга 753 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "EDNO",
+      "to": "EDMA",
+      "via": [
+        {
+          "name": { "en": "Harburg Castle", "uk": "Замок Гарбург" },
+          "lat": 48.7864,
+          "lon": 10.6886
+        },
+        {
+          "name": { "en": "Donauwörth", "uk": "Донаувверт" },
+          "lat": 48.7186,
+          "lon": 10.7786
+        },
+        {
+          "name": { "en": "Fuggerei, Augsburg", "uk": "Фуггерай, Аугсбург" },
+          "lat": 48.3689,
+          "lon": 10.9026
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Harburg, the Danube and Augsburg.** Where the Wörnitz cuts through the rim of the Ries stands Harburg Castle, a long line of walls and towers on a rock, one of the best-preserved medieval castles in southern Germany. At Donauwörth the Wörnitz joins the Danube, and the road crosses the river into the Lech valley. Augsburg, founded by the Romans, was the city of the Fugger bankers, whose Fuggerei of 1521 is still lived in as social housing. The city has built aircraft since the 1920s, when the Bayerische Flugzeugwerke, later Messerschmitt, set up here, and aircraft parts are still made in Augsburg today.\n\n*Navigation:* fly south-east from Nördlingen at 2,500 ft over Harburg, follow the Wörnitz to the Danube at Donauwörth, then the Lech south to Augsburg, at least 1,500 ft above the towns. Augsburg airport lies north of the city with a 1,590 m paved runway; contact the tower early.",
+        "uk": "**Етап 4 — Гарбург, Дунай і Аугсбург.** Там, де Верніц прорізає край Рісу, стоїть замок Гарбург — довга лінія мурів і веж на скелі, один із найкраще збережених середньовічних замків півдня Німеччини. У Донауверті Верніц впадає в Дунай, і дорога перетинає річку в долину Леха. Аугсбург, заснований римлянами, був містом банкірів Фуггерів, чия Фуггерай 1521 року досі заселена як соціальне житло. Місто будує літаки з 1920-х років, коли тут оселилися Bayerische Flugzeugwerke, згодом «Мессершмітт», і деталі літаків в Аугсбурзі виготовляють і сьогодні.\n\n*Навігація:* летіть на південний схід від Нердлінгена на 2500 футах над Гарбургом, ідіть уздовж Верніца до Дунаю в Донауверті, тоді Лехом на південь до Аугсбурга, щонайменше 1500 футів над містами. Аеропорт Аугсбурга — на північ від міста, смуга 1590 м з твердим покриттям; заздалегідь викликайте вежу."
+      }
+    },
+    {
+      "from": "EDMA",
+      "to": "XED7L",
+      "via": [
+        {
+          "name": { "en": "Landsberg am Lech", "uk": "Ландсберг-ам-Лех" },
+          "lat": 48.0478,
+          "lon": 10.8722
+        },
+        {
+          "name": { "en": "Andechs Abbey", "uk": "Монастир Андекс" },
+          "lat": 47.9747,
+          "lon": 11.1828
+        },
+        {
+          "name": {
+            "en": "Rose Island, Lake Starnberg",
+            "uk": "Острів Троянд, Штарнберзьке озеро"
+          },
+          "lat": 47.9416,
+          "lon": 11.3088,
+          "q": "Q263567"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Landsberg and the lakes of Ludwig II.** Up the Lech, the Romantic Road passes Landsberg, an old salt-trading town with the tall Bayertor gate and a broad weir across the river. East of it lies the Ammersee, and above its shore the pilgrimage church and brewery of Andechs crown the Holy Mountain. Beyond, Lake Starnberg stretches south towards the Alps. Its small Rose Island had a villa and rose garden of the Bavarian kings, and on 13 June 1886 King Ludwig II was found dead in the lake near Berg on the eastern shore; a chapel and a cross in the water mark the spot. To the north lies Oberpfaffenhofen, home of the German Space Operations Center.\n\n*Navigation:* fly south along the Lech to Landsberg at 3,000 ft, then east over Andechs and across Lake Starnberg, at least 1,500 ft above the towns and outside the Munich and Oberpfaffenhofen zones. Königsdorf is a gliding field with a 812 m paved runway: expect winch launches and keep a sharp lookout.",
+        "uk": "**Етап 5 — Ландсберг і озера Людвіга II.** Угору Лехом Романтична дорога минає Ландсберг — давнє місто соляної торгівлі з високою брамою Байєртор і широкою греблею через річку. На схід від нього лежить Аммерзее, а над її берегом паломницька церква й броварня Андекса вінчають Святу гору. Далі на південь до Альп тягнеться Штарнберзьке озеро. На його маленькому Острові Троянд була вілла й трояндовий сад баварських королів, а 13 червня 1886 року короля Людвіга II знайшли мертвим в озері біля Берга на східному березі; це місце позначають каплиця й хрест у воді. На півночі лежить Оберпфаффенгофен — дім Німецького центру космічних операцій.\n\n*Навігація:* летіть на південь уздовж Леха до Ландсберга на 3000 футах, тоді на схід над Андексом і через Штарнберзьке озеро, щонайменше 1500 футів над містами й поза зонами Мюнхена й Оберпфаффенгофена. Кенігсдорф — планерний аеродром зі смугою 812 м з твердим покриттям: зважайте на лебідкові старти й уважно стежте за повітрям."
+      }
+    },
+    {
+      "from": "XED7L",
+      "to": "EDPC",
+      "via": [
+        {
+          "name": { "en": "Tegernsee", "uk": "Тегернзее" },
+          "lat": 47.7283,
+          "lon": 11.7325,
+          "q": "Q253971"
+        },
+        {
+          "name": { "en": "Herrenchiemsee", "uk": "Герренкімзее" },
+          "lat": 47.8604,
+          "lon": 12.4022,
+          "q": "Q118618"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Tegernsee and Herrenchiemsee.** East along the foot of the Alps, the Tegernsee lies between wooded mountains, with the former Benedictine abbey on its eastern shore. Beyond the Inn valley comes the Chiemsee, the largest lake in Bavaria, sometimes called the Bavarian Sea. On its biggest island, Herreninsel, Ludwig II began in 1878 his New Palace of Herrenchiemsee, modelled on Versailles, with a Hall of Mirrors even longer than the original; it was never finished. On the smaller Fraueninsel beside it stands a Benedictine nunnery founded in the 8th century.\n\n*Navigation:* fly east at 4,000 ft along the foothills, keeping the higher mountains well to your right, past the Tegernsee and across the Inn valley, at least 1,500 ft above the towns. Circle the islands at a respectful height, then turn west to Bad Endorf, a small field west of the lake with a soft 811 m strip.",
+        "uk": "**Етап 6 — Тегернзее й Герренкімзее.** На схід уздовж підніжжя Альп між лісистими горами лежить Тегернзее з колишнім бенедиктинським абатством на східному березі. За долиною Інну — Кімзее, найбільше озеро Баварії, яке іноді називають Баварським морем. На його найбільшому острові, Герренінзелі, Людвіг II 1878 року почав будувати Новий палац Герренкімзее за зразком Версаля, із Дзеркальною залою, ще довшою за оригінал; його так і не завершили. На меншому Фрауенінзелі поруч стоїть бенедиктинський жіночий монастир, заснований у VIII столітті.\n\n*Навігація:* летіть на схід на 4000 футах уздовж передгір'я, тримаючи вищі гори далеко праворуч, повз Тегернзее й через долину Інну, щонайменше 1500 футів над містами. Облетіть острови на шанобливій висоті, тоді поверніть на захід до Бад-Ендорфа — невеликого аеродрому на захід від озера з ґрунтовою смугою 811 м."
+      }
+    },
+    {
+      "from": "EDPC",
+      "to": "XED7O",
+      "via": [
+        {
+          "name": { "en": "Schliersee", "uk": "Шлірзее" },
+          "lat": 47.7222,
+          "lon": 11.8623,
+          "q": "Q834157"
+        },
+        {
+          "name": { "en": "Walchensee", "uk": "Вальхензее" },
+          "lat": 47.5939,
+          "lon": 11.3461,
+          "q": "Q174645"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Along the Alpine foothills.** This leg follows the line of the German Alpine Road westward. The rounded summit of the Wendelstein, with its observatory and a rack railway opened in 1912, rises on the left as you pass the Schliersee, a small lake with an island and an old village on its shore. Further west the Isar leaves the mountains at Bad Tölz, and between the Herzogstand and the Jochberg lie two lakes at different heights: the deep, clear Walchensee and, far below it, the Kochelsee. Since 1924 water has dropped from one to the other through the pipes of the Walchensee power station.\n\n*Navigation:* fly west at 4,500 ft along the edge of the mountains, never over the high ridges, and stay outside the cloud that often sits on the summits. Pass the Walchensee from the north, then descend over the Loisach valley to Ohlstadt, a small field with an 881 m paved runway close to the mountains: expect valley winds.",
+        "uk": "**Етап 7 — Уздовж альпійського передгір'я.** Цей етап іде лінією Німецької альпійської дороги на захід. Ліворуч, коли минаєте Шлірзее — невелике озеро з островом і старим селом на березі, — здіймається округла вершина Вендельштайна з обсерваторією й зубчастою залізницею, відкритою 1912 року. Далі на захід Ізар виходить з гір біля Бад-Тельца, а між Герцогштандом і Йохбергом на різних висотах лежать два озера: глибоке прозоре Вальхензее й далеко внизу Кохельзее. З 1924 року вода падає з одного в друге трубами Вальхензейської гідроелектростанції.\n\n*Навігація:* летіть на захід на 4500 футах уздовж краю гір, ніколи не над високими хребтами, і тримайтеся поза хмарами, що часто сидять на вершинах. Минайте Вальхензее з півночі, тоді знижуйтеся над долиною Лойзаха до Ольштадта — невеликого аеродрому зі смугою 881 м з твердим покриттям біля самих гір: зважайте на долинні вітри."
+      }
+    },
+    {
+      "from": "XED7O",
+      "to": "ED02",
+      "via": [
+        {
+          "name": { "en": "Ettal Abbey", "uk": "Монастир Етталь" },
+          "lat": 47.5696,
+          "lon": 11.0947,
+          "q": "Q253359"
+        },
+        {
+          "name": { "en": "Linderhof Palace", "uk": "Палац Ліндергоф" },
+          "lat": 47.5716,
+          "lon": 10.9608,
+          "q": "Q162052"
+        },
+        {
+          "name": { "en": "Wieskirche", "uk": "Віскірхе" },
+          "lat": 47.6817,
+          "lon": 10.8983
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Ettal, Linderhof and the Wieskirche.** Up the Loisach valley, with the Zugspitze, Germany's highest mountain, standing to the south, the great green dome of Ettal Abbey, founded in 1330, fills a high valley. A few miles west, hidden in the Graswang valley, lies Linderhof, the smallest of Ludwig II's palaces and the only one finished in his lifetime, with terraced gardens and an artificial grotto. Out on the foothills again, the Wieskirche stands alone in a meadow, a pilgrimage church by the Zimmermann brothers whose rococo interior made it a World Heritage Site. The Romantic Road passes it on its way to Füssen.\n\n*Navigation:* climb to 5,500 ft over the Loisach valley and follow the valleys past Ettal and Linderhof, keeping the Zugspitze and the high ridges well to the south. Then turn north-west over the Wieskirche and descend towards the Forggensee. Füssen is a grass field with a 752 m strip in the mountains; check the wind before landing.",
+        "uk": "**Етап 8 — Етталь, Ліндергоф і Віскірхе.** Угору долиною Лойзаха, коли на півдні стоїть Цугшпітце — найвища гора Німеччини, — велику зелену баню абатства Етталь, заснованого 1330 року, видно у високій долині. За кілька миль на захід, схований у долині Грасванг, лежить Ліндергоф — найменший із палаців Людвіга II і єдиний, завершений за його життя, з терасними садами й штучним гротом. Знову над передгір'ям — Віскірхе, що стоїть сама посеред луки: паломницька церква братів Ціммерманів, чиє рококо-оздоблення зробило її об'єктом Світової спадщини. Повз неї Романтична дорога йде до Фюссена.\n\n*Навігація:* наберіть 5500 футів над долиною Лойзаха й ідіть долинами повз Етталь і Ліндергоф, тримаючи Цугшпітце й високі хребти далеко на півдні. Тоді поверніть на північний захід над Віскірхе й знижуйтеся до Форгензее. Фюссен — трав'яний аеродром зі смугою 752 м у горах; перед посадкою перевірте вітер."
+      }
+    },
+    {
+      "from": "ED02",
+      "to": "EDTZ",
+      "via": [
+        {
+          "name": { "en": "Neuschwanstein Castle", "uk": "Замок Нойшванштайн" },
+          "lat": 47.5575,
+          "lon": 10.7494,
+          "q": "Q4152"
+        },
+        {
+          "name": { "en": "Lindau island town", "uk": "Острівне місто Ліндау" },
+          "lat": 47.5458,
+          "lon": 9.6833
+        },
+        {
+          "name": { "en": "Meersburg Castle", "uk": "Замок Меерсбург" },
+          "lat": 47.6939,
+          "lon": 9.2703,
+          "q": "Q552305"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Neuschwanstein and Lake Constance.** Just east of Füssen, Neuschwanstein stands on its rock above the Pöllat gorge, white towers against the mountains, with Hohenschwangau, the castle of Ludwig's father, below it beside the Alpsee. Westward the route crosses the Allgäu to Lake Constance, which Germany shares with Austria and Switzerland. Lindau sits on an island, its harbour entrance guarded by a stone lion and a lighthouse. Off Friedrichshafen, Count Zeppelin's first airship rose from a floating hangar in July 1900; the Zeppelin Museum stands by the harbour, and modern Zeppelin NT airships still fly here. Across the water, Meersburg's old castle, one of the oldest in Germany, rises above the vineyards.\n\n*Navigation:* circle Neuschwanstein at a respectful height, then fly west at 4,000 ft over the Allgäu, staying on the German side of the border. Over the lake stay clear of the Friedrichshafen zone or call for a transit. Konstanz is a grass field with a 1,017 m strip close to the Swiss border.",
+        "uk": "**Етап 9 — Нойшванштайн і Боденське озеро.** Одразу на схід від Фюссена на скелі над ущелиною Пеллата стоїть Нойшванштайн — білі вежі на тлі гір, а нижче біля Альпзее — Гогеншвангау, замок батька Людвіга. На захід маршрут перетинає Альгой до Боденського озера, яке Німеччина ділить з Австрією та Швейцарією. Ліндау стоїть на острові, вхід до його гавані стережуть кам'яний лев і маяк. Біля Фрідріхсгафена в липні 1900 року з плавучого ангара піднявся перший дирижабль графа Цеппеліна; Музей Цеппеліна стоїть біля гавані, а сучасні дирижаблі «Цеппелін NT» літають тут і досі. За водою над виноградниками здіймається старий замок Меерсбурга, один із найдавніших у Німеччині.\n\n*Навігація:* облетіть Нойшванштайн на шанобливій висоті, тоді летіть на захід на 4000 футах над Альгоєм, тримаючись німецького боку кордону. Над озером оминайте зону Фрідріхсгафена або просіть транзит. Констанц — трав'яний аеродром зі смугою 1017 м біля самого швейцарського кордону."
+      }
+    },
+    {
+      "from": "EDTZ",
+      "to": "EDSA",
+      "via": [
+        {
+          "name": { "en": "Sigmaringen Castle", "uk": "Замок Зігмаринген" },
+          "lat": 48.0878,
+          "lon": 9.2169,
+          "q": "Q569546"
+        },
+        {
+          "name": { "en": "Beuron Archabbey", "uk": "Архіабатство Бойрон" },
+          "lat": 48.0507,
+          "lon": 8.9693,
+          "q": "Q450038"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Sigmaringen and the Danube gorge.** North of Lake Constance the hills of Upper Swabia lead to the young Danube. At Sigmaringen the castle of the princes of Hohenzollern-Sigmaringen rises straight out of a rock above the river, a great mass of towers and roofs. Upstream the Danube has cut a deep, winding gorge through the white limestone of the Swabian Alb, with cliffs, small castles on the crags and, at a bend of the river, the Benedictine archabbey of Beuron. Then the route climbs onto the high plateau of the Alb.\n\n*Navigation:* fly north from Konstanz at 3,500 ft to Sigmaringen, at least 1,500 ft above the town, then follow the gorge upstream to Beuron, staying above the rim of the valley. Turn north to Albstadt-Degerfeld, a grass field with a 961 m strip high on the plateau of the Swabian Alb; check its elevation and the density altitude on warm days.",
+        "uk": "**Етап 10 — Зігмаринген і ущелина Дунаю.** На північ від Боденського озера пагорби Верхньої Швабії ведуть до молодого Дунаю. У Зігмарингені замок князів Гогенцоллерн-Зігмаринген здіймається просто зі скелі над річкою — велика громада веж і дахів. Угору за течією Дунай прорізав глибоку звивисту ущелину в білому вапняку Швабського Альбу, з кручами, невеликими замками на скелях і, на вигині річки, бенедиктинським архіабатством Бойрон. Далі маршрут піднімається на високе плато Альбу.\n\n*Навігація:* летіть на північ від Констанца на 3500 футах до Зігмарингена, щонайменше 1500 футів над містом, тоді вгору ущелиною до Бойрона, тримаючись вище краю долини. Поверніть на північ до Альбштадт-Дегерфельда — трав'яного аеродрому зі смугою 961 м високо на плато Швабського Альбу; у теплі дні перевірте його висоту й щільнісну висоту."
+      }
+    },
+    {
+      "from": "EDSA",
+      "to": "EDST",
+      "via": [
+        {
+          "name": { "en": "Hohenzollern Castle", "uk": "Замок Гогенцоллерн" },
+          "lat": 48.3236,
+          "lon": 8.9674,
+          "q": "Q156457"
+        },
+        {
+          "name": { "en": "Lichtenstein Castle", "uk": "Замок Ліхтенштайн" },
+          "lat": 48.4061,
+          "lon": 9.2569
+        },
+        {
+          "name": { "en": "Teck", "uk": "Тек" },
+          "lat": 48.5881,
+          "lon": 9.4706,
+          "q": "Q771389"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Hohenzollern, Lichtenstein and the Teck.** The last leg follows the Albtrauf, the steep north-western edge of the Swabian Alb. Hohenzollern Castle stands on a lone cone-shaped hill in front of the escarpment, the ancestral seat of the dynasty that ruled Prussia and the German Empire; the present castle was built in 1850–1867 for King Frederick William IV of Prussia. North-east, Lichtenstein Castle perches on a cliff above the Echaz valley, built in 1840–1842 after Wilhelm Hauff's novel *Lichtenstein*. Along the edge come more castle hills, then the ruin of the Teck, and below it Hahnweide, a gliding field known for its vintage aircraft meetings.\n\n*Navigation:* fly north-west to Hohenzollern at 3,500 ft, circle the castle at a respectful distance, then follow the edge of the Alb north-east past Lichtenstein to the Teck, staying clear of the Stuttgart zone to the north. Hahnweide has a grass 626 m runway and busy glider traffic: listen on the field's frequency and fly a careful circuit.",
+        "uk": "**Етап 11 — Гогенцоллерн, Ліхтенштайн і Тек.** Останній етап іде вздовж Альбтрауфу — крутого північно-західного краю Швабського Альбу. Замок Гогенцоллерн стоїть на самотній конусоподібній горі перед уступом — родове гніздо династії, що правила Пруссією й Німецькою імперією; нинішній замок збудовано 1850–1867 років для прусського короля Фрідріха Вільгельма IV. На північний схід замок Ліхтенштайн тулиться на кручі над долиною Ехаца; його збудували 1840–1842 років за мотивами роману Вільгельма Гауфа «Ліхтенштайн». Далі вздовж краю — інші замкові гори, руїни Теку, а під ним Ганвайде — планерний аеродром, відомий зльотами старовинних літаків.\n\n*Навігація:* летіть на північний захід до Гогенцоллерна на 3500 футах, облетіть замок на шанобливій відстані, тоді вздовж краю Альбу на північний схід повз Ліхтенштайн до Теку, оминаючи зону Штутгарта на півночі. На Ганвайде трав'яна смуга 626 м і жвавий рух планерів: слухайте частоту аеродрому й будуйте коло обережно."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Romantic_Road",
+    "https://en.wikipedia.org/wiki/Zeppelin_LZ_1",
+    "https://en.wikipedia.org/wiki/N%C3%B6rdlinger_Ries"
+  ]
+}

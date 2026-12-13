@@ -1,0 +1,252 @@
+{
+  "id": "world-vfr-alps-crossing",
+  "countries": ["FR", "CH", "IT", "DE", "AT", "SI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Across the Alps: Lake Geneva to Ljubljana",
+    "uk": "Через Альпи: від Женевського озера до Любляни"
+  },
+  "summary": {
+    "en": "Ten legs across the whole Alpine arc from Annemasse to Ljubljana through six countries: Lake Geneva, the Simplon pass of Chávez and Bider, the Italian lakes, the Dolomites, the Hohe Tauern, Salzburg, the Julian Alps and the Soča valley.",
+    "uk": "Десять етапів через усю дугу Альп від Аннемаса до Любляни крізь шість країн: Женевське озеро, перевал Сімплон Чавеса й Бідера, італійські озера, Доломіти, Високий Тауерн, Зальцбург, Юлійські Альпи й долина Соча."
+  },
+  "story": {
+    "en": "The Alps were the great obstacle of early aviation in Europe, and this tour crosses the whole range from west to east, from the shore of Lake Geneva to the basin of Ljubljana, stopping in France, Switzerland, Italy, Germany, Austria and Slovenia.\n\nIt starts at Annemasse, beside Geneva, and follows the lake past Lausanne and the castle of Chillon into the Swiss Alps. In the Valais the route reaches the first great pass of aviation history. On 23 September 1910 the Peruvian pilot Geo Chávez took off from Ried-Brig in a Blériot monoplane and became the first to fly across the Alps, over the Simplon pass to Domodossola; his aircraft broke up on the landing approach and he died of his injuries four days later. Lima's international airport bears his name. On 13 July 1913 the Swiss pilot Oskar Bider flew from Bern over the Bernese Alps between the Jungfrau and the Mönch, refuelled at Domodossola and went on to Milan, the first flight across the whole range.\n\nFrom Locarno the route follows the Italian lakes to the Valtellina and over the Tonale pass to Trento, whose airfield keeps the museum of Gianni Caproni, born near Arco in 1886 and founder of one of Italy's great aircraft makers. Then come the Dolomites, the Tre Cime di Lavaredo and a crossing of the main Alpine ridge beside the Grossvenediger to the Bavarian gliding field of Unterwössen.\n\nThe second half runs past Salzburg and the Königssee to the Lungau and Carinthia, through the Julian Alps beside Triglav and down the Soča to Gorizia, where in November 1909 Edvard Rusjan made the first hops of his own biplane, and ends at Ljubljana.\n\nThis is mountain flying: high passes, valley winds, quickly changing weather and several controlled zones. Fly it only in settled weather, keep the cloud base and the passes in sight, and always have a valley to turn back into.",
+    "uk": "Альпи були великою перешкодою ранньої авіації в Європі, і цей тур перетинає весь хребет із заходу на схід, від берега Женевського озера до Люблянської улоговини, із зупинками у Франції, Швейцарії, Італії, Німеччині, Австрії та Словенії.\n\nВін починається в Аннемасі біля Женеви й іде вздовж озера повз Лозанну та замок Шийон у Швейцарські Альпи. У Вале маршрут доходить до першого великого перевалу в історії авіації. 23 вересня 1910 року перуанський пілот Жео Чавес злетів із Рід-Брига на моноплані «Блеріо» і першим перелетів через Альпи — над перевалом Сімплон до Домодоссоли; на заході на посадку літак зруйнувався, і через чотири дні пілот помер від поранень. Його ім'я носить міжнародний аеропорт Ліми. 13 липня 1913 року швейцарський пілот Оскар Бідер вилетів із Берна, пройшов над Бернськими Альпами між Юнгфрау й Мьонхом, дозаправився в Домодоссолі й долетів до Мілана — це був перший переліт через увесь хребет.\n\nІз Локарно маршрут іде італійськими озерами до Вальтелліни й через перевал Тонале до Тренто, де на аеродромі працює музей Джанні Капроні: він народився поблизу Арко 1886 року й заснував одну з найбільших авіаційних фірм Італії. Далі — Доломіти, Тре-Чіме-ді-Лаваредо й перетин головного Альпійського хребта поруч із Гросвенедігером до баварського планерного аеродрому Унтервессен.\n\nДруга половина проходить повз Зальцбург і Кенігзее до Лунгау та Каринтії, крізь Юлійські Альпи поруч із Триглавом і вниз долиною Сочі до Гориції, де в листопаді 1909 року Едвард Русян зробив перші підльоти на біплані власної конструкції, і закінчується в Любляні.\n\nЦе гірські польоти: високі перевали, долинні вітри, мінлива погода й кілька контрольованих зон. Летіть лише в усталену погоду, тримайте в полі зору нижню межу хмар і перевали та завжди майте долину, куди можна повернути."
+  },
+  "legs": [
+    {
+      "from": "LFLI",
+      "to": "LSGK",
+      "via": [
+        {
+          "name": { "en": "Lausanne-Ouchy", "uk": "Лозанна-Уші" },
+          "lat": 46.5069,
+          "lon": 6.6268
+        },
+        {
+          "name": { "en": "Château de Chillon", "uk": "Замок Шийон" },
+          "lat": 46.4142,
+          "lon": 6.9275
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lake Geneva and Chillon.** Annemasse lies at the foot of the Salève, on the French side of Geneva. Northward the whole of Lake Geneva opens up, the largest lake of the Alps, with the vineyards of Lavaux terraced above its northern shore. Lausanne climbs the hillside from the port of Ouchy. Further east the lake narrows towards Montreux, and the castle of Chillon stands on a rock in the water, a stronghold of the Counts of Savoy. Behind it the route turns up into the Alps, past the Col du Pillon, to the high valley of Saanen and Gstaad.\n\n*Navigation:* leave Annemasse to the north-east, keeping clear of the Geneva control zone, and cross the lake to Ouchy. Follow the northern shore past Lavaux to Chillon at 3,000 ft, at least 1,500 ft above the towns. From Aigle climb to 7,500 ft over the Col du Pillon and descend into the Saanenland. Saanen has a 1,467 m paved runway in a narrow valley at about 1,000 m elevation; expect valley winds.",
+        "uk": "**Етап 1 — Женевське озеро і Шийон.** Аннемас лежить біля підніжжя Салева, на французькому боці Женеви. На північ відкривається все Женевське озеро, найбільше в Альпах, а над його північним берегом терасами здіймаються виноградники Лаво. Лозанна дереться схилом угору від порту Уші. Далі на схід озеро звужується до Монтре, і на скелі у воді стоїть замок Шийон, твердиня графів Савойських. За ним маршрут повертає в гори, через перевал Пійон, до високої долини Занен і Гштаада.\n\n*Навігація:* вилітайте з Аннемаса на північний схід, оминаючи контрольовану зону Женеви, і перетинайте озеро до Уші. Ідіть уздовж північного берега повз Лаво до Шийона на 3000 футів, щонайменше 1500 футів над містами. Від Еглю наберіть 7500 футів над перевалом Пійон і знижуйтеся в Заненланд. У Занені — бетонна смуга 1467 м у вузькій долині на висоті близько 1000 м; зважайте на долинні вітри."
+      }
+    },
+    {
+      "from": "LSGK",
+      "to": "LSTA",
+      "via": [
+        {
+          "name": { "en": "Valère and Tourbillon, Sion", "uk": "Валер і Турбійон, Сьйон" },
+          "lat": 46.2353,
+          "lon": 7.3639
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Over the Bernese Alps to the Valais.** From Saanen the route crosses the ridge of the Bernese Alps by the Sanetsch pass, with the glaciers of the Diablerets to the west and the Wildhorn to the east, and drops into the deep trench of the Rhône. Sion stands on two rocky hills: Valère with its fortified church and Tourbillon with its ruined castle. Up the valley lie vineyards, orchards and the old bridges of the Rhône. The airfield of Raron sits on the valley floor a few minutes from Brig, the town from which Geo Chávez set out across the Simplon in 1910.\n\n*Navigation:* climb in the Saanen valley to at least 9,500 ft before the Sanetsch pass and cross it only with the pass clear of cloud. Descend over the Rhône valley well east of the Sion control zone, or call Sion for a crossing past the two hills. Follow the valley east at 4,500 ft. Raron has an 897 m paved runway; watch for the valley wind in the afternoon.",
+        "uk": "**Етап 2 — Над Бернськими Альпами до Вале.** Із Занена маршрут перетинає хребет Бернських Альп через перевал Санеч: на захід — льодовики Дьяблере, на схід — Вільдгорн, а далі спуск у глибокий жолоб Рони. Сьйон стоїть на двох скелястих пагорбах: на Валері — укріплена церква, на Турбійоні — руїни замку. Вище долиною — виноградники, сади й старі мости через Рону. Аеродром Рарон лежить на дні долини за кілька хвилин від Брига, звідки 1910 року Жео Чавес вирушив через Сімплон.\n\n*Навігація:* наберіть у долині Занена щонайменше 9500 футів до перевалу Санеч і перетинайте його лише тоді, коли перевал вільний від хмар. Знижуйтеся над долиною Рони східніше від контрольованої зони Сьйона або запитайте Сьйон про проліт повз два пагорби. Далі на схід долиною на 4500 футах. У Рароні — бетонна смуга 897 м; по обіді зважайте на долинний вітер."
+      }
+    },
+    {
+      "from": "LSTA",
+      "to": "LSZL",
+      "via": [
+        {
+          "name": { "en": "Simplon Pass", "uk": "Перевал Сімплон" },
+          "lat": 46.2504,
+          "lon": 8.0322
+        },
+        {
+          "name": { "en": "Domodossola", "uk": "Домодоссола" },
+          "lat": 46.1156,
+          "lon": 8.2925
+        },
+        {
+          "name": { "en": "Centovalli at Intragna", "uk": "Чентовалі біля Інтраньї" },
+          "lat": 46.1772,
+          "lon": 8.6997
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Simplon, route of the first Alpine flight.** This is the line Geo Chávez flew on 23 September 1910: from Brig up over the Simplon pass, past the hospice and the bulk of the Monte Leone, and down the Gondo gorge into Italy. At Domodossola his Blériot broke up just before landing; he died four days later. Three years later Oskar Bider landed here to refuel on his way from Bern to Milan. From Domodossola the narrow Centovalli, with its railway and stone villages, leads east into Switzerland again and opens onto Lake Maggiore at Locarno.\n\n*Navigation:* climb over Brig to 8,500 ft and follow the Simplon road to the pass; cross only with it clear of cloud. Descend through the Gondo gorge to Domodossola at 4,500 ft, then fly east along the Centovalli at 5,500 ft, watching for cables across the valley. Locarno has an 801 m paved runway beside a military field; follow the published circuit over the Magadino plain.",
+        "uk": "**Етап 3 — Сімплон, маршрут першого перельоту через Альпи.** Це лінія, якою 23 вересня 1910 року летів Жео Чавес: від Брига вгору над перевалом Сімплон, повз притулок і масив Монте-Леоне, і вниз ущелиною Гондо в Італію. У Домодоссолі його «Блеріо» зруйнувався перед самою посадкою; через чотири дні пілот помер. Через три роки тут сів на дозаправку Оскар Бідер дорогою з Берна до Мілана. Від Домодоссоли вузька долина Чентовалі із залізницею й кам'яними селами веде на схід знову до Швейцарії й виходить до озера Маджоре біля Локарно.\n\n*Навігація:* над Бригом наберіть 8500 футів і йдіть уздовж Сімплонської дороги до перевалу; перетинайте його лише вільним від хмар. Знижуйтеся ущелиною Гондо до Домодоссоли на 4500 футів, тоді летіть на схід долиною Чентовалі на 5500 футах, зважаючи на троси, натягнуті через долину. У Локарно — бетонна смуга 801 м поруч із військовим аеродромом; тримайтеся опублікованого кола над рівниною Магадіно."
+      }
+    },
+    {
+      "from": "LSZL",
+      "to": "LILO",
+      "via": [
+        {
+          "name": { "en": "Lugano", "uk": "Лугано" },
+          "lat": 46.0037,
+          "lon": 8.9511
+        },
+        {
+          "name": { "en": "Menaggio, Lake Como", "uk": "Менаджо, озеро Комо" },
+          "lat": 46.0211,
+          "lon": 9.2398
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Italian lakes and the Valtellina.** From the head of Lake Maggiore the route crosses the Monte Ceneri to Lugano, whose lake winds between steep wooded mountains, with the Monte San Giorgio, a World Heritage site for its fossils, on the southern shore. Over the ridge lies Lake Como; Menaggio faces Bellagio across the water where the lake splits into its two southern arms. At the northern end of the lake the route turns east into the Valtellina, a broad valley of terraced vineyards on its sunny side, to Sondrio.\n\n*Navigation:* leave Locarno to the south over the Monte Ceneri at 5,500 ft and contact Lugano before crossing its control zone. Cross to Menaggio and follow Lake Como north at 4,000 ft, at least 1,500 ft above the shore towns. At Colico turn east up the Valtellina. Sondrio Caiolo has a 1,043 m paved runway on the valley floor west of the town.",
+        "uk": "**Етап 4 — Італійські озера й Вальтелліна.** Від верхів'я озера Маджоре маршрут перетинає Монте-Ченері до Лугано, озеро якого в'ється між крутими лісистими горами; на південному березі — Монте-Сан-Джорджо, внесена до Світової спадщини завдяки скам'янілостям. За хребтом — озеро Комо: Менаджо дивиться через воду на Белладжо, де озеро розходиться на два південні рукави. На північному кінці озера маршрут повертає на схід у Вальтелліну, широку долину з терасами виноградників на сонячному схилі, до Сондріо.\n\n*Навігація:* вилітайте з Локарно на південь над Монте-Ченері на 5500 футах і викличте Лугано перед перетином його контрольованої зони. Перетніть до Менаджо й ідіть озером Комо на північ на 4000 футах, щонайменше 1500 футів над прибережними містечками. У Коліко поверніть на схід угору Вальтелліною. Сондріо-Кайоло має бетонну смугу 1043 м на дні долини на захід від міста."
+      }
+    },
+    {
+      "from": "LILO",
+      "to": "LIDT",
+      "via": [
+        {
+          "name": { "en": "Aprica Pass", "uk": "Перевал Апріка" },
+          "lat": 46.1539,
+          "lon": 10.1497
+        },
+        {
+          "name": { "en": "Tonale Pass", "uk": "Перевал Тонале" },
+          "lat": 46.2617,
+          "lon": 10.5844
+        },
+        {
+          "name": { "en": "Lake Santa Giustina", "uk": "Озеро Санта-Джустіна" },
+          "lat": 46.355,
+          "lon": 11.056
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Tonale pass to Trento.** The route leaves the Valtellina over the low Aprica pass and drops into the upper Val Camonica at Edolo. Ahead rises the Tonale pass, with the glaciers of the Adamello to the south and the Presanella beyond; the front line of the First World War ran across these ridges. East of the pass the Val di Sole leads down to the apple orchards of the Val di Non and the long fjord-like reservoir of Santa Giustina, then the route turns south into the Adige valley to Trento. Trento's airfield keeps the museum of Gianni Caproni, the aircraft maker born near Arco.\n\n*Navigation:* climb over Sondrio to 6,500 ft for the Aprica, then to 8,000 ft for the Tonale; cross only with the pass clear. Follow the Val di Sole and Val di Non east at 6,000 ft, then descend along the Adige to Trento at 3,500 ft, keeping 1,500 ft above the city. Trento-Mattarello has a 1,259 m paved runway in the valley south of the city.",
+        "uk": "**Етап 5 — Перевалом Тонале до Тренто.** Маршрут залишає Вальтелліну через невисокий перевал Апріка й спускається у верхню Валь-Камоніку біля Едоло. Попереду — перевал Тонале: на південь — льодовики Адамелло, за ними Презанелла; цими хребтами проходив фронт Першої світової війни. На схід від перевалу Валь-ді-Соле веде вниз до яблуневих садів Валь-ді-Нон і довгого, схожого на фіорд водосховища Санта-Джустіна, а тоді маршрут повертає на південь у долину Адідже до Тренто. На аеродромі Тренто працює музей авіаконструктора Джанні Капроні, народженого поблизу Арко.\n\n*Навігація:* над Сондріо наберіть 6500 футів для Апріки, потім 8000 футів для Тонале; перетинайте перевал лише вільним від хмар. Ідіть долинами Валь-ді-Соле й Валь-ді-Нон на схід на 6000 футах, тоді знижуйтеся вздовж Адідже до Тренто на 3500 футів, тримаючись 1500 футів над містом. Тренто-Маттарелло має бетонну смугу 1259 м у долині на південь від міста."
+      }
+    },
+    {
+      "from": "LIDT",
+      "to": "LIVD",
+      "via": [
+        {
+          "name": { "en": "Bolzano", "uk": "Больцано" },
+          "lat": 46.4983,
+          "lon": 11.3548
+        },
+        {
+          "name": { "en": "Sassolungo", "uk": "Сассолунго" },
+          "lat": 46.5214,
+          "lon": 11.7341
+        },
+        {
+          "name": { "en": "Tre Cime di Lavaredo", "uk": "Тре-Чіме-ді-Лаваредо" },
+          "lat": 46.6187,
+          "lon": 12.3026
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Through the Dolomites.** Up the Adige the valley narrows between vineyards and castles to Bolzano, where the Isarco comes down from the Brenner. East of the city the Dolomites begin: pale limestone towers rising straight out of green alpine meadows, a World Heritage site. The route passes the Sassolungo and the Sella group above Val Gardena, crosses the high plateaus towards Cortina and reaches the three great rock faces of the Tre Cime di Lavaredo. Just north of them lies Dobbiaco, at the watershed of the Puster valley.\n\n*Navigation:* follow the Adige north at 4,000 ft and contact Bolzano for its control zone, then climb east to 10,000 ft over Val Gardena, passing the peaks beside, never over them. Keep the Tre Cime on one side and descend to Dobbiaco. Dobbiaco is a high field with a 987 m grass runway; density altitude is high on warm days, so plan the take-off performance for the next leg.",
+        "uk": "**Етап 6 — Крізь Доломіти.** Угору долиною Адідже між виноградниками й замками долина звужується до Больцано, де з Бреннера спускається Ізарко. На схід від міста починаються Доломіти: світлі вапнякові вежі, що встають просто з зелених альпійських лук, — об'єкт Світової спадщини. Маршрут проходить повз Сассолунго й групу Селла над Валь-Гарденою, перетинає високі плато в бік Кортіни й виходить до трьох величезних скельних стін Тре-Чіме-ді-Лаваредо. Трохи на північ від них лежить Доббіако, на вододілі долини Пустерталь.\n\n*Навігація:* ідіть долиною Адідже на північ на 4000 футах і викличте Больцано для проходу його контрольованої зони, тоді наберіть 10 000 футів на схід над Валь-Гарденою, проходячи вершини збоку, не над ними. Тримайте Тре-Чіме з одного боку й знижуйтеся до Доббіако. Доббіако — високогірний аеродром із трав'яною смугою 987 м; у спеку висота за густиною велика, тож розрахуйте зліт на наступний етап."
+      }
+    },
+    {
+      "from": "LIVD",
+      "to": "ED05",
+      "via": [
+        {
+          "name": { "en": "Krimml Waterfalls", "uk": "Кріммльські водоспади" },
+          "lat": 47.1981,
+          "lon": 12.1714,
+          "q": "Q639731"
+        },
+        {
+          "name": { "en": "Kitzbühel", "uk": "Кіцбюель" },
+          "lat": 47.4467,
+          "lon": 12.3911
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Over the main ridge to Bavaria.** North of Dobbiaco the route climbs the Ahrntal and crosses the main ridge of the Alps, the border between Italy and Austria, with the ice cap of the Grossvenediger to the east in the Hohe Tauern National Park. On the far side the Krimml Waterfalls fall in three steps into the head of the Salzach valley, among the highest waterfalls in Europe. Over the grassy Kitzbühel Alps lies Kitzbühel, famous for its ski races, and beyond the limestone wall of the Wilder Kaiser the land opens towards Bavaria and the valley of Unterwössen, a well-known gliding centre near the Chiemsee.\n\n*Navigation:* climb in the Puster valley to at least 10,500 ft before the main ridge and cross it only in clear weather, keeping the Grossvenediger beside you. Descend over Krimml into the Salzach valley, cross to Kitzbühel at 6,500 ft and pass east of the Wilder Kaiser. Unterwössen has a 783 m paved runway; expect busy glider and winch traffic.",
+        "uk": "**Етап 7 — Через головний хребет до Баварії.** На північ від Доббіако маршрут піднімається долиною Арнталь і перетинає головний хребет Альп, кордон Італії та Австрії; на схід — льодовикова шапка Гросвенедігера в національному парку Високий Тауерн. З того боку Кріммльські водоспади трьома уступами падають у верхів'я долини Зальцаху — це одні з найвищих водоспадів Європи. За трав'янистими Кіцбюельськими Альпами — Кіцбюель, відомий гірськолижними перегонами, а за вапняковою стіною Вільдер-Кайзер земля відкривається до Баварії й долини Унтервессена, відомого планерного центру біля Кімзее.\n\n*Навігація:* у долині Пустерталь наберіть щонайменше 10 500 футів до головного хребта й перетинайте його лише в ясну погоду, тримаючи Гросвенедігер збоку. Знижуйтеся над Кріммлем у долину Зальцаху, перетніть до Кіцбюеля на 6500 футах і пройдіть на схід від Вільдер-Кайзера. В Унтервессені — бетонна смуга 783 м; зважайте на інтенсивні польоти планерів і лебідки."
+      }
+    },
+    {
+      "from": "ED05",
+      "to": "LOSM",
+      "via": [
+        {
+          "name": { "en": "Hohensalzburg Fortress", "uk": "Фортеця Гоензальцбург" },
+          "lat": 47.795,
+          "lon": 13.0473,
+          "q": "Q679292"
+        },
+        {
+          "name": { "en": "Königssee", "uk": "Кенігзее" },
+          "lat": 47.55,
+          "lon": 12.975,
+          "q": "Q156715"
+        },
+        {
+          "name": { "en": "Hohenwerfen Castle", "uk": "Замок Гоенверфен" },
+          "lat": 47.4829,
+          "lon": 13.1885,
+          "q": "Q877023"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Salzburg, Königssee and the Tauern.** East of Unterwössen the Alps meet the Bavarian foothills, and Salzburg appears on the Salzach under the white Hohensalzburg, one of the largest medieval castles in Europe, above the baroque old town and its cathedral. South of the city the route turns back into the mountains over Berchtesgaden to the Königssee, a long dark lake under the eastern wall of the Watzmann. Down the Salzach gorge the castle of Hohenwerfen stands on its rock, and past Radstadt the route climbs over the Tauern to the high basin of the Lungau.\n\n*Navigation:* fly east at 4,500 ft and contact Salzburg in good time for its control zone; pass the fortress at least 1,500 ft above the city. Climb south over Berchtesgaden to 7,000 ft along the Königssee, staying beside the Watzmann, follow the Salzach to Werfen, then climb to 8,500 ft over the Radstädter Tauern. Mauterndorf has an 814 m grass runway at about 1,100 m elevation.",
+        "uk": "**Етап 8 — Зальцбург, Кенігзее і Тауерн.** На схід від Унтервессена Альпи сходяться з баварськими передгір'ями, і на Зальцаху з'являється Зальцбург під білою фортецею Гоензальцбург, одним із найбільших середньовічних замків Європи, над бароковим старим містом і собором. На південь від міста маршрут знову повертає в гори над Берхтесгаденом до Кенігзее — довгого темного озера під східною стіною Вацмана. Нижче, в ущелині Зальцаху, на скелі стоїть замок Гоенверфен, а за Радштадтом маршрут піднімається через Тауерн до високої улоговини Лунгау.\n\n*Навігація:* летіть на схід на 4500 футах і завчасно викличте Зальцбург для проходу контрольованої зони; фортецю проходьте щонайменше 1500 футів над містом. Наберіть на південь над Берхтесгаденом 7000 футів уздовж Кенігзее, тримаючись збоку від Вацмана, ідіть Зальцахом до Верфена, тоді наберіть 8500 футів над Радштедтер-Тауерном. Маутерндорф має трав'яну смугу 814 м на висоті близько 1100 м."
+      }
+    },
+    {
+      "from": "LOSM",
+      "to": "LIPG",
+      "via": [
+        {
+          "name": { "en": "Millstätter See", "uk": "Мілльштеттер-Зее" },
+          "lat": 46.795,
+          "lon": 13.5797,
+          "q": "Q220241"
+        },
+        {
+          "name": { "en": "Kranjska Gora", "uk": "Краньська Гора" },
+          "lat": 46.4847,
+          "lon": 13.7856
+        },
+        {
+          "name": { "en": "Kobarid", "uk": "Кобарид" },
+          "lat": 46.2475,
+          "lon": 13.5797
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Carinthia, the Julian Alps and the Soča.** From the Lungau the route crosses the Katschberg into Carinthia and the long blue Millstätter See. Past Villach the Gail and Drava meet, and the Karawanks rise ahead where Austria, Italy and Slovenia touch. Beyond them lies Kranjska Gora in the Sava valley. The route then crosses the Vršič pass in the Julian Alps, with Triglav, Slovenia's highest mountain, close to the east, and follows the emerald Soča down past Bovec to Kobarid, a front-line town of the First World War, and on to Gorizia.\n\n*Navigation:* climb to 7,500 ft over the Katschberg, descend to 5,000 ft along the Millstätter See and pass west of Villach, staying clear of the Klagenfurt zone. Climb to 8,000 ft for the Vršič pass, keeping Triglav beside you, and cross only with the pass clear. Follow the Soča south at 4,500 ft. Gorizia has a 942 m grass runway close to the Slovenian border; stay on the Italian side.",
+        "uk": "**Етап 9 — Каринтія, Юлійські Альпи й Соча.** З Лунгау маршрут перетинає Катшберг у Каринтію до довгого синього Мілльштеттер-Зее. За Філлахом зливаються Гайль і Драва, а попереду встають Караванки, де сходяться Австрія, Італія та Словенія. За ними, в долині Сави, лежить Краньська Гора. Далі маршрут перетинає перевал Вршич у Юлійських Альпах — зовсім поруч на схід Триглав, найвища гора Словенії, — і йде вниз смарагдовою Сочею повз Бовець до Кобарида, прифронтового міста Першої світової війни, і далі до Гориції.\n\n*Навігація:* наберіть 7500 футів над Катшбергом, знижуйтеся до 5000 футів уздовж Мілльштеттер-Зее й пройдіть на захід від Філлаха, оминаючи зону Клагенфурта. Наберіть 8000 футів для перевалу Вршич, тримаючи Триглав збоку, і перетинайте перевал лише вільним від хмар. Ідіть Сочею на південь на 4500 футах. Гориція має трав'яну смугу 942 м біля самого словенського кордону; тримайтеся італійського боку."
+      }
+    },
+    {
+      "from": "LIPG",
+      "to": "LJLJ",
+      "via": [
+        {
+          "name": { "en": "Ajdovščina", "uk": "Айдовщина" },
+          "lat": 45.8877,
+          "lon": 13.9095
+        },
+        {
+          "name": { "en": "Ljubljana Castle", "uk": "Люблянський замок" },
+          "lat": 46.0487,
+          "lon": 14.5086,
+          "q": "Q2075156"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Vipava valley to Ljubljana.** Gorizia and its Slovenian twin Nova Gorica share one valley. Here, in November 1909, Edvard Rusjan made the first short hops of his own biplane, the Eda I, the beginning of Slovene aviation. East of the towns the Vipava valley runs between the wooded plateau of Trnovo and the Karst, with vineyards on its slopes; Ajdovščina at its head is home to the light-aircraft maker Pipistrel. Over the low passes beyond, the route reaches the Ljubljana basin, its castle on a hill above the old town and the river Ljubljanica, and ends at the airport north of the city, with the Kamnik Alps behind.\n\n*Navigation:* fly east along the Vipava valley at 3,500 ft, then climb to 4,500 ft over the passes towards Ljubljana. Contact Ljubljana early; pass the castle at least 1,500 ft above the city and continue north to the airport as cleared. Ljubljana Jože Pučnik has a 3,294 m paved runway and airline traffic; follow the controller's instructions.",
+        "uk": "**Етап 10 — Долиною Віпави до Любляни.** Гориція та її словенський близнюк Нова Гориця ділять одну долину. Тут у листопаді 1909 року Едвард Русян зробив перші короткі підльоти на біплані власної конструкції Eda I — початок словенської авіації. На схід від міст долина Віпави тягнеться між лісистим плато Трнова й Карстом, на її схилах — виноградники; в Айдовщині, біля верхів'я долини, працює виробник легких літаків Pipistrel. За невисокими перевалами маршрут виходить до Люблянської улоговини із замком на пагорбі над старим містом і річкою Любляницею й закінчується в аеропорту на північ від міста, на тлі Камніцьких Альп.\n\n*Навігація:* летіть на схід долиною Віпави на 3500 футах, потім наберіть 4500 футів над перевалами в бік Любляни. Завчасно викличте Любляну; замок проходьте щонайменше 1500 футів над містом і далі на північ до аеропорту, як дозволить диспетчер. Аеропорт Любляна імені Йоже Пучника має бетонну смугу 3294 м і рейсовий рух; виконуйте вказівки диспетчера."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oskar_Bider",
+    "https://www.swissinfo.ch/eng/science/crossing-the-alps/36421300",
+    "https://en.wikipedia.org/wiki/Edvard_Rusjan"
+  ]
+}

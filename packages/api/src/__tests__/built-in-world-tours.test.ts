@@ -9,6 +9,7 @@ import {
   addBuiltInWorldTours,
   WorldToursBatch,
   readWorldTours,
+  refreshWorldTourTexts,
   worldTourTags,
   type WorldTour,
 } from '../built-in-world-tours';
@@ -126,7 +127,12 @@ describe('addBuiltInWorldTours', () => {
       added: [],
       failed: [],
     });
-    expect(JSON.parse(await readFile(marker, 'utf8'))).toEqual({ added: [Tour.id] });
+    const saved = JSON.parse(await readFile(marker, 'utf8')) as {
+      added: string[];
+      tours: Record<string, { tourId: string }>;
+    };
+    expect(saved.added).toEqual([Tour.id]);
+    expect(saved.tours[Tour.id]?.tourId).toBe(tours[0]?.id);
   });
 
   it('leaves a tour X-Plane lacks an airport for to the next start', async () => {
@@ -210,5 +216,68 @@ describe('readWorldTours', () => {
           expect(leg.from, `${tour.id} leg ${index + 1}`).toBe(tour.legs[index - 1]?.to);
       });
     }
+  });
+});
+
+describe('refreshWorldTourTexts', () => {
+  const Rewritten: WorldTour = {
+    ...Tour,
+    title: { en: 'Test Loop', uk: 'Тестове коло' },
+    story: { en: 'A factual story.', uk: 'Фактична розповідь.' },
+  };
+  const NoPrevious = new Map();
+
+  async function installed() {
+    const context = await setUp();
+    await addBuiltInWorldTours(context.api, [Tour], context.marker, 'en');
+    const { tours } = await context.api.listTours({ tag: 'world-vfr' });
+    return { ...context, id: tours[0]?.id ?? '' };
+  }
+
+  it('gives an untouched tour the texts of the new version, once', async () => {
+    const { api, marker, id } = await installed();
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
+      updated: [Tour.id],
+      edited: [],
+    });
+    const { tour } = await api.getTour({ id });
+    expect(tour.name).toBe('Test Loop');
+    expect(tour.briefings?.uk?.text).toBe('Фактична розповідь.');
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
+      updated: [],
+      edited: [],
+    });
+  });
+
+  it("keeps the pilot's words in a tour the pilot edited", async () => {
+    const { api, marker, id } = await installed();
+    await api.updateTour({ id, name: 'My Ukraine' });
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
+      updated: [],
+      edited: [Tour.id],
+    });
+    expect((await api.getTour({ id })).tour.name).toBe('My Ukraine');
+  });
+
+  it('finds a tour added before the marker kept ids, by its airports', async () => {
+    const { api, marker, id } = await installed();
+    await writeFile(marker, JSON.stringify({ added: [Tour.id] }), 'utf8');
+    const previous = new Map([
+      [Tour.id, { titles: ['Test Trail', 'Тестовий шлях'], summaries: ['A short test.'] }],
+    ]);
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', previous)).toEqual({
+      updated: [Tour.id],
+      edited: [],
+    });
+    expect((await api.getTour({ id })).tour.name).toBe('Test Loop');
+  });
+
+  it('leaves alone a tour the pilot deleted', async () => {
+    const { api, marker, id } = await installed();
+    await api.removeTour({ id });
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
+      updated: [],
+      edited: [],
+    });
   });
 });

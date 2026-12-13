@@ -1,0 +1,249 @@
+{
+  "id": "world-vfr-gr-islands",
+  "countries": ["GR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": true,
+  "title": {
+    "en": "Greece: Island Hopping Across the Cyclades and the Dodecanese",
+    "uk": "Греція: з острова на острів через Кіклади й Додеканес"
+  },
+  "summary": {
+    "en": "Ten island hops from Tatoi near Athens to Paros: Sounion, Milos, Delos and Mykonos, Ikaria and Samos, Patmos, Leros and Kos, Rhodes, Karpathos and eastern Crete, where Imperial Airways flying boats once called, and back north past Santorini.",
+    "uk": "Десять перельотів з острова на острів від Татоя біля Афін до Пароса: Суніон, Мілос, Делос і Міконос, Ікарія й Самос, Патмос, Лерос і Кос, Родос, Карпатос і східний Крит, де колись сідали летючі човни Imperial Airways, а тоді на північ повз Санторіні."
+  },
+  "story": {
+    "en": "The Aegean is the classic sea for island hopping in a light aircraft: short crossings, white villages on brown hills, and an airstrip on almost every inhabited island. This tour starts at Tatoi, north of Athens, the old Dekeleia air base where the Hellenic Air Force Museum keeps its collection, and flies out past the temple of Poseidon at Sounion into the Cyclades.\n\nThe first half crosses the Cyclades from west to east: volcanic Milos, Sifnos, sacred Delos and Mykonos with its windmills. Then the route turns to the eastern Aegean and Ikaria, the island that legend names after Icarus, who flew too close to the sun on wings of wax and feathers. Samos, birthplace of Pythagoras, leads into the Dodecanese: Patmos with the monastery of St John, Leros with the 1930s Italian naval town of Lakki, butterfly-shaped Astypalaia, Kos and the volcano of Nisyros, Symi and Rhodes. On Rhodes you land at Maritsa, built by the Italians in the 1930s and the island's main airport until the present one opened in 1977.\n\nFrom Karpathos and Kasos the route reaches eastern Crete. In the 1930s Imperial Airways flying boats on the route from Britain to Egypt and India called in Mirabello Bay, by the island of Spinalonga; the Short Kent was designed with the range to fly from there to Alexandria without stopping. The last leg crosses the open sea north past the caldera of Santorini and Ios to Paros.\n\nGreek aviation has its own place in this sea: in January 1913 Michael Moutoussis and Aristeidis Moraitinis flew a Farman seaplane from Lemnos, far north of this route, over the Dardanelles in one of the first naval air reconnaissance missions. Today most island strips date from the decades of Olympic Airways and its small-aircraft arm Olympic Aviation.\n\nExpect strong summer north winds, the meltemi, turbulence in the lee of the islands and long stretches over water: carry a life jacket and keep gliding distance to land where you can.",
+    "uk": "Егейське море — класичне місце для перельотів з острова на острів на легкомоторному літаку: короткі переходи, білі села на бурих пагорбах і злітна смуга майже на кожному заселеному острові. Тур починається в Татої на північ від Афін, на старій авіабазі Декелія, де зберігає свою колекцію Музей ВПС Греції, і вилітає повз храм Посейдона на мисі Суніон до Кікладів.\n\nПерша половина перетинає Кіклади із заходу на схід: вулканічний Мілос, Сіфнос, священний Делос і Міконос із його вітряками. Далі маршрут повертає до східної Егеїди й Ікарії — острова, який легенда називає на честь Ікара, що на крилах із воску й пір’я злетів занадто близько до сонця. Самос, батьківщина Піфагора, веде до Додеканесу: Патмос із монастирем святого Іоанна, Лерос з італійським морським містечком Лакі 1930-х років, Астипалея у формі метелика, Кос і вулкан Нісірос, Сімі й Родос. На Родосі ви сідаєте в Маріці: її збудували італійці в 1930-х, і до 1977 року, коли відкрився нинішній аеропорт, вона була головним аеропортом острова.\n\nЗ Карпатоса й Касоса маршрут доходить до східного Криту. У 1930-х летючі човни Imperial Airways на лінії з Британії до Єгипту та Індії сідали в затоці Мірабелло біля острівця Спіналонга; Short Kent проєктували саме так, щоб він мав дальність для перельоту звідти до Александрії без посадок. Останній етап іде над відкритим морем на північ повз кальдеру Санторіні й Іос до Пароса.\n\nГрецька авіація має в цьому морі власну сторінку: у січні 1913 року Міхаїл Мутусіс і Арістідіс Мораїтініс на гідроплані «Фарман» вилетіли з Лемносу, далеко на північ від цього маршруту, і пролетіли над Дарданеллами — це була одна з перших морських повітряних розвідок. Більшість острівних смуг сьогодні походить із часів Olympic Airways та її малої авіації Olympic Aviation.\n\nГотуйтеся до сильних літніх північних вітрів мельтемі, турбулентності з підвітряного боку островів і довгих відрізків над водою: майте рятувальний жилет і, де можна, тримайтеся в межах планування до суходолу."
+  },
+  "legs": [
+    {
+      "from": "LGTT",
+      "to": "LGML",
+      "via": [
+        {
+          "name": {
+            "en": "Temple of Poseidon, Sounion",
+            "uk": "Храм Посейдона на Суніоні"
+          },
+          "lat": 37.6503,
+          "lon": 24.0245
+        },
+        {
+          "name": {
+            "en": "Kea",
+            "uk": "Кеа"
+          },
+          "lat": 37.6125,
+          "lon": 24.34,
+          "q": "Q214109"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Sounion, Kea and Milos.** Tatoi lies at the foot of Mount Parnitha, beside the former royal estate; the Hellenic Air Force Museum is on the field. The route runs down the length of Attica, between Mount Hymettus and the sea, to Cape Sounion, where the white columns of the 5th-century BC temple of Poseidon stand on the cliff edge. Beyond lies Kea, the first of the Cyclades, hilly and terraced, and then a long open-water crossing past Kythnos and Serifos to Milos, a volcanic island famous for the Venus de Milo, found there in 1820, and for its white pumice coast at Sarakiniko.\n\n*Navigation:* depart Tatoi south-east and stay well clear of the Athens airport control zone, passing east of Hymettus along the coast to Sounion; circle the cape at 1,500 ft. Cross to the northern tip of Kea, then track south-south-west over open sea at 4,500 ft to keep gliding range, with Kythnos and Serifos on the left. Milos airport is on the east side of the island near Adamas; paved runway of about 1,070 m, often with a crosswind in the meltemi.",
+        "uk": "**Етап 1 — Суніон, Кеа й Мілос.** Татой лежить біля підніжжя гори Парніта, поруч із колишнім королівським маєтком; на аеродромі розташований Музей ВПС Греції. Маршрут іде через усю Аттику, між горою Іметт і морем, до мису Суніон, де на краю скелі стоять білі колони храму Посейдона V століття до н. е. Далі — Кеа, перший із Кікладів, горбистий і терасований, а потім довгий переліт над відкритою водою повз Кітнос і Серіфос до Мілоса — вулканічного острова, відомого Венерою Мілоською, знайденою тут у 1820 році, і білим пемзовим берегом Саракініко.\n\n*Навігація:* вилітайте з Татоя на південний схід і тримайтеся далеко від контрольованої зони афінського аеропорту, проходячи на схід від Іметту вздовж узбережжя до Суніона; мис обходьте на 1500 футах. Перетніть море до північного краю Кеа, а тоді йдіть на південь-південний захід над відкритим морем на 4500 футах, щоб мати запас планування, лишаючи Кітнос і Серіфос ліворуч. Аеропорт Мілоса — на східному боці острова біля Адамаса; смуга з твердим покриттям близько 1070 м, у мельтемі часто з боковим вітром."
+      }
+    },
+    {
+      "from": "LGML",
+      "to": "LGMK",
+      "via": [
+        {
+          "name": {
+            "en": "Sifnos",
+            "uk": "Сіфнос"
+          },
+          "lat": 36.9667,
+          "lon": 24.7167,
+          "q": "Q212029"
+        },
+        {
+          "name": {
+            "en": "Delos",
+            "uk": "Делос"
+          },
+          "lat": 37.3967,
+          "lon": 25.2683
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Sifnos, Delos and Mykonos.** From Milos the route crosses to Sifnos, an island of terraced hills, white chapels and old towers, then runs north-east across the open middle of the Cyclades towards Delos. This small, low island was in antiquity the sacred birthplace of Apollo and Artemis and one of the great sanctuaries of Greece; its whole surface is an archaeological site, a UNESCO World Heritage Site, with the Terrace of the Lions facing the old sacred harbour. A few miles further is Mykonos, with its whitewashed town and the row of windmills above the harbour.\n\n*Navigation:* climb to 4,500 ft for the crossing, pass over the length of Sifnos, then fly north-east with Paros and Naxos on the right. Keep at least 1,500 ft over Delos and do not circle low over the site. Mykonos airport lies just south-east of the town; paved runway of about 1,900 m. Strong north winds are common, with gusts and turbulence on final.",
+        "uk": "**Етап 2 — Сіфнос, Делос і Міконос.** З Мілоса маршрут перетинає море до Сіфноса — острова терасованих пагорбів, білих каплиць і старих веж, — а тоді йде на північний схід через відкрите серце Кікладів до Делосу. Цей маленький низький острів в античності вважали священним місцем народження Аполлона й Артеміди; тут було одне з найбільших святилищ Греції. Уся його поверхня — археологічна пам’ятка зі Списку світової спадщини ЮНЕСКО, з Терасою левів навпроти старої священної гавані. За кілька миль — Міконос із вибіленим містом і рядом вітряків над гаванню.\n\n*Навігація:* для переходу наберіть 4500 футів, пройдіть уздовж Сіфноса, далі на північний схід, лишаючи Парос і Наксос праворуч. Над Делосом тримайте щонайменше 1500 футів і не кружляйте низько над пам’яткою. Аеропорт Міконоса — трохи на південний схід від міста; смуга з твердим покриттям близько 1900 м. Сильні північні вітри тут звичні, на прямій бувають пориви й турбулентність."
+      }
+    },
+    {
+      "from": "LGMK",
+      "to": "LGSM",
+      "via": [
+        {
+          "airport": "LGIK",
+          "action": "low-pass",
+          "lat": 37.6836,
+          "lon": 26.3478
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Ikaria and Samos.** East of Mykonos the open Icarian Sea begins, named, like the island ahead, after Icarus: in the Greek myth he and his father Daedalus escaped from Crete on wings of feathers and wax, and Icarus fell into this sea when he flew too close to the sun. Ikaria is a long, steep mountain ridge with villages on its slopes; its small airport lies at the island's eastern tip. Beyond the narrow strait is Samos, green and mountainous, the island of Pythagoras. Its ancient town of Pythagoreion and the Heraion sanctuary, with the 6th-century BC Tunnel of Eupalinos, are on the World Heritage List, and they lie right beside the airport.\n\n*Navigation:* fly east over open water at 4,500 ft to the eastern tip of Ikaria and make a low pass over the field, mindful of the high ground to its west. Cross the strait and fly along the south coast of Samos, keeping the 1,400 m Mount Kerkis well to your left. Samos airport lies on the south coast near Pythagoreion; paved runway of about 2,000 m. The border with Türkiye is only a few miles east: do not stray across it.",
+        "uk": "**Етап 3 — Ікарія й Самос.** На схід від Міконоса починається відкрите Ікарійське море, назване, як і острів попереду, на честь Ікара: за грецьким міфом, він і його батько Дедал утекли з Криту на крилах із пір’я й воску, і Ікар упав у це море, коли злетів занадто близько до сонця. Ікарія — довгий крутий гірський хребет із селами на схилах; її маленький аеропорт стоїть на східному краю острова. За вузькою протокою — Самос, зелений і гористий, острів Піфагора. Його античне місто Піфагоріо й святилище Герайон із тунелем Евпаліноса VI століття до н. е. внесені до Списку світової спадщини й лежать просто біля аеропорту.\n\n*Навігація:* летіть на схід над відкритою водою на 4500 футах до східного краю Ікарії й пройдіть низько над аеродромом, зважаючи на високий рельєф на захід від нього. Перетніть протоку й ідіть уздовж південного узбережжя Самоса, лишаючи гору Керкіс (1400 м) далеко ліворуч. Аеропорт Самоса — на південному узбережжі біля Піфагоріо; смуга з твердим покриттям близько 2000 м. Кордон із Туреччиною лише за кілька миль на схід — не перетинайте його."
+      }
+    },
+    {
+      "from": "LGSM",
+      "to": "LGLE",
+      "via": [
+        {
+          "name": {
+            "en": "Monastery of St John, Patmos",
+            "uk": "Монастир святого Іоанна на Патмосі"
+          },
+          "lat": 37.3085,
+          "lon": 26.5475
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Patmos and Leros.** A short hop into the Dodecanese. South-west of Samos lie the little Fourni islands and then Patmos, where the fortified Monastery of St John the Theologian, founded in 1088, crowns the hill above the white town of Chora. Below it is the Cave of the Apocalypse, where tradition places the writing of the Book of Revelation; both are a World Heritage Site. Leros, just to the south-east, is an island of deep bays; its castle on the hill above Platanos looks down on two of them.\n\n*Navigation:* depart Samos to the south-west at 3,000 ft over the strait, pass the Fourni islands on the right and circle Patmos at 1,500 ft above Chora, then turn south-east for Leros. The airport is at Partheni in the north of the island; the paved runway of about 1,000 m is short and is closely bordered by hills and the sea, so plan a stable approach and expect gusts.",
+        "uk": "**Етап 4 — Патмос і Лерос.** Короткий переліт до Додеканесу. На південний захід від Самоса лежать острівці Фурні, а далі Патмос, де пагорб над білим містом Хора вінчає укріплений монастир святого Іоанна Богослова, заснований 1088 року. Нижче — печера Апокаліпсису, де за переказом було написано Книгу Одкровення; обидві пам’ятки внесені до Списку світової спадщини. Лерос, трохи на південний схід, — острів глибоких заток; замок на пагорбі над Платаносом дивиться на дві з них.\n\n*Навігація:* вилітайте із Самоса на південний захід на 3000 футах над протокою, лишіть острови Фурні праворуч, обійдіть Патмос на 1500 футах над Хорою й поверніть на південний схід до Лероса. Аеропорт — у Партені на півночі острова; смуга з твердим покриттям близько 1000 м коротка й затиснута між пагорбами та морем, тож плануйте стабільний захід і чекайте поривів."
+      }
+    },
+    {
+      "from": "LGLE",
+      "to": "LGPL",
+      "via": [
+        {
+          "name": {
+            "en": "Lakki, Leros",
+            "uk": "Лакі на Леросі"
+          },
+          "lat": 37.13,
+          "lon": 26.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Lakki and Astypalaia.** Leros was Italian from 1912 to 1943, and its great sheltered bay of Lakki became a naval and seaplane base. The Italians built the town of Lakki in the 1930s in a rationalist style, with broad streets, a round market and a clock tower that still show plainly from the air. In November 1943 the island was the scene of the Battle of Leros. From Lakki the route leaves the island chain and crosses open sea to the south-west, past the lonely islet of Levitha, to Astypalaia, whose two halves joined by a narrow neck give it the shape of a butterfly; the white Chora climbs to a Venetian castle on the hill.\n\n*Navigation:* fly south down the west side of Leros at 2,000 ft to look into Lakki bay, then climb to 4,500 ft for the open-water crossing to Astypalaia. The airport lies on the narrow isthmus east of Chora; the paved runway is just under 1,000 m, with sea at both ends and frequent strong crosswinds.",
+        "uk": "**Етап 5 — Лакі й Астипалея.** Лерос належав Італії з 1912 до 1943 року, і його велика захищена затока Лакі стала військово-морською базою й базою гідролітаків. Місто Лакі італійці збудували в 1930-х у стилі раціоналізму: широкі вулиці, круглий ринок і годинникова вежа досі добре видні з повітря. У листопаді 1943 року тут відбулася битва за Лерос. Від Лакі маршрут покидає ланцюг островів і йде над відкритим морем на південний захід, повз самотній острівець Левіта, до Астипалеї, дві частини якої з’єднані вузьким перешийком, що надає їй форми метелика; біла Хора піднімається до венеційського замку на пагорбі.\n\n*Навігація:* летіть на південь уздовж західного боку Лероса на 2000 футах, щоб зазирнути в затоку Лакі, тоді наберіть 4500 футів для переходу над відкритим морем до Астипалеї. Аеропорт — на вузькому перешийку на схід від Хори; смуга з твердим покриттям трохи коротша за 1000 м, з морем з обох кінців і частим сильним боковим вітром."
+      }
+    },
+    {
+      "from": "LGPL",
+      "to": "LGKO",
+      "via": [
+        {
+          "name": {
+            "en": "Pothia, Kalymnos",
+            "uk": "Потія на Калімносі"
+          },
+          "lat": 36.951,
+          "lon": 26.985
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Kalymnos and Kos.** From Astypalaia the route crosses north-east to Kalymnos, a rugged limestone island long known for its sponge divers and today for rock climbing on its cliffs; the town of Pothia fills the harbour amphitheatre on the south coast. Across a narrow strait is Kos, long and green, the island of Hippocrates. Its town keeps the castle of the Knights of St John by the harbour and the Asklepieion, the ancient healing sanctuary, on a terraced hillside above it.\n\n*Navigation:* climb to 4,500 ft for the open crossing to Kalymnos, pass along its south coast at 2,000 ft or above, keeping clear of the high ground, then cross the strait to Kos. The airport lies inland in the middle of the island near Antimachia; paved runway of about 2,400 m, with airline traffic in summer, so listen out early and expect to be sequenced.",
+        "uk": "**Етап 6 — Калімнос і Кос.** Від Астипалеї маршрут перетинає море на північний схід до Калімноса — скелястого вапнякового острова, здавна відомого ловцями губок, а нині скелелазінням на його кручах; місто Потія заповнює амфітеатр гавані на південному узбережжі. За вузькою протокою — Кос, довгий і зелений, острів Гіппократа. Його місто зберігає замок лицарів святого Іоанна біля гавані й Асклепіон, античне святилище зцілення, на терасованому схилі над ним.\n\n*Навігація:* для відкритого переходу до Калімноса наберіть 4500 футів, пройдіть уздовж його південного узбережжя не нижче 2000 футів, тримаючись осторонь високого рельєфу, і перетніть протоку до Коса. Аеропорт — усередині острова, посередині, біля Антимахії; смуга з твердим покриттям близько 2400 м, улітку тут рейсовий рух, тож виходьте на зв’язок заздалегідь і чекайте вказівок щодо черговості."
+      }
+    },
+    {
+      "from": "LGKO",
+      "to": "LGRD",
+      "via": [
+        {
+          "name": {
+            "en": "Mandraki, Nisyros",
+            "uk": "Мандракі на Нісіросі"
+          },
+          "lat": 36.611,
+          "lon": 27.135
+        },
+        {
+          "name": {
+            "en": "Symi",
+            "uk": "Сімі"
+          },
+          "lat": 36.5989,
+          "lon": 27.8342,
+          "q": "Q429430"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Nisyros, Symi and Rhodes.** South of Kos rises Nisyros, a round volcanic island whose centre is a caldera with steaming craters on its floor; the village of Mandraki lies on the north coast below a monastery and a castle. The route then runs east, between Tilos and the Turkish coast, to Symi, whose harbour is lined with pastel neoclassical houses built in its days of shipbuilding and sponge trade. Ahead is Rhodes, the largest island of the Dodecanese. Maritsa, in the hills inland from its west coast, was built by the Italians in the 1930s and was the island's main airport until the present Diagoras airport opened by the coast in 1977; today it is an air force field.\n\n*Navigation:* fly south from Kos at 3,000 ft and pass along the north coast of Nisyros, not over the caldera. Turn east for Symi at 3,000 ft, staying on the Greek side of the border. From Symi fly south-east to Rhodes, contact Rhodes approach early and keep clear of the Diagoras zone as instructed. Maritsa has a paved runway of about 2,400 m among low hills; it is a military field, so check that it is available.",
+        "uk": "**Етап 7 — Нісірос, Сімі й Родос.** На південь від Коса здіймається Нісірос — круглий вулканічний острів, центр якого займає кальдера з паруючими кратерами на дні; село Мандракі лежить на північному узбережжі під монастирем і замком. Далі маршрут іде на схід, між Тілосом і турецьким берегом, до Сімі, гавань якого обрамлюють пастельні неокласичні будинки часів суднобудування й торгівлі губками. Попереду — Родос, найбільший острів Додеканесу. Маріцу, серед пагорбів углибині від західного узбережжя, збудували італійці в 1930-х; вона була головним аеропортом острова, доки 1977 року біля моря не відкрився нинішній аеропорт «Діагорас». Тепер це аеродром ВПС.\n\n*Навігація:* летіть від Коса на південь на 3000 футах і пройдіть уздовж північного берега Нісіроса, не над кальдерою. Поверніть на схід до Сімі на 3000 футах, лишаючись на грецькому боці кордону. Від Сімі — на південний схід до Родосу; заздалегідь вийдіть на зв’язок із родоським підходом і тримайтеся осторонь зони «Діагораса», як вкажуть. Маріца має смугу з твердим покриттям близько 2400 м серед невисоких пагорбів; це військовий аеродром, тож перевірте, чи він доступний."
+      }
+    },
+    {
+      "from": "LGRD",
+      "to": "LGKP",
+      "via": [
+        {
+          "name": {
+            "en": "Acropolis of Lindos",
+            "uk": "Акрополь Ліндоса"
+          },
+          "lat": 36.0917,
+          "lon": 28.0883
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Lindos and Karpathos.** The route runs down the eastern side of Rhodes, past Mount Atavyros, the island's highest summit, on the right, to Lindos. Its acropolis stands on a sheer rock above the sea, with the columns of the sanctuary of Athena Lindia inside the walls of the Knights' castle and the white village at its foot; St Paul's Bay is a small round cove just beside it. From the southern cape of Rhodes the open sea stretches south-west to Karpathos, a long mountainous island; the airport is on its flat southern tip.\n\n*Navigation:* from Maritsa fly south-east to the east coast, then follow it south at 2,000 ft, keeping Atavyros well to the right. Pass Lindos offshore at 1,500 ft, continue to Prasonisi at the southern tip, then climb to 4,500 ft for about 30 NM of open water to Karpathos. The airport has a paved runway of about 2,400 m on the windy southern plain; strong westerly and northerly winds funnel round the mountains.",
+        "uk": "**Етап 8 — Ліндос і Карпатос.** Маршрут іде східним боком Родосу, повз гору Атавірос, найвищу вершину острова, праворуч, до Ліндоса. Його акрополь стоїть на прямовисній скелі над морем: колони святилища Афіни Ліндії — всередині мурів лицарського замку, а біле село — біля підніжжя; поруч кругла маленька бухта святого Павла. Від південного мису Родосу відкрите море тягнеться на південний захід до Карпатоса — довгого гористого острова; аеропорт стоїть на його пласкому південному краю.\n\n*Навігація:* від Маріци летіть на південний схід до східного узбережжя, далі вздовж нього на південь на 2000 футах, лишаючи Атавірос далеко праворуч. Ліндос проходьте над морем на 1500 футах, продовжуйте до Прасонісі на південному краю, а тоді наберіть 4500 футів для приблизно 30 морських миль над відкритою водою до Карпатоса. Аеропорт має смугу з твердим покриттям близько 2400 м на вітряній південній рівнині; сильні західні й північні вітри огинають гори."
+      }
+    },
+    {
+      "from": "LGKP",
+      "to": "LGST",
+      "via": [
+        {
+          "airport": "LGKS",
+          "action": "low-pass",
+          "lat": 35.4214,
+          "lon": 26.91
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Kasos and eastern Crete.** West of Karpathos, across a strait a few miles wide, lies Kasos, a small, bare island with a short airstrip beside its main village; it is one of the smallest island airports in Greece. From there the route crosses the Kasos Strait, a stretch of open sea often whipped by wind, towards the eastern end of Crete. The coast ahead is dry and rocky: Cape Sideros at the north-eastern tip, the fortified Toplou monastery on the plateau, and the town of Sitia around its bay.\n\n*Navigation:* fly west from Karpathos at 2,500 ft, make a low pass over Kasos, then climb to 4,500 ft for about 40 NM of open water to Crete. Make landfall near Cape Sideros and follow the north coast west to Sitia. The airport lies on the plateau just above the town; paved runway of about 2,000 m, with high ground to the south and turbulence in strong northerly winds.",
+        "uk": "**Етап 9 — Касос і східний Крит.** На захід від Карпатоса, через протоку завширшки кілька миль, лежить Касос — маленький голий острів із короткою смугою біля головного села; це один із найменших острівних аеропортів Греції. Звідти маршрут перетинає Касоську протоку, відкрите море, яке часто збурює вітер, до східного краю Криту. Берег попереду сухий і скелястий: мис Сідерос на північно-східному краю, укріплений монастир Топлу на плато й місто Сітія навколо своєї затоки.\n\n*Навігація:* летіть від Карпатоса на захід на 2500 футах, пройдіть низько над Касосом, тоді наберіть 4500 футів для приблизно 40 морських миль над відкритою водою до Криту. Вийдіть до берега біля мису Сідерос і йдіть уздовж північного узбережжя на захід до Сітії. Аеропорт — на плато просто над містом; смуга з твердим покриттям близько 2000 м, з високим рельєфом на півдні й турбулентністю в сильний північний вітер."
+      }
+    },
+    {
+      "from": "LGST",
+      "to": "LGPA",
+      "via": [
+        {
+          "name": {
+            "en": "Spinalonga",
+            "uk": "Спіналонга"
+          },
+          "lat": 35.297,
+          "lon": 25.738,
+          "q": "Q916136"
+        },
+        {
+          "name": {
+            "en": "Santorini",
+            "uk": "Санторіні"
+          },
+          "lat": 36.415,
+          "lon": 25.4325,
+          "q": "Q129296"
+        },
+        {
+          "name": {
+            "en": "Ios",
+            "uk": "Іос"
+          },
+          "lat": 36.7167,
+          "lon": 25.3167,
+          "q": "Q216993"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Mirabello Bay, Santorini and Paros.** West of Sitia opens Mirabello Bay. At its northern end the small island of Spinalonga carries a Venetian sea fortress, later a leper colony until 1957. In the 1930s the sheltered water between Spinalonga and the Cretan shore was a flying-boat harbour of Imperial Airways on its route to Egypt and India; the Short Kent was built with the range for the crossing from here to Alexandria, and one of them, *Scipio*, sank here after a heavy landing in 1936. From Crete the route crosses the open sea north to Santorini, the drowned caldera of a great Bronze Age eruption, with white towns on its cliff rim, then Ios and finally Paros, with its marble hills.\n\n*Navigation:* follow the coast west from Sitia at 2,000 ft and circle Spinalonga at 1,500 ft. Then climb to 5,500 ft for about 65 NM of open water to Santorini; pass along the caldera at a safe height, keeping clear of the Santorini zone as instructed. Continue north over Ios to Paros. The airport is on the south-west coast; paved runway of about 1,400 m, with crosswinds in the meltemi. This is the longest sea crossing of the tour: fly it only in settled weather.",
+        "uk": "**Етап 10 — затока Мірабелло, Санторіні й Парос.** На захід від Сітії відкривається затока Мірабелло. На її північному кінці острівець Спіналонга несе венеційську морську фортецю, яка згодом, аж до 1957 року, була колонією прокажених. У 1930-х захищена вода між Спіналонгою й критським берегом була гаванню летючих човнів Imperial Airways на лінії до Єгипту та Індії; Short Kent збудували з дальністю для переходу звідси до Александрії, а один із них, *Scipio*, затонув тут 1936 року після жорсткої посадки. Від Криту маршрут перетинає відкрите море на північ до Санторіні — затопленої кальдери великого виверження бронзової доби з білими містами на краю кручі, далі Іос і, нарешті, Парос із його мармуровими пагорбами.\n\n*Навігація:* ідіть уздовж берега на захід від Сітії на 2000 футах і обійдіть Спіналонгу на 1500 футах. Тоді наберіть 5500 футів для приблизно 65 морських миль над відкритою водою до Санторіні; пройдіть уздовж кальдери на безпечній висоті, тримаючись осторонь зони Санторіні, як вкажуть. Далі на північ над Іосом до Пароса. Аеропорт — на південно-західному узбережжі; смуга з твердим покриттям близько 1400 м, у мельтемі з боковим вітром. Це найдовший морський перехід туру: летіть його лише в стійку погоду."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Short_Kent",
+    "https://en.wikipedia.org/wiki/Mirabello_Bay",
+    "https://en.wikipedia.org/wiki/Rhodes_Air_Base",
+    "https://en.wikipedia.org/wiki/Rhodes_International_Airport"
+  ]
+}

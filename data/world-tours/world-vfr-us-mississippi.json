@@ -1,0 +1,497 @@
+{
+  "id": "world-vfr-us-mississippi",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "United States: Down the Mississippi, from Lake Itasca to New Orleans",
+    "uk": "США: униз Міссісіпі — від озера Айтаска до Нового Орлеана"
+  },
+  "summary": {
+    "en": "Twenty-three legs down the whole Mississippi, from its source at Lake Itasca in Minnesota past Lindbergh's boyhood home, the Twin Cities, the bluffs of the upper river, St. Louis, the Delta and Vicksburg to New Orleans.",
+    "uk": "Двадцять три етапи вздовж усієї Міссісіпі — від витоку в озері Айтаска в Міннесоті повз дім дитинства Ліндберга, Міста-близнюки, урвища верхньої течії, Сент-Луїс, Дельту й Віксберг до Нового Орлеана."
+  },
+  "story": {
+    "en": "The Mississippi is the great river of North America, and from the air it is the easiest of guides: a small stream at first, then a chain of lakes, then a broad river between bluffs, and finally a brown giant winding through its own flood plain to the Gulf. This tour follows it in twenty-three legs through ten states.\n\nIt starts at Lake Itasca in the forests of northern Minnesota, where the river leaves the lake as a creek you can wade across. Below Little Falls lies the farm where Charles Lindbergh grew up. At Minneapolis the river drops over St. Anthony Falls; the Twin Cities are the birthplace of Northwest Airways, which began carrying the airmail to Chicago in 1926. Further down, the river runs between wooded bluffs past Lake Pepin, where water skiing was invented in 1922, and Winona, whose airport is named after the record-breaking light-plane pilot Max Conrad.\n\nSt. Louis is the river's aviation capital. Theodore Roosevelt became the first American president, past or present, to fly when he took a short flight there in 1910; Lindbergh flew the airmail from St. Louis to Chicago in 1926, and St. Louis backers paid for the *Spirit of St. Louis*. McDonnell Aircraft, founded in the city in 1939, built the Mercury and Gemini spacecraft.\n\nBelow Cairo, where the Ohio joins, the river enters the lowlands: Memphis, home of FedEx since 1973, then the cotton country of the Delta. Crop dusting from the air was developed here in the 1920s, and the dusting firm Huff Daland, based in Monroe near Vicksburg, grew into Delta Air Lines. The last legs pass Natchez, Baton Rouge and the old plantations to New Orleans, where the airport still carries the code MSY of Moisant Field, named after the aviator John Moisant.\n\nExpect controlled airspace at the Twin Cities, St. Louis, Memphis and New Orleans, locks, dams and power lines across the river, and summer thunderstorms in the south.",
+    "uk": "Міссісіпі — велика ріка Північної Америки, і з повітря це найпростіший провідник: спершу струмок, потім ланцюг озер, далі широка ріка між урвищами й нарешті бурий велетень, що в'ється власною заплавою до Мексиканської затоки. Цей тур іде за нею двадцятьма трьома етапами через десять штатів.\n\nВін починається в озері Айтаска серед лісів північної Міннесоти, де ріка витікає струмком, який можна перейти вбрід. Нижче Літл-Фолс лежить ферма, на якій виріс Чарльз Ліндберг. У Міннеаполісі ріка спадає водоспадом Святого Антонія; Міста-близнюки — батьківщина Northwest Airways, яка 1926 року почала возити авіапошту до Чикаго. Далі ріка тече між лісистими урвищами повз озеро Пепін, де 1922 року винайшли водні лижі, і Вайнону, чий аеропорт названо на честь рекордсмена легкої авіації Макса Конрада.\n\nСент-Луїс — авіаційна столиця ріки. Теодор Рузвельт тут 1910 року став першим американським президентом, чинним чи колишнім, який піднявся в повітря; Ліндберг 1926 року возив звідси пошту до Чикаго, а бізнесмени Сент-Луїса оплатили його «Дух Сент-Луїса». McDonnell Aircraft, заснована в місті 1939 року, будувала космічні кораблі «Меркурій» і «Джеміні».\n\nНижче Каїра, де впадає Огайо, ріка виходить на низовини: Мемфіс, дім FedEx з 1973 року, далі бавовняний край Дельти. Тут у 1920-х роках розвинули авіаційне обприскування полів, і фірма Huff Daland з Монро неподалік Віксберга виросла в Delta Air Lines. Останні етапи минають Натчез, Батон-Руж і старі плантації до Нового Орлеана, де аеропорт досі має код MSY колишнього поля Моїсант, названого на честь авіатора Джона Моїсанта.\n\nГотуйтеся до контрольованого простору біля Міст-близнюків, Сент-Луїса, Мемфіса й Нового Орлеана, шлюзів, гребель і ліній електропередач через ріку та літніх гроз на півдні."
+  },
+  "legs": [
+    {
+      "from": "KPKD",
+      "to": "KBJI",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Itasca, source of the Mississippi",
+            "uk": "Озеро Айтаска, витік Міссісіпі"
+          },
+          "lat": 47.2395,
+          "lon": -95.2075
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The source at Lake Itasca.** Park Rapids lies among lakes and pine forest in northern Minnesota. North of it is Itasca State Park, founded in 1891 and the oldest state park in Minnesota, around the small Lake Itasca, which the explorer Henry Schoolcraft identified as the source of the Mississippi in 1832. At the north end of the lake the river leaves over a line of stepping stones as a stream a few metres wide. Surprisingly, it first flows north, winding through marsh and woods towards Bemidji, where it passes through Lake Bemidji.\n\n*Navigation:* fly north from Park Rapids over the forest to Lake Itasca; circle the north end at 2,500 ft to see where the river begins, then follow the meandering stream north-east to Bemidji. Terrain is low and wooded with few landing places. Bemidji Regional has long paved runways south-west of the town.",
+        "uk": "**Етап 1 — Витік в озері Айтаска.** Парк-Рапідс лежить серед озер і соснових лісів північної Міннесоти. На північ від нього — парк штату Айтаска, заснований 1891 року, найстаріший у Міннесоті, довкола невеликого озера Айтаска, яке дослідник Генрі Скулкрафт 1832 року визначив як витік Міссісіпі. На північному кінці озера ріка витікає через ряд каменів-переходів струмком кілька метрів завширшки. Несподівано вона спершу тече на північ, петляючи болотами й лісами до Беміджі, де проходить через озеро Беміджі.\n\n*Навігація:* з Парк-Рапідса на північ над лісом до озера Айтаска; облетіть його північний кінець на 2500 футах, щоб побачити початок ріки, тоді йдіть за звивистим струмком на північний схід до Беміджі. Рельєф низький і лісистий, місць для посадки мало. Беміджі-Ріджинал має довгі смуги з твердим покриттям на південний захід від міста."
+      }
+    },
+    {
+      "from": "KBJI",
+      "to": "KGPZ",
+      "via": [
+        {
+          "name": { "en": "Cass Lake", "uk": "Озеро Кесс" },
+          "lat": 47.38,
+          "lon": -94.6
+        },
+        {
+          "name": { "en": "Lake Winnibigoshish", "uk": "Озеро Віннібігошиш" },
+          "lat": 47.43,
+          "lon": -94.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The lake country.** From Bemidji, with its giant statues of Paul Bunyan and his blue ox Babe put up in 1937, the young river turns east and runs through a string of large lakes in the Chippewa National Forest: first Cass Lake with its wooded islands, then the wide open water of Lake Winnibigoshish, held back by a dam built in the 1880s. Beyond, the river winds south-east through bog and forest to Grand Rapids, an old logging town at the head of the river's former steamboat navigation, and the birthplace of the actress Judy Garland.\n\n*Navigation:* follow the river east from Lake Bemidji to Cass Lake and Lake Winnibigoshish, then the river and US 2 south-east to Grand Rapids. Cruise 2,500 ft. The land is forest and water with few roads. Grand Rapids–Itasca County has a paved runway south of the town.",
+        "uk": "**Етап 2 — Озерний край.** Від Беміджі з велетенськими статуями лісоруба Пола Баньяна і його синього вола Бейба, поставленими 1937 року, молода ріка повертає на схід і тече ланцюгом великих озер у Національному лісі Чіппева: спершу озеро Кесс з лісистими островами, тоді широка відкрита вода Віннібігошишу, підпертого греблею 1880-х років. Далі ріка в'ється на південний схід болотами й лісом до Гранд-Рапідса — старого лісорубного міста на межі колишнього пароплавного судноплавства, батьківщини акторки Джуді Гарленд.\n\n*Навігація:* ідіть за рікою на схід від озера Беміджі до Кесса й Віннібігошишу, тоді вздовж ріки й дороги US 2 на південний схід до Гранд-Рапідса. Крейсерська висота 2500 футів. Унизу ліс і вода, доріг мало. Гранд-Рапідс–Айтаска-Каунті має смугу з твердим покриттям на південь від міста."
+      }
+    },
+    {
+      "from": "KGPZ",
+      "to": "KLXL",
+      "via": [
+        {
+          "name": { "en": "Aitkin", "uk": "Ейткін" },
+          "lat": 46.533,
+          "lon": -93.71
+        },
+        {
+          "name": { "en": "Brainerd", "uk": "Брейнерд" },
+          "lat": 46.358,
+          "lon": -94.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — South to Little Falls.** Below Grand Rapids the river makes its great bend to the south. It meanders through the wide marshes of the Aitkin area in loops and oxbows, then swings west to Brainerd, a railway and lake-resort town, before heading straight south through farmland and woods. At Little Falls the river drops over a dam in the middle of the town. Just south of it, on the west bank, stands the Lindbergh house, where Charles Lindbergh spent his boyhood summers before becoming the most famous aviator of his time; the farm is now a state park and historic site.\n\n*Navigation:* follow the river south from Grand Rapids to Aitkin, then west to Brainerd and south to Little Falls. Cruise 2,500 ft. Camp Ripley, a military training area with restricted airspace, lies along the river north of Little Falls: check its status or pass east of it. Little Falls–Morrison County has a paved runway of about 1,220 m (4,000 ft).",
+        "uk": "**Етап 3 — На південь до Літл-Фолс.** Нижче Гранд-Рапідса ріка робить великий поворот на південь. Вона петляє широкими болотами довкола Ейткіна, утворюючи меандри й стариці, потім відхиляється на захід до Брейнерда — залізничного й курортного міста — і далі йде прямо на південь між полями й лісами. У Літл-Фолс ріка спадає з греблі посеред міста. Трохи південніше, на західному березі, стоїть дім Ліндбергів, де Чарльз Ліндберг провів літа свого дитинства, задовго до того як став найвідомішим авіатором своєї доби; садиба тепер є парком штату й історичною пам'яткою.\n\n*Навігація:* за рікою на південь від Гранд-Рапідса до Ейткіна, тоді на захід до Брейнерда й на південь до Літл-Фолс. Крейсерська висота 2500 футів. Уздовж ріки на північ від Літл-Фолс лежить військовий полігон Кемп-Ріплі зі зоною обмеження: перевірте її статус або обходьте зі сходу. Літл-Фолс–Моррісон-Каунті має смугу з твердим покриттям близько 1220 м."
+      }
+    },
+    {
+      "from": "KLXL",
+      "to": "KANE",
+      "via": [
+        {
+          "name": { "en": "Charles A. Lindbergh House", "uk": "Дім Чарльза Ліндберга" },
+          "lat": 45.958,
+          "lon": -94.387
+        },
+        {
+          "name": { "en": "St. Cloud", "uk": "Сент-Клауд" },
+          "lat": 45.56,
+          "lon": -94.16
+        },
+        {
+          "name": { "en": "Anoka, mouth of the Rum River", "uk": "Аноука, гирло річки Рам" },
+          "lat": 45.198,
+          "lon": -93.387
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Lindbergh's river to Anoka.** Right after take-off the Lindbergh farm passes below on the west bank, with its house among the trees by the water. The river then flows south-east past Sauk Rapids to St. Cloud, a city known for its granite quarries, and on through a widening valley of farms and small towns, past Monticello and Elk River. At Anoka the Rum River joins from the north, and the edge of the Twin Cities begins. Anoka County–Blaine Airport, also called Janes Field, is a busy general aviation field on the northern side of the metropolitan area.\n\n*Navigation:* follow the river south-east all the way: St. Cloud, Monticello with its power plant, Elk River and Anoka. Cruise 2,500 ft, at least 1,500 ft above the towns; stay below the Minneapolis Class B shelves near Anoka. Anoka County–Blaine has paved runways and a tower.",
+        "uk": "**Етап 4 — Річкою Ліндберга до Аноуки.** Одразу після зльоту на західному березі пропливає садиба Ліндбергів — дім серед дерев біля води. Далі ріка тече на південний схід повз Саук-Рапідс до Сент-Клауда, міста гранітних кар'єрів, і ширшою долиною з фермами й містечками повз Монтічелло та Елк-Рівер. В Аноуці з півночі впадає річка Рам, і починається околиця Міст-близнюків. Аеропорт Аноука-Каунті–Блейн, відомий також як Джейнс-Філд, — жвавий аеродром загальної авіації на півночі агломерації.\n\n*Навігація:* весь час ідіть за рікою на південний схід: Сент-Клауд, Монтічелло з електростанцією, Елк-Рівер і Аноука. Крейсерська висота 2500 футів, щонайменше 1500 футів над містами; біля Аноуки тримайтеся нижче полиць зони класу B Міннеаполіса. Аноука-Каунті–Блейн має смуги з твердим покриттям і вежу."
+      }
+    },
+    {
+      "from": "KANE",
+      "to": "KRGK",
+      "via": [
+        {
+          "name": { "en": "Saint Anthony Falls", "uk": "Водоспад Святого Антонія" },
+          "lat": 44.9817,
+          "lon": -93.2586,
+          "q": "Q1752963"
+        },
+        {
+          "name": { "en": "Cathedral of Saint Paul", "uk": "Собор Святого Павла в Сент-Полі" },
+          "lat": 44.9469,
+          "lon": -93.1089,
+          "q": "Q655014"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Twin Cities.** In downtown Minneapolis the river drops over St. Anthony Falls, the only major natural waterfall on the Mississippi, now shaped by a concrete apron and locks. The falls powered the flour mills that made Minneapolis grow, and the curved Stone Arch Bridge of 1883 still crosses below them. Downstream the river runs through a deep gorge to St. Paul, whose domed cathedral rises on a hill above the downtown. The Twin Cities are the birthplace of Northwest Airways, which flew its first airmail between here and Chicago in October 1926 and grew into a major airline. Below St. Paul the river turns south-east past the bluffs towards Red Wing.\n\n*Navigation:* this leg crosses the Minneapolis Class B: obtain a clearance from Minneapolis Approach for the river route, or stay below the shelves as instructed. Fly along the river through both downtowns, keeping 1,500 ft above the buildings, then follow it south-east. Red Wing Regional lies on the Wisconsin side of the river with a paved runway.",
+        "uk": "**Етап 5 — Міста-близнюки.** У центрі Міннеаполіса ріка спадає водоспадом Святого Антонія — єдиним великим природним водоспадом на Міссісіпі, тепер укріпленим бетонним фартухом і шлюзами. Водоспад рухав борошномельні млини, з яких виріс Міннеаполіс, а нижче нього досі стоїть вигнутий кам'яний арковий міст 1883 року. Далі ріка тече глибокою ущелиною до Сент-Пола, де над центром на пагорбі височіє купол собору. Міста-близнюки — батьківщина Northwest Airways, яка в жовтні 1926 року відкрила авіапошту між ними й Чикаго і згодом стала великою авіакомпанією. Нижче Сент-Пола ріка повертає на південний схід повз урвища до Ред-Вінга.\n\n*Навігація:* етап перетинає зону класу B Міннеаполіса: отримайте дозвіл Minneapolis Approach на маршрут уздовж ріки або тримайтеся нижче полиць за вказівками. Летіть над рікою через обидва центри щонайменше 1500 футів над будинками, тоді за нею на південний схід. Ред-Вінг-Ріджинал лежить на вісконсинському березі, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "KRGK",
+      "to": "KONA",
+      "via": [
+        {
+          "name": { "en": "Lake Pepin", "uk": "Озеро Пепін" },
+          "lat": 44.4982,
+          "lon": -92.3013,
+          "q": "Q1545321"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Lake Pepin and the bluffs.** Below Red Wing the river widens into Lake Pepin, a natural lake more than 20 miles long formed where the sediment of the Chippewa River dammed the Mississippi. In 1922 Ralph Samuelson rode the first water skis here, at Lake City on the Minnesota shore. Limestone bluffs several hundred feet high line both banks, and below the lake the river breaks into channels, islands and backwaters of the Upper Mississippi wildlife refuge. Winona lies on a sandbar under the bluffs; its airport is named after Max Conrad, the Winona pilot known as the \"Flying Grandfather\", who set long-distance records in light Piper aircraft in the 1950s and 1960s.\n\n*Navigation:* follow the river south-east down the length of Lake Pepin and on past Wabasha to Winona. Cruise 2,000 ft, clear of the bluff tops; watch for power lines across the valley. Winona–Max Conrad Field has a paved runway on the river flats north-west of the town.",
+        "uk": "**Етап 6 — Озеро Пепін і урвища.** Нижче Ред-Вінга ріка розливається в озеро Пепін — природне озеро понад 30 км завдовжки, яке утворилося там, де наноси річки Чіппева підперли Міссісіпі. 1922 року Ральф Семюелсон уперше став тут на водні лижі — у Лейк-Сіті на міннесотському березі. Обабіч стоять вапнякові урвища заввишки в сотні футів, а нижче озера ріка розпадається на протоки, острови й затоки заповідника верхньої Міссісіпі. Вайнона лежить на піщаній косі під урвищами; її аеропорт названо на честь місцевого пілота Макса Конрада, «Літаючого дідуся», який у 1950–1960-х роках встановлював рекорди дальності на легких літаках Piper.\n\n*Навігація:* ідіть за рікою на південний схід уздовж усього озера Пепін і далі повз Вабашу до Вайнони. Крейсерська висота 2000 футів, вище від верхівок урвищ; зважайте на лінії електропередач через долину. Вайнона–Макс-Конрад-Філд має смугу з твердим покриттям на заплаві на північний захід від міста."
+      }
+    },
+    {
+      "from": "KONA",
+      "to": "KPDC",
+      "via": [
+        {
+          "name": { "en": "La Crosse", "uk": "Ла-Кросс" },
+          "lat": 43.81,
+          "lon": -91.25
+        },
+        {
+          "name": {
+            "en": "Effigy Mounds National Monument",
+            "uk": "Національна пам'ятка Еффіджі-Маундс"
+          },
+          "lat": 43.089,
+          "lon": -91.185
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Driftless Area.** This stretch runs through the Driftless Area, a region the glaciers of the last ice age passed by, so its deep valleys and high bluffs were never smoothed. La Crosse sits where the Black and La Crosse rivers join the Mississippi, below Grandad Bluff. South of it the river forms the border between Wisconsin and Minnesota, then Iowa, with a lock and dam every few miles holding back long pools. On the Iowa bluffs above the river, Effigy Mounds National Monument preserves earthen mounds built by Native Americans, some shaped like bears and birds, best seen from the air in low sun.\n\n*Navigation:* follow the river south from Winona to La Crosse, then on past the locks to Prairie du Chien. Cruise 2,500 ft; stay below the La Crosse Class D or talk to the tower. Prairie du Chien has a paved runway on the river terrace south of the town.",
+        "uk": "**Етап 7 — Безльодовиковий край.** Ця ділянка проходить Безльодовиковим краєм — регіоном, який оминули льодовики останнього льодовикового періоду, тож його глибокі долини й високі урвища ніколи не були згладжені. Ла-Кросс стоїть там, де в Міссісіпі впадають Блек і Ла-Кросс, під скелею Грендед-Блафф. Південніше ріка стає кордоном між Вісконсином і Міннесотою, а потім Айовою, і кожні кілька миль шлюз із греблею підпирає довгі плеса. На айовських урвищах над рікою пам'ятка Еффіджі-Маундс зберігає земляні кургани корінних американців, частина з них — у формі ведмедів і птахів; найкраще їх видно з повітря при низькому сонці.\n\n*Навігація:* за рікою на південь від Вайнони до Ла-Кросса, тоді повз шлюзи до Прері-дю-Шина. Крейсерська висота 2500 футів; тримайтеся поза зоною класу D Ла-Кросса або говоріть з вежею. Прері-дю-Шин має смугу з твердим покриттям на річковій терасі на південь від міста."
+      }
+    },
+    {
+      "from": "KPDC",
+      "to": "KDBQ",
+      "via": [
+        {
+          "name": { "en": "Cassville", "uk": "Кассвілл" },
+          "lat": 42.714,
+          "lon": -90.99
+        },
+        {
+          "name": { "en": "Dubuque", "uk": "Дубьюк" },
+          "lat": 42.5,
+          "lon": -90.66
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Prairie du Chien to Dubuque.** Prairie du Chien, an old fur-trading post at the mouth of the Wisconsin River, is one of the oldest European settlements on the upper river. Below it the valley stays deep and green, with railways running along both banks under the bluffs and small river towns like Guttenberg and Cassville, where a car ferry still crosses. Dubuque, the oldest city in Iowa, spreads over terraces below steep bluffs, with church spires, old brick streets and a short funicular railway climbing the hill.\n\n*Navigation:* follow the river south past Guttenberg and Cassville to Dubuque. Cruise 2,500 ft, at least 1,500 ft above Dubuque. Dubuque Regional lies on the upland south of the city, a few miles west of the river, with long paved runways and a tower.",
+        "uk": "**Етап 8 — Від Прері-дю-Шина до Дубьюка.** Прері-дю-Шин, давня факторія торгівлі хутром у гирлі річки Вісконсин, — одне з найстаріших європейських поселень на верхній Міссісіпі. Нижче долина лишається глибокою й зеленою: залізниці йдуть обома берегами під урвищами, і трапляються річкові містечка на кшталт Гуттенберга й Кассвілла, де досі ходить автомобільний пором. Дубьюк, найстаріше місто Айови, розкинувся на терасах під крутими урвищами — шпилі церков, старі цегляні вулиці й короткий фунікулер на пагорб.\n\n*Навігація:* за рікою на південь повз Гуттенберг і Кассвілл до Дубьюка. Крейсерська висота 2500 футів, над Дубьюком щонайменше 1500 футів. Дубьюк-Ріджинал лежить на височині на південь від міста, за кілька миль на захід від ріки, довгі смуги з твердим покриттям і вежа."
+      }
+    },
+    {
+      "from": "KDBQ",
+      "to": "KDVN",
+      "via": [
+        {
+          "name": { "en": "Clinton", "uk": "Клінтон" },
+          "lat": 41.844,
+          "lon": -90.19
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Down to the Quad Cities.** Below Dubuque the bluffs gradually step back and the valley opens. The river passes Bellevue and Sabula, a town on an island, and reaches Clinton, an old lumber city where a lock and dam hold the river back in a broad pool. Here the river turns south-west, and the Quad Cities of Davenport, Bettendorf, Rock Island and Moline lie ahead, where the Mississippi flows from east to west for a stretch. Davenport Municipal is on the upland north of the city.\n\n*Navigation:* follow the river south-east from Dubuque past Bellevue and Sabula to Clinton, then cut south-west over the farmland to Davenport Municipal. Cruise 2,500 ft. Stay north of the Quad City International Class C. Davenport has paved runways and no tower.",
+        "uk": "**Етап 9 — Униз до Квад-Сітіс.** Нижче Дубьюка урвища поступово відступають, і долина відкривається. Ріка минає Белв'ю й Сабулу, містечко на острові, і доходить до Клінтона — старого лісопильного міста, де шлюз і гребля підпирають ріку в широке плесо. Тут ріка повертає на південний захід, а попереду — Квад-Сітіс: Девенпорт, Беттендорф, Рок-Айленд і Молін, де Міссісіпі на певному відрізку тече зі сходу на захід. Девенпорт-Муніципал лежить на височині на північ від міста.\n\n*Навігація:* за рікою на південний схід від Дубьюка повз Белв'ю й Сабулу до Клінтона, тоді навпростець на південний захід над полями до Девенпорта. Крейсерська висота 2500 футів. Тримайтеся північніше зони класу C міжнародного аеропорту Квад-Сіті. Девенпорт має смуги з твердим покриттям, вежі немає."
+      }
+    },
+    {
+      "from": "KDVN",
+      "to": "KBRL",
+      "via": [
+        {
+          "name": { "en": "Rock Island Arsenal", "uk": "Арсенал Рок-Айленд" },
+          "lat": 41.52,
+          "lon": -90.54
+        },
+        {
+          "name": { "en": "Muscatine", "uk": "Маскатін" },
+          "lat": 41.42,
+          "lon": -91.05
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Rock Island to Burlington.** Between Davenport and Rock Island lies Arsenal Island, home of the Rock Island Arsenal since the 1860s, with its stone workshops and Lock and Dam 15 beside it. Below the Quad Cities the river runs west to Muscatine, once famous for making buttons from river mussel shells, then turns south again in a wide valley of farmland, sloughs and islands. Burlington stands on bluffs on the Iowa bank, with the zigzag Snake Alley street and a cable-stayed bridge across the river.\n\n*Navigation:* fly south over Davenport to the arsenal, staying clear of the Quad City International Class C or talking to Quad City Approach, then follow the river west to Muscatine and south to Burlington. Cruise 2,500 ft, at least 1,500 ft above the cities. Southeast Iowa Regional lies south of Burlington with long paved runways.",
+        "uk": "**Етап 10 — Від Рок-Айленда до Берлінгтона.** Між Девенпортом і Рок-Айлендом лежить острів Арсенал, де з 1860-х років діє Арсенал Рок-Айленд з кам'яними майстернями, а поруч — шлюз і гребля № 15. Нижче Квад-Сітіс ріка тече на захід до Маскатіна, колись відомого ґудзиками з річкових черепашок, а тоді знову повертає на південь широкою долиною полів, стариць і островів. Берлінгтон стоїть на урвищах айовського берега, з вулицею-зигзагом Снейк-Еллі й вантовим мостом через ріку.\n\n*Навігація:* на південь над Девенпортом до арсеналу, оминаючи зону класу C міжнародного аеропорту Квад-Сіті або на зв'язку з Quad City Approach, тоді за рікою на захід до Маскатіна й на південь до Берлінгтона. Крейсерська висота 2500 футів, над містами щонайменше 1500 футів. Саутіст-Айова-Ріджинал лежить на південь від Берлінгтона, довгі смуги з твердим покриттям."
+      }
+    },
+    {
+      "from": "KBRL",
+      "to": "KHAE",
+      "via": [
+        {
+          "name": { "en": "Nauvoo", "uk": "Нову" },
+          "lat": 40.55,
+          "lon": -91.385
+        },
+        {
+          "name": { "en": "Keokuk Lock and Dam 19", "uk": "Шлюз і гребля № 19 у Кіокаку" },
+          "lat": 40.394,
+          "lon": -91.374
+        },
+        {
+          "name": { "en": "Quincy", "uk": "Квінсі" },
+          "lat": 39.935,
+          "lon": -91.41
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Keokuk and Mark Twain's town.** South of Burlington the river passes Fort Madison and the old town of Nauvoo on a bend of the Illinois shore, then reaches the long dam at Keokuk. Lock and Dam 19, completed in 1913, holds one of the oldest large hydroelectric plants on the river and a lock deep enough to lift barges about 38 ft. Below it the Des Moines River joins at the corner of Iowa, Missouri and Illinois, and the river runs past Quincy on its bluffs to Hannibal, the boyhood town of Mark Twain, whose stories of life on the Mississippi made this river famous around the world.\n\n*Navigation:* follow the river south past Fort Madison, Nauvoo and the Keokuk dam to Quincy and Hannibal. Cruise 2,500 ft. Hannibal Regional lies on the upland west of the town with a paved runway of about 1,340 m (4,400 ft).",
+        "uk": "**Етап 11 — Кіокак і місто Марка Твена.** На південь від Берлінгтона ріка минає Форт-Медісон і старе містечко Нову на закруті іллінойського берега, а тоді доходить до довгої греблі в Кіокаку. Шлюз і гребля № 19, завершені 1913 року, мають одну з найстаріших великих гідроелектростанцій на ріці й шлюз, що піднімає баржі приблизно на 11 метрів. Нижче на стику Айови, Міссурі й Іллінойсу впадає річка Де-Мойн, і Міссісіпі тече повз Квінсі на урвищах до Ганнібала — міста дитинства Марка Твена, чиї оповідання про життя на Міссісіпі прославили цю ріку на весь світ.\n\n*Навігація:* за рікою на південь повз Форт-Медісон, Нову й греблю Кіокака до Квінсі й Ганнібала. Крейсерська висота 2500 футів. Ганнібал-Ріджинал лежить на височині на захід від міста, смуга з твердим покриттям близько 1340 м."
+      }
+    },
+    {
+      "from": "KHAE",
+      "to": "KALN",
+      "via": [
+        {
+          "name": { "en": "Louisiana, Missouri", "uk": "Луїзіана (Міссурі)" },
+          "lat": 39.449,
+          "lon": -91.051
+        },
+        {
+          "name": {
+            "en": "Grafton, mouth of the Illinois River",
+            "uk": "Графтон, гирло річки Іллінойс"
+          },
+          "lat": 38.968,
+          "lon": -90.428
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — To the Illinois River and Alton.** Below Hannibal the river runs through a wide valley of corn and soybean fields between low wooded hills, past the small Missouri town of Louisiana and a series of locks. At Grafton the Illinois River joins from the north, and the combined river turns east under tall limestone bluffs along the Great River Road. Alton, with its cable-stayed Clark Bridge and the large Melvin Price Locks and Dam, marks the edge of the St. Louis area. The Missouri River joins just downstream.\n\n*Navigation:* follow the river south-east from Hannibal past Louisiana to Grafton, then east along the bluffs to Alton. Cruise 2,500 ft, at least 1,500 ft above the towns; the St. Louis Class B begins south of Alton, so stay below it. St. Louis Regional lies on the upland east of Alton with long paved runways and a tower.",
+        "uk": "**Етап 12 — До річки Іллінойс і Алтона.** Нижче Ганнібала ріка тече широкою долиною кукурудзяних і соєвих полів між низькими лісистими пагорбами, повз містечко Луїзіана в Міссурі й низку шлюзів. У Графтоні з півночі впадає Іллінойс, і об'єднана ріка повертає на схід під високими вапняковими урвищами вздовж дороги Грейт-Рівер-Роуд. Алтон із вантовим мостом Кларка й великим шлюзом і греблею Мелвіна Прайса позначає край агломерації Сент-Луїса. Трохи нижче впадає Міссурі.\n\n*Навігація:* за рікою на південний схід від Ганнібала повз Луїзіану до Графтона, тоді на схід уздовж урвищ до Алтона. Крейсерська висота 2500 футів, над містечками щонайменше 1500 футів; на південь від Алтона починається зона класу B Сент-Луїса — тримайтеся нижче неї. Сент-Луїс-Ріджинал лежить на височині на схід від Алтона, довгі смуги з твердим покриттям і вежа."
+      }
+    },
+    {
+      "from": "KALN",
+      "to": "K02",
+      "via": [
+        {
+          "name": {
+            "en": "Confluence of the Missouri and Mississippi",
+            "uk": "Злиття Міссурі й Міссісіпі"
+          },
+          "lat": 38.815,
+          "lon": -90.12
+        },
+        {
+          "name": { "en": "Gateway Arch", "uk": "Арка Гейтвей" },
+          "lat": 38.6246,
+          "lon": -90.185,
+          "q": "Q2027162"
+        },
+        {
+          "name": { "en": "Ste. Genevieve", "uk": "Сент-Женев'єв" },
+          "lat": 37.98,
+          "lon": -90.04
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — St. Louis.** Just below Alton the muddy Missouri joins the Mississippi; near this confluence the Lewis and Clark expedition set out in 1804. The river then passes the old Chain of Rocks bridge with its bend in the middle and reaches St. Louis, where the stainless steel Gateway Arch, 630 ft high and completed in 1965, stands on the riverfront. St. Louis is rich in aviation history: in 1910 Theodore Roosevelt flew as a passenger at Kinloch Field, in 1926 Lindbergh flew the airmail from here to Chicago, and McDonnell Aircraft, founded here in 1939, built the Mercury and Gemini capsules. South of the city the river runs past old French towns, among them Ste. Genevieve, founded around 1750.\n\n*Navigation:* the riverfront lies inside the St. Louis Class B: request a clearance from St. Louis Approach for the river route, or follow the river below the shelves as instructed, at least 1,500 ft above the city and clear of St. Louis Downtown airport. Continue south past Ste. Genevieve to Perryville, which has long paved runways.",
+        "uk": "**Етап 13 — Сент-Луїс.** Трохи нижче Алтона в Міссісіпі впадає каламутна Міссурі; біля цього злиття 1804 року вирушила експедиція Льюїса й Кларка. Далі ріка минає старий міст Чейн-оф-Рокс із вигином посередині й доходить до Сент-Луїса, де на набережній стоїть арка Гейтвей з нержавіючої сталі заввишки 192 м, завершена 1965 року. Сент-Луїс багатий на авіаційну історію: 1910 року на полі Кінлок Теодор Рузвельт піднявся в повітря як пасажир, 1926 року Ліндберг возив звідси пошту до Чикаго, а заснована тут 1939 року McDonnell Aircraft будувала капсули «Меркурій» і «Джеміні». На південь від міста ріка тече повз старі французькі містечка, серед них Сент-Женев'єв, засноване близько 1750 року.\n\n*Навігація:* набережна лежить у зоні класу B Сент-Луїса: попросіть у St. Louis Approach дозвіл на маршрут уздовж ріки або йдіть нижче полиць за вказівками, щонайменше 1500 футів над містом і осторонь аеропорту Сент-Луїс-Даунтаун. Далі на південь повз Сент-Женев'єв до Перрівілла, де довгі смуги з твердим покриттям."
+      }
+    },
+    {
+      "from": "K02",
+      "to": "KCIR",
+      "via": [
+        {
+          "name": { "en": "Cape Girardeau", "uk": "Кейп-Жирардо" },
+          "lat": 37.305,
+          "lon": -89.518
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Cape Girardeau to Cairo.** Below Perryville the river passes Chester on the Illinois bank and runs through a narrower valley between the Ozark foothills and the Shawnee Hills. Cape Girardeau, an old river port, has a long floodwall painted with murals of its history and a cable-stayed bridge. Below it the hills end and the land flattens into the bottomlands at the southern tip of Illinois, where the river is wide, brown and fast, with sandbars and towboats pushing long strings of barges.\n\n*Navigation:* follow the river south-east past Chester and Cape Girardeau, then down to Cairo. Cruise 2,000 ft, at least 1,500 ft above the towns; stay clear of the Cape Girardeau Class D or talk to the tower. Cairo Regional lies north of the town with a paved runway of about 1,220 m (4,000 ft).",
+        "uk": "**Етап 14 — Від Кейп-Жирардо до Каїра.** Нижче Перрівілла ріка минає Честер на іллінойському березі й тече вужчою долиною між передгір'ями Озарку й пагорбами Шоні. Кейп-Жирардо, старий річковий порт, має довгу протипаводкову стіну з розписами з його історії та вантовий міст. Нижче пагорби закінчуються, і суходіл вирівнюється в заплави на південному кінчику Іллінойсу, де ріка широка, бура й швидка, з піщаними мілинами й буксирами, що штовхають довгі вервечки барж.\n\n*Навігація:* за рікою на південний схід повз Честер і Кейп-Жирардо, тоді вниз до Каїра. Крейсерська висота 2000 футів, над містами щонайменше 1500 футів; оминайте зону класу D Кейп-Жирардо або говоріть з вежею. Каїр-Ріджинал лежить на північ від міста, смуга з твердим покриттям близько 1220 м."
+      }
+    },
+    {
+      "from": "KCIR",
+      "to": "KDYR",
+      "via": [
+        {
+          "name": {
+            "en": "Confluence of the Ohio and Mississippi",
+            "uk": "Злиття Огайо й Міссісіпі"
+          },
+          "lat": 36.986,
+          "lon": -89.131
+        },
+        {
+          "name": { "en": "New Madrid", "uk": "Нью-Мадрид" },
+          "lat": 36.586,
+          "lon": -89.527
+        },
+        {
+          "name": { "en": "Reelfoot Lake", "uk": "Озеро Рілфут" },
+          "lat": 36.4,
+          "lon": -89.4
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — The Ohio and the New Madrid bend.** At the southern tip of Illinois the Ohio River joins, often carrying more water than the Mississippi itself, and below the confluence the river doubles in width. This is where the upper and lower Mississippi meet. The river then swings through great loops, including the Kentucky Bend, a piece of Kentucky cut off by a meander. At New Madrid a series of powerful earthquakes struck in 1811 and 1812; they changed the course of the river for a time and created Reelfoot Lake in Tennessee, a shallow lake full of drowned cypress trees.\n\n*Navigation:* fly south from Cairo to the confluence, then follow the river through the bends to New Madrid and continue to Reelfoot Lake. From the lake head south over the cotton fields to Dyersburg. Cruise 2,000 ft. Dyersburg Regional has a paved runway north of the town.",
+        "uk": "**Етап 15 — Огайо й закрут Нью-Мадрида.** На південному кінчику Іллінойсу впадає Огайо, яка часто несе більше води, ніж сама Міссісіпі, і нижче злиття ріка подвоюється завширшки. Тут зустрічаються верхня й нижня Міссісіпі. Далі ріка робить великі петлі, серед них Кентуккійський закрут — шматок Кентуккі, відрізаний меандром. У Нью-Мадриді 1811 і 1812 років сталася низка потужних землетрусів; вони на якийсь час змінили течію ріки й утворили в Теннессі озеро Рілфут — мілке озеро, повне затоплених кипарисів.\n\n*Навігація:* від Каїра на південь до злиття, тоді за рікою через закрути до Нью-Мадрида й далі до озера Рілфут. Від озера на південь над бавовняними полями до Даєрсбурга. Крейсерська висота 2000 футів. Даєрсбург-Ріджинал має смугу з твердим покриттям на північ від міста."
+      }
+    },
+    {
+      "from": "KDYR",
+      "to": "M01",
+      "via": [
+        {
+          "name": { "en": "Osceola", "uk": "Оцеола" },
+          "lat": 35.705,
+          "lon": -89.97
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Down to Memphis.** South of Dyersburg the river meanders across a flood plain many miles wide, lined by long earthen levees, with Arkansas cotton and rice fields on the west bank and the Chickasaw Bluffs rising on the Tennessee side. Past Osceola the river reaches Memphis, built on the fourth Chickasaw Bluff above the water. The steel Memphis Pyramid stands by the river north of downtown. Memphis has been the home of FedEx since it began overnight package flights here in 1973, and its airport is one of the busiest cargo airports in the world. The B-17 *Memphis Belle* took its name from the city.\n\n*Navigation:* follow the river south-west past Osceola and on to Memphis. Cruise 2,000 ft. General DeWitt Spain lies on the river just north of downtown, under the Memphis Class B shelf: stay below it and talk to Memphis Approach. The field has a paved runway of about 1,160 m (3,800 ft).",
+        "uk": "**Етап 16 — Униз до Мемфіса.** На південь від Даєрсбурга ріка петляє заплавою завширшки в багато миль, обрамленою довгими земляними дамбами: на західному березі бавовняні й рисові поля Арканзасу, на теннессійському здіймаються урвища Чикасо. За Оцеолою ріка доходить до Мемфіса, збудованого на четвертому урвищі Чикасо над водою. Сталева Піраміда Мемфіса стоїть біля ріки на північ від центру. Мемфіс — дім FedEx відтоді, як 1973 року вона почала звідси нічні рейси з посилками, а його аеропорт — один із найбільших вантажних аеропортів світу. Від міста дістав ім'я бомбардувальник B-17 «Мемфіська красуня».\n\n*Навігація:* за рікою на південний захід повз Оцеолу й далі до Мемфіса. Крейсерська висота 2000 футів. Аеродром Дженерал-Девітт-Спейн лежить біля ріки трохи північніше центру, під полицею зони класу B Мемфіса: тримайтеся нижче неї й на зв'язку з Memphis Approach. Смуга з твердим покриттям близько 1160 м."
+      }
+    },
+    {
+      "from": "M01",
+      "to": "KHEE",
+      "via": [
+        {
+          "name": { "en": "Memphis Pyramid", "uk": "Піраміда Мемфіса" },
+          "lat": 35.156,
+          "lon": -90.052
+        },
+        {
+          "name": { "en": "Tunica", "uk": "Туніка" },
+          "lat": 34.685,
+          "lon": -90.38
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Into the Delta.** Right after departure the Pyramid and the Memphis bridges pass below, then the city ends and the Mississippi Delta begins: the flat alluvial plain between the river and the Yazoo hills, stretching some 200 miles south to Vicksburg. Its rich soil made it one of the great cotton regions of the world, and it is also known as the birthplace of the blues. Past the casinos at Tunica, the river swings west to Helena, an Arkansas river town on the last low hills of Crowley's Ridge.\n\n*Navigation:* depart under the Memphis Class B, follow the river south-west past the bridges and down past Tunica to Helena. Cruise 2,000 ft. Expect crop-dusting aircraft working low over the fields in summer. Thompson-Robbins Airport lies west of Helena with a paved runway.",
+        "uk": "**Етап 17 — У Дельту.** Одразу після зльоту внизу пропливають Піраміда й мости Мемфіса, тоді місто закінчується й починається Дельта Міссісіпі — пласка алювіальна рівнина між рікою й пагорбами Язу, що тягнеться приблизно на 320 км на південь до Віксберга. Родючий ґрунт зробив її одним із великих бавовняних регіонів світу, а ще її знають як батьківщину блюзу. За казино Туніки ріка відхиляється на захід до Гелени — арканзаського річкового містечка на останніх низьких пагорбах кряжу Кроулі.\n\n*Навігація:* вилітайте під зоною класу B Мемфіса, за рікою на південний захід повз мости й далі повз Туніку до Гелени. Крейсерська висота 2000 футів. Улітку зважайте на літаки-аграрники, що працюють низько над полями. Аеропорт Томпсон-Роббінс лежить на захід від Гелени, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "KHEE",
+      "to": "KGLH",
+      "via": [
+        {
+          "name": { "en": "Mouth of the Arkansas River", "uk": "Гирло річки Арканзас" },
+          "lat": 33.78,
+          "lon": -91.07
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — The Arkansas River and Greenville.** Below Helena the river winds in huge loops through forest and farmland, past Rosedale, to the mouth of the Arkansas River, where one of the longest tributaries of the Mississippi comes in from the west among wild bottomland woods. Further south lies Greenville, the largest river town of the Mississippi Delta. In April 1927, during the Great Mississippi Flood, the levee broke at Mounds Landing just north of the town, and the water covered much of the Delta for months; the disaster led to the modern system of levees and spillways along the lower river.\n\n*Navigation:* follow the river south through the loops past Rosedale to the mouth of the Arkansas, then on to Greenville. Cruise 2,000 ft. Mid-Delta Regional lies north-east of Greenville with long paved runways; there is a large lake, Lake Ferguson, an old channel of the river, beside the town.",
+        "uk": "**Етап 18 — Арканзас і Гринвілл.** Нижче Гелени ріка в'ється величезними петлями серед лісів і полів повз Роуздейл до гирла Арканзасу, де з заходу серед диких заплавних лісів упадає одна з найдовших приток Міссісіпі. Південніше лежить Гринвілл — найбільше річкове місто Дельти. У квітні 1927 року, під час Великої повені на Міссісіпі, дамбу прорвало в Маундс-Лендінгу трохи північніше міста, і вода місяцями вкривала більшу частину Дельти; ця катастрофа привела до сучасної системи дамб і водоскидів на нижній течії.\n\n*Навігація:* за рікою на південь через петлі повз Роуздейл до гирла Арканзасу, тоді далі до Гринвілла. Крейсерська висота 2000 футів. Мід-Дельта-Ріджинал лежить на північний схід від Гринвілла, довгі смуги з твердим покриттям; поруч із містом — велике озеро Фергюсон, давнє русло ріки."
+      }
+    },
+    {
+      "from": "KGLH",
+      "to": "KVKS",
+      "via": [
+        {
+          "name": { "en": "Lake Chicot", "uk": "Озеро Шико" },
+          "lat": 33.3,
+          "lon": -91.27
+        },
+        {
+          "name": {
+            "en": "Vicksburg National Military Park",
+            "uk": "Національний військовий парк Віксберг"
+          },
+          "lat": 32.344,
+          "lon": -90.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Oxbows to Vicksburg.** South of Greenville, Lake Chicot in Arkansas is a large crescent-shaped oxbow lake, a former bend of the river cut off long ago. The plain continues with cotton fields, catfish ponds and the river's wandering channels. West of Vicksburg lies Tallulah, Louisiana, where government entomologists of the Delta Laboratory tested dusting cotton from aircraft in the early 1920s; the crop-dusting company Huff Daland Dusters settled in nearby Monroe in 1925 and later became Delta Air Lines. Vicksburg stands on high bluffs at the end of the Delta; its national military park, with hundreds of monuments, marks the siege of 1863.\n\n*Navigation:* follow the river south from Greenville past Lake Chicot and Lake Providence to Vicksburg. Cruise 2,000 ft, at least 1,500 ft above the city; the bluffs rise about 200 ft above the river. Vicksburg Municipal lies on the flat river plain south of the city with a paved runway.",
+        "uk": "**Етап 19 — Стариці й Віксберг.** На південь від Гринвілла, в Арканзасі, лежить озеро Шико — велика стариця у формі півмісяця, давній закрут ріки, відрізаний дуже давно. Рівнина тягнеться далі бавовняними полями, ставками з сомами й блукаючими протоками ріки. На захід від Віксберга лежить Таллула в Луїзіані, де на початку 1920-х років урядові ентомологи Дельтової лабораторії випробовували обпилювання бавовнику з літаків; фірма аграрної авіації Huff Daland Dusters 1925 року оселилася в недалекому Монро, а згодом стала Delta Air Lines. Віксберг стоїть на високих урвищах на кінці Дельти; його національний військовий парк із сотнями пам'ятників нагадує про облогу 1863 року.\n\n*Навігація:* за рікою на південь від Гринвілла повз озера Шико й Провіденс до Віксберга. Крейсерська висота 2000 футів, над містом щонайменше 1500 футів; урвища здіймаються приблизно на 60 м над рікою. Віксберг-Муніципал лежить на пласкій заплаві на південь від міста, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "KVKS",
+      "to": "KHEZ",
+      "via": [
+        {
+          "name": { "en": "Grand Gulf", "uk": "Гранд-Галф" },
+          "lat": 32.03,
+          "lon": -91.05
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Grand Gulf to Natchez.** Below Vicksburg the bluffs stay on the Mississippi side and the river swings past Grand Gulf, a former river town at the mouth of the Big Black River, now beside the cooling tower of a nuclear power plant. The Louisiana bank is a wilderness of bottomland forest and oxbow lakes. Natchez stands high on its bluff, founded by the French in 1716 and one of the oldest towns on the lower river, known for its many antebellum mansions. It is also the southern end of the Natchez Trace, an old trail now followed by a parkway to Nashville.\n\n*Navigation:* follow the river south from Vicksburg past Grand Gulf to Natchez. Cruise 2,000 ft; stay clear of the power plant. Natchez–Adams County lies north-east of the town with long paved runways.",
+        "uk": "**Етап 20 — Від Гранд-Галфа до Натчеза.** Нижче Віксберга урвища лишаються на міссісіпському боці, а ріка минає Гранд-Галф — колишнє річкове містечко в гирлі Біг-Блек, тепер поруч із градирнею атомної електростанції. Луїзіанський берег — дика місцина заплавних лісів і стариць. Натчез стоїть високо на своєму урвищі; французи заснували його 1716 року, це одне з найстаріших міст нижньої течії, відоме численними довоєнними особняками. Тут також південний кінець Натчезького шляху — старої стежки, якою тепер іде парквей до Нашвілла.\n\n*Навігація:* за рікою на південь від Віксберга повз Гранд-Галф до Натчеза. Крейсерська висота 2000 футів; оминайте електростанцію. Натчез–Адамс-Каунті лежить на північний схід від міста, довгі смуги з твердим покриттям."
+      }
+    },
+    {
+      "from": "KHEZ",
+      "to": "KHZR",
+      "via": [
+        {
+          "name": { "en": "Old River Control Structure", "uk": "Гідровузол Олд-Рівер" },
+          "lat": 31.077,
+          "lon": -91.596
+        },
+        {
+          "name": { "en": "St. Francisville", "uk": "Сент-Френсісвілл" },
+          "lat": 30.78,
+          "lon": -91.375
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Old River and False River.** South of Natchez the river enters Louisiana. At the Old River Control Structure, a set of large gates and channels built by the Army Corps of Engineers from the 1950s onward, engineers hold the Mississippi in its present bed and let only part of its flow into the shorter Atchafalaya River to the west, which would otherwise capture the main river. Further down the river bends round the Angola peninsula and passes St. Francisville on its wooded bluff. New Roads lies on False River, a long crescent oxbow lake that was the main channel of the Mississippi until the early 18th century.\n\n*Navigation:* follow the river south from Natchez to the control structure, then south-east past Angola to St. Francisville, and cross the river to False River. Cruise 2,000 ft. False River Regional lies beside the oxbow with a paved runway of about 1,530 m (5,000 ft).",
+        "uk": "**Етап 21 — Олд-Рівер і Фолс-Рівер.** На південь від Натчеза ріка входить у Луїзіану. На гідровузлі Олд-Рівер — системі великих затворів і каналів, яку Інженерний корпус армії будує з 1950-х років, — інженери тримають Міссісіпі в її нинішньому руслі й пускають лише частину стоку в коротшу річку Атчафалая на заході, яка інакше перехопила б головну ріку. Нижче ріка огинає півострів Ангола й минає Сент-Френсісвілл на лісистому урвищі. Нью-Роудз лежить на Фолс-Рівер — довгій стариці-півмісяці, яка була головним руслом Міссісіпі до початку XVIII століття.\n\n*Навігація:* за рікою на південь від Натчеза до гідровузла, тоді на південний схід повз Анголу до Сент-Френсісвілла й через ріку до Фолс-Рівер. Крейсерська висота 2000 футів. Фолс-Рівер-Ріджинал лежить біля стариці, смуга з твердим покриттям близько 1530 м."
+      }
+    },
+    {
+      "from": "KHZR",
+      "to": "KAPS",
+      "via": [
+        {
+          "name": { "en": "Louisiana State Capitol", "uk": "Капітолій штату Луїзіана" },
+          "lat": 30.4571,
+          "lon": -91.1874
+        },
+        {
+          "name": { "en": "Oak Alley Plantation", "uk": "Плантація Оук-Еллі" },
+          "lat": 30.004,
+          "lon": -90.776
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Baton Rouge and the River Road.** From False River the route crosses the Mississippi to Baton Rouge, the state capital, where the Art Deco Louisiana State Capitol, completed in 1932 and about 450 ft tall, is the tallest state capitol in the United States. Below Baton Rouge ocean-going ships can use the river, and refineries, chemical plants and grain elevators line both banks among old sugar cane plantations. At Oak Alley a double row of large live oaks leads from the levee to a pillared house of the 1830s, plainly visible from the air.\n\n*Navigation:* fly south-east to Baton Rouge, staying clear of the Baton Rouge Class C or talking to the approach controller, then follow the river south-east along its bends to Oak Alley and Reserve. Cruise 2,000 ft, at least 1,500 ft above the industrial plants and their stacks. Port of South Louisiana Executive lies at Reserve, near the river, with a paved runway.",
+        "uk": "**Етап 22 — Батон-Руж і Рівер-Роуд.** Від Фолс-Рівер маршрут перетинає Міссісіпі до Батон-Ружа, столиці штату, де Капітолій Луїзіани в стилі ар-деко, завершений 1932 року, заввишки близько 137 м, — найвищий капітолій штату в США. Нижче Батон-Ружа ріка доступна для морських суден, і обабіч, серед старих плантацій цукрової тростини, стоять нафтопереробні й хімічні заводи та зернові елеватори. В Оук-Еллі подвійний ряд великих віргінських дубів веде від дамби до будинку з колонами 1830-х років — його добре видно з повітря.\n\n*Навігація:* на південний схід до Батон-Ружа, оминаючи зону класу C або на зв'язку з диспетчером підходу, тоді за закрутами ріки на південний схід до Оук-Еллі й Резерва. Крейсерська висота 2000 футів, щонайменше 1500 футів над заводами та їхніми трубами. Аеродром Порт-оф-Саут-Луїзіана лежить у Резерві біля ріки, смуга з твердим покриттям."
+      }
+    },
+    {
+      "from": "KAPS",
+      "to": "KNEW",
+      "via": [
+        {
+          "name": { "en": "Bonnet Carré Spillway", "uk": "Водоскид Бонне-Карре" },
+          "lat": 30.0,
+          "lon": -90.43
+        },
+        {
+          "name": {
+            "en": "St. Louis Cathedral, French Quarter",
+            "uk": "Собор Святого Людовіка, Французький квартал"
+          },
+          "lat": 29.9579,
+          "lon": -90.0635,
+          "q": "Q167538"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — New Orleans.** Below Reserve the Bonnet Carré Spillway, opened in 1931 after the Great Flood, crosses from the river to Lake Pontchartrain: in high water its gates let part of the Mississippi flow into the lake to protect New Orleans. Near Kenner, beside the main airport, the aviator John Moisant was killed in a crash on the last day of 1910; the airport opened in 1946 as Moisant Field and still has the code MSY. The river then curves round New Orleans in its famous crescent, past the French Quarter and St. Louis Cathedral on Jackson Square. Lakefront Airport, built on land reclaimed from Lake Pontchartrain, opened in 1934 as Shushan Airport, and its restored Art Deco terminal still stands.\n\n*Navigation:* the route lies under the New Orleans Class B: talk to New Orleans Approach from Reserve. Follow the river east past the spillway and Kenner, round the crescent over the French Quarter at a respectful height, then turn north to the lakefront. Lakefront has long paved runways and a tower.",
+        "uk": "**Етап 23 — Новий Орлеан.** Нижче Резерва від ріки до озера Пончартрейн тягнеться водоскид Бонне-Карре, відкритий 1931 року після Великої повені: у високу воду його затвори скидають частину Міссісіпі в озеро, щоб захистити Новий Орлеан. Біля Кеннера, поруч із головним аеропортом, в останній день 1910 року загинув в авіакатастрофі авіатор Джон Моїсант; аеропорт відкрили 1946 року як поле Моїсант, і він досі має код MSY. Далі ріка огинає Новий Орлеан своїм знаменитим півмісяцем повз Французький квартал і собор Святого Людовіка на площі Джексона. Аеропорт Лейкфронт, збудований на землі, відвойованій в озера Пончартрейн, відкрився 1934 року як аеропорт Шушан, і його відреставрований термінал у стилі ар-деко стоїть і досі.\n\n*Навігація:* маршрут лежить під зоною класу B Нового Орлеана: від Резерва говоріть з New Orleans Approach. Ідіть за рікою на схід повз водоскид і Кеннер, огинайте півмісяць над Французьким кварталом на шанобливій висоті, тоді повертайте на північ до берега озера. Лейкфронт має довгі смуги з твердим покриттям і вежу."
+      }
+    }
+  ],
+  "sources": [
+    "https://sites.rootsweb.com/~lamadiso/articles/agaviation.htm",
+    "https://deltamuseum.org/research/history/timeline",
+    "https://en.wikipedia.org/wiki/Huff-Daland"
+  ]
+}

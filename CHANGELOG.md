@@ -9,6 +9,18 @@ section becomes the notes of the GitHub release.
 - While the World VFR tours are being added (the first start after an
   update, about a minute), a line above the tour list shows how many are
   in, and the list fills as they come instead of all at the end.
+- The World VFR tours are told as plain briefings now: the invented pilots,
+  crews and plots are gone. Each tour describes its route, the sights on
+  the way and the real aviation history of the places it passes, and every
+  fact was checked again (over 1,600 corrections: wrong sides of towns,
+  heights, distances, dates). Tours you have not changed get the new texts
+  at the next start; a tour you edited keeps your words.
+- 45 themed World VFR tours are added, 238 in all: long routes such as
+  Route 66, coast to coast across the United States and Canada, the
+  Aéropostale line from Toulouse to Dakar, the Danube, the Silk Road and
+  Cape to Cairo, and shorter ones of castles, coasts and parks (the Loire,
+  Bavaria, Wales and Scotland, Podillia and Galicia, the Battle of Britain
+  airfields and more). A tour may now have up to 60 legs.
 
 ## 0.9.7
 
