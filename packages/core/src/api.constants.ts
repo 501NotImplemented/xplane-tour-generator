@@ -340,6 +340,8 @@ export interface HealthResponse {
   readonly version: string;
   readonly uptimeSeconds: number;
   readonly uiLanguage: string;
+  /** Where the settings file was copied when it could not be read at start; null: read fine. */
+  readonly settingsBackup?: string | null;
 }
 
 export interface LocaleSummary {

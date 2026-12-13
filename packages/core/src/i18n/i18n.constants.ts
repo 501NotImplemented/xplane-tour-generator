@@ -1410,6 +1410,7 @@ export const CommonKey = {
   airportPickerNone: 'airportPicker.none',
   airportPickerResults: 'airportPicker.results',
   readyTitle: 'ready.title',
+  readySettingsReset: 'ready.settingsReset',
   readyIntro: 'ready.intro',
   readyXPlane: 'ready.xplane',
   readyXPlaneMissing: 'ready.xplaneMissing',

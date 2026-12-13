@@ -44,6 +44,12 @@ section becomes the notes of the GitHub release.
   messages stay; a save that fails says **Not saved** with **Try again**
   instead of **Saving…** for ever, and an empty name says that a tour
   needs one.
+- A settings file the app cannot read (cut short by a crash, or changed
+  by hand) no longer loses your settings for good: it is kept as
+  `settings.json.bad-<date>` before the defaults are saved, and the
+  card at the top of Settings says so. The settings file is now written
+  through a temporary file, so a crash while saving leaves the old one
+  whole.
 
 ## 0.9.8
 

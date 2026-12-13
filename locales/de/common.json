@@ -1809,6 +1809,7 @@
   },
   "ready": {
     "title": "Startklar machen",
+    "settingsReset": "Die Einstellungsdatei konnte nicht gelesen werden, daher beginnen die Einstellungen neu mit den Standardwerten. Ihre alte Datei bleibt als {{file}} erhalten: Legen Sie den X-Plane-Ordner und Ihre übrigen Einstellungen erneut fest oder übernehmen Sie sie daraus.",
     "intro": "Ein paar Dinge, die die App vor Ihrer ersten Tour braucht. Diese Karte verschwindet, sobald alles erledigt ist.",
     "xplane": "X-Plane-Ordner gefunden",
     "xplaneMissing": "X-Plane-Ordner nicht gefunden",

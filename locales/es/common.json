@@ -1843,6 +1843,7 @@
   },
   "ready": {
     "title": "Preparativos",
+    "settingsReset": "No se pudo leer el archivo de ajustes, así que los ajustes empezaron de nuevo con los valores por defecto. Tu archivo anterior se guardó como {{file}}: vuelve a indicar la carpeta de X-Plane y tus demás opciones, o cópialas de él.",
     "intro": "Algunas cosas que la aplicación necesita antes de su primer tour. Esta tarjeta desaparece cuando estén hechas.",
     "xplane": "Carpeta de X-Plane encontrada",
     "xplaneMissing": "No se encontró la carpeta de X-Plane",
