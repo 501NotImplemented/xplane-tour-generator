@@ -1,18 +1,18 @@
 {
   "id": "world-vfr-hr",
-  "countries": ["HR"],
+  "countries": ["HR", "BA"],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Croatia: From Slavonia to Dubrovnik",
-    "uk": "Хорватія: від Славонії до Дубровника"
+    "en": "Croatia: A Loop from Slavonia to Dubrovnik and Back",
+    "uk": "Хорватія: колом від Славонії до Дубровника й назад"
   },
   "summary": {
-    "en": "Thirteen legs across Croatia from Čepin near Osijek to Dubrovnik: the baroque towns of Slavonia and Varaždin, Zagreb, the forests of Gorski Kotar, Istria and the Pula Arena, Velebit and the Plitvice Lakes, then Zadar, Šibenik, Split and the islands of the southern Adriatic.",
-    "uk": "Тринадцять етапів через усю Хорватію від Чепина біля Осієка до Дубровника: барокові міста Славонії та Вараждин, Загреб, ліси Горського Котару, Істрія й амфітеатр у Пулі, Велебіт і Плітвицькі озера, а далі Задар, Шибеник, Спліт і острови південної Адріатики."
+    "en": "Seventeen legs in a loop from Čepin near Osijek: the baroque towns of Slavonia and Varaždin, Zagreb, the forests of Gorski Kotar, Istria and the Pula Arena, Velebit and the Plitvice Lakes, Zadar, Šibenik, Split and the islands to Dubrovnik, then back by Ston, Makarska, Trogir, Knin, Bihać, Sisak and the Drava.",
+    "uk": "Сімнадцять етапів по колу від Чепина біля Осієка: барокові міста Славонії та Вараждин, Загреб, ліси Горського Котару, Істрія й амфітеатр у Пулі, Велебіт і Плітвицькі озера, Задар, Шибеник, Спліт і острови до Дубровника, а назад — через Стон, Макарську, Трогір, Кнін, Біхач, Сісак і Драву."
   },
   "story": {
-    "en": "This tour crosses Croatia in thirteen legs, from Čepin, the airfield of Osijek in Slavonia, to Dubrovnik in the far south. It begins over the flat farmland between the Drava and the Sava, turns north-west through the Požega valley and the hills of the Zagorje to Varaždin and Zagreb, and then crosses the forests of Gorski Kotar to the Kvarner Gulf.\n\nThe second half follows the Adriatic. You pass the hill towns of inner Istria and the Roman arena at Pula, hop to the islands of Lošinj and Rab, cross the bare limestone wall of Velebit to the Plitvice Lakes in the uplands of Lika, and come down to the coast again at Zadar. From there the route runs past Šibenik and the falls of the Krka, Split and Diocletian's Palace, Hvar, Korčula and Mljet to the walled city of Dubrovnik.\n\nSeveral early ideas of flight are tied to places on this route. Faust Vrančić, born in Šibenik in 1551, included in his book *Machinae Novae*, printed around 1615, a drawing of a man descending under a square canopy, the \"Homo Volans\", one of the earliest parachute designs. David Schwarz, a timber merchant from Zagreb, designed a rigid airship with an aluminium hull, which flew at Tempelhof in Berlin in 1897, months after his death. In 1910 the inventor Slavoljub Penkala, better known for his mechanical pencil, built in Zagreb the first Croatian aeroplane, flown by Dragutin Novak.\n\nThe inland legs are easy, over low hills and plains. Gorski Kotar and Velebit need 6,000–7,500 ft and clear ridges; do not cross Velebit when the bora blows. Keep well above the national parks, stay clear of the controlled airspace of Zagreb, Pula, Zadar, Split and Dubrovnik, and remember that on the first leg the Sava is the border with Bosnia and Herzegovina.",
-    "uk": "Цей тур перетинає Хорватію за тринадцять етапів — від Чепина, аеродрому Осієка в Славонії, до Дубровника на крайньому півдні. Спочатку маршрут іде над пласкими полями між Дравою і Савою, потім повертає на північний захід через Пожезьку долину й пагорби Загір'я до Вараждина й Загреба, а звідти перетинає ліси Горського Котару до Кварнерської затоки.\n\nДруга половина туру йде вздовж Адріатики. Ви пролетите над містечками на пагорбах внутрішньої Істрії та римським амфітеатром у Пулі, перескочите на острови Лошинь і Раб, перетнете голу вапнякову стіну Велебіту до Плітвицьких озер на плоскогір'ї Ліки й знову спуститеся до моря біля Задара. Далі маршрут веде повз Шибеник і водоспади Крки, Спліт із палацом Діоклетіана, Хвар, Корчулу й Млєт до оточеного мурами Дубровника.\n\nЗ кількома місцями на маршруті пов'язані ранні ідеї польоту. Фауст Вранчич, що народився в Шибенику 1551 року, умістив у книжку «Machinae Novae», видану близько 1615 року, малюнок людини, яка спускається під квадратним полотнищем, — «Homo Volans», один із найдавніших проєктів парашута. Давид Шварц, торговець деревиною із Загреба, сконструював жорсткий дирижабль з алюмінієвою оболонкою; той піднявся в повітря на полі Темпельгоф у Берліні 1897 року, через кілька місяців після смерті винахідника. А 1910 року Славолюб Пенкала, відоміший як винахідник механічного олівця, збудував у Загребі перший хорватський літак, на якому літав Драгутин Новак.\n\nЕтапи в глибині країни легкі — над невисокими пагорбами й рівнинами. Для Горського Котару й Велебіту потрібно 6000–7500 футів і чисті від хмар хребти; не перетинайте Велебіт, коли дме бора. Тримайтеся високо над національними парками, оминайте контрольований простір Загреба, Пули, Задара, Спліта й Дубровника і пам'ятайте, що на першому етапі Сава — це кордон із Боснією і Герцеговиною."
+    "en": "This tour makes a loop of seventeen legs around Croatia, from Čepin, the airfield of Osijek in Slavonia, to Dubrovnik in the far south and back. It begins over the flat farmland between the Drava and the Sava, turns north-west through the Požega valley and the hills of the Zagorje to Varaždin and Zagreb, and then crosses the forests of Gorski Kotar to the Kvarner Gulf.\n\nThe second half follows the Adriatic. You pass the hill towns of inner Istria and the Roman arena at Pula, hop to the islands of Lošinj and Rab, cross the bare limestone wall of Velebit to the Plitvice Lakes in the uplands of Lika, and come down to the coast again at Zadar. From there the route runs past Šibenik and the falls of the Krka, Split and Diocletian's Palace, Hvar, Korčula and Mljet to the walled city of Dubrovnik. The way back runs up the Makarska coast to Brač, past Trogir and Knin, through a corner of Bosnia and Herzegovina at Bihać, beside the ruined underground air base of Željava, and on to Sisak and the Drava plain.\n\nSeveral early ideas of flight are tied to places on this route. Faust Vrančić, born in Šibenik in 1551, included in his book *Machinae Novae*, printed around 1615, a drawing of a man descending under a square canopy, the \"Homo Volans\", one of the earliest parachute designs. David Schwarz, a timber merchant from Zagreb, designed a rigid airship with an aluminium hull, which flew at Tempelhof in Berlin in 1897, months after his death. In 1910 the inventor Slavoljub Penkala, better known for his mechanical pencil, built in Zagreb the first Croatian aeroplane, flown by Dragutin Novak.\n\nThe inland legs are easy, over low hills and plains. Gorski Kotar and Velebit need 6,000–7,500 ft and clear ridges; do not cross Velebit when the bora blows. Keep well above the national parks, stay clear of the controlled airspace of Zagreb, Pula, Zadar, Split and Dubrovnik, and remember that on the first leg the Sava is the border with Bosnia and Herzegovina, and that the way back lands at Bihać across that border.",
+    "uk": "Цей тур робить коло з сімнадцяти етапів по Хорватії — від Чепина, аеродрому Осієка в Славонії, до Дубровника на крайньому півдні й назад. Спочатку маршрут іде над пласкими полями між Дравою і Савою, потім повертає на північний захід через Пожезьку долину й пагорби Загір'я до Вараждина й Загреба, а звідти перетинає ліси Горського Котару до Кварнерської затоки.\n\nДруга половина туру йде вздовж Адріатики. Ви пролетите над містечками на пагорбах внутрішньої Істрії та римським амфітеатром у Пулі, перескочите на острови Лошинь і Раб, перетнете голу вапнякову стіну Велебіту до Плітвицьких озер на плоскогір'ї Ліки й знову спуститеся до моря біля Задара. Далі маршрут веде повз Шибеник і водоспади Крки, Спліт із палацом Діоклетіана, Хвар, Корчулу й Млєт до оточеного мурами Дубровника. Дорога назад веде Макарським узбережжям до Брача, повз Трогір і Кнін, через куточок Боснії і Герцеговини біля Біхача, поруч зі зруйнованою підземною авіабазою Желява, і далі до Сісака й Подравської рівнини.\n\nЗ кількома місцями на маршруті пов'язані ранні ідеї польоту. Фауст Вранчич, що народився в Шибенику 1551 року, умістив у книжку «Machinae Novae», видану близько 1615 року, малюнок людини, яка спускається під квадратним полотнищем, — «Homo Volans», один із найдавніших проєктів парашута. Давид Шварц, торговець деревиною із Загреба, сконструював жорсткий дирижабль з алюмінієвою оболонкою; той піднявся в повітря на полі Темпельгоф у Берліні 1897 року, через кілька місяців після смерті винахідника. А 1910 року Славолюб Пенкала, відоміший як винахідник механічного олівця, збудував у Загребі перший хорватський літак, на якому літав Драгутин Новак.\n\nЕтапи в глибині країни легкі — над невисокими пагорбами й рівнинами. Для Горського Котару й Велебіту потрібно 6000–7500 футів і чисті від хмар хребти; не перетинайте Велебіт, коли дме бора. Тримайтеся високо над національними парками, оминайте контрольований простір Загреба, Пули, Задара, Спліта й Дубровника і пам'ятайте, що на першому етапі Сава — це кордон із Боснією і Герцеговиною, а на зворотному шляху ви сідаєте в Біхачі, за цим кордоном."
   },
   "legs": [
     {
@@ -299,6 +299,110 @@
       "briefing": {
         "en": "**Leg 13 — Korčula, Mljet and Dubrovnik.** The last leg follows the islands south-east. Korčula's walled old town fills a small peninsula, its streets laid out in a herringbone pattern that is said to shelter them from wind and sun. Mljet is long and green; its western end is a national park around two saltwater lakes, with a Benedictine monastery on an islet in the larger one. The route then reaches the coast and Dubrovnik, whose old town is enclosed by walls almost two kilometres long, with red roofs and domes packed inside. The Dubrovnik Summer Festival has been held there every year since 1950. The airport lies at Čilipi, south-east of the city.\n\n*Navigation:* from Hvar fly south-east to the island of Korčula and its old town, then along the north side of Mljet over the national park. Continue south-east along the coast to Dubrovnik and the airport at Čilipi, south-east of the city. Cruise 3,000 ft. Dubrovnik is a busy controlled international airport: call early and expect sequencing.",
         "uk": "**Етап 13 — Корчула, Млєт і Дубровник.** Останній етап іде за островами на південний схід. Оточене мурами старе місто Корчули займає невеликий півострів, а його вулиці прокладено «ялинкою», що, як кажуть, захищає їх від вітру й сонця. Млєт довгий і зелений; його західна частина — національний парк довкола двох солоних озер, і на острівці у більшому з них стоїть бенедиктинський монастир. Далі маршрут виходить до узбережжя й Дубровника, старе місто якого оточують мури майже двокілометрової довжини, а всередині тісняться червоні дахи й бані. Дубровницький літній фестиваль проходить тут щороку з 1950 року. Аеропорт лежить у Чиліпах, на південний схід від міста.\n\n*Навігація:* з Хвара летіть на південний схід до острова Корчула та його старого міста, далі вздовж північного боку Млєта над національним парком. Потім на південний схід уздовж узбережжя до Дубровника й аеропорту в Чиліпах, на південний схід від міста. Крейсерська висота 3000 футів. Дубровник — жвавий контрольований міжнародний аеропорт: виходьте на зв'язок заздалегідь і будьте готові до черговості."
+      }
+    },
+    {
+      "from": "LDDU",
+      "to": "LDSB",
+      "via": [
+        {
+          "name": {
+            "en": "Walls of Ston",
+            "uk": "Стонські мури"
+          },
+          "lat": 42.835,
+          "lon": 17.7
+        },
+        {
+          "name": {
+            "en": "Neretva delta",
+            "uk": "Дельта Неретви"
+          },
+          "lat": 43.02,
+          "lon": 17.45
+        },
+        {
+          "name": {
+            "en": "Makarska",
+            "uk": "Макарська"
+          },
+          "lat": 43.297,
+          "lon": 17.017
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Ston, the Neretva delta and Makarska.** North-west of Dubrovnik the route follows the coast to the Pelješac peninsula at Ston, where medieval walls more than 5 km long climb over the hill between Ston and Mali Ston; they guarded the salt pans of the Republic of Dubrovnik, which are still worked today. Beyond lies the delta of the Neretva, a flat green plain of canals, reeds and mandarin orchards. Then the coast rises steeply into the Biokovo range, whose limestone wall stands above the beaches and villages of the Makarska Riviera, and the route crosses the Brač channel to the island's airport on the plateau above Bol.\n\n*Navigation:* depart Dubrovnik under ATC instructions and fly north-west along the coast past the Elaphiti islands to Ston at 2,000 ft. Cross the neck of Pelješac to the Neretva delta, then follow the coast north-west at 3,000 ft below the Biokovo range (Sveti Jure, about 1,760 m), staying over the water and expecting strong downdrafts in a bora. At Makarska turn west across the channel to Brač; paved runway of about 1,760 m on the plateau.",
+        "uk": "**Етап 14 — Стон, дельта Неретви й Макарська.** На північний захід від Дубровника маршрут іде узбережжям до півострова Пелєшац біля Стона, де середньовічні мури завдовжки понад 5 км перетинають пагорб між Стоном і Малим Стоном; вони захищали солеварні Дубровницької республіки, на яких і досі добувають сіль. Далі лежить дельта Неретви — пласка зелена рівнина каналів, очерету й мандаринових садів. Потім берег круто здіймається хребтом Біоково, чия вапнякова стіна стоїть над пляжами й селами Макарської рив'єри, а маршрут перетинає Брацьку протоку до аеропорту острова на плато над Болом.\n\n*Навігація:* вилітайте з Дубровника за вказівками диспетчера й летіть на північний захід уздовж берега повз Елафітські острови до Стона на 2000 футах. Перетніть перешийок Пелєшца до дельти Неретви, далі йдіть берегом на північний захід на 3000 футах під хребтом Біоково (Светі-Юре, близько 1760 м), тримаючись над водою; у буру чекайте сильних низхідних потоків. Біля Макарської поверніть на захід через протоку до Брача; смуга з твердим покриттям близько 1760 м на плато."
+      }
+    },
+    {
+      "from": "LDSB",
+      "to": "XLQ0007",
+      "via": [
+        {
+          "name": {
+            "en": "Trogir old town",
+            "uk": "Старе місто Трогіра"
+          },
+          "lat": 43.517,
+          "lon": 16.251
+        },
+        {
+          "name": {
+            "en": "Knin Fortress",
+            "uk": "Кнінська фортеця"
+          },
+          "lat": 44.0414,
+          "lon": 16.1947
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Trogir, Knin and Bihać.** From Brač the route crosses the channel to Trogir, a small walled town on an islet between the mainland and the island of Čiovo; its old streets and Romanesque cathedral, whose portal was carved by Master Radovan in 1240, are a World Heritage Site. Inland the bare karst rises through the Dalmatian hinterland to Knin, with its large fortress on a hill above the town. North of Knin the route crosses into Bosnia and Herzegovina to the valley of the Una and Bihać. West of the town, under Plješevica mountain on the border, lies Željava, the largest underground air base of the former Yugoslavia, dug into the mountain and put out of use with explosives in 1992.\n\n*Navigation:* Trogir lies just west of Split airport: call Split before leaving Brač and follow its instructions across the channel at 1,500 ft. Then turn north over the karst to Knin at 4,500 ft and pass the fortress 1,500 ft above the town. Continue north-north-west over the high karst fields and the border to the Una valley, keeping clear of the ruins of Željava. Bihać airfield lies beside the town; grass runway of about 1,060 m.",
+        "uk": "**Етап 15 — Трогір, Кнін і Біхач.** Від Брача маршрут перетинає протоку до Трогіра — невеликого оточеного мурами міста на острівці між материком і островом Чіово; його старі вулиці й романський собор, портал якого 1240 року вирізьбив майстер Радован, — об'єкт Світової спадщини. У глибині суходолу голий карст піднімається далматинським запіллям до Кніна з великою фортецею на пагорбі над містом. На північ від Кніна маршрут перетинає кордон Боснії і Герцеговини до долини Уни й Біхача. На захід від міста, під горою Плєшевиця на кордоні, лежить Желява — найбільша підземна авіабаза колишньої Югославії, вкопана в гору й виведена з ладу вибухами 1992 року.\n\n*Навігація:* Трогір лежить одразу на захід від аеропорту Спліта: вийдіть на зв'язок зі Сплітом ще до вильоту з Брача й перетинайте протоку на 1500 футах за його вказівками. Далі поверніть на північ над карстом до Кніна на 4500 футах і пройдіть фортецю на 1500 футах над містом. Потім на північ-північний захід над високими карстовими полями й кордоном до долини Уни, оминаючи руїни Желяви. Аеродром Біхача — поруч із містом; трав'яна смуга близько 1060 м."
+      }
+    },
+    {
+      "from": "XLQ0007",
+      "to": "XLD000D",
+      "via": [
+        {
+          "name": {
+            "en": "Old Town fortress, Sisak",
+            "uk": "Стара фортеця Сісака"
+          },
+          "lat": 45.4658,
+          "lon": 16.3897
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Kordun, Sisak and Ivanić-Grad.** North of Bihać the route leaves the Una valley and crosses back into Croatia, over the wooded hills and scattered villages of Kordun and Banovina. It then reaches the confluence of the Kupa and the Sava at Sisak, the Roman Siscia; the triangular fortress with round corner towers at the mouth of the Kupa saw the battle of Sisak in 1593, when a Habsburg and Croatian army defeated an Ottoman force. North of the Sava lie the flat farmland of the Posavina and Ivanić-Grad, a small town at the edge of the Moslavina hills.\n\n*Navigation:* fly north-north-east from Bihać at 3,500 ft, crossing the border into Croatia soon after take-off, over the low wooded hills to Sisak; pass the fortress at the river mouth 1,500 ft above the town. Cross the Sava north to Ivanić-Grad, keeping south-east of the Zagreb control zone. The airfield lies by the town; grass runway of about 880 m.",
+        "uk": "**Етап 16 — Кордун, Сісак та Іваніч-Град.** На північ від Біхача маршрут залишає долину Уни й повертається до Хорватії, над лісистими пагорбами й розкиданими селами Кордуну та Бановини. Потім він виходить до злиття Купи й Сави біля Сісака — римської Сісції; трикутна фортеця з круглими кутовими вежами в гирлі Купи бачила битву під Сісаком 1593 року, коли габсбурзько-хорватське військо розбило османське. На північ від Сави лежать пласкі поля Посавини й Іваніч-Град — невелике місто на краю Мославінських пагорбів.\n\n*Навігація:* з Біхача летіть на північ-північний схід на 3500 футах, невдовзі після зльоту перетнувши кордон Хорватії, над низькими лісистими пагорбами до Сісака; пройдіть фортецю в гирлі річки на 1500 футах над містом. Перетніть Саву на північ до Іваніч-Града, тримаючись на південний схід від контрольованої зони Загреба. Аеродром — біля міста; трав'яна смуга близько 880 м."
+      }
+    },
+    {
+      "from": "XLD000D",
+      "to": "LDOC",
+      "via": [
+        {
+          "name": {
+            "en": "Virovitica",
+            "uk": "Вировитиця"
+          },
+          "lat": 45.8317,
+          "lon": 17.3836
+        },
+        {
+          "name": {
+            "en": "Donji Miholjac",
+            "uk": "Доньї-Михоляць"
+          },
+          "lat": 45.7609,
+          "lon": 18.1662
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Virovitica, the Drava and back to Čepin.** East of Ivanić-Grad the route passes the wooded Moslavina hills and crosses the farmland of the Bilogora region to the plain of the Drava, the river that forms much of the border with Hungary. Virovitica, on the edge of the plain, has at its centre the Pejačević manor house, built at the start of the 19th century and set in a park. The route then follows the Drava plain south-east past Donji Miholjac, with the forested ridges of Papuk and Krndija to the south, over the flat fields and oak woods of northern Slavonia, and returns to Čepin on the edge of Osijek, where the loop began.\n\n*Navigation:* from Ivanić-Grad fly east at 3,000 ft, passing south of Bjelovar, to Virovitica and pass the town 1,500 ft above it. Follow the Drava plain south-east at 2,500 ft, staying south of the river and the Hungarian border, past Donji Miholjac, then over the farmland to Čepin, south-west of Osijek and clear of the Osijek airport zone; paved runway of about 1,200 m.",
+        "uk": "**Етап 17 — Вировитиця, Драва й назад до Чепина.** На схід від Іваніч-Града маршрут минає лісисті Мославінські пагорби й перетинає поля Білогори до рівнини Драви — річки, яка на значній довжині є кордоном з Угорщиною. У центрі Вировитиці, на краю рівнини, стоїть садиба Пеячевичів, збудована на початку XIX століття, посеред парку. Далі маршрут іде Подравською рівниною на південний схід повз Доньї-Михоляць, з лісистими хребтами Папука й Крндії на півдні, над пласкими полями й дібровами північної Славонії і повертається до Чепина на околиці Осієка, звідки почалося коло.\n\n*Навігація:* з Іваніч-Града летіть на схід на 3000 футах, на південь від Б'єловара, до Вировитиці й пройдіть місто на 1500 футах над ним. Далі йдіть Подравською рівниною на південний схід на 2500 футах, тримаючись на південь від річки й угорського кордону, повз Доньї-Михоляць, а потім над полями до Чепина, на південний захід від Осієка й поза зоною аеропорту Осієка; смуга з твердим покриттям близько 1200 м."
       }
     }
   ],

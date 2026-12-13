@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-bt",
-  "countries": ["BT", "IN"],
+  "countries": ["BT", "IN", "BD"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "oceanic": false,
   "title": {
-    "en": "Eastern Himalaya: From Sikkim through Bhutan to Assam",
-    "uk": "Східні Гімалаї: від Сіккіму через Бутан до Ассаму"
+    "en": "Eastern Himalaya: A Loop from Sikkim through Bhutan, Assam and Meghalaya",
+    "uk": "Східні Гімалаї: коло із Сіккіму через Бутан, Ассам і Мегхалаю"
   },
   "summary": {
-    "en": "Ten legs from Pakyong in Sikkim to Lilabari in Assam: Darjeeling and the Dooars, the approach to Paro past the Tiger's Nest, the dzongs of Wangdue and Trongsa, Bumthang and the far east of Bhutan, Royal Manas, then the Brahmaputra with Orang, Kaziranga and the river island of Majuli.",
-    "uk": "Десять етапів від Пакьонга в Сіккімі до Лілабарі в Ассамі: Дарджилінг і Дуари, захід на Паро повз Гніздо тигриці, дзонги Вангді й Тронгси, Бумтанг і далекий схід Бутану, Королівський Манас, а далі Брахмапутра з Орангом, Казірангою й річковим островом Маджулі."
+    "en": "Eighteen legs in a loop from Pakyong in Sikkim: Darjeeling and the Dooars, the approach to Paro past the Tiger's Nest, the dzongs of Wangdue and Trongsa, Bumthang, Royal Manas and the Brahmaputra with Kaziranga and Majuli, then back through Sivasagar, Kohima, Loktak Lake, the tea hills of Sylhet, Cherrapunji and the Garo Hills.",
+    "uk": "Вісімнадцять етапів по колу від Пакьонга в Сіккімі: Дарджилінг і Дуари, захід на Паро повз Гніздо тигриці, дзонги Вангді й Тронгси, Бумтанг, Королівський Манас і Брахмапутра з Казірангою й Маджулі, а назад — через Сівасагар, Кохіму, озеро Локтак, чайні пагорби Сілхета, Черапунджі й пагорби Гаро."
   },
   "story": {
-    "en": "This tour crosses the eastern Himalaya in ten legs: from the ridge-top airport of Pakyong in Sikkim down past Darjeeling to the plains of northern Bengal, along the Dooars to Cooch Behar, up into Bhutan at Paro, east across the country's north–south valleys to Trashigang, down to Gelephu on the Indian border, and along the Brahmaputra through Assam to Lilabari.\n\nThe landscape changes faster than almost anywhere: Kanchenjunga, at 8,586 m the third-highest mountain on Earth, on the horizon at the start; tea gardens and the Darjeeling Himalayan Railway; rhino grasslands in Gorumara, Jaldapara, Manas, Orang and Kaziranga; the white fortress-monasteries of Bhutan and the Tiger's Nest on its cliff; and finally the braided channels of the Brahmaputra and the island of Majuli. Kaziranga, Manas and the Darjeeling railway are UNESCO World Heritage Sites.\n\nThe region has a notable place in aviation history. During the Second World War airfields in upper Assam, among them Jorhat, were bases for the airlift over the Hump, the eastern Himalaya, which carried supplies to China after the land route through Burma was cut. Bhutan's national airline, Druk Air, was founded in 1981 and began scheduled flights in 1983 with a Dornier 228 between Paro and Kolkata. Paro is known as one of the most demanding airports in the world, and only specially certified pilots fly there. Pakyong, Sikkim's first airport, opened in 2018 on a ridge where the ground beneath the runway had to be built up.\n\nThis is demanding mountain flying: deep valleys, short runways at high elevation, ridges above 13,000 ft, strong valley winds by late morning and cloud that builds quickly over the hills. Plan every leg for early morning, never enter a valley you cannot turn round in, and expect haze, monsoon thunderstorms or winter fog on the plains of Assam.",
-    "uk": "Цей тур за десять етапів перетинає Східні Гімалаї: від аеропорту Пакьонг на гірському хребті в Сіккімі вниз повз Дарджилінг до рівнин Північної Бенгалії, уздовж Дуарів до Куч-Бехара, угору до Бутану в Паро, на схід через долини країни, що тягнуться з півночі на південь, до Трашиганга, униз до Гелепху на індійському кордоні й уздовж Брахмапутри через Ассам до Лілабарі.\n\nКраєвиди тут змінюються швидше, ніж будь-де: на початку на обрії Канченджанга — заввишки 8586 м, третя за висотою гора Землі; чайні плантації й Дарджилінзька Гімалайська залізниця; луки з носорогами в Горумарі, Джалдапарі, Манасі, Оранзі й Казіранзі; білі фортеці-монастирі Бутану й Гніздо тигриці на скелі; і нарешті розгалужені рукави Брахмапутри й острів Маджулі. Казіранга, Манас і Дарджилінзька залізниця належать до Світової спадщини ЮНЕСКО.\n\nРегіон помітно вписаний в історію авіації. Під час Другої світової війни аеродроми Верхнього Ассаму, зокрема Джорхат, були базами повітряного мосту через «Горб» — Східні Гімалаї, яким возили вантажі до Китаю після того, як сухопутний шлях через Бірму було перерізано. Бутанська національна авіакомпанія Druk Air з'явилася 1981 року, а 1983-го почала регулярні рейси між Паро й Калькуттою на «Дорньє 228». Паро вважають одним із найскладніших аеропортів світу, і літати туди можуть лише пілоти з особливим допуском. Пакьонг, перший аеропорт Сіккіму, відкрили 2018 року на хребті, де ґрунт під смугою довелося насипати.\n\nЦе вимогливі гірські польоти: глибокі долини, короткі смуги високо над морем, хребти понад 13 000 футів, сильний долинний вітер ближче до полудня й хмари, що швидко наростають над горами. Плануйте кожен етап на ранок, ніколи не заходьте в долину, де не зможете розвернутися, а на рівнинах Ассаму чекайте серпанку, мусонних гроз чи зимового туману."
+    "en": "This tour makes a loop through the eastern Himalaya and its foothills in eighteen legs: from the ridge-top airport of Pakyong in Sikkim past Darjeeling and along the Dooars, up into Bhutan at Paro and east across its valleys, down to Gelephu and along the Brahmaputra to Lilabari. The return runs south of the river, through the Naga Hills to Kohima and Imphal, across the tea hills of Sylhet in Bangladesh, over the Meghalaya plateau and back up the Teesta to Sikkim.\n\nThe landscape changes faster than almost anywhere: Kanchenjunga, at 8,586 m the third-highest mountain on Earth, on the horizon at the start; tea gardens and the Darjeeling Himalayan Railway; rhino grasslands in Gorumara, Jaldapara, Manas, Orang and Kaziranga; the white fortress-monasteries of Bhutan and the Tiger's Nest on its cliff; the braided Brahmaputra and Majuli; and on the way back Loktak Lake with its floating islands and the escarpment of Cherrapunji, among the wettest places on Earth. Kaziranga, Manas and the Darjeeling railway are UNESCO World Heritage Sites.\n\nThe region has a notable place in aviation history. During the Second World War airfields in upper Assam, among them Jorhat, were bases for the airlift over the Hump, the eastern Himalaya, which carried supplies to China after the land route through Burma was cut. In 1944 the besieged garrison of Imphal was supplied largely by air. Bhutan's national airline, Druk Air, began scheduled flights in 1983 between Paro and Kolkata. Paro is known as one of the most demanding airports in the world, and only specially certified pilots fly there. Pakyong, Sikkim's first airport, opened in 2018 on a ridge where the ground beneath the runway had to be built up.\n\nThis is demanding mountain flying: deep valleys, short runways at high elevation, ridges above 13,000 ft, strong valley winds by late morning and cloud that builds quickly over the hills. Plan every leg for early morning, never enter a valley you cannot turn round in, expect haze, monsoon storms or winter fog on the plains, and file flight plans for the four crossings into and out of Bangladesh.",
+    "uk": "Цей тур за вісімнадцять етапів робить коло Східними Гімалаями та їхніми передгір'ями: від аеропорту Пакьонг на гірському хребті в Сіккімі повз Дарджилінг і вздовж Дуарів, угору до Бутану в Паро й на схід його долинами, вниз до Гелепху й уздовж Брахмапутри до Лілабарі. Повернення пролягає на південь від ріки — горами Нага до Кохіми й Імпхала, через чайні пагорби Сілхета в Бангладеш, над плато Мегхалаї й назад угору Тістою до Сіккіму.\n\nКраєвиди тут змінюються швидше, ніж будь-де: на початку на обрії Канченджанга — заввишки 8586 м, третя за висотою гора Землі; чайні плантації й Дарджилінзька Гімалайська залізниця; луки з носорогами в Горумарі, Джалдапарі, Манасі, Оранзі й Казіранзі; білі фортеці-монастирі Бутану й Гніздо тигриці на скелі; розгалужена Брахмапутра й Маджулі; а дорогою назад — озеро Локтак із плавучими островами й уступ Черапунджі, одного з найвологіших місць Землі. Казіранга, Манас і Дарджилінзька залізниця належать до Світової спадщини ЮНЕСКО.\n\nРегіон помітно вписаний в історію авіації. Під час Другої світової війни аеродроми Верхнього Ассаму, зокрема Джорхат, були базами повітряного мосту через «Горб» — Східні Гімалаї, яким возили вантажі до Китаю після того, як сухопутний шлях через Бірму було перерізано. 1944 року обложений гарнізон Імпхала постачали переважно повітрям. Бутанська національна авіакомпанія Druk Air 1983 року почала регулярні рейси між Паро й Калькуттою. Паро вважають одним із найскладніших аеропортів світу, і літати туди можуть лише пілоти з особливим допуском. Пакьонг, перший аеропорт Сіккіму, відкрили 2018 року на хребті, де ґрунт під смугою довелося насипати.\n\nЦе вимогливі гірські польоти: глибокі долини, короткі смуги високо над морем, хребти понад 13 000 футів, сильний долинний вітер ближче до полудня й хмари, що швидко наростають над горами. Плануйте кожен етап на ранок, ніколи не заходьте в долину, де не зможете розвернутися, на рівнинах чекайте серпанку, мусонних гроз чи зимового туману й подайте плани польоту для чотирьох перетинів кордону Бангладеш."
   },
   "legs": [
     {
@@ -238,6 +238,181 @@
         "en": "**Leg 10 — Majuli.** In the Brahmaputra north of Jorhat lies Majuli, one of the largest river islands in the world, a flat green expanse of rice fields, ponds and bamboo villages. Since the 16th century it has been a centre of the Vaishnavite tradition of Assam founded by Srimanta Sankardeva, with monasteries called satras that keep alive dance, drama and mask-making. The island is shrinking as floods erode its banks each year. Beyond the main channel of the river lies Lilabari, near North Lakhimpur, on the plain just below the forested foothills of the Himalaya.\n\n*Navigation:* fly north from Jorhat across the southern channel of the Brahmaputra to Majuli and cross the island at 2,000 ft, then cross the main channel to the north bank and North Lakhimpur. Lilabari's airport lies on the plain just south of the foothills; expect low cloud over the hills to the north.",
         "uk": "**Етап 10 — Маджулі.** У Брахмапутрі на північ від Джорхата лежить Маджулі, один із найбільших річкових островів світу, — рівний зелений простір рисових полів, ставків і бамбукових сіл. З XVI століття тут осередок ассамської вайшнавської традиції, заснованої Шріманта Шанкардевою, з монастирями-сатрами, які зберігають танець, театр і виготовлення масок. Острів меншає, бо щороку повені підмивають його береги. За головним руслом ріки лежить Лілабарі біля Північного Лакхімпура, на рівнині одразу під лісистими передгір'ями Гімалаїв.\n\n*Навігація:* летіть на північ від Джорхата через південну протоку Брахмапутри до Маджулі й перетніть острів на 2000 футах, потім перетніть головне русло до північного берега й Північного Лакхімпура. Аеропорт Лілабарі лежить на рівнині трохи на південь від передгір'їв; над пагорбами на півночі чекайте низької хмарності."
       }
+    },
+    {
+      "from": "VELR",
+      "to": "VEMR",
+      "via": [
+        {
+          "name": {
+            "en": "Sivasagar tank and Shivadol",
+            "uk": "Ставок Сівасагар і храм Шивадол"
+          },
+          "lat": 26.986,
+          "lon": 94.637
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Sivasagar and the Dimapur plain.** The return begins by crossing the Brahmaputra once more, east of Majuli, to Sivasagar, the old capital of the Ahom kingdom that ruled the Assam valley for about six centuries. Beside a large rectangular tank in the town rises the Shivadol, an 18th-century temple whose tall tower is a landmark from the air, and nearby stand the Ahom royal pavilion of Rang Ghar and the palace ruins of Talatal Ghar. South-west of the town the tea gardens give way to the forested foothills of the Naga Hills, and the route follows their edge to the plain of Dimapur.\n\n*Navigation:* depart Lilabari southbound and cross the main channel of the Brahmaputra east of Majuli at 2,000 ft, then fly to Sivasagar and pass the tank at 1,500 ft AGL or above. Turn south-west along the edge of the hills, keeping them on your left, to Dimapur. Paved runway of 2,288 m on the plain at the foot of the hills.",
+        "uk": "**Етап 11 — Сівасагар і рівнина Дімапура.** Повернення починається з нового перетину Брахмапутри, на схід від Маджулі, до Сівасагара — старої столиці царства Ахом, яке правило долиною Ассаму близько шести століть. Біля великого прямокутного ставка в місті височіє Шивадол — храм XVIII століття, чия висока вежа добре помітна з повітря, а поруч стоять королівський павільйон Ранг-Гхар і руїни палацу Талатал-Гхар. На південний захід від міста чайні плантації поступаються лісистим передгір'ям Нагаленду, і маршрут іде вздовж їхнього краю до рівнини Дімапура.\n\n*Навігація:* з Лілабарі на південь, перетніть головне русло Брахмапутри на схід від Маджулі на 2000 футах, тоді летіть до Сівасагара й пройдіть над ставком не нижче 1500 футів над землею. Поверніть на південний захід уздовж краю пагорбів, лишаючи їх ліворуч, до Дімапура. Смуга з твердим покриттям завдовжки 2288 м на рівнині біля підніжжя пагорбів."
+      }
+    },
+    {
+      "from": "VEMR",
+      "to": "VEIM",
+      "via": [
+        {
+          "name": {
+            "en": "Kohima War Cemetery",
+            "uk": "Військовий цвинтар Кохіми"
+          },
+          "lat": 25.6664,
+          "lon": 94.1053
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Kohima and the valley of Imphal.** In 1944 Dimapur was the main supply base for the British and Indian forces fighting on the border of Burma. The route climbs from the plain into the Naga Hills to Kohima, the capital of Nagaland, spread over a ridge high in the hills. Here, from April to June 1944, one of the hardest battles of the war in Asia was fought; the war cemetery on Garrison Hill, around the site of the district commissioner's tennis court, is the best-known memorial. South of Kohima the hills fall to the broad, flat valley of Manipur, with Imphal in its centre, ringed by blue ridges.\n\n*Navigation:* depart Dimapur south-east and climb to 7,500 ft over the forested Naga Hills to Kohima; pass the town at 1,500 ft AGL or above. Continue south over the hills, which reach well over 8,000 ft east of the route, and descend into the Imphal valley. Imphal has a paved runway of 2,779 m at about 2,500 ft.",
+        "uk": "**Етап 12 — Кохіма й долина Імпхала.** 1944 року Дімапур був головною базою постачання британських та індійських військ, що воювали на кордоні з Бірмою. Маршрут піднімається з рівнини в гори Нага до Кохіми, столиці Нагаленду, що розкинулася на високому гірському хребті. Тут із квітня по червень 1944 року точилася одна з найтяжчих битв війни в Азії; найвідоміший пам'ятник їй — військовий цвинтар на пагорбі Гаррісон-Гілл довкола місця, де був тенісний корт окружного комісара. На південь від Кохіми гори знижуються до широкої рівної долини Маніпуру з Імпхалом посередині, оточеної синіми хребтами.\n\n*Навігація:* з Дімапура на південний схід із набором до 7500 футів над лісистими горами Нага до Кохіми; пройдіть місто не нижче 1500 футів над землею. Далі на південь над горами, які на схід від маршруту сягають значно вище 8000 футів, і знижуйтеся в долину Імпхала. В Імпхалі смуга з твердим покриттям завдовжки 2779 м на висоті близько 2500 футів."
+      }
+    },
+    {
+      "from": "VEIM",
+      "to": "VEKU",
+      "via": [
+        {
+          "name": {
+            "en": "Loktak Lake",
+            "uk": "Озеро Локтак"
+          },
+          "lat": 24.55,
+          "lon": 93.7833,
+          "q": "Q2995601"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Loktak Lake and the Barak valley.** In the siege of 1944 Imphal was cut off by land for months, and its garrison was supplied largely by air. South of the town lies Loktak, the largest freshwater lake in north-eastern India, famous for its phumdis, floating mats of vegetation and soil on which fishermen build huts. On the largest of them is Keibul Lamjao, a floating national park and the last home of the rare brow-antlered Manipur deer, the sangai. West of the lake the route crosses ridge after ridge of forested hills and descends to the Barak valley, a plain of rice fields and tea gardens around Silchar.\n\n*Navigation:* depart Imphal southbound and fly over Loktak at 3,500 ft, then turn west and climb to 6,500 ft over the forested ridges between Manipur and the Barak valley. Descend over the plain to Silchar. Paved runway of 2,286 m; the airfield is shared with the air force.",
+        "uk": "**Етап 13 — Озеро Локтак і долина Бараку.** Під час облоги 1944 року Імпхал на місяці опинився відрізаним від суходолу, і гарнізон постачали переважно повітрям. На південь від міста лежить Локтак — найбільше прісне озеро північного сходу Індії, відоме своїми пхумді, плавучими килимами з рослин і ґрунту, на яких рибалки ставлять хатини. На найбільшому з них розташований Кейбул-Ламджао — плавучий національний парк і останній дім рідкісного маніпурського оленя сангаї. На захід від озера маршрут перетинає хребет за хребтом лісистих гір і спускається до долини Бараку — рівнини рисових полів і чайних плантацій довкола Сілчара.\n\n*Навігація:* з Імпхала на південь, пройдіть над Локтаком на 3500 футах, тоді поверніть на захід із набором до 6500 футів над лісистими хребтами між Маніпуром і долиною Бараку. Знижуйтеся над рівниною до Сілчара. Смуга з твердим покриттям завдовжки 2286 м; аеродром спільний із військово-повітряними силами."
+      }
+    },
+    {
+      "from": "VEKU",
+      "to": "VGSY",
+      "via": [
+        {
+          "name": {
+            "en": "Madhabkunda waterfall",
+            "uk": "Водоспад Мадхабкунда"
+          },
+          "lat": 24.6392,
+          "lon": 92.2211,
+          "q": "Q3348667"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Madhabkunda and the tea hills of Sylhet.** West of Silchar the Barak flows on into Bangladesh, where it divides into the Surma and the Kushiyara. South of them low hills covered with tea gardens rise in neat green rows. In one of these hills the stream of Madhabkunda drops in a single fall over a rock face into a forested pool, one of the best-known waterfalls of Bangladesh. North of it the land opens onto the wide wetlands of the Sylhet basin, flooded for months in the monsoon. Sylhet, on the Surma, is known for its tea and for the shrine of the 14th-century Sufi saint Shah Jalal.\n\n*Navigation:* depart Silchar westbound at 2,500 ft, cross into Bangladesh (file your flight plan for the border) and fly south-west to Madhabkunda among the tea hills. Turn north-west over the plain to Sylhet. Osmani International has a paved runway of 3,120 m; contact approach early.",
+        "uk": "**Етап 14 — Мадхабкунда й чайні пагорби Сілхета.** На захід від Сілчара Барак тече далі в Бангладеш, де розділяється на Сурму й Кушіяру. На південь від них здіймаються низькі пагорби, вкриті чайними плантаціями рівними зеленими рядами. В одному з них струмок Мадхабкунда одним каскадом падає зі скелі в лісову заводь — це один із найвідоміших водоспадів Бангладеш. На північ від нього відкриваються широкі водно-болотні угіддя Сілхетської западини, на кілька місяців затоплені в мусон. Сілхет на Сурмі відомий чаєм і усипальницею суфійського святого XIV століття Шах-Джалала.\n\n*Навігація:* із Сілчара на захід на 2500 футах, перетніть кордон Бангладеш (подайте план польоту) і летіть на південний захід до Мадхабкунди серед чайних пагорбів. Поверніть на північний захід над рівниною до Сілхета. У міжнародному аеропорту Османі смуга з твердим покриттям завдовжки 3120 м; заздалегідь виходьте на зв'язок із підходом."
+      }
+    },
+    {
+      "from": "VGSY",
+      "to": "VEBI",
+      "via": [
+        {
+          "name": {
+            "en": "Nohkalikai Falls, Cherrapunji",
+            "uk": "Водоспад Нохкалікай, Черапунджі"
+          },
+          "lat": 25.2755,
+          "lon": 91.6867,
+          "q": "Q3631209"
+        },
+        {
+          "name": {
+            "en": "Umiam Lake",
+            "uk": "Озеро Уміам"
+          },
+          "lat": 25.6532,
+          "lon": 91.8843,
+          "q": "Q4475482"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Cherrapunji and the Shillong plateau.** North of Sylhet the plain ends abruptly at the wall of the Khasi Hills, which rise straight out of the wetlands. Moist monsoon winds strike this escarpment first, making Cherrapunji and nearby Mawsynram among the wettest places on Earth. From the edge of the plateau the Nohkalikai Falls drop more than 300 m into a green pool, one of the tallest plunge waterfalls in India. Above the escarpment lies the rolling plateau of Meghalaya, with pine woods, the hill town of Shillong and, north of it, Umiam Lake, a reservoir with wooded shores beside which the airport lies.\n\n*Navigation:* depart Sylhet northbound and climb to 6,500 ft before the escarpment, crossing back into India (file your flight plan). Pass the Nohkalikai Falls at the edge of the plateau and continue north over the plateau, keeping Shillong on your right, to Umiam Lake. Shillong airport at Umroi has a paved runway of 1,827 m at about 2,900 ft; cloud often sits on the plateau.",
+        "uk": "**Етап 15 — Черапунджі й Шиллонзьке плато.** На північ від Сілхета рівнина раптово впирається в стіну пагорбів Кхасі, які здіймаються просто з боліт. Вологі мусонні вітри першими вдаряються в цей уступ, тож Черапунджі й сусіднє Маусінрам належать до найвологіших місць Землі. З краю плато водоспад Нохкалікай падає з висоти понад 300 м у зелену заводь — це один із найвищих вільнопадних водоспадів Індії. Над уступом лежить хвилясте плато Мегхалаї із сосновими лісами, гірським містом Шиллонг, а на північ від нього — озеро Уміам, водосховище з лісистими берегами, біля якого розташований аеропорт.\n\n*Навігація:* із Сілхета на північ, наберіть 6500 футів ще до уступу й перетніть кордон Індії (подайте план польоту). Пройдіть водоспад Нохкалікай на краю плато й продовжуйте на північ над плато, лишаючи Шиллонг праворуч, до озера Уміам. В аеропорту Шиллонга в Умрої смуга з твердим покриттям завдовжки 1827 м на висоті близько 2900 футів; на плато часто лежать хмари."
+      }
+    },
+    {
+      "from": "VEBI",
+      "to": "VETU",
+      "via": [
+        {
+          "name": {
+            "en": "Langshiang Falls",
+            "uk": "Водоспад Ланшіанг"
+          },
+          "lat": 25.4452,
+          "lon": 91.2287,
+          "q": "Q38029"
+        },
+        {
+          "name": {
+            "en": "Balpakram National Park",
+            "uk": "Національний парк Балпакрам"
+          },
+          "lat": 25.5,
+          "lon": 90.75,
+          "q": "Q2979712"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The West Khasi Hills and the Garo Hills.** West of Shillong the plateau continues as the West Khasi Hills, a high, thinly settled country of grassland, pine woods and deep river gorges. At its southern edge the Langshiang Falls drop in a long ribbon from the plateau into a forested valley. Further west lie the Garo Hills, lower and more densely forested, with Balpakram National Park, a plateau cut by a deep canyon that the Garo people regard as the abode of the spirits of the dead. Tura, the main town of the Garo Hills, lies on the slopes of the Tura range near the western end of Meghalaya.\n\n*Navigation:* depart Shillong westbound at 7,500 ft over the plateau; terrain rises above 6,000 ft near Shillong. Pass the Langshiang Falls at the southern edge of the hills, continue west to Balpakram at 1,500 ft AGL or above, then turn north-west to Tura. Baljek airport near Tura has a short paved runway of 1,132 m in hilly terrain.",
+        "uk": "**Етап 16 — Західні пагорби Кхасі й пагорби Гаро.** На захід від Шиллонга плато продовжується Західними пагорбами Кхасі — високим, рідко заселеним краєм луків, соснових лісів і глибоких річкових ущелин. На його південному краю водоспад Ланшіанг довгою стрічкою падає з плато в лісисту долину. Далі на захід лежать пагорби Гаро, нижчі й густіше вкриті лісом, з національним парком Балпакрам — плато, розтятим глибоким каньйоном, який народ гаро вважає оселею духів померлих. Тура, головне місто пагорбів Гаро, лежить на схилах хребта Тура біля західного краю Мегхалаї.\n\n*Навігація:* із Шиллонга на захід на 7500 футах над плато: біля Шиллонга місцевість здіймається понад 6000 футів. Пройдіть водоспад Ланшіанг на південному краю пагорбів, продовжуйте на захід до Балпакраму не нижче 1500 футів над землею, тоді поверніть на північний захід до Тури. В аеропорту Бальджек біля Тури коротка смуга з твердим покриттям завдовжки 1132 м у горбистій місцевості."
+      }
+    },
+    {
+      "from": "VETU",
+      "to": "VGSD",
+      "via": [
+        {
+          "name": {
+            "en": "Nokrek National Park",
+            "uk": "Національний парк Нокрек"
+          },
+          "lat": 25.5333,
+          "lon": 90.1167,
+          "q": "Q3174875"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Nokrek and across the Brahmaputra.** West of Tura rises Nokrek, the highest peak of the Garo Hills and the core of a biosphere reserve known for the wild orange, Citrus indica, that grows in its forests. Beyond the last hills the Brahmaputra emerges from India onto the plain of Bangladesh as a braided river several kilometres wide, its channels dotted with sandy islands called chars, some of them inhabited and farmed between floods. West of the river stretch the flat, intensely cultivated plains of Rangpur, a patchwork of rice fields, villages and ponds, to Saidpur, an old railway town.\n\n*Navigation:* depart Tura westbound and pass Nokrek beside its slopes at 4,500 ft, then descend to 2,000 ft over the plain and cross into Bangladesh (file your flight plan). Cross the braided Brahmaputra and continue west over the Rangpur plain to Saidpur. Paved runway of 1,834 m; the plains are often hazy in winter.",
+        "uk": "**Етап 17 — Нокрек і через Брахмапутру.** На захід від Тури здіймається Нокрек — найвища вершина пагорбів Гаро й серце біосферного заповідника, відомого дикою помаранчею Citrus indica, що росте в його лісах. За останніми пагорбами Брахмапутра виходить з Індії на рівнину Бангладеш розгалуженою рікою завширшки кілька кілометрів, чиї рукави всіяні піщаними островами-чарами; деякі з них заселені й оброблені між повенями. На захід від ріки тягнуться рівні, густо оброблені рівнини Рангпура — клаптикова ковдра рисових полів, сіл і ставків — до Саїдпура, старого залізничного міста.\n\n*Навігація:* з Тури на захід, пройдіть Нокрек збоку від його схилів на 4500 футах, тоді знижуйтеся до 2000 футів над рівниною й перетніть кордон Бангладеш (подайте план польоту). Перетніть розгалужену Брахмапутру й продовжуйте на захід над рівниною Рангпура до Саїдпура. Смуга з твердим покриттям завдовжки 1834 м; узимку над рівнинами часто стоїть серпанок."
+      }
+    },
+    {
+      "from": "VGSD",
+      "to": "VEPY",
+      "via": [
+        {
+          "name": {
+            "en": "Kantajew Temple",
+            "uk": "Храм Кантаджі"
+          },
+          "lat": 25.7905,
+          "lon": 88.6683
+        },
+        {
+          "name": {
+            "en": "Kalimpong",
+            "uk": "Калімпонг"
+          },
+          "lat": 27.06,
+          "lon": 88.47
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Kantajew and up the Teesta to Sikkim.** West of Saidpur, near Dinajpur, stands the Kantajew Temple, an 18th-century Hindu temple whose brick walls are covered with thousands of terracotta panels showing scenes from the epics and daily life. From there the route turns north across the plain, back into India and over the narrow neck of land around Siliguri, then follows the Teesta up into the hills. Kalimpong, an old trading town on the route to Tibet, sits on a ridge above the river among nurseries and monasteries. Beyond it the valley climbs to Pakyong, where the loop closes.\n\n*Navigation:* depart Saidpur westbound to pass Kantajew at 1,500 ft AGL, then turn north and cross into India (file your flight plan; Bagdogra's airspace lies just west). Follow the Teesta valley into the hills, climbing to 7,500 ft, pass Kalimpong at 1,500 ft AGL or above and continue to Pakyong. Paved runway of 1,684 m at about 4,600 ft on a ridge with steep drops: plan an early-morning arrival.",
+        "uk": "**Етап 18 — Кантаджі й угору Тістою до Сіккіму.** На захід від Саїдпура, біля Дінаджпура, стоїть храм Кантаджі — індуїстський храм XVIII століття, цегляні стіни якого вкривають тисячі теракотових панелей зі сценами з епосів і повсякденного життя. Звідти маршрут повертає на північ через рівнину, назад до Індії й над вузьким перешийком суходолу довкола Сілігурі, а потім іде вгору Тістою в гори. Калімпонг, старе торговельне місто на шляху до Тибету, лежить на хребті над рікою серед розплідників квітів і монастирів. За ним долина піднімається до Пакьонга, де коло замикається.\n\n*Навігація:* із Саїдпура на захід, пройдіть Кантаджі на 1500 футах над землею, тоді поверніть на північ і перетніть кордон Індії (подайте план польоту; повітряний простір Багдогри лежить одразу на захід). Ідіть долиною Тісти в гори з набором до 7500 футів, пройдіть Калімпонг не нижче 1500 футів над землею й продовжуйте до Пакьонга. Смуга з твердим покриттям завдовжки 1684 м на висоті близько 4600 футів на хребті з крутими обривами: плануйте прибуття рано-вранці."
+      }
     }
   ],
   "sources": [
@@ -246,6 +421,10 @@
     "https://whc.unesco.org/en/list/338",
     "https://en.wikipedia.org/wiki/The_Hump",
     "https://en.wikipedia.org/wiki/Drukair",
-    "https://en.wikipedia.org/wiki/Pakyong_Airport"
+    "https://en.wikipedia.org/wiki/Pakyong_Airport",
+    "https://en.wikipedia.org/wiki/Battle_of_Kohima",
+    "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+    "https://en.wikipedia.org/wiki/Loktak_Lake",
+    "https://en.wikipedia.org/wiki/Kantajew_Temple"
   ]
 }

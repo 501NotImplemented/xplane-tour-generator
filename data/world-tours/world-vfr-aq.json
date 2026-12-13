@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-aq",
-  "countries": ["AQ", "CL"],
+  "countries": ["AQ", "CL", "AR"],
   "coversWithoutStop": [],
   "aircraftClass": "turboprop",
   "oceanic": true,
   "title": {
-    "en": "Antarctic Peninsula: From Patagonia across the Drake Passage",
-    "uk": "Антарктичний півострів: з Патагонії через протоку Дрейка"
+    "en": "Antarctic Peninsula: A Loop across the Drake Passage",
+    "uk": "Антарктичний півострів: коло через протоку Дрейка"
   },
   "summary": {
-    "en": "Eight legs from Puerto Natales in Chilean Patagonia to Marambio on Seymour Island: the Strait of Magellan, Tierra del Fuego and the Beagle Channel, Cape Horn and the Drake Passage, Elephant Island, Deception Island, Vernadsky station, Rothera and the islands at the northern tip of the Antarctic Peninsula.",
-    "uk": "Вісім етапів від Пуерто-Наталеса в чилійській Патагонії до Марамбіо на острові Сеймур: Магелланова протока, Вогняна Земля й протока Бігль, мис Горн і протока Дрейка, острів Елефант, острів Десепшен, станція «Академік Вернадський», Ротера й острови на північному краю Антарктичного півострова."
+    "en": "Twelve legs in a loop from Puerto Natales in Chilean Patagonia: across Tierra del Fuego and past Cape Horn and Elephant Island to King George Island, down the Antarctic Peninsula to Rothera and back to Marambio, then across the Drake Passage by Staten Island to Río Grande, Cape Virgins, El Calafate, the Perito Moreno Glacier and Torres del Paine.",
+    "uk": "Дванадцять етапів по колу з Пуерто-Наталеса в чилійській Патагонії: через Вогняну Землю, повз мис Горн і острів Елефант до острова Кінг-Джордж, уздовж Антарктичного півострова до Ротери й назад до Марамбіо, а далі через протоку Дрейка повз острів Естадос до Ріо-Гранде, мису Вірхенес, Ель-Калафате, льодовика Періто-Морено й Торрес-дель-Пайне."
   },
   "story": {
-    "en": "This tour flies from Chilean Patagonia to Antarctica in eight legs. Three short legs cross the steppe, the Strait of Magellan and Tierra del Fuego to Puerto Williams on the Beagle Channel. A long sea leg then crosses the Drake Passage to the South Shetland Islands, and the route runs down the west coast of the Antarctic Peninsula to Rothera, beyond the Antarctic Circle, and back to the islands at its tip.\n\nOn the way you see the cave of the extinct giant sloth near Puerto Natales, the strait Magellan sailed in 1520, Cape Horn, Elephant Island, where Shackleton's men waited for rescue in 1916, the flooded volcano of Deception Island, the Ukrainian Vernadsky station and the huts of the Swedish expedition of 1901–04 at Hope Bay and Snow Hill.\n\nFlying in Antarctica began on this route. On 16 November 1928 the Australian explorer Hubert Wilkins and his American pilot Carl Ben Eielson made the first powered flight on the continent, a short hop in a Lockheed Vega from Deception Island. On 20 December they flew far south along the peninsula and back in one day; some of the channels Wilkins believed he had seen across the peninsula later proved not to exist. In November 1935 Lincoln Ellsworth and Herbert Hollick-Kenyon took off from Dundee Island, on the last leg of this tour, and made the first flight across Antarctica. In 1969 Argentina opened the runway at Marambio for wheeled aircraft, and today summer flights link Punta Arenas with the gravel runway on King George Island.\n\nThis is a demanding tour for a turboprop on skis or a robust gravel kit. The Drake Passage leg is long, over cold sea, with few alternates; plan fuel and icing and wait for a weather window. The Antarctic strips are gravel, snow or soft ground; low cloud, fog, whiteout and katabatic winds can close them quickly. Keep well clear of wildlife colonies and station areas.",
-    "uk": "Цей тур за вісім етапів веде з чилійської Патагонії до Антарктиди. Три короткі етапи перетинають степ, Магелланову протоку й Вогняну Землю до Пуерто-Вільямса на протоці Бігль. Далі довгий морський етап через протоку Дрейка виводить до Південних Шетландських островів, а звідти маршрут іде вздовж західного узбережжя Антарктичного півострова до Ротери, за Південне полярне коло, і повертається до островів на його кінчику.\n\nДорогою ви побачите печеру вимерлого гігантського лінивця біля Пуерто-Наталеса, протоку, якою 1520 року пройшов Магеллан, мис Горн, острів Елефант, де 1916 року чекали на порятунок учасники експедиції Шеклтона на «Ендьюранс», затоплений вулкан острова Десепшен, українську станцію «Академік Вернадський» і хатини шведської експедиції 1901–1904 років у Гоуп-Бей та на Сноу-Гілл.\n\nСаме на цьому маршруті почалися польоти в Антарктиді. 16 листопада 1928 року австралійський дослідник Г'юберт Вілкінс і його американський пілот Карл Бен Ейелсон здійснили на острові Десепшен перший на континенті моторний політ — коротке коло на «Локгід Вега». 20 грудня вони за один день пролетіли далеко на південь уздовж півострова й назад, фотографуючи узбережжя, якого ніхто досі не бачив з повітря; проте частина проток, які Вілкінс тоді нібито побачив поперек півострова, згодом виявилася неіснуючою. У листопаді 1935 року Лінкольн Еллсворт і Герберт Голлік-Кеньйон злетіли з острова Данді, повз який пролягає останній етап туру, і вперше перелетіли Антарктиду. 1969 року Аргентина відкрила в Марамбіо смугу для літаків на колісному шасі, а нині влітку рейси з'єднують Пунта-Аренас із гравійною смугою на острові Кінг-Джордж.\n\nЦе складний тур для турбогвинтового літака на лижах або з посиленим шасі для ґрунту. Етап через протоку Дрейка довгий і весь пролягає над холодним морем, запасних аеродромів мало: ретельно плануйте пальне, обледеніння й погоду та чекайте погодного вікна. Антарктичні смуги — гравій, сніг або м'який ґрунт; низька хмарність, туман, біла мла й стокові вітри можуть швидко їх закрити. Тримайтеся подалі від колоній тварин і території станцій."
+    "en": "This tour is a loop of twelve legs from Chilean Patagonia to Antarctica and back. Three short legs cross the steppe, the Strait of Magellan and Tierra del Fuego to Puerto Williams on the Beagle Channel. A long sea leg crosses the Drake Passage to the South Shetland Islands, and the route runs down the west coast of the Antarctic Peninsula to Rothera, beyond the Antarctic Circle, and back to the islands at its tip. A second Drake crossing, farther east, returns by Staten Island to the Atlantic coast of Tierra del Fuego, and the last legs cross Argentine Patagonia to the glaciers of Lago Argentino and the towers of Torres del Paine.\n\nOn the way you see the cave of the extinct giant sloth, Cape Horn, Elephant Island, where Shackleton's men waited for rescue in 1916, the flooded volcano of Deception Island, the Ukrainian Vernadsky station, the huts of the Swedish expedition of 1901–04, Cape Virgins, where Magellan entered his strait in 1520, and the Perito Moreno Glacier.\n\nFlying in Antarctica began on this route. On 16 November 1928 the Australian explorer Hubert Wilkins and his American pilot Carl Ben Eielson made the first powered flight on the continent, a short hop in a Lockheed Vega from Deception Island; on 20 December they flew far south along the peninsula and back in one day. In November 1935 Lincoln Ellsworth and Herbert Hollick-Kenyon took off from Dundee Island and made the first flight across Antarctica. In 1969 Argentina opened the runway at Marambio for wheeled aircraft, and today summer flights link Punta Arenas with the gravel runway on King George Island.\n\nThis is a demanding tour for a turboprop on skis or a robust gravel kit. The two Drake Passage legs are long, over cold sea, with few alternates; plan fuel and icing and wait for a weather window. The Antarctic strips are gravel, snow or soft ground; low cloud, fog, whiteout and katabatic winds can close them quickly. Keep well clear of wildlife colonies and station areas, and expect strong westerly winds over Patagonia.",
+    "uk": "Цей тур — коло з дванадцяти етапів із чилійської Патагонії до Антарктиди й назад. Три короткі етапи перетинають степ, Магелланову протоку й Вогняну Землю до Пуерто-Вільямса на протоці Бігль. Довгий морський етап через протоку Дрейка виводить до Південних Шетландських островів, а звідти маршрут іде вздовж західного узбережжя Антарктичного півострова до Ротери, за Південне полярне коло, і повертається до островів на його кінчику. Другий переліт через протоку Дрейка, східніше, повертає повз острів Естадос до атлантичного берега Вогняної Землі, а останні етапи перетинають аргентинську Патагонію до льодовиків озера Архентіно й веж Торрес-дель-Пайне.\n\nДорогою ви побачите печеру вимерлого гігантського лінивця, мис Горн, острів Елефант, де 1916 року чекали на порятунок люди Шеклтона, затоплений вулкан острова Десепшен, українську станцію «Академік Вернадський», хатини шведської експедиції 1901–1904 років, мис Вірхенес, де 1520 року Магеллан увійшов у свою протоку, і льодовик Періто-Морено.\n\nСаме на цьому маршруті почалися польоти в Антарктиді. 16 листопада 1928 року австралійський дослідник Г'юберт Вілкінс і його американський пілот Карл Бен Ейелсон здійснили на острові Десепшен перший на континенті моторний політ — коротке коло на «Локгід Вега»; 20 грудня вони за один день пролетіли далеко на південь уздовж півострова й назад. У листопаді 1935 року Лінкольн Еллсворт і Герберт Голлік-Кеньйон злетіли з острова Данді й уперше перелетіли Антарктиду. 1969 року Аргентина відкрила в Марамбіо смугу для літаків на колісному шасі, а нині влітку рейси з'єднують Пунта-Аренас із гравійною смугою на острові Кінг-Джордж.\n\nЦе складний тур для турбогвинтового літака на лижах або з посиленим шасі для ґрунту. Обидва етапи через протоку Дрейка довгі й пролягають над холодним морем, запасних аеродромів мало: ретельно плануйте пальне, обледеніння й погоду та чекайте погодного вікна. Антарктичні смуги — гравій, сніг або м'який ґрунт; низька хмарність, туман, біла мла й стокові вітри можуть швидко їх закрити. Тримайтеся подалі від колоній тварин і території станцій, а над Патагонією чекайте сильного західного вітру."
   },
   "legs": [
     {
@@ -194,6 +194,106 @@
         "en": "**Leg 8 — Dundee Island, Snow Hill and Marambio.** On 23 November 1935 Lincoln Ellsworth and his pilot Herbert Hollick-Kenyon took off from Dundee Island in the Northrop Gamma Polar Star and, after several stops on the ice, reached the Ross Ice Shelf near Little America: the first flight across Antarctica. South of the island the route crosses the Erebus and Terror Gulf, often covered with sea ice, to Seymour Island, known for its fossils. Just beyond lies Snow Hill Island, where Nordenskjöld wintered twice in a wooden hut until the Argentine corvette Uruguay rescued the expedition in November 1903. Marambio, opened in 1969 on the flat top of Seymour Island, gave this corner of Antarctica a runway for wheeled aircraft.\n\n*Navigation:* depart Petrel to the east, round the east coast of Dundee Island, then turn south across the Erebus and Terror Gulf, over sea ice and icebergs, to Seymour Island with Snow Hill Island beyond it. Cruise 4,500 ft. Marambio's unpaved runway lies on a high, flat plateau; it is soft after thaw and the edges drop steeply to the sea.",
         "uk": "**Етап 8 — Острів Данді, Сноу-Гілл і Марамбіо.** 23 листопада 1935 року Лінкольн Еллсворт і його пілот Герберт Голлік-Кеньйон злетіли з острова Данді на «Нортроп Гамма» «Полар Стар» і після кількох посадок на кризі дісталися шельфового льодовика Росса біля Літл-Америки — це був перший переліт через Антарктиду. На південь від острова маршрут перетинає затоку Еребус-і-Террор, часто вкриту морською кригою, до острова Сеймур, відомого своїми скам'янілостями. Одразу за ним лежить острів Сноу-Гілл, де Норденшельд двічі перезимував у дерев'яній хатині, доки в листопаді 1903 року аргентинський корвет «Уругвай» не врятував експедицію. Марамбіо, відкрита 1969 року на пласкій верхівці острова Сеймур, дала цьому куточку Антарктиди смугу для літаків на колісному шасі.\n\n*Навігація:* вилітайте з «Петреля» на схід, обійдіть східний берег острова Данді, а тоді поверніть на південь через затоку Еребус-і-Террор, над морською кригою й айсбергами, до острова Сеймур, за яким видно Сноу-Гілл. Крейсерська висота 4500 футів. Ґрунтова смуга Марамбіо лежить на високому рівному плато; після відлиги вона м'якне, а краї плато круто обриваються до моря."
       }
+    },
+    {
+      "from": "SAWB",
+      "to": "SAWE",
+      "via": [
+        {
+          "name": {
+            "en": "James Ross Island",
+            "uk": "Острів Джеймса Росса"
+          },
+          "lat": -64.1667,
+          "lon": -57.75,
+          "q": "Q1022143"
+        },
+        {
+          "name": {
+            "en": "King George Island",
+            "uk": "Острів Кінг-Джордж"
+          },
+          "lat": -62.0333,
+          "lon": -58.35,
+          "q": "Q859440"
+        },
+        {
+          "name": {
+            "en": "Isla de los Estados",
+            "uk": "Острів Естадос"
+          },
+          "lat": -54.7833,
+          "lon": -64.25,
+          "q": "Q492520"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — James Ross Island and the second Drake crossing.** West of Seymour Island rises James Ross Island, named after James Clark Ross, who sailed these waters in 1842–43; its ice cap is crowned by Mount Haddington, and its ice-free capes are known for fossils. North across the Bransfield Strait lies King George Island, where several countries keep research stations around Admiralty Bay and Maxwell Bay. Then comes the open Drake Passage, some 450 NM of cold sea, to Isla de los Estados, a rugged, uninhabited island off the tip of Tierra del Fuego. Its old lighthouse of San Juan de Salvamento, lit in 1884, inspired Jules Verne's novel The Lighthouse at the End of the World.\n\n*Navigation:* the longest leg of the tour — check fuel, alternates, icing and the latest weather before departure. Depart Marambio to the west and pass James Ross Island on its north side, clear of Mount Haddington, then cross the Bransfield Strait to King George Island. Head north-north-west over the Drake Passage to Isla de los Estados, cross the Le Maire Strait and follow the Atlantic coast of Tierra del Fuego north-west. Cruise 9,000 ft or as icing allows. Río Grande has a paved runway of 1,992 m; strong westerly crosswinds are common.",
+        "uk": "**Етап 9 — острів Джеймса Росса й другий переліт через протоку Дрейка.** На захід від острова Сеймур здіймається острів Джеймса Росса, названий на честь Джеймса Кларка Росса, який плавав у цих водах у 1842–1843 роках; його льодовикову шапку вінчає гора Гаддінгтон, а вільні від льоду миси відомі скам'янілостями. На північ, за протокою Брансфілд, лежить острів Кінг-Джордж, де кілька країн тримають наукові станції довкола заток Адміралті й Максвелл. Далі — відкрита протока Дрейка, близько 450 морських миль холодного моря, до острова Естадос — скелястого безлюдного острова біля краю Вогняної Землі. Його старий маяк Сан-Хуан-де-Сальваменто, запалений 1884 року, надихнув Жуля Верна на роман «Маяк на краю світу».\n\n*Навігація:* найдовший етап туру — перед вильотом перевірте пальне, запасні аеродроми, обледеніння й свіжу погоду. Виліт із Марамбіо на захід, острів Джеймса Росса обходьте з півночі, далеко від гори Гаддінгтон, далі через протоку Брансфілд до острова Кінг-Джордж. Потім на північ-північний захід над протокою Дрейка до острова Естадос, через протоку Ле-Мер і вздовж атлантичного берега Вогняної Землі на північний захід. Крейсерська висота 9000 футів або як дозволить обледеніння. Ріо-Гранде має смугу 1992 м із твердим покриттям; часто бувають сильні західні бічні вітри."
+      }
+    },
+    {
+      "from": "SAWE",
+      "to": "SAWG",
+      "via": [
+        {
+          "name": {
+            "en": "Cape Virgins",
+            "uk": "Мис Вірхенес"
+          },
+          "lat": -52.335,
+          "lon": -68.355
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Cape Virgins and the eastern mouth of the strait.** North of Río Grande, a town of sheep estancias and oil fields, the route follows the Atlantic coast of Tierra del Fuego past the wide Bahía San Sebastián, over flat grassland where Chile and Argentina meet at Cabo Espíritu Santo. Across the eastern mouth of the Strait of Magellan stands Cape Virgins, a line of pale cliffs with a lighthouse and a large colony of Magellanic penguins. Magellan's fleet reached it on 21 October 1520, the feast of Saint Ursula and her virgins, and turned west into the strait. In the early 1930s the mail line of Aeroposta Argentina, flown by French Aéropostale pilots, ran south along this coast to Río Gallegos.\n\n*Navigation:* depart Río Grande to the north and follow the coast past Bahía San Sebastián to Cabo Espíritu Santo, then cross the eastern mouth of the Strait of Magellan, about 20 NM of water, to Cape Virgins; pass the lighthouse at 1,500 ft or above, clear of the penguin colony. Continue north-west over the steppe to Río Gallegos. Cruise 3,500 ft. Río Gallegos has a long paved runway of 3,538 m; expect strong, gusty westerly winds.",
+        "uk": "**Етап 10 — мис Вірхенес і східне гирло протоки.** На північ від Ріо-Гранде, міста овечих естансій і нафтових промислів, маршрут іде атлантичним берегом Вогняної Землі повз широку затоку Сан-Себастьян, над рівним степом, де Чилі й Аргентина сходяться біля мису Еспіріту-Санто. За східним гирлом Магелланової протоки стоїть мис Вірхенес — смуга світлих скель із маяком і великою колонією магелланових пінгвінів. Флотилія Магеллана підійшла до нього 21 жовтня 1520 року, у день святої Урсули та її дів, і повернула на захід у протоку. На початку 1930-х поштова лінія Aeroposta Argentina, де літали пілоти французької Aéropostale, ішла цим берегом на південь до Ріо-Гальєгоса.\n\n*Навігація:* виліт із Ріо-Гранде на північ, уздовж берега повз затоку Сан-Себастьян до мису Еспіріту-Санто, далі через східне гирло Магелланової протоки — близько 20 морських миль води — до мису Вірхенес; маяк минайте не нижче 1500 футів, оминаючи колонію пінгвінів. Потім на північний захід над степом до Ріо-Гальєгоса. Крейсерська висота 3500 футів. Ріо-Гальєгос має довгу смугу 3538 м із твердим покриттям; чекайте сильного поривчастого західного вітру."
+      }
+    },
+    {
+      "from": "SAWG",
+      "to": "SAWC",
+      "via": [
+        {
+          "name": {
+            "en": "Río Santa Cruz at Lago Argentino",
+            "uk": "Ріо-Санта-Крус біля озера Архентіно"
+          },
+          "lat": -50.22,
+          "lon": -71.88
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Across the steppe to Lago Argentino.** West of Río Gallegos the route crosses the open Patagonian steppe, a high, dry plateau of tussock grass, basalt mesas and lagoons, with a few sheep estancias far apart. Ahead the snow peaks of the southern Andes slowly rise over the horizon. The Río Santa Cruz leaves Lago Argentino at its eastern end and flows across the plateau to the Atlantic; in 1834 Robert FitzRoy and Charles Darwin of HMS Beagle hauled boats far up this river, almost within reach of the Andes. Lago Argentino, milky turquoise with glacial silt, is the largest lake lying wholly in Argentina, and El Calafate stands on its southern shore.\n\n*Navigation:* depart Río Gallegos to the north-west and fly over the steppe, keeping the Chilean border well to your left. Pick up the Río Santa Cruz where it leaves the eastern end of Lago Argentino, then follow the southern shore of the lake west to El Calafate. Cruise 5,500 ft; the plateau rises towards the west. El Calafate has a paved runway of 2,541 m; strong westerly winds off the ice field, with turbulence over the hills south of the airport.",
+        "uk": "**Етап 11 — через степ до озера Архентіно.** На захід від Ріо-Гальєгоса маршрут перетинає відкритий патагонський степ — високе сухе плато з купинястою травою, базальтовими месами й лагунами та рідкими овечими естансіями. Попереду над обрієм поволі виростають засніжені вершини південних Анд. Ріка Санта-Крус витікає зі східного кінця озера Архентіно й тече через плато до Атлантики; 1834 року Роберт Фіцрой і Чарлз Дарвін із «Біґля» тягли човни далеко вгору цією рікою, майже до самих Анд. Озеро Архентіно, молочно-бірюзове від льодовикового мулу, — найбільше озеро, що цілком лежить в Аргентині, а Ель-Калафате стоїть на його південному березі.\n\n*Навігація:* виліт із Ріо-Гальєгоса на північний захід над степом, чилійський кордон далеко ліворуч. Знайдіть ріку Санта-Крус там, де вона витікає зі східного кінця озера Архентіно, і далі вздовж південного берега озера на захід до Ель-Калафате. Крейсерська висота 5500 футів; плато на заході підвищується. Ель-Калафате має смугу 2541 м із твердим покриттям; сильний західний вітер із льодовикового плато, турбулентність над пагорбами на південь від аеропорту."
+      }
+    },
+    {
+      "from": "SAWC",
+      "to": "SCNT",
+      "via": [
+        {
+          "name": {
+            "en": "Perito Moreno Glacier",
+            "uk": "Льодовик Періто-Морено"
+          },
+          "lat": -50.47,
+          "lon": -73.03
+        },
+        {
+          "name": {
+            "en": "Torres del Paine National Park",
+            "uk": "Національний парк Торрес-дель-Пайне"
+          },
+          "lat": -50.9831,
+          "lon": -72.9664,
+          "q": "Q901646"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — The Perito Moreno Glacier and Torres del Paine.** West of El Calafate, in Los Glaciares National Park, a World Heritage Site since 1981, the Perito Moreno Glacier flows down from the Southern Patagonian Ice Field and ends in a wall of ice about 5 km wide and some 60 m high above the lake. From time to time it pushes across the lake and dams one of its arms until the water breaks through. South across the border rise the granite towers and the dark-capped Cuernos of the Paine massif, the heart of Torres del Paine National Park, with its turquoise lakes below. Beyond the park the route descends past Lago del Toro to the Última Esperanza Sound and Puerto Natales, where the loop began.\n\n*Navigation:* depart El Calafate to the west along the lake to the Perito Moreno Glacier and pass its front at 1,500 ft or above, clear of the tour boats. Turn south across the border into Chile, keeping east of the Paine massif and well clear of its peaks, which reach about 2,900 m and are often in cloud. Cruise 6,500 ft; expect severe turbulence and rotor in strong westerlies. Puerto Natales has a paved runway of 1,797 m.",
+        "uk": "**Етап 12 — льодовик Періто-Морено й Торрес-дель-Пайне.** На захід від Ель-Калафате, у національному парку Лос-Гласьярес, внесеному 1981 року до Світової спадщини, льодовик Періто-Морено сповзає з Південного Патагонського льодовикового плато й закінчується крижаною стіною завширшки близько 5 км і заввишки до 60 м над озером. Час від часу він перегороджує озеро й відрізає одну з його заток, аж поки вода не прорве крижану греблю. На південь, за кордоном, здіймаються гранітні вежі й темноголові Куернос масиву Пайне — серце національного парку Торрес-дель-Пайне з бірюзовими озерами внизу. За парком маршрут спускається повз озеро Дель-Торо до затоки Ультіма-Есперанса й Пуерто-Наталеса, де коло почалося.\n\n*Навігація:* виліт із Ель-Калафате на захід уздовж озера до льодовика Періто-Морено; його чоло минайте не нижче 1500 футів, оминаючи екскурсійні судна. Далі на південь через кордон у Чилі, тримаючись на схід від масиву Пайне й далеко від його вершин — вони сягають близько 2900 м і часто в хмарах. Крейсерська висота 6500 футів; у сильний західний вітер чекайте сильної турбулентності й роторів. Пуерто-Наталес має смугу 1797 м із твердим покриттям."
+      }
     }
   ],
   "sources": [
@@ -203,6 +303,9 @@
     "https://en.wikipedia.org/wiki/Carl_Ben_Eielson",
     "https://en.wikipedia.org/wiki/Lincoln_Ellsworth",
     "https://en.wikipedia.org/wiki/Marambio_Base",
-    "https://en.wikipedia.org/wiki/Swedish_Antarctic_Expedition"
+    "https://en.wikipedia.org/wiki/Swedish_Antarctic_Expedition",
+    "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+    "https://en.wikipedia.org/wiki/San_Juan_de_Salvamento_Lighthouse",
+    "https://en.wikipedia.org/wiki/Cape_Virgenes"
   ]
 }

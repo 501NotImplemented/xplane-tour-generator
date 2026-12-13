@@ -63,6 +63,7 @@ import {
   addBuiltInWorldTours,
   readPreviousTexts,
   refreshWorldTourTexts,
+  type WorldToursProgressReport,
   readWorldTours,
   localizeTestTours,
   airportAboutLookup,
@@ -422,25 +423,26 @@ async function main(): Promise<void> {
       // The World VFR tours: one or more for every country (data/world-tours).
       try {
         const { tours: worldTours, broken } = await readWorldTours(assets.worldTours);
+        const showProgress: WorldToursProgressReport = (progress) => {
+          // The list fills batch by batch; the page shows how far it got.
+          if (progress.added.length > 0) {
+            events.broadcast(ServerEvent.toursChanged, { added: progress.added });
+          }
+          const state: WorldToursProgress = {
+            done: progress.done,
+            total: progress.total,
+            finished: progress.finished,
+          };
+          worldToursProgress = progress.finished ? undefined : state;
+          events.broadcast(ServerEvent.worldTours, state);
+        };
         if (broken.length > 0) logger.warn({ broken }, 'world tours not read');
         const world = await addBuiltInWorldTours(
           testTourApi,
           worldTours,
           path.join(directories.data, FileName.builtInWorldTours),
           settings.ui.language,
-          (progress) => {
-            // The list fills batch by batch; the page shows how far it got.
-            if (progress.added.length > 0) {
-              events.broadcast(ServerEvent.toursChanged, { added: progress.added });
-            }
-            const state: WorldToursProgress = {
-              done: progress.done,
-              total: progress.total,
-              finished: progress.finished,
-            };
-            worldToursProgress = progress.finished ? undefined : state;
-            events.broadcast(ServerEvent.worldTours, state);
-          },
+          showProgress,
         );
         if (world.failed.length > 0) {
           logger.warn({ failed: world.failed }, 'world tours not added yet');
@@ -455,6 +457,7 @@ async function main(): Promise<void> {
           path.join(directories.data, FileName.builtInWorldTours),
           settings.ui.language,
           await readPreviousTexts(path.join(assets.worldTours, 'previous', '0.9.6.json')),
+          showProgress,
         );
         if (refreshed.failed.length > 0) {
           logger.warn({ failed: refreshed.failed }, 'world tour texts not written yet');

@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-fi",
   "countries": ["FI"],
-  "coversWithoutStop": [],
+  "coversWithoutStop": ["AX"],
   "aircraftClass": "light-piston",
   "oceanic": false,
   "title": {
-    "en": "Finland: From the Archipelago to Lapland",
-    "uk": "Фінляндія: від архіпелагу до Лапландії"
+    "en": "Finland: A Loop from the Archipelago to Lapland and Åland",
+    "uk": "Фінляндія: коло від архіпелагу до Лапландії й Аландів"
   },
   "summary": {
-    "en": "Fifteen legs from Hanko on the south coast to Ivalo in Lapland: the Turku archipelago, the castles of Häme and Savonlinna, the lakes Päijänne, Saimaa and Pielinen, Koli, Kajaani and Oulujärvi, the Arctic Circle at Rovaniemi, the fells of Pallas and Lake Inari.",
-    "uk": "П'ятнадцять етапів від Ганко на південному узбережжі до Івало в Лапландії: архіпелаг Турку, замки Гяме й Савонлінни, озера Пяйянне, Сайма й Пієлинен, Колі, Каяані й Оулуярві, Полярне коло в Рованіємі, сопки Палласу й озеро Інарі."
+    "en": "Twenty-four legs, a loop from Hanko: the Turku archipelago, Häme and Savonlinna, the lakes Päijänne, Saimaa and Pielinen, Koli, Kajaani, the Arctic Circle at Rovaniemi, the Pallas fells and Lake Inari, then back by Saariselkä, Kuusamo, the Bothnian coast, the Kvarken, Old Rauma, Åland and the lighthouses of Utö and Bengtskär.",
+    "uk": "Двадцять чотири етапи, коло від Ганко: архіпелаг Турку, Гяме й Савонлінна, озера Пяйянне, Сайма й Пієлинен, Колі, Каяані, Полярне коло в Рованіємі, сопки Палласу й озеро Інарі, а назад — через Саарісельке, Куусамо, узбережжя Ботнічної затоки, Кваркен, Старе Раума, Аланди й маяки Уте та Бенгтшер."
   },
   "story": {
-    "en": "This tour crosses Finland from south to north in fifteen legs, from Hanko, the southernmost town of the mainland, to Ivalo beside Lake Inari, about 1,000 km away. Most of the way you fly over forest and water: Finland has tens of thousands of lakes, and in the Lakeland they cover a large share of the ground.\n\nThe first legs follow the archipelago to Turku and turn inland past Häme Castle and Tampere to Lake Päijänne and Lahti. The route then crosses the maze of Saimaa to Olavinlinna at Savonlinna, the monastery of New Valamo and the hills of Koli above Lake Pielinen. North of Kajaani and Oulujärvi it reaches the Gulf of Bothnia at Oulu, crosses the Arctic Circle at Rovaniemi and continues over the bogs and fells of Lapland to Pallas, Enontekiö and Lake Inari.\n\nFinnish aviation has its roots in the years of independence. The Finnish Air Force dates its founding to 6 March 1918, when the Swedish count Eric von Rosen gave the young state its first aircraft. Aero O/Y, the airline that later became Finnair, was founded in 1923 and began service in March 1924 with a Junkers F 13 seaplane between Helsinki and Tallinn, which makes it one of the oldest airlines still flying. Halli, on the fourth leg, has long been tied to the Finnish aircraft industry, and in Lapland the airports of Rovaniemi, Kittilä and Ivalo now carry winter charter traffic for the ski resorts and for visitors hoping to see the northern lights.\n\nThe terrain is low, but in the north there are few roads and fewer fields, so plan fuel with margin and keep gliding height over the big lakes and bogs. Expect gliders around Räyskälä and stay clear of the controlled airspace of Turku, Tampere, Oulu and Rovaniemi unless you call for transit. In midsummer the sun does not set north of the Arctic Circle.",
-    "uk": "Цей тур перетинає Фінляндію з півдня на північ за п'ятнадцять етапів — від Ганко, найпівденнішого міста материкової частини країни, до Івало біля озера Інарі, приблизно за 1000 км. Майже весь шлях ви летите над лісом і водою: у Фінляндії десятки тисяч озер, а в Озерному краї вони вкривають значну частину землі.\n\nПерші етапи йдуть архіпелагом до Турку й повертають углиб країни повз замок Гяме й Тампере до озера Пяйянне й Лахті. Далі маршрут перетинає лабіринт Сайми до Олавінлінни в Савонлінні, монастиря Новий Валаам і пагорбів Колі над озером Пієлинен. На північ від Каяані й Оулуярві він виходить до Ботнічної затоки в Оулу, перетинає Полярне коло в Рованіємі й веде над болотами та сопками Лапландії до Палласу, Енонтекіо й озера Інарі.\n\nФінська авіація бере початок у роки здобуття незалежності. Фінські ВПС відлічують свою історію від 6 березня 1918 року, коли шведський граф Ерік фон Розен подарував молодій державі її перший літак. Aero O/Y, авіакомпанія, що згодом стала Finnair, була заснована 1923 року й у березні 1924-го відкрила рейси на гідролітаку Junkers F 13 між Гельсінкі й Таллінном; тож це одна з найстаріших авіакомпаній, що літають і досі. Галлі на четвертому етапі давно пов'язаний із фінською авіаційною промисловістю, а в Лапландії аеропорти Рованіємі, Кіттіля й Івало взимку приймають чартери до гірськолижних курортів і туристів, що їдуть подивитися на північне сяйво.\n\nМісцевість низинна, але на півночі мало доріг і ще менше майданчиків, тож плануйте пальне із запасом і тримайте висоту для планування над великими озерами й болотами. Біля Ряюскяля чекайте планерів, а контрольований простір Турку, Тампере, Оулу й Рованіємі оминайте або запитуйте транзит. У середині літа на північ від Полярного кола сонце не заходить."
+    "en": "This tour is a loop of twenty-four legs from Hanko, the southernmost town of the mainland, to Ivalo beside Lake Inari, about 1,000 km to the north, and back. Most of the way you fly over forest and water: Finland has tens of thousands of lakes, and in the Lakeland they cover a large share of the ground.\n\nThe first legs follow the archipelago to Turku and turn inland past Häme Castle and Tampere to Lake Päijänne and Lahti. The route then crosses the maze of Saimaa to Olavinlinna at Savonlinna, the monastery of New Valamo and the hills of Koli above Lake Pielinen. North of Kajaani and Oulujärvi it reaches the Gulf of Bothnia at Oulu, crosses the Arctic Circle at Rovaniemi and continues over the bogs and fells of Lapland to Pallas, Enontekiö and Lake Inari. The way back runs down the east by the fells of Saariselkä and Kuusamo, then along the Gulf of Bothnia past the dunes of Kalajoki, the rising islands of the Kvarken and the wooden towns of the west coast, and over the Archipelago Sea to Åland and the outer lighthouses before Hanko.\n\nFinnish aviation has its roots in the years of independence. The Finnish Air Force dates its founding to 6 March 1918, when the Swedish count Eric von Rosen gave the young state its first aircraft. Aero O/Y, the airline that later became Finnair, was founded in 1923 and began service in March 1924 with a Junkers F 13 seaplane between Helsinki and Tallinn, which makes it one of the oldest airlines still flying. Halli, on the third and fourth legs, has long been tied to the Finnish aircraft industry, and in Lapland the airports of Rovaniemi, Kittilä and Ivalo now carry winter charter traffic for the ski resorts and for visitors hoping to see the northern lights.\n\nThe terrain is low, but in the north there are few roads and fewer fields, so plan fuel with margin and keep gliding height over the big lakes and bogs. Expect gliders around Räyskälä and stay clear of the controlled airspace of Turku, Tampere, Oulu and Rovaniemi unless you call for transit. In midsummer the sun does not set north of the Arctic Circle.",
+    "uk": "Цей тур — коло з двадцяти чотирьох етапів від Ганко, найпівденнішого міста материкової частини країни, до Івало біля озера Інарі, приблизно за 1000 км на північ, і назад. Майже весь шлях ви летите над лісом і водою: у Фінляндії десятки тисяч озер, а в Озерному краї вони вкривають значну частину землі.\n\nПерші етапи йдуть архіпелагом до Турку й повертають углиб країни повз замок Гяме й Тампере до озера Пяйянне й Лахті. Далі маршрут перетинає лабіринт Сайми до Олавінлінни в Савонлінні, монастиря Новий Валаам і пагорбів Колі над озером Пієлинен. На північ від Каяані й Оулуярві він виходить до Ботнічної затоки в Оулу, перетинає Полярне коло в Рованіємі й веде над болотами та сопками Лапландії до Палласу, Енонтекіо й озера Інарі. Назад шлях іде сходом повз сопки Саарісельке й Куусамо, а тоді вздовж Ботнічної затоки — повз дюни Калайокі, острови Кваркену, що підіймаються з моря, і дерев'яні міста західного узбережжя — та над Архіпелаговим морем до Аландів і далеких маяків перед Ганко.\n\nФінська авіація бере початок у роки здобуття незалежності. Фінські ВПС відлічують свою історію від 6 березня 1918 року, коли шведський граф Ерік фон Розен подарував молодій державі її перший літак. Aero O/Y, авіакомпанія, що згодом стала Finnair, була заснована 1923 року й у березні 1924-го відкрила рейси на гідролітаку Junkers F 13 між Гельсінкі й Таллінном; тож це одна з найстаріших авіакомпаній, що літають і досі. Галлі на третьому й четвертому етапах давно пов'язаний із фінською авіаційною промисловістю, а в Лапландії аеропорти Рованіємі, Кіттіля й Івало взимку приймають чартери до гірськолижних курортів і туристів, що їдуть подивитися на північне сяйво.\n\nМісцевість низинна, але на півночі мало доріг і ще менше майданчиків, тож плануйте пальне із запасом і тримайте висоту для планування над великими озерами й болотами. Біля Ряюскяля чекайте планерів, а контрольований простір Турку, Тампере, Оулу й Рованіємі оминайте або запитуйте транзит. У середині літа на північ від Полярного кола сонце не заходить."
   },
   "legs": [
     {
@@ -346,8 +346,209 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 15 — Across Lapland to Lake Inari.** The last leg crosses the empty heart of Lapland: fells, rivers, bogs and pine forest with no town on the way. It reaches Lake Inari, the third-largest lake in Finland, with some three thousand islands. On one of them, the rocky Ukonsaari, the Sámi made offerings for centuries; it is still protected as a sacred site. The village of Inari on the lake shore is the centre of Sámi culture in Finland, home of the Sámi Parliament's building and the Siida museum. The route then turns south along the lake to Ivalo.\n\n*Navigation:* from Enontekiö fly east-north-east over remote wilderness; very few roads, so carry spare fuel and keep at least 3,500 ft. Reach Lake Inari north of Inari village and pass Ukonsaari without circling low; then turn south along the lake to Ivalo. Ivalo airport lies south of the village beside the Ivalojoki; long paved runway.",
-        "uk": "**Етап 15 — Через Лапландію до озера Інарі.** Останній етап перетинає безлюдне серце Лапландії: сопки, річки, болота й соснові ліси без жодного міста дорогою. Він виходить до озера Інарі — третього за площею у Фінляндії, з приблизно трьома тисячами островів. На одному з них, скелястому Уконсаарі, саами століттями приносили жертви; він і досі охороняється як священне місце. Селище Інарі на березі озера — центр саамської культури у Фінляндії, де стоять будівля Саамського парламенту й музей Сійда. Далі маршрут повертає на південь уздовж озера до Івало.\n\n*Навігація:* з Енонтекіо на схід-північний схід над глухою дикою місцевістю; доріг дуже мало, тож беріть запас пального й тримайте не нижче 3500 футів. Вийдіть до озера Інарі на північ від селища Інарі й пройдіть повз Уконсаарі, не кружляючи низько; потім на південь уздовж озера до Івало. Аеропорт Івало — на південь від селища біля річки Івалойокі; довга бетонна смуга."
+        "en": "**Leg 15 — Across Lapland to Lake Inari.** This leg crosses the empty heart of Lapland: fells, rivers, bogs and pine forest with no town on the way. It reaches Lake Inari, the third-largest lake in Finland, with some three thousand islands. On one of them, the rocky Ukonsaari, the Sámi made offerings for centuries; it is still protected as a sacred site. The village of Inari on the lake shore is the centre of Sámi culture in Finland, home of the Sámi Parliament's building and the Siida museum. The route then turns south along the lake to Ivalo.\n\n*Navigation:* from Enontekiö fly east-north-east over remote wilderness; very few roads, so carry spare fuel and keep at least 3,500 ft. Reach Lake Inari north of Inari village and pass Ukonsaari without circling low; then turn south along the lake to Ivalo. Ivalo airport lies south of the village beside the Ivalojoki; long paved runway.",
+        "uk": "**Етап 15 — Через Лапландію до озера Інарі.** Цей етап перетинає безлюдне серце Лапландії: сопки, річки, болота й соснові ліси без жодного міста дорогою. Він виходить до озера Інарі — третього за площею у Фінляндії, з приблизно трьома тисячами островів. На одному з них, скелястому Уконсаарі, саами століттями приносили жертви; він і досі охороняється як священне місце. Селище Інарі на березі озера — центр саамської культури у Фінляндії, де стоять будівля Саамського парламенту й музей Сійда. Далі маршрут повертає на південь уздовж озера до Івало.\n\n*Навігація:* з Енонтекіо на схід-північний схід над глухою дикою місцевістю; доріг дуже мало, тож беріть запас пального й тримайте не нижче 3500 футів. Вийдіть до озера Інарі на північ від селища Інарі й пройдіть повз Уконсаарі, не кружляючи низько; потім на південь уздовж озера до Івало. Аеропорт Івало — на південь від селища біля річки Івалойокі; довга бетонна смуга."
+      }
+    },
+    {
+      "from": "EFIV",
+      "to": "EFKM",
+      "via": [
+        {
+          "name": {
+            "en": "Saariselkä",
+            "uk": "Саарісельке"
+          },
+          "lat": 68.4175,
+          "lon": 27.4167
+        },
+        {
+          "name": {
+            "en": "Savukoski",
+            "uk": "Савукоскі"
+          },
+          "lat": 67.2925,
+          "lon": 28.1606
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Saariselkä and Savukoski.** South of Ivalo the bare, rounded fells of Saariselkä rise above the pine forest, with a ski village on their flank. East of them lies the Urho Kekkonen National Park, one of the largest in Finland, a wilderness of fells, old pine forest and rivers named after the long-serving president. The route crosses this empty upland and the forests of the upper Kemijoki to Savukoski, a small village in one of the most sparsely populated municipalities of Finland, where reindeer herding is still a main livelihood. South-west along the river lies Kemijärvi, on the shore of a long lake, often called the northernmost town in Finland.\n\n*Navigation:* fly south from Ivalo along the main road to Saariselkä, passing the fells on their western side, then south-east over the wilderness to Savukoski on the Kemijoki and south-west to Kemijärvi. The border zone lies to the east: stay well west of it. Cruise 3,500 ft; there are almost no roads, so carry spare fuel. Kemijärvi has a 1,438 m paved runway, unattended most of the time.",
+        "uk": "**Етап 16 — Саарісельке й Савукоскі.** На південь від Івало над сосновим лісом здіймаються голі округлі сопки Саарісельке з гірськолижним селищем на схилі. На схід від них лежить національний парк імені Урго Кекконена — один із найбільших у Фінляндії, дикий край сопок, старих соснових лісів і річок, названий на честь президента, що найдовше обіймав посаду. Маршрут перетинає це безлюдне нагір'я й ліси верхів'я Кемійокі до Савукоскі — невеликого селища в одній із найменш заселених громад Фінляндії, де оленярство досі лишається головним заняттям. На південний захід уздовж річки лежить Кеміярві на березі довгого озера — його часто називають найпівнічнішим містом Фінляндії.\n\n*Навігація:* летіть на південь від Івало вздовж головної дороги до Саарісельке, обходячи сопки із заходу, далі на південний схід над дикою місцевістю до Савукоскі на Кемійокі й на південний захід до Кеміярві. Прикордонна зона лежить на сході: тримайтеся далеко на захід від неї. Крейсерська висота 3500 футів; доріг майже немає, тож беріть запас пального. Кеміярві має бетонну смугу завдовжки 1438 м, здебільшого без персоналу."
+      }
+    },
+    {
+      "from": "EFKM",
+      "to": "EFKS",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Kemijärvi",
+            "uk": "Озеро Кеміярві"
+          },
+          "lat": 66.63,
+          "lon": 27.57,
+          "q": "Q1738491"
+        },
+        {
+          "name": {
+            "en": "Ruka fell",
+            "uk": "Сопка Рука"
+          },
+          "lat": 66.1667,
+          "lon": 29.15
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Lake Kemijärvi, Ruka and Kuusamo.** East of the town the route crosses Lake Kemijärvi, a long, many-armed lake on the Kemijoki, and then the forested hills towards Kuusamo, where the land rises higher than anywhere else in this part of Finland. North of Ruka lies the Oulanka National Park, known for its river canyons, rapids and the long Karhunkierros, the Bear's Ring hiking trail. Ruka itself is a fell with one of the best-known ski resorts in Finland, its slopes clearly visible from far away. Kuusamo lies among lakes south of it, in country of forest, rapids and small farms.\n\n*Navigation:* fly east from Kemijärvi over the lake and the hills, keeping well west of the border zone, to Ruka; pass the fell to the side and well clear of its lifts and masts. Then turn south to Kuusamo. Cruise 3,000 ft. Kuusamo has a 2,446 m paved runway and scheduled traffic in the ski season.",
+        "uk": "**Етап 17 — Озеро Кеміярві, Рука й Куусамо.** На схід від міста маршрут перетинає озеро Кеміярві — довге, з безліччю заток, на річці Кемійокі, — а далі лісисті пагорби до Куусамо, де земля підіймається вище, ніж будь-де в цій частині Фінляндії. На північ від Руки лежить національний парк Оуланка, відомий річковими каньйонами, порогами й довгим туристичним маршрутом Кархункієррос — «Ведмежим колом». Сама Рука — сопка з одним із найвідоміших гірськолижних курортів Фінляндії, її схили добре видно здалеку. Куусамо лежить серед озер на південь від неї, у краю лісів, порогів і невеликих хуторів.\n\n*Навігація:* летіть на схід від Кеміярві над озером і пагорбами, тримаючись далеко на захід від прикордонної зони, до Руки; обійдіть сопку збоку, осторонь підйомників і щогл. Потім поверніть на південь до Куусамо. Крейсерська висота 3000 футів. Куусамо має бетонну смугу завдовжки 2446 м і регулярні рейси в сезон."
+      }
+    },
+    {
+      "from": "EFKS",
+      "to": "EFPU",
+      "via": [
+        {
+          "name": {
+            "en": "Taivalkoski",
+            "uk": "Тайвалкоскі"
+          },
+          "lat": 65.5747,
+          "lon": 28.2425
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — The Iijoki and the Syöte fells.** South-west of Kuusamo the route follows the forests and bogs down to the Iijoki, one of the long rivers that flow west to the Gulf of Bothnia, and the village of Taivalkoski on its banks. To the north rise the Syöte fells, the southernmost fells in Finland, now a national park of old spruce forest and ski slopes. West of them the hills fall away into a wide land of bogs, pine forest and small lakes, with long logging roads running straight through it, to Pudasjärvi on the river.\n\n*Navigation:* fly south-west from Kuusamo over forest to Taivalkoski on the Iijoki, then west along the river, keeping the Syöte fells to the north, to Pudasjärvi. Cruise 3,000 ft. Pudasjärvi has a 1,981 m paved runway with no tower; check for other traffic on the common frequency.",
+        "uk": "**Етап 18 — Іййокі й сопки Сьоте.** На південний захід від Куусамо маршрут спускається над лісами й болотами до Іййокі — однієї з довгих річок, що течуть на захід до Ботнічної затоки, — і селища Тайвалкоскі на її берегах. На півночі здіймаються сопки Сьоте, найпівденніші сопки Фінляндії, нині національний парк старих ялинових лісів і гірськолижних схилів. На захід від них пагорби спадають у широкий край боліт, соснових лісів і невеликих озер, перетятий довгими прямими лісовозними дорогами, до Пудасярві на річці.\n\n*Навігація:* летіть на південний захід від Куусамо над лісом до Тайвалкоскі на Іййокі, далі на захід уздовж річки, залишаючи сопки Сьоте на півночі, до Пудасярві. Крейсерська висота 3000 футів. Пудасярві має бетонну смугу завдовжки 1981 м без диспетчерської вежі; стежте за іншим рухом на загальній частоті."
+      }
+    },
+    {
+      "from": "EFPU",
+      "to": "EFRH",
+      "via": [
+        {
+          "airport": "EFHL",
+          "action": "low-pass",
+          "lat": 64.97,
+          "lon": 24.705
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Hailuoto and Raahe.** West of Pudasjärvi the forest gives way to flat bog and farmland as the route passes north of Oulu and reaches the Gulf of Bothnia. Offshore lies Hailuoto, a low island of sand, dunes and juniper heath that has risen from the sea since the last Ice Age, as the whole coast still does; a ferry links it to the mainland, and its grass airfield is the place for a low pass. South along the coast lies Raahe, founded in 1649 by Count Per Brahe, with a wooden old town around its square and the large steelworks on the shore beside it.\n\n*Navigation:* fly west from Pudasjärvi over bog and farmland, calling Oulu for a transit of its control zone north of the city, then out over the water to a low pass at Hailuoto. Keep gliding distance to the shore. Then south-east across the bay to Raahe. Cruise 2,500 ft. Raahe-Pattijoki has a 1,001 m paved runway inland of the town.",
+        "uk": "**Етап 19 — Гайлуото й Раахе.** На захід від Пудасярві ліс поступається пласким болотам і полям, і маршрут, минаючи Оулу з півночі, виходить до Ботнічної затоки. У морі лежить Гайлуото — низинний острів піску, дюн і ялівцевих пусток, що піднявся з моря після останнього льодовикового періоду, як і досі піднімається все узбережжя; з материком його сполучає пором, а над його трав'яним аеродромом — прохід на малій висоті. Південніше на узбережжі лежить Раахе, заснований 1649 року графом Пером Браге, зі старим дерев'яним містом довкола площі й великим металургійним заводом поруч на березі.\n\n*Навігація:* летіть на захід від Пудасярві над болотами й полями, запитавши в Оулу транзит через його зону контролю на північ від міста, далі над водою до проходу на малій висоті над Гайлуото. Тримайтеся в межах планування до берега. Потім на південний схід через затоку до Раахе. Крейсерська висота 2500 футів. Раахе-Паттійокі має бетонну смугу завдовжки 1001 м углиб суходолу від міста."
+      }
+    },
+    {
+      "from": "EFRH",
+      "to": "EFKK",
+      "via": [
+        {
+          "airport": "EFKO",
+          "action": "low-pass",
+          "lat": 64.2286,
+          "lon": 23.8264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Kalajoki and Kokkola.** South-west of Raahe the route follows a flat coast of fields, river mouths and small harbours. At Kalajoki the shore turns into Hiekkasärkät, a long beach of sand dunes backed by pine woods, one of the best-known seaside resorts of the Gulf of Bothnia; its airfield lies right beside the dunes and is the place for a low pass. Further south lies Kokkola, founded in 1620, whose old wooden quarter of narrow streets survives near the harbour, and beyond it Jakobstad, on a coast where many people speak Swedish as their first language.\n\n*Navigation:* fly south-west along the coast from Raahe to Kalajoki and make a low pass along its runway beside the dunes, then follow the coast south-west to Kokkola. Cruise 2,000 ft, at least 1,500 ft over the towns. Kokkola-Pietarsaari has a 2,493 m paved runway between the two towns and scheduled traffic.",
+        "uk": "**Етап 20 — Калайокі й Коккола.** На південний захід від Раахе маршрут іде пласким узбережжям полів, гирл річок і невеликих гаваней. Біля Калайокі берег переходить у Гієккасяркят — довгий пляж піщаних дюн під сосновим лісом, один із найвідоміших морських курортів Ботнічної затоки; його аеродром лежить просто біля дюн, і над ним — прохід на малій висоті. Південніше лежить Коккола, заснована 1620 року, чий старий дерев'яний квартал вузьких вуличок зберігся біля гавані, а за нею — Якобстад, на узбережжі, де багато людей розмовляють шведською як рідною.\n\n*Навігація:* летіть на південний захід уздовж узбережжя від Раахе до Калайокі й пройдіть на малій висоті вздовж смуги біля дюн, далі вздовж берега на південний захід до Кокколи. Крейсерська висота 2000 футів, над містами щонайменше 1500 футів. Коккола-Пієтарсаарі має бетонну смугу завдовжки 2493 м між двома містами й регулярні рейси."
+      }
+    },
+    {
+      "from": "EFKK",
+      "to": "EFVA",
+      "via": [
+        {
+          "name": {
+            "en": "Replot and the Kvarken archipelago",
+            "uk": "Реплот і архіпелаг Кваркен"
+          },
+          "lat": 63.25,
+          "lon": 21.4,
+          "q": "Q732856"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The Kvarken archipelago.** South-west of Kokkola the coast breaks up into the Kvarken archipelago, thousands of low islands, skerries and long moraine ridges where the Gulf of Bothnia is narrowest. Pressed down by the ice sheet, the land here still rises by almost a centimetre a year, so new islands appear, bays turn into lakes and the map keeps changing; together with the High Coast in Sweden the area is a World Heritage Site. The largest island, Replot, is joined to the mainland by the Replot Bridge, opened in 1997, about a kilometre long and the longest bridge in Finland. Vaasa lies on the mainland shore to the south-east.\n\n*Navigation:* fly south-west along the coast from Kokkola, then out over the archipelago to Replot and its bridge, and south-east to Vaasa. Cruise 2,000 ft; keep gliding distance to land over the open water. Vaasa has a 2,487 m paved runway with a tower and scheduled traffic.",
+        "uk": "**Етап 21 — Архіпелаг Кваркен.** На південний захід від Кокколи узбережжя розсипається на архіпелаг Кваркен — тисячі низьких островів, шхер і довгих моренних гряд там, де Ботнічна затока найвужча. Земля, яку колись придавив льодовиковий щит, досі піднімається тут майже на сантиметр на рік, тож з'являються нові острови, затоки стають озерами, а мапа весь час змінюється; разом із Високим берегом у Швеції цей край внесено до Світової спадщини. Найбільший острів, Реплот, з'єднаний із материком Реплотським мостом, відкритим 1997 року, — він завдовжки близько кілометра й найдовший у Фінляндії. Вааса лежить на материковому березі на південному сході.\n\n*Навігація:* летіть на південний захід уздовж узбережжя від Кокколи, далі над архіпелагом до Реплота та його мосту й на південний схід до Ваази. Крейсерська висота 2000 футів; над відкритою водою тримайтеся в межах планування до суходолу. Вааса має бетонну смугу завдовжки 2487 м, диспетчерську вежу й регулярні рейси."
+      }
+    },
+    {
+      "from": "EFVA",
+      "to": "EFPO",
+      "via": [
+        {
+          "name": {
+            "en": "Kristinestad",
+            "uk": "Крістінестад"
+          },
+          "lat": 62.2725,
+          "lon": 21.3781
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — Kristinestad and Pori.** South of Vaasa the route follows the coast of Ostrobothnia, a land of flat fields, river valleys and fishing harbours. Kristinestad, founded in 1649 by Count Per Brahe, keeps its grid of low wooden houses on a narrow peninsula between two bays. Further south, at the mouth of the Kokemäenjoki, the largest river delta of the Finnish coast, lies Pori, known for its summer jazz festival, and north-west of it the long sand beach of Yyteri.\n\n*Navigation:* fly south along the coast from Vaasa to Kristinestad, then on south over the coast and the Kokemäenjoki delta to Pori. Cruise 2,000 ft, at least 1,500 ft over the towns; call Pori early, as its control zone covers the approach. Pori has a 2,344 m paved runway south of the city.",
+        "uk": "**Етап 22 — Крістінестад і Порі.** На південь від Ваази маршрут іде узбережжям Пог'янмаа — краю пласких полів, річкових долин і рибальських гаваней. Крістінестад, заснований 1649 року графом Пером Браге, зберігає сітку низьких дерев'яних будинків на вузькому півострові між двома затоками. Далі на південь, у гирлі Кокемяенйокі — найбільшої річкової дельти фінського узбережжя, — лежить Порі, відомий літнім джазовим фестивалем, а на північний захід від нього — довгий піщаний пляж Юютері.\n\n*Навігація:* летіть на південь уздовж узбережжя від Ваази до Крістінестада, далі на південь над берегом і дельтою Кокемяенйокі до Порі. Крейсерська висота 2000 футів, над містами щонайменше 1500 футів; викликайте Порі заздалегідь, бо його зона контролю охоплює підхід. Порі має бетонну смугу завдовжки 2344 м на південь від міста."
+      }
+    },
+    {
+      "from": "EFPO",
+      "to": "EFMA",
+      "via": [
+        {
+          "name": {
+            "en": "Old Rauma",
+            "uk": "Старе Раума"
+          },
+          "lat": 61.1283,
+          "lon": 21.5106
+        },
+        {
+          "name": {
+            "en": "Kustavi",
+            "uk": "Куставі"
+          },
+          "lat": 60.5458,
+          "lon": 21.3583
+        },
+        {
+          "name": {
+            "en": "Kastelholm Castle",
+            "uk": "Замок Кастельгольм"
+          },
+          "lat": 60.2329,
+          "lon": 20.0807,
+          "q": "Q1735335"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Old Rauma and across to Åland.** South of Pori lies Rauma, whose old town of some six hundred wooden houses is one of the largest of its kind in the Nordic countries and a World Heritage Site; the town has long been known for bobbin lace. Beyond Kustavi the land breaks up into the Archipelago Sea, and the route crosses its northern part, a maze of islands and open stretches of water, to Åland, an autonomous, demilitarised and Swedish-speaking region of Finland. On the main island stands Kastelholm, a medieval castle by a narrow inlet, and south of it lies Mariehamn, Åland's only town.\n\n*Navigation:* fly south from Pori along the coast to Rauma, then on to Kustavi and west over the archipelago to Kastelholm and Mariehamn. Cruise 2,500 ft and carry life jackets: the stretches of open water grow longer towards Åland. Mariehamn has a 1,895 m paved runway, a tower and scheduled traffic; call it early.",
+        "uk": "**Етап 23 — Старе Раума й переліт на Аланди.** На південь від Порі лежить Раума, чиє старе місто з приблизно шестисот дерев'яних будинків — одне з найбільших такого роду в Північних країнах і об'єкт Світової спадщини; місто здавна славиться коклюшковим мереживом. За Куставі суходіл розсипається на Архіпелагове море, і маршрут перетинає його північну частину — лабіринт островів і відкритих плес — до Аландів, автономного, демілітаризованого шведськомовного краю Фінляндії. На головному острові стоїть Кастельгольм — середньовічний замок біля вузької затоки, а на південь від нього лежить Марієгамн, єдине місто Аландів.\n\n*Навігація:* летіть на південь від Порі вздовж узбережжя до Раума, далі до Куставі й на захід над архіпелагом до Кастельгольма й Марієгамна. Крейсерська висота 2500 футів, майте рятувальні жилети: ближче до Аландів відкриті плеса довшають. Марієгамн має бетонну смугу завдовжки 1895 м, диспетчерську вежу й регулярні рейси; викликайте його заздалегідь."
+      }
+    },
+    {
+      "from": "EFMA",
+      "to": "EFHN",
+      "via": [
+        {
+          "name": {
+            "en": "Utö lighthouse",
+            "uk": "Маяк Уте"
+          },
+          "lat": 59.7808,
+          "lon": 21.3714
+        },
+        {
+          "name": {
+            "en": "Bengtskär lighthouse",
+            "uk": "Маяк Бенгтшер"
+          },
+          "lat": 59.7231,
+          "lon": 22.5011
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — Utö, Bengtskär and back to Hanko.** South-east of Mariehamn the route crosses the outer edge of the Archipelago Sea, where the islands thin out into bare skerries and the open Baltic. Utö, the outermost inhabited island of the archipelago, has the oldest lighthouse in Finland, first lit in 1753, and a small village of pilots and fishermen around it. Further east, on a bare rock far out to sea, stands Bengtskär, built in 1906 and, at about 52 m, the tallest lighthouse in the Nordic countries. Ahead lies the low, sandy point of Hanko, where the tour began.\n\n*Navigation:* fly south-east from Mariehamn over the outer archipelago to Utö, then east over open water to Bengtskär and north-east to Hanko. Cruise 2,500 ft, carry life jackets and check the weather: sea fog is common in early summer. Hanko has a 1,605 m paved runway north of the town.",
+        "uk": "**Етап 24 — Уте, Бенгтшер і назад до Ганко.** На південний схід від Марієгамна маршрут перетинає зовнішній край Архіпелагового моря, де острови рідшають, переходячи в голі шхери й відкриту Балтику. На Уте, найвіддаленішому заселеному острові архіпелагу, стоїть найстаріший маяк Фінляндії, уперше засвічений 1753 року, а довкола нього — невелике селище лоцманів і рибалок. Далі на схід, на голій скелі далеко в морі, височить Бенгтшер — збудований 1906 року, заввишки близько 52 м, це найвищий маяк Північних країн. Попереду лежить низький піщаний мис Ганко, де тур почався.\n\n*Навігація:* летіть на південний схід від Марієгамна над зовнішнім архіпелагом до Уте, далі на схід над відкритою водою до Бенгтшера й на північний схід до Ганко. Крейсерська висота 2500 футів, майте рятувальні жилети й перевірте погоду: на початку літа часті морські тумани. Ганко має бетонну смугу завдовжки 1605 м на північ від міста."
       }
     }
   ],

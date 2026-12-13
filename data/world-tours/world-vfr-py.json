@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-py",
-  "countries": ["PY", "AR"],
+  "countries": ["PY", "AR", "BR"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "oceanic": false,
   "title": {
-    "en": "Paraguay: From the Chaco to Iguazu and Itaipu",
-    "uk": "Парагвай: від Чако до Ігуасу й Ітайпу"
+    "en": "Paraguay: A Loop from the Chaco to Iguazu and Itaipu",
+    "uk": "Парагвай: коло від Чако до Ігуасу й Ітайпу"
   },
   "summary": {
-    "en": "Ten legs from Filadelfia in the Chaco to Itaipu: the Mennonite colonies, the upper Paraguay river, the Amambay hills and Cerro Corá, Concepción and Asunción, Lake Ypacaraí, the Paraná and the Yacyretá dam, the Jesuit missions on both banks and the Iguazu Falls.",
-    "uk": "Десять етапів від Філадельфії в Чако до Ітайпу: менонітські колонії, верхня течія ріки Парагвай, пагорби Амамбай і Серро-Кора, Консепсьйон і Асунсьйон, озеро Іпакараї, Парана з греблею Ясірета, єзуїтські місії на обох берегах і водоспади Ігуасу."
+    "en": "Fifteen legs in a loop from Filadelfia in the Chaco: the Mennonite colonies, the Amambay hills and Cerro Corá, Concepción and Asunción, Lake Ypacaraí, the Paraná and the Jesuit missions on both banks, the Iguazu Falls and Itaipu, then back past the drowned Guaíra Falls, the clear rivers of Bonito in Brazil and across the Chaco.",
+    "uk": "П'ятнадцять етапів колом від Філадельфії в Чако: менонітські колонії, пагорби Амамбай і Серро-Кора, Консепсьйон і Асунсьйон, озеро Іпакараї, Парана та єзуїтські місії на обох берегах, водоспади Ігуасу й Ітайпу, а тоді назад повз затоплені водоспади Гуайра, прозорі річки Боніту в Бразилії й через Чако."
   },
   "story": {
-    "en": "This tour crosses Paraguay in ten legs of light-aircraft flying, from the dry scrub of the Chaco in the west to the red earth and forests of the east, and ends where Paraguay, Argentina and Brazil meet on the Paraná.\n\nIt starts in Filadelfia, the centre of the Fernheim colony founded in 1930 by Mennonite refugees from the Soviet Union, next to the older Menno colony around Loma Plata. From there it crosses the empty Chaco to the upper Paraguay river, climbs to the Amambay hills on the Brazilian border and circles Cerro Corá, where the War of the Triple Alliance ended on 1 March 1870. It then follows the river past Concepción to Asunción, loops over Lake Ypacaraí and runs south through the Ñeembucú wetlands to Pilar.\n\nThe Chaco was also the scene of the Chaco War between Paraguay and Bolivia in 1932–35. Both sides used aircraft for reconnaissance, bombing, supply and casualty evacuation over a roadless, waterless country, and military aviation became a lasting part of Paraguayan history. The country's main airport, at Luque near Asunción, is named after Silvio Pettirossi, an early Paraguayan aviator who flew aerobatic displays in Europe and South America in the 1910s and was killed in a flying accident in Buenos Aires in 1916.\n\nFrom Pilar the route follows the Paraná past the Yacyretá dam to Encarnación and the Jesuit ruins of Trinidad and Jesús, crosses into Argentina for San Ignacio Miní and Eldorado, and finishes over the Iguazu Falls and the Itaipu dam.\n\nThe terrain is low and flat, apart from the Amambay hills at around 2,000 ft. Summer brings heat and fast-building afternoon thunderstorms; the Chaco has few landmarks, and the Brazilian border at Pedro Juan Caballero and the Argentine legs need attention to border rules.",
-    "uk": "Цей тур перетинає Парагвай за десять етапів на легкомоторному літаку — від сухих чагарників Чако на заході до червоної землі й лісів на сході — і закінчується там, де на Парані сходяться Парагвай, Аргентина й Бразилія.\n\nПочаток — у Філадельфії, центрі колонії Фернгайм, яку 1930 року заснували меноніти-біженці з Радянського Союзу, поруч зі старшою колонією Менно довкола Лома-Плати. Звідти маршрут перетинає безлюдне Чако до верхньої течії ріки Парагвай, піднімається до пагорбів Амамбай на бразильському кордоні й робить коло над Серро-Кора, де 1 березня 1870 року скінчилася війна Потрійного альянсу. Далі він іде рікою повз Консепсьйон до Асунсьйона, огинає озеро Іпакараї і прямує на південь над болотами Ньеембуку до Пілара.\n\nЧако стало й ареною Чакської війни між Парагваєм і Болівією 1932–1935 років. Обидві сторони застосовували літаки для розвідки, бомбардувань, постачання й евакуації поранених над безводним краєм без доріг, і військова авіація назавжди ввійшла в історію Парагваю. Головний аеропорт країни, у Луке під Асунсьйоном, носить ім'я Сільвіо Петтіроссі — одного з перших парагвайських авіаторів, який у 1910-х виступав із фігурним пілотажем у Європі та Південній Америці й загинув в авіакатастрофі в Буенос-Айресі 1916 року.\n\nВід Пілара маршрут іде вздовж Парани повз греблю Ясірета до Енкарнасьйона та єзуїтських руїн Трінідаду й Хесуса, перетинає кордон з Аргентиною до Сан-Іґнасіо-Міні й Ельдорадо і завершується над водоспадами Ігуасу та греблею Ітайпу.\n\nРельєф низинний і рівний, якщо не рахувати пагорбів Амамбай заввишки близько 2000 футів. Улітку спекотно, і пополудні швидко наростають грози; у Чако мало орієнтирів, а бразильський кордон біля Педро-Хуан-Кабальєро та аргентинські етапи вимагають уваги до прикордонних правил."
+    "en": "This tour makes a loop around Paraguay in fifteen legs of light-aircraft flying, from the dry scrub of the Chaco in the west to the red earth and forests of the east, where Paraguay, Argentina and Brazil meet on the Paraná, and back.\n\nIt starts in Filadelfia, the centre of the Fernheim colony founded in 1930 by Mennonite refugees from the Soviet Union, next to the older Menno colony around Loma Plata. From there it crosses the empty Chaco to the upper Paraguay river, climbs to the Amambay hills on the Brazilian border and circles Cerro Corá, where the War of the Triple Alliance ended on 1 March 1870. It then follows the river past Concepción to Asunción, loops over Lake Ypacaraí and runs south through the Ñeembucú wetlands to Pilar.\n\nFrom Pilar the route follows the Paraná past the Yacyretá dam to Encarnación and the Jesuit ruins of Trinidad and Jesús, crosses into Argentina for San Ignacio Miní and Eldorado, and reaches the Iguazu Falls and the Itaipu dam. The return runs north along the Itaipu lake over the site of the Guaíra Falls, drowned by the reservoir in 1982, crosses the farmland of the Brazilian state of Mato Grosso do Sul to the clear rivers of Bonito and the Serra da Bodoquena, and comes back over the Paraguay river and the Chaco to Filadelfia.\n\nThe Chaco was also the scene of the Chaco War between Paraguay and Bolivia in 1932–35. Both sides used aircraft for reconnaissance, bombing, supply and casualty evacuation over a roadless, waterless country. The country's main airport, at Luque near Asunción, is named after Silvio Pettirossi, an early Paraguayan aviator who flew aerobatic displays in Europe and South America in the 1910s and was killed in a flying accident in Buenos Aires in 1916.\n\nThe terrain is low and flat, apart from the Amambay hills at around 2,000 ft. Summer brings heat and fast-building afternoon thunderstorms; the Chaco has few landmarks, and the Argentine and Brazilian legs need attention to border rules.",
+    "uk": "Цей тур облітає Парагвай колом за п'ятнадцять етапів на легкомоторному літаку — від сухих чагарників Чако на заході до червоної землі й лісів на сході, де на Парані сходяться Парагвай, Аргентина й Бразилія, і назад.\n\nПочаток — у Філадельфії, центрі колонії Фернгайм, яку 1930 року заснували меноніти-біженці з Радянського Союзу, поруч зі старшою колонією Менно довкола Лома-Плати. Звідти маршрут перетинає безлюдне Чако до верхньої течії ріки Парагвай, піднімається до пагорбів Амамбай на бразильському кордоні й робить коло над Серро-Кора, де 1 березня 1870 року скінчилася війна Потрійного альянсу. Далі він іде рікою повз Консепсьйон до Асунсьйона, огинає озеро Іпакараї і прямує на південь над болотами Ньеембуку до Пілара.\n\nВід Пілара маршрут іде вздовж Парани повз греблю Ясірета до Енкарнасьйона та єзуїтських руїн Трінідаду й Хесуса, перетинає кордон з Аргентиною до Сан-Іґнасіо-Міні й Ельдорадо і виходить до водоспадів Ігуасу та греблі Ітайпу. Зворотний шлях веде на північ уздовж озера Ітайпу над місцем водоспадів Гуайра, затоплених водосховищем 1982 року, перетинає поля бразильського штату Мату-Гросу-ду-Сул до прозорих річок Боніту й Серра-да-Бодокени і повертається через ріку Парагвай і Чако до Філадельфії.\n\nЧако стало й ареною Чакської війни між Парагваєм і Болівією 1932–1935 років. Обидві сторони застосовували літаки для розвідки, бомбардувань, постачання й евакуації поранених над безводним краєм без доріг. Головний аеропорт країни, у Луке під Асунсьйоном, носить ім'я Сільвіо Петтіроссі — одного з перших парагвайських авіаторів, який у 1910-х виступав із фігурним пілотажем у Європі та Південній Америці й загинув в авіакатастрофі в Буенос-Айресі 1916 року.\n\nРельєф низинний і рівний, якщо не рахувати пагорбів Амамбай заввишки близько 2000 футів. Улітку спекотно, і пополудні швидко наростають грози; у Чако мало орієнтирів, а аргентинські й бразильські етапи вимагають уваги до прикордонних правил."
   },
   "legs": [
     {
@@ -198,6 +198,97 @@
         "en": "**Leg 10 — Iguazu Falls and the Itaipu dam.** Where the Iguazu river drops off the basalt plateau on the border of Argentina and Brazil it forms some 275 falls along about 2.7 km; at the centre, the U-shaped Devil's Throat takes a large part of the flow in a column of spray. The name comes from Guaraní and means \"great water\". Downstream the Iguazu joins the Paraná at the Triple Frontier, and the route follows the Paraná north past Ciudad del Este and the Friendship Bridge to Itaipu, the dam built jointly by Paraguay and Brazil and one of the largest hydroelectric plants in the world.\n\n*Navigation:* fly north from Eldorado along the Paraná to the Iguazu river and circle the falls at the altitude the local rules allow, then follow the Paraná north past the Friendship Bridge between Ciudad del Este and Foz do Iguaçu to the Itaipu dam. Cruise 3,000 ft; expect sightseeing helicopters near the falls. Itaipu's airstrip lies on the Paraguayan side close to the dam, north of Ciudad del Este.",
         "uk": "**Етап 10 — Водоспади Ігуасу й гребля Ітайпу.** Там, де річка Ігуасу падає з базальтового плато на кордоні Аргентини й Бразилії, вона утворює близько 275 водоспадів на відтинку завдовжки приблизно 2,7 км; посередині підковоподібна Горлянка Диявола забирає значну частину потоку в стовпі бризок. Назва походить з мови гуарані й означає «велика вода». Нижче за течією Ігуасу впадає в Парану біля Потрійного кордону, і маршрут іде Параною на північ повз Сьюдад-дель-Есте й Міст Дружби до Ітайпу — греблі, збудованої спільно Парагваєм і Бразилією, однієї з найбільших гідроелектростанцій світу.\n\n*Навігація:* ідіть з Ельдорадо на північ уздовж Парани до річки Ігуасу й зробіть коло над водоспадами на висоті, яку дозволяють місцеві правила, тоді вздовж Парани на північ повз Міст Дружби між Сьюдад-дель-Есте та Фос-ду-Іґуасу до греблі Ітайпу. Крейсерська висота 3000 футів; біля водоспадів зважайте на екскурсійні гелікоптери. Смуга Ітайпу — на парагвайському боці неподалік від греблі, на північ від Сьюдад-дель-Есте."
       }
+    },
+    {
+      "from": "SGIB",
+      "to": "SSGY",
+      "via": [
+        {
+          "name": {
+            "en": "Guaíra Falls (site)",
+            "uk": "Водоспади Гуайра (місце)"
+          },
+          "lat": -24.073,
+          "lon": -54.284,
+          "q": "Q940892"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — The Itaipu lake to Guaíra.** North of the dam the Paraná is no longer a river but the long reservoir of Itaipu, filled in 1982, its arms reaching into the red farmland on both banks: Paraguay on the left, Brazil on the right. At the northern end of the lake, between Salto del Guairá in Paraguay and Guaíra in Brazil, the water covers the site of the Guaíra Falls, or Sete Quedas, eighteen cataracts in seven groups whose flow was among the greatest of any falls on Earth until the reservoir drowned them. Guaíra, on the Brazilian bank, is the gateway to the islands of the upper Paraná.\n\n*Navigation:* follow the Itaipu reservoir north from the dam, keeping the lake in sight; the right bank is Brazil, so file accordingly. Cruise 3,000 ft. Pass over the narrows between Salto del Guairá and Guaíra, where the falls once were, then land at Guaíra; paved runway of 1,297 m.",
+        "uk": "**Етап 11 — Озеро Ітайпу й Гуаїра.** На північ від греблі Парана вже не річка, а довге водосховище Ітайпу, заповнене 1982 року; його затоки врізаються в червоні поля обох берегів — ліворуч Парагвай, праворуч Бразилія. У північному кінці озера, між Сальто-дель-Гуайра в Парагваї та Гуаїрою в Бразилії, вода вкриває місце водоспадів Гуайра, або Сете-Кедас, — вісімнадцяти порогів у семи групах, чий стік був одним із найбільших серед водоспадів Землі, доки їх не затопило водосховище. Гуаїра на бразильському березі — брама до островів верхньої Парани.\n\n*Навігація:* від греблі на північ уздовж водосховища Ітайпу, не випускаючи озера з поля зору; правий берег — Бразилія, тож оформіть політ відповідно. Крейсерська висота 3000 футів. Пройдіть над звуженням між Сальто-дель-Гуайра й Гуаїрою, де колись були водоспади, і сідайте в Гуаїрі; смуга з твердим покриттям 1297 м."
+      }
+    },
+    {
+      "from": "SSGY",
+      "to": "SBDO",
+      "via": [
+        {
+          "name": {
+            "en": "Ilha Grande National Park",
+            "uk": "Національний парк Ілья-Гранді"
+          },
+          "lat": -23.7333,
+          "lon": -54,
+          "q": "Q879629"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Ilha Grande and the plains of Mato Grosso do Sul.** Upstream of Guaíra the Paraná breaks into a maze of wooded islands, sandbanks and channels, protected since 1997 as the Ilha Grande National Park. The route then turns north-west over the plains of southern Mato Grosso do Sul, a land of vast soy, maize and sugar-cane fields on red soil, broken by strips of gallery forest along the rivers and by the white silos of grain stores. Dourados, the second largest city of the state, is the agricultural centre of the region, spread over the flat plateau.\n\n*Navigation:* from Guaíra fly north-east over the islands of the Paraná, then turn north-west across the farmland to Dourados. Cruise 3,500 ft; the straight roads and field boundaries help to hold the heading. Dourados has a paved runway of 1,954 m close to the city; pass the city at 1,500 ft AGL or above.",
+        "uk": "**Етап 12 — Ілья-Гранді й рівнини Мату-Гросу-ду-Сул.** Вище за течією від Гуаїри Парана розпадається на лабіринт лісистих островів, мілин і проток, що з 1997 року охороняються як національний парк Ілья-Гранді. Далі маршрут повертає на північний захід над рівнинами півдня штату Мату-Гросу-ду-Сул — краєм неозорих полів сої, кукурудзи й цукрової тростини на червоній землі, перерваних смугами галерейного лісу вздовж річок і білими силосами елеваторів. Дорадус, друге за величиною місто штату, — сільськогосподарський центр краю, розкинутий на рівному плато.\n\n*Навігація:* від Гуаїри на північний схід над островами Парани, потім на північний захід над полями до Дорадуса. Крейсерська висота 3500 футів; прямі дороги й межі полів допомагають тримати курс. У Дорадусі смуга з твердим покриттям 1954 м поблизу міста; над містом — не нижче 1500 футів над землею."
+      }
+    },
+    {
+      "from": "SBDO",
+      "to": "SBDB",
+      "via": [
+        {
+          "airport": "SSJI",
+          "action": "low-pass",
+          "lat": -21.4933,
+          "lon": -56.1533
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Jardim and the clear rivers of Bonito.** West of Dourados the crop fields give way to cattle pasture and wooded hills. Jardim is a ranching town; close to it lies the Buraco das Araras, a huge sinkhole where red-and-green macaws nest in the cliffs. North of it the route reaches Bonito, known across Brazil for its crystal-clear rivers flowing over limestone, where visitors float downstream among the fish, and for caves such as the Gruta do Lago Azul, which holds a deep blue underground lake.\n\n*Navigation:* fly west from Dourados over the farmland and pasture, make a low pass over the Jardim airstrip, then turn north-north-west to Bonito. Cruise 3,500 ft. Bonito's paved runway of 2,010 m lies outside the town among pastures and patches of forest.",
+        "uk": "**Етап 13 — Жардін і прозорі річки Боніту.** На захід від Дорадуса поля поступаються пасовиськам і лісистим пагорбам. Жардін — скотарське містечко; поблизу нього лежить Бурако-дас-Арарас, величезна карстова лійка, у скелях якої гніздяться червоно-зелені ара. Північніше маршрут досягає Боніту, відомого на всю Бразилію кришталево прозорими річками, що течуть по вапняку, — туристи сплавляються ними серед риб, — і печерами, як-от Грута-ду-Лагу-Азул із глибоким синім підземним озером.\n\n*Навігація:* від Дорадуса на захід над полями й пасовиськами, низький прохід над смугою Жардіна, потім на північ-північний захід до Боніту. Крейсерська висота 3500 футів. Смуга з твердим покриттям 2010 м у Боніту лежить за містом серед пасовищ і клаптів лісу."
+      }
+    },
+    {
+      "from": "SBDB",
+      "to": "SSPM",
+      "via": [
+        {
+          "name": {
+            "en": "Serra da Bodoquena National Park",
+            "uk": "Національний парк Серра-да-Бодокена"
+          },
+          "lat": -21,
+          "lon": -56.8333,
+          "q": "Q7455205"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Serra da Bodoquena to Porto Murtinho.** North-west of Bonito rises the Serra da Bodoquena, a long limestone plateau covered by forest and protected as a national park since 2000, with canyons and springs that feed the clear rivers of the region. West of it the land drops to the plain of the Paraguay river at the southern edge of the Pantanal, the great wetland shared by Brazil, Bolivia and Paraguay, with palm savanna, lagoons and wading birds. Porto Murtinho, on the Brazilian bank, grew as a river port; the Paraguayan town of Carmelo Peralta faces it across the water.\n\n*Navigation:* from Bonito head north-west to the forested plateau of the Serra da Bodoquena, then turn west-south-west and descend over the plain to the Paraguay river. Cruise 3,500 ft over the plateau. Porto Murtinho has a paved runway of 1,608 m close to the town and the river; watch for birds over the wetlands.",
+        "uk": "**Етап 14 — Серра-да-Бодокена й Порту-Муртінью.** На північний захід від Боніту здіймається Серра-да-Бодокена — довге вапнякове плато, вкрите лісом, з 2000 року національний парк, з каньйонами й джерелами, що живлять прозорі річки краю. На захід від нього земля спускається до рівнини ріки Парагвай на південному краю Пантаналу — великого водно-болотного краю, який ділять Бразилія, Болівія й Парагвай, з пальмовою саваною, лагунами й болотяними птахами. Порту-Муртінью на бразильському березі виріс як річковий порт; навпроти, через воду, лежить парагвайське містечко Кармело-Перальта.\n\n*Навігація:* від Боніту на північний захід до лісистого плато Серра-да-Бодокена, потім на захід-південний захід зі зниженням над рівниною до ріки Парагвай. Крейсерська висота 3500 футів над плато. У Порту-Муртінью смуга з твердим покриттям 1608 м поблизу міста й річки; над болотами стежте за птахами."
+      }
+    },
+    {
+      "from": "SSPM",
+      "to": "SGFI",
+      "via": [
+        {
+          "name": {
+            "en": "Paraguay river at Porto Murtinho",
+            "uk": "Ріка Парагвай біля Порту-Муртінью"
+          },
+          "lat": -21.6989,
+          "lon": -57.8828
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Across the Chaco back to Filadelfia.** The last leg crosses the Paraguay river back into Paraguay and heads west across the Chaco, north of the track of the first leg. Near the river the land is a mosaic of palm savanna, marshes and gallery forest; then the scrub closes in, an almost unbroken grey-green carpet of thorn forest with a few ranches, cattle ponds and straight survey lines cut through it. Ahead the grid of roads, fields and dairy farms of the Mennonite colonies appears again, and the loop closes at Filadelfia, the centre of the Fernheim colony, where the tour began.\n\n*Navigation:* cross the Paraguay river westbound at Porto Murtinho and hold a west-south-westerly heading across the Chaco to Filadelfia; you are back in Paraguay, so file accordingly. Cruise 3,500 ft. There are almost no landmarks for over 100 NM: check your position regularly. Filadelfia's unpaved runway of 1,484 m lies beside the town; expect heat and dust.",
+        "uk": "**Етап 15 — Через Чако назад до Філадельфії.** Останній етап перетинає ріку Парагвай назад до Парагваю й прямує на захід через Чако, північніше від траси першого етапу. Біля ріки земля — мозаїка пальмової савани, боліт і галерейного лісу; далі чагарник густішає й стає майже суцільним сіро-зеленим килимом колючого лісу з поодинокими ранчо, ставками для худоби й прямими просіками. Попереду знову з'являється сітка доріг, полів і молочних ферм менонітських колоній, і коло замикається у Філадельфії, центрі колонії Фернгайм, де тур почався.\n\n*Навігація:* перетніть ріку Парагвай на захід біля Порту-Муртінью й тримайте курс на захід-південний захід через Чако до Філадельфії; ви знову в Парагваї, тож оформіть політ відповідно. Крейсерська висота 3500 футів. Понад 100 морських миль орієнтирів майже немає: регулярно перевіряйте своє місце. Ґрунтова смуга 1484 м у Філадельфії лежить біля міста; чекайте спеки й пилу."
+      }
     }
   ],
   "sources": [
@@ -206,6 +297,8 @@
     "https://en.wikipedia.org/wiki/Battle_of_Cerro_Cor%C3%A1",
     "https://mennoniteheritagevillage.com/the-mennonite-migration-to-paraguay/",
     "https://en.wikipedia.org/wiki/Chaco_War",
-    "https://en.wikipedia.org/wiki/Silvio_Pettirossi_International_Airport"
+    "https://en.wikipedia.org/wiki/Silvio_Pettirossi_International_Airport",
+    "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+    "https://en.wikipedia.org/wiki/Ilha_Grande_National_Park"
   ]
 }

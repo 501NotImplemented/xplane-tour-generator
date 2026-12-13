@@ -1,36 +1,238 @@
 {
   "id": "world-vfr-kg",
-  "countries": ["KG", "UZ", "KZ"],
+  "countries": ["KG", "TJ", "UZ", "KZ"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "oceanic": false,
   "title": {
-    "en": "Kyrgyzstan and Its Neighbours: From the Fergana Valley to Issyk-Kul",
-    "uk": "Киргизстан і сусіди: від Ферганської долини до Іссик-Куля"
+    "en": "Kyrgyzstan and Its Neighbours: A Loop Round the Western Tian Shan",
+    "uk": "Киргизстан і сусіди: коло довкола західного Тянь-Шаню"
   },
   "summary": {
-    "en": "Ten legs from Batken to Karakol through Kyrgyzstan, Uzbekistan and Kazakhstan: the Fergana Valley with Osh and Sulaiman-Too, Chimgan above Tashkent, Shymkent and Taraz on the old Silk Road, the Chuy Valley, the Burana Tower, Song-Kul, Naryn and Issyk-Kul.",
-    "uk": "Десять етапів від Баткена до Каракола через Киргизстан, Узбекистан і Казахстан: Ферганська долина з Ошем і Сулайман-Тоо, Чимган над Ташкентом, Шимкент і Тараз на давньому Шовковому шляху, Чуйська долина, вежа Бурана, Сон-Куль, Нарин та Іссик-Куль."
+    "en": "Thirteen legs, a loop from Batken through Kyrgyzstan, Tajikistan, Uzbekistan and Kazakhstan: Khujand and Chimgan above Tashkent, Shymkent and Taraz on the old Silk Road, the Chuy Valley and the Burana Tower, both shores of Issyk-Kul to Karakol and back, the Dolon pass to Naryn, the Naryn gorges and the Fergana Range to Osh with Sulaiman-Too, then Andijan and Fergana.",
+    "uk": "Тринадцять етапів, коло від Баткена через Киргизстан, Таджикистан, Узбекистан і Казахстан: Худжанд і Чимган над Ташкентом, Шимкент і Тараз на давньому Шовковому шляху, Чуйська долина й вежа Бурана, обидва береги Іссик-Куля до Каракола й назад, перевал Долон до Нарина, ущелини Нарина й Ферганський хребет до Оша із Сулайман-Тоо, а далі Андижан і Фергана."
   },
   "story": {
-    "en": "This tour makes a long loop around the western Tian Shan in ten legs. It starts at Batken on the southern rim of the Fergana Valley, crosses the valley through Kyrgyzstan and Uzbekistan to Osh, Andijan and Namangan, climbs over the mountains to Chirchik near Tashkent, and follows the foothills north into Kazakhstan to Shymkent, Taraz and Lugovoy. From there it returns to Kyrgyzstan along the Chuy Valley past Bishkek, climbs to the high pastures of Song-Kul and Naryn and ends on the shore of Issyk-Kul at Karakol.\n\nMuch of the route follows branches of the Silk Road. The Fergana Valley was famous in Han China for its \"heavenly horses\", for which the emperor sent an army at the end of the 2nd century BC. Sulaiman-Too, the rocky hill in the centre of Osh, has been a place of pilgrimage for centuries and became Kyrgyzstan's first UNESCO World Heritage Site in 2009. Sayram near Shymkent is the old town of Isfijab, and near the Talas river, on which Taraz stands, an Abbasid army defeated a Tang Chinese army in 751. In the Chuy Valley the Burana Tower, an 11th-century minaret, marks the site of a Karakhanid city. Further on lie the alpine lake of Song-Kul at over 3,000 m and Issyk-Kul, a large lake that never freezes.\n\nAviation history on this route is modest. Manas International Airport, the main gateway of Kyrgyzstan, is named after the hero of the Kyrgyz national epic, and the airfield at Kant, east of Bishkek, has been a military airfield since Soviet times.\n\nPractical notes: the route crosses the borders of Uzbekistan and Kazakhstan several times, so arrange each crossing in advance. The mountain legs need 11,500–13,500 ft over the ridges, and Naryn, Issyk-Kul and Karakol lie between 5,000 and 7,000 ft, so plan for high density altitude. Fly early: afternoon cumulus builds over the peaks in summer.",
-    "uk": "Цей тур за десять етапів робить довгу петлю довкола західного Тянь-Шаню. Він починається в Баткені на південному краю Ферганської долини, перетинає долину через Киргизстан і Узбекистан до Оша, Андижана й Намангана, переходить через гори до Чирчика біля Ташкента й передгір'ями йде на північ у Казахстан — до Шимкента, Тараза й Луговоя. Звідти маршрут повертається до Киргизстану Чуйською долиною повз Бішкек, піднімається до високогірних пасовищ Сон-Куля й Нарина і закінчується на березі Іссик-Куля в Караколі.\n\nЗначна частина маршруту пролягає гілками Шовкового шляху. Ферганська долина славилася в ханьському Китаї своїми «небесними кіньми», заради яких імператор наприкінці II століття до н. е. відрядив сюди військо. Сулайман-Тоо, скелясту гору в центрі Оша, століттями відвідують прочани; 2009 року вона стала першим в Киргизстані об'єктом Світової спадщини ЮНЕСКО. Сайрам біля Шимкента — давнє місто Іспіджаб, а біля річки Талас, на якій стоїть Тараз, 751 року аббасидське військо розбило китайське військо династії Тан. У Чуйській долині вежа Бурана, мінарет XI століття, позначає місце караханідського міста. Далі — високогірне озеро Сон-Куль на висоті понад 3000 м та Іссик-Куль, велике озеро, що ніколи не замерзає.\n\nАвіаційна історія на цьому маршруті скромна. Міжнародний аеропорт «Манас», головні повітряні ворота Киргизстану, названий на честь героя киргизького народного епосу, а аеродром у Канті, на схід від Бішкека, — військовий ще з радянських часів.\n\nПрактичне: маршрут кілька разів перетинає кордони Узбекистану й Казахстану, тож кожен переліт через кордон погоджуйте заздалегідь. На гірських етапах над хребтами потрібно 11 500–13 500 футів, а Нарин, Іссик-Куль і Каракол лежать на висоті від 5000 до 7000 футів — зважайте на велику висоту за щільністю. Вилітайте рано: улітку по обіді над вершинами наростає купчаста хмарність."
+    "en": "This tour flies a long loop around the western Tian Shan in thirteen legs, through Kyrgyzstan and its neighbours. It starts at Batken on the southern rim of the Fergana Valley, leaves the valley at Khujand in Tajikistan, crosses the mountains to Chirchik near Tashkent and follows the foothills north into Kazakhstan to Shymkent, Taraz and Lugovoy. From there it returns to Kyrgyzstan along the Chuy Valley past Bishkek, goes through the Boom gorge to Issyk-Kul, flies the northern shore to Karakol and the southern shore back, and crosses the Dolon pass to Naryn. The last legs follow the Naryn west, cross the Fergana Range to Osh and close the loop through Andijan, Namangan and Fergana.\n\nMuch of the route follows branches of the Silk Road. Khujand is generally identified with Alexandria Eschate, founded by Alexander the Great. The Fergana Valley was famous in Han China for its \"heavenly horses\", for which the emperor sent an army at the end of the 2nd century BC. Sulaiman-Too, the rocky hill in the centre of Osh, has been a place of pilgrimage for centuries and became Kyrgyzstan's first UNESCO World Heritage Site in 2009. Sayram near Shymkent is the old town of Isfijab, and near the Talas river an Abbasid army defeated a Tang Chinese army in 751. In the Chuy Valley the Burana Tower, an 11th-century minaret, marks the site of a Karakhanid city. Issyk-Kul is a large mountain lake that never freezes, and the explorer Nikolai Przhevalsky is buried on its shore near Karakol.\n\nAviation history on this route is modest. Manas International Airport, the main gateway of Kyrgyzstan, is named after the hero of the Kyrgyz national epic, and the airfield at Kant, east of Bishkek, has been a military airfield since Soviet times.\n\nPractical notes: the route crosses the borders of Tajikistan, Uzbekistan and Kazakhstan several times, so arrange each crossing in advance. The mountain legs need 11,500–13,500 ft over the ridges, Naryn, Issyk-Kul and Karakol lie between 5,000 and 7,000 ft, and the leg from Naryn to Osh is about 170 NM long with no airfield on the way. Fly early: afternoon cumulus builds over the peaks in summer.",
+    "uk": "Цей тур за тринадцять етапів робить довге коло довкола західного Тянь-Шаню через Киргизстан і сусідні країни. Він починається в Баткені на південному краю Ферганської долини, виходить із долини біля Худжанда в Таджикистані, переходить через гори до Чирчика біля Ташкента й передгір'ями йде на північ у Казахстан — до Шимкента, Тараза й Луговоя. Звідти маршрут повертається до Киргизстану Чуйською долиною повз Бішкек, Боомською ущелиною виходить до Іссик-Куля, північним берегом летить до Каракола, південним — назад і через перевал Долон досягає Нарина. Останні етапи йдуть Нарином на захід, перетинають Ферганський хребет до Оша й замикають коло через Андижан, Наманган і Фергану.\n\nЗначна частина маршруту пролягає гілками Шовкового шляху. Худжанд зазвичай ототожнюють з Александрією Есхатою, заснованою Александром Македонським. Ферганська долина славилася в ханьському Китаї своїми «небесними кіньми», заради яких імператор наприкінці II століття до н. е. відрядив сюди військо. Сулайман-Тоо, скелясту гору в центрі Оша, століттями відвідують прочани; 2009 року вона стала першим у Киргизстані об'єктом Світової спадщини ЮНЕСКО. Сайрам біля Шимкента — давнє місто Іспіджаб, а біля річки Талас 751 року аббасидське військо розбило китайське військо династії Тан. У Чуйській долині вежа Бурана, мінарет XI століття, позначає місце караханідського міста. Іссик-Куль — велике гірське озеро, що ніколи не замерзає, а на його березі біля Каракола похований дослідник Микола Пржевальський.\n\nАвіаційна історія на цьому маршруті скромна. Міжнародний аеропорт «Манас», головні повітряні ворота Киргизстану, названий на честь героя киргизького народного епосу, а аеродром у Канті, на схід від Бішкека, — військовий ще з радянських часів.\n\nПрактичне: маршрут кілька разів перетинає кордони Таджикистану, Узбекистану й Казахстану, тож кожен переліт через кордон погоджуйте заздалегідь. На гірських етапах над хребтами потрібно 11 500–13 500 футів, Нарин, Іссик-Куль і Каракол лежать на висоті від 5000 до 7000 футів, а етап від Нарина до Оша — близько 170 морських миль без жодного аеродрому дорогою. Вилітайте рано: улітку по обіді над вершинами наростає купчаста хмарність."
   },
   "legs": [
     {
       "from": "UAFB",
-      "to": "UAFO",
+      "to": "UTDL",
       "via": [
         {
-          "airport": "UT1S",
-          "action": "low-pass",
-          "lat": 40.3584,
-          "lon": 71.7447
+          "name": {
+            "en": "Kayrakkum Reservoir",
+            "uk": "Кайраккумське водосховище"
+          },
+          "lat": 40.3944,
+          "lon": 70.1814
         }
       ],
       "briefing": {
-        "en": "**Leg 1 — Batken, Fergana and the Alay foothills.** Batken lies on the southern rim of the Fergana Valley, below the Turkestan range, in a dry country of apricot orchards whose fruit is laid out to dry on the roofs in summer. North-east of it the route crosses the broad, irrigated valley floor into Uzbekistan. The city of Fergana was founded in the 1870s as a Russian garrison town; next to it lies Margilan, an old silk town that still weaves the brightly coloured ikat cloth sold in bazaars across the valley. East of Fergana the route follows the foothills of the Alay range back into Kyrgyzstan to Osh, one of the oldest cities of Central Asia.\n\n*Navigation:* climb out of Batken and head north-east across the valley floor, with the Alay mountains on your right. Fly a low pass over Fergana airfield, then continue east along the foothills to Osh. Cruise 4,500 ft. Osh lies at about 2,900 ft; Sulaiman-Too, the rocky hill in the middle of the city, is your landmark on final.",
-        "uk": "**Етап 1 — Баткен, Фергана й передгір'я Алаю.** Баткен лежить на південному краю Ферганської долини, під Туркестанським хребтом, у сухому краю абрикосових садів, плоди яких улітку сушать на дахах. На північний схід від нього маршрут перетинає широке зрошуване дно долини й заходить до Узбекистану. Місто Фергану заснували в 1870-х як російське гарнізонне містечко, а поруч із нею лежить Маргілан — давнє місто шовку, де й досі тчуть яскраву тканину ікат, що продається на базарах по всій долині. На схід від Фергани маршрут іде передгір'ями Алайського хребта назад до Киргизстану, до Оша — одного з найдавніших міст Центральної Азії.\n\n*Навігація:* після зльоту з Баткена беріть на північний схід через дно долини, гори Алай залишаються праворуч. Пройдіть на малій висоті над аеродромом Фергани, далі на схід уздовж передгір'я до Оша. Крейсерська висота 4500 футів. Ош лежить на висоті близько 2900 футів; скеляста гора Сулайман-Тоо посеред міста — ваш орієнтир на прямій."
+        "en": "**Leg 1 — Batken, Isfara and Khujand.** Batken lies on the southern rim of the Fergana Valley, below the Turkestan range, in a dry country of apricot orchards whose fruit is laid out to dry on the roofs in summer. Here the borders of Kyrgyzstan, Tajikistan and Uzbekistan run in an intricate pattern of enclaves and narrow corridors. West of Batken the route passes the oasis of Isfara in Tajikistan and follows the narrowing western end of the valley to the Kayrakkum Reservoir, a large lake on the Syr Darya built in the 1950s and renamed the Tajik Sea in 2016. Beyond its dam lies Khujand, one of the oldest cities of Central Asia, generally identified with Alexandria Eschate, founded by Alexander the Great in 329 BC.\n\n*Navigation:* depart Batken westbound along the foothills at 5,500 ft, with the Turkestan range on your left. The borders here are intricate: file the crossing into Tajikistan in advance and follow the cleared route. Pass Isfara, follow the southern shore of the Kayrakkum Reservoir west and join for Khujand, south-east of the city: 3,180 m paved.",
+        "uk": "**Етап 1 — Баткен, Ісфара й Худжанд.** Баткен лежить на південному краю Ферганської долини, під Туркестанським хребтом, у сухому краю абрикосових садів, плоди яких улітку сушать на дахах. Тут кордони Киргизстану, Таджикистану й Узбекистану переплітаються химерним візерунком анклавів і вузьких коридорів. На захід від Баткена маршрут минає оазу Ісфара в Таджикистані й іде звуженим західним краєм долини до Кайраккумського водосховища — великого озера на Сирдар'ї, збудованого в 1950-х і 2016 року перейменованого на Таджицьке море. За його греблею лежить Худжанд — одне з найдавніших міст Центральної Азії, яке зазвичай ототожнюють з Александрією Есхатою, заснованою Александром Македонським 329 року до н. е.\n\n*Навігація:* вилітайте з Баткена на захід уздовж передгір'я на 5500 футах, Туркестанський хребет ліворуч. Кордони тут заплутані: переліт до Таджикистану погоджуйте заздалегідь і тримайтеся дозволеного маршруту. Минайте Ісфару, далі на захід уздовж південного берега Кайраккумського водосховища й заходьте на Худжанд, на південний схід від міста: смуга 3180 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "UTDL",
+      "to": "UA66",
+      "via": [
+        {
+          "name": {
+            "en": "Greater Chimgan",
+            "uk": "Великий Чимган"
+          },
+          "lat": 41.4944,
+          "lon": 70.0578,
+          "q": "Q18755528"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Over the Kurama range to Chimgan and Charvak.** North of Khujand the Fergana Valley is closed by the Kurama range; the main road to Tashkent leaves the valley over the Kamchik pass further east. The route climbs over these ridges into Uzbekistan and the valley of the Angren, then towards the western end of the Chatkal range. Greater Chimgan, about 3,300 m, is a bare summit above the turquoise Charvak reservoir, a popular resort area for Tashkent for skiing in winter and hiking in summer. Beyond it the mountains fall away to the valley of the Chirchik river and the oasis around Tashkent, known in antiquity as Chach. Chirchik is an industrial town on the river north-east of the capital.\n\n*Navigation:* climb early. Head north from Khujand and cross the Kurama range into Uzbekistan — file the crossing in advance; 12,500 ft is needed over the passes, and the highest peaks rise above 3,700 m. Cross the Angren valley, pass beside Greater Chimgan, descend over the Charvak lake and land at Chirchik: 2,488 m paved.",
+        "uk": "**Етап 2 — Через Кураминський хребет до Чимгана й Чарвака.** На північ від Худжанда Ферганську долину замикає Кураминський хребет; головна дорога до Ташкента виходить із долини східніше, через перевал Камчик. Маршрут піднімається над цими гребенями до Узбекистану й долини Ангрена, а далі — до західного краю Чаткальського хребта. Великий Чимган заввишки близько 3300 м — гола вершина над бірюзовим Чарвацьким водосховищем, улюбленим місцем відпочинку ташкентців: узимку тут катаються на лижах, улітку ходять у гори. За ним гори спускаються до долини річки Чирчик і оазису довкола Ташкента, який у давнину звався Чач. Чирчик — промислове місто на річці на північний схід від столиці.\n\n*Навігація:* набирайте висоту завчасно. Курс на північ від Худжанда через Кураминський хребет до Узбекистану — переліт кордону погоджуйте заздалегідь; над перевалами потрібно 12 500 футів, а найвищі вершини здіймаються понад 3700 м. Перетніть долину Ангрена, пройдіть поруч із Великим Чимганом, знижуйтеся над Чарваком і сідайте в Чирчику: смуга 2488 м з твердим покриттям."
+      }
+    },
+    {
+      "from": "UA66",
+      "to": "UAII",
+      "via": [
+        {
+          "name": {
+            "en": "Sayram-Ugam National Park",
+            "uk": "Саїрам-Угамський національний парк"
+          },
+          "lat": 41.95,
+          "lon": 70.05,
+          "q": "Q4405258"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Ugam range to Shymkent.** North-east of Chirchik the route follows the foothills of the Ugam range, on the Kazakh side of the border part of the Sayram-Ugam National Park, with juniper slopes, walnut and apple woods in the valleys and wild tulips in spring. The high ridges stay on the right. North-west of the park the land falls to the plain of the Arys and Syr Darya basin. Shymkent, one of the largest cities of Kazakhstan, lies on this plain; just east of it is Sayram, the old town of Isfijab, one of the oldest settlements of southern Kazakhstan and a stop on the caravan routes between the oases and the steppe.\n\n*Navigation:* from Chirchik fly north-east over the foothills to the edge of the Sayram-Ugam park, keeping the high ridges on your right, then turn north-west down into the plain to Shymkent. You cross into Kazakhstan on the way — arrange it beforehand. Cruise 6,500 ft over the hills, 1,500 ft AGL minimum over the city.",
+        "uk": "**Етап 3 — Угамський хребет до Шимкента.** На північний схід від Чирчика маршрут іде передгір'ями Угамського хребта, казахстанська частина якого входить до Саїрам-Угамського національного парку: ялівцеві схили, горіхові та яблуневі ліси в долинах і дикі тюльпани навесні. Високі гребені лишаються праворуч. На північний захід від парку земля спускається до рівнини басейну Арису й Сирдар'ї. Шимкент, одне з найбільших міст Казахстану, лежить на цій рівнині; одразу на схід від нього — Сайрам, давній Іспіджаб, одне з найстаріших поселень півдня Казахстану й зупинка на караванних шляхах між оазисами та степом.\n\n*Навігація:* від Чирчика на північний схід над передгір'ям до краю Саїрам-Угамського парку, тримаючи високі хребти праворуч, потім на північний захід униз, на рівнину, до Шимкента. Дорогою ви перетинаєте кордон Казахстану — погодьте це заздалегідь. Крейсерська висота 6500 футів над пагорбами, над містом не нижче 1500 футів над землею."
+      }
+    },
+    {
+      "from": "UAII",
+      "to": "UADD",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Bilikol",
+            "uk": "Озеро Біліколь"
+          },
+          "lat": 43.0457,
+          "lon": 70.7092,
+          "q": "Q16445833"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Lake Bilikol and Taraz.** North-east of Shymkent the route crosses rolling steppe and farmland, with the low Karatau hills to the north. Bilikol, a shallow lake fringed with reeds, is a resting place for migrating water birds on the edge of the steppe. East of it the railway and the highway lead along the foot of the mountains to Taraz on the Talas river, one of the oldest cities of Kazakhstan and a trading town on the Silk Road. In 751, near the Talas river, an Abbasid army defeated a Tang Chinese army; according to tradition, Chinese prisoners taken in the battle brought paper-making to Samarkand.\n\n*Navigation:* fly north-east from Shymkent over the rolling steppe with the Karatau hills on your left, find Bilikol lake, then turn east along the railway and the highway to Taraz. Cruise 4,500 ft. Taraz airport lies south-west of the city with a long paved runway; the Kyrgyz Alatau rises sharply to the south.",
+        "uk": "**Етап 4 — Озеро Біліколь і Тараз.** На північний схід від Шимкента маршрут перетинає хвилястий степ і поля, а на півночі тягнуться невисокі гори Каратау. Біліколь — мілке озеро в облямівці очеретів, місце відпочинку перелітних водоплавних птахів на краю степу. На схід від нього залізниця й траса ведуть підніжжям гір до Тараза на річці Талас — одного з найдавніших міст Казахстану й торговельного міста на Шовковому шляху. 751 року біля річки Талас аббасидське військо розбило китайське військо династії Тан; за переказом, саме полонені китайці з цієї битви принесли до Самарканда мистецтво виготовлення паперу.\n\n*Навігація:* на північний схід від Шимкента над хвилястим степом, пагорби Каратау ліворуч; знайдіть озеро Біліколь, потім на схід уздовж залізниці й траси до Тараза. Крейсерська висота 4500 футів. Аеропорт Тараза — на південний захід від міста, з довгою бетонною смугою; на півдні круто здіймається Киргизький Алатау."
+      }
+    },
+    {
+      "from": "UADD",
+      "to": "UA36",
+      "via": [
+        {
+          "name": {
+            "en": "Kyrgyz Alatau",
+            "uk": "Киргизький хребет"
+          },
+          "lat": 42.9173,
+          "lon": 71.4992,
+          "q": "Q1116019"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Along the Kyrgyz Alatau.** East of Taraz the route runs along the northern foot of the Kyrgyz Alatau, a long wall of snow-capped peaks rising to more than 4,000 m that stays on the right for the whole leg. Below lies easy country: farmland watered by mountain streams, villages lined with poplars, and the railway and highway that follow the line of the old caravan road. Many small medieval town sites have been found along this stretch of the Silk Road. Lugovoy, a village with a long paved runway, lies near the eastern end of the leg, a short way north of the Chuy river and the Kyrgyz border.\n\n*Navigation:* climb out of Taraz and turn east, keeping the Kyrgyz Alatau about ten miles to your right. Follow the highway and the railway through the farmland to Lugovoy. Cruise 4,000 ft and stay north of the foothills, where the terrain rises fast. Lugovoy is a quiet field with a long paved runway; the border with Kyrgyzstan lies just south of it.",
+        "uk": "**Етап 5 — Уздовж Киргизького Алатау.** На схід від Тараза маршрут іде північним підніжжям Киргизького Алатау — довгої стіни засніжених вершин заввишки понад 4000 м, яка весь етап лишається праворуч. Унизу — легкий край: поля, що їх живлять гірські потоки, села з тополиними алеями, а також залізниця й траса, які повторюють лінію давньої караванної дороги. На цьому відтинку Шовкового шляху знайдено чимало городищ невеликих середньовічних міст. Луговой, селище з довгою бетонною смугою, лежить у східному кінці етапу, трохи на північ від річки Чу й киргизького кордону.\n\n*Навігація:* після зльоту з Тараза поверніть на схід, тримаючи Киргизький Алатау миль за десять праворуч. Ідіть уздовж траси й залізниці над ланами до Луговоя. Крейсерська висота 4000 футів; тримайтеся на північ від передгір'я, де рельєф швидко підіймається. Луговой — тихий аеродром із довгою бетонною смугою; кордон із Киргизстаном проходить одразу на південь."
+      }
+    },
+    {
+      "from": "UA36",
+      "to": "UAFW",
+      "via": [
+        {
+          "airport": "UCFM",
+          "action": "low-pass",
+          "lat": 43.0613,
+          "lon": 74.4775
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Chuy Valley and Bishkek.** East of Lugovoy the Chuy Valley opens wide and green, with fields of wheat and sugar beet, poplar windbreaks and irrigation canals. For much of the way the Chuy river marks the border between Kazakhstan and Kyrgyzstan on the left, and the Kyrgyz Alatau rises on the right. Bishkek, the capital of Kyrgyzstan, spreads along the foot of the mountains, a city of broad tree-lined avenues founded on the site of a 19th-century Kokand fortress. North-west of it lies Manas International Airport, named after the hero of the Kyrgyz epic. Kant, a small town with a military airfield, lies just east of the capital.\n\n*Navigation:* head east from Lugovoy along the Chuy river, crossing back into Kyrgyzstan. Contact Manas well before its zone and fly a low pass if traffic allows, then continue east, passing north of Bishkek, to Kant. Cruise 3,500 ft, at least 1,500 ft AGL over the towns. Kant is a military field — expect a long runway and follow the controller's instructions.",
+        "uk": "**Етап 6 — Чуйська долина й Бішкек.** На схід від Луговоя широко відкривається зелена Чуйська долина з полями пшениці й цукрового буряку, тополиними лісосмугами й зрошувальними каналами. Значну частину шляху річка Чу ліворуч позначає кордон між Казахстаном і Киргизстаном, а праворуч здіймається Киргизький Алатау. Бішкек, столиця Киргизстану, розкинувся біля підніжжя гір — місто широких зелених проспектів, засноване на місці кокандської фортеці XIX століття. На північний захід від нього — міжнародний аеропорт «Манас», названий на честь героя киргизького епосу. Кант, невелике місто з військовим аеродромом, лежить одразу на схід від столиці.\n\n*Навігація:* на схід від Луговоя вздовж Чу, назад у Киргизстан. Вийдіть на зв'язок із Манасом задовго до його зони й, якщо дозволить рух, пройдіть над смугою, далі на схід, на північ від Бішкека, до Канта. Крейсерська висота 3500 футів, над містами не нижче 1500 футів над землею. Кант — військовий аеродром: довга смуга, виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "UAFW",
+      "to": "UCFL",
+      "via": [
+        {
+          "name": {
+            "en": "Burana Tower",
+            "uk": "Вежа Бурана"
+          },
+          "lat": 42.7464,
+          "lon": 75.2497
+        },
+        {
+          "name": {
+            "en": "Boom Gorge",
+            "uk": "Боомська ущелина"
+          },
+          "lat": 42.5833,
+          "lon": 75.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Burana Tower and the Boom gorge.** Near Tokmok, in a field at the eastern end of the Chuy Valley, stands the Burana Tower, the lower part of an 11th-century brick minaret, about 25 m high today. Around it lie the earthworks of a medieval city generally identified with Balasagun, a capital of the Karakhanids, and a collection of carved stone grave figures. East of Tokmok the valley narrows, and the Chuy river comes out of the mountains through the Boom gorge, a narrow defile of bare rock followed by the road and the railway to Issyk-Kul. Beyond it the land opens into the dry western end of the Issyk-Kul basin at Balykchy, and the deep blue lake stretches away east between two snow-capped ranges.\n\n*Navigation:* from Kant fly east to the Burana Tower at 4,000 ft, then climb along the valley to 11,500 ft and follow the line of the Boom gorge east over the ridges beside it; turn back if cloud closes the gorge. Past Balykchy follow the northern shore to Issyk-Kul International at Tamchy: 3,790 m paved, right by the lake at about 5,400 ft.",
+        "uk": "**Етап 7 — Вежа Бурана й Боомська ущелина.** Біля Токмока, серед поля на східному краю Чуйської долини, стоїть вежа Бурана — нижня частина цегляного мінарету XI століття, нині заввишки близько 25 м. Довкола — вали середньовічного міста, яке зазвичай ототожнюють із Баласагуном, столицею Караханідів, і зібрання різьблених кам'яних надгробних статуй — балбалів. На схід від Токмока долина звужується, і річка Чу виходить із гір Боомською ущелиною — вузьким проходом серед голих скель, яким ідуть дорога й залізниця до Іссик-Куля. За нею відкривається суха західна частина улоговини Іссик-Куля біля Баликчі, і глибоке синє озеро тягнеться на схід між двома засніженими хребтами.\n\n*Навігація:* від Канта на схід до вежі Бурана на висоті 4000 футів, потім набирайте над долиною 11 500 футів і йдіть на схід уздовж Боомської ущелини над гребенями обабіч неї; якщо хмари закривають ущелину, повертайте назад. За Баликчі тримайтеся північного берега до аеропорту «Іссик-Куль» у Тамчі: смуга 3790 м з твердим покриттям біля самого озера, на висоті близько 5400 футів."
+      }
+    },
+    {
+      "from": "UCFL",
+      "to": "UAFP",
+      "via": [
+        {
+          "name": {
+            "en": "Issyk-Kul",
+            "uk": "Іссик-Куль"
+          },
+          "lat": 42.4167,
+          "lon": 77.25,
+          "q": "Q42191"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Issyk-Kul to Karakol.** Issyk-Kul, at about 1,607 m, is one of the largest mountain lakes in the world, about 180 km long, between the Kungey Alatau to the north and the Terskey Alatau to the south. Its name means \"warm lake\": because of its depth and slightly salty water it never freezes. Near Cholpon-Ata on the northern shore lies a large field of ancient petroglyphs, and archaeologists have found remains of submerged settlements in the lake. Karakol, at the eastern end, is a town of wooden houses and an old Russian Orthodox church. The explorer Nikolai Przhevalsky died here in 1888 at the start of his fifth Central Asian expedition and is buried on the lake shore nearby.\n\n*Navigation:* fly out over the middle of the lake and follow it east, with the Kungey Alatau on your left and the Terskey Alatau on your right — stay over or near the water, where the air is smoothest. Cruise 7,500 ft. At the eastern shore turn towards Karakol; the airfield lies north of the town at about 5,500 ft with mountains close by.",
+        "uk": "**Етап 8 — Іссик-Куль до Каракола.** Іссик-Куль на висоті близько 1607 м — одне з найбільших гірських озер світу, завдовжки близько 180 км, між Кюнгей-Алатау на півночі й Терскей-Алатау на півдні. Його назва означає «тепле озеро»: завдяки глибині й трохи солонуватій воді воно ніколи не замерзає. Біля Чолпон-Ати на північному березі лежить велике поле давніх петрогліфів, а в самому озері археологи знаходили рештки затоплених поселень. Каракол у східному кінці озера — містечко дерев'яних будинків зі старою православною церквою. Тут 1888 року, на початку своєї п'ятої центральноазійської експедиції, помер дослідник Микола Пржевальський; його поховано неподалік, на березі озера.\n\n*Навігація:* вийдіть на середину озера й ідіть уздовж нього на схід: Кюнгей-Алатау ліворуч, Терскей-Алатау праворуч; тримайтеся над водою або поряд, там повітря найспокійніше. Крейсерська висота 7500 футів. Біля східного берега поверніть на Каракол; аеродром лежить на північ від міста на висоті близько 5500 футів, гори зовсім поруч."
+      }
+    },
+    {
+      "from": "UAFP",
+      "to": "UCFL",
+      "via": [
+        {
+          "name": {
+            "en": "Jeti-Oguz Rocks",
+            "uk": "Скелі Джети-Огуз"
+          },
+          "lat": 42.3371,
+          "lon": 78.2309
+        },
+        {
+          "name": {
+            "en": "Barskoon",
+            "uk": "Барскоон"
+          },
+          "lat": 42.1561,
+          "lon": 77.6039
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The southern shore: Jeti-Oguz and Barskoon.** South-west of Karakol a side valley of the Terskey Alatau holds the Jeti-Oguz rocks, sheer cliffs of red conglomerate whose shape is said to resemble seven bulls; they are a protected nature monument and one of the best-known landmarks of Kyrgyzstan. West of them the southern shore of Issyk-Kul is drier and quieter than the northern, with villages, orchards and beaches below the high wall of the Terskey Alatau, whose peaks rise above 4,500 m. At Barskoon a road climbs a deep valley into the mountains. Further west the shore becomes a land of eroded red and ochre hills, among them the Skazka, or Fairy Tale, canyon, before the route crosses the western end of the lake.\n\n*Navigation:* depart Karakol south-west to the Jeti-Oguz valley at 8,500 ft and pass the rocks beside them, keeping clear of the higher ground to the south. Follow the southern shore west past Barskoon with the Terskey Alatau on your left, then cross the western part of the lake to Tamchy. Issyk-Kul International: 3,790 m paved, at about 5,400 ft.",
+        "uk": "**Етап 9 — Південний берег: Джети-Огуз і Барскоон.** На південний захід від Каракола в бічній долині Терскей Ала-Тоо стоять скелі Джети-Огуз — прямовисні урвища з червоного конгломерату, що обрисами нібито нагадують сім биків; це охоронна пам'ятка природи й один із найвідоміших краєвидів Киргизстану. Західніше південний берег Іссик-Куля сухіший і тихіший за північний: села, сади й пляжі під високою стіною Терскей Ала-Тоо, вершини якого здіймаються понад 4500 м. Біля Барскоона дорога піднімається глибокою долиною в гори. Далі на захід берег перетворюється на край розмитих червоних і вохристих пагорбів, серед яких ущелина Казка, а тоді маршрут перетинає західну частину озера.\n\n*Навігація:* вилітайте з Каракола на південний захід до долини Джети-Огуз на 8500 футах і минайте скелі збоку, тримаючись подалі від вищих гір на півдні. Далі на захід уздовж південного берега повз Барскоон, Терскей Ала-Тоо ліворуч, а тоді через західну частину озера до Тамчі. Аеропорт «Іссик-Куль»: смуга 3790 м з твердим покриттям, на висоті близько 5400 футів."
+      }
+    },
+    {
+      "from": "UCFL",
+      "to": "UAFC",
+      "via": [
+        {
+          "name": {
+            "en": "Orto-Tokoy Reservoir",
+            "uk": "Орто-Токойське водосховище"
+          },
+          "lat": 42.3056,
+          "lon": 75.9556,
+          "q": "Q7105044"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Kochkor valley and the Dolon pass.** South-west of Tamchy the route leaves Issyk-Kul over a low ridge into the Kochkor valley, known for its shyrdak felt carpets. At the western end of the valley lies the Orto-Tokoy reservoir on the Chuy river. South of the valley the main road climbs over the Dolon pass, about 3,030 m, and descends to Naryn, a long town strung along its river in a deep valley at about 2,000 m, on the road towards the Torugart pass and China. Further south, off the route, stands Tash Rabat, a stone caravanserai with a domed hall, usually dated to the 15th century.\n\n*Navigation:* depart Tamchy to the south-west over the ridge into the Kochkor valley and pass the Orto-Tokoy reservoir, then turn south-east and follow the main road over the Dolon pass — 12,500 ft is a safe altitude over the ridges. Descend into the Naryn valley; the airfield lies at about 6,900 ft: 2,144 m paved, so high-elevation take-off and landing performance applies.",
+        "uk": "**Етап 10 — Кочкорська долина й перевал Долон.** На південний захід від Тамчі маршрут залишає Іссик-Куль через невисоку гряду й виходить у Кочкорську долину, відому повстяними килимами ширдак. На західному краю долини лежить Орто-Токойське водосховище на річці Чу. На південь від долини головна дорога піднімається на перевал Долон, близько 3030 м, і спускається до Нарина — довгого міста, що тягнеться вздовж річки в глибокій долині на висоті близько 2000 м, на дорозі до перевалу Торугарт і Китаю. Південніше, осторонь маршруту, стоїть Таш-Рабат — кам'яний караван-сарай із купольною залою, якого зазвичай датують XV століттям.\n\n*Навігація:* вилітайте з Тамчі на південний захід через гряду в Кочкорську долину й пройдіть Орто-Токойське водосховище, потім поверніть на південний схід і йдіть уздовж головної дороги через перевал Долон — безпечна висота над хребтами 12 500 футів. Знижуйтеся в долину Нарина; аеродром лежить на висоті близько 6900 футів: смуга 2144 м з твердим покриттям, тож враховуйте характеристики злету й посадки на високогір'ї."
+      }
+    },
+    {
+      "from": "UAFC",
+      "to": "UAFO",
+      "via": [
+        {
+          "name": {
+            "en": "Kazarman on the Naryn",
+            "uk": "Казарман на Нарині"
+          },
+          "lat": 41.4,
+          "lon": 74.05
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Down the Naryn and over the Fergana Range.** West of Naryn the river, the main headwater of the Syr Darya, winds through a long series of gorges and basins between high, bare ranges. At Kazarman the valley widens around a small town that is often cut off by snow in winter. High in the Fergana Range south of it lies Saimaluu-Tash, one of the largest collections of rock carvings in Central Asia. Beyond the range the land drops steeply into the Fergana Valley at Jalal-Abad, a town known for its mineral springs at the foot of the mountains, while the great walnut forests of Arslanbob grow in the valleys to the north. From there it is a short way south-east to Osh.\n\n*Navigation:* climb out of Naryn and follow the Naryn valley west at 11,500 ft; the ridges on either side rise above 4,000 m. At Kazarman climb to at least 13,500 ft and cross the Fergana Range towards Jalal-Abad, then descend over the valley to Osh: 3,210 m paved, at about 2,900 ft. At about 170 NM this is the longest leg of the tour, over country with no airfields: plan the fuel and fly early, before the afternoon cloud builds.",
+        "uk": "**Етап 11 — Униз Нарином і через Ферганський хребет.** На захід від Нарина річка — головна витока Сирдар'ї — в'ється довгою низкою ущелин і улоговин між високими голими хребтами. Біля Казармана долина розширюється довкола невеликого селища, яке взимку часто відрізають снігові замети. Високо у Ферганському хребті на південь від нього лежить Саймалуу-Таш — одне з найбільших скупчень наскельних малюнків у Центральній Азії. За хребтом земля круто спадає до Ферганської долини біля Джалал-Абада — міста, відомого мінеральними джерелами біля підніжжя гір, а в долинах на північ ростуть великі горіхові ліси Арсланбоба. Звідти до Оша недалеко на південний схід.\n\n*Навігація:* наберіть висоту над Нарином і йдіть долиною Нарина на захід на 11 500 футах; хребти обабіч здіймаються понад 4000 м. Біля Казармана наберіть щонайменше 13 500 футів і перетніть Ферганський хребет у напрямку Джалал-Абада, тоді знижуйтеся над долиною до Оша: смуга 3210 м з твердим покриттям, на висоті близько 2900 футів. Близько 170 морських миль — це найдовший етап туру, над місцевістю без аеродромів: розрахуйте пальне й вилітайте рано, доки по обіді не наросла хмарність."
       }
     },
     {
@@ -54,165 +256,24 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 2 — Sulaiman-Too, Andijan and Namangan.** In the centre of Osh rises Sulaiman-Too, a rocky hill with five peaks, a place of pilgrimage for centuries, with small shrines, caves and petroglyphs on its slopes; in 2009 it became Kyrgyzstan's first UNESCO World Heritage Site. North-west of Osh the route crosses into Uzbekistan and the densely farmed heart of the Fergana Valley, a patchwork of cotton fields, orchards and canals. Andijan is the birthplace of Babur, who later founded the Mughal Empire in India. In antiquity the valley was known to Han China as Dayuan, the land of the prized \"heavenly horses\". Namangan lies on the northern side of the Syr Darya.\n\n*Navigation:* circle Sulaiman-Too at 1,500 ft above the city, then head north-west across the border into Uzbekistan — file the crossing in advance. Low pass at Andijan, then west over cotton fields and canals to Namangan. Cruise 4,000 ft. Namangan has a long paved runway west of the city.",
-        "uk": "**Етап 2 — Сулайман-Тоо, Андижан і Наманган.** У центрі Оша здіймається Сулайман-Тоо — скеляста гора з п'ятьма вершинами, століттями місце прощі, з невеликими святинями, печерами й петрогліфами на схилах; 2009 року вона стала першим в Киргизстані об'єктом Світової спадщини ЮНЕСКО. На північний захід від Оша маршрут перетинає кордон Узбекистану й заходить у густо оброблене серце Ферганської долини — мозаїку бавовняних полів, садів і каналів. Андижан — батьківщина Бабура, який згодом заснував імперію Великих Моголів в Індії. У давнину ханьський Китай знав долину як Давань — край цінованих «небесних коней». Наманган лежить на північному боці Сирдар'ї.\n\n*Навігація:* опишіть коло над Сулайман-Тоо на висоті 1500 футів над містом, далі на північний захід через кордон з Узбекистаном — переліт погодьте заздалегідь. Проліт над Андижаном, потім на захід над бавовняними полями й каналами до Намангана. Крейсерська висота 4000 футів. У Намангані довга бетонна смуга на захід від міста."
+        "en": "**Leg 12 — Sulaiman-Too, Andijan and Namangan.** In the centre of Osh rises Sulaiman-Too, a rocky hill with five peaks, a place of pilgrimage for centuries, with small shrines, caves and petroglyphs on its slopes; in 2009 it became Kyrgyzstan's first UNESCO World Heritage Site. North-west of Osh the route crosses into Uzbekistan and the densely farmed heart of the Fergana Valley, a patchwork of cotton fields, orchards and canals. Andijan is the birthplace of Babur, who later founded the Mughal Empire in India. In antiquity the valley was known to Han China as Dayuan, the land of the prized \"heavenly horses\". Namangan lies on the northern side of the Syr Darya.\n\n*Navigation:* circle Sulaiman-Too at 1,500 ft above the city, then head north-west across the border into Uzbekistan — file the crossing in advance. Low pass at Andijan, then west over cotton fields and canals to Namangan. Cruise 4,000 ft. Namangan has a long paved runway west of the city.",
+        "uk": "**Етап 12 — Сулайман-Тоо, Андижан і Наманган.** У центрі Оша здіймається Сулайман-Тоо — скеляста гора з п'ятьма вершинами, століттями місце прощі, з невеликими святинями, печерами й петрогліфами на схилах; 2009 року вона стала першим в Киргизстані об'єктом Світової спадщини ЮНЕСКО. На північний захід від Оша маршрут перетинає кордон Узбекистану й заходить у густо оброблене серце Ферганської долини — мозаїку бавовняних полів, садів і каналів. Андижан — батьківщина Бабура, який згодом заснував імперію Великих Моголів в Індії. У давнину ханьський Китай знав долину як Давань — край цінованих «небесних коней». Наманган лежить на північному боці Сирдар'ї.\n\n*Навігація:* опишіть коло над Сулайман-Тоо на висоті 1500 футів над містом, далі на північний захід через кордон з Узбекистаном — переліт погодьте заздалегідь. Проліт над Андижаном, потім на захід над бавовняними полями й каналами до Намангана. Крейсерська висота 4000 футів. У Намангані довга бетонна смуга на захід від міста."
       }
     },
     {
       "from": "UTFN",
-      "to": "UA66",
+      "to": "UAFB",
       "via": [
         {
-          "name": {
-            "en": "Greater Chimgan",
-            "uk": "Великий Чимган"
-          },
-          "lat": 41.4944,
-          "lon": 70.0578,
-          "q": "Q18755528"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 3 — Out of the valley to Chimgan and Charvak.** The Fergana Valley is closed on three sides by mountains, and the main road to Tashkent leaves it over the Kamchik pass through the Kurama range. West of Namangan the route climbs over these ridges towards the western end of the Chatkal range. Greater Chimgan, about 3,300 m, is a bare summit above the turquoise Charvak reservoir, a popular resort area for Tashkent for skiing in winter and hiking in summer. Beyond it the mountains fall away to the valley of the Chirchik river and the oasis around Tashkent, known in antiquity as Chach. Chirchik is an industrial town on the river north-east of the capital.\n\n*Navigation:* climb early. Head west from Namangan along the northern edge of the valley, then cross the Kurama and Chatkal ridges towards Greater Chimgan; at least 11,500 ft is needed over the high ground, or follow the Kamchik pass road lower in good weather. Pass beside Chimgan, descend over the Charvak lake and land at Chirchik.",
-        "uk": "**Етап 3 — З долини до Чимгана й Чарвака.** Ферганську долину з трьох боків замикають гори, і головна дорога до Ташкента виходить із неї через перевал Камчик у Кураминському хребті. На захід від Намангана маршрут піднімається над цими гребенями до західного краю Чаткальського хребта. Великий Чимган заввишки близько 3300 м — гола вершина над бірюзовим Чарвацьким водосховищем, улюбленим місцем відпочинку ташкентців: узимку тут катаються на лижах, улітку ходять у гори. За ним гори спускаються до долини річки Чирчик і оазису довкола Ташкента, який у давнину звався Чач. Чирчик — промислове місто на річці на північний схід від столиці.\n\n*Навігація:* набирайте висоту завчасно. Курс на захід від Намангана вздовж північного краю долини, далі через Кураминський і Чаткальський хребти до Великого Чимгана; над високогір'ям потрібно щонайменше 11 500 футів, а в добру погоду можна йти нижче вздовж дороги через Камчик. Пройдіть поруч із Чимганом, знижуйтеся над Чарваком і сідайте в Чирчику."
-      }
-    },
-    {
-      "from": "UA66",
-      "to": "UAII",
-      "via": [
-        {
-          "name": {
-            "en": "Sayram-Ugam National Park",
-            "uk": "Саїрам-Угамський національний парк"
-          },
-          "lat": 41.95,
-          "lon": 70.05,
-          "q": "Q4405258"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 4 — The Ugam range to Shymkent.** North-east of Chirchik the route follows the foothills of the Ugam range, on the Kazakh side of the border part of the Sayram-Ugam National Park, with juniper slopes, walnut and apple woods in the valleys and wild tulips in spring. The high ridges stay on the right. North-west of the park the land falls to the plain of the Arys and Syr Darya basin. Shymkent, one of the largest cities of Kazakhstan, lies on this plain; just east of it is Sayram, the old town of Isfijab, one of the oldest settlements of southern Kazakhstan and a stop on the caravan routes between the oases and the steppe.\n\n*Navigation:* from Chirchik fly north-east over the foothills to the edge of the Sayram-Ugam park, keeping the high ridges on your right, then turn north-west down into the plain to Shymkent. You cross into Kazakhstan on the way — arrange it beforehand. Cruise 6,500 ft over the hills, 1,500 ft AGL minimum over the city.",
-        "uk": "**Етап 4 — Угамський хребет до Шимкента.** На північний схід від Чирчика маршрут іде передгір'ями Угамського хребта, казахстанська частина якого входить до Саїрам-Угамського національного парку: ялівцеві схили, горіхові та яблуневі ліси в долинах і дикі тюльпани навесні. Високі гребені лишаються праворуч. На північний захід від парку земля спускається до рівнини басейну Арису й Сирдар'ї. Шимкент, одне з найбільших міст Казахстану, лежить на цій рівнині; одразу на схід від нього — Сайрам, давній Іспіджаб, одне з найстаріших поселень півдня Казахстану й зупинка на караванних шляхах між оазисами та степом.\n\n*Навігація:* від Чирчика на північний схід над передгір'ям до краю Саїрам-Угамського парку, тримаючи високі хребти праворуч, потім на північний захід униз, на рівнину, до Шимкента. Дорогою ви перетинаєте кордон Казахстану — погодьте це заздалегідь. Крейсерська висота 6500 футів над пагорбами, над містом не нижче 1500 футів над землею."
-      }
-    },
-    {
-      "from": "UAII",
-      "to": "UADD",
-      "via": [
-        {
-          "name": {
-            "en": "Lake Bilikol",
-            "uk": "Озеро Біліколь"
-          },
-          "lat": 43.0457,
-          "lon": 70.7092,
-          "q": "Q16445833"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 5 — Lake Bilikol and Taraz.** North-east of Shymkent the route crosses rolling steppe and farmland, with the low Karatau hills to the north. Bilikol, a shallow lake fringed with reeds, is a resting place for migrating water birds on the edge of the steppe. East of it the railway and the highway lead along the foot of the mountains to Taraz on the Talas river, one of the oldest cities of Kazakhstan and a trading town on the Silk Road. In 751, near the Talas river, an Abbasid army defeated a Tang Chinese army; according to tradition, Chinese prisoners taken in the battle brought paper-making to Samarkand.\n\n*Navigation:* fly north-east from Shymkent over the rolling steppe with the Karatau hills on your left, find Bilikol lake, then turn east along the railway and the highway to Taraz. Cruise 4,500 ft. Taraz airport lies south-west of the city with a long paved runway; the Kyrgyz Alatau rises sharply to the south.",
-        "uk": "**Етап 5 — Озеро Біліколь і Тараз.** На північний схід від Шимкента маршрут перетинає хвилястий степ і поля, а на півночі тягнуться невисокі гори Каратау. Біліколь — мілке озеро в облямівці очеретів, місце відпочинку перелітних водоплавних птахів на краю степу. На схід від нього залізниця й траса ведуть підніжжям гір до Тараза на річці Талас — одного з найдавніших міст Казахстану й торговельного міста на Шовковому шляху. 751 року біля річки Талас аббасидське військо розбило китайське військо династії Тан; за переказом, саме полонені китайці з цієї битви принесли до Самарканда мистецтво виготовлення паперу.\n\n*Навігація:* на північний схід від Шимкента над хвилястим степом, пагорби Каратау ліворуч; знайдіть озеро Біліколь, потім на схід уздовж залізниці й траси до Тараза. Крейсерська висота 4500 футів. Аеропорт Тараза — на південний захід від міста, з довгою бетонною смугою; на півдні круто здіймається Киргизький Алатау."
-      }
-    },
-    {
-      "from": "UADD",
-      "to": "UA36",
-      "via": [
-        {
-          "name": {
-            "en": "Kyrgyz Alatau",
-            "uk": "Киргизький хребет"
-          },
-          "lat": 42.9173,
-          "lon": 71.4992,
-          "q": "Q1116019"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 6 — Along the Kyrgyz Alatau.** East of Taraz the route runs along the northern foot of the Kyrgyz Alatau, a long wall of snow-capped peaks rising to more than 4,000 m that stays on the right for the whole leg. Below lies easy country: farmland watered by mountain streams, villages lined with poplars, and the railway and highway that follow the line of the old caravan road. Many small medieval town sites have been found along this stretch of the Silk Road. Lugovoy, a village with a long paved runway, lies near the eastern end of the leg, a short way north of the Chuy river and the Kyrgyz border.\n\n*Navigation:* climb out of Taraz and turn east, keeping the Kyrgyz Alatau about ten miles to your right. Follow the highway and the railway through the farmland to Lugovoy. Cruise 4,000 ft and stay north of the foothills, where the terrain rises fast. Lugovoy is a quiet field with a long paved runway; the border with Kyrgyzstan lies just south of it.",
-        "uk": "**Етап 6 — Уздовж Киргизького Алатау.** На схід від Тараза маршрут іде північним підніжжям Киргизького Алатау — довгої стіни засніжених вершин заввишки понад 4000 м, яка весь етап лишається праворуч. Унизу — легкий край: поля, що їх живлять гірські потоки, села з тополиними алеями, а також залізниця й траса, які повторюють лінію давньої караванної дороги. На цьому відтинку Шовкового шляху знайдено чимало городищ невеликих середньовічних міст. Луговой, селище з довгою бетонною смугою, лежить у східному кінці етапу, трохи на північ від річки Чу й киргизького кордону.\n\n*Навігація:* після зльоту з Тараза поверніть на схід, тримаючи Киргизький Алатау миль за десять праворуч. Ідіть уздовж траси й залізниці над ланами до Луговоя. Крейсерська висота 4000 футів; тримайтеся на північ від передгір'я, де рельєф швидко підіймається. Луговой — тихий аеродром із довгою бетонною смугою; кордон із Киргизстаном проходить одразу на південь."
-      }
-    },
-    {
-      "from": "UA36",
-      "to": "UAFW",
-      "via": [
-        {
-          "airport": "UCFM",
+          "airport": "UT1S",
           "action": "low-pass",
-          "lat": 43.0613,
-          "lon": 74.4775
+          "lat": 40.3584,
+          "lon": 71.7447
         }
       ],
       "briefing": {
-        "en": "**Leg 7 — The Chuy Valley and Bishkek.** East of Lugovoy the Chuy Valley opens wide and green, with fields of wheat and sugar beet, poplar windbreaks and irrigation canals. For much of the way the Chuy river marks the border between Kazakhstan and Kyrgyzstan on the left, and the Kyrgyz Alatau rises on the right. Bishkek, the capital of Kyrgyzstan, spreads along the foot of the mountains, a city of broad tree-lined avenues founded on the site of a 19th-century Kokand fortress. North-west of it lies Manas International Airport, named after the hero of the Kyrgyz epic. Kant, a small town with a military airfield, lies just east of the capital.\n\n*Navigation:* head east from Lugovoy along the Chuy river, crossing back into Kyrgyzstan. Contact Manas well before its zone and fly a low pass if traffic allows, then continue east, passing north of Bishkek, to Kant. Cruise 3,500 ft, at least 1,500 ft AGL over the towns. Kant is a military field — expect a long runway and follow the controller's instructions.",
-        "uk": "**Етап 7 — Чуйська долина й Бішкек.** На схід від Луговоя широко відкривається зелена Чуйська долина з полями пшениці й цукрового буряку, тополиними лісосмугами й зрошувальними каналами. Значну частину шляху річка Чу ліворуч позначає кордон між Казахстаном і Киргизстаном, а праворуч здіймається Киргизький Алатау. Бішкек, столиця Киргизстану, розкинувся біля підніжжя гір — місто широких зелених проспектів, засноване на місці кокандської фортеці XIX століття. На північний захід від нього — міжнародний аеропорт «Манас», названий на честь героя киргизького епосу. Кант, невелике місто з військовим аеродромом, лежить одразу на схід від столиці.\n\n*Навігація:* на схід від Луговоя вздовж Чу, назад у Киргизстан. Вийдіть на зв'язок із Манасом задовго до його зони й, якщо дозволить рух, пройдіть над смугою, далі на схід, на північ від Бішкека, до Канта. Крейсерська висота 3500 футів, над містами не нижче 1500 футів над землею. Кант — військовий аеродром: довга смуга, виконуйте вказівки диспетчера."
-      }
-    },
-    {
-      "from": "UAFW",
-      "to": "UAFC",
-      "via": [
-        {
-          "name": {
-            "en": "Burana Tower",
-            "uk": "Вежа Бурана"
-          },
-          "lat": 42.7464,
-          "lon": 75.2497
-        },
-        {
-          "name": {
-            "en": "Song-Kul Lake",
-            "uk": "Озеро Сон-Куль"
-          },
-          "lat": 41.85,
-          "lon": 75.15,
-          "q": "Q2298945"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 8 — The Burana Tower and Song-Kul.** Near Tokmok, in a field at the eastern end of the Chuy Valley, stands the Burana Tower, the lower part of an 11th-century brick minaret, about 25 m high today. Around it lie the earthworks of a medieval city generally identified with Balasagun, a capital of the Karakhanids, and a collection of carved stone grave figures. South of it the route climbs through the gorges and ridges of the inner Tian Shan. Song-Kul lies at about 3,016 m in a wide basin of grassland where herders bring their horses and set up yurts in summer. Beyond it valleys lead down south-east to Naryn on the Naryn river.\n\n*Navigation:* from Kant fly east to the Burana Tower at 4,000 ft, then turn south and climb steadily through the mountains towards Song-Kul — at least 13,500 ft is needed over the ridges around the lake. Cross the lake, then descend south-east to Naryn. Naryn airfield lies at about 6,900 ft: high-elevation take-off and landing performance applies.",
-        "uk": "**Етап 8 — Вежа Бурана й Сон-Куль.** Біля Токмока, серед поля на східному краю Чуйської долини, стоїть вежа Бурана — нижня частина цегляного мінарету XI століття, нині заввишки близько 25 м. Довкола — вали середньовічного міста, яке зазвичай ототожнюють із Баласагуном, столицею Караханідів, і зібрання різьблених кам'яних надгробних статуй — балбалів. На південь від неї маршрут піднімається ущелинами й хребтами внутрішнього Тянь-Шаню. Сон-Куль лежить на висоті близько 3016 м у широкій трав'янистій улоговині, куди влітку пастухи приганяють коней і ставлять юрти. За ним долини спускаються на південний схід до Нарина на однойменній річці.\n\n*Навігація:* від Канта на схід до вежі Бурана на висоті 4000 футів, потім поверніть на південь і рівно набирайте висоту в горах у напрямку Сон-Куля — над хребтами довкола озера потрібно щонайменше 13 500 футів. Перетніть озеро й знижуйтеся на південний схід до Нарина. Аеродром Нарина лежить на висоті близько 6900 футів: враховуйте характеристики злету й посадки на високогір'ї."
-      }
-    },
-    {
-      "from": "UAFC",
-      "to": "UCFL",
-      "via": [
-        {
-          "name": {
-            "en": "Orto-Tokoy Reservoir",
-            "uk": "Орто-Токойське водосховище"
-          },
-          "lat": 42.3056,
-          "lon": 75.9556,
-          "q": "Q7105044"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 9 — The Dolon pass and the Kochkor valley.** Naryn is a long town strung along its river in a deep valley at about 2,000 m, on the road towards the Torugart pass and China. Further south, off the route, stands Tash Rabat, a stone caravanserai with a domed hall, usually dated to the 15th century. North of Naryn the main road climbs over the Dolon pass, about 3,030 m, and descends to the Kochkor valley, known for its shyrdak felt carpets. At the western end of the valley lies the Orto-Tokoy reservoir on the Chuy river. Beyond the next low ridge the blue of Issyk-Kul appears, with the airport at Tamchy on its northern shore.\n\n*Navigation:* climb out of Naryn and head north over the Dolon pass along the main road — 12,500 ft is a safe altitude over the ridges. Descend into the Kochkor valley, pass the Orto-Tokoy reservoir, then turn north-east to the shore of Issyk-Kul and along it to Issyk-Kul International at Tamchy. Its long runway lies right by the lake at about 5,400 ft.",
-        "uk": "**Етап 9 — Перевал Долон і Кочкорська долина.** Нарин — довге місто, що тягнеться вздовж річки в глибокій долині на висоті близько 2000 м, на дорозі до перевалу Торугарт і Китаю. Південніше, осторонь маршруту, стоїть Таш-Рабат — кам'яний караван-сарай із купольною залою, якого зазвичай датують XV століттям. На північ від Нарина головна дорога піднімається на перевал Долон, близько 3030 м, і спускається до Кочкорської долини, відомої повстяними килимами ширдак. На західному краю долини лежить Орто-Токойське водосховище на річці Чу. За наступною невисокою грядою з'являється синява Іссик-Куля з аеропортом у Тамчі на його північному березі.\n\n*Навігація:* наберіть висоту над Нарином і йдіть на північ через перевал Долон уздовж головної дороги — безпечна висота над хребтами 12 500 футів. Знижуйтеся в Кочкорську долину, пройдіть Орто-Токойське водосховище, потім на північний схід до берега Іссик-Куля й уздовж нього до аеропорту «Іссик-Куль» у Тамчі. Його довга смуга лежить біля самого озера на висоті близько 5400 футів."
-      }
-    },
-    {
-      "from": "UCFL",
-      "to": "UAFP",
-      "via": [
-        {
-          "name": {
-            "en": "Issyk-Kul",
-            "uk": "Іссик-Куль"
-          },
-          "lat": 42.4167,
-          "lon": 77.25,
-          "q": "Q42191"
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 10 — Issyk-Kul to Karakol.** Issyk-Kul, at about 1,607 m, is one of the largest mountain lakes in the world, about 180 km long, between the Kungey Alatau to the north and the Terskey Alatau to the south. Its name means \"warm lake\": because of its depth and slightly salty water it never freezes. Near Cholpon-Ata on the northern shore lies a large field of ancient petroglyphs, and archaeologists have found remains of submerged settlements in the lake. Karakol, at the eastern end, is a town of wooden houses and an old Russian Orthodox church. The explorer Nikolai Przhevalsky died here in 1888 at the start of his fifth Central Asian expedition and is buried on the lake shore nearby.\n\n*Navigation:* fly out over the middle of the lake and follow it east, with the Kungey Alatau on your left and the Terskey Alatau on your right — stay over or near the water, where the air is smoothest. Cruise 7,500 ft. At the eastern shore turn towards Karakol; the airfield lies north of the town at about 5,500 ft with mountains close by.",
-        "uk": "**Етап 10 — Іссик-Куль до Каракола.** Іссик-Куль на висоті близько 1607 м — одне з найбільших гірських озер світу, завдовжки близько 180 км, між Кюнгей-Алатау на півночі й Терскей-Алатау на півдні. Його назва означає «тепле озеро»: завдяки глибині й трохи солонуватій воді воно ніколи не замерзає. Біля Чолпон-Ати на північному березі лежить велике поле давніх петрогліфів, а в самому озері археологи знаходили рештки затоплених поселень. Каракол у східному кінці озера — містечко дерев'яних будинків зі старою православною церквою. Тут 1888 року, на початку своєї п'ятої центральноазійської експедиції, помер дослідник Микола Пржевальський; його поховано неподалік, на березі озера.\n\n*Навігація:* вийдіть на середину озера й ідіть уздовж нього на схід: Кюнгей-Алатау ліворуч, Терскей-Алатау праворуч; тримайтеся над водою або поряд, там повітря найспокійніше. Крейсерська висота 7500 футів. Біля східного берега поверніть на Каракол; аеродром лежить на північ від міста на висоті близько 5500 футів, гори зовсім поруч."
+        "en": "**Leg 13 — Fergana, Margilan and back to Batken.** South of Namangan the route crosses the Syr Darya and the broad, irrigated floor of the Fergana Valley, a patchwork of cotton fields, orchards and canals. The city of Fergana was founded in the 1870s as a Russian garrison town; next to it lies Margilan, an old silk town that still weaves the brightly coloured ikat cloth sold in bazaars across the valley. South-west of Fergana the land rises towards the southern rim of the valley and the Turkestan range, and the route crosses back into Kyrgyzstan to Batken and its apricot orchards, where the loop began.\n\n*Navigation:* depart Namangan southbound, cross the Syr Darya and fly a low pass over Fergana airfield, then turn south-west across the valley towards the mountains. Cruise 4,500 ft and file the border crossing into Kyrgyzstan in advance. Batken lies at the foot of the Turkestan range: 1,807 m paved.",
+        "uk": "**Етап 13 — Фергана, Маргілан і назад до Баткена.** На південь від Намангана маршрут перетинає Сирдар'ю й широке зрошуване дно Ферганської долини — клаптики бавовняних полів, садів і каналів. Місто Фергану заснували в 1870-х як російське гарнізонне містечко, а поруч із нею лежить Маргілан — давнє місто шовку, де й досі тчуть яскраву тканину ікат, що продається на базарах по всій долині. На південний захід від Фергани земля підіймається до південного краю долини й Туркестанського хребта, і маршрут повертається до Киргизстану, до Баткена з його абрикосовими садами, звідки почалося коло.\n\n*Навігація:* вилітайте з Намангана на південь, перетніть Сирдар'ю й пройдіть на малій висоті над аеродромом Фергани, потім поверніть на південний захід через долину до гір. Крейсерська висота 4500 футів; переліт кордону до Киргизстану погоджуйте заздалегідь. Баткен лежить біля підніжжя Туркестанського хребта: смуга 1807 м з твердим покриттям."
       }
     }
   ],
@@ -221,6 +282,10 @@
     "https://en.wikipedia.org/wiki/War_of_the_Heavenly_Horses",
     "https://en.wikipedia.org/wiki/Battle_of_Talas",
     "https://en.wikipedia.org/wiki/Burana_Tower",
-    "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+    "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky",
+    "https://en.wikipedia.org/wiki/Khujand",
+    "https://en.wikipedia.org/wiki/Kayrakkum_Reservoir",
+    "https://en.wikipedia.org/wiki/Jeti-%C3%96g%C3%BCz_Rocks",
+    "https://en.wikipedia.org/wiki/Saimaluu_Tash"
   ]
 }

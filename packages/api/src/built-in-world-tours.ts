@@ -12,7 +12,7 @@ import { createHash } from 'node:crypto';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { AircraftClassId, FlightRules, TourLimit, WaypointAction } from '@xtour/core';
+import { AircraftClassId, FlightRules, TourLimit, TourStatus, WaypointAction } from '@xtour/core';
 import type { LnmplnPlan, LnmplnPoint, Tour } from '@xtour/core';
 import type { TourApi } from './tour-api';
 import {
@@ -375,7 +375,10 @@ async function addedByRoute(api: TourApi): Promise<Map<string, string>> {
 
 /**
  * Gives the World VFR tours in the library the texts of this version, where
- * they changed and the pilot has not edited the tour's words.
+ * they changed and the pilot has not edited the tour's words. A tour whose
+ * route changed (0.9.8 made most of them loops) is replaced by the new one,
+ * unless the pilot edited it or has begun flying it: the old one goes to
+ * the trash.
  */
 export async function refreshWorldTourTexts(
   api: TourApi,
@@ -383,25 +386,45 @@ export async function refreshWorldTourTexts(
   markerFile: string,
   language: string,
   previous: ReadonlyMap<string, PreviousTexts>,
+  report?: WorldToursProgressReport,
 ): Promise<WorldTextsRefreshed> {
   const marker: WorldMarker = await readWorldMarker(markerFile);
+  // Those to look at: a long pass (routes replaced) shows its progress like adding does.
+  const pending = tours.filter((tour) => {
+    const record = marker.tours.get(tour.id);
+    return (
+      marker.added.has(tour.id) &&
+      !(record?.shipped === shippedFingerprint(tour) && record.texts !== '')
+    );
+  });
+  let done = 0;
+  let reported: string[] = [];
+  const progress = (finished: boolean): void => {
+    report?.({ done, total: pending.length, added: reported, finished });
+    reported = [];
+  };
+  if (pending.length > 0) progress(false);
   const updated: string[] = [];
   const edited: string[] = [];
   const failed: string[] = [];
   let changed = false;
   let byRoute: Map<string, string> | undefined;
   try {
-    for (const tour of tours) {
-      if (!marker.added.has(tour.id)) continue;
+    for (const tour of pending) {
+      done += 1;
+      if (done % WorldToursBatch === 0) progress(false);
       const record = marker.tours.get(tour.id);
       const current = record?.shipped === shippedFingerprint(tour);
       // Up to date, unless kept as the pilot's: a pass cut short could take
       // the tours it had already written for edited ones.
       if (current && record.texts !== '') continue;
       if (record === undefined) byRoute ??= await addedByRoute(api);
+      const route = routeKey([tour.legs[0]?.from, ...tour.legs.map((leg) => leg.to)]);
       const tourId =
         record?.tourId ??
-        byRoute?.get(routeKey([tour.legs[0]?.from, ...tour.legs.map((leg) => leg.to)]));
+        [route, ...(previous.get(tour.id)?.routes ?? [])]
+          .map((key) => byRoute?.get(key))
+          .find((id) => id !== undefined);
       if (tourId === undefined) continue;
       let saved;
       try {
@@ -422,11 +445,30 @@ export async function refreshWorldTourTexts(
         changed = true;
         continue;
       }
-      try {
-        const texts = await writeTexts(api, tourId, tour, language);
-        marker.tours.set(tour.id, recordOf(tourId, texts, tour));
+      const sameRoute = routeKey(saved.stops.map((stop) => stop.ident)) === route;
+      if (!sameRoute && saved.progress.status !== TourStatus.planned) {
+        // Being flown: the pilot finishes the route as it is.
+        edited.push(tour.id);
+        marker.tours.set(tour.id, { ...recordOf(tourId, '', tour) });
         changed = true;
-        if (!holds) updated.push(tour.id);
+        continue;
+      }
+      try {
+        if (sameRoute) {
+          const texts = await writeTexts(api, tourId, tour, language);
+          marker.tours.set(tour.id, recordOf(tourId, texts, tour));
+        } else {
+          const added = await addOne(api, tour, language);
+          marker.tours.set(tour.id, recordOf(added.id, added.texts, tour));
+          changed = true;
+          if (saved.favorite) await api.updateTour({ id: added.id, favorite: true });
+          await api.removeTour({ id: tourId });
+        }
+        changed = true;
+        if (!holds || !sameRoute) {
+          updated.push(tour.id);
+          reported.push(tour.id);
+        }
       } catch {
         failed.push(tour.id); // Its file busy (an antivirus scan): the next start tries again.
       }
@@ -434,6 +476,7 @@ export async function refreshWorldTourTexts(
   } finally {
     // Even after an error, what was written is remembered.
     if (changed) await writeWorldMarker(markerFile, marker);
+    if (pending.length > 0) progress(true);
   }
   return { updated, edited, failed };
 }

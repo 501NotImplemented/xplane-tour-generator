@@ -86,6 +86,8 @@ export function textFingerprint(tour: Tour): string {
 export interface PreviousTexts {
   readonly titles: readonly string[];
   readonly summaries: readonly string[];
+  /** Its airports in order, space-separated, as it shipped then: to find it in the library. */
+  readonly routes?: readonly string[];
 }
 
 /** Reads the texts of earlier versions (previous/*.json): the tour's id to its texts. */

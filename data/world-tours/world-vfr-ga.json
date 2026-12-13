@@ -1,19 +1,19 @@
 {
   "id": "world-vfr-ga",
-  "countries": ["GA"],
+  "countries": ["GA", "GQ"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Gabon: Rainforest, Savanna and the Atlantic Coast",
-    "uk": "Габон: дощовий ліс, савана й атлантичне узбережжя"
+    "en": "Gabon Loop: Rainforest, Savanna and the Atlantic Coast",
+    "uk": "Коло Габоном: дощовий ліс, савана й атлантичне узбережжя"
   },
   "summary": {
-    "en": "Twelve legs from Bitam to Libreville: north to south through the rainforest past the Kongou Falls, the savannas of the Haut-Ogooué and the manganese hills of Moanda, the Chaillu mountains, then back north along the coast past Loango, Cape Lopez and Albert Schweitzer's Lambaréné.",
-    "uk": "Дванадцять етапів від Бітама до Лібревіля: з півночі на південь крізь дощовий ліс повз водоспад Конгу, савани Верхнього Огове й марганцеві пагорби Моанди, гори Шайю, а тоді на північ уздовж узбережжя повз Лоанго, мис Лопес і Ламбарене Альберта Швейцера."
+    "en": "Fifteen legs, a loop from Bitam through Gabon: south through the rainforest past the Kongou Falls, the savannas of the Haut-Ogooué and the manganese hills of Moanda, the Chaillu mountains, then north along the coast past Loango, Cape Lopez and Albert Schweitzer's Lambaréné to Libreville, and back over the Crystal Mountains, Bata and Monte Alén in Equatorial Guinea.",
+    "uk": "П'ятнадцять етапів, коло від Бітама Габоном: на південь крізь дощовий ліс повз водоспад Конгу, савани Верхнього Огове й марганцеві пагорби Моанди, гори Шайю, далі на північ уздовж узбережжя повз Лоанго, мис Лопес і Ламбарене Альберта Швейцера до Лібревіля, а назад через Кришталеві гори, Бату й Монте-Ален в Екваторіальній Гвінеї."
   },
   "story": {
-    "en": "This tour makes a long loop around Gabon in twelve legs of light-aircraft flying. Most of the country is equatorial rainforest, and in 2002 thirteen national parks were created at once, covering about a tenth of its territory; the route passes several of them.\n\nIt starts at Bitam near the borders with Cameroon and Equatorial Guinea and runs south through the forests of Woleu-Ntem to Makokou on the Ivindo. Downstream lie the Kongou Falls in Ivindo National Park, a World Heritage Site since 2021. The route then turns south-east into the grassy hills of the Haut-Ogooué and Franceville, founded by Pierre Savorgnan de Brazza in 1880, passes the manganese mines of Moanda near Oklo, where natural nuclear reactors that ran about 1.7 billion years ago were discovered in 1972, and crosses the Chaillu mountains to Mouila and the southern savannas. From Tchibanga and Moukalaba-Doudou, home of western lowland gorillas, it reaches the coast at Gamba and follows it north past the beaches of Loango and Cape Lopez to Port-Gentil, then goes up the Ogooué to Lambaréné and crosses the equator to Libreville.\n\nGabon's aviation history is short and mostly practical: with few roads through the forest, small aircraft and airstrips have long linked its provincial towns. In November 1940, during the fighting between Free French and Vichy forces known as the Battle of Gabon, aircraft of both sides took part in the campaign that ended with the capture of Libreville. Lambaréné is also where Albert Schweitzer opened his hospital in 1913; he received the Nobel Peace Prize for 1952.\n\nExpect hot, humid air, morning mist in the valleys and afternoon thunderstorms, especially in the rainy seasons. Over the forest there are few landmarks and few places to land, so follow rivers and roads and keep a fuel reserve; the first leg passes just inside Equatorial Guinea.",
-    "uk": "Цей тур за дванадцять етапів на легкомоторному літаку описує велику петлю довкола Габону. Більшу частину країни вкриває екваторіальний дощовий ліс, а 2002 року тут одночасно створили тринадцять національних парків — близько десятої частини території; маршрут проходить над кількома з них.\n\nВін починається в Бітамі біля кордонів із Камеруном та Екваторіальною Гвінеєю й іде на південь лісами Волеу-Нтему до Макоку на річці Івіндо. Нижче за течією — водоспад Конгу в Національному парку Івіндо, об'єкті Світової спадщини з 2021 року. Далі маршрут повертає на південний схід, до трав'янистих пагорбів Верхнього Огове й Франсвіля, заснованого П'єром Саворньяном де Бразза 1880 року, минає марганцеві кар'єри Моанди поблизу Окло, де 1972 року відкрили природні ядерні реактори, що працювали близько 1,7 мільярда років тому, і через гори Шайю виходить до Муїли й південних саван. Від Тчібанги й Мукалаба-Дуду, домівки західних рівнинних горил, він досягає узбережжя в Гамбі, іде ним на північ повз пляжі Лоанго й мис Лопес до Порт-Жантіля, потім угору по Огове до Ламбарене й через екватор до Лібревіля.\n\nАвіаційна історія Габону коротка й переважно практична: доріг крізь ліс мало, тож провінційні міста здавна з'єднують невеликі літаки й ґрунтові смуги. У листопаді 1940 року, під час боїв між силами «Вільної Франції» та Віші, відомих як битва за Габон, у кампанії, що завершилася взяттям Лібревіля, брала участь авіація обох сторін. У Ламбарене 1913 року відкрив свою лікарню Альберт Швейцер; Він — лауреат Нобелівської премії миру за 1952 рік.\n\nЧекайте спекотного вологого повітря, ранкового туману в долинах і пообідніх гроз, особливо в сезони дощів. Над лісом мало орієнтирів і майданчиків для посадки, тож тримайтеся річок і доріг і майте запас пального; перший етап ненадовго заходить на територію Екваторіальної Гвінеї."
+    "en": "This tour makes a long loop around Gabon in fifteen legs of light-aircraft flying. Most of the country is equatorial rainforest, and in 2002 thirteen national parks were created at once, covering about a tenth of its territory; the route passes several of them.\n\nIt starts at Bitam near the borders with Cameroon and Equatorial Guinea and runs south through the forests of Woleu-Ntem to Makokou on the Ivindo. Downstream lie the Kongou Falls in Ivindo National Park, a World Heritage Site since 2021. The route then turns south-east into the grassy hills of the Haut-Ogooué and Franceville, founded by Pierre Savorgnan de Brazza in 1880, passes the manganese mines of Moanda near Oklo, where natural nuclear reactors that ran about 1.7 billion years ago were discovered in 1972, and crosses the Chaillu mountains to Mouila and the southern savannas. From Tchibanga and Moukalaba-Doudou, home of western lowland gorillas, it reaches the coast at Gamba and follows it north past the beaches of Loango and Cape Lopez to Port-Gentil, then goes up the Ogooué to Lambaréné and crosses the equator to Libreville. The loop closes through Equatorial Guinea: over the Crystal Mountains to Bata on the coast of Río Muni, past the forested hills of Monte Alén to Mengomeyén and back to Bitam.\n\nGabon's aviation history is short and mostly practical: with few roads through the forest, small aircraft and airstrips have long linked its provincial towns. In November 1940, during the fighting between Free French and Vichy forces known as the Battle of Gabon, aircraft of both sides took part in the campaign that ended with the capture of Libreville. Lambaréné is also where Albert Schweitzer opened his hospital in 1913; he received the Nobel Peace Prize for 1952.\n\nExpect hot, humid air, morning mist in the valleys and afternoon thunderstorms, especially in the rainy seasons. Over the forest there are few landmarks and few places to land, so follow rivers and roads and keep a fuel reserve; the first leg passes just inside Equatorial Guinea, and the last three fly through it.",
+    "uk": "Цей тур за п'ятнадцять етапів на легкомоторному літаку описує велику петлю довкола Габону. Більшу частину країни вкриває екваторіальний дощовий ліс, а 2002 року тут одночасно створили тринадцять національних парків — близько десятої частини території; маршрут проходить над кількома з них.\n\nВін починається в Бітамі біля кордонів із Камеруном та Екваторіальною Гвінеєю й іде на південь лісами Волеу-Нтему до Макоку на річці Івіндо. Нижче за течією — водоспад Конгу в Національному парку Івіндо, об'єкті Світової спадщини з 2021 року. Далі маршрут повертає на південний схід, до трав'янистих пагорбів Верхнього Огове й Франсвіля, заснованого П'єром Саворньяном де Бразза 1880 року, минає марганцеві кар'єри Моанди поблизу Окло, де 1972 року відкрили природні ядерні реактори, що працювали близько 1,7 мільярда років тому, і через гори Шайю виходить до Муїли й південних саван. Від Тчібанги й Мукалаба-Дуду, домівки західних рівнинних горил, він досягає узбережжя в Гамбі, іде ним на північ повз пляжі Лоанго й мис Лопес до Порт-Жантіля, потім угору по Огове до Ламбарене й через екватор до Лібревіля. Коло замикається через Екваторіальну Гвінею: над Кришталевими горами до Бати на узбережжі Ріо-Муні, повз лісисті пагорби Монте-Ален до Менгомеєна й назад до Бітама.\n\nАвіаційна історія Габону коротка й переважно практична: доріг крізь ліс мало, тож провінційні міста здавна з'єднують невеликі літаки й ґрунтові смуги. У листопаді 1940 року, під час боїв між силами «Вільної Франції» та Віші, відомих як битва за Габон, у кампанії, що завершилася взяттям Лібревіля, брала участь авіація обох сторін. У Ламбарене 1913 року відкрив свою лікарню Альберт Швейцер; Він — лауреат Нобелівської премії миру за 1952 рік.\n\nЧекайте спекотного вологого повітря, ранкового туману в долинах і пообідніх гроз, особливо в сезони дощів. Над лісом мало орієнтирів і майданчиків для посадки, тож тримайтеся річок і доріг і майте запас пального; перший етап ненадовго заходить на територію Екваторіальної Гвінеї, а три останні пролягають через неї."
   },
   "legs": [
     {
@@ -239,6 +239,62 @@
       "briefing": {
         "en": "**Leg 12 — The equator, Pongara and the Komo estuary.** North-west of Lambaréné the route crosses rolling forest and, a little north of the town, the equator. It reaches the coast at Pongara National Park, a park of mangroves, coastal forest and beaches on the south shore of the Komo estuary, where leatherback turtles come ashore to nest. Across the estuary lies Libreville, the capital, founded in 1849 as a settlement of freed slaves; its name means \"free town\".\n\n*Navigation:* fly north-west from Lambaréné over forest, cross the equator, and reach the Komo estuary at Pongara Point; then cross the estuary to Libreville. Cruise 2,500 ft, descending to 1,500 ft over the estuary. Léon-Mba International is a busy airport on the coast north of the city, with a long paved runway; follow the tower's instructions.",
         "uk": "**Етап 12 — Екватор, Понгара й естуарій Комо.** На північний захід від Ламбарене маршрут іде над хвилястим лісом і трохи північніше міста перетинає екватор. До узбережжя він виходить у Національному парку Понгара — краї мангрів, прибережного лісу й пляжів на південному березі естуарію Комо, куди виходять відкладати яйця шкірясті черепахи. За естуарієм лежить столиця Лібревіль, заснована 1849 року як поселення звільнених рабів; її назва означає «вільне місто».\n\n*Навігація:* летіть на північний захід від Ламбарене над лісом, перетніть екватор і вийдіть до естуарію Комо біля мису Понгара; потім перетніть естуарій до Лібревіля. Крейсерська висота 2500 футів зі зниженням до 1500 футів над естуарієм. Міжнародний аеропорт Леон-Мба — завантажений аеропорт на узбережжі на північ від міста, з довгою смугою з твердим покриттям; виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "FOOL",
+      "to": "FGBT",
+      "via": [
+        {
+          "name": {
+            "en": "Crystal Mountains National Park",
+            "uk": "Національний парк Кришталеві гори"
+          },
+          "lat": 0.805,
+          "lon": 10.16,
+          "q": "Q5191298"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The Crystal Mountains to Bata.** From Libreville the route heads north-east, away from the coast, over the forest of the Estuaire province. The Crystal Mountains, a range of low, steep hills covered in dense rainforest and often wrapped in mist, became a national park in 2002; botanists count them among the richest places for plants in Central Africa, with a great many orchids and begonias. Beyond them the route turns north across the border into Río Muni, the mainland part of Equatorial Guinea, and reaches the Atlantic again at Bata, the largest city of the country.\n\n*Navigation:* depart Léon-Mba to the north-east and fly over the forest to the Crystal Mountains, passing beside the highest ridges rather than over them, then turn north across the border and follow the rivers down to the coast at Bata. Cruise 4,500 ft; the hills rise to around 3,000 ft and cloud often sits on them. Bata is a controlled airport on the shore north of the city, with a 3,312 m paved runway.",
+        "uk": "**Етап 13 — Кришталеві гори й Бата.** Від Лібревіля маршрут іде на північний схід, геть від узбережжя, над лісами провінції Естуарій. Кришталеві гори — пасмо невисоких крутих пагорбів, укритих густим дощовим лісом і часто оповитих туманом, — 2002 року стали національним парком; ботаніки зараховують їх до найбагатших на рослини місць Центральної Африки, тут дуже багато орхідей і бегоній. За ними маршрут повертає на північ, перетинає кордон із Ріо-Муні, материковою частиною Екваторіальної Гвінеї, і знову виходить до Атлантики біля Бати, найбільшого міста країни.\n\n*Навігація:* вилітайте з Леон-Мба на північний схід і летіть над лісом до Кришталевих гір, оминаючи найвищі гребені збоку, потім повертайте на північ через кордон і йдіть за річками вниз до узбережжя біля Бати. Крейсерська висота 4500 футів; пагорби сягають близько 3000 футів, і на них часто лежать хмари. Бата — контрольований аеропорт на березі на північ від міста, з асфальтовою смугою 3312 м."
+      }
+    },
+    {
+      "from": "FGBT",
+      "to": "XFG0005",
+      "via": [
+        {
+          "name": {
+            "en": "Monte Alén National Park",
+            "uk": "Національний парк Монте-Ален"
+          },
+          "lat": 1.53,
+          "lon": 10.11,
+          "q": "Q6904640"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Monte Alén to Mengomeyén.** Inland from Bata the coastal plain rises into the hills of Monte Alén National Park, the largest protected area of Equatorial Guinea: a block of mountain rainforest crossed by the Wele River, also called the Benito, with its rapids, gorges and waterfalls. Forest elephants, gorillas and chimpanzees live here, and villages are few. East of the park the land opens into rolling forest and farmland around Mengomeyén, where a large modern international airport has been built to serve the planned new city of Ciudad de la Paz.\n\n*Navigation:* fly south-east from Bata over the coastal plain to the hills of Monte Alén, then east along the valley of the Wele to Mengomeyén. Cruise 5,000 ft; the forested ridges of the park rise to over 3,500 ft, so stay clear of cloud on them. The airport at Mengomeyén has a 3,611 m paved runway, far longer than you will need.",
+        "uk": "**Етап 14 — Монте-Ален і Менгомеєн.** У глибині суходолу від Бати прибережна рівнина підіймається в пагорби національного парку Монте-Ален — найбільшої заповідної території Екваторіальної Гвінеї: масиву гірського дощового лісу, який перетинає річка Веле, або Беніто, з порогами, ущелинами й водоспадами. Тут живуть лісові слони, горили й шимпанзе, а сіл мало. На схід від парку земля переходить у хвилясті ліси й поля довкола Менгомеєна, де збудовано великий сучасний міжнародний аеропорт для запланованого нового міста Сьюдад-де-ла-Пас.\n\n*Навігація:* летіть від Бати на південний схід над прибережною рівниною до пагорбів Монте-Ален, далі на схід долиною Веле до Менгомеєна. Крейсерська висота 5000 футів; лісисті гребені парку здіймаються понад 3500 футів, тож тримайтеся подалі від хмар над ними. Аеропорт Менгомеєна має асфальтову смугу 3611 м — набагато довшу, ніж вам знадобиться."
+      }
+    },
+    {
+      "from": "XFG0005",
+      "to": "FOOB",
+      "via": [
+        {
+          "name": {
+            "en": "Ebebiyín",
+            "uk": "Ебебіїн"
+          },
+          "lat": 2.151,
+          "lon": 11.335
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Ebebiyín and back to Bitam.** North-east of Mengomeyén the route flies over forest, cocoa plantations and villages strung along red roads to Ebebiyín, a town in the north-eastern corner of Equatorial Guinea, close to the point where its borders with Gabon and Cameroon meet. From the air it is a patch of tin roofs in a wide clearing, with the forest of three countries closing in around it. A few minutes to the south-east, back in Gabon, the loop closes at Bitam, where the tour began.\n\n*Navigation:* fly north-east from Mengomeyén over the forest to Ebebiyín, keeping well clear of Cameroon to the north, then turn south-east to Bitam. Cruise 2,500 ft over the forest and at least 1,500 ft above the towns. Bitam has a 1,708 m unpaved runway; after rain the surface may be soft.",
+        "uk": "**Етап 15 — Ебебіїн і назад до Бітама.** На північний схід від Менгомеєна маршрут іде над лісом, какаовими плантаціями й селами, нанизаними на червоні дороги, до Ебебіїна — міста в північно-східному куті Екваторіальної Гвінеї, неподалік точки, де сходяться її кордони з Габоном і Камеруном. З повітря це пляма бляшаних дахів на широкій галявині, а довкола змикається ліс трьох країн. За кілька хвилин на південний схід, уже в Габоні, коло замикається в Бітамі, звідки тур почався.\n\n*Навігація:* летіть від Менгомеєна на північний схід над лісом до Ебебіїна, тримаючись подалі від Камеруну на півночі, потім повертайте на південний схід до Бітама. Крейсерська висота 2500 футів над лісом і щонайменше 1500 футів над містами. У Бітамі ґрунтова смуга довжиною 1708 м; після дощу поверхня може бути м'якою."
       }
     }
   ],
