@@ -1,20 +1,20 @@
 {
   "id": "world-vfr-pe-andes",
-  "countries": ["PE", "BO"],
+  "countries": ["PE", "BO", "CL"],
   "coversWithoutStop": [],
   "aircraftClass": "stol",
   "oceanic": false,
   "title": {
-    "en": "Andes of Peru and Bolivia: Cusco, the Sacred Valley and Lake Titicaca",
-    "uk": "Анди Перу й Болівії: Куско, Священна долина й озеро Тітікака"
+    "en": "Andes of Peru and Bolivia: A Loop via Cusco, Lake Titicaca, Potosí and the Nazca Coast",
+    "uk": "Анди Перу й Болівії: коло через Куско, Тітікаку, Потосі й узбережжя Наски"
   },
   "summary": {
-    "en": "Fourteen high-altitude legs from Lima over the Andes to Sucre: the Mantaro valley, Ayacucho, the last Inca refuge of Vilcabamba, Machu Picchu and the Sacred Valley, Cusco, Lake Titicaca, Tiwanaku, the Salar de Uyuni and Potosí.",
-    "uk": "Чотирнадцять високогірних етапів від Ліми через Анди до Сукре: долина Мантаро, Аякучо, останній притулок інків Вількабамба, Мачу-Пікчу й Священна долина, Куско, озеро Тітікака, Тіуанако, солончак Уюні й Потосі."
+    "en": "Twenty-five legs, a loop from Lima: over the Andes past Ayacucho, Vilcabamba, Machu Picchu and Cusco to Lake Titicaca, Tiwanaku, the Salar de Uyuni, Potosí and Sucre, then back by Toro Toro, Cochabamba, Sajama and Lauca down to Arica and along the desert coast past Arequipa, the Nazca Lines and Paracas.",
+    "uk": "Двадцять п'ять етапів, коло з Ліми: через Анди повз Аякучо, Вількабамбу, Мачу-Пікчу й Куско до озера Тітікака, Тіуанако, солончака Уюні, Потосі й Сукре, а назад через Торо-Торо, Кочабамбу, Сахаму й Лауку вниз до Арики та пустельним узбережжям повз Арекіпу, лінії Наски й Паракас."
   },
   "story": {
-    "en": "This tour climbs from the Pacific coast at Lima onto the roof of South America and stays there for fourteen legs, following the old Inca heartland south-east through Peru into Bolivia. Most airfields on the way lie between 9,000 and 13,000 ft, so it is written for a STOL aircraft with a turbocharged engine and oxygen.\n\nThe first legs cross the Western Cordillera to Jauja and follow the Mantaro valley to Ayacucho, then drop to the jungle river of Kiteni past the ruins of Espíritu Pampa, the last refuge of the Inca state of Vilcabamba. Up the Urubamba you reach Machu Picchu, Ollantaytambo and Pisac in the Sacred Valley, and Cusco, the Inca capital. The route then follows the old road to Puno past Raqchi and the funerary towers of Sillustani, crosses Lake Titicaca over the reed islands of the Uros, Taquile and the Isla del Sol, and enters Bolivia at Copacabana. Beyond Tiwanaku and La Paz come the lakes of Oruro, the white Salar de Uyuni, the silver mountain of Potosí and the colonial city of Sucre.\n\nThe aviation history of these mountains is one of daring. The tour starts at Las Palmas in Lima, the field from which Alejandro Velasco Astete took off in August 1925 and flew a biplane across the Andes to Cusco; a month later, on 28 September 1925, he was killed trying to land at Puno among the crowd that had come to see him, and Cusco's airport bears his name. Two Peruvian pilots also wrote the history of the Alps: Jorge Chávez made the first flight over them in 1910, and Juan Bielovucic completed the same Simplon crossing safely in January 1913. In Bolivia, Lloyd Aéreo Boliviano, founded in 1925, began flying on 24 September of that year between Cochabamba and Santa Cruz with a Junkers F 13, one of the first airlines of South America.\n\nPlan every leg for thin air: long take-off runs, reduced climb, strong afternoon winds and building cumulus over the ridges. Fly in the morning and keep mountains to the side, never ahead.",
-    "uk": "Цей тур піднімається від тихоокеанського узбережжя в Лімі на дах Південної Америки й лишається там чотирнадцять етапів, ідучи старим серцем держави інків на південний схід через Перу до Болівії. Більшість аеродромів на шляху лежать на висоті від 9000 до 13 000 футів, тож тур розраховано на STOL-літак із турбонаддувом і кисневим обладнанням.\n\nПерші етапи перетинають Західну Кордильєру до Хаухи й ідуть долиною Мантаро до Аякучо, а тоді спускаються до джунглевої річки біля Кітені повз руїни Еспіріту-Пампа — останнього притулку інкської держави Вількабамба. Угору долиною Урубамби ви долетите до Мачу-Пікчу, Ольянтайтамбо й Пісака у Священній долині та до Куско, столиці інків. Далі маршрут іде старим шляхом на Пуно повз Ракчі й поховальні вежі Сільюстані, перетинає озеро Тітікака над очеретяними островами урос, Такіле й островом Сонця та входить у Болівію в Копакабані. За Тіуанако й Ла-Пасом ідуть озера Оруро, білий солончак Уюні, срібна гора Потосі й колоніальне місто Сукре.\n\nІсторія авіації в цих горах — історія відваги. Тур починається з Лас-Пальмас у Лімі: з цього поля в серпні 1925 року злетів Алехандро Веласко Астете й перелетів на біплані через Анди до Куско. Через місяць, 28 вересня 1925 року, він загинув, намагаючись сісти в Пуно серед натовпу, що зібрався його побачити; аеропорт Куско носить його ім'я. Двоє перуанських льотчиків вписали себе і в історію Альп: Хорхе Чавес у 1910 році першим перелетів через них, а Хуан Бєловучич у січні 1913 року благополучно повторив той самий переліт через Сімплон. У Болівії компанія Lloyd Aéreo Boliviano, заснована 1925 року, почала польоти 24 вересня того ж року між Кочабамбою й Санта-Крусом на «Юнкерсі» F 13 — це одна з перших авіакомпаній Південної Америки.\n\nПлануйте кожен етап з огляду на розріджене повітря: довгий розбіг, слабкий набір висоти, сильний вітер після полудня й купчасті хмари над хребтами. Літайте зранку й тримайте гори збоку, а не попереду."
+    "en": "This tour climbs from the Pacific coast at Lima onto the roof of South America, follows the old Inca heartland south-east through Peru into Bolivia and returns to Lima along the desert coast, in twenty-five legs. Most airfields in the mountains lie between 8,000 and 13,500 ft, so it is written for a STOL aircraft with a turbocharged engine and oxygen.\n\nThe first legs cross the Western Cordillera to Jauja and Ayacucho, then drop to the jungle river of Kiteni past Espíritu Pampa, the last refuge of the Inca state of Vilcabamba. Up the Urubamba lie Machu Picchu, the Sacred Valley and Cusco. The route follows the old road to Puno, crosses Lake Titicaca past the Uros, Taquile and the Isla del Sol into Bolivia, and goes on past Tiwanaku, the lakes of Oruro and the Salar de Uyuni to Potosí and Sucre. The way back passes the dinosaur tracks of Toro Toro and Cochabamba, crosses the Altiplano past Sajama and the Lauca volcanoes and descends to the Pacific at Arica in Chile. From there it follows the coast of Peru north past Arequipa, the petroglyphs of Toro Muerto, the Nazca Lines and Paracas to Lima.\n\nThe aviation history of these mountains is one of daring. From Las Palmas in Lima, where the tour starts and ends, Alejandro Velasco Astete flew a biplane across the Andes to Cusco in August 1925; a month later he was killed landing at Puno, and Cusco's airport bears his name. Jorge Chávez made the first flight over the Alps in 1910. Lloyd Aéreo Boliviano, founded in Cochabamba in 1925, began flying that September between Cochabamba and Santa Cruz with a Junkers F 13, one of the first airlines of South America. The Nazca Lines are best seen from the air, and sightseeing flights have long been the usual way to see them.\n\nPlan every mountain leg for thin air: long take-off runs, reduced climb, strong afternoon winds and building cumulus. On the coast expect haze and low cloud, the garúa, in winter. Fly in the morning and keep mountains to the side, never ahead.",
+    "uk": "Цей тур піднімається від тихоокеанського узбережжя в Лімі на дах Південної Америки, іде старим серцем держави інків на південний схід через Перу до Болівії й повертається до Ліми пустельним узбережжям — усього двадцять п'ять етапів. Більшість гірських аеродромів лежать на висоті від 8000 до 13 500 футів, тож тур розраховано на STOL-літак із турбонаддувом і кисневим обладнанням.\n\nПерші етапи перетинають Західну Кордильєру до Хаухи й Аякучо, а тоді спускаються до джунглевої річки біля Кітені повз Еспіріту-Пампа — останній притулок інкської держави Вількабамба. Угору долиною Урубамби лежать Мачу-Пікчу, Священна долина й Куско. Маршрут іде старим шляхом на Пуно, перетинає озеро Тітікака повз острови урос, Такіле й острів Сонця до Болівії й далі повз Тіуанако, озера Оруро й солончак Уюні до Потосі й Сукре. Назад маршрут минає сліди динозаврів Торо-Торо й Кочабамбу, перетинає Альтіплано повз Сахаму й вулкани Лауки та спускається до Тихого океану в чилійській Ариці. Звідти він іде узбережжям Перу на північ повз Арекіпу, петрогліфи Торо-Муерто, лінії Наски й Паракас до Ліми.\n\nІсторія авіації в цих горах — історія відваги. З Лас-Пальмас у Лімі, де тур починається й закінчується, Алехандро Веласко Астете в серпні 1925 року перелетів на біплані через Анди до Куско; через місяць він загинув під час посадки в Пуно, а аеропорт Куско носить його ім'я. Хорхе Чавес у 1910 році першим перелетів через Альпи. Lloyd Aéreo Boliviano, заснована в Кочабамбі 1925 року, у вересні того ж року почала польоти між Кочабамбою й Санта-Крусом на «Юнкерсі» F 13 — це одна з перших авіакомпаній Південної Америки. Лінії Наски найкраще видно з повітря, і оглядові польоти здавна стали звичним способом їх побачити.\n\nПлануйте кожен гірський етап з огляду на розріджене повітря: довгий розбіг, слабкий набір висоти, сильний вітер після полудня й купчасті хмари. На узбережжі взимку чекайте серпанку й низьких хмар — гаруа. Літайте зранку й тримайте гори збоку, а не попереду."
   },
   "legs": [
     {
@@ -22,13 +22,19 @@
       "to": "SPJJ",
       "via": [
         {
-          "name": { "en": "Cathedral of Lima", "uk": "Кафедральний собор Ліми" },
+          "name": {
+            "en": "Cathedral of Lima",
+            "uk": "Кафедральний собор Ліми"
+          },
           "lat": -12.0465,
           "lon": -77.03,
           "q": "Q2446793"
         },
         {
-          "name": { "en": "Laguna de Paca", "uk": "Лагуна Пака" },
+          "name": {
+            "en": "Laguna de Paca",
+            "uk": "Лагуна Пака"
+          },
           "lat": -11.7297,
           "lon": -75.5067,
           "q": "Q3303737"
@@ -44,12 +50,18 @@
       "to": "SPHO",
       "via": [
         {
-          "name": { "en": "Huancayo", "uk": "Уанкайо" },
+          "name": {
+            "en": "Huancayo",
+            "uk": "Уанкайо"
+          },
           "lat": -12.0651,
           "lon": -75.2049
         },
         {
-          "name": { "en": "Pampa de Quinua", "uk": "Пампа-де-Кінуа" },
+          "name": {
+            "en": "Pampa de Quinua",
+            "uk": "Пампа-де-Кінуа"
+          },
           "lat": -13.0467,
           "lon": -74.1286
         }
@@ -64,7 +76,10 @@
       "to": "SPHY",
       "via": [
         {
-          "name": { "en": "Vilcashuamán", "uk": "Вількасуаман" },
+          "name": {
+            "en": "Vilcashuamán",
+            "uk": "Вількасуаман"
+          },
           "lat": -13.653,
           "lon": -73.953
         }
@@ -79,7 +94,10 @@
       "to": "XSBKI",
       "via": [
         {
-          "name": { "en": "Espíritu Pampa (Vilcabamba)", "uk": "Еспіріту-Пампа (Вількабамба)" },
+          "name": {
+            "en": "Espíritu Pampa (Vilcabamba)",
+            "uk": "Еспіріту-Пампа (Вількабамба)"
+          },
           "lat": -12.904,
           "lon": -73.203
         }
@@ -94,17 +112,26 @@
       "to": "SPZO",
       "via": [
         {
-          "name": { "en": "Machu Picchu", "uk": "Мачу-Пікчу" },
+          "name": {
+            "en": "Machu Picchu",
+            "uk": "Мачу-Пікчу"
+          },
           "lat": -13.1631,
           "lon": -72.545
         },
         {
-          "name": { "en": "Ollantaytambo", "uk": "Ольянтайтамбо" },
+          "name": {
+            "en": "Ollantaytambo",
+            "uk": "Ольянтайтамбо"
+          },
           "lat": -13.2583,
           "lon": -72.2636
         },
         {
-          "name": { "en": "Pisac", "uk": "Пісак" },
+          "name": {
+            "en": "Pisac",
+            "uk": "Пісак"
+          },
           "lat": -13.4175,
           "lon": -71.8467
         }
@@ -119,7 +146,10 @@
       "to": "SPIY",
       "via": [
         {
-          "name": { "en": "Raqchi, Temple of Wiracocha", "uk": "Ракчі, храм Віракочі" },
+          "name": {
+            "en": "Raqchi, Temple of Wiracocha",
+            "uk": "Ракчі, храм Віракочі"
+          },
           "lat": -14.175,
           "lon": -71.367
         }
@@ -134,7 +164,10 @@
       "to": "SPJL",
       "via": [
         {
-          "name": { "en": "Sillustani", "uk": "Сільюстані" },
+          "name": {
+            "en": "Sillustani",
+            "uk": "Сільюстані"
+          },
           "lat": -15.7206,
           "lon": -70.1553
         }
@@ -149,19 +182,28 @@
       "to": "SLCC",
       "via": [
         {
-          "name": { "en": "Uros floating islands", "uk": "Плавучі острови урос" },
+          "name": {
+            "en": "Uros floating islands",
+            "uk": "Плавучі острови урос"
+          },
           "lat": -15.8189,
           "lon": -69.9696,
           "q": "Q2421160"
         },
         {
-          "name": { "en": "Taquile Island", "uk": "Острів Такіле" },
+          "name": {
+            "en": "Taquile Island",
+            "uk": "Острів Такіле"
+          },
           "lat": -15.7772,
           "lon": -69.6842,
           "q": "Q1761551"
         },
         {
-          "name": { "en": "Isla del Sol", "uk": "Острів Сонця" },
+          "name": {
+            "en": "Isla del Sol",
+            "uk": "Острів Сонця"
+          },
           "lat": -16.02,
           "lon": -69.176,
           "q": "Q600282"
@@ -177,12 +219,18 @@
       "to": "SLLJ",
       "via": [
         {
-          "name": { "en": "Strait of Tiquina", "uk": "Протока Тікіна" },
+          "name": {
+            "en": "Strait of Tiquina",
+            "uk": "Протока Тікіна"
+          },
           "lat": -16.215,
           "lon": -68.85
         },
         {
-          "name": { "en": "Gate of the Sun, Tiwanaku", "uk": "Ворота Сонця, Тіуанако" },
+          "name": {
+            "en": "Gate of the Sun, Tiwanaku",
+            "uk": "Ворота Сонця, Тіуанако"
+          },
           "lat": -16.5544,
           "lon": -68.6741,
           "q": "Q2669375"
@@ -198,7 +246,10 @@
       "to": "SLOR",
       "via": [
         {
-          "name": { "en": "Lake Uru Uru", "uk": "Озеро Уру-Уру" },
+          "name": {
+            "en": "Lake Uru Uru",
+            "uk": "Озеро Уру-Уру"
+          },
           "lat": -18.0944,
           "lon": -67.0961,
           "q": "Q1641307"
@@ -214,7 +265,10 @@
       "to": "XSL001K",
       "via": [
         {
-          "name": { "en": "Lake Poopó", "uk": "Озеро Поопо" },
+          "name": {
+            "en": "Lake Poopó",
+            "uk": "Озеро Поопо"
+          },
           "lat": -18.7819,
           "lon": -67.0247,
           "q": "Q464945"
@@ -230,7 +284,10 @@
       "to": "SLUY",
       "via": [
         {
-          "name": { "en": "Salar de Uyuni, eastern edge", "uk": "Солончак Уюні, східний край" },
+          "name": {
+            "en": "Salar de Uyuni, eastern edge",
+            "uk": "Солончак Уюні, східний край"
+          },
           "lat": -20.25,
           "lon": -67.1
         }
@@ -245,7 +302,10 @@
       "to": "SLPO",
       "via": [
         {
-          "name": { "en": "Cerro Rico", "uk": "Серро-Ріко" },
+          "name": {
+            "en": "Cerro Rico",
+            "uk": "Серро-Ріко"
+          },
           "lat": -19.6189,
           "lon": -65.7497,
           "q": "Q1055970"
@@ -261,14 +321,231 @@
       "to": "SLAL",
       "via": [
         {
-          "name": { "en": "Yotala and the Cachimayu valley", "uk": "Йотала й долина Качимаю" },
+          "name": {
+            "en": "Yotala and the Cachimayu valley",
+            "uk": "Йотала й долина Качимаю"
+          },
           "lat": -19.159,
           "lon": -65.264
         }
       ],
       "briefing": {
-        "en": "**Leg 14 — Down to Sucre, the white city.** The last leg descends north-east from the cold heights of Potosí into milder valleys. The road between the two cities winds through deep gorges and farmland, and near Yotala the valleys are green with orchards and old country estates. To the north, on its hills, lies Sucre, the constitutional capital of Bolivia, where independence was declared in 1825; its whitewashed colonial centre is a UNESCO World Heritage Site. The new Alcantarí airport lies in the hills south-east of the city and replaced the old airfield inside Sucre in 2016.\n\n*Navigation:* descend gently north-east from Potosí at 13,500 ft along the road valley to Yotala, staying clear of the ridges either side; Sucre will be visible to the north. Alcantarí airport has a 3,614 m paved runway, lower than Potosí but still above 9,000 ft; winds over the hills can be gusty.",
-        "uk": "**Етап 14 — Униз до Сукре, білого міста.** Останній етап спускається на північний схід із холодних висот Потосі до м'якших долин. Дорога між двома містами в'ється глибокими ущелинами й полями, а біля Йотали долини зеленіють садами й старими сільськими маєтками. На півночі, на своїх пагорбах, лежить Сукре — конституційна столиця Болівії, де 1825 року проголосили незалежність; його побілений колоніальний центр — об'єкт Світової спадщини ЮНЕСКО. Новий аеропорт Алькантарі лежить у пагорбах на південний схід від міста; 2016 року він замінив старий аеродром у самому Сукре.\n\n*Навігація:* плавно знижуйтеся на північний схід від Потосі на висоті 13 500 футів долиною дороги до Йотали, тримаючись подалі від хребтів обабіч; Сукре буде видно на півночі. Аеропорт Алькантарі має бетонну смугу 3614 м — нижче, ніж Потосі, але все одно вище 9000 футів; вітер над пагорбами може бути поривчастим."
+        "en": "**Leg 14 — Down to Sucre, the white city.** This leg descends north-east from the cold heights of Potosí into milder valleys. The road between the two cities winds through deep gorges and farmland, and near Yotala the valleys are green with orchards and old country estates. To the north, on its hills, lies Sucre, the constitutional capital of Bolivia, where independence was declared in 1825; its whitewashed colonial centre is a UNESCO World Heritage Site. The new Alcantarí airport lies in the hills south-east of the city and replaced the old airfield inside Sucre in 2016.\n\n*Navigation:* descend gently north-east from Potosí at 13,500 ft along the road valley to Yotala, staying clear of the ridges either side; Sucre will be visible to the north. Alcantarí airport has a 3,614 m paved runway, lower than Potosí but still above 9,000 ft; winds over the hills can be gusty.",
+        "uk": "**Етап 14 — Униз до Сукре, білого міста.** Цей етап спускається на північний схід із холодних висот Потосі до м'якших долин. Дорога між двома містами в'ється глибокими ущелинами й полями, а біля Йотали долини зеленіють садами й старими сільськими маєтками. На півночі, на своїх пагорбах, лежить Сукре — конституційна столиця Болівії, де 1825 року проголосили незалежність; його побілений колоніальний центр — об'єкт Світової спадщини ЮНЕСКО. Новий аеропорт Алькантарі лежить у пагорбах на південний схід від міста; 2016 року він замінив старий аеродром у самому Сукре.\n\n*Навігація:* плавно знижуйтеся на північний схід від Потосі на висоті 13 500 футів долиною дороги до Йотали, тримаючись подалі від хребтів обабіч; Сукре буде видно на півночі. Аеропорт Алькантарі має бетонну смугу 3614 м — нижче, ніж Потосі, але все одно вище 9000 футів; вітер над пагорбами може бути поривчастим."
+      }
+    },
+    {
+      "from": "SLAL",
+      "to": "SLCB",
+      "via": [
+        {
+          "name": {
+            "en": "Toro Toro National Park",
+            "uk": "Національний парк Торо-Торо"
+          },
+          "lat": -18.1,
+          "lon": -65.7667,
+          "q": "Q592741"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Toro Toro and Cochabamba.** North-west of Sucre the route crosses a broken country of red and ochre ridges, deep valleys and small terraced fields, the eastern ranges of the Andes. In the middle of it lies Toro Toro National Park, where layers of rock tilted on end hold hundreds of dinosaur footprints, along with deep canyons and caves. Beyond it the ranges open into the wide, green valley of Cochabamba, the garden of Bolivia, with maize and orchards around the city. On the San Pedro hill above it stands the Cristo de la Concordia, one of the largest statues of Christ in the world.\n\n*Navigation:* climb out of Sucre to the north-west and fly over the ranges to Toro Toro, then continue north-west into the Cochabamba valley. Cruise 14,500 ft; the ridges reach above 13,000 ft. This is a long leg, about 125 NM, over mountains with few landing places. Cochabamba's Jorge Wilstermann airport has a 3,805 m paved runway at about 8,400 ft; contact approach early.",
+        "uk": "**Етап 15 — Торо-Торо й Кочабамба.** На північний захід від Сукре маршрут перетинає порізаний край червоних і вохристих хребтів, глибоких долин і маленьких терасованих полів — східні пасма Анд. Посеред нього лежить національний парк Торо-Торо, де поставлені сторч пласти скель зберігають сотні слідів динозаврів, а поруч — глибокі каньйони й печери. За ним пасма розступаються в широку зелену долину Кочабамби, сад Болівії, з кукурудзою й садами довкола міста. На пагорбі Сан-Педро над ним стоїть Крісто-де-ла-Конкордія — одна з найбільших статуй Христа у світі.\n\n*Навігація:* набирайте висоту із Сукре на північний захід і летіть над пасмами до Торо-Торо, далі на північний захід у долину Кочабамби. Крейсерська висота 14 500 футів; хребти сягають понад 13 000 футів. Це довгий етап, близько 125 морських миль, над горами з небагатьма місцями для посадки. Аеропорт Хорхе Вільстерман у Кочабамбі має смугу 3805 м з твердим покриттям на висоті близько 8400 футів; заздалегідь зв'яжіться з підходом."
+      }
+    },
+    {
+      "from": "SLCB",
+      "to": "XSL000B",
+      "via": [
+        {
+          "name": {
+            "en": "Cristo de la Concordia",
+            "uk": "Крісто-де-ла-Конкордія"
+          },
+          "lat": -17.3843,
+          "lon": -66.135,
+          "q": "Q259633"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — Over the cordillera to the Altiplano.** Lloyd Aéreo Boliviano, one of the first airlines of South America, was founded in Cochabamba in 1925, and the city's airport is named after Jorge Wilstermann, the first Bolivian commercial pilot. Leaving the valley past the Cristo de la Concordia, the route climbs west over the bare, folded ranges that separate the warm valleys from the high plateau. Beyond them the Altiplano opens out, flat and brown at about 12,000 ft, with the snow-capped peaks of the Western Cordillera far ahead. Intiraymi is a mining airstrip on the plain west of Oruro.\n\n*Navigation:* depart Cochabamba to the east, turn back over the Cristo de la Concordia on its hill and climb west out of the valley. Cross the ranges and descend gently onto the Altiplano. Cruise 15,500 ft over the mountains; use oxygen. Intiraymi has a 3,243 m unpaved runway at about 12,200 ft; expect long take-off and landing runs and strong afternoon winds.",
+        "uk": "**Етап 16 — Через Кордильєру на Альтіплано.** Lloyd Aéreo Boliviano, одну з перших авіакомпаній Південної Америки, заснували в Кочабамбі 1925 року, а аеропорт міста носить ім'я Хорхе Вільстермана, першого болівійського комерційного пілота. Залишаючи долину повз Крісто-де-ла-Конкордію, маршрут піднімається на захід над голими зморщеними пасмами, що відділяють теплі долини від високого плато. За ними відкривається Альтіплано — рівне й буре, на висоті близько 12 000 футів, зі сніговими вершинами Західної Кордильєри далеко попереду. Інтіраймі — гірнича смуга на рівнині на захід від Оруро.\n\n*Навігація:* злітайте з Кочабамби на схід, розверніться над Крісто-де-ла-Конкордією на його пагорбі й набирайте висоту на захід із долини. Перетніть пасма й плавно знижуйтеся на Альтіплано. Крейсерська висота 15 500 футів над горами; користуйтеся киснем. В Інтіраймі ґрунтова смуга 3243 м на висоті близько 12 200 футів; чекайте довгого розбігу й пробігу та сильного вітру після полудня."
+      }
+    },
+    {
+      "from": "XSL000B",
+      "to": "SLCN",
+      "via": [
+        {
+          "name": {
+            "en": "Sajama National Park",
+            "uk": "Національний парк Сахама"
+          },
+          "lat": -18.0833,
+          "lon": -68.9167,
+          "q": "Q1519747"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — Sajama and the western Altiplano.** West of Oruro the Altiplano stretches for a hundred miles of grass, salt flats and adobe villages, crossed by the Desaguadero river on its way from Lake Titicaca to Lake Poopó. Ahead rises Sajama, a lone snow-capped volcano and, at about 6,540 m, the highest mountain in Bolivia. Around it lies Sajama National Park, the first national park of Bolivia, created in 1939; on the mountain's lower slopes grows a forest of queñua trees, among the highest forests in the world. To the west stand the twin cones of the Payachatas on the Chilean border. Charaña lies to the north, a small town on the old railway from La Paz to Arica.\n\n*Navigation:* fly west from Intiraymi over the Altiplano, cross the Desaguadero and pass north of Sajama, well clear of its summit. Then turn north-west to Charaña. Cruise 15,500 ft; use oxygen. This is a long leg over empty country. Charaña has a 2,040 m unpaved runway at about 13,300 ft, among the highest on the tour — check performance carefully.",
+        "uk": "**Етап 17 — Сахама й західне Альтіплано.** На захід від Оруро Альтіплано тягнеться на сотню миль трав, солончаків і глинобитних селищ, перетнутих річкою Десагуадеро на її шляху від Тітікаки до озера Поопо. Попереду здіймається Сахама — самотній засніжений вулкан, найвища гора Болівії, близько 6540 м. Довкола лежить національний парк Сахама, перший у Болівії, створений 1939 року; на нижніх схилах гори росте ліс дерев кеньюа — один із найвисокогірніших лісів світу. На заході на чилійському кордоні стоять конуси-близнюки Паячата. На півночі лежить Чаранья — невелике містечко на старій залізниці з Ла-Паса до Арики.\n\n*Навігація:* летіть на захід від Інтіраймі над Альтіплано, перетніть Десагуадеро й обминіть Сахаму з півночі, далеко від вершини. Потім поверніть на північний захід до Чараньї. Крейсерська висота 15 500 футів; користуйтеся киснем. Це довгий етап над безлюдним краєм. У Чараньї ґрунтова смуга 2040 м на висоті близько 13 300 футів, одна з найвищих у турі, — ретельно перевірте льотні характеристики."
+      }
+    },
+    {
+      "from": "SLCN",
+      "to": "SCAR",
+      "via": [
+        {
+          "name": {
+            "en": "Putre",
+            "uk": "Путре"
+          },
+          "lat": -18.195,
+          "lon": -69.559
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Lauca and down to Arica.** South-west of Charaña the route crosses into Chile over the high puna, where vicuñas graze among the bogs. To the east lies Lauca National Park, with the snow cones of Parinacota and Pomerape and Lake Chungará at their foot, one of the highest lakes in the world. Putre, an Aymara village with a white colonial church, stands at the edge of the plateau below the Taapaca volcano. From there the land falls away in a single long slope through bare desert canyons to the Pacific at Arica. In the valleys around the city the Chinchorro people mummified their dead some 7,000 years ago, long before Egypt; their sites are a World Heritage Site.\n\n*Navigation:* fly south-west from Charaña into Chile, with Lauca's volcanoes to your left, to Putre. Then descend west down the long slope and the Lluta valley to the coast at Arica. Cruise 15,500 ft over the puna, then a descent of more than 13,000 ft — plan it early. Chacalluta has a 2,179 m paved runway by the sea north of the city; you enter Chile on this leg and leave it on the next.",
+        "uk": "**Етап 18 — Лаука й униз до Арики.** На південний захід від Чараньї маршрут перетинає кордон Чилі над високогірною пуною, де серед боліт пасуться вікуньї. На сході лежить національний парк Лаука зі сніговими конусами Паринакоти й Померапе та озером Чунгара біля їхнього підніжжя — одним із найвисокогірніших озер світу. Путре, аймарське селище з білою колоніальною церквою, стоїть на краю плато під вулканом Таапака. Звідти земля спадає одним довгим схилом через голі пустельні каньйони до Тихого океану в Ариці. У долинах довкола міста народ чінчорро муміфікував своїх померлих ще близько 7000 років тому, задовго до Єгипту; їхні пам'ятки внесено до Світової спадщини.\n\n*Навігація:* летіть на південний захід від Чараньї в Чилі, тримаючи вулкани Лауки ліворуч, до Путре. Потім знижуйтеся на захід довгим схилом і долиною Льюти до узбережжя в Ариці. Крейсерська висота 15 500 футів над пуною, далі зниження на понад 13 000 футів — плануйте його заздалегідь. Чакальюта має смугу 2179 м з твердим покриттям біля моря на північ від міста; на цьому етапі ви входите в Чилі, а на наступному залишаєте її."
+      }
+    },
+    {
+      "from": "SCAR",
+      "to": "SPLO",
+      "via": [
+        {
+          "airport": "SPTN",
+          "action": "low-pass",
+          "lat": -18.0533,
+          "lon": -70.2758
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — Tacna and the desert coast to Ilo.** North of Arica the route crosses back into Peru over the Atacama, here a desert of grey and tan sand where rain almost never falls. Tacna, the southernmost city of Peru, lies in a green oasis watered by a river from the mountains. Beyond it the coast runs north-west, a line of steep, barren hills dropping to the sea, with fishing coves and the occasional green thread of a valley. Ilo is a port and fishing town, with a large copper smelter on the coast north of it.\n\n*Navigation:* depart Chacalluta to the north, contact Tacna early and make a low pass along its runway north-west of the city. Then fly west-north-west over the desert to the coast and follow it to Ilo. Cruise 4,500 ft; coastal haze and low stratus are common in the morning. Ilo has a 2,502 m paved runway on the coast south of the town.",
+        "uk": "**Етап 19 — Такна й пустельне узбережжя до Іло.** На північ від Арики маршрут знову перетинає кордон Перу над Атакамою — тут це пустеля сірого й рудого піску, де дощ майже ніколи не падає. Такна, найпівденніше місто Перу, лежить у зеленій оазі, яку живить річка з гір. За нею берег тягнеться на північний захід лінією крутих голих пагорбів, що обриваються до моря, з рибальськими бухтами й подекуди зеленою ниткою долини. Іло — порт і рибальське містечко з великим мідеплавильним заводом на узбережжі на північ від нього.\n\n*Навігація:* злітайте з Чакальюти на північ, заздалегідь зв'яжіться з Такною й пройдіть низько вздовж її смуги на північний захід від міста. Потім летіть на захід-північний захід над пустелею до узбережжя й уздовж нього до Іло. Крейсерська висота 4500 футів; уранці на узбережжі часто серпанок і низька шарувата хмарність. В Іло смуга 2502 м з твердим покриттям на узбережжі на південь від міста."
+      }
+    },
+    {
+      "from": "SPLO",
+      "to": "SPQU",
+      "via": [
+        {
+          "name": {
+            "en": "Cerro Baúl",
+            "uk": "Серро-Бауль"
+          },
+          "lat": -17.1138,
+          "lon": -70.8624,
+          "q": "Q8344227"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — Cerro Baúl and Arequipa.** Inland from Ilo the green valley of Moquegua winds through the desert, with vineyards and olive groves along the river. Above it rises Cerro Baúl, a flat-topped mountain with sheer sides, on whose summit the Wari, an empire older than the Incas, built a fortified outpost more than a thousand years ago. North of it the land climbs over desert plateaus to the basin of Arequipa, beneath the perfect cone of El Misti and the broader bulk of Chachani. The city's colonial centre, built of white volcanic stone called sillar, is a World Heritage Site.\n\n*Navigation:* fly north-east from Ilo up the Moquegua valley to Cerro Baúl, then north-west over the plateaus to Arequipa, keeping well clear of El Misti and Chachani. Cruise 11,500 ft. Rodríguez Ballón airport has a 2,974 m paved runway at about 8,400 ft north-west of the city; contact approach early and expect airline traffic.",
+        "uk": "**Етап 20 — Серро-Бауль і Арекіпа.** Углиб суходолу від Іло крізь пустелю в'ється зелена долина Мокегуа з виноградниками й оливковими гаями вздовж річки. Над нею здіймається Серро-Бауль — гора з пласкою вершиною й прямовисними схилами, на якій понад тисячу років тому вари, держава, старша за інків, збудували укріплену заставу. На північ від неї земля піднімається пустельними плато до улоговини Арекіпи під досконалим конусом Ель-Місті й ширшим масивом Чачані. Колоніальний центр міста, збудований з білого вулканічного каменю сільяру, внесено до Світової спадщини.\n\n*Навігація:* летіть на північний схід від Іло вгору долиною Мокегуа до Серро-Бауля, далі на північний захід над плато до Арекіпи, тримаючись далеко від Ель-Місті й Чачані. Крейсерська висота 11 500 футів. Аеропорт Родрігес Бальйон має смугу 2974 м з твердим покриттям на висоті близько 8400 футів на північний захід від міста; заздалегідь зв'яжіться з підходом і чекайте рейсових літаків."
+      }
+    },
+    {
+      "from": "SPQU",
+      "to": "SPAM",
+      "via": [
+        {
+          "name": {
+            "en": "Toro Muerto petroglyphs",
+            "uk": "Петрогліфи Торо-Муерто"
+          },
+          "lat": -16.22,
+          "lon": -72.52
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — Toro Muerto and the Majes valley.** West of Arequipa the route descends over the desert pampas towards the coast. The valley of the Majes cuts a deep green trench through the barren land, with rice fields and vineyards on its floor. On the desert slope above the valley lies Toro Muerto, a field of thousands of volcanic boulders carved with petroglyphs of people, animals and patterns, made mostly around a thousand years ago. Further down, the river, now called the Camaná, reaches the Pacific at the town of Camaná, with long beaches stretching away on either side.\n\n*Navigation:* depart Arequipa to the west and descend over the pampas to the Majes valley; Toro Muerto lies on the desert slope west of the valley. Then follow the valley south-west to the coast at Camaná. Cruise 9,500 ft at first, then 3,000 ft along the valley. Camaná has a 1,000 m paved runway near the coast; watch for sea fog in the morning.",
+        "uk": "**Етап 21 — Торо-Муерто й долина Махес.** На захід від Арекіпи маршрут знижується над пустельними пампами до узбережжя. Долина Махес прорізає безплідну землю глибоким зеленим жолобом із рисовими полями й виноградниками на дні. На пустельному схилі над долиною лежить Торо-Муерто — поле з тисяч вулканічних брил, укритих петрогліфами людей, тварин і візерунків, вирізаними здебільшого близько тисячі років тому. Нижче річка, що тут уже зветься Камана, виходить до Тихого океану біля міста Камана з довгими пляжами по обидва боки.\n\n*Навігація:* злітайте з Арекіпи на захід і знижуйтеся над пампами до долини Махес; Торо-Муерто лежить на пустельному схилі на захід від долини. Потім уздовж долини на південний захід до узбережжя в Камані. Крейсерська висота спочатку 9500 футів, далі 3000 футів над долиною. У Камані смуга 1000 м з твердим покриттям біля узбережжя; уранці стежте за морським туманом."
+      }
+    },
+    {
+      "from": "SPAM",
+      "to": "XSP000R",
+      "via": [
+        {
+          "name": {
+            "en": "Atico",
+            "uk": "Атіко"
+          },
+          "lat": -16.21,
+          "lon": -73.61
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — The coast to Atico and Chala.** North-west of Camaná the Pacific coast of southern Peru is one of the emptiest in South America: a long wall of brown desert hills falling straight into the surf, broken only by the green mouths of rivers such as the Ocoña. In winter the sea fog brings enough moisture to the hills for patches of seasonal vegetation, the lomas. Atico and Chala are small fishing towns on the coastal highway. Near Chala lie the ruins of Puerto Inca, a small Inca port on a sheltered cove, linked to the highlands by a road.\n\n*Navigation:* fly north-west from Camaná along the coast, past the mouth of the Ocoña, to Atico, then continue along the shore to Chala. Cruise 2,500 ft over the water's edge, higher if the fog bank lies on the hills. Chala's strip is 846 m long and unpaved, close to the sea.",
+        "uk": "**Етап 22 — Узбережжям до Атіко й Чали.** На північний захід від Камани тихоокеанське узбережжя південного Перу — одне з найпустинніших у Південній Америці: довга стіна бурих пустельних пагорбів, що обриваються просто в прибій, і лише зелені гирла річок, як-от Оконья, розривають її. Узимку морський туман приносить на пагорби досить вологи для плям сезонної рослинності — ломас. Атіко й Чала — невеликі рибальські містечка на прибережному шосе. Біля Чали лежать руїни Пуерто-Інка — невеликого інкського порту в захищеній бухті, з'єднаного дорогою з високогір'ям.\n\n*Навігація:* летіть на північний захід від Камани вздовж берега, повз гирло Оконьї, до Атіко, далі берегом до Чали. Крейсерська висота 2500 футів над краєм води, вище, якщо туман лежить на пагорбах. Ґрунтова смуга Чали завдовжки 846 м, біля самого моря."
+      }
+    },
+    {
+      "from": "XSP000R",
+      "to": "SPZA",
+      "via": [
+        {
+          "airport": "SPYU",
+          "action": "low-pass",
+          "lat": -15.6183,
+          "lon": -74.5367
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 23 — Yauca and up to Nazca.** North-west of Chala the coast leads to the valley of Yauca, a green strip of olive groves in the desert, with an airstrip near the shore. From there the route turns inland, climbing gently over the desert plateau, where sand dunes and rocky ridges lie under a cloudless sky, to the Nazca valley. Nazca stands on its river at about 1,900 ft, in a land where the ancient Nazca people built underground aqueducts, the puquios, some of which still carry water to the fields.\n\n*Navigation:* fly north-west along the coast from Chala to Yauca and make a low pass over its paved runway. Then turn north over the desert plateau to Nazca. Cruise 4,500 ft. The María Reiche airfield has a 1,000 m paved runway just south-west of the town; expect many sightseeing aircraft circling the lines to the north — keep a sharp lookout and listen on the local frequency.",
+        "uk": "**Етап 23 — Яука й угору до Наски.** На північний захід від Чали берег веде до долини Яука — зеленої смуги оливкових гаїв серед пустелі зі смугою біля берега. Звідти маршрут повертає вглиб суходолу й плавно піднімається над пустельним плато, де під безхмарним небом лежать піщані дюни й скелясті гряди, до долини Наски. Наска стоїть на своїй річці на висоті близько 1900 футів, у краї, де давній народ наска збудував підземні водогони — пукіос, деякі з яких досі несуть воду на поля.\n\n*Навігація:* летіть на північний захід уздовж берега від Чали до Яуки й пройдіть низько над її смугою з твердим покриттям. Потім поверніть на північ над пустельним плато до Наски. Крейсерська висота 4500 футів. Аеродром Марії Райхе має смугу 1000 м з твердим покриттям трохи на південний захід від міста; чекайте багатьох оглядових літаків, що кружляють над лініями на півночі, — пильно стежте за повітрям і слухайте місцеву частоту."
+      }
+    },
+    {
+      "from": "SPZA",
+      "to": "SPSO",
+      "via": [
+        {
+          "name": {
+            "en": "Nazca Lines (Hummingbird)",
+            "uk": "Лінії Наски (Колібрі)"
+          },
+          "lat": -14.6922,
+          "lon": -75.1489
+        },
+        {
+          "name": {
+            "en": "Huacachina",
+            "uk": "Уакачина"
+          },
+          "lat": -14.0875,
+          "lon": -75.7633
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 24 — The Nazca Lines and Huacachina.** On the flat desert between Nazca and Palpa the Nazca people scraped hundreds of lines, geometric shapes and giant figures — a hummingbird, a monkey, a spider — into the ground some 1,500 to 2,000 years ago; in this rainless climate they have survived ever since, and they are a World Heritage Site. They can only really be seen from the air. The German-born mathematician María Reiche spent decades studying and protecting them, and Nazca's airfield bears her name. North of the lines the route crosses the dunes to Huacachina, a small lagoon among towering sand dunes near Ica, and the vineyards of the Ica valley.\n\n*Navigation:* depart Nazca to the north-west and fly over the lines at the published sightseeing altitude, following the local procedures and keeping a sharp lookout for other aircraft; the hummingbird lies near the Pan-American Highway. Continue north-west to Huacachina and Ica, then over the desert to Pisco. Cruise 4,500 ft. Pisco has a 3,029 m paved runway near the coast.",
+        "uk": "**Етап 24 — Лінії Наски й Уакачина.** На рівній пустелі між Наскою й Пальпою народ наска близько 1500–2000 років тому вишкріб на землі сотні ліній, геометричних фігур і велетенських зображень — колібрі, мавпу, павука; у цьому бездощовому кліматі вони збереглися досі й внесені до Світової спадщини. По-справжньому побачити їх можна лише з повітря. Математик німецького походження Марія Райхе десятиліттями вивчала й захищала їх, і аеродром Наски носить її ім'я. На північ від ліній маршрут перетинає дюни до Уакачини — невеликої лагуни серед височенних піщаних дюн біля Іки — і виноградників долини Іка.\n\n*Навігація:* злітайте з Наски на північний захід і пролетіть над лініями на встановленій оглядовій висоті, дотримуючись місцевих процедур і пильно стежачи за іншими літаками; колібрі лежить біля Панамериканського шосе. Далі на північний захід до Уакачини й Іки, потім над пустелею до Піско. Крейсерська висота 4500 футів. У Піско смуга 3029 м з твердим покриттям біля узбережжя."
+      }
+    },
+    {
+      "from": "SPSO",
+      "to": "SPLP",
+      "via": [
+        {
+          "name": {
+            "en": "Ballestas Islands",
+            "uk": "Острови Бальєстас"
+          },
+          "lat": -13.735,
+          "lon": -76.395
+        },
+        {
+          "name": {
+            "en": "Pachacamac",
+            "uk": "Пачакамак"
+          },
+          "lat": -12.256,
+          "lon": -76.9
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 25 — Paracas, Pachacamac and back to Lima.** West of Pisco, a town badly damaged by the earthquake of August 2007, lies the Paracas peninsula, a desert of red and yellow cliffs. On a hillside facing the bay the giant Candelabra figure is cut into the sand, and offshore the rocky Ballestas Islands are crowded with sea lions, penguins and seabirds, white with guano. North of Paracas the coast runs past the green valleys of Cañete and Lurín. Near the mouth of the Lurín stands Pachacamac, a great pre-Inca sanctuary of adobe temples and pyramids, home of a famous oracle. Beyond it Lima spreads along the shore, and the loop closes at Las Palmas.\n\n*Navigation:* fly west from Pisco over the bay to the Ballestas Islands, staying at least 1,500 ft above the wildlife. Then follow the coast north-west past Cañete to Pachacamac, and contact Lima approach for the short flight north to Las Palmas, staying clear of Jorge Chávez's controlled airspace. Cruise 3,500 ft; expect coastal haze. Las Palmas has a 2,288 m paved runway on the south side of the city.",
+        "uk": "**Етап 25 — Паракас, Пачакамак і назад до Ліми.** На захід від Піско, якому дуже дісталося від землетрусу в серпні 2007 року, лежить півострів Паракас — пустеля червоних і жовтих круч. На схилі над затокою в піску вирізано велетенську фігуру Канделябра, а біля берега скелясті острови Бальєстас аж кишать морськими левами, пінгвінами й морськими птахами й білі від гуано. На північ від Паракаса берег тягнеться повз зелені долини Каньєте й Лурін. Біля гирла Луріна стоїть Пачакамак — велике доінкське святилище з глинобитними храмами й пірамідами, де діяв славетний оракул. За ним уздовж берега розкинулася Ліма, і коло замикається в Лас-Пальмас.\n\n*Навігація:* летіть на захід від Піско над затокою до островів Бальєстас, тримаючись щонайменше 1500 футів над тваринами. Потім уздовж берега на північний захід повз Каньєте до Пачакамака, і зв'яжіться з підходом Ліми для короткого перельоту на північ до Лас-Пальмас, тримаючись поза контрольованим простором Хорхе Чавеса. Крейсерська висота 3500 футів; чекайте прибережного серпанку. У Лас-Пальмас смуга 2288 м з твердим покриттям на півдні міста."
       }
     }
   ],
@@ -277,6 +554,11 @@
     "https://www3.congreso.gob.pe/Archivo/?K=4199",
     "https://en.wikipedia.org/wiki/Juan_Bielovucic",
     "https://en.wikipedia.org/wiki/Lloyd_A%C3%A9reo_Boliviano",
-    "https://en.wikipedia.org/wiki/Vilcabamba,_Peru"
+    "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+    "https://en.wikipedia.org/wiki/Torotoro_National_Park",
+    "https://en.wikipedia.org/wiki/Sajama_National_Park",
+    "https://en.wikipedia.org/wiki/Chinchorro_mummies",
+    "https://en.wikipedia.org/wiki/Nazca_Lines",
+    "https://en.wikipedia.org/wiki/Maria_Reiche"
   ]
 }
