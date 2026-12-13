@@ -33,6 +33,17 @@ section becomes the notes of the GitHub release.
   or **Fly it in reverse** no longer gives one leg the briefing, rules,
   IFR route or waypoints of the other. A reversed tour's distances and
   times now follow its waypoints, not the straight line.
+- Opening a tour no longer saves it: the departure time's seconds made
+  the page think it had changed, so the tour got a new version, a history
+  entry and new leg times, and a tour with a water field or heliport
+  showed an error every time it was opened.
+- The tour's details (name, description, author, tags, departure) now
+  save only what you changed. Newer texts of a World VFR tour, or an edit
+  made through the MCP server, are no longer written back over with the
+  old words. While the details save, the page's buttons stay usable and
+  messages stay; a save that fails says **Not saved** with **Try again**
+  instead of **Saving…** for ever, and an empty name says that a tour
+  needs one.
 
 ## 0.9.8
 

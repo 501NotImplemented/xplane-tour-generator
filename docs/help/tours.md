@@ -62,7 +62,9 @@ list.
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.
 - **Edit** changes stops, legs, the aircraft and the tour's rules, and
-  adds a briefing, a cover photo and recommended scenery for others. A
+  adds a briefing, a cover photo and recommended scenery for others. The
+  details save by themselves a moment after you stop typing; **Saved**
+  shows by the tabs, or **Not saved** with **Try again**. A
   leg you have flown keeps its result when you add, remove or move other
   stops; only a leg the change removes, splits or joins loses it, and
   the app tells you how many did.
