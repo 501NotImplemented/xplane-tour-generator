@@ -3,16 +3,16 @@
   "countries": ["DE"],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Germany: Places of Early Flight from the North Sea to Lake Constance",
-    "uk": "Німеччина: місця ранньої авіації від Північного моря до Боденського озера"
+    "en": "Germany: A Loop of Early Flight from the North Sea to Lake Constance and Back",
+    "uk": "Німеччина: петля місцями ранньої авіації від Північного моря до Боденського озера й назад"
   },
   "summary": {
-    "en": "Twelve legs from Husum to Friedrichshafen: the Baltic coast and Rügen, Lilienthal's Anklam and his hill at Stölln, Potsdam, Junkers' Dessau, the Harz, the Wasserkuppe, the Speyer museum, Maulbronn and Hohenzollern, and the lake where the first Zeppelin flew.",
-    "uk": "Дванадцять етапів від Гузума до Фрідрихсгафена: узбережжя Балтики й Рюген, Анклам і пагорб Лілієнталя в Штьолльні, Потсдам, Дессау Юнкерса, Гарц, Вассеркуппе, музей у Шпаєрі, Маульбронн і Гогенцоллерн — і озеро, де злетів перший цепелін."
+    "en": "Twenty-two legs in a loop from Husum: the Baltic coast and Rügen, Lilienthal's Anklam and his hill at Stölln, Potsdam, Junkers' Dessau, the Harz, the Wasserkuppe, Speyer and Hohenzollern to Friedrichshafen, where the first Zeppelin flew, then back through the Black Forest and the airship field of Baden-Oos, the Saar, the Moselle, Cologne, Junkers' birthplace Rheydt, the Münsterland, the Teutoburg Forest and Focke's Bremen.",
+    "uk": "Двадцять два етапи петлею з Гузума: узбережжя Балтики й Рюген, Анклам і пагорб Лілієнталя в Штьолльні, Потсдам, Дессау Юнкерса, Гарц, Вассеркуппе, Шпаєр і Гогенцоллерн — до Фрідрихсгафена, де злетів перший цепелін, а назад — через Шварцвальд і летовище дирижаблів Баден-Оос, Саар, Мозель, Кельн, Рейдт — батьківщину Юнкерса, Мюнстерланд, Тевтобурзький ліс і Бремен Фокке."
   },
   "story": {
-    "en": "This tour crosses Germany from the North Sea coast to Lake Constance in twelve legs, linking the places where German aviation began with the landscapes between them.\n\nFrom Husum the route crosses Schleswig-Holstein to the Baltic and follows the coast east past the Fischland-Darß spit to Rügen, with its chalk cliffs, and the resort island of Usedom. Anklam, near the coast, is the birthplace of Otto Lilienthal (1848). Between 1894 and 1896 he made many controlled glides from the Gollenberg near Stölln, in the Havelland, and his published results influenced the Wright brothers; he died after a crash there in August 1896. On the way you pass the Mecklenburg lakes and Rechlin, before and during the Second World War the main test centre for German military aircraft.\n\nSouth of Berlin lies Potsdam with Sanssouci, then the Elbe at Wittenberg and Dessau, where Hugo Junkers built the J 1 of 1915, the first practical all-metal aircraft, and the F 13 of 1919, the first all-metal airliner. Beyond the Harz and the Wartburg rises the Wasserkuppe in the Rhön. From 1920, when powered flying in Germany was restricted after the First World War, gliding competitions were held on its slopes, and much of modern soaring developed there. In Speyer, on the Rhine, the Technik Museum displays a Boeing 747 and the Soviet Buran test vehicle.\n\nThe last legs cross the south-west past Maulbronn Monastery and Hohenzollern Castle to Lake Constance. On 2 July 1900 Count Ferdinand von Zeppelin's first airship, the LZ 1, rose from a floating hangar near Manzell, by Friedrichshafen, where the tour ends.\n\nThe north is flat, with sea legs over the Baltic lagoons; the Harz, the Rhön and the Swabian Jura bring higher ground and changeable weather. Avoid the controlled airspace of Hamburg, Berlin, Frankfurt and Stuttgart, and expect many gliders at the club fields.",
-    "uk": "Цей тур перетинає Німеччину від узбережжя Північного моря до Боденського озера за дванадцять етапів, поєднуючи місця, де починалася німецька авіація, з краєвидами між ними.\n\nЗ Гузума маршрут перетинає Шлезвіг-Гольштейн до Балтики й іде узбережжям на схід повз косу Фішланд-Дарс до Рюгена з його крейдяними кручами й курортного острова Узедом. Неподалік від моря лежить Анклам, де 1848 року народився Отто Лілієнталь. У 1894–1896 роках він здійснив багато керованих планерних польотів із пагорба Голленберг біля Штьолльна в Гафельланді, а його опубліковані результати вплинули на братів Райт; там же в серпні 1896 року він розбився й помер. Дорогою ви минете Мекленбурзькі озера й Рехлін — до й під час Другої світової війни головний випробувальний центр німецької військової авіації.\n\nНа південь від Берліна лежить Потсдам із Сан-Сусі, далі Ельба у Віттенберзі й Дессау, де Гуго Юнкерс збудував J 1 (1915) — перший практичний суцільнометалевий літак — і F 13 (1919), перший суцільнометалевий пасажирський літак. За Гарцом і Вартбургом здіймається Вассеркуппе в Рені. Із 1920 року, коли моторні польоти в Німеччині після Першої світової війни були обмежені, на її схилах проводили планерні змагання, і саме тут значною мірою розвинулося сучасне ширяння. У Шпаєрі на Рейні Технічний музей показує Boeing 747 і радянський випробувальний «Буран».\n\nОстанні етапи перетинають південний захід повз монастир Маульбронн і замок Гогенцоллерн до Боденського озера. 2 липня 1900 року перший дирижабль графа Фердинанда фон Цеппеліна, LZ 1, піднявся з плавучого ангара біля Манцелля поруч із Фрідрихсгафеном, де тур і закінчується.\n\nПівніч пласка, з перельотами над балтійськими лагунами; Гарц, Рен і Швабський Альб — це вищий рельєф і мінлива погода. Оминайте контрольований простір Гамбурга, Берліна, Франкфурта й Штутгарта і зважайте на численні планери на клубних аеродромах."
+    "en": "This tour makes a loop through Germany in twenty-two legs, from the North Sea coast to Lake Constance and back, linking the places where German aviation began with the landscapes between them.\n\nFrom Husum the route crosses Schleswig-Holstein to the Baltic and follows the coast east past the Fischland-Darß spit to Rügen, with its chalk cliffs, and the resort island of Usedom. Anklam, near the coast, is the birthplace of Otto Lilienthal (1848). Between 1894 and 1896 he made many controlled glides from the Gollenberg near Stölln, in the Havelland, and his published results influenced the Wright brothers; he died after a crash there in August 1896. On the way you pass the Mecklenburg lakes and Rechlin, before and during the Second World War the main test centre for German military aircraft.\n\nSouth of Berlin lies Potsdam with Sanssouci, then the Elbe at Wittenberg and Dessau, where Hugo Junkers built the J 1 of 1915, the first practical all-metal aircraft, and the F 13 of 1919, the first all-metal airliner. Beyond the Harz and the Wartburg rises the Wasserkuppe in the Rhön. From 1920, when powered flying in Germany was restricted after the First World War, gliding competitions were held on its slopes, and much of modern soaring developed there. In Speyer, on the Rhine, the Technik Museum displays a Boeing 747 and the Soviet Buran test vehicle.\n\nThe last legs cross the south-west past Maulbronn Monastery and Hohenzollern Castle to Lake Constance. On 2 July 1900 Count Ferdinand von Zeppelin's first airship, the LZ 1, rose from a floating hangar near Manzell, by Friedrichshafen, the turning point of the tour.\n\nThe way back runs through the west: the Black Forest to Baden-Oos, where DELAG Zeppelins carried passengers before the First World War, the Saar and the Moselle, the Rhine past Cologne to Rheydt, where Hugo Junkers was born in 1859, the Teutoburg Forest to Bremen, where Henrich Focke's Fw 61, one of the first practical helicopters, flew in 1936, and over the Elbe home to Husum.\n\nThe north is flat, with sea legs over the Baltic lagoons; the Harz, the Rhön and the Swabian Jura bring higher ground and changeable weather. Avoid the controlled airspace of the big cities and expect many gliders at the club fields.",
+    "uk": "Цей тур робить петлю Німеччиною за двадцять два етапи — від узбережжя Північного моря до Боденського озера й назад, — поєднуючи місця, де починалася німецька авіація, з краєвидами між ними.\n\nЗ Гузума маршрут перетинає Шлезвіг-Гольштейн до Балтики й іде узбережжям на схід повз косу Фішланд-Дарс до Рюгена з його крейдяними кручами й курортного острова Узедом. Неподалік від моря лежить Анклам, де 1848 року народився Отто Лілієнталь. У 1894–1896 роках він здійснив багато керованих планерних польотів із пагорба Голленберг біля Штьолльна в Гафельланді, а його опубліковані результати вплинули на братів Райт; там же в серпні 1896 року він розбився й помер. Дорогою ви минете Мекленбурзькі озера й Рехлін — до й під час Другої світової війни головний випробувальний центр німецької військової авіації.\n\nНа південь від Берліна лежить Потсдам із Сан-Сусі, далі Ельба у Віттенберзі й Дессау, де Гуго Юнкерс збудував J 1 (1915) — перший практичний суцільнометалевий літак — і F 13 (1919), перший суцільнометалевий пасажирський літак. За Гарцом і Вартбургом здіймається Вассеркуппе в Рені. Із 1920 року, коли моторні польоти в Німеччині після Першої світової війни були обмежені, на її схилах проводили планерні змагання, і саме тут значною мірою розвинулося сучасне ширяння. У Шпаєрі на Рейні Технічний музей показує Boeing 747 і радянський випробувальний «Буран».\n\nОстанні етапи перетинають південний захід повз монастир Маульбронн і замок Гогенцоллерн до Боденського озера. 2 липня 1900 року перший дирижабль графа Фердинанда фон Цеппеліна, LZ 1, піднявся з плавучого ангара біля Манцелля поруч із Фрідрихсгафеном — на півдорозі туру.\n\nДорога назад веде заходом країни: Шварцвальдом до Баден-Ооса, звідки до Першої світової війни цепеліни компанії DELAG катали пасажирів, над Сааром і Мозелем, уздовж Рейну повз Кельн до Рейдта, де 1859 року народився Гуго Юнкерс, над Тевтобурзьким лісом до Бремена, де 1936 року злетів Fw 61 Генріха Фокке — один із перших практичних гелікоптерів, і через Ельбу додому, до Гузума.\n\nПівніч пласка, з перельотами над балтійськими лагунами; Гарц, Рен і Швабський Альб — це вищий рельєф і мінлива погода. Оминайте контрольований простір великих міст і зважайте на численні планери на клубних аеродромах."
   },
   "legs": [
     {
@@ -20,7 +20,10 @@
       "to": "EDHB",
       "via": [
         {
-          "name": { "en": "Großer Plöner See", "uk": "Озеро Гросер-Пльонер-Зее" },
+          "name": {
+            "en": "Großer Plöner See",
+            "uk": "Озеро Гросер-Пльонер-Зее"
+          },
           "lat": 54.1303,
           "lon": 10.4142,
           "q": "Q527798"
@@ -34,7 +37,14 @@
     {
       "from": "EDHB",
       "to": "EDBH",
-      "via": [{ "airport": "EDCR", "action": "low-pass", "lat": 54.0822, "lon": 11.655 }],
+      "via": [
+        {
+          "airport": "EDCR",
+          "action": "low-pass",
+          "lat": 54.0822,
+          "lon": 11.655
+        }
+      ],
       "briefing": {
         "en": "**Leg 2 — The Baltic coast.** East of Grube the coast of Mecklenburg is a string of beaches, low cliffs and lagoons. Past the Bay of Wismar lies Rerik, with a small grass field just behind the dunes between the sea and the Salzhaff lagoon. Further east you pass Warnemünde at the mouth of the Warnow, the seaport of Rostock. Beyond it the long sandy spit of Fischland-Darß, with its beech forests and dunes, closes off the shallow lagoons of the Bodden. Barth lies on the inner shore of the lagoon, a small harbour town facing the spit.\n\n*Navigation:* follow the Baltic coast east across the Bay of Wismar to Rerik and make a low pass over its grass runway. Continue past Warnemünde (keep clear of Rostock-Laage's airspace to the south) along the Fischland-Darß spit, then cross the Bodden to Barth. Cruise 2,000 ft over the coast. Barth has a good paved runway on the edge of the lagoon.",
         "uk": "**Етап 2 — Балтійське узбережжя.** На схід від Грубе узбережжя Мекленбургу — низка пляжів, невисоких круч і лагун. За Вісмарською затокою лежить Рерік із невеликим трав'яним аеродромом просто за дюнами, між морем і лагуною Зальцгафф. Далі на схід ви минете Варнемюнде в гирлі Варнова — морський порт Ростока. За ним довга піщана коса Фішланд-Дарс із буковими лісами й дюнами відгороджує мілкі лагуни Бодден. Барт лежить на внутрішньому березі лагуни — невелике портове містечко навпроти коси.\n\n*Навігація:* ідіть уздовж балтійського берега на схід через Вісмарську затоку до Реріка й пройдіть на малій висоті над його ґрунтовою смугою. Далі повз Варнемюнде (тримайтеся осторонь простору Росток-Лаге на півдні) вздовж коси Фішланд-Дарс, потім через Бодден до Барта. Над узбережжям 2000 футів. У Барті добра бетонна смуга на краю лагуни."
@@ -45,7 +55,10 @@
       "to": "EDAH",
       "via": [
         {
-          "name": { "en": "Rügen", "uk": "Острів Рюген" },
+          "name": {
+            "en": "Rügen",
+            "uk": "Острів Рюген"
+          },
           "lat": 54.45,
           "lon": 13.4,
           "q": "Q3237"
@@ -60,9 +73,17 @@
       "from": "EDAH",
       "to": "EDAX",
       "via": [
-        { "airport": "EDCA", "action": "low-pass", "lat": 53.8318, "lon": 13.6732 },
         {
-          "name": { "en": "Lake Kummerow", "uk": "Озеро Куммеровер-Зее" },
+          "airport": "EDCA",
+          "action": "low-pass",
+          "lat": 53.8318,
+          "lon": 13.6732
+        },
+        {
+          "name": {
+            "en": "Lake Kummerow",
+            "uk": "Озеро Куммеровер-Зее"
+          },
           "lat": 53.8,
           "lon": 12.8667,
           "q": "Q688154"
@@ -76,7 +97,14 @@
     {
       "from": "EDAX",
       "to": "EDOR",
-      "via": [{ "airport": "EDBK", "action": "low-pass", "lat": 52.9188, "lon": 12.4253 }],
+      "via": [
+        {
+          "airport": "EDBK",
+          "action": "low-pass",
+          "lat": 52.9188,
+          "lon": 12.4253
+        }
+      ],
       "briefing": {
         "en": "**Leg 5 — Lilienthal's hill at Stölln.** South of the Müritz the route crosses the forests and lakes of the Prignitz, past Kyritz, to the flat Havelland and the valley of the Rhin. Here rises the Gollenberg, a modest hill near Stölln, about 110 m high. Between 1894 and 1896 Otto Lilienthal flew his hang gliders from its slopes, steering by shifting his body. On 9 August 1896 his glider stalled and fell from about 15 m; he died in Berlin the next day. A memorial stands on the hill, and the airfield at its foot is still used by gliders and light aircraft.\n\n*Navigation:* fly south from Müritz over the forests and lakes of the Prignitz, make a low pass at Kyritz, then continue south to the valley of the Rhin. The Gollenberg rises just east of the Stölln/Rhinow field. Cruise 2,000 ft. Grass runway; expect gliders and winch launches.",
         "uk": "**Етап 5 — Пагорб Лілієнталя в Штьолльні.** На південь від Мюріцу маршрут перетинає ліси й озера Пригніцу, повз Кіриц, до плаского Гафельланду й долини Ріну. Тут здіймається Голленберг — невисокий пагорб біля Штьолльна заввишки близько 110 м. У 1894–1896 роках Отто Лілієнталь літав із його схилів на своїх балансирних планерах, керуючи переміщенням тіла. 9 серпня 1896 року його планер звалився з висоти близько 15 м; наступного дня він помер у Берліні. На пагорбі стоїть пам'ятник, а аеродром біля підніжжя досі використовують планери й легкі літаки.\n\n*Навігація:* летіть на південь від Мюріца над лісами й озерами Пригніцу, пройдіть на малій висоті над Кіріцом і далі на південь до долини Ріну. Голленберг здіймається одразу на схід від аеродрому Штьольн/Ринов. Крейсерська висота 2000 футів. Ґрунтова смуга; зважайте на планери й лебідкові запуски."
@@ -87,7 +115,10 @@
       "to": "EDAZ",
       "via": [
         {
-          "name": { "en": "Sanssouci Palace", "uk": "Палац Сансусі" },
+          "name": {
+            "en": "Sanssouci Palace",
+            "uk": "Палац Сансусі"
+          },
           "lat": 52.4033,
           "lon": 13.0386,
           "q": "Q151330"
@@ -103,7 +134,10 @@
       "to": "EDAD",
       "via": [
         {
-          "name": { "en": "Lutherstadt Wittenberg", "uk": "Лютерштадт-Віттенберг" },
+          "name": {
+            "en": "Lutherstadt Wittenberg",
+            "uk": "Лютерштадт-Віттенберг"
+          },
           "lat": 51.8664,
           "lon": 12.6447
         }
@@ -118,13 +152,19 @@
       "to": "EDEQ",
       "via": [
         {
-          "name": { "en": "Quedlinburg Abbey", "uk": "Кведлінбурзьке абатство" },
+          "name": {
+            "en": "Quedlinburg Abbey",
+            "uk": "Кведлінбурзьке абатство"
+          },
           "lat": 51.7859,
           "lon": 11.1368,
           "q": "Q829708"
         },
         {
-          "name": { "en": "Brocken", "uk": "Гора Брокен" },
+          "name": {
+            "en": "Brocken",
+            "uk": "Гора Брокен"
+          },
           "lat": 51.7991,
           "lon": 10.6156,
           "q": "Q155721"
@@ -140,7 +180,10 @@
       "to": "EDER",
       "via": [
         {
-          "name": { "en": "Wartburg", "uk": "Замок Вартбург" },
+          "name": {
+            "en": "Wartburg",
+            "uk": "Замок Вартбург"
+          },
           "lat": 50.9661,
           "lon": 10.3064,
           "q": "Q151545"
@@ -156,7 +199,10 @@
       "to": "EDRY",
       "via": [
         {
-          "name": { "en": "Lorsch Abbey", "uk": "Лоршське абатство" },
+          "name": {
+            "en": "Lorsch Abbey",
+            "uk": "Лоршське абатство"
+          },
           "lat": 49.6537,
           "lon": 8.5686,
           "q": "Q157550"
@@ -172,13 +218,19 @@
       "to": "EDSZ",
       "via": [
         {
-          "name": { "en": "Maulbronn Monastery", "uk": "Маульброннський монастир" },
+          "name": {
+            "en": "Maulbronn Monastery",
+            "uk": "Маульброннський монастир"
+          },
           "lat": 49.0011,
           "lon": 8.8129,
           "q": "Q157886"
         },
         {
-          "name": { "en": "Hohenzollern Castle", "uk": "Замок Гогенцоллерн" },
+          "name": {
+            "en": "Hohenzollern Castle",
+            "uk": "Замок Гогенцоллерн"
+          },
           "lat": 48.3236,
           "lon": 8.9674,
           "q": "Q156457"
@@ -194,13 +246,19 @@
       "to": "EDNY",
       "via": [
         {
-          "name": { "en": "Hohentwiel", "uk": "Гора Гоентвіль" },
+          "name": {
+            "en": "Hohentwiel",
+            "uk": "Гора Гоентвіль"
+          },
           "lat": 47.7647,
           "lon": 8.8189,
           "q": "Q700092"
         },
         {
-          "name": { "en": "Reichenau Island", "uk": "Острів Райхенау" },
+          "name": {
+            "en": "Reichenau Island",
+            "uk": "Острів Райхенау"
+          },
           "lat": 47.6931,
           "lon": 9.0631,
           "q": "Q156439"
@@ -209,6 +267,306 @@
       "briefing": {
         "en": "**Leg 12 — Hohentwiel, Reichenau and Lake Constance.** South of Rottweil the land falls into the Hegau, a landscape of old volcanic cones. Hohentwiel, crowned by the ruins of a large fortress, rises above Singen. East of it lies the Untersee and the island of Reichenau, whose monastery churches date from the early Middle Ages and are a World Heritage Site. Along the north shore of Lake Constance, past Meersburg, you reach Friedrichshafen. Here, on 2 July 1900, the LZ 1, the first airship of Count Ferdinand von Zeppelin, rose from a floating hangar near Manzell and flew for about 18 minutes. Zeppelins are still built in the town, and the Zeppelin Museum stands by the harbour.\n\n*Navigation:* from Rottweil fly south over the Hegau to the castle rock of Hohentwiel and pass beside it, then east to the Untersee and Reichenau Island. Follow the north shore of Lake Constance past Meersburg to Friedrichshafen. Cruise 3,000 ft; the Swiss border runs through the lake. Friedrichshafen is a controlled airport: call in good time.",
         "uk": "**Етап 12 — Гогентвіль, Райхенау й Боденське озеро.** На південь від Ротвайля земля спускається в Гегау — край давніх вулканічних конусів. Гогентвіль із руїнами великої фортеці височіє над Зінгеном. На схід від нього лежать Унтерзее й острів Райхенау, чиї монастирські церкви збудовані ще в ранньому Середньовіччі й внесені до Світової спадщини. Уздовж північного берега Боденського озера, повз Мерсбург, ви дістанетеся Фрідрихсгафена. Тут 2 липня 1900 року LZ 1, перший дирижабль графа Фердинанда фон Цеппеліна, піднявся з плавучого ангара біля Манцелля й пролетів близько 18 хвилин. Цепеліни в місті будують і тепер, а біля гавані стоїть Музей цепелінів.\n\n*Навігація:* з Ротвайля летіть на південь над Геґау до замкової скелі Гоентвіль і пройдіть збоку від неї, далі на схід до Унтерзее й острова Райхенау. Ідіть уздовж північного берега Боденського озера повз Меерсбург до Фрідріхсгафена. Крейсерська висота 3000 футів; швейцарський кордон проходить озером. Фрідріхсгафен — контрольований аеропорт: виходьте на зв'язок завчасно."
+      }
+    },
+    {
+      "from": "EDNY",
+      "to": "EDTF",
+      "via": [
+        {
+          "name": {
+            "en": "Donaueschingen, source of the Danube",
+            "uk": "Донауешинген, витік Дунаю"
+          },
+          "lat": 47.9506,
+          "lon": 8.5036
+        },
+        {
+          "name": {
+            "en": "Feldberg",
+            "uk": "Фельдберг"
+          },
+          "lat": 47.8742,
+          "lon": 8.0042
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Donaueschingen and the Feldberg.** North-west of Friedrichshafen the hills of the Linzgau rise above Lake Constance, and beyond them the plateau of the Baar opens out at the eastern foot of the Black Forest. At Donaueschingen the Brigach and the Breg join to form the Danube, and a spring in the park of the Fürstenberg palace is shown as its source. To the west the Black Forest rises to the Feldberg (1,493 m), its highest summit, with the Titisee below it. The deep Höllental valley then leads down to Freiburg, whose Gothic minster with its openwork spire stands in the middle of the old town.\n\n*Navigation:* north-west from Friedrichshafen, leaving the Überlingen arm of the lake on your left, over the Linzgau to Donaueschingen — cruise 4,500 ft. Climb to 6,000 ft and fly west-south-west over the Black Forest to the Titisee, keeping the Feldberg summit on your left, then descend west through the Höllental to Freiburg. Freiburg has a paved runway of about 1,400 m north-west of the city.",
+        "uk": "**Етап 13 — Донауешинген і Фельдберг.** На північний захід від Фрідрихсгафена над Боденським озером здіймаються пагорби Лінцгау, а за ними біля східного підніжжя Шварцвальду відкривається плато Баар. У Донауешингені Бригах і Брег зливаються в Дунай, а джерело в парку палацу Фюрстенбергів показують як його витік. На захід Шварцвальд піднімається до Фельдберга (1493 м) — своєї найвищої вершини — з озером Тітізее під ним. Глибока долина Гелленталь веде звідти вниз до Фрайбурга, чий готичний собор з ажурним шпилем стоїть посеред старого міста.\n\n*Навігація:* з Фрідрихсгафена на північний захід, лишаючи Іберлінгенську затоку озера ліворуч, над Лінцгау до Донауешингена — крейсерська висота 4500 футів. Наберіть 6000 футів і летіть на захід-південний захід над Шварцвальдом до Тітізее, тримаючи вершину Фельдберга ліворуч, тоді знижуйтеся на захід долиною Гелленталь до Фрайбурга. Фрайбург має смугу з твердим покриттям близько 1400 м на північний захід від міста."
+      }
+    },
+    {
+      "from": "EDTF",
+      "to": "EDTB",
+      "via": [
+        {
+          "name": {
+            "en": "Triberg",
+            "uk": "Трайберг"
+          },
+          "lat": 48.131,
+          "lon": 8.229
+        },
+        {
+          "name": {
+            "en": "Mummelsee and the Hornisgrinde",
+            "uk": "Озеро Муммельзее і Горнісгрінде"
+          },
+          "lat": 48.598,
+          "lon": 8.201
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Black Forest and Baden-Oos.** North-east of Freiburg the route climbs into the middle Black Forest, a land of dark fir woods, deep valleys and large farmhouses. At Triberg the Gutach falls in a series of cascades, among the highest waterfalls in Germany, in a town known for its cuckoo clocks. Further north the Black Forest High Road runs along the ridge past the small, dark Mummelsee below the Hornisgrinde (1,164 m), the highest point of the northern Black Forest. Below lies Baden-Baden, a spa town of the Great Spa Towns of Europe World Heritage Site. In 1910 an airship hangar was built at Baden-Oos, and before the First World War Zeppelins of the DELAG company carried passengers on sightseeing flights from here.\n\n*Navigation:* north-east from Freiburg up the Elz valley to Triberg — cruise 5,000 ft. Follow the ridge north to the Mummelsee, passing beside the Hornisgrinde, then descend north to Baden-Baden at 1,500 ft above the town or higher. Baden-Oos has a grass runway of about 790 m in the Oos valley, just east of the Karlsruhe/Baden-Baden control zone.",
+        "uk": "**Етап 14 — Шварцвальд і Баден-Оос.** На північний схід від Фрайбурга маршрут піднімається в середній Шварцвальд — край темних ялицевих лісів, глибоких долин і великих хуторів. У Трайберзі річка Гутах спадає низкою каскадів — це одні з найвищих водоспадів Німеччини — у містечку, відомому годинниками із зозулею. Далі на північ Шварцвальдська верхова дорога йде хребтом повз невелике темне озеро Муммельзее під Горнісгрінде (1164 м) — найвищою точкою північного Шварцвальду. Унизу лежить Баден-Баден — курортне місто, що входить до об'єкта Світової спадщини «Великі курорти Європи». 1910 року в Баден-Оосі збудували ангар для дирижаблів, і до Першої світової війни цепеліни компанії DELAG катали звідси пасажирів в оглядових польотах.\n\n*Навігація:* з Фрайбурга на північний схід долиною Ельца до Трайберга — крейсерська висота 5000 футів. Летіть хребтом на північ до Муммельзее, минаючи Горнісгрінде збоку, тоді знижуйтеся на північ до Баден-Бадена не нижче 1500 футів над містом. Баден-Оос має трав'яну смугу близько 790 м у долині Оос, просто на схід від контрольованої зони Карлсруе/Баден-Баден."
+      }
+    },
+    {
+      "from": "EDTB",
+      "to": "EDRJ",
+      "via": [
+        {
+          "name": {
+            "en": "Karlsruhe Palace",
+            "uk": "Палац Карлсруе"
+          },
+          "lat": 49.0136,
+          "lon": 8.4044
+        },
+        {
+          "name": {
+            "en": "Trifels Castle",
+            "uk": "Замок Тріфельс"
+          },
+          "lat": 49.1964,
+          "lon": 7.9928
+        },
+        {
+          "name": {
+            "en": "Völklingen Ironworks",
+            "uk": "Металургійний завод Фельклінген"
+          },
+          "lat": 49.2456,
+          "lon": 6.8456
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Karlsruhe, Trifels and the Saar.** North of Baden-Baden lies Karlsruhe, founded in 1715 around a palace from which the streets of the town fan out like the ribs of a fan. Across the Rhine the red sandstone hills of the Palatinate Forest begin. Above Annweiler stands Trifels, an imperial castle where the imperial regalia were once kept and where King Richard the Lionheart of England was held captive for a time in 1193. West of the forest the land opens to the valley of the Saar. At Völklingen the blast furnaces of an ironworks closed in 1986 stand complete, a World Heritage Site since 1994. Saarlouis, just downstream, was laid out as a star-shaped fortress for Louis XIV of France in 1680.\n\n*Navigation:* north-east from Baden-Oos to Karlsruhe at 1,500 ft above the city or higher, staying east of the Rhine and clear of the Karlsruhe/Baden-Baden zone. Cross the Rhine north-west to Trifels, then fly west over the Palatinate Forest — cruise 3,500 ft — past Zweibrücken and south of Saarbrücken's control zone to Völklingen, and down the Saar to Saarlouis. Saarlouis–Düren has a paved runway of about 800 m west of the town.",
+        "uk": "**Етап 15 — Карлсруе, Тріфельс і Саар.** На північ від Баден-Бадена лежить Карлсруе, засноване 1715 року довкола палацу, від якого вулиці міста розходяться, мов пластини віяла. За Рейном починаються червоні пісковикові пагорби Пфальцського лісу. Над Аннвайлером стоїть Тріфельс — імператорський замок, де колись зберігали імперські регалії і де 1193 року деякий час тримали в полоні англійського короля Річарда Левове Серце. На захід від лісу земля відкривається в долину Саару. У Фельклінгені повністю збереглися доменні печі металургійного заводу, закритого 1986 року, — з 1994-го це об'єкт Світової спадщини. Саарлуї трохи нижче за течією заклали 1680 року як фортецю-зірку для французького короля Людовіка XIV.\n\n*Навігація:* з Баден-Ооса на північний схід до Карлсруе, не нижче 1500 футів над містом, тримаючись на схід від Рейну й поза зоною Карлсруе/Баден-Баден. Перетніть Рейн на північний захід до Тріфельса, тоді летіть на захід над Пфальцським лісом — крейсерська висота 3500 футів — повз Цвайбрюккен і південніше контрольованої зони Саарбрюккена до Фельклінгена й униз Сааром до Саарлуї. Саарлуї-Дюрен має смугу з твердим покриттям близько 800 м на захід від міста."
+      }
+    },
+    {
+      "from": "EDRJ",
+      "to": "EDRT",
+      "via": [
+        {
+          "name": {
+            "en": "Saar loop at Mettlach",
+            "uk": "Петля Саару біля Метлаха"
+          },
+          "lat": 49.4972,
+          "lon": 6.5856
+        },
+        {
+          "name": {
+            "en": "Porta Nigra, Trier",
+            "uk": "Порта Нігра, Трір"
+          },
+          "lat": 49.7597,
+          "lon": 6.6439
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 16 — The Saar loop and Trier.** Below Saarlouis the Saar cuts into the wooded hills of the Hunsrück foothills, and at Mettlach it turns back on itself in a tight hairpin bend, the Saarschleife, best seen from above. Mettlach itself is the home of the ceramics firm Villeroy & Boch, housed in a former abbey. The Saar then runs north to meet the Moselle at Konz, and just downstream lies Trier, founded by the Romans and one of the oldest cities in Germany. Its Roman monuments, among them the Porta Nigra, a great city gate of dark sandstone from the late 2nd century, the imperial baths and the basilica of Constantine, form a World Heritage Site.\n\n*Navigation:* north-west from Saarlouis down the Saar valley to the loop at Mettlach — cruise 2,500 ft. Follow the river north to Konz and the Moselle, then Trier at 1,500 ft above the city or higher, and turn north-east to Föhren. The Luxembourg border runs along the Moselle just to the west. Trier–Föhren has a paved runway of about 1,200 m on the plateau north-east of the city.",
+        "uk": "**Етап 16 — Петля Саару й Трір.** Нижче Саарлуї Саар врізається в лісисті передгір'я Гунсрюку, а біля Метлаха повертає назад тісною шпилькою — петлею Саару, яку найкраще видно згори. У самому Метлаху в колишньому абатстві міститься керамічна фірма Villeroy & Boch. Далі Саар тече на північ до злиття з Мозелем біля Конца, а трохи нижче лежить Трір, заснований римлянами, — одне з найстаріших міст Німеччини. Його римські пам'ятки, серед них Порта Нігра — велика міська брама з темного пісковику кінця II століття, — імператорські терми й базиліка Костянтина, становлять об'єкт Світової спадщини.\n\n*Навігація:* із Саарлуї на північний захід долиною Саару до петлі біля Метлаха — крейсерська висота 2500 футів. Летіть уздовж річки на північ до Конца й Мозеля, далі Трір не нижче 1500 футів над містом, і поверніть на північний схід до Фьорена. Кордон Люксембургу проходить Мозелем трохи на захід. Трір-Фьорен має смугу з твердим покриттям близько 1200 м на плато на північний схід від міста."
+      }
+    },
+    {
+      "from": "EDRT",
+      "to": "EDRK",
+      "via": [
+        {
+          "name": {
+            "en": "Bernkastel-Kues",
+            "uk": "Бернкастель-Кус"
+          },
+          "lat": 49.916,
+          "lon": 7.07
+        },
+        {
+          "name": {
+            "en": "Reichsburg, Cochem",
+            "uk": "Райхсбург, Кохем"
+          },
+          "lat": 50.1458,
+          "lon": 7.1667
+        },
+        {
+          "name": {
+            "en": "Eltz Castle",
+            "uk": "Замок Ельц"
+          },
+          "lat": 50.2056,
+          "lon": 7.3367
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 17 — The Moselle valley and Eltz.** North-east of Trier the Moselle winds in great loops between the Hunsrück and the Eifel, its steep slate slopes covered with vineyards. Bernkastel-Kues has a market square of half-timbered houses below the ruin of Landshut castle. Further downstream the Reichsburg, rebuilt in the 19th century in Gothic style, rises on a hill above Cochem. In a wooded side valley north of the river stands Eltz Castle, a cluster of towers and roofs on a rock that has belonged to the same family since the 12th century and has never been destroyed. The Moselle then flows on through its last loops towards Koblenz.\n\n*Navigation:* north-east from Föhren to the Moselle at Bernkastel-Kues, then follow the valley downstream to Cochem — cruise 2,500 ft; the valley sides rise 200–300 m above the river. Keep clear of the military airfield of Büchel west of Cochem. Turn north-east to Eltz Castle in the Elzbach valley and pass it at a respectful height, then continue east to Winningen. Koblenz–Winningen has a paved runway of about 1,170 m on the plateau above the Moselle.",
+        "uk": "**Етап 17 — Долина Мозеля й Ельц.** На північний схід від Тріра Мозель петляє великими вигинами між Гунсрюком і Айфелем, а його круті сланцеві схили вкриті виноградниками. Бернкастель-Кус має ринкову площу з фахверкових будинків під руїнами замку Ландсгут. Нижче за течією над Кохемом на пагорбі здіймається Райхсбург, відбудований у XIX столітті в готичному стилі. У лісистій бічній долині на північ від річки стоїть замок Ельц — скупчення веж і дахів на скелі, що з XII століття належить одній родині й ніколи не був зруйнований. Далі Мозель тече останніми петлями до Кобленца.\n\n*Навігація:* із Фьорена на північний схід до Мозеля біля Бернкастель-Куса, тоді долиною вниз за течією до Кохема — крейсерська висота 2500 футів; схили долини здіймаються на 200–300 м над річкою. Оминайте військовий аеродром Бюхель на захід від Кохема. Поверніть на північний схід до замку Ельц у долині Ельцбаху й пройдіть його на шанобливій висоті, тоді далі на схід до Віннінгена. Кобленц-Віннінген має смугу з твердим покриттям близько 1170 м на плато над Мозелем."
+      }
+    },
+    {
+      "from": "EDRK",
+      "to": "EDLN",
+      "via": [
+        {
+          "name": {
+            "en": "Deutsches Eck, Koblenz",
+            "uk": "Дойчес-Ек, Кобленц"
+          },
+          "lat": 50.3644,
+          "lon": 7.6058
+        },
+        {
+          "name": {
+            "en": "Drachenfels",
+            "uk": "Драхенфельс"
+          },
+          "lat": 50.665,
+          "lon": 7.21
+        },
+        {
+          "name": {
+            "en": "Cologne Cathedral",
+            "uk": "Кельнський собор"
+          },
+          "lat": 50.9413,
+          "lon": 6.9583
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 18 — Koblenz, the Rhine and Cologne.** At Koblenz the Moselle flows into the Rhine at the Deutsches Eck, a point of land with a large equestrian statue of Emperor William I. Downstream the Rhine leaves its gorge; on the right bank the volcanic hills of the Siebengebirge rise above Königswinter, with the castle ruin of the Drachenfels on their western edge. Past Bonn the plain widens to Cologne, where the twin spires of the Gothic cathedral, completed only in 1880, stand above the river; it is a World Heritage Site. Between the wars Cologne's airport at Butzweilerhof was one of the busiest in Germany. Further west lies Mönchengladbach; in Rheydt, now part of the city, Hugo Junkers was born in 1859.\n\n*Navigation:* east from Winningen to the Deutsches Eck, then follow the Rhine north past Andernach and Remagen to the Siebengebirge — cruise 2,500 ft. Bonn and Cologne lie under the Cologne/Bonn control zone: request a transit along the river, pass the cathedral as cleared, then turn north-west to Mönchengladbach, staying clear of the Düsseldorf zone to the north. Mönchengladbach has a paved runway of about 1,200 m north-east of the city.",
+        "uk": "**Етап 18 — Кобленц, Рейн і Кельн.** У Кобленці Мозель впадає в Рейн біля Дойчес-Ек — мису з великою кінною статуєю імператора Вільгельма I. Нижче за течією Рейн виходить зі своєї ущелини; на правому березі над Кенігсвінтером здіймаються вулканічні пагорби Зібенгебірге з руїнами замку Драхенфельс на західному краю. За Бонном рівнина розширюється до Кельна, де над річкою стоять дві вежі готичного собору, добудованого лише 1880 року; він внесений до Світової спадщини. Між двома війнами кельнський аеропорт Бутцвайлергоф був одним із найжвавіших у Німеччині. Далі на захід лежить Менхенгладбах; у Рейдті, тепер частині міста, 1859 року народився Гуго Юнкерс.\n\n*Навігація:* з Віннінгена на схід до Дойчес-Ек, тоді вздовж Рейну на північ повз Андернах і Ремаген до Зібенгебірге — крейсерська висота 2500 футів. Бонн і Кельн лежать під контрольованою зоною Кельн/Бонн: запитайте транзит уздовж річки, пройдіть собор за вказівкою диспетчера, тоді поверніть на північний захід до Менхенгладбаха, оминаючи зону Дюссельдорфа на півночі. Менхенгладбах має смугу з твердим покриттям близько 1200 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "EDLN",
+      "to": "EDLT",
+      "via": [
+        {
+          "name": {
+            "en": "Xanten",
+            "uk": "Ксантен"
+          },
+          "lat": 51.6625,
+          "lon": 6.4486
+        },
+        {
+          "name": {
+            "en": "Burg Vischering",
+            "uk": "Замок Фішерінг"
+          },
+          "lat": 51.7997,
+          "lon": 7.4797
+        },
+        {
+          "name": {
+            "en": "Münster old town",
+            "uk": "Старе місто Мюнстера"
+          },
+          "lat": 51.9625,
+          "lon": 7.6256
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 19 — The Lower Rhine and the Münsterland.** North of Mönchengladbach the flat Lower Rhine country of meadows, poplars and brick farms leads to Xanten, where the Roman town of Colonia Ulpia Traiana is partly rebuilt in an archaeological park beside the Gothic cathedral of St Victor. East of the Rhine and the Lippe begins the Münsterland, a park-like plain of farms, hedges and copses dotted with moated castles; Burg Vischering at Lüdinghausen, ringed by water, is one of the best known. Münster has a cathedral, the arcaded gabled houses of the Prinzipalmarkt and many church towers; the Peace of Westphalia, which ended the Thirty Years' War in 1648, was negotiated here and in Osnabrück.\n\n*Navigation:* north from Mönchengladbach over the Lower Rhine to Xanten — cruise 2,500 ft, keeping clear of the Düsseldorf zone to the east and the Niederrhein airport to the west. Cross the Rhine north-east of Wesel and fly east-north-east over the Münsterland to Lüdinghausen and Münster, at 1,500 ft above the city or higher, south of the Münster/Osnabrück control zone. Telgte lies just east of the city with a grass runway of about 980 m.",
+        "uk": "**Етап 19 — Нижній Рейн і Мюнстерланд.** На північ від Менхенгладбаха пласкі краї Нижнього Рейну з луками, тополями й цегляними хуторами ведуть до Ксантена, де римське місто Колонія Ульпія Траяна частково відтворене в археологічному парку поруч із готичним собором Святого Віктора. На схід від Рейну й Ліппе починається Мюнстерланд — схожа на парк рівнина хуторів, живоплотів і гаїв, усіяна замками на воді; замок Фішерінг у Людінггаузені, оточений ровом із водою, — один із найвідоміших. Мюнстер має собор, будинки з фронтонами й аркадами на Принципалмаркт і безліч церковних веж; Вестфальський мир, що 1648 року завершив Тридцятилітню війну, укладали тут і в Оснабрюку.\n\n*Навігація:* з Менхенгладбаха на північ над Нижнім Рейном до Ксантена — крейсерська висота 2500 футів, оминаючи зону Дюссельдорфа на сході й аеропорт Нідеррайн на заході. Перетніть Рейн на північний схід від Везеля й летіть на схід-північний схід над Мюнстерландом до Людінггаузена й Мюнстера, не нижче 1500 футів над містом, південніше контрольованої зони Мюнстер/Оснабрюк. Тельгте лежить просто на схід від міста й має трав'яну смугу близько 980 м."
+      }
+    },
+    {
+      "from": "EDLT",
+      "to": "EDVR",
+      "via": [
+        {
+          "name": {
+            "en": "Hermannsdenkmal",
+            "uk": "Пам'ятник Герману"
+          },
+          "lat": 51.9116,
+          "lon": 8.8394
+        },
+        {
+          "name": {
+            "en": "Porta Westfalica",
+            "uk": "Порта Вестфаліка"
+          },
+          "lat": 52.2475,
+          "lon": 8.9194
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 20 — The Teutoburg Forest and the Weser.** East of Münster the plain rises to the long wooded ridge of the Teutoburg Forest. On a hill near Detmold stands the Hermannsdenkmal, a copper statue of the Cheruscan chief Arminius raising his sword, completed in 1875 in memory of his victory over three Roman legions in AD 9. North of the hills the Weser breaks through the Wiehen and Weser ridges at the Porta Westfalica, with a large monument to Emperor William I above the gap. Upstream lies Rinteln, an old university town on the Weser; just north, Bückeburg has a helicopter museum and a military helicopter training base.\n\n*Navigation:* east from Telgte past Bielefeld to the Teutoburg Forest near Detmold — cruise 3,000 ft over the ridge. Pass the Hermannsdenkmal, then fly north over the Lippe hills to the Weser gap at Porta Westfalica and turn south-east up the river to Rinteln. Keep clear of the military zone at Bückeburg. Rinteln has a grass runway of about 730 m beside the Weser.",
+        "uk": "**Етап 20 — Тевтобурзький ліс і Везер.** На схід від Мюнстера рівнина піднімається до довгого лісистого хребта Тевтобурзького лісу. На пагорбі біля Детмольда стоїть пам'ятник Герману — мідна статуя вождя херусків Армінія з піднятим мечем, завершена 1875 року на згадку про його перемогу над трьома римськими легіонами 9 року н. е. На північ від пагорбів Везер проривається крізь хребти Віген і Везергебірге біля Порта Вестфаліка, а над проломом стоїть великий пам'ятник імператорові Вільгельму I. Вище за течією лежить Рінтельн — старе університетське місто на Везері; трохи північніше, у Бюккебурзі, є музей гелікоптерів і військова база навчання гелікоптерних пілотів.\n\n*Навігація:* з Тельгте на схід повз Білефельд до Тевтобурзького лісу біля Детмольда — крейсерська висота 3000 футів над хребтом. Пройдіть пам'ятник Герману, тоді летіть на північ над Ліппськими пагорбами до проломи Везера біля Порта Вестфаліка й поверніть на південний схід угору річкою до Рінтельна. Оминайте військову зону Бюккебурга. Рінтельн має трав'яну смугу близько 730 м біля Везера."
+      }
+    },
+    {
+      "from": "EDVR",
+      "to": "EDWK",
+      "via": [
+        {
+          "name": {
+            "en": "Steinhuder Meer",
+            "uk": "Озеро Штайнгудер-Мер"
+          },
+          "lat": 52.4667,
+          "lon": 9.3167
+        },
+        {
+          "name": {
+            "en": "Bremen market square",
+            "uk": "Ринкова площа Бремена"
+          },
+          "lat": 53.0758,
+          "lon": 8.8072
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 21 — The Steinhuder Meer and Bremen.** North of the Weser hills lies the Steinhuder Meer, the largest lake in north-western Germany, wide and shallow, with the small island fortress of Wilhelmstein, built in the 1760s by Count Wilhelm of Schaumburg-Lippe. Beyond stretch the flat heaths, fields and woods of the Weser lowland. Bremen, an old Hanseatic city on the Weser, has a Gothic town hall with a Renaissance front and the stone Roland statue in its market square, a World Heritage Site. Aircraft have been built in Bremen since the 1920s, when Henrich Focke and Georg Wulf founded Focke-Wulf, and in 1936 Focke's Fw 61, one of the first practical helicopters, made its first flights here. North of the city lie the peat bogs of the Teufelsmoor.\n\n*Navigation:* north-east from Rinteln to the Steinhuder Meer — cruise 2,500 ft, keeping clear of the military airfield of Wunstorf east of the lake and the Hannover zone. Fly north-west over the Weser lowland to Bremen, pass the old town as cleared by Bremen at 1,500 ft above the city or higher, then continue north to Karlshöfen in the moor. Karlshöfen has a short paved runway of about 690 m.",
+        "uk": "**Етап 21 — Штайнгудер-Мер і Бремен.** На північ від пагорбів Везера лежить Штайнгудер-Мер — найбільше озеро північно-західної Німеччини, широке й мілке, з невеликою острівною фортецею Вільгельмштайн, збудованою в 1760-х роках графом Вільгельмом Шаумбург-Ліппе. Далі тягнуться пласкі пустища, поля й ліси Везерської низовини. Бремен — старе ганзейське місто на Везері; готична ратуша з ренесансним фасадом і кам'яна статуя Роланда на ринковій площі внесені до Світової спадщини. Літаки в Бремені будують із 1920-х років, коли Генріх Фокке й Георг Вульф заснували Focke-Wulf, а 1936 року тут виконав перші польоти Fw 61 Фокке — один із перших практичних гелікоптерів. На північ від міста лежать торфові болота Тойфельсмору.\n\n*Навігація:* з Рінтельна на північний схід до Штайнгудер-Мер — крейсерська висота 2500 футів, оминаючи військовий аеродром Вунсторф на схід від озера й зону Ганновера. Летіть на північний захід над Везерською низовиною до Бремена, пройдіть старе місто з дозволу диспетчера Бремена не нижче 1500 футів над містом, тоді далі на північ до Карлсгефена серед боліт. Карлсгефен має коротку смугу з твердим покриттям близько 690 м."
+      }
+    },
+    {
+      "from": "EDWK",
+      "to": "EDXJ",
+      "via": [
+        {
+          "name": {
+            "en": "Stade",
+            "uk": "Штаде"
+          },
+          "lat": 53.6,
+          "lon": 9.476
+        },
+        {
+          "name": {
+            "en": "Kiel Canal locks, Brunsbüttel",
+            "uk": "Шлюзи Кільського каналу, Брунсбюттель"
+          },
+          "lat": 53.893,
+          "lon": 9.145
+        },
+        {
+          "name": {
+            "en": "Friedrichstadt",
+            "uk": "Фрідріхштадт"
+          },
+          "lat": 54.375,
+          "lon": 9.087
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 22 — The Elbe, the Kiel Canal and home to Husum.** North of the moor the land falls to the Elbe marshes and Stade, a Hanseatic town with gabled houses around its old harbour; an Airbus plant lies on the river nearby. The Elbe here is a broad estuary busy with ocean ships bound for Hamburg. On the far bank, at Brunsbüttel, the big locks lead into the Kiel Canal, opened in 1895 and one of the busiest artificial waterways in the world. Beyond the green marshes of Dithmarschen the Eider is reached at Friedrichstadt, founded in 1621 by Dutch settlers, with canals and stepped gables. Husum, the grey town by the sea of the writer Theodor Storm, lies just north, where the tour began.\n\n*Navigation:* north-east from Karlshöfen to Stade — cruise 2,000 ft, staying west of the Hamburg control zone. Cross the Elbe north-west to Brunsbüttel and keep clear of the industrial zones on the river, then fly north over the marshes to the Eider at Friedrichstadt and on to Husum. Husum–Schwesing has a paved runway of about 1,450 m north-east of the town; expect wind off the sea.",
+        "uk": "**Етап 22 — Ельба, Кільський канал і додому, до Гузума.** На північ від боліт земля опускається до маршів Ельби й Штаде — ганзейського міста з будинками під фронтонами довкола старої гавані; неподалік на річці стоїть завод Airbus. Ельба тут — широкий естуарій, жвавий від океанських суден, що йдуть до Гамбурга. На протилежному березі, у Брунсбюттелі, великі шлюзи ведуть у Кільський канал, відкритий 1895 року, — один із найжвавіших штучних водних шляхів світу. За зеленими маршами Дітмаршена ви дістанетеся Айдера біля Фрідріхштадта, заснованого 1621 року голландськими переселенцями, — з каналами й ступінчастими фронтонами. Трохи північніше лежить Гузум, «сіре місто біля моря» письменника Теодора Шторма, де тур і почався.\n\n*Навігація:* з Карлсгефена на північний схід до Штаде — крейсерська висота 2000 футів, на захід від контрольованої зони Гамбурга. Перетніть Ельбу на північний захід до Брунсбюттеля й оминайте промислові зони на річці, тоді летіть на північ над маршами до Айдера біля Фрідріхштадта й далі до Гузума. Гузум-Швезінг має смугу з твердим покриттям близько 1450 м на північний схід від міста; чекайте вітру з моря."
       }
     }
   ],
