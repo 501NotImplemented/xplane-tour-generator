@@ -93,7 +93,11 @@ export interface FlightServiceOptions {
   readonly flights: FlightLibrary;
   readonly tours: {
     get(id: string): Promise<Tour | undefined>;
-    update(tour: Tour): Promise<void>;
+    /** Changes the tour as it is on disk now (`TourLibrary.modify`); undefined: no such tour. */
+    modify(
+      id: string,
+      change: (current: Tour) => Tour | undefined | Promise<Tour | undefined>,
+    ): Promise<Tour | undefined>;
   };
   /** Airports to name departure and arrival by (the generator pool). */
   readonly airports: () => readonly NamedPlace[];
@@ -156,6 +160,8 @@ export class FlightService {
     this.activeTourId = await this.options.flights.activeTour();
     this.activeTestFly = this.activeTourId !== null && (await this.options.flights.activeTestFly());
     this.lastFlight = (await this.options.flights.list(1))[0] ?? null;
+    // Results a crash or a locked tour file kept from their tours.
+    this.queue = this.queue.then(() => this.applyPending());
   }
 
   /** The flight so far, for the companion's live rule check; null when none. */
@@ -260,9 +266,13 @@ export class FlightService {
   async setActiveTour(tourId: string | null, testFly = false): Promise<RecorderStatus> {
     const test = tourId !== null && testFly;
     if (tourId !== null) {
-      const tour = await this.tour(tourId);
-      const started = test ? tour : startTour(tour, this.options.now());
-      if (started !== tour) await this.options.tours.update(started);
+      await this.tour(tourId);
+      if (!test) {
+        await this.options.tours.modify(tourId, (tour) => {
+          const started = startTour(tour, this.options.now());
+          return started === tour ? undefined : started;
+        });
+      }
     }
     await this.options.flights.setActiveTour(tourId, test);
     this.activeTourId = tourId;
@@ -274,25 +284,26 @@ export class FlightService {
 
   /** Forgets the author's test results of a tour. */
   async clearTestFlight(tourId: string): Promise<Tour> {
-    const tour = await this.tour(tourId);
-    const cleared = { ...withoutTestFlight(tour), updatedAt: this.options.now().toISOString() };
-    await this.options.tours.update(cleared);
+    await this.tour(tourId);
+    const cleared = await this.options.tours.modify(tourId, (tour) => ({
+      ...withoutTestFlight(tour),
+      updatedAt: this.options.now().toISOString(),
+    }));
+    if (cleared === undefined) return this.tour(tourId);
     return cleared;
   }
 
   /** A leg flown without a recording (section 11, "Completion handling"). */
   async selfReport(tourId: string, legIndex: number): Promise<Tour> {
-    const tour = await this.tour(tourId);
-    if (tour.legs[legIndex] === undefined) {
-      throw new FlightServiceError(FlightServiceErrorCode.noSuchLeg, 'The tour has no such leg.');
-    }
+    await this.tour(tourId);
     const now = this.options.now();
-    const updated = recordLegResult(
-      startTour(tour, now),
-      selfReportedLeg(tour, legIndex, now),
-      now,
-    );
-    await this.options.tours.update(updated);
+    const updated = await this.options.tours.modify(tourId, (tour) => {
+      if (tour.legs[legIndex] === undefined) {
+        throw new FlightServiceError(FlightServiceErrorCode.noSuchLeg, 'The tour has no such leg.');
+      }
+      return recordLegResult(startTour(tour, now), selfReportedLeg(tour, legIndex, now), now);
+    });
+    if (updated === undefined) return this.tour(tourId);
     return updated;
   }
 
@@ -342,13 +353,15 @@ export class FlightService {
     const read = await this.readLogbook();
     if ((!read.changed && !always) || this.activeTourId === null || this.activeTestFly)
       return undefined;
-    const tour = await this.options.tours.get(this.activeTourId);
-    if (tour === undefined) return undefined;
-    const matched = matchLogbook(tour, read.entries, this.options.now());
-    if (matched === tour) return undefined;
-    await this.options.tours.update(matched);
+    let changed = false;
+    const matched = await this.options.tours.modify(this.activeTourId, (tour) => {
+      const result = matchLogbook(tour, read.entries, this.options.now());
+      changed = result !== tour;
+      return changed ? result : undefined;
+    });
+    if (matched === undefined || !changed) return undefined;
     this.options.logger.info(
-      { tour: tour.id, legs: matched.progress.completedLegs.length },
+      { tour: matched.id, legs: matched.progress.completedLegs.length },
       'legs matched to the X-Plane logbook',
     );
     this.options.onTourChanged?.(matched);
@@ -385,17 +398,22 @@ export class FlightService {
   }
 
   private enqueue(flight: FlightRecord): void {
+    // The tour flown when the flight ended, not when it is stored: Fly
+    // this leg may choose another tour while the queue is busy.
+    const flown = { tourId: this.activeTourId, test: this.activeTestFly };
     this.queue = this.queue
-      .then(() => this.complete(flight))
+      .then(() => this.complete(flight, flown))
       .catch((error: unknown) =>
         this.options.logger.error({ error, flight: flight.id }, 'could not store a flight'),
       );
     this.changed();
   }
 
-  private async complete(recorded: FlightRecord): Promise<void> {
-    const tour =
-      this.activeTourId === null ? undefined : await this.options.tours.get(this.activeTourId);
+  private async complete(
+    recorded: FlightRecord,
+    flown: { readonly tourId: string | null; readonly test: boolean },
+  ): Promise<void> {
+    const tour = flown.tourId === null ? undefined : await this.options.tours.get(flown.tourId);
     // The tour's own stops name places too: a strip may be missing from the database.
     const airports = [...(tour?.stops ?? []), ...this.options.airports()];
     const name = (place: FlightPlace): FlightPlace => {
@@ -409,22 +427,21 @@ export class FlightService {
     };
 
     // A test flight is judged as if nothing were flown yet, in any order.
-    const test = this.activeTestFly;
+    const test = flown.test;
     const judged = tour === undefined ? undefined : test ? testFlyView(tour) : tour;
     const legIndex = judged === undefined ? undefined : matchLeg(flight, judged);
     if (tour !== undefined && judged !== undefined && legIndex !== undefined) {
-      const validation = validateLeg(flight, judged, legIndex);
-      flight = { ...flight, validation };
-      const now = this.options.now();
-      const result = legProgressOf(validation, flight.id, flight.endedAt);
-      await this.options.tours.update(
-        test
-          ? { ...recordTestResult(tour, result, now), updatedAt: now.toISOString() }
-          : recordLegResult(tour, result, now),
-      );
+      flight = { ...flight, validation: validateLeg(flight, judged, legIndex) };
     }
+    // The flight is stored first: a tour that cannot be written (locked by
+    // a sync tool, trashed meanwhile) must not cost the flight. Its result
+    // waits in the pending list until the tour takes it.
     await this.options.flights.save(flight);
     this.lastFlight = summarizeFlight(flight);
+    if (tour !== undefined && flight.validation !== null) {
+      await this.options.flights.addPending({ flightId: flight.id, tourId: tour.id, test });
+      await this.applyPending();
+    }
     this.options.logger.info(
       {
         flight: flight.id,
@@ -455,6 +472,35 @@ export class FlightService {
       throw new FlightServiceError(FlightServiceErrorCode.noSuchTour, 'No such tour.');
     }
     return tour;
+  }
+
+  /**
+   * Gives tours the results of flights stored while the tour could not be
+   * written. A result whose tour is gone is dropped; one that fails again
+   * stays for the next flight or the next start.
+   */
+  private async applyPending(): Promise<void> {
+    for (const pending of await this.options.flights.pending()) {
+      try {
+        const flight = await this.options.flights.get(pending.flightId);
+        const validation = flight?.validation ?? null;
+        if (flight !== undefined && validation !== null) {
+          const result = legProgressOf(validation, flight.id, flight.endedAt);
+          const now = this.options.now();
+          await this.options.tours.modify(pending.tourId, (tour) =>
+            pending.test
+              ? { ...recordTestResult(tour, result, now), updatedAt: now.toISOString() }
+              : recordLegResult(tour, result, now),
+          );
+        }
+        await this.options.flights.removePending(pending.flightId);
+      } catch (error) {
+        this.options.logger.warn(
+          { err: error, flight: pending.flightId, tour: pending.tourId },
+          'a flight result is kept to give to its tour later',
+        );
+      }
+    }
   }
 
   private changed(): void {

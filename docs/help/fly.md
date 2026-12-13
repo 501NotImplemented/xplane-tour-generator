@@ -28,6 +28,9 @@ The tour you are flying, the next leg, and the link to X-Plane.
 When you land, the flight is checked against the leg: a landing at the
 destination ticks it off, a landing at one of the leg's alternates
 counts as a diversion. Pauses, time acceleration and replays are fine.
+The flight is stored even when the tour cannot be changed at that moment
+(another program holds the file): the tour takes the leg's result at the
+next flight or the next start of the app.
 
 ## On a tablet, a phone or inside X-Plane
 

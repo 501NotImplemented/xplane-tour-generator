@@ -168,6 +168,8 @@ export const FlightFormat = {
   fileExtension: '.json',
   /** Remembers the tour being flown. */
   activeTourFile: 'active-tour.json',
+  /** Results of stored flights that their tours have not taken yet. */
+  pendingFile: 'pending-results.json',
 } as const;
 
 /** Fields of one track point, in the order of the stored tuple. */

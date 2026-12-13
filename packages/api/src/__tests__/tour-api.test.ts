@@ -1274,6 +1274,29 @@ describe('tour API', () => {
     expect(again.tour.picture?.title).toBe('b.jpg');
   });
 
+  it('writes only the picture: an edit made while Wikimedia answered is kept', async () => {
+    const { library } = await withLibrary();
+    let id = '';
+    const api: TourApi = new TourApi({
+      airports: source,
+      tours: library,
+      findPicture: async () => {
+        // The pilot renames the tour while the lookup waits on the network.
+        await api.updateTour({ id, name: 'Renamed meanwhile' });
+        return null;
+      },
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Before', request: generated.request, rank: 1 }),
+    );
+    id = tour.id;
+    const found = await api.findTourPicture({ id });
+    expect(found.tour.name).toBe('Renamed meanwhile');
+    expect(found.tour.picture).toBeNull();
+    expect((await api.getTour({ id })).tour.name).toBe('Renamed meanwhile');
+  });
+
   it('leaves the picture to a later look when Wikimedia does not answer', async () => {
     const { library } = await withLibrary();
     let calls = 0;

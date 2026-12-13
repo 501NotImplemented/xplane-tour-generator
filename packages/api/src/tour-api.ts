@@ -1509,28 +1509,32 @@ export class TourApi {
         .filter((airport) => airport !== undefined);
       metars = await this.options.metars(airports);
     }
-    const routed =
-      this.options.navdata === undefined
-        ? undefined
-        : await withIfrRoutes(original, this.options.navdata, input.legs, metars);
-    if (routed === undefined) {
-      throw new ApiError(
+    const navdata = this.options.navdata;
+    const noNavdata = () =>
+      new ApiError(
         ApiErrorCode.noNavdata,
         "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder.",
       );
-    }
-    const tour = { ...routed, updatedAt: this.now().toISOString() };
-    await this.library().update(tour);
+    if (navdata === undefined) throw noNavdata();
+    // Routed on the tour as it is when written: a leg flown or an edit
+    // made while the METARs were read is kept. The navdata is local.
+    const tour = await this.change(input.id, async (current) => {
+      if ((input.legs ?? []).some((index) => index >= current.legs.length)) {
+        throw new ApiError(ApiErrorCode.badEdit, 'the tour changed: it has fewer legs now');
+      }
+      const routed = await withIfrRoutes(current, navdata, input.legs, metars);
+      if (routed === undefined) throw noNavdata();
+      return { ...routed, updatedAt: this.now().toISOString() };
+    });
     return { tour };
   }
 
   /** The legs flown direct again. */
   async clearIfrRoutes(input: TourIdInput): Promise<TourResult> {
-    const tour = {
-      ...withoutIfrRoutes(await this.tour(input.id)),
+    const tour = await this.change(input.id, (current) => ({
+      ...withoutIfrRoutes(current),
       updatedAt: this.now().toISOString(),
-    };
-    await this.library().update(tour);
+    }));
     return { tour };
   }
 
@@ -1674,7 +1678,25 @@ export class TourApi {
   }
 
   async updateTour(input: UpdateTourInput): Promise<TourResult> {
-    const original = await this.tour(input.id);
+    // Read before the change, which runs on the tour as it is on disk and must not wait.
+    const performance =
+      input.aircraftPerformance === undefined || input.aircraftPerformance === null
+        ? input.aircraftPerformance
+        : input.aircraftPerformance === 'littleNavmap'
+          ? await this.littleNavmapAircraft()
+          : await this.profileAircraft(input.aircraftPerformance.profileId);
+    const tour = await this.change(input.id, (original) =>
+      this.updatedTour(original, input, performance),
+    );
+    return { tour };
+  }
+
+  /** The tour with the fields of the input changed; untouched fields stay as they are. */
+  private updatedTour(
+    original: Tour,
+    input: UpdateTourInput,
+    performance: TourAircraftPerformance | null | undefined,
+  ): Tour {
     const legChanges = new Map((input.legs ?? []).map((change) => [change.index, change]));
     const missing = [...legChanges.keys()].find((index) => index >= original.legs.length);
     if (missing !== undefined) {
@@ -1736,20 +1758,11 @@ export class TourApi {
         },
       };
     }
-    if (input.aircraftPerformance !== undefined) {
+    if (performance !== undefined) {
       const aircraft = { classId: tour.aircraft.classId, profile: tour.aircraft.profile };
       tour = {
         ...tour,
-        aircraft:
-          input.aircraftPerformance === null
-            ? aircraft
-            : {
-                ...aircraft,
-                performance:
-                  input.aircraftPerformance === 'littleNavmap'
-                    ? await this.littleNavmapAircraft()
-                    : await this.profileAircraft(input.aircraftPerformance.profileId),
-              },
+        aircraft: performance === null ? aircraft : { ...aircraft, performance },
       };
     }
     const aircraftChanged =
@@ -1771,8 +1784,7 @@ export class TourApi {
         newTime ? { plannedAt } : {},
       );
     }
-    await this.library().update(tour);
-    return { tour };
+    return tour;
   }
 
   /**
@@ -1831,21 +1843,21 @@ export class TourApi {
 
   /** Adds, removes, moves or replaces stops; every figure is worked out again. */
   async editTour(input: EditTourInput): Promise<TourResult> {
-    const original = await this.tour(input.id);
-    let route: string[];
-    try {
-      route = applyEdits(editableIdents(original), isLoopType(original.type), input.edits);
-    } catch (error) {
-      if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
-      throw error;
-    }
     const added = input.edits.flatMap((edit) =>
       edit.kind === TourEditKind.add || edit.kind === TourEditKind.replace
         ? [edit.ident.toUpperCase()]
         : [],
     );
-    const tour = this.reroute(original, route, { added });
-    await this.library().update(tour);
+    const tour = await this.change(input.id, (original) => {
+      let route: string[];
+      try {
+        route = applyEdits(editableIdents(original), isLoopType(original.type), input.edits);
+      } catch (error) {
+        if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
+        throw error;
+      }
+      return this.reroute(original, route, { added });
+    });
     return { tour };
   }
 
@@ -4765,10 +4777,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     const at = this.now().toISOString();
     for (const ref of series.tours) {
       if (ref.tourId === input.tourId && legRules === undefined) continue;
-      const tour = await this.library().get(ref.tourId);
-      if (tour === undefined) continue;
-      const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
-      await this.library().update({ ...ruled, rules, updatedAt: at });
+      await this.library().modify(ref.tourId, (tour) => {
+        const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
+        return { ...ruled, rules, updatedAt: at };
+      });
     }
     const template: SeriesTemplate = { ...series.template, rules };
     if (legRules === null) delete (template as { legRules?: LegRules }).legRules;
@@ -4981,9 +4993,12 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       // saved and the next look asks again.
       return { tour };
     }
-    const picture = found ?? tour.picture ?? null;
-    const updated: Tour = { ...tour, picture };
-    await this.library().update(updated);
+    // Only the picture is written, on the tour as it is now: the look
+    // took seconds, and the tour may have been edited meanwhile.
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      picture: found ?? current.picture ?? null,
+    }));
     return { tour: updated };
   }
 
@@ -4998,12 +5013,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       throw new ApiError(ApiErrorCode.badCover, 'The image is not a JPEG, PNG or WebP file.');
     }
     await this.library().writeCover(tour.id, mediaType, input.bytes);
-    const updated: Tour = {
-      ...tour,
-      cover: { mediaType, version: coverVersion(input.bytes), credit: tour.cover?.credit ?? '' },
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      cover: { mediaType, version: coverVersion(input.bytes), credit: current.cover?.credit ?? '' },
       updatedAt: this.now().toISOString(),
-    };
-    await this.library().update(updated);
+    }));
     return { tour: updated };
   }
 
@@ -5011,8 +5025,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   async removeCover(input: TourIdInput): Promise<TourResult> {
     const tour = await this.tour(input.id);
     await this.library().removeCover(tour.id);
-    const updated: Tour = { ...tour, cover: null, updatedAt: this.now().toISOString() };
-    await this.library().update(updated);
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      cover: null,
+      updatedAt: this.now().toISOString(),
+    }));
     return { tour: updated };
   }
 
@@ -5340,6 +5357,13 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
 
   private async tour(id: string): Promise<Tour> {
     const tour = await this.library().get(id);
+    if (tour === undefined) throw this.noSuchTour(id);
+    return tour;
+  }
+
+  /** Changes the tour as it is on disk now (`TourLibrary.modify`); the new tour. */
+  private async change(id: string, change: (current: Tour) => Tour | Promise<Tour>): Promise<Tour> {
+    const tour = await this.library().modify(id, change);
     if (tour === undefined) throw this.noSuchTour(id);
     return tour;
   }
