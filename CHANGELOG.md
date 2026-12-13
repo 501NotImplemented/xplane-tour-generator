@@ -6,6 +6,11 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.8
 
+- The tray icon's helper, XTourTray.exe, now comes in the archive beside
+  XTourGenerator.exe instead of inside it: the program no longer writes a
+  program to disk and starts it, which ESET took for a trojan
+  (Win32/Beh.A5, Win32/Beh.A6). Keep both files in the same folder; you
+  still start only XTourGenerator.exe.
 - While the World VFR tours are being added (the first start after an
   update, about a minute), a line above the tour list shows how many are
   in, and the list fills as they come instead of all at the end.

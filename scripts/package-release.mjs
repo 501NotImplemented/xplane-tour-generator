@@ -4,6 +4,7 @@
 //
 //   Windows: dist/release/XTourGenerator-<version>-windows.zip
 //     XTourGenerator.exe
+//     XTourTray.exe        (the tray icon; started by the program, kept beside it)
 //     README.txt
 //     THIRD-PARTY-NOTICES.txt
 //
@@ -50,6 +51,11 @@ if (process.env.XTOUR_PERSONAL === '1') {
   fail('XTOUR_PERSONAL is set: personal features must not go into a public release.');
 }
 if (!existsSync(executable)) fail(`No dist/${executableName}: run npm run build:sea first.`);
+const trayHelperName = 'XTourTray.exe';
+const trayHelper = path.join(dist, trayHelperName);
+if (isWindows && !existsSync(trayHelper)) {
+  fail(`No dist/${trayHelperName}: run npm run build:tray, then npm run build:sea.`);
+}
 if (!existsSync(path.join(dist, 'plugin', 'plugin.json'))) {
   fail('The executable carries no X-Plane plugin: run npm run plugin:build, then build again.');
 }
@@ -137,6 +143,8 @@ Start
   unsigned: choose "More info", then "Run anyway". A tray icon appears and
   the window opens in Chrome (or Edge). Closing the window keeps the
   application running for the recorder; quit from the tray icon.
+  Keep XTourTray.exe in the same folder: the program starts it for the
+  tray icon, and without it there is no icon to quit from.
 
 First steps
   1. Airports: the database is built from your X-Plane installation on the
@@ -151,8 +159,9 @@ Needs
 Your files
   Settings:            %APPDATA%\\XTourGenerator\\
   Tours, flights, log: %LOCALAPPDATA%\\XTourGenerator\\
-  Removing the program: quit it, delete XTourGenerator.exe, the two folders
-  above, and Resources\\plugins\\XTourGenerator in X-Plane.
+  Removing the program: quit it, delete XTourGenerator.exe and
+  XTourTray.exe, the two folders above, and
+  Resources\\plugins\\XTourGenerator in X-Plane.
 `;
 
 const LinuxGuide = `X-Plane Tour Generator ${version}
@@ -204,6 +213,7 @@ function writeWindowsZip() {
     zipSync(
       {
         [executableName]: readFileSync(executable),
+        [trayHelperName]: readFileSync(trayHelper),
         'README.txt': strToU8(crlf(WindowsGuide)),
         'THIRD-PARTY-NOTICES.txt': strToU8(crlf(notices())),
       },
