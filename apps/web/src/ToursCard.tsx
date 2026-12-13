@@ -247,11 +247,15 @@ export function ToursCard({
     [onShow, onMap],
   );
   editOnMapRef.current = (target, edit) => {
-    api
-      .editTour(target.id, [edit])
-      .then(changed, (failure: unknown) =>
-        setMessage({ text: errorText(failure, t), error: true }),
-      );
+    api.editTour(target.id, [edit]).then(
+      ({ tour: next, droppedResults }) => {
+        changed(next);
+        if (droppedResults > 0) {
+          setMessage({ text: t(CommonKey.toursResultsDropped, { count: droppedResults }) });
+        }
+      },
+      (failure: unknown) => setMessage({ text: errorText(failure, t), error: true }),
+    );
   };
 
   // The open tour takes the place of the list; back, the list is where it was.
@@ -823,7 +827,13 @@ function TourEditor({
   };
 
   const edit = (edits: TourEdit[]): Promise<void> =>
-    run(async () => onChanged(await api.editTour(tour.id, edits)));
+    run(async () => {
+      const { tour: next, droppedResults } = await api.editTour(tour.id, edits);
+      onChanged(next);
+      if (droppedResults > 0) {
+        onMessage({ text: t(CommonKey.toursResultsDropped, { count: droppedResults }) });
+      }
+    });
 
   // A sight of an opened leg made one of its mandatory waypoints, or taken off again.
   const sightWaypointFor = (index: number): SightWaypointAction | undefined => {

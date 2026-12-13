@@ -405,6 +405,8 @@
     "addBefore": "avant {{ident}}",
     "addAtEnd": "à la fin",
     "returnStop": "retour à {{ident}}",
+    "resultsDropped_one": "La modification a supprimé le résultat de {{count}} étape volée : cette étape ne fait plus partie de l’itinéraire.",
+    "resultsDropped_other": "La modification a supprimé les résultats de {{count}} étapes volées : ces étapes ne font plus partie de l’itinéraire.",
     "legs": "Étapes",
     "version": "Version {{version}}",
     "edited": "modifié après sa génération",

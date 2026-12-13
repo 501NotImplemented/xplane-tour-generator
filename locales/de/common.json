@@ -395,6 +395,8 @@
     "addBefore": "vor {{ident}}",
     "addAtEnd": "am Ende",
     "returnStop": "zurück nach {{ident}}",
+    "resultsDropped_one": "Die Änderung hat das Ergebnis von {{count}} geflogenen Etappe verworfen: Diese Etappe ist nicht mehr in der Route.",
+    "resultsDropped_other": "Die Änderung hat die Ergebnisse von {{count}} geflogenen Etappen verworfen: Diese Etappen sind nicht mehr in der Route.",
     "legs": "Etappen",
     "version": "Version {{version}}",
     "edited": "nach dem Erstellen geändert",

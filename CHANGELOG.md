@@ -24,6 +24,15 @@ section becomes the notes of the GitHub release.
   tour's photo was looked up, or an edit made through the MCP server while
   the app wrote the tour: each change is now made on the tour as it is at
   that moment, and both are kept.
+- Adding, removing or moving a stop no longer throws away the results of
+  legs already flown: a leg that is still the same two stops keeps its
+  result, even when it moves to another place in the route. Only a leg
+  the edit removes, splits or joins loses its result, and the app says
+  how many did.
+- In a route that flies the same two airports more than once, an edit
+  or **Fly it in reverse** no longer gives one leg the briefing, rules,
+  IFR route or waypoints of the other. A reversed tour's distances and
+  times now follow its waypoints, not the straight line.
 
 ## 0.9.8
 

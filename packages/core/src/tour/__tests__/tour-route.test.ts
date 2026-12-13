@@ -3,6 +3,8 @@ import {
   cheapestInsertion,
   legSpokes,
   applyEdits,
+  applyEditsWithOrigins,
+  legOrigins,
   nextVersion,
   reversedLegExtras,
   reversedRoute,
@@ -13,6 +15,8 @@ import {
 import { TourLimit } from '../tour.constants';
 import type { TourLeg } from '../tour-types';
 import { fileSlug } from '../file-slug';
+import { reindexResults } from '../../flight/leg-validation';
+import type { LegProgress } from '../../flight/flight-types';
 import type { Tour } from '../tour-types';
 
 const failsWith = (problem: string, work: () => unknown) =>
@@ -33,6 +37,59 @@ describe('route edits', () => {
     expect(
       applyEdits(['A', 'B', 'C'], true, [{ kind: TourEditKind.replace, index: 0, ident: 'Z' }]),
     ).toEqual(['Z', 'B', 'C', 'Z']);
+  });
+
+  it('knows where each stop of the edited route was before', () => {
+    expect(
+      applyEditsWithOrigins(['A', 'B', 'C', 'D'], false, [
+        { kind: TourEditKind.add, index: 1, ident: 'x' },
+      ]),
+    ).toEqual({ route: ['A', 'X', 'B', 'C', 'D'], origins: [0, undefined, 1, 2, 3] });
+    expect(
+      applyEditsWithOrigins(['A', 'B', 'C'], false, [
+        { kind: TourEditKind.move, from: 2, to: 0 },
+        { kind: TourEditKind.replace, index: 1, ident: 'Z' },
+      ]).origins,
+    ).toEqual([2, undefined, 1]);
+    // A loop's return is the old return while the base stays the base.
+    expect(
+      applyEditsWithOrigins(['A', 'B', 'C'], true, [{ kind: TourEditKind.remove, index: 1 }]),
+    ).toEqual({ route: ['A', 'C', 'A'], origins: [0, 2, 3] });
+    expect(
+      applyEditsWithOrigins(['A', 'B', 'C'], true, [{ kind: TourEditKind.move, from: 0, to: 2 }])
+        .origins,
+    ).toEqual([1, 2, 0, undefined]);
+  });
+
+  it('keeps flown legs and their words with the same legs after an edit', () => {
+    const legs = (route: string[]) =>
+      route.slice(1).map((to, index) => ({ from: route[index] ?? '', to }));
+    // A stop added at the front: every old leg moves one place on.
+    const added = applyEditsWithOrigins(['A', 'B', 'C', 'D', 'E'], false, [
+      { kind: TourEditKind.add, index: 1, ident: 'X' },
+    ]);
+    const before = legs(['A', 'B', 'C', 'D', 'E']);
+    const origins = legOrigins(before, legs(added.route), added.origins);
+    expect(origins).toEqual([undefined, undefined, 1, 2, 3]);
+    const result = (index: number, from: string, to: string) =>
+      ({ index, from, to, outcome: 'completed' }) as unknown as LegProgress;
+    const after = legs(added.route) as unknown as Parameters<typeof reindexResults>[2];
+    expect(
+      reindexResults(
+        [result(0, 'A', 'B'), result(2, 'C', 'D'), result(3, 'D', 'E')],
+        origins,
+        after,
+      ),
+    ).toEqual([result(3, 'C', 'D'), result(4, 'D', 'E')]);
+
+    // The same two airports twice: removing the first stop keeps the second A-B its own.
+    const twice = legs(['A', 'B', 'A', 'B', 'C']);
+    const removed = applyEditsWithOrigins(['A', 'B', 'A', 'B', 'C'], false, [
+      { kind: TourEditKind.remove, index: 0 },
+    ]);
+    expect(legOrigins(twice, legs(removed.route), removed.origins)).toEqual([1, 2, 3]);
+    // Without the stops' origins (a route read from files) each old leg is taken once.
+    expect(legOrigins(twice, legs(['A', 'B', 'A', 'B', 'C']))).toEqual([0, 1, 2, 3]);
   });
 
   it('refuses routes that cannot be flown', () => {
@@ -120,6 +177,24 @@ describe('a tour flown the other way round', () => {
     expect(ba?.rules).toEqual({ maxTouchdownFpm: 300 });
     expect(ba?.waypoints.map((point) => point.ident)).toEqual(['TWO', 'ONE']);
     expect(ba?.booklet).toBeNull();
+  });
+
+  it('takes each leg from its mirrored position when the same two airports repeat', () => {
+    const leg = (from: string, to: string, name: string) =>
+      ({
+        from,
+        to,
+        waypoints: [{ ident: name, name: null, latitude: 0, longitude: 0, radiusNm: 1 }],
+        rules: null,
+        booklet: null,
+      }) as unknown as TourLeg;
+    const original = [leg('A', 'B', 'W1'), leg('B', 'A', 'W2'), leg('A', 'B', 'W3')];
+    const reversed = reversedLegExtras(original, [
+      leg('B', 'A', ''),
+      leg('A', 'B', ''),
+      leg('B', 'A', ''),
+    ]);
+    expect(reversed.map((item) => item.waypoints[0]?.ident)).toEqual(['W3', 'W2', 'W1']);
   });
 });
 

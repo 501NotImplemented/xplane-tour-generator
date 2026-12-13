@@ -9,7 +9,7 @@
  * always follows the departure.
  */
 import { customsStopIndexes } from '../customs/customs';
-import { keepProgress } from '../flight/leg-validation';
+import { keepProgress, reindexResults } from '../flight/leg-validation';
 import { greatCircleDistanceNm, type GeoPoint } from '../geo/great-circle';
 import { AircraftClasses } from '../generator/generator.constants';
 import type {
@@ -147,7 +147,23 @@ export function applyEdits(
   loop: boolean,
   edits: readonly TourEdit[],
 ): string[] {
+  return applyEditsWithOrigins(editable, loop, edits).route;
+}
+
+/**
+ * The route after the edits, and for each of its stops the position of
+ * the stop it was in the old route (the loop's return included), or
+ * undefined for an airport the edits put in. The legs between two stops
+ * that were next to each other before are the same legs: their results
+ * and what the author attached to them go with them (legOrigins).
+ */
+export function applyEditsWithOrigins(
+  editable: readonly string[],
+  loop: boolean,
+  edits: readonly TourEdit[],
+): { route: string[]; origins: (number | undefined)[] } {
   const list = [...editable];
+  const from: (number | undefined)[] = editable.map((_, index) => index);
   const check = (index: number, length: number): void => {
     if (!Number.isInteger(index) || index < 0 || index >= length) {
       throw new TourEditError(
@@ -161,25 +177,33 @@ export function applyEdits(
       case TourEditKind.add:
         check(edit.index, list.length + 1);
         list.splice(edit.index, 0, edit.ident.toUpperCase());
+        from.splice(edit.index, 0, undefined);
         break;
       case TourEditKind.remove:
         check(edit.index, list.length);
         list.splice(edit.index, 1);
+        from.splice(edit.index, 1);
         break;
       case TourEditKind.move: {
         check(edit.from, list.length);
         check(edit.to, list.length);
         const [moved] = list.splice(edit.from, 1);
         list.splice(edit.to, 0, moved as string);
+        const [origin] = from.splice(edit.from, 1);
+        from.splice(edit.to, 0, origin);
         break;
       }
       case TourEditKind.replace:
         check(edit.index, list.length);
+        if (list[edit.index] !== edit.ident.toUpperCase()) from[edit.index] = undefined;
         list[edit.index] = edit.ident.toUpperCase();
         break;
     }
   }
   const route = loop && list.length > 0 ? [...list, list[0] as string] : list;
+  // The loop's return is the old return when the base is still the base.
+  const origins =
+    loop && list.length > 0 ? [...from, from[0] === 0 ? editable.length : undefined] : from;
   // A loop needs a stop besides its base: base, stop, base.
   const minimum = loop ? TourLimit.minStops + 1 : TourLimit.minStops;
   if (route.length < minimum) {
@@ -199,7 +223,41 @@ export function applyEdits(
       );
     }
   }
-  return route;
+  return { route, origins };
+}
+
+/**
+ * For each leg of a new route, the index of the old leg it still is, or
+ * undefined for a new leg. With the stops' origins (applyEditsWithOrigins)
+ * a leg is the old one when its two stops were the old leg's two stops;
+ * without them (a route read from files), the old leg between the same
+ * two airports, the one at the same position first, each old leg taken
+ * once. Either way a route that flies the same two airports more than
+ * once (Larnaca-Paphos and back, twice) keeps each leg apart.
+ */
+export function legOrigins(
+  previous: readonly Pick<TourLeg, 'from' | 'to'>[],
+  legs: readonly Pick<TourLeg, 'from' | 'to'>[],
+  stopOrigins?: readonly (number | undefined)[],
+): (number | undefined)[] {
+  const same = (at: number, leg: Pick<TourLeg, 'from' | 'to'>): boolean =>
+    previous[at]?.from === leg.from && previous[at]?.to === leg.to;
+  if (stopOrigins !== undefined) {
+    return legs.map((leg, index) => {
+      const at = stopOrigins[index];
+      return at !== undefined && stopOrigins[index + 1] === at + 1 && same(at, leg)
+        ? at
+        : undefined;
+    });
+  }
+  const used = new Set<number>();
+  return legs.map((leg, index) => {
+    const free = (at: number): boolean => !used.has(at) && same(at, leg);
+    const at = free(index) ? index : previous.findIndex((_, other) => free(other));
+    if (at < 0) return undefined;
+    used.add(at);
+    return at;
+  });
 }
 
 export function settingsFromRequest(request: GeneratorRequest): TourSettings {
@@ -283,21 +341,15 @@ export function airportNotInXPlane(stop: {
   };
 }
 
-function toLegs(candidate: RouteCandidate, previous?: readonly TourLeg[]): TourLeg[] {
-  // Each old leg is taken once: a route flying the same two airports more
-  // than once (Larnaca–Paphos and back, twice) keeps each leg's own words.
-  const used = new Set<number>();
-  const sameLeg = (from: string, to: string, index: number): TourLeg | undefined => {
-    const matches = (at: number): boolean =>
-      !used.has(at) && previous?.[at]?.from === from && previous[at]?.to === to;
-    const at = matches(index) ? index : (previous ?? []).findIndex((_, other) => matches(other));
-    if (at < 0 || previous === undefined) return undefined;
-    used.add(at);
-    return previous[at];
-  };
+function toLegs(
+  candidate: RouteCandidate,
+  previous?: readonly TourLeg[],
+  origins?: readonly (number | undefined)[],
+): TourLeg[] {
   return candidate.legs.map((leg, index) => {
     // Keep what the author attached to a leg that is still the same leg.
-    const same = sameLeg(leg.from, leg.to, index);
+    const at = origins?.[index];
+    const same = at === undefined ? undefined : previous?.[at];
     return {
       ...leg,
       waypoints: same?.waypoints ?? candidate.waypoints?.[index] ?? [],
@@ -422,13 +474,25 @@ export function rerouteTour(
     readonly plannedAt?: string;
     /** Idents the user put in with this change. */
     readonly added?: readonly string[];
+    /** Where each stop of the route was in the old one (applyEditsWithOrigins). */
+    readonly stopOrigins?: readonly (number | undefined)[];
   },
 ): Tour {
   const candidate = build(route);
   const loop = isLoopType(tour.type);
   const before = new Map(tour.stops.map((stop) => [stop.ident, stop.origin]));
   const added = new Set(changes.added ?? []);
-  const legs = toLegs(candidate, tour.legs);
+  const origins = legOrigins(tour.legs, candidate.legs, changes.stopOrigins);
+  const legs = toLegs(candidate, tour.legs, origins);
+  const testFly =
+    tour.testFly == null
+      ? {}
+      : {
+          testFly: {
+            ...tour.testFly,
+            legs: reindexResults(tour.testFly.legs, origins, legs),
+          },
+        };
   const sameRoute =
     route.length === tour.stops.length &&
     route.every((airport, index) => airport.ident === tour.stops[index]?.ident);
@@ -451,7 +515,8 @@ export function rerouteTour(
     legs,
     ...routeFigures(candidate),
     provenance: changes.provenance,
-    progress: keepProgress(tour.progress, legs, changes.now),
+    progress: keepProgress(tour.progress, legs, changes.now, origins),
+    ...testFly,
   };
 }
 
@@ -587,8 +652,13 @@ export function reversedLegExtras(
   original: readonly TourLeg[],
   legs: readonly TourLeg[],
 ): TourLeg[] {
-  return legs.map((leg) => {
-    const mirror = original.find((old) => old.from === leg.to && old.to === leg.from);
+  return legs.map((leg, index) => {
+    // The same leg flown the other way is the one at the mirrored
+    // position: a route over the same two airports twice keeps each apart.
+    const opposite = (old: TourLeg | undefined): boolean =>
+      old?.from === leg.to && old.to === leg.from;
+    const mirrored = original[original.length - 1 - index];
+    const mirror = opposite(mirrored) ? mirrored : original.find((old) => opposite(old));
     if (mirror === undefined) return leg;
     const kept: { -readonly [Key in keyof LegRules]: LegRules[Key] } = { ...mirror.rules };
     delete kept.departureWindow;
