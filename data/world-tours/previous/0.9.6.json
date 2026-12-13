@@ -7,7 +7,8 @@
     "summaries": [
       "In December 1934 the Fokker *Snip* brought the first air mail across the Atlantic to Curaçao, just in time for Christmas. More than ninety years later a young pilot from Willemstad flies a Christmas mail run of her own: seven legs from Curaçao to Aruba, along the Venezuelan coast to the Los Roques archipelago and home by way of Bonaire.",
       "У грудні 1934 року «Фоккер» «Снайп» привіз на Кюрасао першу авіапошту через Атлантику — якраз на Різдво. Понад дев'яносто років по тому молода пілотеса з Віллемстада летить власним різдвяним поштовим рейсом: сім етапів від Кюрасао до Аруби, вздовж венесуельського узбережжя до архіпелагу Лос-Рокес і додому через Бонайре."
-    ]
+    ],
+    "routes": ["TNCC TNCA SVJC SVCR SVPC SVRS TNCB TNCC"]
   },
   "world-vfr-ae": {
     "titles": [
@@ -17,7 +18,8 @@
     "summaries": [
       "A field biologist and her pilot have one week of clear winter weather to count the wildlife of the Emirates from the air. Nine legs from the islands of Abu Dhabi to the Liwa dunes, the Hajar Mountains, the east coast and back to the flamingos of the capital.",
       "Польова біологиня та її пілот мають один тиждень ясної зимової погоди, щоб порахувати дику природу Еміратів з повітря. Дев'ять етапів від островів Абу-Дабі до дюн Ліви, гір Хаджар, східного узбережжя й назад — до фламінго столиці."
-    ]
+    ],
+    "routes": ["OMAD XOMAX OMDL OMAH OMSM XOMAP OMFJ OM01 OMSJ XOMNK"]
   },
   "world-vfr-af": {
     "titles": [
@@ -27,7 +29,8 @@
     "summaries": [
       "An archaeologist and her pilot fly the length of Afghanistan to photograph its ancient sites from the air for a new atlas of the Silk Road. Thirteen legs from the Helmand desert to the lapis mountains of Badakhshan, past citadels, lost Greek cities, blue lakes and the passes of the Hindu Kush.",
       "Археологиня та її пілот пролітають Афганістан з кінця в кінець, щоб сфотографувати з повітря його давні пам'ятки для нового атласу Шовкового шляху. Тринадцять етапів від гельмендської пустелі до лазуритових гір Бадахшану — повз цитаделі, загублені грецькі міста, блакитні озера й перевали Гіндукушу."
-    ]
+    ],
+    "routes": ["OAKN XOA0006 OASD OAHR OAMN OASG OAMS XOA0007 OAKB OAKS OAJL OAIX OAUZ XOA0008"]
   },
   "world-vfr-am": {
     "titles": [
@@ -37,14 +40,16 @@
     "summaries": [
       "A young pilot flies her eighty-year-old grandfather over the places of his life: the Ararat valley, the monasteries cut into rock, the earthquake town he helped rebuild, Lake Sevan and the old road north to the vineyards of Kakheti. Seven high-altitude legs through Armenia into eastern Georgia.",
       "Молода пілотеса везе свого вісімдесятирічного діда над місцями його життя: Араратською долиною, монастирями, вирубаними в скелі, містом після землетрусу, яке він допомагав відбудовувати, Севаном і старою дорогою на північ — до виноградників Кахетії. Сім високогірних етапів через Вірменію у Східну Грузію."
-    ]
+    ],
+    "routes": ["UDYZ UDYE UDSG UDLS UD21 UG22 UG25 UGGN"]
   },
   "world-vfr-ao": {
     "titles": ["Angola: From the Great River to the Desert", "Ангола: Від великої ріки до пустелі"],
     "summaries": [
       "A small documentary crew charters a high-wing four-seater to film one idea: the journey of water across Angola. Eleven legs from the mouth of the Congo past thundering falls, the dams of the Kwanza and the cool highlands, down to the Namib desert, where a plant drinks the sea fog.",
       "Невелика знімальна група фрахтує чотиримісний високоплан, щоб зняти одну ідею — подорож води через Анголу. Одинадцять етапів від гирла Конго повз гримучі водоспади, греблі Кванзи й прохолодні нагір'я аж до пустелі Наміб, де одна рослина п'є морський туман."
-    ]
+    ],
+    "routes": ["FNSO FNBC FNNG FNMA XFN0003 FN19 FNPA FNWK FNHU FN18 FNUB FNMO"]
   },
   "world-vfr-aq": {
     "titles": [
@@ -54,7 +59,8 @@
     "summaries": [
       "A small documentary crew charters a Twin Otter to film the place where flying in Antarctica began: Deception Island, where Hubert Wilkins and Ben Eielson took off in November 1928. From Patagonia across Cape Horn and the Drake Passage, down the Antarctic Peninsula past the Ukrainian Vernadsky station to Rothera, and back among the islands of the Weddell Sea.",
       "Невелика знімальна група фрахтує «Твін Оттер», щоб зняти місце, де почалися польоти в Антарктиді: острів Десепшен, звідки в листопаді 1928 року злетіли Г'юберт Вілкінс і Бен Ейелсон. З Патагонії повз мис Горн і через протоку Дрейка, далі вздовж Антарктичного півострова повз українську станцію «Академік Вернадський» до Ротери — і назад серед островів моря Ведделла."
-    ]
+    ],
+    "routes": ["SCNT SCCI SCBI SCGZ SCRM EGAR AT19 SA47 SAWB"]
   },
   "world-vfr-ar": {
     "titles": [
@@ -64,14 +70,16 @@
     "summaries": [
       "A flight instructor from San Fernando agrees to carry a sack of commemorative envelopes from Buenos Aires to the Welsh valley of the Chubut, stamping them at every airfield on the way. Eleven legs across the pampas, the dunes of the Atlantic coast and the empty Patagonian plateau, in the wake of the mail pilots of Aeroposta Argentina and of Antoine de Saint-Exupéry.",
       "Льотна інструкторка із Сан-Фернандо погоджується відвезти мішок пам'ятних конвертів із Буенос-Айреса до валлійської долини Чубуту й поставити на них штемпель кожного аеродрому дорогою. Одинадцять етапів над пампою, дюнами атлантичного узбережжя та порожнім Патагонським плато — слідами поштових пілотів «Аеропости Архентини» та Антуана де Сент-Екзюпері."
-    ]
+    ],
+    "routes": ["SADF SA4A SAZV SAEM SA1B SAZH SA92 SAA9 SA3R SAVN SAVS SA34"]
   },
   "world-vfr-at": {
     "titles": ["Austria: The Piano Tuner's Summer", "Австрія: Літо настроювачки роялів"],
     "summaries": [
       "Every June a piano tuner from Zell am See loads her tool case into a small aircraft and flies from festival to festival, getting the instruments of Austria ready for the summer. Ten legs from the Grossglockner to Vienna and back west to the floating stage of Bregenz, past lakes, abbeys and the houses of great composers.",
       "Щочервня настроювачка роялів із Целль-ам-Зее вантажить свою валізку з інструментами в маленький літак і летить від фестивалю до фестивалю, готуючи музичні інструменти Австрії до літа. Десять етапів від Гросглокнера до Відня й назад на захід, до плавучої сцени Брегенца, повз озера, абатства й домівки великих композиторів."
-    ]
+    ],
+    "routes": ["LOWZ LOKL LOKF LOKW LOGF LOAV LOAG LOLU LOIJ LOWI LOIH"]
   },
   "world-vfr-au": {
     "titles": [
@@ -81,7 +89,8 @@
     "summaries": [
       "A seabird ecologist has three weeks to count the burrows of the short-tailed shearwater before the birds come home from the North Pacific. With a retired crop-duster pilot at the controls, she flies a twelve-leg survey from Gippsland over the Great Ocean Road, the islands of Bass Strait and the wild heart of Tasmania.",
       "Дослідниця морських птахів має три тижні, щоб перелічити нори тонкодзьобого буревісника, поки птахи не повернулися з північної частини Тихого океану. За штурвалом — пілот-аграрій на пенсії, і разом вони пролітають дванадцять етапів обліку: від Гіпсленду над Великою океанською дорогою, островами Бассової протоки та дикою серцевиною Тасманії."
-    ]
+    ],
+    "routes": ["YLEG YTYA YAPO YKII YSMI YDPO YSRN YDNA YBYI YFRI YFLI YYRM YLEG"]
   },
   "world-vfr-az": {
     "titles": [
@@ -91,7 +100,8 @@
     "summaries": [
       "A pilot and a photographer have eight legs to shoot a calendar called *Nine Climates* — one picture for every face of Azerbaijan. From the windy Absheron coast to the Caucasus foothills, the earthquake lake of Göygöl, the gazelle steppe and the subtropical forests of Lankaran, and back past the rock carvings of Gobustan.",
       "Пілотеса й фотограф мають вісім етапів, щоб відзняти календар «Дев'ять кліматів» — по світлині на кожне обличчя Азербайджану. Від вітряного Абшерону до передгір'їв Кавказу, озера Гейгель, народженого землетрусом, джейранового степу й субтропічних лісів Ленкорані — і назад, повз наскельні малюнки Гобустану."
-    ]
+    ],
+    "routes": ["UB18 UB12 XUB0003 UB16 XUB0006 UG11 UB14 UB10 UB18"]
   },
   "world-vfr-ba": {
     "titles": [
@@ -101,14 +111,16 @@
     "summaries": [
       "A young chef from Mostar is about to open her own restaurant, and she wants every dish on the menu to come from a different corner of the country. Seven legs over the Neretva, the karst fields, the waterfalls of the Una and the Pliva, the salt town of Tuzla and the mountains around Sarajevo — one recipe card from every valley.",
       "Молода кухарка з Мостара от-от відкриє власний ресторан і хоче, щоб кожна страва в меню походила з іншого куточка країни. Сім етапів над Неретвою, карстовими полями, водоспадами Уни й Пліви, соляною Тузлою та горами довкола Сараєва — по картці з рецептом із кожної долини."
-    ]
+    ],
+    "routes": ["LQMO XLQ0004 XLQ0007 XLQ0008 XLQ0005 XLQ0002 LQSA LQMO"]
   },
   "world-vfr-bd": {
     "titles": ["Bangladesh: The Winter Bird Count", "Бангладеш: Зимовий облік птахів"],
     "summaries": [
       "An ornithologist and a bush pilot fly the winter waterbird count over the world's largest river delta. Twelve legs from Dhaka over the Jamuna and the Padma, the mangroves and the islands of the Meghna, the hills of Chittagong and the tea country of Sylhet — and back with a notebook full of wings.",
       "Орнітологиня і пілот лісових трас вирушають на зимовий облік водоплавних птахів над найбільшою річковою дельтою світу. Дванадцять етапів із Дакки — над Джамуною й Падмою, мангровими лісами та островами Мегхни, пагорбами Читтагонга й чайним краєм Сілхета — і назад, із зошитом, повним крил."
-    ]
+    ],
+    "routes": ["VGTJ VGBG VGSD VGRJ VGIS VGJR VGBR VGCB VGEG VGCM VGSY VGSH VGTJ"]
   },
   "world-vfr-be": {
     "titles": [
@@ -118,7 +130,8 @@
     "summaries": [
       "A pilot from Flanders and a camerawoman from Wallonia have eight flying days to film an aerial portrait of their country. Eight legs from the polders and belfries of the coast to the forests of the Ardennes and back, one scene of the film on every leg.",
       "Пілот із Фландрії й операторка з Валлонії мають вісім льотних днів, щоб зняти портрет своєї країни з повітря. Вісім етапів від польдерів і белфортів узбережжя до лісів Арденн і назад — по одній сцені фільму на кожному етапі."
-    ]
+    ],
+    "routes": ["EBGB EBZU EBTY EBCF EBSH EBSP EBST EBZR EBGB"]
   },
   "world-vfr-bf": {
     "titles": [
@@ -128,7 +141,8 @@
     "summaries": [
       "A bush pilot flies a young documentary crew across the savanna to finish their film before the festival in Ouagadougou opens. Seven legs from Sikasso over waterfalls, hippo lakes, mud mosques and elephant country, with every shot still to be taken.",
       "Пілотеса місцевих авіаліній везе молоду документальну знімальну групу через савану, щоб вони встигли дознімати фільм до відкриття фестивалю в Уагадугу. Сім етапів від Сікасо — над водоспадами, озерами з гіпопотамами, глинобитними мечетями й краєм слонів, і кожен кадр ще треба зняти."
-    ]
+    ],
+    "routes": ["GASO DFOO DGLW DGLE DGLN DFEF DFEB DFFD"]
   },
   "world-vfr-bg": {
     "titles": [
@@ -138,7 +152,8 @@
     "summaries": [
       "A perfumer from Grasse wants to bottle the whole of Bulgaria in one scent, and her old friend, a pilot from Sofia, offers to fly her round the country to find its notes. Nine legs past the rocks of Belogradchik, the Danube, Veliko Tarnovo, the Black Sea coast, the Valley of Roses and the Rila Monastery.",
       "Парфумерка з Ґраса хоче вмістити всю Болгарію в одному ароматі, і її давня подруга, пілотеса із Софії, пропонує облетіти з нею країну, щоб знайти його ноти. Дев'ять етапів повз скелі Білоградчика, Дунай, Велико-Тирново, чорноморське узбережжя, Долину троянд і Рильський монастир."
-    ]
+    ],
+    "routes": ["XLB0004 LB40 LB27 LBGO LB43 XLB0002 LB17 LBPD LB13 XLB0004"]
   },
   "world-vfr-bight-of-benin": {
     "titles": [
@@ -148,7 +163,8 @@
     "summaries": [
       "A food writer and her cousin, a young bush pilot, fly from the yam fields of northern Benin to the lagoons of Cotonou, collecting one recipe at every landing. Ten legs through Benin, Togo and Ghana — tower-houses, elephants, Ashanti gold, castles of the Gold Coast, stilt villages and the markets of Lomé.",
       "Кулінарна письменниця та її двоюрідний брат, молодий пілот, летять від ямсових полів півночі Беніну до лагун Котону й записують по рецепту на кожній посадці. Десять етапів через Бенін, Того й Гану — вежі-оселі, слони, золото ашанті, замки Золотого Берега, села на палях і ринки Ломе."
-    ]
+    ],
+    "routes": ["DBBP DXNG DGLE DGLW DGSN XDG0001 DGTK DGAA DGAH DXXX DBBB"]
   },
   "world-vfr-bm": {
     "titles": [
@@ -158,14 +174,16 @@
     "summaries": [
       "Nell Whitaker is getting married in Bermuda, and her brother Sam has eleven days to fly the family's old turboprop from Cape Cod down the American east coast, collecting relatives, lucky charms and one very nervous grandmother on the way. Ten coastal legs past islands, lighthouses and the dunes of Kitty Hawk, then the long hop over the ocean to Bermuda.",
       "Нелл Вітакер виходить заміж на Бермудах, а її брат Сем має одинадцять днів, щоб перегнати старий родинний турбогвинтовий літак від Кейп-Коду вздовж східного узбережжя Америки, збираючи дорогою родичів, обереги й одну дуже схвильовану бабусю. Десять прибережних етапів повз острови, маяки й дюни Кітті-Гок, а тоді довгий стрибок через океан на Бермуди."
-    ]
+    ],
+    "routes": ["KPVC KACK KUUU KHTO KFRG KBLM KOBI KGED KTGI KONX KMQI TXKF"]
   },
   "world-vfr-bn": {
     "titles": ["Borneo: Twelve Days to the Rafflesia", "Борнео: Дванадцять днів до раффлезії"],
     "summaries": [
       "A ranger in the Crocker Range reports a giant Rafflesia bud that will open in about twelve days, and a botanist from Kuching sets out to fly the length of northern Borneo to be there when it blooms. Twelve legs through Sarawak, Brunei and Sabah — rainforest rivers, limestone caves, highland rice fields, a water village and the granite giant of Kinabalu.",
       "Рейнджер у хребті Крокер повідомляє про велетенський бутон раффлезії, що розкриється приблизно за дванадцять днів, і ботанікиня з Кучинга вирушає пролетіти всю північ Борнео, щоб устигнути на цвітіння. Дванадцять етапів через Саравак, Бруней і Сабах — ріки дощового лісу, вапнякові печери, високогірні рисові поля, село на воді й гранітний велетень Кінабалу."
-    ]
+    ],
+    "routes": ["WBGG WBTM WBGS WBGB WBGR WBMU XWB0004 WBSB WBKL WBKK WBKT WBKG WBKS"]
   },
   "world-vfr-bo": {
     "titles": [
@@ -175,6 +193,9 @@
     "summaries": [
       "An old violin maker from the Pantanal has built fourteen instruments for the children's orchestras of Bolivia, and his granddaughter flies them to their new owners. Fourteen legs from the swamps of Puerto Suárez through the Jesuit missions of Chiquitos, up into the Andean valleys of Samaipata, Toro Toro, Sucre and Cochabamba, and down again to the rivers of Moxos and the edge of Madidi.",
       "Старий скрипковий майстер із Пантаналу зробив чотирнадцять інструментів для дитячих оркестрів Болівії, а його онука розвозить їх новим власникам. Чотирнадцять етапів — від боліт Пуерто-Суареса через єзуїтські місії Чикітос, угору до андських долин Самайпати, Торо-Торо, Сукре й Кочабамби і знову вниз, до річок Мохос і порога Мадіді."
+    ],
+    "routes": [
+      "SLPS XSL002H SLJE SLSI SLJV XSL002J XSL000T XSL001I SLSU SLCB SLCH SLSM SLSA SLRY SLAP"
     ]
   },
   "world-vfr-br": {
@@ -182,7 +203,8 @@
     "summaries": [
       "A small documentary crew hires a bush pilot to film the Estrada Real, the old gold and diamond road of Minas Gerais, from the air. Ten legs from Diamantina through Ouro Preto and the baroque towns of the mountains, past the birthplace of Santos-Dumont, down to Rio and the colonial port of Paraty.",
       "Невелика документальна знімальна група наймає пілотку, щоб зняти з повітря Estrada Real — стару дорогу золота й діамантів штату Мінас-Жерайс. Десять етапів від Діамантіни через Ору-Прету й барокові містечка гір, повз батьківщину Сантуса-Дюмона, аж до Ріо й колоніального порту Параті."
-    ]
+    ],
+    "routes": ["SNDT SNKD SBBH SNCZ SNKF SNJR SBJF SJTQ SBJR SDAG SDTK"]
   },
   "world-vfr-bs": {
     "titles": [
@@ -192,7 +214,8 @@
     "summaries": [
       "A week before Christmas the old mailboat breaks down, and a young island pilot volunteers to carry the holiday mail by air. Twelve legs from Bimini around the Abacos, Eleuthera, Cat Island and San Salvador, down the Exuma Cays and back over Andros, delivering one sack at a time.",
       "За тиждень до Різдва старий поштовий катер ламається, і молода острівна пілотеса зголошується доставити святкову пошту повітрям. Дванадцять етапів від Біміні довкола Абако, Ельютери, Кет-Айленду й Сан-Сальвадору, вниз уздовж островів Ексума й назад над Андросом — по одному мішку за раз."
-    ]
+    ],
+    "routes": ["MYBS MYAW MYAT MYEH MYER MYCB MYSM MYEF MYES MYEN MYAF MYBG MYBS"]
   },
   "world-vfr-bt": {
     "titles": [
@@ -202,21 +225,24 @@
     "summaries": [
       "A stamp-collectors' society hires a pilot to fly a bag of commemorative envelopes from Sikkim to the Brahmaputra, with a postmark at every airfield. Ten legs from the ridge-top runway of Pakyong past Darjeeling and the rhino parks of the Dooars, through the valleys and fortress-monasteries of Bhutan, and down to the river islands of Assam.",
       "Товариство філателістів наймає пілота, щоб перевезти торбу пам'ятних конвертів із Сіккіму до Брахмапутри, ставлячи штемпель на кожному аеродромі. Десять етапів — від злітної смуги на гребені в Пакьонгу повз Дарджилінг і заповідники носорогів у Дуарах, крізь долини й монастирі-фортеці Бутану, униз до річкових островів Ассаму."
-    ]
+    ],
+    "routes": ["VEPY VEBD VECO VQPR VQBT VQTY VQGP VEGT VETZ VEJT VELR"]
   },
   "world-vfr-bw": {
     "titles": ["Botswana: The Census Season", "Ботсвана: Сезон підрахунку"],
     "summaries": [
       "A young bush pilot from Maun is hired to fly a wildlife census team across Botswana at the end of the dry season. Fourteen legs from the elephants of the Chobe through the Okavango Delta and the salt pans of Makgadikgadi to the diamond country of the south — every leg a new count, every count a new surprise.",
       "Молоду пілотесу бушу з Мауна наймають возити команду, що рахує диких тварин, через усю Ботсвану наприкінці сухого сезону. Чотирнадцять етапів — від слонів Чобе через дельту Окаванго й солончаки Макгадікгаді до діамантового краю на півдні: кожен етап — новий підрахунок, кожен підрахунок — нова несподіванка."
-    ]
+    ],
+    "routes": ["FBKE FBSV FBKR FBXG FBNX FBGM FBMN FB22 FBOR FBFT FBPY FB40 FBSK FBKY FBJW"]
   },
   "world-vfr-bz": {
     "titles": ["Belize: The Reef and the Jaguar Survey", "Беліз: Облік рифу та ягуара"],
     "summaries": [
       "A wildlife biologist and her bush pilot fly an aerial census of Belize, from the manatee lagoons of the north to the jungle of the Maya Mountains and out to the Great Blue Hole. Eight transects over Maya cities, rainforest and the second-longest barrier reef on Earth.",
       "Біологиня-зоологиня та її пілот із бушу облітають Беліз, ведучи повітряний облік природи: від ламантинових лагун півночі до джунглів гір Майя і далі в море, до Великої Блакитної діри. Вісім маршрутів над містами майя, тропічним лісом і другим за довжиною бар'єрним рифом на Землі."
-    ]
+    ],
+    "routes": ["MZCZ MZ10 MZTH MZMF MZPL MZPG MZPB MZLH MZBE"]
   },
   "world-vfr-ca": {
     "titles": [
@@ -226,7 +252,8 @@
     "summaries": [
       "A bush pilot carries a canvas mailbag of schoolchildren's letters from Niagara Falls to the tip of the Gaspé Peninsula, picking up new letters at every stop. Thirteen legs down Lake Ontario and the St. Lawrence, past Kingston, Ottawa, Montreal and Quebec City, following the route of Canada's first airmail and then the river all the way to the sea.",
       "Пілотка з півночі везе полотняну поштову торбу з листами школярів — від Ніагарського водоспаду до самого краю півострова Ґаспе, і на кожній зупинці торба важчає. Тринадцять етапів уздовж озера Онтаріо та річки Святого Лаврентія — повз Кінгстон, Оттаву, Монреаль і Квебек, — слідами першої канадської авіапошти, а далі річкою аж до моря."
-    ]
+    ],
+    "routes": ["CYSN CYOO CYGK CNL3 CYND CYHU CYRQ CSG5 CYML CYXK CYME CYSZ CYGP CYVB"]
   },
   "world-vfr-cd": {
     "titles": [
@@ -236,7 +263,8 @@
     "summaries": [
       "A limnologist from Kinshasa needs aerial notes on the lakes and volcanoes of the Albertine Rift, and a bush pilot agrees to fly her from the Lualaba to Ituri. Seven survey stations: the rainforest of Maniema, the gorilla mountains of Kahuzi-Biega, Lake Tanganyika and Lake Kivu, the lava lake of Nyiragongo, Lake Edward and the Mountains of the Moon.",
       "Лімнологиня з Кіншаси потребує аерознімальних нотаток про озера й вулкани Альбертинського рифту, і бушпілот погоджується провезти її від Луалаби до Ітурі. Сім станцій спостереження: дощовий ліс Маньєми, гори горил Кахузі-Бієга, озера Танганьїка й Ківу, лавове озеро Ньїрагонго, озеро Едуард і Місячні гори."
-    ]
+    ],
+    "routes": ["FZOA XFZ0005 FZMA HBBA FZNA FZNI FZNP FZKA"]
   },
   "world-vfr-central-pacific": {
     "titles": [
@@ -246,7 +274,8 @@
     "summaries": [
       "Grandmother Losa has lived on Nauru for fifty years, and now she wants to go home to Funafuti for her granddaughter's wedding — but only the long way, through every Gilbert island she remembers from her youth. Her grandson, a young island pilot, flies her across the equator twice and down the whole chain of Kiribati to Tuvalu.",
       "Бабуся Лоса п'ятдесят років прожила на Науру, а тепер хоче повернутися на Фунафуті на весілля онуки — але тільки довгим шляхом, через усі острови Гілберта, які пам'ятає з юності. Її онук, молодий острівний пілот, везе її двічі через екватор і вздовж усього ланцюга Кірибаті до Тувалу."
-    ]
+    ],
+    "routes": ["ANYN NGTA NGMK NGMN NGMA NGUK NGTE NGBR NGTR NGFU"]
   },
   "world-vfr-cf": {
     "titles": [
@@ -256,14 +285,16 @@
     "summaries": [
       "A wildlife vet and a bush pilot carry satellite collars for forest elephants through the heart of Africa. Seven long legs over the rainforest of the Sangha, along the great Ubangi river past Bangui, and north to the savanna town of Bria — across the Central African Republic, Congo and DR Congo, with Cameroon's Lobéké forest on the way.",
       "Ветеринарка дикої природи й пілот буш-авіації везуть супутникові нашийники для лісових слонів через серце Африки. Сім довгих етапів над дощовим лісом Санги, уздовж великої річки Убангі повз Бангі й на північ, до саванного містечка Брія, — через Центральноафриканську Республіку, Конго й ДР Конго, з камерунським лісом Лобеке дорогою."
-    ]
+    ],
+    "routes": ["FEFT FCOU XFC0003 FZFK FEFF FZFD FZFP XFE0002"]
   },
   "world-vfr-cg": {
     "titles": ["Congo: The Gorilla Count", "Конго: Перепис горил"],
     "summaries": [
       "A primatologist and a bush pilot set out from the Atlantic coast to reach the swamp forests of the far north, where a new count of western lowland gorillas is about to begin. Seven legs across the whole Republic of Congo: the Mayombe hills, the Niari valley, Brazzaville on the great river, the grass plateaux of the Batéké, the equator and the forests of the Sangha and the Ubangi.",
       "Приматологиня й пілот-бушмен вирушають від атлантичного узбережжя до болотних лісів далекої півночі, де ось-ось почнеться новий перепис західних рівнинних горил. Сім етапів через усю Республіку Конго: пагорби Майомбе, долина Ніарі, Браззавіль над великою рікою, трав'янисті плато батеке, екватор і ліси над Сангою та Убангі."
-    ]
+    ],
+    "routes": ["FCPP XFC0006 XFC0005 FCBB XFC0004 FCOO FCOU XFC0003"]
   },
   "world-vfr-ch": {
     "titles": [
@@ -273,7 +304,8 @@
     "summaries": [
       "A small film crew is shooting a documentary about Oskar Bider, who flew a Blériot across the Alps in 1913. Their pilot must find every shot from the air: watch valleys, glaciers, passes and lakes. Twelve legs around Switzerland, past Liechtenstein's Rhine valley, and back to the shores of Lake Geneva.",
       "Невелика знімальна група робить документальний фільм про Оскара Бідера, який 1913 року перелетів Альпи на «Блеріо». Їхній пілот має знайти з повітря кожен кадр: долини годинникарів, льодовики, перевали й озера. Дванадцять етапів довкола Швейцарії, повз Рейнську долину Ліхтенштейну — і назад до берегів Женевського озера."
-    ]
+    ],
+    "routes": ["LSGP LSGC LSZB LSMM LSTA LSZA LSZS LSZR LSMF LSPF LSZC LSGT LSGP"]
   },
   "world-vfr-channel-islands": {
     "titles": [
@@ -283,7 +315,8 @@
     "summaries": [
       "An ornithologist from Caen and her student fly the spring seabird survey along the Channel coast: gannet rocks off Alderney, the car-free islands of Sark and Bréhat, the bird sanctuary of the Sept-Îles and the wild headlands of Finistère. Ten legs from Normandy over the Channel Islands to the far west of Brittany and back to Mont-Saint-Michel.",
       "Орнітологиня з Кана та її студент облітають узбережжя Ла-Маншу з весняним переписом морських птахів: скелі з олушами біля Олдерні, острови без автомобілів Сарк і Бреа, пташиний заповідник Сет-Іль і дикі миси Фіністеру. Десять етапів від Нормандії над Нормандськими островами до крайнього заходу Бретані й назад до Мон-Сен-Мішель."
-    ]
+    ],
+    "routes": ["LFAS LFOM EGJA EGJJ LFRO LFEC LFRQ LFER LFEB LFRW LFAS"]
   },
   "world-vfr-christmas-cocos": {
     "titles": [
@@ -293,14 +326,16 @@
     "summaries": [
       "A ferry pilot delivers a turboprop from Central Java to the Cocos (Keeling) Islands and sends her daughter a postcard from every stop. Five legs past the temples of Borobudur and Prambanan and the volcanoes of Java, then out over the Indian Ocean to Christmas Island and the coral atoll where the cruiser Emden met its end.",
       "Пілотеса-перегонниця доставляє турбогвинтовий літак із Центральної Яви на Кокосові (Кілінг) острови й з кожної зупинки надсилає доньці листівку. П'ять етапів повз храми Боробудур і Прамбанан та вулкани Яви, а тоді над Індійським океаном до острова Різдва й коралового атолу, де знайшов свій кінець крейсер «Емден»."
-    ]
+    ],
+    "routes": ["WAHS WARJ WICP WI1A YPXM YPCC"]
   },
   "world-vfr-ci": {
     "titles": ["Côte d'Ivoire: The Sound Map", "Кот-д'Івуар: Звукова мапа"],
     "summaries": [
       "A radio sound engineer from Abidjan has a few weeks, a borrowed microphone kit and a pilot friend with a four-seater. Seven legs from the cocoa port of San Pedro through the forests, the mountains of Man and the Senufo savanna, back to the lagoons of Abidjan, recording the voices of the country for a new radio archive.",
       "Звукорежисерка абіджанського радіо має кілька тижнів, позичений набір мікрофонів і друга-пілота з чотиримісним літаком. Сім етапів — від какаового порту Сан-Педро крізь ліси, гори Мана й савану сенуфо назад до лагун Абіджана, щоб записати голоси країни для нового радіоархіву."
-    ]
+    ],
+    "routes": ["DISP DIDL DIMN XDI0004 DIKO DIBK DIYO DIAP"]
   },
   "world-vfr-ck": {
     "titles": [
@@ -310,7 +345,8 @@
     "summaries": [
       "An old canoe builder on Rarotonga has carved seven paddles, one for every island where he once landed by sea. His granddaughter, a turboprop pilot, delivers them by air — first around the high islands of the south, then far north across open ocean to the pearl atolls and Penrhyn, the island he came from.",
       "Старий майстер каное з Раротонги вирізьбив сім весел — по одному для кожного острова, куди колись припливав морем. Його онука, пілотеса турбогвинтового літака, доставляє їх повітрям: спершу довкола високих островів півдня, а тоді далеко на північ через відкритий океан до перлинних атолів і Пенріна — острова, звідки він родом."
-    ]
+    ],
+    "routes": ["NCRG NCMG NCMK NCAT NCAI NCPK NCMH NCPY"]
   },
   "world-vfr-cl": {
     "titles": [
@@ -320,6 +356,9 @@
     "summaries": [
       "A documentary director and her pilot set out from Santiago to film a feature about fire and water in southern Chile. Sixteen scenes from the central valley to the Lake District, Chiloé and the Carretera Austral, past smoking volcanoes, wooden churches, hanging glaciers and the marble caves of General Carrera.",
       "Режисерка-документалістка та її пілот вирушають із Сантьяго знімати повнометражний фільм про вогонь і воду півдня Чилі. Шістнадцять сцен — від Центральної долини до Озерного краю, Чилое та Південної траси, повз димні вулкани, дерев'яні церкви, висячі льодовики й мармурові печери озера Хенераль-Каррера."
+    ],
+    "routes": [
+      "SCTB SCPM SCTL SCCH SCTO SCPC SCVD SCJO SCPF SCAC SCON SCTN SCFT SCPH SCCY SCCC SCHR"
     ]
   },
   "world-vfr-cm": {
@@ -327,7 +366,8 @@
     "summaries": [
       "A limnologist from Yaoundé flies her own high-wing along the chain of volcanoes and lakes that runs through Cameroon, filling sample bottles from the crater lakes of the mountains to the shallow waters of Lake Chad. Thirteen legs past Mount Cameroon, Lake Nyos, the Bamum kingdom and the savannas of the north.",
       "Дослідниця озер з Яунде летить на власному високоплані вздовж ланцюга вулканів і озер, що перетинає Камерун, і наповнює пробірки водою — від кратерних озер у горах до мілкого озера Чад. Тринадцять етапів повз гору Камерун, озеро Ньйос, королівство бамум і савани півночі."
-    ]
+    ],
+    "routes": ["FKKC FKKU FKKD FKKY FKKM FKKV DNMK DNJO DNGO DNYO FKKN FKKR FKKL FTTJ"]
   },
   "world-vfr-cn": {
     "titles": [
@@ -337,7 +377,8 @@
     "summaries": [
       "A botanist from Kunming flies the routes of the great plant hunters who explored Yunnan a century ago, to see how the mountain flora has changed since. Ten legs from the volcanoes of Tengchong past Dali, Lijiang and Shangri-La, over Lugu Lake and the Jinsha gorges to the karst of Guizhou and back to Kunming.",
       "Ботанікиня з Куньміна пролітає маршрутами великих мисливців за рослинами, які століття тому досліджували Юньнань, щоб побачити, як відтоді змінилася гірська флора. Десять етапів від вулканів Тенчуна повз Далі, Ліцзян і Шангрі-Ла, над озером Лугу та ущелинами Цзіньші до карсту Гуйчжоу й назад до Куньміна."
-    ]
+    ],
+    "routes": ["ZPMS ZPBS ZPDL ZPLJ ZPDQ ZPNL ZUXC ZPZT ZUPS ZUYI ZPPP"]
   },
   "world-vfr-co": {
     "titles": [
@@ -347,7 +388,8 @@
     "summaries": [
       "A Bogotá pilot who paints plants for a living takes a commission no one else wants: fourteen new botanical plates, one for every stage of the great scientific journeys of colonial New Granada. From the walls of Cartagena up the Magdalena to Mariquita and the high plateau, then over the Quindío pass to the volcanoes of the south.",
       "Пілотеса з Боготи, яка заробляє на життя тим, що малює рослини, береться за замовлення, від якого всі відмовилися: чотирнадцять нових ботанічних таблиць, по одній на кожен етап великих наукових подорожей колоніальної Нової Гранади. Від мурів Картахени вгору Магдаленою до Марикіти й високого плато, а далі через перевал Кіндіо до вулканів півдня."
-    ]
+    ],
+    "routes": ["SKCG SKMG SKBC SKEJ SKVL SKQU SKGY SKPA XSK000M SKIB SKPE SKUL SKPP SKPS SKIP"]
   },
   "world-vfr-comoros": {
     "titles": [
@@ -357,7 +399,8 @@
     "summaries": [
       "A perfumer born in Moroni returns home from France to gather the scents for a perfume that tells the story of her islands. Twelve legs from the volcano of Grande Comore over Mohéli, Anjouan and the lagoon of Mayotte, across the Mozambique Channel to Nosy Be and down the vanilla coast of northern Madagascar to the pirates' island of Sainte-Marie.",
       "Парфумерка, що народилася в Мороні, повертається з Франції додому, щоб зібрати аромати для парфумів, які розповідатимуть історію її островів. Дванадцять етапів — від вулкана Великого Комора над Мохелі, Анжуаном і лагуною Майотти, через Мозамбіцьку протоку до Нусі-Бе й униз ванільним узбережжям північного Мадагаскару до піратського острова Сент-Марі."
-    ]
+    ],
+    "routes": ["FMCH FMCI FMCV FMCZ FMNN FMNE FMNA FMNV FMNH FMND FMNR FMNC FMMS"]
   },
   "world-vfr-cr": {
     "titles": [
@@ -367,28 +410,32 @@
     "summaries": [
       "A small documentary crew has one dry-season month and one high-wing aircraft to film Costa Rica from the air. Twelve legs from the Central Valley to the Caribbean turtle beaches, past Arenal and the Guanacaste volcanoes, down the Pacific to Corcovado and back over the roof of the Talamanca.",
       "Невелика знімальна група має один місяць сухого сезону й один високоплан, щоб зняти Коста-Рику з повітря. Дванадцять етапів — від Центральної долини до карибських пляжів, де гніздяться черепахи, повз Ареналь і вулкани Гуанакасте, уздовж Тихого океану до Корковадо й назад через дах Таламанки."
-    ]
+    ],
+    "routes": ["MRPV MRPD MRBT MRLC MRAN MRUP MRTM MRTR MRQP MRPJ MRSV MRSI MRPV"]
   },
   "world-vfr-cu": {
     "titles": ["Cuba: The Song Map", "Куба: Мапа пісень"],
     "summaries": [
       "A radio producer from Havana and her uncle, a retired crop-duster pilot, fly the length of Cuba to record its music where it was born. Fifteen legs from the tobacco fields of Pinar del Río to Baracoa at the eastern tip, from punto guajiro and danzón to son and changüí.",
       "Радіопродюсерка з Гавани та її дядько, колишній пілот сільгоспавіації, пролітають Кубою з краю в край, щоб записати її музику там, де вона народилася. П'ятнадцять етапів від тютюнових полів Пінар-дель-Ріо до Баракоа на східному краєчку острова — від пунто гуахіро й дансону до сону й чангуї."
-    ]
+    ],
+    "routes": ["MUPR MUSA MUKW MUNG MUCL MUCF MUSS MUBR MUCC MUFL MUSL MUHG MUMZ MUCU MUGT MUBA"]
   },
   "world-vfr-cv": {
     "titles": ["Cape Verde: The Island Songbook", "Кабо-Верде: Пісенник островів"],
     "summaries": [
       "A sound engineer from Mindelo sets out to record one song on every island of Cape Verde before her studio's anniversary concert. Eight hops across the Atlantic archipelago — volcano, salt flats, dunes and the old capital — with a borrowed four-seater and a case full of microphones.",
       "Звукорежисерка з Мінделу вирішує записати по одній пісні на кожному острові Кабо-Верде до ювілейного концерту своєї студії. Вісім перельотів над атлантичним архіпелагом — вулкан, соляні озера, дюни й стара столиця — на позиченому чотиримісному літаку з валізою мікрофонів."
-    ]
+    ],
+    "routes": ["GVNP GVMT GVSN GVSV GVAC GVBA GVMA GVSF GVNP"]
   },
   "world-vfr-cy": {
     "titles": ["Cyprus: The Aphrodite Air Rally", "Кіпр: Авіаралі «Афродіта»"],
     "summaries": [
       "A brother and sister enter a friendly navigation rally that criss-crosses Cyprus between Larnaca and Paphos. Five stages over mountain monasteries, painted churches, crusader castles and the rock where Aphrodite rose from the sea, with a photo question to answer at every checkpoint.",
       "Брат і сестра беруть участь у дружньому навігаційному ралі, що перетинає Кіпр то в один, то в інший бік між Ларнакою та Пафосом. П'ять етапів над гірськими монастирями, розписаними церквами, замками хрестоносців і скелею, де Афродіта вийшла з моря, — з фотозапитанням на кожному контрольному пункті."
-    ]
+    ],
+    "routes": ["LCLK LCPH LCLK LCPH LCLK LCPH"]
   },
   "world-vfr-cz": {
     "titles": [
@@ -398,21 +445,24 @@
     "summaries": [
       "A retired rally navigator and his granddaughter, a newly licensed pilot, enter a week-long navigation rally across Bohemia and Moravia. Paper map, stopwatch, no GPS: every leg is a task with castles, mountains and rivers as control points. Thirteen legs from Říp hill to Prague by way of the Ore Mountains, Krkonoše, Jeseníky, the vineyards of the south and Český Krumlov.",
       "Штурман-ралійник на пенсії та його онука, яка щойно отримала пілотське свідоцтво, вирушають на тижневе навігаційне ралі Чехією та Моравією. Паперова карта, секундомір і жодного GPS: кожен етап — завдання, де контрольними точками є замки, гори й річки. Тринадцять етапів від гори Ржіп до Праги через Рудні гори, Крконоше, Єсеники, виноградники півдня й Чеський Крумлов."
-    ]
+    ],
+    "routes": ["LKRO LKPM LKCB LKZD LKCE LKJC LKBR LKMI LKOL LKKU LKBA LKZN LKSR LKTC"]
   },
   "world-vfr-de": {
     "titles": ["Germany: The Cradles of Flight", "Німеччина: Колиски польоту"],
     "summaries": [
       "A gliding instructor promised her best student one summer journey before he leaves for university: from the North Sea to Lake Constance, to every place where German flight was born. Twelve legs past islands, lakes, castles and abbeys, to Lilienthal's hill, Junkers' Dessau, the Wasserkuppe and the lake where the first Zeppelin rose.",
       "Інструкторка з планеризму пообіцяла найкращому учневі одну літню подорож, перш ніж він поїде вчитися: від Північного моря до Боденського озера, до всіх місць, де народжувалося німецьке літання. Дванадцять етапів повз острови, озера, замки й абатства — до пагорба Лілієнталя, юнкерсівського Дессау, Вассеркуппе та озера, над яким піднявся перший цепелін."
-    ]
+    ],
+    "routes": ["EDXJ EDHB EDBH EDAH EDAX EDOR EDAZ EDAD EDEQ EDER EDRY EDSZ EDNY"]
   },
   "world-vfr-dk": {
     "titles": ["Denmark: The Flying Puppet Theatre", "Данія: Летючий ляльковий театр"],
     "summaries": [
       "An old puppeteer and his niece, a young pilot, carry a travelling marionette theatre across Denmark for one summer, playing a different Hans Christian Andersen tale at every island and town. Twelve legs from Bornholm over cliffs, castles, sandy capes and Viking stones to Andersen's own Odense.",
       "Старий ляльковод і його небога, молода пілотеса, ціле літо возять мандрівний театр маріонеток Данією й на кожному острові та в кожному місті показують іншу казку Ганса Крістіана Андерсена. Дванадцять етапів від Борнгольма над кручами, замками, піщаними мисами й камінням вікінгів — до Андерсенового Оденсе."
-    ]
+    ],
+    "routes": ["EKRN EKGH EKMN EKKO EKSS EKAT EKSN EKTS EKVB EKVD EKTD EKAE EKOD"]
   },
   "world-vfr-do": {
     "titles": [
@@ -422,42 +472,48 @@
     "summaries": [
       "A small film crew has one dry-season month to shoot a documentary about the Dominican Republic from the air, from the salt lake below sea level to the highest summit of the Caribbean. Ten legs around the country, past the colonial heart of Santo Domingo, the mountains of the Cordillera Central, Columbus's first town and the whale bay of Samaná.",
       "Невелика знімальна група має один місяць сухого сезону, щоб зняти з повітря документальний фільм про Домініканську Республіку — від солоного озера нижче рівня моря до найвищої вершини Карибів. Десять етапів довкола країни: колоніальне серце Санто-Домінго, гори Кордильєри-Сентраль, перше місто Колумба і китова затока Самана."
-    ]
+    ],
+    "routes": ["MDJB MDBH MDCR MDCZ MDST MDMC MDPP MDAB MDLR MDPC MDJB"]
   },
   "world-vfr-dz": {
     "titles": ["Algeria: Shadows in Raking Light", "Алжир: Тіні в косому світлі"],
     "summaries": [
       "An archaeology student and her pilot cousin take an old book of aerial photographs and set out to see northern Algeria the way the first air archaeologists did. Eleven legs from Tlemcen to Annaba, over Roman towns, Numidian tombs, the Kabyle mountains and the edge of the Sahara.",
       "Студентка-археологиня та її двоюрідний брат-пілот беруть стару книжку аерофотознімків і вирушають подивитися на північ Алжиру так, як бачили її перші повітряні археологи. Одинадцять етапів від Тлемсена до Аннаби — над римськими містами, нумідійськими гробницями, горами Кабілії й краєм Сахари."
-    ]
+    ],
+    "routes": ["DAON DAOS DAOI DAAB DAAE DAAV DAAS DABC DABT DAUB DABS DABB"]
   },
   "world-vfr-ec": {
     "titles": ["Ecuador: The Arc of the Meridian", "Еквадор: Дуга меридіана"],
     "summaries": [
       "In the 1730s a French and Spanish expedition spent years in the Andes measuring the shape of the Earth. A geodesy student and her pilot set out to check the old survey from the air — fourteen legs from the northern highlands down to the Pacific, up to Cuenca and Loja, through the Amazon foothills and home to the foot of Chimborazo.",
       "У 1730-х роках французько-іспанська експедиція кілька років провела в Андах, вимірюючи форму Землі. Студентка-геодезистка та її пілот вирушають перевірити давні виміри з повітря — чотирнадцять етапів від північного високогір'я до Тихого океану, вгору до Куенки й Лохи, через передгір'я Амазонії і до підніжжя Чимборасо."
-    ]
+    ],
+    "routes": ["SETU SEQM SELT SESD SESV XSE000I XSE000N SEPS SECU SECA SEGZ SEMC SESM SEAM SERB"]
   },
   "world-vfr-ee": {
     "titles": ["Estonia: The Spring Count", "Естонія: Весняний облік"],
     "summaries": [
       "Every spring millions of birds cross Estonia on their way to the Arctic, and every spring someone has to count them. An ornithologist and a bush pilot fly the annual survey: ten legs over bays, islands, lighthouses, bogs and lakes, from Matsalu to Lake Peipus and back.",
       "Щовесни мільйони птахів перетинають Естонію дорогою до Арктики, і щовесни хтось мусить їх порахувати. Орнітологиня й пілот місцевих авіаліній вирушають на щорічний облік: десять етапів над затоками, островами, маяками, болотами й озерами — від Матсалу до Чудського озера й назад."
-    ]
+    ],
+    "routes": ["EERA EEKA EEKE EERU EEPU EEVI EEVU EETU EEJI EERE EERA"]
   },
   "world-vfr-eg": {
     "titles": ["Egypt: Up the Nile, Plate by Plate", "Єгипет: Угору Нілом, знімок за знімком"],
     "summaries": [
       "A young archaeologist and a veteran desert pilot photograph Egypt from the air for a new atlas of its monuments. Ten legs upstream, from the Mediterranean coast past the pyramids, the city of Akhenaten and the oasis of Kharga to the temples of Abu Simbel.",
       "Молода археологиня й досвідчений пустельний пілот фотографують Єгипет з повітря для нового атласу його пам'яток. Десять етапів угору течією — від середземноморського берега повз піраміди, місто Ехнатона й оазу Харга до храмів Абу-Сімбела."
-    ]
+    ],
+    "routes": ["HEAL HEAX HEOC HE25 HEAT HESG HEKG HELX HE23 HESN HEBL"]
   },
   "world-vfr-eh": {
     "titles": ["Atlantic Sahara: The Southern Mail", "Атлантична Сахара: Південна пошта"],
     "summaries": [
       "Two pilots carry a sack of letters down the old route of the Aéropostale, the airline of Mermoz, Guillaumet and Saint-Exupéry. Eleven legs from Essaouira along the Atlantic edge of the Sahara, past Cap Juby, Dakhla and the Banc d'Arguin, to Saint-Louis at the mouth of the Senegal river.",
       "Двоє пілотів везуть мішок листів старим шляхом «Аеропосталі» — авіакомпанії Мермоза, Гійоме й Сент-Екзюпері. Одинадцять етапів від Ессувейри вздовж атлантичного краю Сахари, повз Кап-Джубі, Дахлу й Банк-д'Арген, до Сен-Луї в гирлі ріки Сенегал."
-    ]
+    ],
+    "routes": ["GMMI GMAA GMAG GMAT GMML GMMA GQPT XGS0002 GMMH GQPP GQNO GOSS"]
   },
   "world-vfr-es": {
     "titles": [
@@ -467,21 +523,24 @@
     "summaries": [
       "A young pilot carries a canvas bag of children's letters from a Pyrenean valley to Seville, collecting more at every stop. Eleven legs down the Mediterranean coast along the old mail line of Latécoère, then across Andalusia past the Alhambra and the gorge of Ronda.",
       "Молода пілотеса везе брезентову торбу з дитячими листами з піренейської долини до Севільї й на кожній зупинці збирає нові. Одинадцять етапів уздовж Середземного моря старою поштовою лінією Латекоера, а далі через Андалусію — повз Альгамбру й ущелину Ронди."
-    ]
+    ],
+    "routes": ["LECD LEAP LELL LERS LECN LERE LEMU LELH XLE002Y LEAX XLE002P LEJU"]
   },
   "world-vfr-et": {
     "titles": ["Ethiopia: Ten Cups to Lalibela", "Ефіопія: Десять чашок до Лалібели"],
     "summaries": [
       "A grandmother from the coffee forests has one wish: to spend Genna, the Ethiopian Christmas, among the rock churches of Lalibela. Her granddaughter, a young pilot, flies her there the long way — from the birthplace of coffee through the Rift Valley lakes, Addis Ababa, Lake Tana, Gondar, the Simien Mountains and Axum — with a coffee ceremony at every stop.",
       "Бабуся з кавових лісів має одне бажання — зустріти Генну, ефіопське Різдво, серед скельних церков Лалібели. Її онука, молода пілотеса, везе її туди найдовшим шляхом — від батьківщини кави через озера Рифтової долини, Аддис-Абебу, озеро Тана, Гондер, гори Сим'єн і Аксум — і на кожній зупинці бабуся варить каву за давнім обрядом."
-    ]
+    ],
+    "routes": ["HAMT HAJM HAAM HALA HAAL HAFN HABD HAGN HAAX HAMK HALL"]
   },
   "world-vfr-fi": {
     "titles": ["Finland: Water of a Thousand Lakes", "Фінляндія: Вода тисячі озер"],
     "summaries": [
       "A lake scientist from Helsinki takes her research to the air: one summer, one small aircraft and a camera to photograph the waters of Finland from the Baltic shore to Lake Inari. Fifteen legs across the Lakeland, Karelia, Kainuu and Lapland, from the southernmost town to the land of the midnight sun.",
       "Дослідниця озер із Гельсінкі піднімає свою науку в повітря: одне літо, один легкомоторний літак і фотокамера, щоб зняти води Фінляндії від балтійського берега до озера Інарі. П'ятнадцять етапів через Озерний край, Карелію, Кайнуу й Лапландію — від найпівденнішого міста до краю опівнічного сонця."
-    ]
+    ],
+    "routes": ["EFHN EFOP EFRY EFHA EFLA EFMI EFSA EFJO EFLN EFKI EFAH EFRO EFSO EFKT EFET EFIV"]
   },
   "world-vfr-fj": {
     "titles": [
@@ -491,7 +550,8 @@
     "summaries": [
       "A film studio is preparing a picture about the first flight across the Pacific, which landed in Suva in 1928, and a location scout has two weeks to find every scene in Fiji. With a Nausori charter pilot she flies twelve legs from the high interior of Viti Levu to the Mamanuca lagoons, the colonial port of Levuka, the remote Lau islands and the 180th meridian on Taveuni.",
       "Кіностудія готує фільм про перший переліт через Тихий океан, що 1928 року завершив свій океанський етап у Суві, і скаутка локацій має два тижні, щоб знайти на Фіджі місце для кожної сцени. Разом із чартерним пілотом із Наусорі вона пролітає дванадцять етапів — від гірського серця Віті-Леву до лагун Мамануки, колоніального порту Левука, далеких островів Лау та 180-го меридіана на Тавеуні."
-    ]
+    ],
+    "routes": ["NFNA NFFN NFSW NFFO NFKD NFNB NFNG NFMO NFNK XNF0003 NFNM NFNL NFNA"]
   },
   "world-vfr-fk": {
     "titles": [
@@ -501,7 +561,8 @@
     "summaries": [
       "A Ukrainian ornithologist, fresh from a winter in Antarctica, joins an island pilot for a week of seabird counting across the Falklands. Seven short hops between grass strips and sheep stations, over penguin beaches, albatross cliffs and the wind-scoured hills of East and West Falkland.",
       "Український орнітолог, щойно після зимівлі в Антарктиді, вирушає з місцевою пілоткою на тиждень обліку морських птахів над Фолклендами. Сім коротких перельотів між трав'яними смугами й вівчарськими фермами — над пінгвінячими пляжами, скелями альбатросів і обдутими вітром пагорбами Східного й Західного Фолкленду."
-    ]
+    ],
+    "routes": ["SFAL SFWK SFPH SFBH SFPS SFWL SFPC SFAL"]
   },
   "world-vfr-fm": {
     "titles": [
@@ -511,7 +572,8 @@
     "summaries": [
       "A young pilot from Kosrae must deliver a carved steering paddle to Yap for the launch of a new voyaging canoe. At every island on the way a knot of coconut cord is tied on it, and the route follows the old sea road of the Caroline Islands navigators: past stone cities, a lagoon full of wartime wrecks and the atolls where the art of finding land by the stars survived.",
       "Молода пілотеса з Косрае має доставити на Яп різьблене стернове весло для спуску на воду нового мореплавного каное. На кожному острові дорогою на весло зав'язують вузол із кокосового шнура, а маршрут іде давнім морським шляхом навігаторів Каролінських островів — повз кам'яні міста, лагуну, повну затонулих кораблів, і атоли, де вціліло мистецтво знаходити землю за зорями."
-    ]
+    ],
+    "routes": ["PTSA PTPN PTKK PGUM TT02 PTYA"]
   },
   "world-vfr-fo": {
     "titles": [
@@ -521,7 +583,8 @@
     "summaries": [
       "A seabird scientist and her pilot fly the old Norse sea road island by island to count gannets, puffins and petrels before the breeding season ends. Twelve legs from the Bass Rock over Orkney, Shetland and the Faroes to the glaciers of Iceland, with two long crossings of open ocean.",
       "Науковиця, що вивчає морських птахів, і її пілот летять давнім морським шляхом норманів від острова до острова, щоб порахувати олуш, тупиків і буревісників, поки не скінчився сезон гніздування. Дванадцять етапів від скелі Басс над Оркнеями, Шетлендами й Фарерами до льодовиків Ісландії — з двома довгими перельотами над відкритим океаном."
-    ]
+    ],
+    "routes": ["XCHA EGPJ EG38 EGPC EGEW EGET EGPW EKVG BIDV BISL BIVM BIRK BIRF"]
   },
   "world-vfr-fr": {
     "titles": [
@@ -531,35 +594,40 @@
     "summaries": [
       "A small film crew has eleven flying days to shoot the aerial scenes of a documentary about France seen from above. From the vintage hangars of La Ferté-Alais to the cliffs of Monaco, every leg is a scene: cathedrals, castles, volcanoes, viaducts, Roman stones and the blue coast where the first seaplane races were flown.",
       "Невелика знімальна група має одинадцять льотних днів, щоб зняти повітряні сцени документального фільму про Францію з висоти. Від старовинних ангарів Ла-Ферте-Але до скель Монако кожен етап — окрема сцена: собори, замки, вулкани, віадуки, римське каміння й лазуровий берег, де відбулися перші перегони гідролітаків."
-    ]
+    ],
+    "routes": ["LFFQ LFOQ LFLT LFHQ LFCM LFMW LFNN LFNG LFNH LFMF LFMR LFMN"]
   },
   "world-vfr-ga": {
     "titles": ["Gabon: Shooting the Green Kingdom", "Габон: Зйомки в Зеленому королівстві"],
     "summaries": [
       "A small documentary crew has twelve flying days and one high-wing aircraft to film Gabon from the air, from the Cameroon border to the Atlantic beaches. Every leg is a scene on the shot list: waterfalls in the rainforest, manganese hills, gorilla country, hippos on the sand and Albert Schweitzer's hospital on the Ogooué.",
       "Невелика документальна знімальна група має дванадцять льотних днів і один високоплан, щоб зняти Габон з повітря — від камерунського кордону до атлантичних пляжів. Кожен етап — сцена зі сценарного плану: водоспади в дощовому лісі, марганцеві пагорби, край горил, бегемоти на піску й лікарня Альберта Швейцера на Огове."
-    ]
+    ],
+    "routes": ["FOOB FOGO FOOK FOGQ FOON FOGK FOGM XFO0007 XFO0006 FOOH FOOG FOGR FOOL"]
   },
   "world-vfr-gb": {
     "titles": ["Great Britain: End to End by Air", "Велика Британія: від краю до краю повітрям"],
     "summaries": [
       "A flying instructor and her father, a retired aircraft engineer, fly Britain's classic End to End — from Land's End to John o' Groats — collecting a stamp from every airfield on a charity card. Thirteen legs over moors, cathedrals, castles and lochs, ending across the water in Orkney.",
       "Льотна інструкторка та її батько, авіаінженер на пенсії, пролітають класичний британський маршрут «від краю до краю» — від Лендс-Енду до Джон-о'Ґроутс, — збираючи на благодійну картку штамп кожного аеродрому. Тринадцять етапів над вересовими пустищами, соборами, замками й озерами, а фініш — за протокою, на Оркнеях."
-    ]
+    ],
+    "routes": ["EGHC EGLA EGTU EGLS EGSU EGNW EGNG EG34 EGPJ EG38 XPLO X6KF EGPC EGPA"]
   },
   "world-vfr-ge": {
     "titles": ["Georgia: The Vine Hunter", "Грузія: Мисливиця за лозою"],
     "summaries": [
       "A grape scientist and her cousin fly across Georgia to collect cuttings of rare old vines before the autumn frosts. Seven legs from the Black Sea to the Caucasus towers, the cave city of Vardzia, the desert monasteries of Gareja and the wine valleys of Kakheti, ending at the cross above Mtskheta.",
       "Науковиця-виноградарка та її двоюрідний брат перелітають Грузію, щоб до осінніх приморозків зібрати живці рідкісних старих сортів. Сім етапів від Чорного моря до сванських веж, печерного міста Вардзія, пустельних монастирів Гареджі й винних долин Кахетії — аж до хреста над Мцхетою."
-    ]
+    ],
+    "routes": ["UGSB UGMS UGAM UGKO UG22 UG28 UG25 UGSA"]
   },
   "world-vfr-gh": {
     "titles": ["Ghana: Grandfather's Road to the Sea", "Гана: Дідова дорога до моря"],
     "summaries": [
       "Seventy years ago a young man left Navrongo in the far north to look for work in the gold mines and on the coast. Now his granddaughter, a pilot from Accra, flies him along the same road — over the savanna, the forests of Ashanti and the old castles of the Gold Coast — to a family celebration at the foot of the Volta hills.",
       "Сімдесят років тому юнак вирушив із Навронго на далекій півночі шукати роботи на золотих копальнях і на узбережжі. Тепер його онука, пілотеса з Аккри, везе його тією самою дорогою — над саваною, лісами Ашанті й старими фортецями Золотого Берега — на родинне свято біля підніжжя пагорбів Вольти."
-    ]
+    ],
+    "routes": ["DGLN DGLE DGLW DGSN XDG0001 DGSI DGTK DGAA DGAH"]
   },
   "world-vfr-gi": {
     "titles": [
@@ -569,14 +637,16 @@
     "summaries": [
       "A pilot from Gibraltar flies a young American scholar through Andalusia in the footsteps of Washington Irving, who rode to Granada in 1829 and wrote the Tales of the Alhambra. Eight legs from the Rock past Trafalgar, Cádiz, Doñana, Seville, Córdoba and the olive sea of Jaén to the red palace above Granada.",
       "Пілотка з Гібралтару везе молодого американського науковця Андалусією слідами Вашингтона Ірвінга, який 1829 року приїхав верхи до Гранади й написав «Оповідки Альгамбри». Вісім етапів від Скелі повз Трафальгар, Кадіс, Доньяну, Севілью, Кордову й оливкове море Хаена до червоного палацу над Гранадою."
-    ]
+    ],
+    "routes": ["LXGB LETJ LEMF XLE000A LEBA LEAX XLE002Y LEBE LEGA"]
   },
   "world-vfr-gl": {
     "titles": ["Greenland: The Arctic Air Route", "Гренландія: Арктичний повітряний шлях"],
     "summaries": [
       "1930 року молода британська експедиція зимувала у Східній Гренландії, щоб з'ясувати, чи зможуть колись над кригою літати авіалайнери. Гренландська пілотеса малої авіації та історик вирушають на «Твін Оттері» пролетіти шлях, про який ті мріяли: десять довгих етапів від норманських садиб на півдні вгору західним узбережжям до Уумманнака, через льодовиковий щит і на північ уздовж дикого східного узбережжя.",
       "In 1930 a young British expedition wintered in East Greenland to find out whether airliners could one day fly over the ice. A Greenlandic bush pilot and a historian set out in a Twin Otter to fly the route they dreamed of: ten long legs from the Norse farms of the south, up the west coast to Uummannaq, across the ice cap and north along the wild east coast."
-    ]
+    ],
+    "routes": ["XBG000T BGPT BGGH BGSS BGJN BGUQ BGSF BGKK BGCO BGMV XBG0006"]
   },
   "world-vfr-gr": {
     "titles": [
@@ -586,7 +656,8 @@
     "summaries": [
       "A pilot mother and her two children spend a summer flying to the places where the Greek myths are set, one story per leg. Fourteen legs from Mount Olympus over Delphi, Olympia and Sparta to Crete, the Cyclades and Cape Sounion, where Aegeus gave his name to the sea.",
       "Мама-пілотеса та двоє її дітей проводять літо, літаючи до місць, де розгортаються грецькі міфи, — по одній історії на етап. Чотирнадцять етапів від Олімпу над Дельфами, Олімпією та Спартою до Криту, Кікладів і мису Суніон, де Егей дав своє ім'я морю."
-    ]
+    ],
+    "routes": ["XLG000D LGSV LGSK LGSY LG53 LGTP LGEP LGSP LGKC LG03 LG54 LGSR LGNX LGSO LGMG"]
   },
   "world-vfr-great-lakes": {
     "titles": [
@@ -596,14 +667,16 @@
     "summaries": [
       "A hydrologist from Bujumbura and her cousin, a pilot from Kigali, fly along the mountain spine that splits the rain of Central Africa between the Congo and the Nile. Nine legs from Lake Tanganyika over the springs of the Nile, Lake Kivu and the Virunga volcanoes to the Kagera and the lakes of northern Burundi.",
       "Гідрологиня з Бужумбури та її двоюрідний брат, пілот із Кігалі, летять уздовж гірського хребта, що ділить дощі Центральної Африки між Конго й Нілом. Дев'ять етапів — від озера Танганьїка над витоками Нілу, озером Ківу й вулканами Вірунга до Кагери й озер північного Бурунді."
-    ]
+    ],
+    "routes": ["HTKA HBBK HBBE HBBA HRYI HRZA HRYG HRYR HTNR HBBO"]
   },
   "world-vfr-gt": {
     "titles": ["Guatemala: The Shot List of the Quetzal", "Гватемала: Знімальний план «Кетцаля»"],
     "summaries": [
       "A small documentary crew charters a high-wing bush plane to film Guatemala from the air for a series called \"Land of the Quetzal\". Eleven legs from the temples of Tikal to the Caribbean, the volcano highway, the lakes of the highlands and back to the Petén, one scene of the shot list at a time.",
       "Невелика документальна знімальна група фрахтує високоплан, щоб зняти Гватемалу з повітря для серіалу «Земля кетцаля». Одинадцять етапів — від храмів Тікаля до Карибського моря, повз вулкани й гірські озера і назад до Петену, сцена за сценою зі знімального плану."
-    ]
+    ],
+    "routes": ["MGTK MGRD MGPB MGES MGJU MGSJ MGQZ MGNB MGCB MG13 MGPG MGTK"]
   },
   "world-vfr-guianas": {
     "titles": [
@@ -613,7 +686,8 @@
     "summaries": [
       "A young bush pilot finds a forgotten mailbag of letters from the 1950s in an old storehouse at Lethem and decides to deliver them, sixty years late. Fourteen legs across Guyana, Suriname and French Guiana — from the Rupununi savanna and Kaieteur Falls to the rice coast, the Maroni river, the gold country of Saül and the islands of the old penal colony.",
       "Молода пілотеса з бушу знаходить у старій коморі в Летемі забуту поштову торбу з листами 1950-х і вирішує доставити їх — із запізненням на шістдесят років. Чотирнадцять етапів через Гаяну, Суринам і Французьку Гвіану: від савани Рупунуні й водоспаду Кайетур до рисового узбережжя, річки Мароні, золотого краю Саюля й островів колишньої каторги."
-    ]
+    ],
+    "routes": ["SYLT SYAN SYOR XSY0002 SYLD SYEC SMNI SMCO SMZO SMDA SOOA SOOS SOOG SOCA SOOM"]
   },
   "world-vfr-gulf-of-guinea-islands": {
     "titles": [
@@ -623,7 +697,8 @@
     "summaries": [
       "An astronomer writing a book about the 1919 eclipse expedition and a Cameroonian pilot follow the chain of volcanoes that runs from the Cameroon highlands out into the Atlantic. Ten legs over Mount Cameroon, Bioko, Príncipe, São Tomé and remote Annobón, then back to the mainland through the Ogooué country of Gabon and along the coast of Río Muni to Douala.",
       "Астрономка, яка пише книжку про експедицію до затемнення 1919 року, і камерунський пілот ідуть уздовж ланцюга вулканів, що тягнеться від Камерунського нагір'я далеко в Атлантику. Десять етапів над горою Камерун, Біоко, Принсіпі, Сан-Томе й далеким Аннобоном, а тоді назад на материк — через край Огове в Габоні й уздовж узбережжя Ріо-Муні до Дуали."
-    ]
+    ],
+    "routes": ["FKKU FKKC FGSL FPPR FPST FGAB FOOG FOGR FOOL FGBT FKKD"]
   },
   "world-vfr-gulf": {
     "titles": [
@@ -633,7 +708,8 @@
     "summaries": [
       "A Kuwaiti pilot inherits a necklace of eleven pearls, each from a different pearling bank, and flies down the Gulf coast to find where they came from. Eleven legs through Kuwait, Saudi Arabia, Bahrain, Qatar and the Emirates, from the towers of Kuwait City to the first airport of the Gulf at Sharjah.",
       "Кувейтська пілотеса отримує в спадок намисто з одинадцяти перлин, кожна з іншої перлової банки, і летить уздовж узбережжя Перської затоки, щоб дізнатися, звідки вони. Одинадцять етапів через Кувейт, Саудівську Аравію, Бахрейн, Катар та Емірати — від веж Ель-Кувейту до першого аеропорту Затоки в Шарджі."
-    ]
+    ],
+    "routes": ["OKDI XOK0003 OERM OEAA OBBI XOT0002 OTBD OEBT OMDL OMAS OMSN OMSJ"]
   },
   "world-vfr-hispaniola": {
     "titles": [
@@ -643,7 +719,8 @@
     "summaries": [
       "Twelve schools in Haiti and the Dominican Republic have agreed to write to each other, and a pilot from Jérémie volunteers to carry the satchel. Twelve legs around Hispaniola, along Columbus's north coast, over the mountains of the Cibao and back along the Caribbean shore, collecting letters and drawings at every stop.",
       "Дванадцять шкіл Гаїті та Домініканської Республіки домовилися листуватися, і пілотеса з Жеремі зголошується возити сумку з листами. Дванадцять етапів довкола Еспаньйоли: північним узбережжям Колумба, над горами Сібао і назад уздовж карибського берега — з листами й малюнками з кожної зупинки."
-    ]
+    ],
+    "routes": ["MTJE MTPX MTCH MDDJ MDPP MDCZ MDCY MDLR MDJB MDBH MTJA MTCA MTJE"]
   },
   "world-vfr-hk": {
     "titles": [
@@ -653,14 +730,16 @@
     "summaries": [
       "A two-woman crew enters an air rally around the Pearl River Delta in which every next checkpoint is hidden in a sealed envelope. Eight legs from Hong Kong to Macau, along the Guangdong coast and up the West River, through Foshan and Guangzhou and back to Hong Kong past the old Kai Tak.",
       "Жіночий екіпаж із двох учасниць бере участь в авіаралі довкола дельти Перлинної ріки, де кожен наступний контрольний пункт захований у запечатаному конверті. Вісім етапів від Гонконгу до Макао, уздовж узбережжя Гуандуну й угору Західною рікою, через Фошань і Гуанчжоу та назад до Гонконгу повз старий Кайтак."
-    ]
+    ],
+    "routes": ["VHSK VMMC XZ003I XZ0027 ZGFS XZ0035 XZ0036 ZGHZ VHSK"]
   },
   "world-vfr-hn": {
     "titles": ["Honduras: Following the Scarlet Macaw", "Гондурас: Слідом за червоним ара"],
     "summaries": [
       "A bird biologist and her pilot cross Honduras to count the scarlet macaw, the national bird, from the Maya ruins of Copán to the rainforests of La Mosquitia. Ten legs over mountains, lakes, cloud forests, the Bay Islands and the wild Caribbean coast.",
       "Орнітологиня та її пілот перетинають Гондурас, щоб порахувати червоних ара — національного птаха країни, — від руїн майя в Копані до тропічних лісів Москітії. Десять етапів над горами, озерами, хмарними лісами, Острівами Затоки та диким карибським узбережжям."
-    ]
+    ],
+    "routes": ["MHUY MHLM MHSC XMH0005 MHLC MHRO MHNJ MHTJ MHWD MHPL MHRR"]
   },
   "world-vfr-horn": {
     "titles": [
@@ -670,21 +749,24 @@
     "summaries": [
       "A geologist and her former student, now a pilot, fly along the Afar rift, where the African continent is slowly splitting, to see its scars from the air. Seven legs from the Gulf of Tadjoura past the salt of Lake Assal and the volcanoes of the Danakil coast, up the escarpment to Asmara and down into the western lowlands of Eritrea.",
       "Геологиня та її колишній студент, а тепер пілот, летять уздовж Афарського рифту, де Африканський континент повільно розколюється, щоб побачити його шрами з повітря. Сім етапів від затоки Таджура повз сіль озера Ассаль і вулкани Данакільського узбережжя, угору уступом до Асмари й униз до західних низовин Еритреї."
-    ]
+    ],
+    "routes": ["XHD0005 XHD0002 XHD0003 HHSB HHMS HHAS XHH0006 XHH0003"]
   },
   "world-vfr-hr": {
     "titles": ["Croatia: The Summer Recitals", "Хорватія: Літні концерти"],
     "summaries": [
       "A young pianist has been booked for thirteen summer recitals across Croatia, from the plains of Slavonia to the walls of Dubrovnik, and her brother offers to fly her there. Thirteen legs past baroque towns, mountain lakes, Roman stones and islands, with a concert at the end of every one.",
       "Молоду піаністку запросили на тринадцять літніх концертів по всій Хорватії — від рівнин Славонії до мурів Дубровника, — і брат пропонує доправляти її туди літаком. Тринадцять етапів повз барокові міста, гірські озера, римське каміння й острови, і в кінці кожного — концерт."
-    ]
+    ],
+    "routes": ["LDOC XLD0006 XLD000E LDVA XLD0009 LDRG LDPV LDLO LDRO LDZU LDZD XLD000A LDSH LDDU"]
   },
   "world-vfr-hu": {
     "titles": ["Hungary: The Cello in the Back Seat", "Угорщина: Віолончель на задньому сидінні"],
     "summaries": [
       "A string quartet is booked for ten summer concerts across Hungary, and its cellist, a private pilot, refuses to put her instrument on a bus. Ten legs from the Danube Bend to the plains, the lakes and the palace where Haydn wrote his symphonies, ending under the dome of Esztergom.",
       "Струнний квартет має десять літніх концертів по всій Угорщині, а його віолончелістка, приватна пілотеса, відмовляється везти свій інструмент автобусом. Десять етапів від Дунайської луки до рівнин, озер і палацу, де Гайдн писав свої симфонії, з фіналом під куполом Естергома."
-    ]
+    ],
+    "routes": ["LHBS LHER LHNY LHSS LHUD LHOY LHKV LHSA LHSM LHFM LHEM"]
   },
   "world-vfr-id": {
     "titles": [
@@ -694,14 +776,16 @@
     "summaries": [
       "A volcanologist and her pilot fly the fire chain of the Sunda islands to draw a new ash-hazard map for small aircraft. Twelve legs from the plains of Jakarta past Galunggung, Merapi, Bromo, Agung, Rinjani and Tambora to the dragons of Komodo.",
       "Вулканологиня та її пілот пролітають вогняним ланцюгом Зондських островів, щоб накреслити нову карту небезпеки попелу для малої авіації. Дванадцять етапів — від рівнин Джакарти повз Галунггунг, Мерапі, Бромо, Агунг, Ринджані й Тамбору до драконів Комодо."
-    ]
+    ],
+    "routes": ["WICB WICC WICM WICP WARJ WARI WARA WADY WADD WADA WRRS WADB WATO"]
   },
   "world-vfr-ie": {
     "titles": ["Ireland: Shot from Above", "Ірландія: Знято з неба"],
     "summaries": [
       "A small film crew has nine flying days to shoot the aerial scenes of a documentary about Ireland. From the cliffs of Donegal down the Wild Atlantic Way to Kerry, then east through the castles of Munster, the monasteries of the midlands and the Boyne valley, where the oldest story of the island began.",
       "Невелика знімальна група має дев'ять льотних днів, щоб зняти повітряні сцени документального фільму про Ірландію. Від скель Донеголу вниз Диким атлантичним шляхом до Керрі, а тоді на схід — повз замки Манстера, монастирі серця країни й долину Бойну, де почалася найдавніша історія острова."
-    ]
+    ],
+    "routes": ["EIDL EISG EICA EIKY XEI001Q EIWF EIHN EIBR EIAB XEI001A"]
   },
   "world-vfr-il": {
     "titles": [
@@ -711,7 +795,8 @@
     "summaries": [
       "Every spring hundreds of millions of birds cross Israel on their way from Africa to Europe and Asia. An ornithologist and a bush pilot follow them for eight legs, from the Red Sea at Eilat up the Arava and the Dead Sea, across the Negev and the coastal plain to the Hula valley and the bay of Haifa.",
       "Щовесни сотні мільйонів птахів перетинають Ізраїль дорогою з Африки до Європи й Азії. Орнітологиня й пілот летять за ними вісім етапів — від Червоного моря в Ейлаті вгору Аравою і вздовж Мертвого моря, через Негев і прибережну рівнину до долини Хула та Хайфської затоки."
-    ]
+    ],
+    "routes": ["LLER LLEY LLMZ XLL0003 LLBS LLHZ LLMG LLKS LLHA"]
   },
   "world-vfr-im": {
     "titles": [
@@ -721,14 +806,16 @@
     "summaries": [
       "A Manx marine biologist flies a full circle of the Irish Sea to count the seabirds on its cliffs and islands. Ten legs from the Isle of Man to Northern Ireland, the Clyde, Cumbria, Wales and the coast of Ireland, and home across open water.",
       "Біологиня моря з острова Мен облітає все Ірландське море, щоб порахувати птахів на його скелях і островах. Десять етапів з острова Мен до Північної Ірландії, затоки Клайд, Камбрії, Уельсу й узбережжя Ірландії — і додому через відкриту воду."
-    ]
+    ],
+    "routes": ["XEG001B EGAD EG05 EGEC XEG6ST EG60 EGNL EGCK EINC XEI001A EGNS"]
   },
   "world-vfr-in": {
     "titles": ["India: Location Scout over Rajasthan", "Індія: Пошук локацій над Раджастханом"],
     "summaries": [
       "A film director needs eleven locations for a historical epic, and her location scout has two weeks and a small aircraft to find them. Eleven legs from Delhi past the Taj Mahal, the Pink City, the blue city of Jodhpur, the golden fort of Jaisalmer and the lakes of Udaipur to the Chambal at Kota.",
       "Режисерці потрібні одинадцять локацій для історичного епосу, і її локейшн-менеджер має два тижні й невеликий літак, щоб їх знайти. Одинадцять етапів від Делі повз Тадж-Махал, Рожеве місто, блакитний Джодхпур, золотий форт Джайсалмера й озера Удайпура — до Чамбалу в Коті."
-    ]
+    ],
+    "routes": ["VIDD VIAG VIJP XVI0009 VIJO VA2A VIJR VIUT VA74 VAUD VA1H VIKO"]
   },
   "world-vfr-iq": {
     "titles": [
@@ -738,7 +825,8 @@
     "summaries": [
       "A century after the first air mail flew to Baghdad, a pilot carries a sack of commemorative letters from the Kurdish mountains to Basra, collecting a postmark at every stop. Fourteen legs down the Tigris and the Euphrates, past Nineveh, Hatra, Babylon, Ur and the marshes where the two rivers meet.",
       "Через століття після того, як до Багдада полетіла перша авіапошта, пілотеса везе мішок пам'ятних листів від курдських гір до Басри, збираючи поштовий штемпель на кожній зупинці. Чотирнадцять етапів униз Тигром і Євфратом — повз Ніневію, Хатру, Вавилон, Ур і болота, де зустрічаються дві ріки."
-    ]
+    ],
+    "routes": ["ORSU ORBR ORTF ORER ORKK ORQW ORSH ORBD ORAA ORAT XOR0002 ORNI ORTL XOR0005 ORMM"]
   },
   "world-vfr-ir": {
     "titles": [
@@ -748,21 +836,24 @@
     "summaries": [
       "Two ornithologists borrow a light aircraft to count the waterbirds of northern Iran during the autumn migration. Twelve legs from the Armenian monasteries near Mount Ararat past Lake Urmia, over the green Caspian shore where the world's wetland treaty was signed, to the brick tower of Gonbad-e Qabus and the edge of the desert.",
       "Двоє орнітологів позичають легкий літак, щоб полічити водоплавних птахів півночі Ірану під час осінньої міграції. Дванадцять етапів — від вірменських монастирів біля Арарату повз озеро Урмія, над зеленим каспійським берегом, де підписали світову угоду про водно-болотні угіддя, до цегляної вежі Гонбад-е Кабус і краю пустелі."
-    ]
+    ],
+    "routes": ["XOI0003 OITK OITR OITT OITL OIGG OINR OINN OINZ OING OI24 OIMJ XOI0005"]
   },
   "world-vfr-is": {
     "titles": ["Iceland: The Glacier Album", "Ісландія: Льодовиковий альбом"],
     "summaries": [
       "A glaciologist and a photographer fly around Iceland with an album of old glass-plate photographs, retaking each picture from the same angle to see how the ice has changed in ninety years. Fourteen legs around the island, from Þingvellir over waterfalls, volcanoes, ice lagoons, the Arctic Circle at Grímsey and the Westfjords, and back.",
       "Гляціологиня й фотограф облітають Ісландію з альбомом старих фотографій на скляних пластинах і перезнімають кожен кадр із того самого ракурсу, щоб побачити, як змінився лід за дев'яносто років. Чотирнадцять етапів довкола острова — від Тінгвелліра над водоспадами, вулканами, крижаними лагунами, Полярним колом на Грімсеї та Західними фіордами — і назад."
-    ]
+    ],
+    "routes": ["BIMS BIGE BIVI BISL BIHN BIEG BIRL BIGR BISI BIBL BIHK BIIS BIRF BIHZ BIMS"]
   },
   "world-vfr-it": {
     "titles": ["Italy: Reels of the Thousand Miles", "Італія: Плівки «Тисячі миль»"],
     "summaries": [
       "A small film studio in Cremona is making a documentary about the Mille Miglia, the legendary road race from Brescia to Rome and back, and its pilot has to shoot the aerial footage. Eleven legs over the Po valley, the Apennines, the Republic of San Marino, the dome of St Peter's and the hills of Tuscany — one reel of film for every flight.",
       "Невелика кіностудія з Кремони знімає документальний фільм про «Міллє Мілья» — легендарні перегони дорогами від Брешії до Рима й назад, — і її пілотеса має зняти все з повітря. Одинадцять етапів над долиною По, Апеннінами, Республікою Сан-Марино, куполом собору Святого Петра й пагорбами Тоскани — по котушці плівки на кожен політ."
-    ]
+    ],
+    "routes": ["LILR LIPU LIDG SMTO LIAF LIAP LIRU LIRV LIQS LIKO LIDE LILR"]
   },
   "world-vfr-jm": {
     "titles": [
@@ -772,7 +863,8 @@
     "summaries": [
       "A newly licensed pilot from Toronto inherits five sealed envelopes from her Jamaican grandfather, an old island pilot, with orders to open one at each airfield. The riddles lead her once round the island, from Kingston over the hills to the north coast, west to Negril, along the wild south shore and over the Blue Mountains to Port Antonio.",
       "Молода пілотеса з Торонто отримує в спадок від дідуся-ямайця, старого острівного льотчика, п'ять запечатаних конвертів із наказом відкривати по одному на кожному аеродромі. Загадки ведуть її колом довкола острова: з Кінгстона через пагорби на північне узбережжя, на захід до Негрилу, диким південним берегом і через Сині гори до Порт-Антоніо."
-    ]
+    ],
+    "routes": ["MKJP MKBS MKJS MKNG MKTP MKKJ"]
   },
   "world-vfr-jo": {
     "titles": [
@@ -782,13 +874,17 @@
     "summaries": [
       "In one of the driest countries on Earth, every drop of water has a story. A hydrologist and her pilot follow the water through Jordan in five legs: from the reefs of Aqaba past the cisterns of Petra and Wadi Rum, along the shrinking shore of the Dead Sea, over the oasis of Jericho and up the Jordan valley to the Sea of Galilee, and home across the green hills of Ajloun and Jerash to Amman.",
       "В одній із найпосушливіших країн світу кожна крапля води має свою історію. Гідрологиня та її пілот ідуть за водою через Йорданію за п'ять етапів: від рифів Акаби повз цистерни Петри й Ваді-Рам, уздовж берега Мертвого моря, що міліє, над оазою Єрихона й угору долиною Йордану до Галілейського моря, а тоді додому через зелені пагорби Аджлуна й Джераша до Аммана."
-    ]
+    ],
+    "routes": ["OJAQ LLEY LLMZ OJAI LLIB OJAM"]
   },
   "world-vfr-jp": {
     "titles": ["Japan: The New Year Mail of Hokkaido", "Японія: Новорічна пошта Хоккайдо"],
     "summaries": [
       "In the last week of December a young pilot takes over the New Year mail run around Hokkaido: sacks of greeting cards for islands, fishing ports and mountain towns that must arrive by the first morning of the year. Thirteen legs from Hakodate to the northern capes, the Okhotsk coast and Shiretoko, and back to Sapporo before midnight strikes.",
       "В останній тиждень грудня молода пілотеса береться за новорічний поштовий рейс довкола Хоккайдо: мішки вітальних листівок для островів, рибальських портів і гірських містечок, які мають дійти до першого ранку року. Тринадцять етапів від Хакодате до північних мисів, Охотського узбережжя й Сіретоко — і назад до Саппоро, перш ніж проб'є північ."
+    ],
+    "routes": [
+      "RJCH RJEO RJ04 XRJ000M XRJ000F RJCR RJCW RJEB RJCM XRJ000J XRJ000H XRJ000L RJCT RJCO"
     ]
   },
   "world-vfr-ke": {
@@ -796,14 +892,16 @@
     "summaries": [
       "A retired schoolteacher from Lamu, who learned to fly at sixty after reading Beryl Markham's memoir, sets out with his instructor to fly the Kenya she knew. Ten legs from the Swahili coast past Tsavo and Kilimanjaro, over Nairobi and the Rift Valley, to Lake Victoria and the plains of the Maasai Mara.",
       "Учитель на пенсії з Ламу, який у шістдесят навчився літати після мемуарів Берил Маркем, вирушає зі своєю інструкторкою пролетіти Кенію, яку знала вона. Десять етапів — від суахілійського узбережжя повз Цаво й Кіліманджаро, над Найробі й Рифтовою долиною до озера Вікторія й рівнин Масаї-Мара."
-    ]
+    ],
+    "routes": ["HKLU HKML HKUK XHK0007 HKAM HK47 HKNW HKNY HKEL XHK0003 HKKE"]
   },
   "world-vfr-kg": {
     "titles": ["Kyrgyzstan: Caravanserais of the Sky", "Киргизстан: Караван-сараї неба"],
     "summaries": [
       "A retired history teacher from Osh and his granddaughter, a young pilot, retrace a Silk Road caravan route in a light aircraft. Ten legs from the apricot orchards of Batken through the Fergana Valley and the Chuy steppe to the high lakes of Song-Kul and Issyk-Kul, each stop a caravanserai of their own.",
       "Учитель історії на пенсії з Оша і його онука, молода пілотеса, повторюють караванний шлях Великого шовкового шляху на легкому літаку. Десять етапів від абрикосових садів Баткена через Ферганську долину й Чуйський степ до високогірних озер Сон-Куль та Іссик-Куль — і кожна зупинка стає для них власним караван-сараєм."
-    ]
+    ],
+    "routes": ["UAFB UAFO UTFN UA66 UAII UADD UA36 UAFW UAFC UCFL UAFP"]
   },
   "world-vfr-kh": {
     "titles": [
@@ -813,14 +911,16 @@
     "summaries": [
       "A small documentary crew hires a pilot to film the Khmer story of water and stone from above. Seven legs from the temple of Vat Phou on the Mekong to the crater lakes of Ratanakiri, the forgotten capital of Koh Ker, Angkor, the Tonle Sap and the islands of the Gulf of Thailand.",
       "Невелика знімальна група наймає пілота, щоб зняти згори кхмерську історію води й каменю. Сім етапів від храму Ват Пху на Меконгу до кратерних озер Ратанакірі, забутої столиці Кох Кер, Ангкора, озера Тонлесап і островів Сіамської затоки."
-    ]
+    ],
+    "routes": ["VLPS XVD0004 VDST XVD0005 VDBG VDPP VDSV XVD0006"]
   },
   "world-vfr-ki": {
     "titles": ["Kiribati: The Babai Seedlings", "Кірибаті: Саджанці бабаю"],
     "summaries": [
       "A young botanist from Tarawa carries crates of hardy giant swamp taro seedlings to the outer islands of the Gilberts, where the old babai pits need new life. Eight legs down the whole chain of atolls, from Makin in the north across the Equator to Arorae in the south, over lagoons, reefs and long stretches of blue ocean.",
       "Молода ботанікиня з Тарави везе ящики витривалих саджанців гігантського болотяного таро на зовнішні острови Гілбертів, де старі ями для бабаю потребують нового життя. Вісім етапів уздовж усього ланцюга атолів — від Макіна на півночі через екватор до Арораї на півдні — над лагунами, рифами й довгими просторами синього океану."
-    ]
+    ],
+    "routes": ["NGMN NGMK NGTA NGKT NGTB NGTO NGTS NGBR NGTR"]
   },
   "world-vfr-kp": {
     "titles": [
@@ -830,7 +930,8 @@
     "summaries": [
       "A landscape painter flies the northern half of the Korean peninsula to finish a sketchbook begun by her teacher: old capitals, the Diamond Mountains, the wild east coast and the crater lake of Paektu. Eleven legs of mountains, rivers and a thousand years of history, from Haeju round the country and back.",
       "Пейзажистка облітає північну половину Корейського півострова, щоб завершити альбом, який почав її вчитель: давні столиці, Діамантові гори, дике східне узбережжя й кратерне озеро Пектусану. Одинадцять етапів гір, рік і тисячі років історії — з Хеджу довкола країни й назад."
-    ]
+    ],
+    "routes": ["XZK0005 XZK19 XZK06 ZKSD XZK18 ZKHM ZKSE XZK17 XZK01 XZK33 XZK09 XZK0005"]
   },
   "world-vfr-kr": {
     "titles": [
@@ -840,7 +941,8 @@
     "summaries": [
       "A documentary crew sets out to film Korea the way the old masters of true-view landscape painting saw it — but from the air. Ten legs from the spaceport coast of Goheung along the southern islands, up the east coast to the granite peaks of Seorak, across the heart of the peninsula to the tidal flats of the west and finally over the sea to Jeju.",
       "Знімальна група вирушає зняти Корею такою, якою її бачили старі майстри «справжнього пейзажу», — тільки з повітря. Десять етапів: від космодромного узбережжя Кохина повз південні острови, вгору східним берегом до гранітних вершин Сораксану, через серце півострова до припливних мілин заходу й нарешті над морем до Чеджу."
-    ]
+    ],
+    "routes": ["XRK0005 RKPS RKPU RKTL RKNY RKNW RKTU RKTA RKJK XRK0004 RKPD"]
   },
   "world-vfr-ky": {
     "titles": [
@@ -850,35 +952,40 @@
     "summaries": [
       "Every satellite tag tells a story. A marine biologist from the Cayman Islands and her pilot follow the signals of the green turtles that nested on Cayman beaches this summer, across the Caribbean to the south coast of Cuba and around Jamaica. Ten legs over reefs, cays, mountains and wide blue water.",
       "Кожна супутникова мітка розповідає історію. Морська біологиня з Кайманових островів і її пілот ідуть за сигналами зелених черепах, що цього літа відклали яйця на кайманових пляжах, — через Карибське море до південного узбережжя Куби й довкола Ямайки. Десять етапів над рифами, острівцями, горами й широкою синьою водою."
-    ]
+    ],
+    "routes": ["MWCB MUTD MUCA MUCM MUMZ MUCU MKKJ MKBS MKNG MWCL MWCR"]
   },
   "world-vfr-kz": {
     "titles": ["Kazakhstan: Countdown to Baikonur", "Казахстан: Зворотний відлік до Байконура"],
     "summaries": [
       "A pilot promises her space-mad nephew that they will watch a rocket launch at Baikonur, and that they will fly there themselves. Ten legs from Lake Alakol along the Tian Shan and the Silk Road towns of the south to the steppe where the space age began.",
       "Пілотеса обіцяє своєму небайдужому до космосу племінникові, що вони побачать запуск ракети на Байконурі — і що долетять туди самі. Десять етапів від озера Алаколь уздовж Тянь-Шаню й шовковошляхових міст півдня до степу, де почалася космічна ера."
-    ]
+    ],
+    "routes": ["UASU UAAL UAAT UAAR UCFM UA36 UADD UAII XUA0006 UAOO UAOL"]
   },
   "world-vfr-la": {
     "titles": ["Laos: Ten Cups to the Bolaven Plateau", "Лаос: Десять чашок до плато Болавен"],
     "summaries": [
       "A young coffee roaster flies the length of Laos to find the plantation where her grandfather grew his first beans, tasting her way from village to village. Ten legs from the Golden Triangle down the Mekong, past Luang Prabang, the Plain of Jars and Vat Phou to the cool red hills of the Bolaven Plateau.",
       "Молода обсмажувальниця кави пролітає Лаос з кінця в кінець, щоб знайти плантацію, де її дід виростив свої перші зерна, — і куштує дорогою все, чим частують у кожному селі. Десять етапів від Золотого трикутника вниз Меконгом — повз Луангпхабанг, Долину глеків і Ват Пху — до прохолодних червоних пагорбів плато Болавен."
-    ]
+    ],
+    "routes": ["VTCT VLHS VLLN VLLB VLSN VL83 VLVT VTUW VLSK VLPS VLAP"]
   },
   "world-vfr-lb": {
     "titles": ["Lebanon: The Cedar Seed Run", "Ліван: Кедровий рейс"],
     "summaries": [
       "A volunteer pilot spends a weekend flying cedar seedlings from a coastal nursery to replanting sites in the mountains of Lebanon. Five short, steep legs from Beirut to the Akkar plain, over the Qadisha valley to Baalbek, down the Bekaa to the Chouf cedars and back along the Phoenician coast.",
       "Пілот-волонтер проводить вихідні, перевозячи саджанці кедра з прибережного розсадника до місць лісовідновлення в горах Лівану. П'ять коротких і крутих етапів — від Бейрута до рівнини Аккар, над долиною Кадіша до Баальбека, долиною Бекаа до шуфських кедрів і назад уздовж фінікійського узбережжя."
-    ]
+    ],
+    "routes": ["OLBA OLKA OLRA XOL0003 XOL0002 OLBA"]
   },
   "world-vfr-lk": {
     "titles": ["Sri Lanka: The Island from Above", "Шрі-Ланка: Острів згори"],
     "summaries": [
       "A small film crew hires a pilot and a high-wing aircraft to shoot the aerial scenes of a documentary about Sri Lanka. Ten legs from Colombo over the hill capital of Kandy, the ancient cities of the north, the lagoons of the east, the elephant and leopard country of the south and the sacred mountain, ending at the old flying-boat base of Koggala.",
       "Невелика знімальна група наймає пілота й високоплан, щоб зняти повітряні сцени документального фільму про Шрі-Ланку. Десять етапів із Коломбо — над гірською столицею Канді, стародавніми містами півночі, лагунами сходу, краєм слонів і леопардів на півдні та священною горою — до старої бази летючих човнів у Коггалі."
-    ]
+    ],
+    "routes": ["VCCC VC15 VCCA VCCJ VC13 VCCT VC12 VCCB VCCW VCCN VCCK"]
   },
   "world-vfr-ls": {
     "titles": [
@@ -888,14 +995,16 @@
     "summaries": [
       "Every May a bush pilot flies one last round of mail, medicine and seed to the mountain villages of Lesotho before winter snow closes the passes. Six short, demanding legs between gravel strips at over 2,000 m, past Katse Dam, the highest peak in southern Africa and the smoking falls of Semonkong.",
       "Щотравня пілотка малої авіації робить останній рейс із поштою, ліками й насінням до гірських сіл Лесото, перш ніж зимовий сніг закриє перевали. Шість коротких, вимогливих етапів між ґрунтовими смугами на висоті понад 2000 м — повз греблю Катсе, найвищу вершину Південної Африки й «димлячий» водоспад Семонконга."
-    ]
+    ],
+    "routes": ["FXMU FXLR FXMK FXQN FXMN XFX0002 FXMU"]
   },
   "world-vfr-lt": {
     "titles": ["Lithuania: The Lituanica Mail Run", "Литва: Пошта «Літуаніки»"],
     "summaries": [
       "1933 року льотчики Даріус і Ґіренас вирушили через Атлантику до Каунаса з мішком пошти — і так і не долетіли. Пілотка-волонтерка авіаційного музею пролітає символічний поштовий рейс навколо Литви: збирає листи з усіх куточків країни й привозить їх додому, до Каунаса, як мала зробити «Літуаніка».",
       "In 1933 the flyers Darius and Girėnas set out to carry a bag of mail across the Atlantic to Kaunas and never arrived. A volunteer pilot from the aviation museum flies a symbolic mail run around Lithuania, collecting letters from every corner of the country and bringing them home to Kaunas, as Lituanica was meant to."
-    ]
+    ],
+    "routes": ["EYKS EYVK EYPP EYSB EYPA EYND XEY0004 EYVP EYKS"]
   },
   "world-vfr-lu": {
     "titles": [
@@ -905,28 +1014,32 @@
     "summaries": [
       "A Luxembourg chef has three days to gather the ingredients for her grandmother's ninetieth birthday dinner, and every one of them must come from its own valley. Eight short legs through the Ardennes, the Eifel and the Moselle, across four countries, over castles, abbeys and vineyards.",
       "Шеф-кухарка з Люксембурга має три дні, щоб зібрати продукти для святкової вечері на дев'яностиріччя своєї бабусі, — і кожен має походити зі своєї долини. Вісім коротких етапів Арденнами, Айфелем і Мозелем, через чотири країни, над замками, абатствами й виноградниками."
-    ]
+    ],
+    "routes": ["ELUS EBSH EBNM EBSP EDRV EDRT LFAW LFSJ ELUS"]
   },
   "world-vfr-lv": {
     "titles": ["Latvia: The Autumn Count", "Латвія: Осінній облік"],
     "summaries": [
       "An ornithologist from Riga has one week of clear September weather to count the birds gathering for migration, from the capes of the Baltic to the great lakes of Latgale. Seven legs around Latvia with a pilot who knows nothing about birds and learns fast.",
       "Орнітологиня з Риги має один тиждень ясної вересневої погоди, щоб порахувати птахів, які збираються у вирій, — від балтійських мисів до великих озер Латгалії. Сім етапів довкола Латвії з пілотом, який нічого не тямить у птахах, але швидко вчиться."
-    ]
+    ],
+    "routes": ["EVRS EVVA EVLA EVJA XEV0002 EVCA XEV0003 EVRS"]
   },
   "world-vfr-ly": {
     "titles": ["Libya: An Atlas of Stone", "Лівія: Атлас із каменю"],
     "summaries": [
       "An aerial photographer and a young archaeologist fly the length of the Libyan coast to photograph its ancient cities for a new atlas. Ten legs from Sabratha to Cyrene — Phoenician, Roman and Greek ruins, desert wadis and the long shore of the Gulf of Sidra.",
       "Аерофотограф і молода археологиня пролітають усе лівійське узбережжя, щоб сфотографувати його античні міста для нового атласу. Десять етапів від Сабрати до Кірени — фінікійські, римські й грецькі руїни, пустельні ваді й довгий берег затоки Сидра."
-    ]
+    ],
+    "routes": ["HLZW HLLM HL76 HL54 HL83 HLGD HL80 HLMB HL64 HL60 HLLQ"]
   },
   "world-vfr-ma": {
     "titles": ["Morocco: The Schoolchildren's Mail", "Марокко: Пошта школярів"],
     "summaries": [
       "A young pilot carries a sack of letters written by children of the Rif to children on the edge of the Sahara, and every school on the way adds its own. Ten legs from the Mediterranean over the imperial cities and the High Atlas to the Atlantic coast, in the wake of the old airmail pilots.",
       "Молода пілотеса везе мішок листів, які діти з Рифу написали дітям на краю Сахари, і кожна школа на шляху докладає свої. Десять етапів від Середземного моря через імперські міста й Високий Атлас до атлантичного узбережжя — слідами давніх пілотів авіапошти."
-    ]
+    ],
+    "routes": ["GMTA GMTN GMFA GMFF GMMD GMMZ GMMX GMMI GMAA GMAG GMAT"]
   },
   "world-vfr-marianas": {
     "titles": [
@@ -936,7 +1049,8 @@
     "summaries": [
       "An archaeology student and her pilot uncle photograph the ancient latte stone sites of the Marianas from the air. Six legs between Guam, Rota, Tinian and Saipan, over reefs, cliffs, a goat island and the highest mountain on Earth — if you start counting at the bottom of the trench.",
       "Студентка-археологиня та її дядько-пілот фотографують з повітря давні місця каменів лате на Маріанських островах. Шість етапів між Гуамом, Ротою, Тініаном і Сайпаном — над рифами, кручами, козячим островом і найвищою горою Землі, якщо рахувати від дна западини."
-    ]
+    ],
+    "routes": ["PGUM PGRO PGWT PGUM PGSN PGRO PGUM"]
   },
   "world-vfr-mascarenes": {
     "titles": [
@@ -946,7 +1060,8 @@
     "summaries": [
       "A wildlife photographer sets out to portray the rare birds that survived where the dodo did not. Five legs around the Mascarene Islands — the cirques and volcano of Réunion, the gorges of Mauritius and the lagoon of far-off Rodrigues — with two long ocean crossings.",
       "Фотографиня дикої природи вирушає знімати портрети рідкісних птахів, які вижили там, де не вижив додо. П'ять етапів довкола Маскаренських островів — цирки й вулкан Реюньйону, ущелини Маврикію та лагуна далекого Родригесу — з двома довгими перельотами над океаном."
-    ]
+    ],
+    "routes": ["FMEE FMEP FIMP FIMR FIMP FMEE"]
   },
   "world-vfr-md": {
     "titles": [
@@ -956,7 +1071,8 @@
     "summaries": [
       "Ana is getting married in Brăila, and her grandmother insists that every relative must receive the invitation by hand. Her brother Ion, an agricultural pilot, loads the envelopes into his small aircraft. Nine legs along the Prut and the Dniester, through the hills of Codri and the painted monasteries of Bukovina, and back to the Danube in time for the wedding.",
       "Ана виходить заміж у Бреїлі, а бабуся наполягає: кожен родич має отримати запрошення в руки. Її брат Іон, пілот сільськогосподарської авіації, завантажує конверти в свій маленький літак. Дев'ять етапів уздовж Пруту й Дністра, через пагорби Кодр і розписані монастирі Буковини — і назад до Дунаю якраз на весілля."
-    ]
+    ],
+    "routes": ["XLRVDNI LUCH LRIS LUKK LUBM LRSV LRFL XLRFRAT XLRDUMB XLRVDNI"]
   },
   "world-vfr-mg": {
     "titles": [
@@ -966,7 +1082,8 @@
     "summaries": [
       "A botanist from the capital's seed bank and a bush pilot fly the length of the Red Island to collect seeds from its most remarkable trees. Twelve legs from the perfume island of Nosy Be down the rainforest coast, over the highlands and the baobab plains to the spiny south.",
       "Ботанік зі столичного банку насіння й пілотеса місцевих авіаліній пролітають Червоний острів з краю в край, щоб зібрати насіння його найдивовижніших дерев. Дванадцять етапів — від парфумерного острова Нусі-Бе вздовж узбережжя дощових лісів, над високогір'ям і рівнинами баобабів до колючого півдня."
-    ]
+    ],
+    "routes": ["FMNN FMNA FMNV FMNH FMNR FMNC FMMS FMMT FMMI FMMN FMMV FMSR FMST"]
   },
   "world-vfr-mh": {
     "titles": [
@@ -976,14 +1093,16 @@
     "summaries": [
       "A young pilot from Majuro inherits her grandfather's stick chart, the navigator's map of ocean swells made from palm ribs and shells. She sets out to fly the atolls it shows, both island chains of the Marshalls, to see from above what the old navigators felt through the hull of a canoe. Eleven legs over lagoons, reefs and open Pacific.",
       "Молода пілотеса з Маджуро успадковує від діда карту з паличок — мапу океанських хвиль, складену з пальмових жилок і мушель. Вона вирушає облетіти атоли, позначені на ній, обидва острівні ланцюги Маршаллів, щоб побачити згори те, що давні мореплавці відчували крізь днище каное. Одинадцять етапів над лагунами, рифами й відкритим Тихим океаном."
-    ]
+    ],
+    "routes": ["PKMJ N18 1Q9 N55 Q51 3N0 PKWA PKRO N36 03N 3N1 PKMJ"]
   },
   "world-vfr-ml": {
     "titles": ["Mali: The Griot's River", "Малі: Ріка гріота"],
     "summaries": [
       "An old griot, keeper of the songs of the Mali Empire, wants to sing them one last time along the river that carried them. His granddaughter flies him down the Niger country from the river's young waters in Guinea through Bamako, the balafon towns and the mud mosque of Djenné to Timbuktu — seven verses, seven flights.",
       "Старий гріот, хранитель пісень імперії Малі, хоче востаннє проспівати їх уздовж ріки, яка їх несла. Онука везе його краєм Нігеру — від молодих вод ріки в Гвінеї через Бамако, міста балафона й глиняну мечеть Дженне до Тімбукту: сім куплетів, сім перельотів."
-    ]
+    ],
+    "routes": ["GUFH XGU0003 GABS GASO DFOO DFOD GAMB GATB"]
   },
   "world-vfr-mm": {
     "titles": [
@@ -993,14 +1112,16 @@
     "summaries": [
       "A watercolour painter who has always painted Myanmar from the ground decides to see it from the air, filling one sketchbook page per flight. Ten legs from the karst of Hpa-An and the Golden Rock up the Ayeyarwady to Bagan and Mandalay, and over the Shan hills to Inle Lake.",
       "Художниця-акварелістка, яка завжди малювала Мʼянму із землі, вирішує побачити її з повітря й заповнювати по сторінці альбому за кожен політ. Десять етапів від карсту Хпа-Ана й Золотої скелі вгору Іраваді до Багана й Мандалая і через Шанські пагорби до озера Інле."
-    ]
+    ],
+    "routes": ["VYPA VYYY VYPN VYPY VY02 VYBG VYST VYMD VYAS VYHH VYTO"]
   },
   "world-vfr-mn": {
     "titles": ["Mongolia: The Road to the Flaming Cliffs", "Монголія: Дорога до Палаючих скель"],
     "summaries": [
       "A bush pilot flies a young paleontologist from the taiga of Lake Khövsgöl to her first field season in the Gobi, where the first dinosaur eggs recognised by science were found in 1923. Eleven legs over volcanic lakes, the Orkhon valley, the old capital Karakorum, wild horses and singing dunes.",
       "Пілот місцевих авіаліній везе молоду палеонтологиню від тайги озера Хубсугул на її перший польовий сезон у Гобі, де 1923 року знайшли перші визнані наукою яйця динозаврів. Одинадцять етапів над вулканічними озерами, долиною Орхону, старою столицею Каракорумом, дикими кіньми й співочими дюнами."
-    ]
+    ],
+    "routes": ["XZMHA ZMHG ZMTL ZMTG ZMAH ZMHH ZMED ZMUB ZMMG ZMTT ZMBR ZMGT"]
   },
   "world-vfr-mr": {
     "titles": [
@@ -1010,14 +1131,16 @@
     "summaries": [
       "A century after the Aéropostale pilots landed at Port-Étienne, a class of schoolchildren in Nouadhibou writes letters to pupils across Mauritania, and an air-taxi pilot agrees to carry them. Eleven legs of desert mail: the bird islands of Banc d'Arguin, the Senegal River, the Road of Hope, the ancient caravan towns of Tichitt and the Adrar, and the iron mountain of Zouérat.",
       "Через століття після того, як пілоти «Аеропосталі» сідали в Порт-Етьєні, клас школярів у Нуадібу пише листи учням по всій Мавританії, а пілот повітряного таксі погоджується їх доставити. Одинадцять етапів пустельної пошти: пташині острови Банк-д'Арген, річка Сенегал, Дорога надії, давні караванні міста Тішит і Адрар та залізна гора Зуерата."
-    ]
+    ],
+    "routes": ["GQPP GQNO XGO0004 XGO0005 GQNK GQNS GQNF GQNA XGQ0002 GQND GQPA GQPZ"]
   },
   "world-vfr-mt": {
     "titles": ["Malta and Sicily: Postcards for Nonna", "Мальта й Сицилія: Листівки для бабусі"],
     "summaries": [
       "A young pilot flies his Maltese grandmother from Palermo, round the temples of Sicily, back to the island where she was born, and on along the old sea road of St Paul to the Strait of Messina. Five legs, two islands, and a postcard written at every stop.",
       "Молодий пілот везе свою бабусю-мальтійку з Палермо повз храми Сицилії на острів, де вона народилася, а далі давнім морським шляхом апостола Павла до Мессінської протоки. П'ять етапів, два острови й листівка, написана на кожній зупинці."
-    ]
+    ],
+    "routes": ["LICP LICT LICB LMML LICC LICR"]
   },
   "world-vfr-mv": {
     "titles": [
@@ -1027,14 +1150,16 @@
     "summaries": [
       "A marine biologist follows the satellite pings of a tagged green turtle from the northern atolls of the Maldives south across the Equator to Addu, then out over four hundred miles of open ocean to the Chagos. Eight legs of lagoons, reefs and channels, ending with one of the longest sea crossings in the library.",
       "Морська біологиня йде за сигналами супутникової мітки зеленої черепахи — від північних атолів Мальдів на південь через екватор до Адду, а тоді понад чотирма сотнями миль відкритого океану до архіпелагу Чагос. Вісім етапів лагун, рифів і проток, а наприкінці — один із найдовших морських перельотів у бібліотеці."
-    ]
+    ],
+    "routes": ["VRMH XVR0002 VRMD VRMM VRMV VRNT VRMO VRMG FJDG"]
   },
   "world-vfr-mw": {
     "titles": ["Malawi: The Book Run", "Малаві: Книжковий рейс"],
     "summaries": [
       "A pilot from Blantyre flies boxes of donated books to village school libraries the length of Malawi. Eight legs from the sugar fields of the Lower Shire to the dinosaur town of Karonga — past Mount Mulanje, the old capital Zomba, the fish of Lake Malawi and an island cathedral in the middle of the lake.",
       "Пілотеса з Блантайра розвозить ящики подарованих книжок до шкільних бібліотек по всій довжині Малаві. Вісім етапів від цукрових полів Нижнього Шире до «динозаврового» міста Каронга — повз гору Муланже, стару столицю Зомбу, риб озера Малаві та острівний собор посеред озера."
-    ]
+    ],
+    "routes": ["FWCL XFW0002 FWZA XFW0004 FWLE FWKG XFW0003 FWUU FWKA"]
   },
   "world-vfr-mx": {
     "titles": [
@@ -1044,7 +1169,8 @@
     "summaries": [
       "Every winter a marine biologist and her pilot fly the length of the Baja California peninsula to count the gray whales that come south to give birth. Eleven legs from Ensenada to Land's End at Cabo San Lucas, between the Pacific and the Sea of Cortez, over deserts, missions, salt flats and the lagoons where the whales gather.",
       "Щозими морська біологиня та її пілот пролітають увесь півострів Нижня Каліфорнія, щоб перелічити сірих китів, які припливають на південь народжувати дитинчат. Одинадцять етапів від Енсенади до Краю Землі біля Кабо-Сан-Лукаса — між Тихим океаном і морем Кортеса, над пустелями, місіями, солончаками й лагунами, де збираються кити."
-    ]
+    ],
+    "routes": ["MMES MMSF MM23 MM58 MM10 XMM000I MRCX MMLT MM71 MMLP MMPP MM15"]
   },
   "world-vfr-my": {
     "titles": [
@@ -1054,35 +1180,40 @@
     "summaries": [
       "A rural nurse and a bush pilot carry a cold box of vaccines across Sarawak and Sabah, from the river towns of the Rajang to the highland strips of the Kelabit country and the reefs of Semporna. Thirteen legs over rainforest, caves, Mount Kinabalu and the tip of Borneo.",
       "Сільська медсестра й пілот глибинки везуть термоконтейнер із вакцинами через Саравак і Сабах — від річкових міст Раджангу до гірських смуг краю келабітів і рифів Семпорни. Тринадцять етапів над дощовим лісом, печерами, горою Кінабалу та північним краєм Борнео."
-    ]
+    ],
+    "routes": ["WBGG WBTM WBGS WBGB WBGR WBMU XWB0004 WBKN WBKG WBKK WBKT WBKS WBKD WBKA"]
   },
   "world-vfr-mz": {
     "titles": ["Mozambique: From the Zambezi to the Island", "Мозамбік: Від Замбезі до Острова"],
     "summaries": [
       "A small film crew from Maputo has one aircraft, one camera and one idea: a documentary that follows the land from the great dam on the Zambezi across the northern highlands and Lake Niassa to the Indian Ocean. Eight legs from Cahora Bassa to the old island capital of Mozambique and the bay of Pemba.",
       "Невелика знімальна група з Мапуту має один літак, одну камеру й одну ідею: документальний фільм, що йде за землею від великої греблі на Замбезі через північні високогір'я та озеро Ньяса до Індійського океану. Вісім етапів — від Кахора-Баси до старої острівної столиці Мозамбіку й затоки Пемба."
-    ]
+    ],
+    "routes": ["FQSG FQTT FQUG FQLC XFQ0002 FQNP FQLU FQNC FQPB"]
   },
   "world-vfr-na": {
     "titles": ["Namibia: Shooting the Oldest Desert", "Намібія: Знімаючи найстарішу пустелю"],
     "summaries": [
       "A small documentary crew charters a bush pilot to film the Namib from end to end. Fifteen legs from the ghost town of Kolmanskop past the red dunes of Sossusvlei, the Skeleton Coast hinterland and the Kunene river to Etosha and Windhoek — one scene for every landing.",
       "Невелика документальна знімальна група наймає пілота малої авіації, щоб зняти Наміб від краю до краю. П'ятнадцять етапів від міста-привида Колманскоп повз червоні дюни Соссусфлею, глибинку Берега Скелетів і річку Кунене до Етоші та Віндгука — одна сцена на кожну посадку."
-    ]
+    ],
+    "routes": ["FYLZ FYAS FYHH FYSS FYGO FYSM FYUS FYTF FYSF FYEF FYRC FYOS FYNG FYOW FYON FYWE"]
   },
   "world-vfr-nc": {
     "titles": ["New Caledonia: The Lagoon Count", "Нова Каледонія: Перепис лагуни"],
     "summaries": [
       "A marine biologist hires a bush pilot for twelve days to fly a census of the world's great lagoon: turtles, reef edges, mangroves and the colour of the water. From Nouméa to the Isle of Pines, the Loyalty Islands, the wild north-east coast and back across the mountains of Grande Terre.",
       "Морська біологиня наймає пілота на дванадцять днів, щоб з повітря переписати одну з найбільших лагун світу: черепах, краї рифів, мангри й колір води. Від Нумеа до острова Пен, островів Луайоте, дикого північно-східного узбережжя й назад через гори Ґранд-Терр."
-    ]
+    ],
+    "routes": ["NWWM NWWE NWWR NWWL NWWV NWWU NWWC NWWK NWWD NWWB XNW0003 NWWX NWWM"]
   },
   "world-vfr-ne": {
     "titles": ["Niger: The Wedding Run to Zinder", "Нігер: Весільний рейс до Зіндера"],
     "summaries": [
       "A young pilot from Tahoua is put in charge of the family's most important mission: gathering relatives, drummers and a wedding dress for her cousin's wedding in Zinder. Six legs across the Hausa lands of the Sahel, back and forth over the Niger–Nigeria border, from market town to walled city.",
       "Молоду пілотесу з Тауа родина ставить на найважливішу місію: зібрати родичів, барабанщиків і весільну сукню на весілля її двоюрідної сестри в Зіндері. Шість етапів через гаусанські землі Сахелю, туди й назад через кордон Нігеру й Нігерії, від ринкових містечок до обнесених мурами міст."
-    ]
+    ],
+    "routes": ["DRRT DNSO DNGU DRRM DN57 DNKN DRZR"]
   },
   "world-vfr-ng": {
     "titles": [
@@ -1092,14 +1223,16 @@
     "summaries": [
       "In the 1960s a highlife band crossed Nigeria in a battered bus, playing a different town every night. Sixty years later the band's old trumpeter flies the same tour with his granddaughter at the controls: ten legs from Lagos past sacred groves, ancient city walls, the Niger and the Benue, up to the cool Jos Plateau and the rocks of Abuja.",
       "У 1960-х гурт хайлайфу перетинав Нігерію в пошарпаному автобусі й щовечора грав в іншому місті. Через шістдесят років старий трубач гурту пролітає ті самі гастролі — за штурвалом його онука: десять етапів від Лагоса повз священні гаї, давні міські мури, Нігер і Бенуе, аж до прохолодного плато Джос і скель Абуджі."
-    ]
+    ],
+    "routes": ["DNMM DNIB DNIL DNAK DNBE DNAS DNEN DNMK DNJO DNAA DNMN"]
   },
   "world-vfr-ni": {
     "titles": ["Nicaragua: Following the Lake Sharks", "Нікарагуа: Слідами озерних акул"],
     "summaries": [
       "A marine biologist and her pilot cousin set out to trace the strangest journey in Nicaraguan nature: the bull sharks that swim from the Caribbean up the Río San Juan into a freshwater lake. Eight legs from the volcano chain of the Pacific side over Lake Nicaragua, down the river to the sea and up the Caribbean coast to the gold country of the north.",
       "Морська біологиня та її двоюрідний брат-пілот вирушають простежити найдивнішу подорож у природі Нікарагуа: тупорилих акул, що запливають із Карибського моря вгору річкою Сан-Хуан у прісне озеро. Вісім етапів — від ланцюга вулканів тихоокеанського боку над озером Нікарагуа, униз річкою до моря й угору карибським узбережжям до золотого краю на півночі."
-    ]
+    ],
+    "routes": ["XMN0002 MNBR MNLP XMN0003 XMN0004 MNCI MNBL MNPC XMN0005"]
   },
   "world-vfr-nl": {
     "titles": [
@@ -1109,7 +1242,8 @@
     "summaries": [
       "A young painter and her grandfather, a retired flying instructor, set out to paint ten small canvases of the landscapes the Dutch masters loved. Ten legs from Mondrian's beach at Domburg past Vermeer's Delft, the Wadden islands and Van Gogh's peat bogs to the village where he painted The Potato Eaters.",
       "Молода художниця та її дідусь, пілот-інструктор на пенсії, вирушають написати десять маленьких полотен із краєвидами, які любили голландські майстри. Десять етапів від Мондріанового пляжу в Домбурзі повз Вермерів Делфт, Ваддензейські острови й торфовища Ван Гога до села, де він написав «Їдців картоплі»."
-    ]
+    ],
+    "routes": ["EHMZ EHLV EHLE EHTX EHAL EHOW EHHO EHTE EHHV EHSE EHBD"]
   },
   "world-vfr-no": {
     "titles": [
@@ -1119,6 +1253,9 @@
     "summaries": [
       "A pilot and a wildlife cameraman have one month to film spring as it travels the length of Norway. Sixteen legs from the Oslofjord over stave churches, glaciers and fjords, across the Arctic Circle and through Lofoten, until the midnight sun rises over the North Cape.",
       "Пілотеса й оператор-анімаліст мають місяць, щоб зняти, як весна пробігає всю Норвегію. Шістнадцять етапів від Осло-фіорду над каркасними церквами, льодовиками й фіордами, через Полярне коло й Лофотени — аж поки над Нордкапом не зійде опівнічне сонце."
+    ],
+    "routes": [
+      "ENRK ENNO ENFG ENSG ENSD ENML XEN0007 ENNM ENBN ENRA ENRG ENLK ENSK ENAN ENSR ENHF ENHV"
     ]
   },
   "world-vfr-northern-leewards": {
@@ -1129,7 +1266,8 @@
     "summaries": [
       "A young chef and her brother fly a small plane from St Croix to Barbuda to finish their grandmother's cookbook: one recipe from every island. Eleven short legs over the Virgin Islands, Anguilla, St Martin, St Barth, Saba and Statia, St Kitts and Nevis, Montserrat and Antigua.",
       "Молода кухарка і її брат летять маленьким літаком від Сент-Круа до Барбуди, щоб закінчити бабусину кулінарну книгу: по одному рецепту з кожного острова. Одинадцять коротких етапів над Віргінськими островами, Ангільєю, Сен-Мартеном, Сен-Бартелемі, Сабою і Сінт-Естатіусом, Сент-Кіттсом і Невісом, Монтсерратом і Антигуа."
-    ]
+    ],
+    "routes": ["TISX TIST TUPA TQPF TFFJ TFFG TNCM TNCE TKPN TRPG TAPA XTA0004"]
   },
   "world-vfr-np": {
     "titles": [
@@ -1139,13 +1277,17 @@
     "summaries": [
       "All her life Aama Kamala dreamed of visiting the holy places of Nepal, but the roads were long and the mountains steep. Now her grandson, a mountain pilot, flies her across the whole country in nine legs — from the jungles of the far west to the birthplace of the Buddha, up the Kali Gandaki to Muktinath, through Kathmandu and Janakpur to Lukla and the foot of Kanchenjunga.",
       "Усе життя Ама Камала мріяла побувати у святих місцях Непалу, але дороги були довгі, а гори круті. Тепер її онук, гірський пілот, везе її через усю країну за дев'ять етапів — від джунглів далекого заходу до місця народження Будди, вгору долиною Калі-Гандакі до Муктінатха, через Катманду й Джанакпур до Лукли та підніжжя Канченджанги."
-    ]
+    ],
+    "routes": ["VNMN VNNG VNBW XVN0003 VNJS VNBP VNKT VNJP VNLK VNTJ"]
   },
   "world-vfr-nz": {
     "titles": ["New Zealand: The Location Scout", "Нова Зеландія: Шукачка локацій"],
     "summaries": [
       "A film location scout gets one month and one small aircraft to find twelve impossible landscapes for a new film. Sixteen legs from the Bay of Islands to Otago: kauri forests, volcanoes, geysers, glaciers, fiords and a castle on a peninsula.",
       "Шукачка локацій для кіно отримує місяць часу й маленький літак, щоб знайти дванадцять неможливих краєвидів для нового фільму. Шістнадцять етапів від Затоки Островів до Отаго: каурієві ліси, вулкани, гейзери, льодовики, фіорди й замок на півострові."
+    ],
+    "routes": [
+      "NZKK NZDA NZGB NZWT NZRO NZAP NZWU NZPP NZOM NZKI NZRT NZTL NZWF NZMF NZMO NZQN NZTI"
     ]
   },
   "world-vfr-om": {
@@ -1153,7 +1295,8 @@
     "summaries": [
       "A young pilot flies her grandfather from the fjords of Musandam to a family wedding on the Arabian Sea, collecting a gift at every stop. Eight legs past forts, date gardens, the Green Mountain and the turtle beaches of Masirah.",
       "Молода пілотеса везе свого діда з фйордів Мусандаму на родинне весілля над Аравійським морем і на кожній зупинці збирає подарунок. Вісім етапів повз форти, фінікові сади, Зелену гору й черепашачі пляжі Масіри."
-    ]
+    ],
+    "routes": ["OOKB OMRK OMFJ XOO0003 OOMS OOSQ XOO0004 OOMA OODQ"]
   },
   "world-vfr-pa": {
     "titles": [
@@ -1163,14 +1306,16 @@
     "summaries": [
       "A small documentary crew has ten days and one aeroplane to film Panama from the air for a film called *Between Two Oceans*. Ten legs from the Caribbean islands of Bocas del Toro over volcanoes, Pacific islands, the rainforest of Darién and the Guna Yala coast to the canal that joins the two seas.",
       "Невелика документальна група має десять днів і один літак, щоб зняти Панаму з повітря для фільму «Між двома океанами». Десять етапів від карибських островів Бокас-дель-Торо — над вулканами, тихоокеанськими островами, тропічним лісом Дар'єна й узбережжям Гуна-Яли — до каналу, що з'єднує два моря."
-    ]
+    ],
+    "routes": ["MPBO MPDA XMP0005 MPCE MP00 MPRA XMP0009 XMP0002 MPWN MPEJ MPMG"]
   },
   "world-vfr-pe": {
     "titles": ["Peru: Wings over the Desert Coast", "Перу: Крила над пустельним узбережжям"],
     "summaries": [
       "1931 року експедиція Шиппі — Джонсона пролетіла вздовж усього Перу з фотокамерою і знайшла в пустелі забутий мур. Молода археологиня та пілот місцевих авіаліній беруть музейні відбитки тих аерознімків і знову летять узбережжям, знімок за знімком, — від мангрових заростей Тумбеса до виноградників Такни.",
       "In 1931 the Shippee-Johnson expedition flew the length of Peru with a camera and found a forgotten wall in the desert. A young archaeologist and a bush pilot take the museum prints of those glass-plate photographs and fly the coast again, plate by plate, from the mangroves of Tumbes to the vineyards of Tacna."
-    ]
+    ],
+    "routes": ["SPME SPYL SPUR SPHI SPRU SPEO SPPG SPLP SPSO SPZA SPYU SPAM SPQU SPLO SPTN"]
   },
   "world-vfr-pf": {
     "titles": [
@@ -1180,7 +1325,8 @@
     "summaries": [
       "A small documentary crew has three weeks and one chartered turboprop to film a story about landfall: the moment a traveller first sees an island rise from the sea. Thirteen legs from the green spires of the Marquesas over the atolls of the Tuamotu, where the Kon-Tiki raft ended its voyage, to Tahiti, Point Venus and the lagoon of Bora Bora.",
       "Невелика документальна група має три тижні й один зафрахтований турбогвинтовий літак, щоб зняти фільм про перший берег — мить, коли мандрівник бачить, як з океану виростає острів. Тринадцять етапів від зелених шпилів Маркізьких островів над атолами Туамоту, де скінчив свою подорож пліт «Кон-Тікі», до Таїті, мису Венери й лагуни Бора-Бора."
-    ]
+    ],
+    "routes": ["NTMD NTMU NTMP NTMN NTGP NTGB NTKO NTGM NTGF NTTG NTGC NTTM NTTH NTTB"]
   },
   "world-vfr-pg": {
     "titles": [
@@ -1190,14 +1336,16 @@
     "summaries": [
       "A music researcher and a bush pilot set out to record the sounds of a country with more than 800 languages. Twelve legs from the Coral Sea over the Owen Stanley Range, through the gold valleys and the Highlands to the Sepik River and the north coast — one recording on every airstrip.",
       "Дослідниця музики й пілот бушових ліній вирушають записати звуки країни, де говорять понад вісімсот мовами. Дванадцять етапів від Коралового моря через хребет Оуен-Стенлі, золоті долини й Гайлендс до річки Сепік і північного узбережжя — по одному запису на кожній злітній смузі."
-    ]
+    ],
+    "routes": ["AYPY AYKP AYGR GAR BUL AYAY AYMD AYGA AYMH AYTA AYTE AUJ AYWK"]
   },
   "world-vfr-ph": {
     "titles": ["Philippines: The Ring of Fire Rounds", "Філіппіни: Обхід Вогняного кільця"],
     "summaries": [
       "A volcanologist flies her own aircraft from volcano to volcano to service the monitoring stations before the typhoon season. Twelve legs from the plains of Luzon past Pinatubo, Taal and Mayon, across the Visayan islands to Kanlaon and the fire island of Camiguin.",
       "Вулканологиня на власному літаку облітає вулкан за вулканом, щоб обслужити станції спостереження до сезону тайфунів. Дванадцять етапів від рівнин Лусону повз Пінатубо, Тааль і Майон, через Вісайські острови до Канлаона й вогняного острова Камігин."
-    ]
+    ],
+    "routes": ["RPUX RPUI RPLU RPUL RPUW RPUN RPUV XRP0042 RPVF RPVO RPVB RPVD RPMH"]
   },
   "world-vfr-pk": {
     "titles": [
@@ -1207,14 +1355,16 @@
     "summaries": [
       "An archaeology student and her flight-instructor uncle fly the length of the Indus valley to photograph the ruins her thesis is about. Thirteen legs from the Buddhist monasteries of Swat past the Mughal monuments of Lahore, the brick cities of Harappa and Mohenjo-daro and the desert fortresses of Cholistan, down to the sea at Karachi.",
       "Студентка-археологиня та її дядько-льотний інструктор пролітають усю долину Інду, щоб сфотографувати руїни, про які вона пише дисертацію. Тринадцять етапів — від буддійських монастирів Свату повз могольські пам'ятки Лахора, цегляні міста Хараппи й Мохенджо-Даро та пустельні фортеці Чолістану — до моря біля Карачі."
-    ]
+    ],
+    "routes": ["OPSS OPTA OPMA OP26 OPLA OPFA OPMT OPBW OPRK OPSK OPMJ OPNH OPTH OPKC"]
   },
   "world-vfr-pl": {
     "titles": ["Poland: Eye in the Sky over the Vistula", "Польща: Око в небі над Віслою"],
     "summaries": [
       "Tomek has decided to paddle the whole Vistula, from the mountain springs to the Baltic. His sister Marta, a club pilot, promises to fly above him all the way. Eleven legs from the Tatra foothills past Kraków, Warsaw, Toruń and Malbork to the Hel Peninsula.",
       "Томек вирішив пропливти байдаркою всю Віслу — від гірських джерел до Балтики. Його сестра Марта, клубна пілотеса, обіцяє летіти над ним усю дорогу. Одинадцять етапів від підніжжя Татр повз Краків, Варшаву, Торунь і Мальборк до півострова Гель."
-    ]
+    ],
+    "routes": ["EPNL EPNT EPKW EPKP EPST EPDE EPBC EPPL EPTO EPEL EPPR EPJA"]
   },
   "world-vfr-pm": {
     "titles": [
@@ -1224,7 +1374,8 @@
     "summaries": [
       "A young pilot born in Saint-Pierre flies across Newfoundland to her grandmother's ninetieth birthday, collecting one gift at every stop. Ten legs from the windy Codroy Valley past paper towns, iceberg harbours and the airfields where the Atlantic was first crossed, to the little French islands off the south coast.",
       "Молода пілотеса, народжена в Сен-П'єрі, летить через увесь Ньюфаундленд на дев'яностий день народження бабусі й на кожній зупинці збирає по подарунку. Десять етапів — від вітряної долини Кодрой повз паперові містечка, гавані айсбергів і аеродроми, звідки вперше перелетіли Атлантику, до маленьких французьких островів біля південного берега."
-    ]
+    ],
+    "routes": ["CDA5 CYDF CCD2 CCP2 CDY3 CYQX CCZ3 CYYT CCC2 LFVM LFVP"]
   },
   "world-vfr-pr": {
     "titles": [
@@ -1234,7 +1385,8 @@
     "summaries": [
       "A small documentary crew has one week and one aircraft to film Puerto Rico from the air. Seven legs around the island and out to its eastern islands: Spanish forts, a fallen radio telescope, surf beaches, salt flats, the rainforest of El Yunque and the bays that glow at night.",
       "Невелика документальна група має тиждень і один літак, щоб зняти Пуерто-Рико з повітря. Сім етапів навколо острова й до його східних островів: іспанські форти, зруйнований радіотелескоп, пляжі серферів, соляні поля, тропічний ліс Ель-Юнке і затоки, що світяться вночі."
-    ]
+    ],
+    "routes": ["TJIG TJAB TJBQ PR10 TJPS X63 TJCP TJIG"]
   },
   "world-vfr-pt": {
     "titles": [
@@ -1244,28 +1396,32 @@
     "summaries": [
       "A young director and her old cameraman have two weeks to find the filming locations for a series about the whole history of Portugal. Eleven legs from the green Minho to the Algarve, over castles, monasteries, wine terraces and capes where the land ends and the sea begins.",
       "Молода режисерка та її старий оператор мають два тижні, щоб знайти місця зйомок для серіалу про всю історію Португалії. Одинадцять етапів від зеленого Міню до Алгарве — над замками, монастирями, винними терасами й мисами, де закінчується земля й починається море."
-    ]
+    ],
+    "routes": ["XLP0055 LPVL LPMI LPSE LPCB LPEV XLP000B LPSC LPCS XLP0009 LPLG LPFR"]
   },
   "world-vfr-pw": {
     "titles": ["Palau and Yap: The Stone Money Road", "Палау і Яп: Дорога кам'яних грошей"],
     "summaries": [
       "For centuries the people of Yap paddled to Palau to carve great stone discs and bring them home across the open sea. A Yapese museum curator and a Palauan bush pilot retrace that road by air: the Rock Islands, Babeldaob, the long crossing to Yap, the atoll of Ulithi and back. Five legs over lagoons, coral and some of the bluest water in the Pacific.",
       "Століттями люди з Япу веслували до Палау, щоб вирізати там великі кам'яні диски й привезти їх додому через відкрите море. Кураторка музею з Япу та палауський пілот повторюють цю дорогу повітрям: Скелясті острови, Бабелдаоб, довгий переліт на Яп, атол Уліті й назад. П'ять етапів над лагунами, коралами й однією з найсиніших вод Тихого океану."
-    ]
+    ],
+    "routes": ["C23 PTRO PTYA TT02 PTRO C23"]
   },
   "world-vfr-py": {
     "titles": ["Paraguay: The Harp's Concert Tour", "Парагвай: Концертне турне арфи"],
     "summaries": [
       "A young harpist flies a new Paraguayan harp across her country on a concert tour, collecting one song in every region for her first album. Ten legs from the dry Chaco to the red earth of the missions, along the great rivers to the thunder of Iguazu and a final concert by the Itaipu dam.",
       "Молода арфістка везе нову парагвайську арфу через усю країну в концертне турне й збирає по пісні в кожному краї для свого першого альбому. Десять етапів від сухого Чако до червоної землі місій, уздовж великих рік до гуркоту Ігуасу й прощального концерту біля греблі Ітайпу."
-    ]
+    ],
+    "routes": ["SGFI SG65 SGPJ SG67 SGCO SGAS SGPI SGAY XSG0003 SATD SGIB"]
   },
   "world-vfr-pyrenees": {
     "titles": ["Pyrenees: Following the Bone-Breaker", "Піренеї: Слідом за ягнятником"],
     "summaries": [
       "A young bearded vulture fitted with a satellite tag leaves the Basque hills and wanders the whole length of the Pyrenees, and a wildlife film crew follows it by air. Eleven legs zigzagging between Spain and France, over Andorra, from the Bay of Biscay to the Mediterranean.",
       "Молодий ягнятник із супутниковим передавачем залишає баскські пагорби й мандрує вздовж усіх Піренеїв, а знімальна група фільму про дику природу летить за ним. Одинадцять етапів зиґзаґом між Іспанією та Францією, над Андоррою, від Біскайської затоки до Середземного моря."
-    ]
+    ],
+    "routes": ["LESO XLE001X LFCO LECI XLE001Y LFDT LFCB LESU LFDJ LFNQ 6628 LEAP"]
   },
   "world-vfr-ro": {
     "titles": [
@@ -1275,6 +1431,9 @@
     "summaries": [
       "Two young pilots enter a friendly air rally that circles Romania in honour of its aviation pioneers. Fifteen stages from Traian Vuia's Banat over Transylvanian castles, the painted monasteries of Bukovina, the Carpathian passes, the Danube and the Black Sea, to the field where Aurel Vlaicu fell in 1913.",
       "Двоє молодих пілотів вирушають на дружнє авіаралі довкола Румунії на честь її піонерів авіації. П'ятнадцять етапів від Банату Траяна Вуї над трансільванськими замками, розписними монастирями Буковини, карпатськими перевалами, Дунаєм і Чорним морем — до поля, де 1913 року загинув Аурел Влайку."
+    ],
+    "routes": [
+      "XLRBUZI LRDV XLRSALI LRBM LRFL XLRFRAT XLRDUMB XLR0004 LRSP LRCD LRPT XLRCN LRTZ LRTC XLRVDNI XLRBANE"
     ]
   },
   "world-vfr-rs": {
@@ -1282,7 +1441,8 @@
     "summaries": [
       "For her grandfather's eightieth birthday, a young pilot flies him home the long way: down the Danube through the Iron Gate, south to the monasteries of the Ibar valley and back north across the plains of Vojvodina. Ten legs, and an old crop-duster's story on every one of them.",
       "На вісімдесятиріччя дідуся молода пілотеса везе його додому найдовшою дорогою: униз Дунаєм через Залізні ворота, на південь до монастирів долини Ібару й назад на північ рівнинами Воєводини. Десять етапів — і на кожному історія старого пілота сільськогосподарської авіації."
-    ]
+    ],
+    "routes": ["XLY000B XLY0002 LYBO XLY000K XLY000F XLY0005 LYUZ XLY0009 XLY000A LYZR LYVR"]
   },
   "world-vfr-sa": {
     "titles": [
@@ -1292,7 +1452,8 @@
     "summaries": [
       "A photographer from Buraydah sets out to rephotograph the desert from the air, ninety years after the first aerial survey of eastern Arabia. Ten legs from Qassim across the Najd to Riyadh and Diriyah, over the red sands of Ad-Dahna to the oasis of Al-Ahsa, and up the Gulf coast to Jubail and Khafji.",
       "Фотографиня з Бурайди вирушає перезняти пустелю з повітря — через дев'яносто років після першого аерофотознімання Східної Аравії. Десять етапів від Касиму через Недж до Ер-Ріяда й Ед-Діріїї, над червоними пісками Ед-Дахни до оази Ель-Ахса й угору узбережжям Затоки до Джубайля та Хафджі."
-    ]
+    ],
+    "routes": ["OEGS OE52 OETH XOE0002 OE51 OEHR OEAH OEBQ OERT OETN OE45"]
   },
   "world-vfr-samoa": {
     "titles": [
@@ -1302,42 +1463,48 @@
     "summaries": [
       "A grandmother's eightieth birthday falls on the same date in two countries — a day apart. Her granddaughter, a young pilot from Apia, gathers the family from Upolu and Savai'i, celebrates in Samoa, then flies east across the date line to celebrate the very same date again in Pago Pago and on Ta'u, where her grandmother was born.",
       "Вісімдесятий день народження бабусі припадає на ту саму дату у двох країнах — з різницею в добу. Її онука, молода пілотеса з Апіа, збирає родину з Уполу й Саваї, святкує в Самоа, а тоді летить на схід через лінію зміни дат, щоб відсвяткувати ту саму дату ще раз — у Паго-Паго й на Тау, де бабуся народилася."
-    ]
+    ],
+    "routes": ["NSFI NSMA NSAU NSFA NSTU NSAS NSFQ"]
   },
   "world-vfr-sb": {
     "titles": ["Solomon Islands: The Storybook Run", "Соломонові Острови: Рейс за казками"],
     "summaries": [
       "A bush pilot from Honiara flies a crate of new books to island schools across the Solomons, and every school pays her back with a story the children wrote. Fifteen legs from Guadalcanal to Temotu, Rennell and the Western Province, over lagoons, volcanoes and the airfields of 1942–43, until the stories become a book of their own.",
       "Пілотеса місцевих авіаліній із Гоніари розвозить ящики нових книжок острівним школам Соломонових Островів, і кожна школа віддячує їй історією, яку написали діти. П'ятнадцять етапів від Гуадалканалу до Темоту, Реннелла й Західної провінції — над лагунами, вулканами та аеродромами 1942–1943 років, аж доки історії не складуться у власну книжку."
-    ]
+    ],
+    "routes": ["AGGH AGAF AGGK AGGL AGAR AGGU AGGB AGGD AGGY AGGF AGGV AGGS AGGM AGGN AGGO AGGC"]
   },
   "world-vfr-sc": {
     "titles": ["Seychelles: Grandfather's Island", "Сейшели: Дідів острів"],
     "summaries": [
       "A young pilot from Mahé flies her grandfather back to the far-flung outer islands where he cut copra as a boy, sixty years ago. Seven legs from the granite islands over the Amirantes and the open Indian Ocean to the atolls near Aldabra, the realm of giant tortoises.",
       "Молода пілотеса з Мае везе свого діда на далекі зовнішні острови, де шістдесят років тому він хлопчиком заготовляв копру. Сім етапів від гранітних островів над Амірантами й відкритим Індійським океаном до атолів біля Альдабри — царства гігантських черепах."
-    ]
+    ],
+    "routes": ["FSIA FSPP FSSB FSDR FSAL FSFA FSSA FSAS"]
   },
   "world-vfr-sd": {
     "titles": ["Sudan: The Pharaohs of the South", "Судан: Фараони Півдня"],
     "summaries": [
       "A young archaeologist needs aerial photographs for her first book, about the kingdoms of ancient Nubia. With a pilot who grew up on the Nile she flies upriver from Aswan past Abu Simbel to Kerma, Jebel Barkal and the pyramids of Meroë, ending where the Blue and White Nile meet — seven flights, seven plates for the book.",
       "Молода археологиня збирає аерофотознімки для своєї першої книжки — про царства давньої Нубії. Разом із пілотом, що виріс на Нілі, вона летить угору рікою від Асуана повз Абу-Сімбел до Керми, Джебель-Баркалу й пірамід Мерое — аж туди, де зливаються Блакитний і Білий Ніл: сім перельотів, сім ілюстрацій для книжки."
-    ]
+    ],
+    "routes": ["HESN HEBL HSSW HSDN XHS0003 HSMN XHS0009 HSSS"]
   },
   "world-vfr-se": {
     "titles": ["Sweden: Flying with the Wild Geese", "Швеція: Політ із дикими гусьми"],
     "summaries": [
       "A grandmother and her ten-year-old grandson follow the spring migration of the wild geese from Skåne to Lapland, reading Selma Lagerlöf's Nils Holgersson aloud at every stop. Fifteen legs over castles, islands, great lakes and the High Coast to the Arctic Circle at Jokkmokk.",
       "Бабуся та її десятирічний онук летять услід за весняним перельотом диких гусей зі Сконе до Лапландії й на кожній зупинці читають уголос «Нільса Гольгерссона» Сельми Лагерлеф. П'ятнадцять етапів над замками, островами, великими озерами й Високим берегом — аж до Полярного кола в Йокмокку."
-    ]
+    ],
+    "routes": ["ESMH ESTO ESDF ESMQ ESMZ ESSV ESSW XESV3 ESSE ESKT ESKM ESNH ESUI ESNL ESNX ESNJ"]
   },
   "world-vfr-senegambia": {
     "titles": ["Senegal and the Gambia: The Letters of the Line", "Сенегал і Гамбія: Листи Лінії"],
     "summaries": [
       "In Saint-Louis, where the pilots of the old Aéropostale once set off across the South Atlantic, a class of schoolchildren writes letters to children all over Senegal and the Gambia. A young pilot volunteers to deliver them by air — eleven legs from the Senegal River past Dakar and Banjul, through the Casamance and up to the hills of Kédougou.",
       "У Сен-Луї, звідки колись пілоти старої «Аеропосталь» вирушали через Південну Атлантику, клас школярів пише листи дітям по всьому Сенегалу й Гамбії. Молода пілотеса зголошується доставити їх повітрям — одинадцять етапів від ріки Сенегал повз Дакар і Банжул, через Казаманс і до пагорбів Кедугу."
-    ]
+    ],
+    "routes": ["GOSS XGO0004 XGO0002 XGO0003 GOOY GOOK GBYD GOGG GOGS GODK GOTT GOTK"]
   },
   "world-vfr-sg": {
     "titles": [
@@ -1347,7 +1514,8 @@
     "summaries": [
       "A flight instructor from Seletar inherits her grandmother's handwritten recipe book — and finds one word in the famous laksa recipe smudged beyond reading. Eight legs around the Strait of Singapore, the Riau islands, Melaka and Johor, visiting the kitchens where her grandmother learned to cook, in search of the missing ingredient.",
       "Льотна інструкторка із Селетара отримує в спадок бабусину рукописну книгу рецептів — і виявляє, що одне слово в рецепті славетної лакси розмите так, що не прочитати. Вісім етапів довкола Сінгапурської протоки, островів Ріау, Малакки й Джохору — кухнями, де бабуся вчилася готувати, у пошуках зниклого інгредієнта."
-    ]
+    ],
+    "routes": ["WSSL WIDN WIDS WIBT WIBS WMKM WMAP WMBT WSSL"]
   },
   "world-vfr-sh": {
     "titles": [
@@ -1357,14 +1525,16 @@
     "summaries": [
       "A historian of science and a ferry pilot follow the last South Atlantic stages of Darwin's voyage on the Beagle — first along the desert coast of Namibia, then across a thousand nautical miles of ocean to St Helena and on to Ascension. Ten legs from diamond ghost towns and red dunes to two of the remotest islands on Earth.",
       "Історикиня науки й пілот-перегонник ідуть слідом за останніми південноатлантичними етапами Дарвінової подорожі на «Біглі» — спершу вздовж пустельного узбережжя Намібії, а потім через тисячу морських миль океану до Святої Єлени й далі до острова Вознесіння. Десять етапів — від алмазних міст-привидів і червоних дюн до двох найвіддаленіших островів Землі."
-    ]
+    ],
+    "routes": ["FYLZ FYHH FYSS FYMB FYSM FYUS FYTE FYPU FYHV FHSH FHAW"]
   },
   "world-vfr-si": {
     "titles": ["Slovenia: The Honey Map", "Словенія: Медова мапа"],
     "summaries": [
       "A young bee scientist from Ljubljana flies across Slovenia to collect honey samples from beekeepers in every region for a national honey map. Eight legs from the Adriatic and the Karst caves through the Julian Alps and the capital to the vineyards of Styria and the plain of Prekmurje.",
       "Молода дослідниця бджіл із Любляни облітає Словенію, щоб зібрати зразки меду в пасічників кожного регіону для національної медової мапи. Вісім етапів від Адріатики й карстових печер через Юлійські Альпи та столицю до виноградників Штирії й рівнини Прекмур'я."
-    ]
+    ],
+    "routes": ["LJPZ LJAJ LJBO LJBL LJPO XLJ000A XLJ0005 LJCL LJMS"]
   },
   "world-vfr-sk": {
     "titles": [
@@ -1374,42 +1544,48 @@
     "summaries": [
       "A retired physics teacher from Bratislava has restored ten old telescopes and flies them, one by one, to school astronomy clubs across Slovakia. Ten legs from the Danube to the dark skies of the far east, past castles, mining towns and the peaks of the High Tatras, in honour of the astronomer-aviator Milan Rastislav Štefánik.",
       "Фізичка на пенсії з Братислави відреставрувала десять старих телескопів і розвозить їх літаком, один за одним, шкільним астрономічним гурткам по всій Словаччині. Десять етапів від Дунаю до темного неба на крайньому сході — повз замки, гірничі містечка й вершини Високих Татр, на честь астронома й авіатора Мілана Растислава Штефаника."
-    ]
+    ],
+    "routes": ["XLZ0004 LZHL LZTN LZNI LZPE XLZNIVA LZRU LZSV LZBD LZSK LZKC"]
   },
   "world-vfr-so": {
     "titles": ["Somalia: The Perfumer and the Cape of Spices", "Сомалі: Парфумерка й Мис прянощів"],
     "summaries": [
       "A perfumer who grew up in Hargeisa returns to find the frankincense of her childhood at its source, on the cliffs above the Gulf of Aden. Nine legs across the north of the Horn of Africa: rock paintings, mountain passes and juniper forests, the old ports of the incense coast and the very tip of the continent at Cape Guardafui.",
       "Парфумерка, що виросла в Харгейсі, повертається, щоб знайти ладан свого дитинства там, де він народжується, — на кручах над Аденською затокою. Дев'ять етапів північчю Африканського Рогу: наскельні розписи, гірські перевали й ялівцеві ліси, старі порти ладанного узбережжя й самий край континенту на мисі Гвардафуй."
-    ]
+    ],
+    "routes": ["HCMH HCMI HCMV HCMU HCMF HCMC HCMA HCMS HCMG HCME"]
   },
   "world-vfr-ss": {
     "titles": ["South Sudan: The River and the Herds", "Південний Судан: Ріка й стада"],
     "summaries": [
       "A small wildlife film crew flies across South Sudan to capture one of the greatest animal migrations on Earth and the immense wetland of the Sudd. Five legs from the red-brick town of Wau over cattle camps, the White Nile and the grass plains of the antelope herds to the green hills of Equatoria.",
       "Невелика знімальна група документалістів-анімалістів летить через Південний Судан, щоб зняти одну з найбільших міграцій тварин на Землі й неосяжне болото Судд. П'ять етапів від цегляного міста Вау над скотарськими таборами, Білим Нілом і трав'янистими рівнинами антилопових стад до зелених пагорбів Екваторії."
-    ]
+    ],
+    "routes": ["HSWW HSMK XHS000I XHS0008 HSSJ XHS0007"]
   },
   "world-vfr-sv": {
     "titles": ["El Salvador: The Volcano Watch", "Сальвадор: Вартові вулканів"],
     "summaries": [
       "A volcanologist and a bush pilot fly their yearly survey of El Salvador's volcanic chain, photographing craters and checking the lakes that fill the old calderas. Six legs around the smallest country of Central America, from the cloud forests of the west to the Gulf of Fonseca.",
       "Вулканологиня й пілот місцевих ліній здійснюють щорічний обліт вулканічного ланцюга Сальвадору: фотографують кратери й оглядають озера в давніх кальдерах. Шість етапів довкола найменшої країни Центральної Америки — від туманних лісів заходу до затоки Фонсека."
-    ]
+    ],
+    "routes": ["MSSS XMS0003 XMS0004 MSPB MSET MSLD MSSS"]
   },
   "world-vfr-sy": {
     "titles": ["Syria: Retracing the Flying Archaeologist", "Сирія: Слідами летючого археолога"],
     "summaries": [
       "An archaeologist sets out with a box of old aerial photographs to find the sites a pioneer of aerial archaeology photographed from a biplane in the 1920s. Ten legs around Syria, from the crusader castles of the coast to Damascus, the desert palaces, Palmyra and the Euphrates.",
       "Археологиня вирушає в дорогу зі скринькою старих аерофотознімків, щоб знайти памʼятки, які піонер авіаційної археології фотографував із біплана в 1920-х. Десять етапів довкола Сирії — від хрестоносних замків узбережжя до Дамаска, пустельних палаців, Пальміри та Євфрату."
-    ]
+    ],
+    "routes": ["OSLK OS70 OS64 OS63 OS68 OSPR OSDZ OS59 OSAP OS58 OSLK"]
   },
   "world-vfr-sz": {
     "titles": ["Eswatini: The Four Steps", "Есватіні: Чотири сходинки"],
     "summaries": [
       "A geography student needs aerial photographs of all four landscapes of Eswatini for her thesis, and her father, a retired crop-spraying pilot from the sugar estates, has an old aircraft and a free week. Five short legs across a small country that steps down from misty highlands to hot sugar plains and climbs again to the Lubombo ridge.",
       "Студентці-географині для дипломної потрібні аерофото всіх чотирьох ландшафтів Есватіні, а її батько, пілот-аграрник на пенсії з цукрових плантацій, має старий літак і вільний тиждень. П'ять коротких етапів над маленькою країною, що сходинками спускається від туманних високогір'їв до спекотних цукрових рівнин і знову підіймається до хребта Лубомбо."
-    ]
+    ],
+    "routes": ["XFD0007 FDMS XFD0008 XFD0003 XFD0005 XFD0004"]
   },
   "world-vfr-tasman": {
     "titles": [
@@ -1419,7 +1595,8 @@
     "summaries": [
       "1931 року Френсіс Чичестер сам перетнув Тасманове море на гідролітаку Gipsy Moth, знайшовши два крихітні острови за допомогою секстанта й хитрого навігаційного прийому. Навігаторка на пенсії та її щойно сертифікований учень пролітають його маршрут знову: з Окленда вздовж Нортленду, через океан до острова Норфолк і Лорд-Гав і вниз узбережжям Нового Південного Уельсу до Джервіс-Бей — по уроку на кожен етап.",
       "In 1931 Francis Chichester crossed the Tasman Sea alone in a Gipsy Moth on floats, finding two tiny islands with a sextant and a clever trick of navigation. A retired navigator and her newly licensed student fly his route again, from Auckland up Northland, over the ocean to Norfolk Island and Lord Howe, and down the New South Wales coast to Jervis Bay, one lesson per leg."
-    ]
+    ],
+    "routes": ["NZAR NZWT NZGB NZWR NZKK NZKT YSNF YLHI YKMP YTRE YCNK YSCN YJBY"]
   },
   "world-vfr-tc": {
     "titles": [
@@ -1429,35 +1606,40 @@
     "summaries": [
       "A marine biologist and a bush pilot have one winter to count the wildlife of the remote southern islands for a new field guide: humpback whales in the Turks Island Passage, iguanas on the Caicos cays, hutias, blue holes and the great flamingo colony of Inagua. Ten legs from Providenciales over Grand Turk and the far-flung islands of the southern Bahamas and back.",
       "Морська біологиня й пілот місцевих авіаліній мають одну зиму, щоб порахувати живий світ віддалених південних островів для нового польового довідника: горбатих китів у протоці Теркс-Айленд, ігуан на острівцях Кайкосу, хутій, блакитні діри та велику колонію фламінго на Інагуа. Десять етапів із Провіденсьялесу над Гранд-Терком і далекими островами Південних Багамів — і назад."
-    ]
+    ],
+    "routes": ["MBPV MBGT MBAC MBNC MYMM MYAP MYLD MYRD MYCI MYIG MBPV"]
   },
   "world-vfr-td": {
     "titles": ["Chad: The Boatman's Rivers", "Чад: Ріки старого човняра"],
     "summaries": [
       "A young pilot from N'Djamena flies her grandfather, a retired river boatman, over the waters of his life: Lake Chad, the Komadugu Yobe, the floodplains of the Logone and the Chari down to Sarh. Five long legs across the Sahel and the southern savanna, with short visits to Chad's neighbours where the country has no airfields.",
       "Молода пілотка з Нджамени везе свого діда, колишнього річкового човняра, над водами його життя: озером Чад, річкою Комадугу-Йобе, заплавами Логоне й Шарі аж до Сара. П'ять довгих етапів через Сахель і південну савану з короткими візитами до сусідів Чаду там, де в країні немає аеродромів."
-    ]
+    ],
+    "routes": ["FTTJ DRZF DNMA FKKL FTTD FTTA"]
   },
   "world-vfr-th": {
     "titles": ["Thailand: Grandmother's Eightieth", "Таїланд: Вісімдесятиліття бабусі"],
     "summaries": [
       "A young pilot flies her grandmother from the royal beach town of Hua Hin to her home village on the Mekong for her eightieth birthday, and at every stop the old lady tells a story. Eleven legs past hilltop palaces, the River Kwai, the old capitals of Ayutthaya and Sukhothai, Lanna temples and the misty mountains of Mae Hong Son, to the Golden Triangle.",
       "Молода пілотеса везе бабусю з королівського курортного Хуахіна до її рідного села на Меконгу на вісімдесятий день народження, і на кожній зупинці бабуся розповідає історію. Одинадцять етапів повз палаци на горах, річку Квай, старі столиці Аюттхаю й Сукхотхай, храми Ланни й туманні гори Мехонгсона — аж до Золотого трикутника."
-    ]
+    ],
+    "routes": ["VTPH VTPR VTW7 VTX0 VTPN VTPO VTCL VTCO VTCS VTCH VTCR VTCA"]
   },
   "world-vfr-tj": {
     "titles": ["Tajikistan: Water from the Roof of the World", "Таджикистан: Вода з Даху світу"],
     "summaries": [
       "A documentary crew follows the water of the Pamirs from the high valley of Khorog down the Panj, across the Vakhsh and over the Fann mountains to the Syr Darya and the Fergana valley. Five demanding mountain legs from one of the hardest airfields in Central Asia to the orchards of the Silk Road.",
       "Знімальна група йде за водою Паміру — від високої долини Хорога вниз Пянджем, через Вахш і понад Фанськими горами до Сирдар'ї та Ферганської долини. П'ять непростих гірських етапів від одного з найскладніших аеродромів Центральної Азії до садів Шовкового шляху."
-    ]
+    ],
+    "routes": ["UTOD UTDK UTDT UTDD UTDL UT1S"]
   },
   "world-vfr-tl": {
     "titles": ["Timor-Leste: The Sandalwood Survey", "Тимор-Лешті: Сандалова експедиція"],
     "summaries": [
       "Sandalwood once brought ships from across Asia and Europe to Timor; today the wild trees are rare. A young botanist and a bush pilot fly a survey of the country in five legs — from Dili along the north coast to Baucau, out to the reefs of Atauro, across the mountains to the south coast and past Mount Ramelau to the old sandalwood harbour of Oecusse.",
       "Колись сандалове дерево приводило до Тимору кораблі з усієї Азії та Європи; сьогодні дикі дерева — рідкість. Молода ботанікиня й пілот обстежують країну за п'ять етапів: від Ділі північним берегом до Баукау, до рифів Атауро, через гори до південного узбережжя й повз гору Рамелау до давньої сандалової гавані Окусі."
-    ]
+    ],
+    "routes": ["WPDL WPEC WPAT WPVQ WPDB WPOC"]
   },
   "world-vfr-tm": {
     "titles": [
@@ -1467,14 +1649,16 @@
     "summaries": [
       "A carpet restorer is given an old rug woven with five tribal medallions and flies across Turkmenistan to learn where each pattern was born. Eleven legs from the Caspian shore around the Kopet Dag, through ancient Merv and along the Amu Darya to the ruins of Kunya-Urgench.",
       "Реставраторка килимів отримує старий килим, витканий п'ятьма родовими медальйонами, і летить через Туркменістан, щоб дізнатися, де народився кожен візерунок. Одинадцять етапів від каспійського берега довкола Копетдагу, через давній Мерв і вздовж Амудар'ї до руїн Куня-Ургенча."
-    ]
+    ],
+    "routes": ["UTAK UT1J OI1C OI24 OIMN UTAA UTAM XUT0005 XUT0003 UT1E UTAT UTNN"]
   },
   "world-vfr-tn": {
     "titles": ["Tunisia: The Location Scout", "Туніс: Шукачка локацій"],
     "summaries": [
       "A location scout from Tunis has nine days to find the backdrops for a desert film: a ruined city, a salt lake, a village carved into the earth. Nine legs from Carthage to the Sahara and the island of Djerba, over Roman amphitheatres, oases and the sets where cinema history was made.",
       "Шукачка локацій із Туніса має дев'ять днів, щоб знайти тло для фільму про пустелю: зруйноване місто, соляне озеро, село, вирите в землі. Дев'ять етапів від Карфагена до Сахари й острова Джерба — над римськими амфітеатрами, оазами й знімальними майданчиками, де творилася історія кіно."
-    ]
+    ],
+    "routes": ["DTTA DTKA DTNH DTTX DTTF DTTZ XDT0001 DT70 DTTD DTTJ"]
   },
   "world-vfr-to": {
     "titles": [
@@ -1484,7 +1668,8 @@
     "summaries": [
       "The schoolchildren of 'Eua, many of them descended from families who left Niuafo'ou after an eruption, write letters to the island their grandparents came from. A young pilot carries the mailbag the whole length of the kingdom — past volcanoes, whale waters and the island famous for its tin can mail — and then across the date line to Niue. Seven legs over the South Pacific.",
       "Школярі з Еуа — чимало з них нащадки родин, що покинули Ніуафооу після виверження, — пишуть листи на острів, звідки походять їхні діди. Молода пілотеса везе поштовий мішок через усе королівство — повз вулкани, китові води й острів, прославлений поштою в бляшанках, — а тоді через лінію зміни дат до Ніуе. Сім етапів над південною частиною Тихого океану."
-    ]
+    ],
+    "routes": ["NFTE NFTL NFTV NFTP NFTO NFTV NIUE NFTF"]
   },
   "world-vfr-tr": {
     "titles": [
@@ -1494,27 +1679,33 @@
     "summaries": [
       "A documentary crew hires a pilot to film Anatolia from the air, from the walls of Troy to the fairy chimneys of Cappadocia. Eleven legs, eleven scenes: two of the Seven Wonders of the ancient world, Pergamon and Ephesus, the white terraces of Pamukkale, the theatre of Aspendos and the oldest town of the Konya plain.",
       "Документалісти наймають пілотесу, щоб зняти Анатолію з повітря — від мурів Трої до кам'яних «димарів фей» Каппадокії. Одинадцять етапів, одинадцять сцен: два з семи чудес стародавнього світу, Пергам і Ефес, білі тераси Памуккале, театр Аспендоса й найдавніше містечко Конійської рівнини."
-    ]
+    ],
+    "routes": ["LTFK LTFD LTBT LTFB LTBS LTAY LTBM LTAI LTFG LTAN LTAZ LTAU"]
   },
   "world-vfr-tw": {
     "titles": ["Taiwan: An Island on a Plate", "Тайвань: Острів на тарілці"],
     "summaries": [
       "A Taipei chef has ten days to gather the ingredients for a banquet of ten courses, one for each corner of Taiwan, and her nephew flies her round the island to fetch them. Ten legs past volcanoes, tea hills, basalt islands, old forts, coral coasts and marble cliffs, from the night markets of Taipei back to her kitchen.",
       "Шеф-кухарка з Тайбея має десять днів, щоб зібрати продукти для бенкету з десяти страв — по одній на кожен куточок Тайваню, — і її небіж облітає з нею острів, щоб усе привезти. Десять етапів повз вулкани, чайні пагорби, базальтові острови, старі форти, коралові береги й мармурові скелі — від нічних ринків Тайбея назад до її кухні."
-    ]
+    ],
+    "routes": ["RCSS RCPO RCMQ RCKU RCQC RCNN RCKW RCLY RCGI RCYU RCSS"]
   },
   "world-vfr-tz": {
     "titles": ["Tanzania: The Zebra-Striped Survey", "Танзанія: Зебровий облік"],
     "summaries": [
       "A young wildlife biologist and a bush pilot paint their survey aircraft with zebra stripes, in honour of the famous Serengeti census of 1958, and set out on a count of their own. Twelve legs from Lake Victoria across the Serengeti, past Ngorongoro, Meru and Kilimanjaro, then down to the Swahili coast, Zanzibar and the ruins of Kilwa.",
       "Молода біологиня й бушпілот розмальовують свій літак-обліковець під зебру — на честь славетного обліку тварин у Серенгеті 1958 року — і вирушають на власний підрахунок. Дванадцять етапів від озера Вікторія через Серенгеті, повз Нгоронгоро, Меру й Кіліманджаро, а тоді вниз до суахілійського узбережжя, Занзібару й руїн Кілви."
-    ]
+    ],
+    "routes": ["HTMW HTMU HTGR HTSN HTLM HTAR HTMS HTTG HTPE XHT0006 HTDA HTMA HTKI"]
   },
   "world-vfr-ua": {
     "titles": ["Ukraine: The Logbook of the Blue Wing", "Україна: Бортжурнал «Блакитного крила»"],
     "summaries": [
       "A pilot from Kyiv finds her great-grandfather's logbook from the 1920s and sets out to fly the country he once flew over. Fourteen legs from the Dnipro to the Carpathians and back, past castles, fortresses and the airfields where Ukrainian aviation history was written.",
       "Пілотеса з Києва знаходить бортжурнал свого прадіда з 1920-х і вирушає пролетіти країною, над якою колись літав він. Чотирнадцять етапів від Дніпра до Карпат і назад — повз замки, фортеці та аеродроми, де писалася історія української авіації."
+    ],
+    "routes": [
+      "XUK0012 XUK000G UKLR XUK000T UKLL UKLU XUK0003 XUK001Q UKWW XUK0011 UKKE UKHP XUK000E XUK000V XUK0012"
     ]
   },
   "world-vfr-ug": {
@@ -1525,7 +1716,8 @@
     "summaries": [
       "An illustrator and her pilot brother fly the length of Uganda to draw a children's book about the water that becomes the Nile. Ten legs from the volcanoes of Kisoro and the Mountains of the Moon past Lake Victoria and the source at Jinja to Murchison Falls and the Albert Nile.",
       "Ілюстраторка та її брат-пілот пролітають Уганду з краю в край, щоб намалювати дитячу книжку про воду, яка стає Нілом. Десять етапів від вулканів Кісоро й Місячних гір повз озеро Вікторія й витік у Джинджі до водоспаду Мерчисон і Альбертового Нілу."
-    ]
+    ],
+    "routes": ["HUKI HUKS HUMA HUEN HUJI HUTO HUMO HUSO HUMI HUKF HUAJ"]
   },
   "world-vfr-um": {
     "titles": [
@@ -1535,7 +1727,8 @@
     "summaries": [
       "1935 року «Чайна Кліпер» компанії Pan American перевіз першу авіапошту через Тихий океан — через Гаваї, Мідвей і Вейк. Через дев'яносто років пілотеса з Гонолулу, яка переганяє турбогвинтовий літак на Вейк, бере мішок дитячих листів і летить тією самою трасою: спершу через Гавайські острови, далі вздовж ланцюга Північно-Західних Гавайських островів до Мідвею і через порожній океан до Вейка.",
       "In 1935 Pan American's China Clipper carried the first airmail across the Pacific by way of Hawaii, Midway and Wake. Ninety years on, a Honolulu pilot ferrying a turboprop to Wake takes a sack of schoolchildren's letters along the same airway: first through the Hawaiian islands, then out along the chain of the Northwestern Hawaiian Islands to Midway and across the empty ocean to Wake."
-    ]
+    ],
+    "routes": ["PHKO PHTO PHHN PHNY PHLU PHJR PHLI PHFS PMDY PWAK"]
   },
   "world-vfr-upper-guinea": {
     "titles": [
@@ -1545,7 +1738,8 @@
     "summaries": [
       "A music producer from Freetown sets out to record a field album across four countries, one track in every town, and hires a pilot to fly her and her microphones. Nine legs from the Sierra Leone River to the Bijagós islands, up into the Fouta Djallon, past the source of the Niger and down through the forests of Liberia to Monrovia.",
       "Музична продюсерка з Фрітауна вирішує записати польовий альбом у чотирьох країнах — по треку в кожному місті — і наймає пілота, щоб той возив її з мікрофонами. Дев'ять етапів від річки Сьєрра-Леоне до островів Біжагош, угору на плато Фута-Джаллон, повз витік Нігеру й через ліси Ліберії до Монровії."
-    ]
+    ],
+    "routes": ["GFLL GUCY GUFA GGCF GGOV GG64 GULB GUFH XGLFOY GLRB"]
   },
   "world-vfr-us": {
     "titles": [
@@ -1555,7 +1749,8 @@
     "summaries": [
       "A Hollywood location manager has twelve days to find the landscapes for a new Western, and a veteran bush pilot to fly her there. Twelve legs across Arizona, Colorado and Utah — Meteor Crater, the Grand Canyon, Monument Valley, Mesa Verde, Arches, Bryce and Zion — ending in Kanab, the town they once called Little Hollywood.",
       "Голлівудська менеджерка з локацій має дванадцять днів, щоб знайти пейзажі для нового вестерну, і досвідченого пілота, який її туди довезе. Дванадцять етапів над Аризоною, Колорадо та Ютою — Метеоритний кратер, Великий каньйон, Долина монументів, Меса-Верде, Арки, Брайс і Зайон — аж до Канаба, містечка, яке колись звали Маленьким Голлівудом."
-    ]
+    ],
+    "routes": ["KINW KSEZ 40G KPGA XKUT25 KCEZ U43 KCNY U96 38U KBCE KCDC KKNB"]
   },
   "world-vfr-uy": {
     "titles": [
@@ -1565,21 +1760,24 @@
     "summaries": [
       "Every spring a country veterinarian from Montevideo flies a loop around Uruguay to visit the estancias, dairies and horse farms she looks after. Twelve legs along the Río de la Plata and the Uruguay River, over the gaucho hills of the north and down the wild Atlantic coast, with a sick foal, a lost dog and a great deal of mate along the way.",
       "Щовесни сільська ветеринарка з Монтевідео облітає Уругвай колом, щоб навідати естансії, молочні ферми й кінні заводи, за якими доглядає. Дванадцять етапів уздовж Ла-Плати й ріки Уругвай, над гаучівськими пагорбами півночі й диким атлантичним узбережжям — із хворим лошам, загубленим собакою і безліччю горняток мате дорогою."
-    ]
+    ],
+    "routes": ["SUAA SUCA SUME SUPU SUSO XSU0006 XSU0003 XSU0002 SUTR XSU0008 XSU0007 SUPE SUAA"]
   },
   "world-vfr-uz": {
     "titles": ["Uzbekistan: The Silk Road Stamp Rally", "Узбекистан: Ралі печаток Шовкового шляху"],
     "summaries": [
       "Two sisters enter a friendly air rally along the Silk Road: at every checkpoint a stamp in a paper passport, and a rival crew always one leg ahead. Nine legs from the Buddhist ruins of Termez through Bukhara and Samarkand, across the Hungry Steppe and over the Kamchik pass into the Fergana Valley.",
       "Дві сестри вирушають на дружнє авіаралі Шовковим шляхом: на кожному пункті — печатка в паперовому паспорті, а суперницький екіпаж завжди на етап попереду. Дев'ять етапів від буддійських руїн Термеза через Бухару й Самарканд, через Голодний степ і перевал Камчик — у Ферганську долину."
-    ]
+    ],
+    "routes": ["UTST UTSK UTSB XUT0004 UTSS UT1Q UA66 UT1S UTFA UTFN"]
   },
   "world-vfr-ve": {
     "titles": ["Venezuela: In Search of the Lost World", "Венесуела: У пошуках Загубленого світу"],
     "summaries": [
       "A small documentary crew flies across Venezuela to film the story of Jimmie Angel, the bush pilot who put the world's highest waterfall on the map. Thirteen legs from the dunes of Coro along the Caribbean coast, through the Orinoco delta to Ciudad Bolívar, and up among the tepuis of the Gran Sabana to the foot of Mount Roraima.",
       "Невелика знімальна група летить через усю Венесуелу, щоб зняти фільм про Джиммі Ейнджела — пілота-бродягу, який наніс на карту найвищий водоспад світу. Тринадцять етапів — від дюн Коро вздовж Карибського узбережжя, через дельту Ориноко до Сьюдад-Болівара й угору, між тепуї Гран-Сабани, до підніжжя гори Рорайма."
-    ]
+    ],
+    "routes": ["SVJC SVHH SVPC SVHG SVBC SVIE SVGI SVTC SVCB XSV0003 SVUM SVCN SVPP SVSE"]
   },
   "world-vfr-vn": {
     "titles": [
@@ -1589,21 +1787,24 @@
     "summaries": [
       "A rice scientist from Hanoi flies the length of Vietnam to gather old local rice varieties for a seed bank before they disappear. Fifteen legs from the Red River delta to the Mekong, past limestone bays, imperial capitals, Cham towers and the pine hills of Dalat.",
       "Науковиця-рисознавиця з Ханоя пролітає Вʼєтнам від краю до краю, щоб зібрати старі місцеві сорти рису для банку насіння, поки вони не зникли. Пʼятнадцять етапів від дельти Червоної ріки до Меконгу — повз вапнякові затоки, імператорські столиці, вежі тямів і соснові пагорби Далата."
-    ]
+    ],
+    "routes": ["VVGL VVVD VVCI VV01 VVVH VVDH VVPB VVDN VVCA VVPC VVTH VVCR VVDL VV02 VVCT VVCM"]
   },
   "world-vfr-vu": {
     "titles": ["Vanuatu: The Fire Survey", "Вануату: Вогняний облік"],
     "summaries": [
       "A volcanologist and a Port Vila bush pilot fly a gas survey along the whole Vanuatu arc, from Aneityum in the south to the Banks Islands in the north. Thirteen legs over smoking craters, crater lakes, reefs and grass strips, one survey station after another.",
       "Вулканологиня і пілот місцевих ліній із Порт-Віли вирушають на газовий облік уздовж усієї дуги Вануату — від Анейтьюма на півдні до островів Банкс на півночі. Тринадцять етапів над димними кратерами, кратерними озерами, рифами й трав'яними смугами — станція за станцією."
-    ]
+    ],
+    "routes": ["NVVA NVVF NVVW NVVD NVVV NVSV NVSP NVSF NVSO NVSN NVSS NVSZ NVSQ NVSA"]
   },
   "world-vfr-western-balkans": {
     "titles": ["Western Balkans: A Guidebook from the Air", "Західні Балкани: Путівник із висоти"],
     "summaries": [
       "A travel writer who is also a private pilot has three weeks to revise her guidebook to the lakes and mountains of the western Balkans, and her teenage son comes along as navigator. Ten legs through Montenegro, Kosovo, North Macedonia and Albania: fjord-like bays, canyons, monasteries, three great lakes and the Adriatic coast.",
       "Авторка путівників, яка до того ж приватна пілотеса, має три тижні, щоб оновити свій путівник озерами й горами Західних Балкан, а її син-підліток летить штурманом. Десять етапів Чорногорією, Косовом, Північною Македонією та Албанією: затоки, схожі на фіорди, каньйони, монастирі, три великі озера й адріатичне узбережжя."
-    ]
+    ],
+    "routes": ["LYTV LYNK LY90 LW75 LW74 LWOH LAKO XLA0003 LATI LAKU XLY000T"]
   },
   "world-vfr-wf": {
     "titles": [
@@ -1613,7 +1814,8 @@
     "summaries": [
       "After a hot summer, a reef scientist from Suva and a pilot from Wallis fly a low-level survey to photograph the coral from the air. Eleven legs from the lagoon of Wallis and the mountains of Futuna across the 180th meridian into Fiji — through the Lau Islands, the old capital Levuka, the Yasawas and around Viti Levu to the Great Astrolabe Reef.",
       "Після спекотного літа дослідниця рифів із Суви й пілот із Волліса вирушають на низьковисотну зйомку, щоб сфотографувати корали з повітря. Одинадцять етапів від лагуни Волліса й гір Футуни через 180-й меридіан на Фіджі — островами Лау, старою столицею Левукою, Ясавами й довкола Віті-Леву до Великого рифу Астролябії."
-    ]
+    ],
+    "routes": ["NLWW NLWF NFNM XNF0003 NFNK NFNG NFNB NFNS NFSW NFFN NFNA NFKD"]
   },
   "world-vfr-windwards": {
     "titles": [
@@ -1623,34 +1825,39 @@
     "summaries": [
       "A drummer from Guadeloupe has been invited to play at the Carnival in Trinidad — on condition that she brings a band. With a borrowed four-seater and a friend in the left seat, she flies south down the island chain, picking up a musician on every island. Eleven legs past volcanoes, reefs and spice plantations, with a detour east to Barbados.",
       "Барабанщицю з Гваделупи запросили зіграти на карнавалі в Тринідаді — за умови, що вона привезе оркестр. Позиченим чотиримісником, із подругою в лівому кріслі, вона летить на південь уздовж ланцюга островів і на кожному забирає по музиканту. Одинадцять етапів повз вулкани, рифи й плантації прянощів — і гак на схід, до Барбадосу."
-    ]
+    ],
+    "routes": ["TFFC TFFB TFFM TDCF TFFF TLPC TBPB TVSA TVSC TGPY TTCP TTPP"]
   },
   "world-vfr-ye": {
     "titles": ["Yemen: Along the Incense Road", "Ємен: Уздовж Ладанного шляху"],
     "summaries": [
       "An archaeologist and a pilot follow the ancient incense caravans by air, from the Arabian Sea through the mud-brick towers of Hadramawt to the kingdoms of Qataban and Saba, then over the terraced mountains to the Red Sea and Aden. Seven legs of deserts, wadis, dams and cities older than history books.",
       "Археологиня й пілот повітрям ідуть слідом давніх ладанних караванів: від Аравійського моря через глинобитні вежі Хадрамауту до царств Катабан і Саба, а тоді над терасованими горами до Червоного моря й Адена. Сім етапів пустель, ваді, гребель і міст, старших за підручники історії."
-    ]
+    ],
+    "routes": ["OYRN OYSY OYAT OYBN OYSN OYHD OYTZ OYAA"]
   },
   "world-vfr-za": {
     "titles": ["South Africa: Location Scout", "Південна Африка: Пошук локацій"],
     "summaries": [
       "A film director has written a road movie that crosses the southern tip of Africa, and she needs locations — fast. Her scout and a Cape bush pilot fly the whole script in ten legs: from the surf of Jeffreys Bay along the Garden Route, over the Swartberg into the Karoo, under the dark skies of Sutherland, through the spring flowers and the Cederberg, to Cape Agulhas, Cape Point and Table Mountain.",
       "Режисерка написала роуд-муві, що перетинає південний край Африки, і їй терміново потрібні локації. Її скаутка разом із капським пілотом бушу пролітають увесь сценарій за десять етапів: від хвиль Джеффріс-Бей уздовж Садового шляху, через Свартберг у Кару, під темним небом Сазерленда, крізь весняні квіти й Седерберг — до мису Агульяс, мису Кейп-Пойнт і Столової гори."
-    ]
+    ],
+    "routes": ["FAPX FAPG FAGG FAPC XFA000Y FACV FAVR FACE FASX FAAF FADX"]
   },
   "world-vfr-zm": {
     "titles": ["Zambia: The Zambezi Cup Air Rally", "Замбія: Авіаралі «Кубок Замбезі»"],
     "summaries": [
       "A brother and sister enter a light-aircraft navigation rally that runs from the floodplains of the upper Zambezi to the Copperbelt. Ten checkpoints, each with a photo task: the Ngonye Falls, the corner where four countries meet, the smoke that thunders at Victoria Falls, Lake Kariba, the Lower Zambezi and the mining towns of the north.",
       "Брат і сестра вирушають на навігаційне ралі легкомоторних літаків, що проходить від заплав верхньої Замбезі до Мідного поясу. Десять контрольних пунктів, на кожному — фотозавдання: водоспад Нгоньє, куточок, де сходяться чотири країни, «дим, що гримить» на водоспаді Вікторія, озеро Кариба, Нижня Замбезі й гірничі міста півночі."
-    ]
+    ],
+    "routes": ["FLMG FYKM FBKE FLHN FVBI FVKB FLJK FLLC XFL0002 FLKE FLSW"]
   },
   "world-vfr-zw": {
     "titles": ["Zimbabwe: The Flame Lily Air Rally", "Зімбабве: Авіаралі «Полум'яна лілія»"],
     "summaries": [
       "A father-and-daughter crew enters a friendly air rally across Zimbabwe, where points are won not for speed but for precise timing and spotting the landmarks on the way. Eleven legs from the spray of Victoria Falls over Lake Kariba, the Eastern Highlands and the Lowveld to the stone walls of Great Zimbabwe and the granite hills of Matobo.",
       "Екіпаж батька й доньки бере участь у дружньому авіаралі через Зімбабве, де бали дають не за швидкість, а за точність у часі й за впізнані дорогою орієнтири. Одинадцять етапів від водяного пилу водоспаду Вікторія через озеро Кариба, Східне нагір'я й Лоувелд до кам'яних мурів Великого Зімбабве й гранітних пагорбів Матобо."
-    ]
+    ],
+    "routes": ["FVFA FVWN FVBI FVBM FVKB FV77 FVCP FVMT FVMU FVCZ FVSH FVBU"]
   }
 }

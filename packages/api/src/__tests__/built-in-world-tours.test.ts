@@ -343,6 +343,70 @@ describe('refreshWorldTourTexts', () => {
     ).toEqual({ updated: [Tour.id], edited: [], failed: [] });
   });
 
+  const Loop: WorldTour = {
+    ...Rewritten,
+    legs: [
+      ...Rewritten.legs,
+      {
+        from: 'UKLR',
+        to: 'XUK0012',
+        via: [{ airport: 'UKKM', action: 'low-pass', lat: 50.60028, lon: 30.19361 }],
+        briefing: { en: 'Leg three.', uk: 'Етап третій.' },
+      },
+    ],
+  };
+
+  it('replaces an untouched tour whose route changed, keeping it a favorite', async () => {
+    const { api, marker, id } = await installed();
+    await api.updateTour({ id, favorite: true });
+    expect(await refreshWorldTourTexts(api, [Loop], marker, 'en', NoPrevious)).toEqual({
+      updated: [Tour.id],
+      edited: [],
+      failed: [],
+    });
+    const { tours } = await api.listTours({ tag: 'world-vfr' });
+    expect(tours.map((tour) => [tour.route, tour.favorite])).toEqual([
+      [['XUK0012', 'XUK000G', 'UKLR', 'XUK0012'], true],
+    ]);
+    await expect(api.getTour({ id })).rejects.toThrow();
+  });
+
+  it('keeps the old route of a tour the pilot is flying', async () => {
+    const { api, marker, id, directory } = await installed();
+    const file = path.join(directory, 'tours', `${id}.json`);
+    const saved = JSON.parse(await readFile(file, 'utf8')) as { progress: { status: string } };
+    saved.progress.status = 'in-progress';
+    await writeFile(file, JSON.stringify(saved), 'utf8');
+    expect(await refreshWorldTourTexts(api, [Loop], marker, 'en', NoPrevious)).toEqual({
+      updated: [],
+      edited: [Tour.id],
+      failed: [],
+    });
+    expect((await api.getTour({ id })).tour.stops).toHaveLength(3);
+  });
+
+  it('finds a tour of an older version by the route it shipped with', async () => {
+    const { api, marker } = await installed();
+    await writeFile(marker, JSON.stringify({ added: [Tour.id] }), 'utf8');
+    const previous = new Map([
+      [
+        Tour.id,
+        {
+          titles: ['Test Trail'],
+          summaries: ['A short test.'],
+          routes: ['XUK0012 XUK000G UKLR'],
+        },
+      ],
+    ]);
+    expect(await refreshWorldTourTexts(api, [Loop], marker, 'en', previous)).toEqual({
+      updated: [Tour.id],
+      edited: [],
+      failed: [],
+    });
+    const { tours } = await api.listTours({ tag: 'world-vfr' });
+    expect(tours.map((tour) => tour.legs)).toEqual([3]);
+  });
+
   it('leaves alone a tour the pilot deleted', async () => {
     const { api, marker, id } = await installed();
     await api.removeTour({ id });
