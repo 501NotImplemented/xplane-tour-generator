@@ -168,6 +168,7 @@ and library as the app. Nothing in the app needs an AI to work.
    the `-windows.zip` or the `-linux.tar.gz`, and unpack it.
 3. On Windows, run `XTourGenerator.exe`. The app lives in the tray, opens
    in its own window and offers to install its small X-Plane plugin.
+   Keep `XTourTray.exe` beside it: the app starts it for the tray icon.
 4. On Linux, run `./xtour-generator` from a terminal. There is no tray
    icon: the app runs while the terminal does, and Ctrl+C quits it.
 

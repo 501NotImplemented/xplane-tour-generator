@@ -929,7 +929,10 @@ function createTray(
     return new NoTrayIcon();
   }
   if (!existsSync(helperPath)) {
-    logger.warn({ helperPath }, 'tray helper not built; running without a tray icon');
+    logger.warn(
+      { helperPath },
+      'tray helper missing (XTourTray.exe beside the program); running without a tray icon',
+    );
     return new NoTrayIcon();
   }
   return new HelperProcessTrayIcon(helperPath, events, logger);
