@@ -26,7 +26,7 @@ section becomes the notes of the GitHub release.
   at the next start; a tour you edited keeps your words.
 - Most World VFR tours are loops now: they come back to the airfield they
   start from by another way, past other airfields and sights, with more
-  legs (3,432 in all, from 2,609). 198 of the 238 are loops; the rest
+  legs (3,440 in all, from 2,609). 198 of the 238 are loops; the rest
   stay one way where X-Plane has no airfields for another way back (a
   chain of islands, a valley with one way out) or where the route itself
   is the theme (Route 66, the Danube, Cape to Cairo). A tour in your
