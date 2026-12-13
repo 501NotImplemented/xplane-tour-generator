@@ -6,6 +6,7 @@
  * airport of one source inside one transaction: a failed or interrupted
  * import leaves the previous data intact. Reads are search and details.
  */
+import { renameSync } from 'node:fs';
 import { DatabaseSync, type SQLInputValue, type StatementSync } from 'node:sqlite';
 import {
   hasActiveFilters,
@@ -27,7 +28,7 @@ import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-typ
 import { AirportMatcher, type MatchableOurAirport } from '../ourairports/airport-matcher';
 import type { OurAirport, OurCountry } from '../ourairports/ourairports';
 import { foldForSearch, searchWords } from '../search/search-text';
-import { migrate } from './migrations';
+import { LatestSchemaVersion, migrate, userVersion } from './migrations';
 
 export interface DataSourceFile {
   readonly kind: string;
@@ -70,13 +71,35 @@ const SearchSizeBonus = `(CASE o.type WHEN 'large_airport' THEN 8 WHEN 'medium_a
 
 const MetadataKey = { ourAirportsSnapshot: 'ourairports.snapshot' } as const;
 
+/**
+ * How long a connection waits for another one to finish writing: the MCP
+ * server opens the same file while the app imports, and without a wait
+ * its migration check fails at once with SQLITE_BUSY.
+ */
+const BusyTimeoutMs = 5000;
+const InMemory = ':memory:';
+
+function connect(file: string): DatabaseSync {
+  const database = new DatabaseSync(file, { timeout: BusyTimeoutMs });
+  database.exec('PRAGMA journal_mode = WAL');
+  database.exec('PRAGMA foreign_keys = ON');
+  return database;
+}
+
 export class AirportDatabase {
   private readonly database: DatabaseSync;
 
-  private constructor(file: string) {
-    this.database = new DatabaseSync(file);
-    this.database.exec('PRAGMA journal_mode = WAL');
-    this.database.exec('PRAGMA foreign_keys = ON');
+  private constructor(private readonly file: string) {
+    let database = connect(file);
+    if (file !== InMemory && userVersion(database) > LatestSchemaVersion) {
+      // Made by a newer version of the app (one rolled back since): its
+      // schema is unknown here. The database is only read from X-Plane's
+      // files and OurAirports, so it is set aside and built again.
+      database.close();
+      renameSync(file, `${file}.newer-${Date.now()}`);
+      database = connect(file);
+    }
+    this.database = database;
     migrate(this.database);
   }
 
@@ -104,8 +127,15 @@ export class AirportDatabase {
     return row?.size_bytes === source.sizeBytes && row.modified_ms === source.modifiedMs;
   }
 
+  /**
+   * The import writes on a connection of its own: until it commits, search,
+   * the map and the generator read the airports as they were (WAL), instead
+   * of seeing the source's old rows already gone for the minutes a large
+   * apt.dat takes.
+   */
   beginImport(source: DataSourceFile): AirportImport {
-    return new AirportImportTransaction(this.database, source);
+    const own = this.file !== InMemory;
+    return new AirportImportTransaction(own ? connect(this.file) : this.database, source, own);
   }
 
   /**
@@ -710,11 +740,16 @@ class AirportImportTransaction implements AirportImport {
   private count = 0;
   private open = true;
 
+  /** Airports whose effective row may change: the source's old ones and its new ones. */
+  private readonly touched = new Set<string>();
+
   constructor(
     private readonly database: DatabaseSync,
     private readonly source: DataSourceFile,
+    /** Whether the connection is the import's own, closed when it ends. */
+    private readonly ownConnection = false,
   ) {
-    database.exec('BEGIN');
+    database.exec('BEGIN IMMEDIATE');
     this.sourceId = this.replaceSource();
     this.insertAirport = database.prepare(
       `INSERT INTO airports (ident, kind, name, latitude, longitude, elevation_ft, icao_code,
@@ -746,7 +781,13 @@ class AirportImportTransaction implements AirportImport {
     const previous = this.database
       .prepare('SELECT id FROM data_sources WHERE path = ?')
       .get(this.source.path) as { id: number } | undefined;
-    if (previous !== undefined) deleteSource(this.database, previous.id);
+    if (previous !== undefined) {
+      const idents = this.database
+        .prepare('SELECT ident FROM airports WHERE source_id = ?')
+        .all(previous.id) as { ident: string }[];
+      for (const row of idents) this.touched.add(row.ident);
+      deleteSource(this.database, previous.id);
+    }
     const inserted = this.database
       .prepare(
         `INSERT INTO data_sources (kind, path, pack_name, priority, size_bytes, modified_ms,
@@ -850,15 +891,55 @@ class AirportImportTransaction implements AirportImport {
     this.database
       .prepare('UPDATE data_sources SET airport_count = ? WHERE id = ?')
       .run(this.count, this.sourceId);
+    this.markEffective();
     this.database.exec('COMMIT');
-    this.open = false;
+    this.end();
     return this.count;
   }
 
   rollback(): void {
     if (!this.open) return;
     this.database.exec('ROLLBACK');
+    this.end();
+  }
+
+  /**
+   * Which row of each airport the source touched X-Plane uses, worked out
+   * before the commit: readers go from the old airports straight to the
+   * new ones, never to none. finishRefresh works it out again for all.
+   */
+  private markEffective(): void {
+    const added = this.database
+      .prepare('SELECT ident FROM airports WHERE source_id = ?')
+      .all(this.sourceId) as { ident: string }[];
+    for (const row of added) this.touched.add(row.ident);
+    if (this.touched.size === 0) return;
+    this.database.exec('CREATE TEMP TABLE IF NOT EXISTS touched_idents (ident TEXT PRIMARY KEY)');
+    this.database.exec('DELETE FROM touched_idents');
+    const insert = this.database.prepare('INSERT OR IGNORE INTO touched_idents (ident) VALUES (?)');
+    for (const ident of this.touched) insert.run(ident);
+    this.database.exec(`UPDATE airports SET effective = 0
+        WHERE ident IN (SELECT ident FROM touched_idents);
+      UPDATE airports SET effective = 1 WHERE id IN (
+        SELECT id FROM (
+          SELECT a.id, row_number() OVER (
+            PARTITION BY a.ident ORDER BY s.priority, a.id) AS rank
+          FROM airports a JOIN data_sources s ON s.id = a.source_id
+          WHERE a.ident IN (SELECT ident FROM touched_idents))
+        WHERE rank = 1);
+      UPDATE airports SET installed_scenery = ident IN (
+          SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
+          WHERE s.kind = 'custom')
+        WHERE ident IN (SELECT ident FROM touched_idents);
+      UPDATE airports SET gateway_3d = ident IN (
+          SELECT ident FROM airports WHERE gui_label = '3D')
+        WHERE ident IN (SELECT ident FROM touched_idents);
+      DELETE FROM touched_idents;`);
+  }
+
+  private end(): void {
     this.open = false;
+    if (this.ownConnection) this.database.close();
   }
 
   private ensureOpen(): void {

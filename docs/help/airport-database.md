@@ -14,7 +14,9 @@ Every airport the app knows, to search and to see on the map.
   many there are and the date of the OurAirports snapshot; **Update from
   OurAirports** fetches a new one.
 - **Refresh airport database** reads X-Plane's scenery again. Use it
-  after installing or removing custom scenery.
+  after installing or removing custom scenery. Search, the map and
+  planning keep working with the airports as they were until each
+  scenery pack is read.
 - **Search** by ICAO, IATA or name, and filter by kind (airport, seaplane
   base, heliport), surface (paved, unpaved, water), the longest runway
   (in feet or metres), country, **Open only**, **Custom scenery

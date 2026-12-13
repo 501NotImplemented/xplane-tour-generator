@@ -282,6 +282,9 @@ export function migrate(
   return userVersion(database);
 }
 
+/** The newest schema this version knows. */
+export const LatestSchemaVersion = Math.max(...Migrations.map((migration) => migration.version));
+
 export function userVersion(database: DatabaseSync): number {
   const row = database.prepare('PRAGMA user_version').get() as { user_version: number } | undefined;
   return row?.user_version ?? 0;
