@@ -1,19 +1,19 @@
 {
   "id": "world-vfr-bight-of-benin",
-  "countries": ["BJ", "TG", "GH"],
+  "countries": ["BJ", "TG", "GH", "NG"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Benin, Togo and Ghana: From the Northern Savanna to the Guinea Coast",
-    "uk": "Бенін, Того й Гана: від північної савани до Гвінейського узбережжя"
+    "en": "Around the Bight of Benin: Savanna, Forest and the Guinea Coast",
+    "uk": "Довкола затоки Бенін: савана, ліс і Гвінейське узбережжя"
   },
   "summary": {
-    "en": "Ten legs from Parakou in Benin to Cotonou: the tower-houses of Koutammakou, Tamale and Mole National Park, the Bui dam, Kumasi and Lake Bosumtwi, the rainforest of Kakum, the castles of Elmina and Cape Coast, Accra and the Volta, Lomé, Lake Togo, Ouidah and the stilt village of Ganvié.",
-    "uk": "Десять етапів від Параку в Беніні до Котону: вежі-будинки Кутаммаку, Тамале й національний парк Моле, гребля Буй, Кумасі й озеро Босумтві, дощовий ліс Какум, замки Ельміна й Кейп-Кост, Аккра й Вольта, Ломе, озеро Того, Уіда й палеве селище Ганв'є."
+    "en": "Fourteen legs on a loop from Parakou in Benin through Togo, Ghana and Nigeria: the tower-houses of Koutammakou, Mole National Park, the Bui dam, Kumasi and Lake Bosumtwi, Kakum, the castles of Elmina and Cape Coast, Accra and the Volta, Lomé, Ouidah and Ganvié, then Porto-Novo, Lagos, Abeokuta, Ibadan, Oyo and Old Oyo.",
+    "uk": "Чотирнадцять етапів по колу з Параку в Беніні через Того, Гану й Нігерію: вежі-будинки Кутаммаку, національний парк Моле, гребля Буй, Кумасі й озеро Босумтві, Какум, замки Ельміна й Кейп-Кост, Аккра й Вольта, Ломе, Уіда й Ганв'є, а далі Порто-Ново, Лагос, Абеокута, Ібадан, Ойо й Старий Ойо."
   },
   "story": {
-    "en": "This tour makes a long loop through three neighbouring countries of West Africa, from the dry savanna of the north through the forest belt of central Ghana to the lagoons and beaches of the Gulf of Guinea. Over ten legs the landscape changes from yam fields and baobabs to cocoa farms and rainforest, and finally to palm-lined coast, fishing harbours and lagoon villages.\n\nIt starts at Parakou in Benin and crosses into Togo over Koutammakou, the land of the Batammariba and their mud tower-houses. In northern Ghana it passes Yendi, seat of the king of Dagbon, Tamale, Mole National Park with its elephants and the Bui dam on the Black Volta. Farther south come Kumasi, the old Ashanti capital, the meteorite crater of Lake Bosumtwi, the gold town of Obuasi and the canopy walkway of Kakum. Along the coast stand Elmina and Cape Coast castles, once centres of the Atlantic slave trade. After Accra and the Volta dams the route turns east to Lomé, Lake Togo, the memorial at Ouidah and Ganvié on Lake Nokoué.\n\nTakoradi, the end of leg 6, has a notable place in aviation history. From 1940 RAF fighters and bombers were shipped there in crates, assembled and ferried in stages across Africa via Lagos, Kano, Fort Lamy and Khartoum to the Middle East: the Takoradi Air Route, which delivered thousands of aircraft to the desert war. Accra also became a staging post for wartime ferry flights across Africa. In 1958, a year after independence, Ghana founded its national airline, Ghana Airways.\n\nThe main hazards are weather and distance rather than terrain: harmattan dust from December to February can reduce visibility to a few kilometres in the north, and in the wet season afternoon thunderstorms build over the forest. Accra, Lomé and Cotonou have busy controlled airspace, and the route crosses an international border four times.",
-    "uk": "Цей тур робить довге коло трьома сусідніми країнами Західної Африки — від сухої савани півночі через лісовий пояс центральної Гани до лагун і пляжів Гвінейської затоки. За десять етапів краєвид змінюється від полів ямсу й баобабів до плантацій какао й дощового лісу, а наостанок — до узбережжя з пальмами, рибальськими гаванями й селищами на лагунах.\n\nПочаток — у Параку в Беніні; звідти маршрут перетинає кордон Того над Кутаммаку, краєм народу батаммаріба з їхніми глинобитними вежами-будинками. На півночі Гани ви пролетите над Єнді, резиденцією короля Дагбону, над Тамале, національним парком Моле зі слонами й греблею Буй на Чорній Вольті. Далі на південь — Кумасі, давня столиця ашанті, метеоритний кратер озера Босумтві, золотодобувне місто Обуасі й підвісна стежка Какуму. На узбережжі стоять замки Ельміна й Кейп-Кост, колись осередки атлантичної работоргівлі. Після Аккри й гребель на Вольті маршрут повертає на схід — до Ломе, озера Того, меморіалу в Уіді й Ганв'є на озері Нокуе.\n\nТакораді, де закінчується шостий етап, помітно вписаний в історію авіації. Від 1940 року сюди морем у ящиках привозили винищувачі й бомбардувальники Королівських ВПС, тут їх складали й етапами переганяли через Африку — через Лагос, Кано, Форт-Ламі й Хартум — на Близький Схід. Так званий Такорадійський повітряний шлях дав пустельній війні тисячі літаків. Аккра теж була проміжною базою для воєнних перегонів через континент. 1958 року, через рік після здобуття незалежності, Гана заснувала національну авіакомпанію Ghana Airways.\n\nГоловні труднощі тут — погода й відстані, а не рельєф: з грудня по лютий пил харматану на півночі може знижувати видимість до кількох кілометрів, а в сезон дощів над лісом після обіду наростають грози. Над Аккрою, Ломе й Котону — завантажений контрольований простір, а маршрут чотири рази перетинає державний кордон."
+    "en": "This tour makes a long loop through four countries around the Bight of Benin, from the dry savanna of the north through the forest belt of central Ghana to the lagoons and beaches of the Gulf of Guinea. Over fourteen legs the landscape changes from yam fields and baobabs to cocoa farms and rainforest, and finally to palm-lined coast, fishing harbours and lagoon villages.\n\nIt starts at Parakou in Benin and crosses into Togo over Koutammakou, the land of the Batammariba and their mud tower-houses. In northern Ghana it passes Yendi, seat of the king of Dagbon, Tamale, Mole National Park with its elephants and the Bui dam on the Black Volta. Farther south come Kumasi, the old Ashanti capital, the meteorite crater of Lake Bosumtwi, the gold town of Obuasi and the canopy walkway of Kakum. Along the coast stand Elmina and Cape Coast castles, once centres of the Atlantic slave trade. After Accra and the Volta dams the route turns east to Lomé, Lake Togo, the memorial at Ouidah and Ganvié on Lake Nokoué. From Cotonou it closes the loop through south-western Nigeria: Porto-Novo and Badagry on the lagoons, Lagos, Olumo Rock at Abeokuta, Ibadan, Oyo and the ruins of the old Oyo capital, and back to Parakou.\n\nTakoradi, the end of leg 6, has a notable place in aviation history. From 1940 RAF fighters and bombers were shipped there in crates, assembled and ferried in stages across Africa via Lagos, Kano, Fort Lamy and Khartoum to the Middle East: the Takoradi Air Route, which delivered thousands of aircraft to the desert war. Accra also became a staging post for wartime ferry flights across Africa. In 1958, a year after independence, Ghana founded its national airline, Ghana Airways.\n\nThe main hazards are weather and distance rather than terrain: harmattan dust from December to February can reduce visibility to a few kilometres in the north, and in the wet season afternoon thunderstorms build over the forest. Accra, Lomé, Cotonou and Lagos have busy controlled airspace, and the route crosses an international border six times.",
+    "uk": "Цей тур робить довге коло чотирма країнами довкола затоки Бенін — від сухої савани півночі через лісовий пояс центральної Гани до лагун і пляжів Гвінейської затоки. За чотирнадцять етапів краєвид змінюється від полів ямсу й баобабів до плантацій какао й дощового лісу, а наостанок — до узбережжя з пальмами, рибальськими гаванями й селищами на лагунах.\n\nПочаток — у Параку в Беніні; звідти маршрут перетинає кордон Того над Кутаммаку, краєм народу батаммаріба з їхніми глинобитними вежами-будинками. На півночі Гани ви пролетите над Єнді, резиденцією короля Дагбону, над Тамале, національним парком Моле зі слонами й греблею Буй на Чорній Вольті. Далі на південь — Кумасі, давня столиця ашанті, метеоритний кратер озера Босумтві, золотодобувне місто Обуасі й підвісна стежка Какуму. На узбережжі стоять замки Ельміна й Кейп-Кост, колись осередки атлантичної работоргівлі. Після Аккри й гребель на Вольті маршрут повертає на схід — до Ломе, озера Того, меморіалу в Уіді й Ганв'є на озері Нокуе. Від Котону коло замикається через південний захід Нігерії: Порто-Ново й Бадагрі на лагунах, Лагос, скеля Олумо в Абеокуті, Ібадан, Ойо й руїни давньої столиці Ойо — і назад до Параку.\n\nТакораді, де закінчується шостий етап, помітно вписаний в історію авіації. Від 1940 року сюди морем у ящиках привозили винищувачі й бомбардувальники Королівських ВПС, тут їх складали й етапами переганяли через Африку — через Лагос, Кано, Форт-Ламі й Хартум — на Близький Схід. Так званий Такорадійський повітряний шлях дав пустельній війні тисячі літаків. Аккра теж була проміжною базою для воєнних перегонів через континент. 1958 року, через рік після здобуття незалежності, Гана заснувала національну авіакомпанію Ghana Airways.\n\nГоловні труднощі тут — погода й відстані, а не рельєф: з грудня по лютий пил харматану на півночі може знижувати видимість до кількох кілометрів, а в сезон дощів над лісом після обіду наростають грози. Над Аккрою, Ломе, Котону й Лагосом — завантажений контрольований простір, а маршрут шість разів перетинає державний кордон."
   },
   "legs": [
     {
@@ -231,10 +231,94 @@
         "en": "**Leg 10 — Lake Togo, Ouidah and Ganvié.** East of Lomé a narrow strip of beach separates the sea from a chain of lagoons. On the shore of Lake Togo lies Togoville, where in July 1884 the German envoy Gustav Nachtigal signed the treaty that began the German protectorate and gave the country its name. On the Benin coast the Door of No Return at Ouidah, a memorial arch on the beach, marks the end of the old slave route from the town to the sea. Past Cotonou, in the middle of Lake Nokoué, lies Ganvié, a large village of houses on stilts, founded according to tradition by people seeking refuge from slave raiders.\n\n*Navigation:* depart Lomé to the east along the coast at 1,500 ft. Circle Lake Togo, cross into Benin, follow the beach past the lagoons to Ouidah and the memorial arch, then continue east to Cotonou and turn north over Lake Nokoué; Ganvié lies in the middle of the lake. Contact Cotonou early; the airport lies between the city and the sea.",
         "uk": "**Етап 10 — озеро Того, Уіда й Ганв'є.** На схід від Ломе вузька смуга пляжу відділяє море від ланцюжка лагун. На березі озера Того лежить Тоговіль, де в липні 1884 року німецький посланець Густав Нахтігаль підписав договір, що започаткував німецький протекторат і дав країні назву. На узбережжі Беніну Брама неповернення в Уіді, меморіальна арка на пляжі, позначає кінець давнього шляху невільників від міста до моря. За Котону, посеред озера Нокуе, лежить Ганв'є — велике селище будинків на палях, засноване, за переказами, людьми, що ховалися від мисливців за рабами.\n\n*Навігація:* вилітайте з Ломе на схід уздовж узбережжя на 1500 футах. Покружляйте над озером Того, перетніть кордон Беніну, летіть уздовж пляжу повз лагуни до Уіди й меморіальної арки, далі на схід до Котону й поверніть на північ над озером Нокуе; Ганв'є лежить посеред озера. Заздалегідь зв'яжіться з Котону; аеропорт лежить між містом і морем."
       }
+    },
+    {
+      "from": "DBBB",
+      "to": "DNMM",
+      "via": [
+        {
+          "name": {
+            "en": "Porto-Novo",
+            "uk": "Порто-Ново"
+          },
+          "lat": 6.4969,
+          "lon": 2.6283
+        },
+        {
+          "name": {
+            "en": "Badagry",
+            "uk": "Бадагрі"
+          },
+          "lat": 6.4167,
+          "lon": 2.8833
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Porto-Novo, Badagry and Lagos.** East of Cotonou the coast is a double line: the beach on the sea side and, behind it, a chain of lagoons fringed with mangroves and palms. Porto-Novo, Benin's official capital, stands on the shore of its lagoon, a town of old Afro-Brazilian houses and markets. Across the Nigerian border lies Badagry, on the lagoon west of Lagos, a slave port in the 18th and 19th centuries and the place where the first Christian mission in Nigeria was founded in 1842. Then the urban sprawl of Lagos begins, one of the largest cities in Africa, spread over islands, lagoons and mainland.\n\n*Navigation:* fly east from Cotonou along the lagoon to Porto-Novo, cross into Nigeria and follow the lagoon past Badagry towards Lagos. Cruise 1,500 ft along the coast, higher over the city as ATC directs; call Lagos early, as this is busy controlled airspace. Murtala Muhammed International has a paved runway of about 3,900 m.",
+        "uk": "**Етап 11 — Порто-Ново, Бадагрі й Лагос.** На схід від Котону узбережжя двошарове: пляж на морському боці, а за ним ланцюжок лагун, облямованих манграми й пальмами. Порто-Ново, офіційна столиця Беніну, стоїть на березі своєї лагуни — місто старих афробразильських будинків і базарів. За кордоном Нігерії, на лагуні на захід від Лагоса, лежить Бадагрі — у XVIII і XIX століттях невільницький порт, а 1842 року місце, де заснували першу християнську місію в Нігерії. Далі починається безмежна забудова Лагоса, одного з найбільших міст Африки, що розкинувся на островах, лагунах і материку.\n\n*Навігація:* летіть на схід від Котону вздовж лагуни до Порто-Ново, перетніть кордон Нігерії й тримайтеся лагуни повз Бадагрі до Лагоса. Крейсерська висота 1500 футів над узбережжям, над містом вище — як скаже диспетчер; заздалегідь виходьте на зв'язок із Лагосом, бо це завантажений контрольований простір. Міжнародний аеропорт імені Муртали Мухаммеда має смугу з твердим покриттям завдовжки близько 3900 м."
+      }
+    },
+    {
+      "from": "DNMM",
+      "to": "DNIB",
+      "via": [
+        {
+          "name": {
+            "en": "Olumo Rock, Abeokuta",
+            "uk": "Скеля Олумо, Абеокута"
+          },
+          "lat": 7.1617,
+          "lon": 3.3486
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Abeokuta and Ibadan.** North of Lagos the city thins into farmland and patches of forest on gently rising ground. Abeokuta, whose name means \"under the rock\", was founded in the 1830s by the Egba people, who had sheltered among the granite outcrops of Olumo Rock during the wars of that time. The bare grey rock still stands above the rooftops of the old town on the Ogun River. To the north-east lies Ibadan, one of the largest cities in Nigeria, a vast spread of rust-brown roofs over low hills. It is home to the University of Ibadan, founded in 1948 as the country's first university college.\n\n*Navigation:* leave Lagos to the north as ATC directs and follow the road and the Ogun River north to Abeokuta; Olumo Rock stands out at the edge of the old town. Then head east-north-east to Ibadan. Cruise 2,500 ft, at least 1,500 ft above both cities. Ibadan has a paved runway of about 2,400 m.",
+        "uk": "**Етап 12 — Абеокута й Ібадан.** На північ від Лагоса місто рідшає й переходить у поля та клапті лісу на пологих підйомах. Абеокуту, чия назва означає «під скелею», заснував у 1830-х народ егба, що ховався під час тодішніх воєн серед гранітних брил скелі Олумо. Гола сіра скеля й досі височить над дахами старого міста на річці Огун. На північний схід лежить Ібадан, одне з найбільших міст Нігерії, — неосяжне поле іржаво-брунатних дахів на низьких пагорбах. Тут розташований Ібаданський університет, заснований 1948 року як перший університетський коледж країни.\n\n*Навігація:* вилітайте з Лагоса на північ, як скаже диспетчер, і тримайтеся дороги та річки Огун на північ до Абеокути; скеля Олумо добре помітна на краю старого міста. Далі курс на схід-північний схід до Ібадана. Крейсерська висота 2500 футів, щонайменше 1500 футів над обома містами. В Ібадані смуга з твердим покриттям завдовжки близько 2400 м."
+      }
+    },
+    {
+      "from": "DNIB",
+      "to": "DNIL",
+      "via": [
+        {
+          "name": {
+            "en": "Oyo",
+            "uk": "Ойо"
+          },
+          "lat": 7.85,
+          "lon": 3.93
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — Oyo and Ilorin.** North of Ibadan the forest gives way to more open country, with farms, scattered trees and granite inselbergs rising from the plain. Oyo is the seat of the Alaafin, the king of Oyo; the town became the capital of the old Oyo kingdom in the 1830s, after the earlier capital further north was abandoned. Beyond it the land grows drier and the savanna begins. Ilorin, the capital of Kwara State, lies on this boundary between the forest zone and the savanna, a large city of flat roofs, mosques and markets.\n\n*Navigation:* fly north from Ibadan along the main road to Oyo, keeping at least 1,500 ft above the town, then north-north-east to Ilorin. Cruise 2,500 ft; the inselbergs rise a few hundred feet above the plain. Ilorin has a long paved runway of about 3,100 m.",
+        "uk": "**Етап 13 — Ойо й Ілорин.** На північ від Ібадана ліс поступається відкритішій місцевості з полями, поодинокими деревами й гранітними останцями, що здіймаються над рівниною. Ойо — резиденція алафіна, короля Ойо; столицею давнього королівства Ойо місто стало в 1830-х, після того як попередню столицю далі на півночі покинули. За ним земля сухішає й починається савана. Ілорин, адміністративний центр штату Квара, лежить саме на цій межі лісової зони й савани — велике місто пласких дахів, мечетей і базарів.\n\n*Навігація:* летіть на північ від Ібадана вздовж головної дороги до Ойо, щонайменше 1500 футів над містом, далі на північ-північний схід до Ілорина. Крейсерська висота 2500 футів; останці підносяться над рівниною на кілька сотень футів. В Ілорині довга смуга з твердим покриттям, близько 3100 м."
+      }
+    },
+    {
+      "from": "DNIL",
+      "to": "DBBP",
+      "via": [
+        {
+          "name": {
+            "en": "Old Oyo National Park",
+            "uk": "Національний парк Старий Ойо"
+          },
+          "lat": 8.6667,
+          "lon": 3.9833,
+          "q": "Q3294859"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Old Oyo and back to Parakou.** North-west of Ilorin lies Old Oyo National Park, a wide reserve of wooded savanna and gallery forest along the rivers. Within it are the ruins of Oyo-Ile, the old capital of the Oyo kingdom, once one of the most powerful states of the region, abandoned in the 1830s. From the air the park is a quiet expanse of grass and trees with few roads. Beyond it the route crosses the Benin border into the yam and cotton country of the Borgou, where villages of round and square earthen houses lie among the fields. Parakou, where the tour began, closes the loop.\n\n*Navigation:* fly north-west from Ilorin to the park, staying at least 2,000 ft above it, then continue north-west across the border to Parakou, about 125 NM in all. Cruise 3,000 ft over gently rolling savanna. Parakou's runway is unpaved, about 1,600 m — check its state after rain.",
+        "uk": "**Етап 14 — Старий Ойо й назад до Параку.** На північний захід від Ілорина лежить національний парк Старий Ойо — широкий заповідник лісистої савани з галерейними лісами вздовж рік. На його території — руїни Ойо-Іле, давньої столиці королівства Ойо, колись однієї з наймогутніших держав краю, покинутої в 1830-х. З повітря парк — тихий простір трави й дерев із небагатьма дорогами. За ним маршрут перетинає кордон Беніну й виходить у край ямсу й бавовни Боргу, де серед полів лежать села круглих і чотирикутних глиняних будинків. Параку, звідки почався тур, замикає коло.\n\n*Навігація:* летіть на північний захід від Ілорина до парку, щонайменше 2000 футів над ним, далі на північний захід через кордон до Параку — разом близько 125 миль. Крейсерська висота 3000 футів над пологою хвилястою саваною. Смуга Параку ґрунтова, близько 1600 м, — після дощу перевірте її стан."
+      }
     }
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Takoradi_Air_Route",
-    "https://en.wikipedia.org/wiki/Ghana_Airways"
+    "https://en.wikipedia.org/wiki/Ghana_Airways",
+    "https://en.wikipedia.org/wiki/Badagry",
+    "https://en.wikipedia.org/wiki/Abeokuta",
+    "https://en.wikipedia.org/wiki/Oyo_Empire"
   ]
 }

@@ -1,19 +1,19 @@
 {
   "id": "world-vfr-mw",
-  "countries": ["MW"],
+  "countries": ["MW", "MZ"],
   "coversWithoutStop": [],
   "aircraftClass": "light-piston",
   "title": {
-    "en": "Malawi: From the Lower Shire to Karonga",
-    "uk": "Малаві: від Нижнього Шире до Каронги"
+    "en": "Malawi and the Lake: A Loop from Blantyre to Karonga and Back Through Niassa",
+    "uk": "Малаві й озеро: коло від Блантайра до Каронги й назад через Ньясу"
   },
   "summary": {
-    "en": "Eight legs from Blantyre to Karonga, the length of Malawi: the Shire valley and Kapichira Falls, Mount Mulanje, Zomba, Lake Chilwa and Liwonde, Lake Malawi National Park, Lilongwe, Likoma Island and its cathedral, Mzuzu and the Nyika Plateau.",
-    "uk": "Вісім етапів від Блантайра до Каронги вздовж усього Малаві: долина Шире й водоспад Капічіра, гора Муланджі, Зомба, озеро Чилва й Лівонде, національний парк «Озеро Малаві», Лілонгве, острів Лікома з його собором, Мзузу й плато Ньїка."
+    "en": "Eleven legs in a loop from Blantyre: the Shire valley and Kapichira Falls, Mount Mulanje, Zomba, Lake Chilwa and Liwonde, Lake Malawi National Park, Lilongwe, the Viphya Highlands, Mzuzu, the Nyika Plateau and Karonga, then back down the lake past Livingstonia to Likoma and through Mozambique's Niassa province by Lichinga and Cuamba.",
+    "uk": "Одинадцять етапів по колу від Блантайра: долина Шире й водоспад Капічіра, гора Муланджі, Зомба, озеро Чилва й Лівонде, національний парк «Озеро Малаві», Лілонгве, нагір'я Віп'я, Мзузу, плато Ньїка й Каронга, а назад — уздовж озера повз Лівінгстонію до Лікоми й через мозамбіцьку провінцію Ньяса, Лішингу й Куамбу."
   },
   "story": {
-    "en": "This tour runs the length of Malawi from south to north in eight legs: from the hot valley of the Lower Shire, past the granite massif of Mulanje and the Zomba Plateau, along the shore of Lake Malawi, out to Likoma Island and up through the northern highlands to Karonga near the Tanzanian border.\n\nIt starts at Chileka, the airport of Blantyre, the commercial city named after the Scottish birthplace of David Livingstone. Livingstone came up the Shire and reached Lake Malawi, then called Lake Nyasa, in 1859, and the missions and trading posts that followed shaped many of the towns on this route. The first legs drop into the sugar country of the Lower Shire, pass Mount Mulanje, whose summit Sapitwa (about 3,000 m) is the highest point in the country, and reach Zomba, the capital until it moved to Lilongwe in 1975. From Lake Chilwa and Liwonde National Park the route follows the Shire up to Lake Malawi, the third largest lake in Africa, and Lake Malawi National Park, a World Heritage Site since 1984 for its hundreds of species of cichlid fish.\n\nAfter Lilongwe and the tobacco country around Kasungu the tour crosses the lake to Likoma Island, with its Anglican cathedral, then returns to the mainland at Nkhata Bay, climbs to Mzuzu and passes the Nyika Plateau, the largest national park in Malawi, on the way to Karonga, where the fossils of *Malawisaurus* were found.\n\nChileka was the country's main international airport until the new airport north of Lilongwe took over after the move of the capital. The national airline Air Malawi was formed in 1964, the year of independence, and flew until 2013; Malawian Airlines replaced it.\n\nPractically: the plateau lies at 3,000–4,000 ft and the highlands rise much higher, so watch density altitude on the short, high strips of Kasungu and Mzuzu. Mulanje and Nyika make their own cloud. The crossing to Likoma is over open water: carry life jackets. The rainy season runs from about November to April.",
-    "uk": "Цей тур проходить усе Малаві з півдня на північ за вісім етапів: від спекотної долини Нижнього Шире, повз гранітний масив Муланджі й плато Зомба, уздовж берега озера Малаві, до острова Лікома й через північне високогір'я до Каронги поблизу кордону з Танзанією.\n\nВін починається в Чілеці, аеропорту Блантайра — ділового міста, названого на честь шотландського містечка, де народився Девід Лівінгстон. Лівінгстон піднявся по Шире й 1859 року вийшов до озера Малаві, яке тоді звали Ньяса; місії й торговельні пункти, що з'явилися слідом, дали початок багатьом містам на цьому маршруті. Перші етапи спускаються до цукрового краю Нижнього Шире, минають гору Муланджі, чия вершина Сапітва (близько 3000 м) — найвища точка країни, і сягають Зомби, яка була столицею до перенесення її в Лілонгве 1975 року. Від озера Чилва й національного парку Лівонде маршрут іде вгору по Шире до озера Малаві, третього за площею в Африці, і національного парку «Озеро Малаві», який 1984 року внесли до Світової спадщини завдяки сотням видів цихлід.\n\nПісля Лілонгве й тютюнового краю довкола Касунгу тур перетинає озеро до острова Лікома з англіканським собором, повертається на материк у Нхата-Бей, піднімається до Мзузу й минає плато Ньїка — найбільший національний парк Малаві — на шляху до Каронги, де знайшли скам'янілості малавізавра.\n\nЧілека була головним міжнародним аеропортом країни, доки після перенесення столиці його роль не перебрав новий аеропорт на північ від Лілонгве. Національна авіакомпанія Air Malawi з'явилася 1964 року, коли країна здобула незалежність, і літала до 2013-го; її замінила Malawian Airlines.\n\nПрактичне: плато лежить на висоті 3000–4000 футів, а гори значно вищі, тож на коротких високогірних смугах Касунгу й Мзузу зважайте на висоту за щільністю. Над Муланджі й Ньїкою утворюється власна хмарність. Переліт до Лікоми — над відкритою водою: майте рятувальні жилети. Сезон дощів триває приблизно з листопада до квітня."
+    "en": "This tour makes a loop of eleven legs through Malawi and the Mozambican side of its lake: up the length of the country from the hot valley of the Lower Shire, past the granite massif of Mulanje and the Zomba Plateau, along Lake Malawi and through the northern highlands to Karonga, then back down the lake and across the plateau of Niassa.\n\nIt starts at Chileka, the airport of Blantyre, the commercial city named after the Scottish birthplace of David Livingstone, who reached Lake Malawi, then called Lake Nyasa, in 1859. The first legs drop into the sugar country of the Lower Shire, pass Mount Mulanje, whose summit Sapitwa (about 3,000 m) is the highest point in the country, and reach Zomba, the capital until 1975. From Lake Chilwa and Liwonde National Park the route follows the Shire up to Lake Malawi National Park, a World Heritage Site since 1984 for its hundreds of species of cichlid fish. After Lilongwe and Kasungu it crosses the pine-covered Viphya Highlands to Mzuzu and passes the Nyika Plateau to Karonga, where the fossils of *Malawisaurus* were found.\n\nThe way back follows the shore past the Livingstonia mission, crosses the lake to Chizumulu and Likoma with its Anglican cathedral, and lands in Mozambique: along the quiet eastern shore to Metangula, up to Lichinga, past Lake Amaramba to Cuamba among its granite domes, and back across Lake Chilwa to Blantyre.\n\nChileka was the country's main international airport until the new airport north of Lilongwe took over after the move of the capital. Air Malawi was formed in 1964, the year of independence, and flew until 2013.\n\nPractically: the plateaus lie at 3,000–4,500 ft and the highlands rise much higher, so watch density altitude at Kasungu, Mzuzu and Lichinga. Mulanje and Nyika make their own cloud. The lake crossings are over open water: carry life jackets. The border crossings need flight plans; the rainy season runs from about November to April.",
+    "uk": "Цей тур — коло з одинадцяти етапів через Малаві й мозамбіцький бік його озера: уздовж усієї країни від спекотної долини Нижнього Шире, повз гранітний масив Муланджі й плато Зомба, понад озером Малаві й через північне високогір'я до Каронги, а потім назад уздовж озера й через плато Ньяси.\n\nВін починається в Чілеці, аеропорту Блантайра — ділового міста, названого на честь шотландського містечка, де народився Девід Лівінгстон, який 1859 року вийшов до озера Малаві, тоді званого Ньяса. Перші етапи спускаються до цукрового краю Нижнього Шире, минають гору Муланджі, чия вершина Сапітва (близько 3000 м) — найвища точка країни, і сягають Зомби, столиці до 1975 року. Від озера Чилва й національного парку Лівонде маршрут іде вгору по Шире до національного парку «Озеро Малаві», який 1984 року внесли до Світової спадщини завдяки сотням видів цихлід. Після Лілонгве й Касунгу він перетинає вкрите соснами нагір'я Віп'я до Мзузу й минає плато Ньїка на шляху до Каронги, де знайшли скам'янілості малавізавра.\n\nДорога назад іде вздовж берега повз місію Лівінгстонія, перетинає озеро до островів Чізумулу й Лікома з англіканським собором і переходить до Мозамбіку: тихим східним берегом до Метангули, угору до Лішинги, повз озеро Амарамба до Куамби серед гранітних куполів і через озеро Чилва назад до Блантайра.\n\nЧілека була головним міжнародним аеропортом країни, доки після перенесення столиці його роль не перебрав новий аеропорт на північ від Лілонгве. Air Malawi з'явилася 1964 року, коли країна здобула незалежність, і літала до 2013-го.\n\nПрактичне: плато лежать на висоті 3000–4500 футів, а гори значно вищі, тож у Касунгу, Мзузу й Лішинзі зважайте на висоту за щільністю. Над Муланджі й Ньїкою утворюється власна хмарність. Перельоти над озером — над відкритою водою: майте рятувальні жилети. Для перетину кордону потрібні плани польоту; сезон дощів триває приблизно з листопада до квітня."
   },
   "legs": [
     {
@@ -128,38 +128,20 @@
     },
     {
       "from": "FWKG",
-      "to": "XFW0003",
-      "via": [
-        {
-          "name": {
-            "en": "Nkhotakota",
-            "uk": "Нкхотакота"
-          },
-          "lat": -12.93,
-          "lon": 34.3
-        }
-      ],
-      "briefing": {
-        "en": "**Leg 6 — Nkhotakota and Likoma Island.** The route descends the escarpment eastward to Nkhotakota, an old lakeshore trading town, once a centre of the 19th-century caravan and slave trade across the lake. Then it heads out over open water. Likoma Island lies close to the Mozambican shore but belongs to Malawi. On it stands St Peter's Cathedral, built by the Anglican Universities' Mission to Central Africa in the early 20th century, a large stone church that is easy to pick out from the air above the small island.\n\n*Navigation:* fly east from Kasungu, descending over the escarpment to Nkhotakota on the shore, then head north-east across Lake Malawi to Likoma. Cruise 4,500 ft over the water so you can glide to the shore; check that your life jackets are aboard. Likoma's paved runway is short, about 1,130 m; the island is small and the Mozambican coast is close — do not stray east.",
-        "uk": "**Етап 6 — Нкхотакота й острів Лікома.** Маршрут спускається уступом на схід до Нкхотакоти — давнього торговельного міста на березі, яке в XIX столітті було одним із центрів караванної й невільницької торгівлі через озеро. Далі він іде над відкритою водою. Острів Лікома лежить біля мозамбіцького берега, але належить Малаві. На ньому стоїть собор Святого Петра, збудований англіканською Університетською місією в Центральній Африці на початку XX століття, — великий кам'яний храм, який легко помітити з повітря на маленькому острові.\n\n*Навігація:* летіть від Касунгу на схід, знижуючись над уступом до Нкхотакоти на березі, тоді беріть курс на північний схід через озеро Малаві до Лікоми. Крейсерська висота 4500 футів над водою, щоб можна було спланерувати до берега; перевірте, чи є на борту рятувальні жилети. Бетонна смуга Лікоми коротка, близько 1130 м; острів маленький, а мозамбіцький берег близько — не відхиляйтеся на схід."
-      }
-    },
-    {
-      "from": "XFW0003",
       "to": "FWUU",
       "via": [
         {
           "name": {
-            "en": "Nkhata Bay",
-            "uk": "Нкхата-Бей"
+            "en": "Mzimba",
+            "uk": "Мзімба"
           },
-          "lat": -11.61,
-          "lon": 34.3
+          "lat": -11.9,
+          "lon": 33.6
         }
       ],
       "briefing": {
-        "en": "**Leg 7 — Nkhata Bay and Mzuzu.** West of Likoma the route crosses the lake, which is deep here and often choppy. The motor vessel *Ilala*, in service since the early 1950s, links the islands with the lakeshore ports. Landfall is at Nkhata Bay, a fishing town of small rocky coves and dugout canoes, backed by steep green hills. From there the land climbs to Mzuzu, the capital of the Northern Region, on a plateau among forestry plantations.\n\n*Navigation:* fly west across the lake to Nkhata Bay, keeping 4,500 ft over the water, then climb with the terrain westward to the Mzuzu plateau. Cruise 6,500 ft over the hills. Mzuzu's paved runway, about 1,300 m, lies at about 4,000 ft elevation on the edge of the town; afternoon cloud often builds over the hills around it.",
-        "uk": "**Етап 7 — Нхата-Бей і Мзузу.** На захід від Лікоми маршрут перетинає озеро, глибоке тут і часто неспокійне. Теплохід «Ілала», що курсує з початку 1950-х, сполучає острови з портами на березі. Перший берег — Нхата-Бей, рибальське містечко з маленькими скелястими бухтами й човнами-довбанками під крутими зеленими пагорбами. Звідти місцевість піднімається до Мзузу, центру Північної області, на плато серед лісових плантацій.\n\n*Навігація:* летіть на захід через озеро до Нхата-Бей на висоті 4500 футів над водою, тоді набирайте висоту з рельєфом на захід до плато Мзузу. Крейсерська висота 6500 футів над пагорбами. Бетонна смуга Мзузу завдовжки близько 1300 м лежить на висоті близько 4000 футів на краю міста; по обіді над пагорбами довкола часто наростає хмарність."
+        "en": "**Leg 6 — Mzimba, the Viphya Highlands and Mzuzu.** North of Kasungu the farmland of the central plateau gives way to higher, emptier country. Mzimba, a district town on the main road north, lies in the heartland of the northern Ngoni, whose ancestors came up from southern Africa in the 19th century. East of the road rise the Viphya Highlands, rolling hills covered by large pine plantations, among the biggest planted forests in Africa, which feed the timber industry of the north. The route climbs with them to Mzuzu, the capital of the Northern Region, set among forestry plantations on the plateau.\n\n*Navigation:* fly north from Kasungu along the main road to Mzimba, then north-north-east to Mzuzu. Cruise 7,500 ft, at least 1,500 ft above the towns; the Viphya hills to the east rise well above the plateau, so pass them to the side and watch for cloud on the ridges. Mzuzu's paved runway, about 1,300 m, lies at about 4,000 ft elevation on the edge of the town.",
+        "uk": "**Етап 6 — Мзімба, нагір'я Віп'я й Мзузу.** На північ від Касунгу поля центрального плато поступаються вищому й безлюднішому краю. Мзімба, районне містечко на головній дорозі на північ, лежить у самому серці краю північних нгоні, чиї предки прийшли сюди з півдня Африки в XIX столітті. На схід від дороги здіймається нагір'я Віп'я — пологі пагорби під великими сосновими плантаціями, одними з найбільших насаджених лісів Африки, що живлять деревообробну промисловість півночі. Маршрут піднімається разом із ними до Мзузу, центру Північної області, серед лісових плантацій на плато.\n\n*Навігація:* летіть від Касунгу на північ уздовж головної дороги до Мзімби, тоді на північ-північний схід до Мзузу. Крейсерська висота 7500 футів, щонайменше 1500 футів над містами; пагорби Віп'я на сході здіймаються значно вище за плато, тож обходьте їх збоку й стежте за хмарами на гребенях. Бетонна смуга Мзузу завдовжки близько 1300 м лежить на висоті близько 4000 футів на краю міста."
       }
     },
     {
@@ -186,8 +168,91 @@
         }
       ],
       "briefing": {
-        "en": "**Leg 8 — Lake Kazuni, Nyika and Karonga.** The last leg crosses the wildest country in Malawi. Lake Kazuni is a small lake in the valley of the South Rukuru at the edge of Vwaza Marsh Wildlife Reserve. Ahead rises the Nyika Plateau, Malawi's largest national park: high rolling grassland above 2,000 m with patches of montane forest, zebra and antelope, and wild orchids after the rains. From the plateau's eastern edge the land falls steeply to the lakeshore at Karonga, where fossils of the sauropod dinosaur *Malawisaurus* were found and are shown in the town's museum.\n\n*Navigation:* fly north-west from Mzuzu to Lake Kazuni, then north along the eastern edge of the Nyika Plateau. The plateau rises above 7,000 ft — stay clear of it to the east, or fly at 9,500 ft if you cross the edge. Descend down the escarpment to the lake and Karonga. Karonga's paved runway, about 1,700 m, lies near the shore; expect gusty winds from the lake.",
-        "uk": "**Етап 8 — Озеро Казуні, Ньїка й Каронга.** Останній етап проходить над найдикішими краями Малаві. Казуні — невелике озеро в долині Південної Рукуру на краю заказника Вваза-Марш. Попереду здіймається плато Ньїка — найбільший національний парк Малаві: високі пологі луки понад 2000 м із клаптями гірського лісу, зебрами й антилопами, а після дощів — дикими орхідеями. Від східного краю плато земля круто обривається до берега озера біля Каронги, де знайшли скам'янілості динозавра-завропода малавізавра; їх показують у міському музеї.\n\n*Навігація:* летіть від Мзузу на північний захід до озера Казуні, тоді на північ уздовж східного краю плато Ньїка. Плато здіймається вище 7000 футів — обходьте його зі сходу або тримайте 9500 футів, якщо перетинаєте край. Спускайтеся уступом до озера й Каронги. Бетонна смуга Каронги завдовжки близько 1700 м лежить біля берега; чекайте поривчастого вітру з озера."
+        "en": "**Leg 7 — Lake Kazuni, Nyika and Karonga.** This leg crosses the wildest country in Malawi. Lake Kazuni is a small lake in the valley of the South Rukuru at the edge of Vwaza Marsh Wildlife Reserve. Ahead rises the Nyika Plateau, Malawi's largest national park: high rolling grassland above 2,000 m with patches of montane forest, zebra and antelope, and wild orchids after the rains. From the plateau's eastern edge the land falls steeply to the lakeshore at Karonga, where fossils of the sauropod dinosaur *Malawisaurus* were found and are shown in the town's museum.\n\n*Navigation:* fly north-west from Mzuzu to Lake Kazuni, then north along the eastern edge of the Nyika Plateau. The plateau rises above 7,000 ft — stay clear of it to the east, or fly at 9,500 ft if you cross the edge. Descend down the escarpment to the lake and Karonga. Karonga's paved runway, about 1,700 m, lies near the shore; expect gusty winds from the lake.",
+        "uk": "**Етап 7 — Озеро Казуні, Ньїка й Каронга.** Цей етап проходить над найдикішими краями Малаві. Казуні — невелике озеро в долині Південної Рукуру на краю заказника Вваза-Марш. Попереду здіймається плато Ньїка — найбільший національний парк Малаві: високі пологі луки понад 2000 м із клаптями гірського лісу, зебрами й антилопами, а після дощів — дикими орхідеями. Від східного краю плато земля круто обривається до берега озера біля Каронги, де знайшли скам'янілості динозавра-завропода малавізавра; їх показують у міському музеї.\n\n*Навігація:* летіть від Мзузу на північний захід до озера Казуні, тоді на північ уздовж східного краю плато Ньїка. Плато здіймається вище 7000 футів — обходьте його зі сходу або тримайте 9500 футів, якщо перетинаєте край. Спускайтеся уступом до озера й Каронги. Бетонна смуга Каронги завдовжки близько 1700 м лежить біля берега; чекайте поривчастого вітру з озера."
+      }
+    },
+    {
+      "from": "FWKA",
+      "to": "XFW0003",
+      "via": [
+        {
+          "name": {
+            "en": "Livingstonia",
+            "uk": "Лівінгстонія"
+          },
+          "lat": -10.605,
+          "lon": 34.107
+        },
+        {
+          "name": {
+            "en": "Chizumulu Island",
+            "uk": "Острів Чізумулу"
+          },
+          "lat": -12.0225,
+          "lon": 34.6225,
+          "q": "Q182414"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Livingstonia and the lake to Likoma.** South of Karonga the route follows the lakeshore, where the mountains come down close to the water. High on the escarpment above the shore stands Livingstonia, a Scottish mission named after David Livingstone and moved to this site in the 1890s, with its stone church and old buildings overlooking the lake. Further south the leg leaves the shore and heads out over the open lake, deep here and often choppy, to Chizumulu Island and its neighbour Likoma, two Malawian islands close to the Mozambican coast. On Likoma stands St Peter's Cathedral, built by the Anglican Universities' Mission to Central Africa in the early 20th century, a large stone church that is easy to pick out from the air.\n\n*Navigation:* fly south-south-east along the shore from Karonga at 5,500 ft, with the escarpment and Livingstonia on your right, then cross the lake south-east to Chizumulu and Likoma, as high as practical over the water; carry life jackets. At about 140 NM this is a long leg. Likoma's paved runway is short, about 1,130 m; do not stray east towards Mozambique.",
+        "uk": "**Етап 8 — Лівінгстонія й озеро до Лікоми.** На південь від Каронги маршрут іде вздовж берега, де гори підступають до самої води. Високо на уступі над берегом стоїть Лівінгстонія — шотландська місія, названа на честь Девіда Лівінгстона й перенесена сюди в 1890-х роках, з кам'яною церквою й старими будівлями над озером. Далі етап відходить від берега й веде над відкритим озером, глибоким тут і часто неспокійним, до острова Чізумулу та його сусіда Лікоми — двох малавійських островів поблизу мозамбіцького берега. На Лікомі стоїть собор Святого Петра, збудований англіканською Університетською місією в Центральній Африці на початку XX століття, — великий кам'яний храм, який легко помітити з повітря.\n\n*Навігація:* летіть від Каронги на південь-південний схід уздовж берега на висоті 5500 футів, тримаючи уступ і Лівінгстонію праворуч, тоді перетніть озеро на південний схід до Чізумулу й Лікоми, якомога вище над водою; майте рятувальні жилети. Це довгий етап, близько 140 миль. Бетонна смуга Лікоми коротка, близько 1130 м; не відхиляйтеся на схід, до Мозамбіку."
+      }
+    },
+    {
+      "from": "XFW0003",
+      "to": "FQLC",
+      "via": [
+        {
+          "name": {
+            "en": "Metangula",
+            "uk": "Метангула"
+          },
+          "lat": -12.7,
+          "lon": 34.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Metangula and the Lichinga plateau.** From Likoma the route crosses the narrow channel to the Mozambican shore and follows it south to Metangula, a lakeside town on a sheltered bay. This eastern shore of the lake, called Lago Niassa in Mozambique, is far less settled than the Malawian side: forested hills, sandy beaches and small fishing villages. Behind Metangula the land climbs steeply onto the plateau of Niassa province, where Lichinga, the provincial capital, lies at about 1,300 m among farmland and pine plantations, its cool climate a contrast to the hot lakeshore.\n\n*Navigation:* fly south from Likoma to the Mozambican shore and along it to Metangula, then south-east up the escarpment to Lichinga. Cruise 4,500 ft over the lake and climb to 7,500 ft before the escarpment; the plateau lies at about 4,500 ft. Lichinga's runway is paved, about 2,500 m, at a high elevation, so watch density altitude. The border crossing needs a flight plan.",
+        "uk": "**Етап 9 — Метангула й плато Лішинги.** Від Лікоми маршрут перетинає вузьку протоку до мозамбіцького берега й іде вздовж нього на південь до Метангули — приозерного містечка в захищеній затоці. Цей східний берег озера, яке в Мозамбіку звуть Ньяса, заселений значно рідше за малавійський: лісисті пагорби, піщані пляжі й невеликі рибальські села. За Метангулою земля круто здіймається на плато провінції Ньяса, де на висоті близько 1300 м серед полів і соснових плантацій лежить Лішинга, центр провінції; її прохолодний клімат — разючий контраст зі спекотним берегом.\n\n*Навігація:* летіть від Лікоми на південь до мозамбіцького берега й уздовж нього до Метангули, тоді на південний схід угору уступом до Лішинги. Крейсерська висота 4500 футів над озером; наберіть 7500 футів перед уступом — плато лежить на висоті близько 4500 футів. Смуга Лішинги з покриттям, близько 2500 м, лежить високо, тож зважайте на висоту за щільністю. Для перетину кордону потрібен план польоту."
+      }
+    },
+    {
+      "from": "FQLC",
+      "to": "XFQ0002",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Amaramba",
+            "uk": "Озеро Амарамба"
+          },
+          "lat": -14.3775,
+          "lon": 35.9219,
+          "q": "Q454821"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Lake Amaramba and Cuamba.** South of Lichinga the plateau falls away into a wide land of miombo woodland, granite inselbergs and few roads. Lake Amaramba lies in a shallow basin close to the Malawian border, joined to Lake Chiuta to the south; from it the Lugenda river flows north towards the Rovuma. Further south-east bare granite domes rise from the plain around Cuamba, a market town on the railway that runs from the port of Nacala on the Indian Ocean to Malawi.\n\n*Navigation:* fly south-south-east from Lichinga, descending gently with the terrain, to Lake Amaramba, then south-east to Cuamba. Cruise 5,500 ft and pass the granite hills beside them, not over them. Cuamba's runway is paved, about 2,500 m, near the town; the inselbergs around it make good landmarks.",
+        "uk": "**Етап 10 — Озеро Амарамба й Куамба.** На південь від Лішинги плато спадає в широкий край рідколісся міомбо, гранітних останців і рідких доріг. Озеро Амарамба лежить у пласкій улоговині біля кордону з Малаві й сполучене з озером Чіута на півдні; з нього на північ, до Рувуми, тече річка Луженда. Далі на південний схід над рівниною здіймаються голі гранітні куполи довкола Куамби — ринкового міста на залізниці, що веде від порту Накала на Індійському океані до Малаві.\n\n*Навігація:* летіть від Лішинги на південь-південний схід, поступово знижуючись із рельєфом, до озера Амарамба, тоді на південний схід до Куамби. Крейсерська висота 5500 футів; гранітні пагорби обходьте збоку, не над ними. Смуга Куамби з покриттям, близько 2500 м, біля міста; останці довкола — добрі орієнтири."
+      }
+    },
+    {
+      "from": "XFQ0002",
+      "to": "FWCL",
+      "via": [
+        {
+          "name": {
+            "en": "Chisi Island, Lake Chilwa",
+            "uk": "Острів Чисі, озеро Чилва"
+          },
+          "lat": -15.3333,
+          "lon": 35.6167,
+          "q": "Q1074841"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Lake Chilwa, Chisi Island and back to Blantyre.** West of Cuamba the route crosses the plain back into Malawi to Lake Chilwa, seen this time from the north-east. Near its western shore rises Chisi Island, a hilly island surrounded by the shallow water, reed beds and marsh of the lake. Beyond the lake the Zomba Plateau stands on the right, and the land climbs into the Shire Highlands, a country of tea, tobacco and small farms, to Blantyre, where the tour began, closing a loop through Malawi and the Mozambican side of the lake.\n\n*Navigation:* fly west from Cuamba across the border to Lake Chilwa and over Chisi Island, then west-south-west with the Zomba Plateau on your right and over the Shire Highlands to Chileka. Cruise 5,500 ft; the plateau rises to almost 7,000 ft, so keep well clear of it. Chileka's paved runway is about 2,330 m, north of Blantyre; contact the tower early.",
+        "uk": "**Етап 11 — Озеро Чилва, острів Чисі й назад до Блантайра.** На захід від Куамби маршрут перетинає рівнину, повертається до Малаві й виходить до озера Чилва — цього разу з північного сходу. Біля його західного берега здіймається острів Чисі — горбистий острів серед мілкої води, очеретів і боліт озера. За озером праворуч постає плато Зомба, і земля піднімається до нагір'я Шире — краю чаю, тютюну й невеликих господарств — до Блантайра, де тур почався; коло через Малаві й мозамбіцький бік озера замикається.\n\n*Навігація:* летіть від Куамби на захід через кордон до озера Чилва й над островом Чисі, тоді на захід-південний захід, тримаючи плато Зомба праворуч, і над нагір'ям Шире до Чілеки. Крейсерська висота 5500 футів; плато здіймається майже до 7000 футів, тож тримайтеся від нього подалі. Бетонна смуга Чілеки завдовжки близько 2330 м лежить на північ від Блантайра; виходьте на зв'язок із вежею заздалегідь."
       }
     }
   ],
