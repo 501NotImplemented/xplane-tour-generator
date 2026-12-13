@@ -33,6 +33,12 @@ section becomes the notes of the GitHub release.
   library that you have not edited or begun to fly is replaced by its
   loop at the next start; the old one goes to the trash, and a favorite
   stays a favorite.
+- A route that flies the same two airfields more than once (Cyprus:
+  Larnaca to Paphos and back, twice) kept each leg's own briefing and
+  waypoints only for the first time: the later legs showed those of the
+  first ones. Each leg now keeps its own, also after the route is
+  changed, and the Cyprus World VFR tour gets the right texts at the
+  next start.
 - 45 themed World VFR tours are added, 238 in all: long routes such as
   Route 66, coast to coast across the United States and Canada, the
   Aéropostale line from Toulouse to Dakar, the Danube, the Silk Road and
