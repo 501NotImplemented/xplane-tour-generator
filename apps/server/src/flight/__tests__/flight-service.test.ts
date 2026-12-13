@@ -58,12 +58,15 @@ let directory: string;
 let clock: number;
 let tours: Map<string, Tour>;
 let statuses: RecorderStatus[];
+/** Tour writes still to refuse, as a sync tool holding the file would. */
+let lockedTourWrites: number;
 
 beforeEach(async () => {
   directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-flight-service-'));
   clock = Date.parse('2027-06-15T07:00:00Z');
   tours = new Map([[TourId, baseTour]]);
   statuses = [];
+  lockedTourWrites = 0;
 });
 afterEach(async () => {
   await rm(directory, { recursive: true, force: true });
@@ -79,8 +82,16 @@ function service(
     flights: new FlightLibrary(directory),
     tours: {
       get: async (id) => tours.get(id),
-      update: async (tour) => {
-        tours.set(tour.id, tour);
+      modify: async (id, change) => {
+        const tour = tours.get(id);
+        if (tour === undefined) return undefined;
+        const changed = await change(tour);
+        if (changed !== undefined && lockedTourWrites > 0) {
+          lockedTourWrites -= 1;
+          throw Object.assign(new Error('EBUSY: resource busy or locked'), { code: 'EBUSY' });
+        }
+        if (changed !== undefined) tours.set(id, changed);
+        return changed ?? tour;
       },
     },
     airports: () => airports,
@@ -168,6 +179,30 @@ describe('FlightService', () => {
     const airborne = statuses.filter((status) => status.state === RecorderState.airborne);
     expect(airborne.length).toBeGreaterThan(50);
     expect(airborne.length).toBeLessThan(80);
+  });
+
+  it('keeps the flight when its tour cannot be written, and gives the tour its result later', async () => {
+    const target = service();
+    await target.load();
+    await target.setActiveTour(TourId);
+    lockedTourWrites = 1;
+    flyNorth(target, { latitude: A.latitude - 0.005, longitude: A.longitude }, 11);
+    await target.settled();
+
+    // The flight is stored with its result although the tour was locked.
+    const [summary] = await target.listFlights();
+    expect(summary).toMatchObject({ validation: { legIndex: 0, outcome: LegOutcome.completed } });
+    expect(tours.get(TourId)?.progress.completedLegs).toEqual([]);
+
+    // The next start gives the tour the result.
+    const restarted = service();
+    await restarted.load();
+    await restarted.settled();
+    expect(tours.get(TourId)?.progress.legs[0]).toMatchObject({
+      flightId: summary?.id,
+      outcome: LegOutcome.completed,
+    });
+    expect(await new FlightLibrary(directory).pending()).toEqual([]);
   });
 
   it('keeps a test flight apart from the progress, in any leg order', async () => {

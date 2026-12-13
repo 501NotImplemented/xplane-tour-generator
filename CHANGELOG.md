@@ -15,6 +15,15 @@ section becomes the notes of the GitHub release.
   XPA000B" for Akutan, Alaska). The FMS plans now name such an airport
   by its ICAO code (PAUT), as X-Plane's FMS knows it, in the plan loaded
   into X-Plane, the exported FMS files and tour packages.
+- A recorded flight is no longer lost when its tour cannot be written at
+  that moment (a sync tool or antivirus holding the file, the tour moved
+  to the trash): the flight is stored first, and the tour takes the leg's
+  result at the next flight or the next start.
+- Changes to one tour from different places no longer undo each other.
+  A leg flown while the IFR routes were planned, a rename made while the
+  tour's photo was looked up, or an edit made through the MCP server while
+  the app wrote the tour: each change is now made on the tour as it is at
+  that moment, and both are kept.
 
 ## 0.9.8
 
