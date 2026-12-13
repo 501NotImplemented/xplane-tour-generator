@@ -7,7 +7,8 @@
  * schema is never overwritten: the application starts with defaults, logs
  * the problem with its location, and leaves the user's file for them to fix.
  */
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
+import { copyFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { SharedCatalogUrl, SightDensity, SourceLocale } from '@xtour/core';
@@ -110,7 +111,17 @@ export type Settings = z.infer<typeof SettingsSchema>;
 export type SettingsLoadResult =
   | { readonly kind: 'loaded'; readonly settings: Settings }
   | { readonly kind: 'created'; readonly settings: Settings }
-  | { readonly kind: 'invalid'; readonly settings: Settings; readonly problem: string };
+  | {
+      readonly kind: 'invalid';
+      readonly settings: Settings;
+      readonly problem: string;
+      /** Where the file that could not be read was copied, before anything writes over it. */
+      readonly backup: string;
+    };
+
+/** "2026-12-13T14:29:25.123Z" → "20261213-142925" */
+const backupStamp = (at: Date): string =>
+  at.toISOString().slice(0, 'YYYY-MM-DDTHH:mm:ss'.length).replace(/[-:]/g, '').replace('T', '-');
 
 export class SettingsStore {
   readonly filePath: string;
@@ -119,7 +130,7 @@ export class SettingsStore {
     this.filePath = path.join(configDirectory, FileName.settings);
   }
 
-  async load(): Promise<SettingsLoadResult> {
+  async load(now: Date = new Date()): Promise<SettingsLoadResult> {
     const defaults = SettingsSchema.parse({});
     let text: string;
     try {
@@ -132,22 +143,29 @@ export class SettingsStore {
       throw error;
     }
 
+    let problem: string | undefined;
     let json: unknown;
     try {
       json = JSON.parse(text);
     } catch (error) {
-      return { kind: 'invalid', settings: defaults, problem: `not valid JSON: ${String(error)}` };
+      problem = `not valid JSON: ${String(error)}`;
     }
-    const parsed = SettingsSchema.safeParse(json);
-    if (!parsed.success) {
-      return { kind: 'invalid', settings: defaults, problem: z.prettifyError(parsed.error) };
-    }
-    return { kind: 'loaded', settings: parsed.data };
+    const parsed = problem === undefined ? SettingsSchema.safeParse(json) : undefined;
+    if (parsed?.success === true) return { kind: 'loaded', settings: parsed.data };
+    problem ??= parsed === undefined ? 'invalid' : z.prettifyError(parsed.error);
+    // The app goes on with the defaults and will save them: the pilot's
+    // file is kept beside it first, so nothing they set is lost.
+    const backup = `${this.filePath}.bad-${backupStamp(now)}`;
+    await copyFile(this.filePath, backup);
+    return { kind: 'invalid', settings: defaults, problem, backup };
   }
 
+  /** Written through a temporary file: a crash mid-write leaves the old file whole. */
   async save(settings: Settings): Promise<void> {
     await mkdir(path.dirname(this.filePath), { recursive: true });
-    await writeFile(this.filePath, `${JSON.stringify(settings, null, JsonIndentation)}\n`, 'utf8');
+    const temporary = `${this.filePath}.${randomUUID()}.tmp`;
+    await writeFile(temporary, `${JSON.stringify(settings, null, JsonIndentation)}\n`, 'utf8');
+    await rename(temporary, this.filePath);
   }
 }
 

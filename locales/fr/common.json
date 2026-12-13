@@ -1843,6 +1843,7 @@
   },
   "ready": {
     "title": "Préparatifs",
+    "settingsReset": "Le fichier des réglages n’a pas pu être lu : les réglages repartent des valeurs par défaut. Votre ancien fichier est conservé sous {{file}} : indiquez à nouveau le dossier de X-Plane et vos autres choix, ou reprenez-les de ce fichier.",
     "intro": "Quelques éléments dont l’application a besoin avant votre premier circuit. Cette carte disparaît une fois tout prêt.",
     "xplane": "Dossier X-Plane trouvé",
     "xplaneMissing": "Dossier X-Plane introuvable",

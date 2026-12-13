@@ -1879,6 +1879,7 @@
   },
   "ready": {
     "title": "Przygotowanie",
+    "settingsReset": "Nie udało się odczytać pliku ustawień, więc ustawienia zaczęły się od nowa od wartości domyślnych. Stary plik zachowano jako {{file}}: ustaw ponownie folder X-Plane i pozostałe opcje albo przepisz je z niego.",
     "intro": "Kilka rzeczy, których aplikacja potrzebuje przed pierwszą trasą. Ta karta zniknie, gdy wszystko będzie gotowe.",
     "xplane": "Znaleziono folder X-Plane",
     "xplaneMissing": "Nie znaleziono folderu X-Plane",

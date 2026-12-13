@@ -1879,6 +1879,7 @@
   },
   "ready": {
     "title": "Příprava",
+    "settingsReset": "Soubor nastavení se nepodařilo přečíst, proto nastavení začala znovu od výchozích hodnot. Váš starý soubor je uložen jako {{file}}: nastavte znovu složku X-Plane a další volby, nebo je z něj převezměte.",
     "intro": "Několik věcí, které aplikace potřebuje před vaším prvním okruhem. Jakmile budou hotové, tato karta zmizí.",
     "xplane": "Složka X-Plane nalezena",
     "xplaneMissing": "Složka X-Plane nenalezena",

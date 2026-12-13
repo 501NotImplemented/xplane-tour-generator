@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { SharedCatalogUrl } from '@xtour/core';
@@ -47,5 +47,23 @@ describe('SettingsStore', () => {
     const result = await new SettingsStore(temporary).load();
     expect(result.kind).toBe('invalid');
     expect(await readFile(file, 'utf8')).toBe('{"server":{"port":"high"}}');
+  });
+
+  it('copies a file it cannot read before the defaults are saved over it', async () => {
+    const file = path.join(temporary, 'settings.json');
+    // Cut short by a crash mid-write.
+    await writeFile(file, '{"xplane":{"installationPath":"D:\\\\X-Plane 12"');
+    const store = new SettingsStore(temporary);
+    const result = await store.load(new Date('2026-12-13T14:29:25.123Z'));
+    if (result.kind !== 'invalid') throw new Error(`expected invalid, got ${result.kind}`);
+    expect(path.basename(result.backup)).toBe('settings.json.bad-20261213-142925');
+    await store.save(result.settings);
+    expect(await readFile(result.backup, 'utf8')).toContain('X-Plane 12');
+    expect(JSON.parse(await readFile(file, 'utf8'))).toEqual(result.settings);
+    // The save left no temporary file behind.
+    expect((await readdir(temporary)).sort()).toEqual([
+      'settings.json',
+      'settings.json.bad-20261213-142925',
+    ]);
   });
 });

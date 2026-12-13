@@ -1843,6 +1843,7 @@
   },
   "ready": {
     "title": "Preparando tudo",
+    "settingsReset": "Não foi possível ler o arquivo de configurações, então as configurações recomeçaram dos valores padrão. Seu arquivo antigo foi mantido como {{file}}: defina de novo a pasta do X-Plane e suas outras escolhas, ou copie-as dele.",
     "intro": "Algumas coisas de que o aplicativo precisa antes do seu primeiro tour. Este cartão some quando estiverem prontas.",
     "xplane": "Pasta do X-Plane encontrada",
     "xplaneMissing": "Pasta do X-Plane não encontrada",

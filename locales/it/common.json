@@ -1843,6 +1843,7 @@
   },
   "ready": {
     "title": "Preparazione",
+    "settingsReset": "Non è stato possibile leggere il file delle impostazioni, quindi le impostazioni ripartono dai valori predefiniti. Il vecchio file è conservato come {{file}}: imposta di nuovo la cartella di X-Plane e le altre scelte, o copiale da lì.",
     "intro": "Alcune cose che servono all'app prima del primo tour. Questa scheda scompare quando sono fatte.",
     "xplane": "Cartella di X-Plane trovata",
     "xplaneMissing": "Cartella di X-Plane non trovata",

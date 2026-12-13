@@ -1809,6 +1809,7 @@
   },
   "ready": {
     "title": "Getting ready",
+    "settingsReset": "The settings file could not be read, so the settings started over from the defaults. Your old file is kept as {{file}}: set the X-Plane folder and your other choices again, or copy them from it.",
     "intro": "A few things the app needs before your first tour. This card goes away when they are done.",
     "xplane": "X-Plane folder found",
     "xplaneMissing": "X-Plane folder not found",
