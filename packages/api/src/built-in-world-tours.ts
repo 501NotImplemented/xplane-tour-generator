@@ -251,9 +251,22 @@ function holdsTexts(saved: Tour, tour: WorldTour, language: string): boolean {
       (code) => saved.briefings?.[code]?.text === inLanguage(tour.story, code),
     ) &&
     saved.legs.length === tour.legs.length &&
-    tour.legs.every((leg, index) => sameTexts(saved.legs[index]?.booklet, leg.briefing))
+    tour.legs.every(
+      (leg, index) =>
+        sameTexts(saved.legs[index]?.booklet, leg.briefing) ||
+        sameTexts(saved.legs[index]?.booklet, firstOfPair(tour, leg)?.briefing),
+    )
   );
 }
+
+/**
+ * The first leg between the same two fields. Before 0.9.8 a route that
+ * flew the same two fields again (Larnaca–Paphos and back, twice) got
+ * the first such leg's words on the later ones too: a tour holding them
+ * is still one the pilot has not touched.
+ */
+const firstOfPair = (tour: WorldTour, leg: WorldTour['legs'][number]) =>
+  tour.legs.find((other) => other.from === leg.from && other.to === leg.to);
 
 /** What the marker keeps of a tour just written. */
 const recordOf = (tourId: string, texts: string, tour: WorldTour) => ({
