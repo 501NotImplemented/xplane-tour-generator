@@ -1,5 +1,5 @@
 // Runs against a real SQLite database in a temporary folder.
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
@@ -122,6 +122,23 @@ describe('migrations', () => {
     const raw = new DatabaseSync(file);
     expect(userVersion(raw)).toBe(Migrations.at(-1)?.version);
     raw.close();
+  });
+
+  it('set aside a database made by a newer version and build a new one', () => {
+    openDatabase();
+    const file = path.join(directory ?? '', 'airports.sqlite');
+    database?.close();
+    const raw = new DatabaseSync(file);
+    raw.exec('PRAGMA user_version = 9999');
+    raw.close();
+    database = AirportDatabase.open(file);
+    expect(database.airportCount()).toBe(0);
+    expect(
+      readdirSync(directory ?? '').some((name) => name.startsWith('airports.sqlite.newer-')),
+    ).toBe(true);
+    const reopened = new DatabaseSync(file);
+    expect(userVersion(reopened)).toBe(Migrations.at(-1)?.version);
+    reopened.close();
   });
 });
 

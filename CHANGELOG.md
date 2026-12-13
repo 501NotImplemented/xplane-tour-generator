@@ -50,6 +50,13 @@ section becomes the notes of the GitHub release.
   card at the top of Settings says so. The settings file is now written
   through a temporary file, so a crash while saving leaves the old one
   whole.
+- While X-Plane's airports were read again (after an X-Plane update or
+  **Refresh airport database**), search, the map and planning found few
+  or no airports for minutes. They now keep the airports as they were
+  until each scenery pack is read.
+- The MCP server no longer fails to start while the app reads the
+  airports, and an airport database left by a newer version of the app
+  is set aside and built again instead of failing later.
 
 ## 0.9.8
 

@@ -52,4 +52,48 @@ describe('importAptDat', () => {
     database.finishRefresh([{ path: file, packName: options.packName, priority: 0 }]);
     expect(database.airport('UKKK')?.name).toBe('Kyiv Zhuliany');
   });
+
+  it('keeps the old airports readable while a source is imported again', async () => {
+    directory = mkdtempSync(path.join(os.tmpdir(), 'xtour-import-'));
+    database = AirportDatabase.open(path.join(directory, 'airports.sqlite'));
+    const file = path.join(directory, 'apt.dat');
+    writeFileSync(file, aptDat('Zhuliany'));
+    const source = {
+      kind: DataSourceKind.global,
+      path: file,
+      packName: 'Global Airports',
+      priority: 0,
+      sizeBytes: 1,
+      modifiedMs: 1,
+    };
+    await importAptDat(database, file, {
+      sourceKind: source.kind,
+      packName: source.packName,
+      priority: 0,
+    });
+    database.finishRefresh([{ path: file, packName: source.packName, priority: 0 }]);
+    expect(database.airportCount()).toBe(1);
+
+    // The import has already dropped the source's old rows on its own
+    // connection; readers still see the old airport until it commits.
+    const again = database.beginImport({ ...source, modifiedMs: 2 });
+    expect(database.airportCount()).toBe(1);
+    expect(database.airport('UKKK')?.name).toBe('Zhuliany');
+    expect(database.search('UKKK').map((airport) => airport.ident)).toEqual(['UKKK']);
+    again.rollback();
+    expect(database.airport('UKKK')?.name).toBe('Zhuliany');
+
+    // After the commit the new airport is there at once, before finishRefresh.
+    writeFileSync(file, aptDat('Kyiv Zhuliany'));
+    const later = new Date(Date.now() + 60_000);
+    utimesSync(file, later, later);
+    await importAptDat(database, file, {
+      sourceKind: source.kind,
+      packName: source.packName,
+      priority: 0,
+    });
+    expect(database.airportCount()).toBe(1);
+    expect(database.airport('UKKK')?.name).toBe('Kyiv Zhuliany');
+    expect(database.search('Zhuliany').map((airport) => airport.ident)).toContain('UKKK');
+  });
 });
