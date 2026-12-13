@@ -586,6 +586,7 @@ export const CommonKey = {
   toursAddBefore: 'tours.addBefore',
   toursAddAtEnd: 'tours.addAtEnd',
   toursReturnStop: 'tours.returnStop',
+  toursResultsDropped: 'tours.resultsDropped',
   toursLegs: 'tours.legs',
   toursPositioning: 'tours.positioning',
   toursPositioningHint: 'tours.positioningHint',

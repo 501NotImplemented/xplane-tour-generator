@@ -405,6 +405,8 @@
     "addBefore": "prima di {{ident}}",
     "addAtEnd": "alla fine",
     "returnStop": "ritorno a {{ident}}",
+    "resultsDropped_one": "La modifica ha scartato il risultato di {{count}} tratta volata: quella tratta non è più nella rotta.",
+    "resultsDropped_other": "La modifica ha scartato i risultati di {{count}} tratte volate: quelle tratte non sono più nella rotta.",
     "legs": "Tratte",
     "version": "Versione {{version}}",
     "edited": "modificato dopo la generazione",

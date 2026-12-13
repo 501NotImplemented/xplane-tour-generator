@@ -405,6 +405,8 @@
     "addBefore": "antes de {{ident}}",
     "addAtEnd": "al final",
     "returnStop": "de vuelta a {{ident}}",
+    "resultsDropped_one": "El cambio descartó el resultado de {{count}} tramo volado: ese tramo ya no está en la ruta.",
+    "resultsDropped_other": "El cambio descartó los resultados de {{count}} tramos volados: esos tramos ya no están en la ruta.",
     "legs": "Tramos",
     "version": "Versión {{version}}",
     "edited": "modificado después de generarse",

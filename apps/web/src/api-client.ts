@@ -900,8 +900,14 @@ export const api = {
     (await send<{ findings: readonly CheckFinding[] }>('GET', tourPath(id, ApiPath.tourCheck)))
       .findings,
 
-  editTour: async (id: string, edits: TourEdit[]): Promise<Tour> =>
-    (await send<{ tour: Tour }>('POST', tourPath(id, ApiPath.tourEdits), { edits })).tour,
+  /** The edited tour, and how many flown legs' results the edit dropped. */
+  editTour: async (
+    id: string,
+    edits: TourEdit[],
+  ): Promise<{ tour: Tour; droppedResults: number }> =>
+    send<{ tour: Tour; droppedResults: number }>('POST', tourPath(id, ApiPath.tourEdits), {
+      edits,
+    }),
 
   /** Looks up the tour's picture once; `again` asks for another photo. */
   findTourPicture: async (id: string, again = false): Promise<Tour> =>

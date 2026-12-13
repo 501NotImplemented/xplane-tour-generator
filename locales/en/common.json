@@ -395,6 +395,8 @@
     "addBefore": "before {{ident}}",
     "addAtEnd": "at the end",
     "returnStop": "back to {{ident}}",
+    "resultsDropped_one": "The edit dropped the result of {{count}} flown leg: that leg is no longer in the route.",
+    "resultsDropped_other": "The edit dropped the results of {{count}} flown legs: those legs are no longer in the route.",
     "legs": "Legs",
     "version": "Version {{version}}",
     "edited": "changed after it was generated",

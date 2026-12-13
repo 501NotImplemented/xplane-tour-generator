@@ -405,6 +405,8 @@
     "addBefore": "antes de {{ident}}",
     "addAtEnd": "no final",
     "returnStop": "de volta a {{ident}}",
+    "resultsDropped_one": "A edição descartou o resultado de {{count}} trecho voado: esse trecho não está mais na rota.",
+    "resultsDropped_other": "A edição descartou os resultados de {{count}} trechos voados: esses trechos não estão mais na rota.",
     "legs": "Trechos",
     "version": "Versão {{version}}",
     "edited": "alterado depois de gerado",

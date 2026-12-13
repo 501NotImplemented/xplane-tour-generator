@@ -79,7 +79,9 @@ Danube, castles of the Loire, up to 60 legs), all tagged `world-vfr` and
   - `save_tour` saves a candidate (by rank);
   - `save_hybrid_tour` saves a hybrid. Both always create a new tour.
 - **Edit:** `edit_tour` adds, removes, moves or replaces stops; `update_tour`
-  changes the name, date, rules, briefings and scenery.
+  changes the name, date, rules, briefings and scenery. A flown leg keeps
+  its result when an edit only moves it; when `edit_tour` reports
+  `droppedResults` above 0, tell the pilot which flown legs lost theirs.
 - **Review:** `get_route_warnings` and `check_tour` show what to look at.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
   (`lnmpln`) or a `.xtour` package (`xtour`).

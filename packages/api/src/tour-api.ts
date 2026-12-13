@@ -61,7 +61,9 @@ import {
   TourEditError,
   TourEditKind,
   alternatesNear,
-  applyEdits,
+  applyEditsWithOrigins,
+  droppedResults as countDroppedResults,
+  legOrigins,
   buildRoute,
   type GeoPoint,
   type FieldFood,
@@ -703,6 +705,11 @@ export interface FlyInResult {
 
 export interface TourResult {
   readonly tour: Tour;
+}
+
+export interface EditTourResult extends TourResult {
+  /** Flown legs whose results the edit dropped: legs it removed, split or joined. */
+  readonly droppedResults: number;
 }
 
 export interface CheckTourResult {
@@ -1650,7 +1657,12 @@ export class TourApi {
   async reverseTour(input: ReverseTourInput): Promise<TourResult> {
     const original = await this.tour(input.id);
     const at = this.now().toISOString();
-    const rerouted = this.reroute(withoutTestFlight(original), reversedRoute(original), {});
+    // Each leg flown the other way keeps its waypoints, reversed: its
+    // distance and time follow them (reversedLegExtras keeps the rest).
+    const paths = [...original.legs].reverse().map((leg) => [...leg.waypoints].reverse());
+    const rerouted = this.reroute(withoutTestFlight(original), reversedRoute(original), {
+      paths,
+    });
     const tour: Tour = {
       ...rerouted,
       id: this.newId(),
@@ -1842,23 +1854,33 @@ export class TourApi {
   }
 
   /** Adds, removes, moves or replaces stops; every figure is worked out again. */
-  async editTour(input: EditTourInput): Promise<TourResult> {
+  async editTour(input: EditTourInput): Promise<EditTourResult> {
     const added = input.edits.flatMap((edit) =>
       edit.kind === TourEditKind.add || edit.kind === TourEditKind.replace
         ? [edit.ident.toUpperCase()]
         : [],
     );
+    let droppedResults = 0;
     const tour = await this.change(input.id, (original) => {
-      let route: string[];
+      let edited: ReturnType<typeof applyEditsWithOrigins>;
       try {
-        route = applyEdits(editableIdents(original), isLoopType(original.type), input.edits);
+        edited = applyEditsWithOrigins(
+          editableIdents(original),
+          isLoopType(original.type),
+          input.edits,
+        );
       } catch (error) {
         if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
         throw error;
       }
-      return this.reroute(original, route, { added });
+      const rerouted = this.reroute(original, edited.route, {
+        added,
+        stopOrigins: edited.origins,
+      });
+      droppedResults = countDroppedResults(original.progress, rerouted.progress);
+      return rerouted;
     });
-    return { tour };
+    return { tour, droppedResults };
   }
 
   async removeTour(input: TourIdInput): Promise<RemoveTourResult> {
@@ -5277,6 +5299,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       readonly paths?: readonly (readonly GeoPoint[] | undefined)[];
       /** Fields X-Plane does not have, by the ident the route names them. */
       readonly notInXPlane?: ReadonlyMap<string, GeneratorAirport>;
+      /** Where each stop of the route was in the tour (applyEditsWithOrigins). */
+      readonly stopOrigins?: readonly (number | undefined)[];
     },
   ): Tour {
     const pool = this.options.airports.generatorPool();
@@ -5322,12 +5346,20 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       customs: tour.rules.customs === true,
       runwayNeed: performance,
     });
-    const paths = options.paths ?? keptPaths(tour.legs, route);
+    // The waypoints of the same old leg rerouteTour keeps the words of:
+    // both follow legOrigins, so a leg's path and its words stay together.
+    const pairs = route.slice(1).map((to, index) => ({ from: route[index] ?? '', to }));
+    const paths =
+      options.paths ??
+      legOrigins(tour.legs, pairs, options.stopOrigins).map((at) =>
+        at === undefined ? undefined : tour.legs[at]?.waypoints,
+      );
     const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context, paths), {
       now: this.now(),
       provenance: options.provenance ?? this.tourProvenance(),
       ...(options.plannedAt === undefined ? {} : { plannedAt: options.plannedAt }),
       ...(options.added === undefined ? {} : { added: options.added }),
+      ...(options.stopOrigins === undefined ? {} : { stopOrigins: options.stopOrigins }),
     });
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
   }
@@ -5575,27 +5607,6 @@ function timetableOrigin(lines: readonly TimetableLine[]): string | null {
   const origins = new Set(lines.map((line) => line.fromIdent));
   const [only] = origins;
   return origins.size === 1 && only !== undefined ? only : null;
-}
-
-/**
- * The waypoints of the legs of a new route: those of the tour's leg between
- * the same two airports, each old leg used once (a loop flown twice keeps
- * both its ways).
- */
-function keptPaths(
-  legs: readonly {
-    readonly from: string;
-    readonly to: string;
-    readonly waypoints: readonly GeoPoint[];
-  }[],
-  route: readonly string[],
-): (readonly GeoPoint[] | undefined)[] {
-  const byPair = new Map<string, (readonly GeoPoint[])[]>();
-  for (const leg of legs) {
-    const key = `${leg.from}>${leg.to}`;
-    byPair.set(key, [...(byPair.get(key) ?? []), leg.waypoints]);
-  }
-  return route.slice(1).map((to, index) => byPair.get(`${route[index] ?? ''}>${to}`)?.shift());
 }
 
 /**
