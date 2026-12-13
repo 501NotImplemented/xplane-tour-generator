@@ -13,7 +13,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { AircraftClassId, FlightRules, TourLimit, WaypointAction } from '@xtour/core';
-import type { LnmplnPlan, LnmplnPoint } from '@xtour/core';
+import type { LnmplnPlan, LnmplnPoint, Tour } from '@xtour/core';
 import type { TourApi } from './tour-api';
 import {
   readWorldMarker,
@@ -226,6 +226,35 @@ async function writeTexts(
   return textFingerprint(written);
 }
 
+/** Same words, whatever order the languages come in. */
+const sameTexts = (a: unknown, b: unknown): boolean => {
+  if (typeof a !== 'object' || a === null || typeof b !== 'object' || b === null) return a === b;
+  const left = a as Record<string, unknown>;
+  const right = b as Record<string, unknown>;
+  const keys = Object.keys(left);
+  return (
+    keys.length === Object.keys(right).length &&
+    keys.every((key) => sameTexts(left[key], right[key]))
+  );
+};
+
+/**
+ * Whether a saved tour already says what this version writes into it: its
+ * name, description, story and every leg's briefing.
+ */
+function holdsTexts(saved: Tour, tour: WorldTour, language: string): boolean {
+  return (
+    saved.name === inLanguage(tour.title, language).slice(0, TourLimit.maxNameLength) &&
+    saved.description ===
+      inLanguage(tour.summary, language).slice(0, TourLimit.maxDescriptionLength) &&
+    Object.keys(tour.story).every(
+      (code) => saved.briefings?.[code]?.text === inLanguage(tour.story, code),
+    ) &&
+    saved.legs.length === tour.legs.length &&
+    tour.legs.every((leg, index) => sameTexts(saved.legs[index]?.booklet, leg.briefing))
+  );
+}
+
 /** What the marker keeps of a tour just written. */
 const recordOf = (tourId: string, texts: string, tour: WorldTour) => ({
   tourId,
@@ -326,6 +355,8 @@ export interface WorldTextsRefreshed {
   readonly updated: readonly string[];
   /** Those the pilot has edited: their words are kept. */
   readonly edited: readonly string[];
+  /** Those that could not be written now (a file kept busy): tried again at the next start. */
+  readonly failed: readonly string[];
 }
 
 /** The airports of a tour, in order, as one key. */
@@ -356,38 +387,53 @@ export async function refreshWorldTourTexts(
   const marker: WorldMarker = await readWorldMarker(markerFile);
   const updated: string[] = [];
   const edited: string[] = [];
+  const failed: string[] = [];
   let changed = false;
   let byRoute: Map<string, string> | undefined;
-  for (const tour of tours) {
-    if (!marker.added.has(tour.id)) continue;
-    const record = marker.tours.get(tour.id);
-    if (record?.shipped === shippedFingerprint(tour)) continue;
-    byRoute ??= record === undefined ? await addedByRoute(api) : undefined;
-    const tourId =
-      record?.tourId ??
-      byRoute?.get(routeKey([tour.legs[0]?.from, ...tour.legs.map((leg) => leg.to)]));
-    if (tourId === undefined) continue;
-    let saved;
-    try {
-      saved = (await api.getTour({ id: tourId })).tour;
-    } catch {
-      continue; // Deleted by the pilot.
+  try {
+    for (const tour of tours) {
+      if (!marker.added.has(tour.id)) continue;
+      const record = marker.tours.get(tour.id);
+      const current = record?.shipped === shippedFingerprint(tour);
+      // Up to date, unless kept as the pilot's: a pass cut short could take
+      // the tours it had already written for edited ones.
+      if (current && record.texts !== '') continue;
+      if (record === undefined) byRoute ??= await addedByRoute(api);
+      const tourId =
+        record?.tourId ??
+        byRoute?.get(routeKey([tour.legs[0]?.from, ...tour.legs.map((leg) => leg.to)]));
+      if (tourId === undefined) continue;
+      let saved;
+      try {
+        saved = (await api.getTour({ id: tourId })).tour;
+      } catch {
+        continue; // Deleted by the pilot.
+      }
+      const holds = holdsTexts(saved, tour, language);
+      if (current && !holds) continue; // The pilot's own words, as recorded.
+      const untouched =
+        holds ||
+        (record === undefined
+          ? shippedUnchanged(saved, previous.get(tour.id))
+          : record.texts === textFingerprint(saved));
+      if (!untouched) {
+        edited.push(tour.id);
+        marker.tours.set(tour.id, { ...recordOf(tourId, '', tour) });
+        changed = true;
+        continue;
+      }
+      try {
+        const texts = await writeTexts(api, tourId, tour, language);
+        marker.tours.set(tour.id, recordOf(tourId, texts, tour));
+        changed = true;
+        if (!holds) updated.push(tour.id);
+      } catch {
+        failed.push(tour.id); // Its file busy (an antivirus scan): the next start tries again.
+      }
     }
-    const untouched =
-      record === undefined
-        ? shippedUnchanged(saved, previous.get(tour.id))
-        : record.texts === textFingerprint(saved);
-    if (!untouched) {
-      edited.push(tour.id);
-      marker.tours.set(tour.id, { ...recordOf(tourId, textFingerprint(saved), tour), texts: '' });
-      changed = true;
-      continue;
-    }
-    const texts = await writeTexts(api, tourId, tour, language);
-    marker.tours.set(tour.id, recordOf(tourId, texts, tour));
-    updated.push(tour.id);
-    changed = true;
+  } finally {
+    // Even after an error, what was written is remembered.
+    if (changed) await writeWorldMarker(markerFile, marker);
   }
-  if (changed) await writeWorldMarker(markerFile, marker);
-  return { updated, edited };
+  return { updated, edited, failed };
 }

@@ -239,6 +239,7 @@ describe('refreshWorldTourTexts', () => {
     expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
       updated: [Tour.id],
       edited: [],
+      failed: [],
     });
     const { tour } = await api.getTour({ id });
     expect(tour.name).toBe('Test Loop');
@@ -246,6 +247,7 @@ describe('refreshWorldTourTexts', () => {
     expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
       updated: [],
       edited: [],
+      failed: [],
     });
   });
 
@@ -255,6 +257,7 @@ describe('refreshWorldTourTexts', () => {
     expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
       updated: [],
       edited: [Tour.id],
+      failed: [],
     });
     expect((await api.getTour({ id })).tour.name).toBe('My Ukraine');
   });
@@ -268,8 +271,76 @@ describe('refreshWorldTourTexts', () => {
     expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', previous)).toEqual({
       updated: [Tour.id],
       edited: [],
+      failed: [],
     });
     expect((await api.getTour({ id })).tour.name).toBe('Test Loop');
+  });
+
+  it('does not take a tour a cut-short pass already wrote for an edited one', async () => {
+    const { api, marker, id } = await installed();
+    // The pass wrote the new texts but stopped before the marker; the old
+    // marker knows the tour only by id.
+    await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious);
+    await writeFile(marker, JSON.stringify({ added: [Tour.id] }), 'utf8');
+    expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
+      updated: [],
+      edited: [],
+      failed: [],
+    });
+    // Recorded as the app's own words: the next version's texts reach it.
+    const Next: WorldTour = { ...Rewritten, title: { en: 'Next Loop', uk: 'Наступне коло' } };
+    expect(await refreshWorldTourTexts(api, [Next], marker, 'en', NoPrevious)).toEqual({
+      updated: [Tour.id],
+      edited: [],
+      failed: [],
+    });
+    expect((await api.getTour({ id })).tour.name).toBe('Next Loop');
+  });
+
+  it('heals a tour wrongly kept as edited that still holds the shipped texts', async () => {
+    const { api, marker, id } = await installed();
+    await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious);
+    const saved = JSON.parse(await readFile(marker, 'utf8')) as {
+      tours: Record<string, { texts: string }>;
+    };
+    saved.tours[Tour.id] = { ...saved.tours[Tour.id], texts: '' } as { texts: string };
+    await writeFile(marker, JSON.stringify(saved), 'utf8');
+    await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious);
+    const Next: WorldTour = { ...Rewritten, title: { en: 'Next Loop', uk: 'Наступне коло' } };
+    await refreshWorldTourTexts(api, [Next], marker, 'en', NoPrevious);
+    expect((await api.getTour({ id })).tour.name).toBe('Next Loop');
+  });
+
+  it('goes on past a tour it cannot write, and remembers the rest', async () => {
+    const context = await setUp();
+    const Other: WorldTour = { ...Tour, id: 'world-vfr-other' };
+    await addBuiltInWorldTours(context.api, [Tour, Other], context.marker, 'en');
+    const busy = Object.create(context.api) as TourApi;
+    let calls = 0;
+    busy.updateTour = async (input) => {
+      calls += 1;
+      if (calls === 1) throw new Error('EPERM: operation not permitted, rename');
+      return context.api.updateTour(input);
+    };
+    const RewrittenOther: WorldTour = { ...Rewritten, id: Other.id };
+    expect(
+      await refreshWorldTourTexts(
+        busy,
+        [Rewritten, RewrittenOther],
+        context.marker,
+        'en',
+        NoPrevious,
+      ),
+    ).toEqual({ updated: [Other.id], edited: [], failed: [Tour.id] });
+    expect(
+      await refreshWorldTourTexts(
+        context.api,
+        [Rewritten, RewrittenOther],
+        context.marker,
+        'en',
+        NoPrevious,
+      ),
+    ).toEqual({ updated: [Tour.id], edited: [], failed: [] });
   });
 
   it('leaves alone a tour the pilot deleted', async () => {
@@ -278,6 +349,7 @@ describe('refreshWorldTourTexts', () => {
     expect(await refreshWorldTourTexts(api, [Rewritten], marker, 'en', NoPrevious)).toEqual({
       updated: [],
       edited: [],
+      failed: [],
     });
   });
 });
