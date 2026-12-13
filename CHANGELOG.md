@@ -4,6 +4,8 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.8
+
 ## 0.9.7
 
 - **World VFR tours** are now added to the library: in 0.9.6 they were
