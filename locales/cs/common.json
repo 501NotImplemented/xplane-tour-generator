@@ -2381,7 +2381,8 @@
     "title": "Terén podél etapy",
     "highest": "Nejvyšší terén: {{feet, number}} ft, {{distance}} NM od {{from}}.",
     "planned": "Plánovaná výška: {{feet, number}} ft.",
-    "low": "Plánovaná výška je méně než 1 000 ft nad nejvyšším terénem po cestě.",
+    "low": "Plánovaná výška je méně než 1 000 ft nad nejvyšším terénem po cestě: leťte alespoň ve {{feet, number}} ft.",
+    "below": "Plánovaná výška je pod nejvyšším terénem po cestě: stoupejte alespoň do {{feet, number}} ft, nebo vysoký terén obleťte.",
     "source": "Výšky:",
     "failed": "Terén podél etapy se nepodařilo načíst."
   },

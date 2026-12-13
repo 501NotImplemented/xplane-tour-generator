@@ -2277,7 +2277,8 @@
     "title": "Ground along the leg",
     "highest": "Highest ground: {{feet, number}} ft, {{distance}} NM from {{from}}.",
     "planned": "Planned altitude: {{feet, number}} ft.",
-    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way.",
+    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way: fly at least {{feet, number}} ft.",
+    "below": "The planned altitude is below the highest ground on the way: climb to at least {{feet, number}} ft, or fly round the high ground.",
     "source": "Heights:",
     "failed": "The ground along the leg could not be loaded."
   },

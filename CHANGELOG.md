@@ -6,6 +6,10 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.9
 
+- The ground along a leg now tells a planned altitude **below** the
+  highest ground from one only close above it, and names the lowest
+  altitude that clears it by 1,000 ft. A leg planned at 6,500 ft over
+  8,600 ft of Alps said only "less than 1,000 ft above".
 - **Fly this leg** no longer ends a flight under way without asking:
   while the aircraft taxies, flies or rolls out after landing, the dialog
   says so and starts the leg only when you tick that the flight should
