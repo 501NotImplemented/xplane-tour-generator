@@ -24,11 +24,13 @@ tours** and **Catalog**.
   with the app: at least one for every country X-Plane has an airfield
   in, and themed tours along a route or of a subject (Route 66, coast to
   coast, the Aéropostale line, the Danube, castles of the Loire or of
-  Podillia), some of them 20 to 50 legs long. Each has a briefing for
-  every leg in English and Ukrainian: the sights below, the real aviation
-  history of the places, and where to fly. A newer version of the app
-  brings newer texts to the tours you have not changed; a tour you edited
-  keeps your words. They are added once, at the first start after
+  Podillia), some of them 20 to 50 legs long. Most are loops that come
+  back to the airfield they start from by another way. Each has a briefing
+  for every leg in English and Ukrainian: the sights below, the real
+  aviation history of the places, and where to fly. A newer version of the
+  app brings newer texts and routes to the tours you have not changed (a
+  tour whose route changed is replaced; the old one goes to the trash); a
+  tour you edited, or have begun to fly, stays as it is. They are added once, at the first start after
   an update, which takes a minute: a line above the list shows how many
   are in, and the list fills as they come. A deleted one does not come
   back.
