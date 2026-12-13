@@ -32,7 +32,7 @@ const Rules = {
   languages: ['en', 'uk'],
   excludedCountries: ['RU', 'BY'],
   minLegs: 5,
-  maxLegs: 20,
+  maxLegs: 60,
   minRunwayM: 500,
   legNm: { min: 30, max: 130, hardMin: 12, hardMax: 180 },
   detour: { warn: 1.4, max: 1.7 },
