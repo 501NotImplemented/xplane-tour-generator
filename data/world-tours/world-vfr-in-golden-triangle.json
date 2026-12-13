@@ -1,0 +1,230 @@
+{
+  "id": "world-vfr-in-golden-triangle",
+  "countries": ["IN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "India: The Golden Triangle and the Royal Cities of Rajasthan",
+    "uk": "Індія: Золотий трикутник і королівські міста Раджастану"
+  },
+  "summary": {
+    "en": "Ten legs in a loop from Delhi along the Yamuna to Agra, on to Jaipur, Ranthambore and Kota, up the Chambal to Chittorgarh and Udaipur, over Kumbhalgarh to Jodhpur, and back through Nagaur, Bikaner and the painted towns of Shekhawati.",
+    "uk": "Десять етапів по колу від Делі вздовж Ямуни до Агри, далі до Джайпура, Рантхамбора й Коти, угору Чамбалом до Чітторгарха й Удайпура, через Кумбхалгарх до Джодхпура й назад через Нагаур, Біканер і розписні містечка Шекхаваті."
+  },
+  "story": {
+    "en": "The Golden Triangle of Delhi, Agra and Jaipur is India's best-known journey, and this tour flies it as the start of a ten-leg loop through the royal cities of Rajasthan. From Delhi it follows the Yamuna past Mathura to Akbar's tomb and the Taj Mahal at Agra, then turns west over the Sariska tiger reserve and the Jal Mahal to Jaipur, the pink city. South of Jaipur come the fort and jungle of Ranthambore, Kota on the Chambal and the dams of the Chambal valley, the great fort of Chittorgarh and Udaipur, the city of lakes. The route then crosses the Aravalli hills by the walls of Kumbhalgarh and the marble temple of Ranakpur to Jodhpur, and returns through the Thar to Nagaur and Bikaner, and through the painted havelis of Shekhawati to Delhi.\n\nThe region has its own place in aviation history. The tour starts and ends at Safdarjung, opened in 1929 as the Willingdon Airfield and the home of the Delhi Flying Club. At the end of December 1929 an air mail service was opened from Karachi to Delhi as an extension of the Imperial Airways route from London, and Jodhpur was among its stops. Maharaja Umaid Singh of Jodhpur, a keen pilot, founded a flying club at his aerodrome, and in the 1930s Jodhpur became a regular stop for airliners flying between Europe and Asia; his palace, Umaid Bhawan, stands just beside the airfield. Agra, Jodhpur and Bikaner are Indian Air Force stations that also take civil traffic.\n\nThe plains are flat and low, mostly below 1,500 ft, and only the Aravalli hills between Udaipur and Jodhpur rise above 3,000 ft. Fly from November to February, when the air is cool; expect haze and morning fog on the plains, and dust and strong heat later in the year. Delhi has busy controlled airspace and prohibited areas, the Taj Mahal is protected by restricted airspace, and the military fields require prior clearance and close contact with ATC.",
+    "uk": "Золотий трикутник Делі — Агра — Джайпур — найвідоміша подорож Індією, і цей тур пролітає його як початок десятиетапного кола через королівські міста Раджастану. Від Делі він іде вздовж Ямуни повз Матхуру до гробниці Акбара й Тадж-Махала в Агрі, тоді повертає на захід над тигровим заповідником Сариска й палацом Джал-Махал до Джайпура, рожевого міста. На південь від Джайпура — форт і джунглі Рантхамбора, Кота на Чамбалі й греблі долини Чамбалу, велика фортеця Чітторгарх і Удайпур, місто озер. Далі маршрут перетинає пагорби Араваллі біля мурів Кумбхалгарха й мармурового храму Ранакпура до Джодхпура і вертається через пустелю Тар до Нагаура й Біканера та через розписні хавелі Шекхаваті до Делі.\n\nЦей край має своє місце в історії авіації. Тур починається й закінчується в Сафдарджангу, відкритому 1929 року як аеродром Віллінгдон, — тут базується Делійський аероклуб. Наприкінці грудня 1929 року відкрили авіапоштову лінію з Карачі до Делі як продовження маршруту Imperial Airways з Лондона, і Джодхпур був серед її зупинок. Магараджа Джодхпура Умайд Сінгх, захоплений льотчик, заснував на своєму аеродромі аероклуб, а в 1930-х Джодхпур став постійною зупинкою для лайнерів, що літали між Європою й Азією; його палац Умайд-Бхаван стоїть просто біля летовища. Агра, Джодхпур і Біканер — станції ВПС Індії, які приймають і цивільні літаки.\n\nРівнини пласкі й низькі, здебільшого нижче 1500 футів, і лише пагорби Араваллі між Удайпуром і Джодхпуром здіймаються вище 3000 футів. Літайте з листопада по лютий, коли повітря прохолодне; на рівнинах чекайте серпанку й ранкового туману, а пізніше в році — пилу й сильної спеки. Над Делі — завантажений контрольований простір і заборонені зони, Тадж-Махал захищає зона обмежень, а на військові аеродроми потрібен попередній дозвіл і тісний зв'язок із диспетчером."
+  },
+  "legs": [
+    {
+      "from": "VIDD",
+      "to": "VIAG",
+      "via": [
+        {
+          "name": { "en": "Qutub Minar", "uk": "Кутб-Мінар" },
+          "lat": 28.5245,
+          "lon": 77.1855
+        },
+        {
+          "name": { "en": "Mathura on the Yamuna", "uk": "Матхура на Ямуні" },
+          "lat": 27.4924,
+          "lon": 77.6737
+        },
+        {
+          "name": { "en": "Akbar's Tomb, Sikandra", "uk": "Гробниця Акбара, Сікандра" },
+          "lat": 27.2206,
+          "lon": 77.9505
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Down the Yamuna to Agra.** Safdarjung lies in the heart of New Delhi beside the 18th-century tomb that gave it its name. Just south stands the Qutub Minar, a fluted sandstone tower about 240 ft tall begun around 1200, part of a UNESCO World Heritage Site. Beyond the city the route follows the Yamuna across the flat Ganges plain to Mathura, revered as the birthplace of Krishna, with the temple town of Vrindavan just upstream. Near Agra, at Sikandra, lies the tomb of the Mughal emperor Akbar in a large walled garden, completed in 1613. Agra itself holds the Taj Mahal and the red walls of Agra Fort on the river bank.\n\n*Navigation:* depart Safdarjung inside Delhi's busy controlled airspace and leave to the south past the Qutub Minar as ATC permits. Follow the Yamuna and the Agra highway south-east at 2,500 ft, at least 1,500 ft above the towns. Agra is an Indian Air Force station, long associated with parachute training, with a 2,875 m paved runway; the Taj Mahal lies inside restricted airspace, so view it only from where ATC allows.",
+        "uk": "**Етап 1 — Униз Ямуною до Агри.** Сафдарджанг лежить у серці Нью-Делі поруч із гробницею XVIII століття, що дала йому назву. Трохи на південь стоїть Кутб-Мінар — рифлена вежа з пісковику заввишки близько 240 футів, яку почали будувати близько 1200 року, частина об'єкта Світової спадщини ЮНЕСКО. За містом маршрут іде вздовж Ямуни над пласкою Гангською рівниною до Матхури, яку шанують як місце народження Крішни, а трохи вище за течією лежить храмове містечко Вріндаван. Біля Агри, в Сікандрі, — гробниця могольського падишаха Акбара у великому обнесеному стіною саду, завершена 1613 року. У самій Агрі — Тадж-Махал і червоні мури Агрського форту на березі річки.\n\n*Навігація:* вилітайте з Сафдарджанга в завантаженому контрольованому просторі Делі й виходьте на південь повз Кутб-Мінар, як дозволить диспетчер. Ідіть уздовж Ямуни й траси на Агру на південний схід на висоті 2500 футів, щонайменше 1500 футів над містами. Агра — станція ВПС Індії, здавна пов'язана з парашутною підготовкою, бетонна смуга 2875 м; Тадж-Махал лежить у зоні обмежень, тож оглядайте його лише звідти, звідки дозволить диспетчер."
+      }
+    },
+    {
+      "from": "VIAG",
+      "to": "VIJP",
+      "via": [
+        {
+          "name": { "en": "Sariska Tiger Reserve", "uk": "Тигровий заповідник Сариска" },
+          "lat": 27.3175,
+          "lon": 76.4369,
+          "q": "Q2572177"
+        },
+        {
+          "name": { "en": "Jal Mahal", "uk": "Джал-Махал" },
+          "lat": 26.9533,
+          "lon": 75.8461,
+          "q": "Q2757538"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Sariska and the pink city.** West of Agra the plain of Bharatpur gives way to the first ridges of the Aravalli, the oldest mountain range of India, worn down to rocky hills covered in dry forest. Among them lies the Sariska Tiger Reserve, once a hunting ground of the rulers of Alwar; tigers were brought back here from Ranthambore after they had disappeared. On the last ridge before Jaipur stand the walls of Nahargarh and Amber, and below them the Jal Mahal, a palace that seems to float in the Man Sagar lake. Jaipur, founded in 1727 by Sawai Jai Singh II, is laid out in a grid of broad streets in pink-washed stone.\n\n*Navigation:* depart Agra to the west and fly over the plain to the hills of Sariska at 3,000 ft; the ridges rise to about 2,500 ft. Continue west-south-west to the Jal Mahal on the northern edge of Jaipur and contact Jaipur approach early. Jaipur airport, at Sanganer south of the city, has a 3,401 m paved runway.",
+        "uk": "**Етап 2 — Сариска й рожеве місто.** На захід від Агри рівнина Бхаратпура поступається першим гребеням Араваллі — найдавнішого гірського пасма Індії, стертого до скелястих пагорбів, укритих сухим лісом. Серед них лежить тигровий заповідник Сариска, колись мисливські угіддя правителів Алвара; тигрів сюди повернули з Рантхамбора після того, як вони тут зникли. На останньому гребені перед Джайпуром стоять мури Нахаргарха й Амбера, а під ними — Джал-Махал, палац, що ніби пливе озером Ман-Сагар. Джайпур, заснований 1727 року Саваї Джай Сінгхом II, розпланований сіткою широких вулиць із рожевого каменю.\n\n*Навігація:* вилітайте з Агри на захід і летіть над рівниною до пагорбів Сариски на висоті 3000 футів; гребені сягають близько 2500 футів. Далі тримайте курс на захід-південний захід до Джал-Махалу на північному краю Джайпура й завчасно зв'яжіться з підходом Джайпура. Аеропорт Джайпура в Санганері, на південь від міста, має бетонну смугу 3401 м."
+      }
+    },
+    {
+      "from": "VIJP",
+      "to": "VIKO",
+      "via": [
+        {
+          "name": { "en": "Ranthambore National Park", "uk": "Національний парк Рантхамбор" },
+          "lat": 26.0173,
+          "lon": 76.5026,
+          "q": "Q1466242"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Ranthambore and the Chambal.** South-east of Jaipur the route crosses farmland and the dry bed of the Banas river to the hills of Ranthambore, where the Aravalli meet the Vindhya plateau. The fort of Ranthambore, whose history goes back about a thousand years, crowns a flat-topped hill above the forest and is one of the hill forts of Rajasthan on the UNESCO list. Around it lies the national park, a former hunting reserve of the maharajas of Jaipur and today one of the best places in India to see wild tigers, with lakes and ruined pavilions in the jungle. Farther south the Chambal river cuts through the plateau to Kota, an old princely city on its bank.\n\n*Navigation:* fly south-east from Jaipur at 3,000 ft to Ranthambore and circle the fort at a respectful distance; do not fly low over the park. Then follow the hills and the Chambal south-west to Kota. Kota airport lies inside the city with a 1,225 m paved runway; keep at least 1,500 ft above the town until you join the circuit.",
+        "uk": "**Етап 3 — Рантхамбор і Чамбал.** На південний схід від Джайпура маршрут перетинає поля й сухе русло річки Банас до пагорбів Рантхамбора, де Араваллі сходяться з плато Віндх'я. Фортеця Рантхамбор, історія якої сягає близько тисячі років, вінчає пласковерхий пагорб над лісом і входить до списку ЮНЕСКО серед гірських фортець Раджастану. Довкола неї лежить національний парк — колишні мисливські угіддя магараджів Джайпура, а нині одне з найкращих місць Індії, щоб побачити диких тигрів, з озерами й зруйнованими павільйонами в джунглях. Далі на південь річка Чамбал прорізає плато до Коти, старого князівського міста на її березі.\n\n*Навігація:* летіть від Джайпура на південний схід на висоті 3000 футів до Рантхамбора й обійдіть фортецю на шанобливій відстані; не знижуйтеся над парком. Далі вздовж пагорбів і Чамбалу на південний захід до Коти. Аеропорт Коти — в самому місті, бетонна смуга 1225 м; тримайтеся щонайменше 1500 футів над містом, доки не ввійдете в коло."
+      }
+    },
+    {
+      "from": "VIKO",
+      "to": "VAUD",
+      "via": [
+        {
+          "name": { "en": "Gandhi Sagar Dam", "uk": "Гребля Ганді-Сагар" },
+          "lat": 24.7067,
+          "lon": 75.5533,
+          "q": "Q1493374"
+        },
+        {
+          "name": { "en": "Chittorgarh Fort", "uk": "Фортеця Чітторгарх" },
+          "lat": 24.8867,
+          "lon": 74.6466
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Up the Chambal to Chittorgarh.** From Kota the route follows the Chambal upstream through its gorge, past the dams that hold the river in a chain of reservoirs: Kota Barrage, Jawahar Sagar, Rana Pratap Sagar and, just across the border of Madhya Pradesh, Gandhi Sagar, the first and largest of them, completed in 1960. West of the gorge the land opens into the plateau of Mewar. On a long rocky hill above the town stands Chittorgarh, one of the largest forts in India and the old capital of Mewar, with palaces, temples and the 15th-century Tower of Victory, the Vijaya Stambha. The last stretch crosses farmland and low hills to Udaipur.\n\n*Navigation:* follow the Chambal south from Kota at 3,000 ft, at least 1,500 ft above the towns, to the Gandhi Sagar dam, then turn west over the plateau to Chittorgarh and on west-south-west to Udaipur. Udaipur's Maharana Pratap airport at Dabok, east of the city, has a 2,736 m paved runway; hills surround the city to the west.",
+        "uk": "**Етап 4 — Угору Чамбалом до Чітторгарха.** Від Коти маршрут іде вгору Чамбалом через його ущелину повз греблі, що тримають річку ланцюгом водосховищ: Котську, Джавахар-Сагар, Рана-Пратап-Сагар і, трохи за межею штату Мадх'я-Прадеш, Ганді-Сагар — першу й найбільшу з них, завершену 1960 року. На захід від ущелини відкривається плато Мевар. На довгому скелястому пагорбі над містом стоїть Чітторгарх — одна з найбільших фортець Індії й давня столиця Мевара, з палацами, храмами й Вежею перемоги XV століття, Віджая-Стамбха. Остання ділянка перетинає поля й невисокі пагорби до Удайпура.\n\n*Навігація:* ідіть уздовж Чамбалу на південь від Коти на висоті 3000 футів, щонайменше 1500 футів над містами, до греблі Ганді-Сагар, тоді поверніть на захід над плато до Чітторгарха й далі на захід-південний захід до Удайпура. Аеропорт імені Махарани Пратапа в Дабоку, на схід від міста, має бетонну смугу 2736 м; на заході місто оточують пагорби."
+      }
+    },
+    {
+      "from": "VAUD",
+      "to": "VA38",
+      "via": [
+        {
+          "name": { "en": "Kumbhalgarh Fort", "uk": "Фортеця Кумбхалгарх" },
+          "lat": 25.1486,
+          "lon": 73.587
+        },
+        {
+          "name": { "en": "Ranakpur Jain Temple", "uk": "Джайнський храм Ранакпур" },
+          "lat": 25.1159,
+          "lon": 73.473
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Udaipur, Kumbhalgarh and Ranakpur.** Udaipur, founded in the 16th century by the rulers of Mewar, spreads around Lake Pichola, with the City Palace on its eastern shore and the white Lake Palace on an island. North of the city the route climbs into the highest part of the Aravalli. On a ridge stands Kumbhalgarh, built in the 15th century by Rana Kumbha, whose walls, wide enough for horsemen, snake for many miles over the hills; it is another of the UNESCO hill forts of Rajasthan. In a forested valley just below lies Ranakpur, a 15th-century Jain temple of white marble famous for its hundreds of carved pillars. West of the hills the land drops to the plain of Sirohi.\n\n*Navigation:* depart Udaipur north-west and climb to 5,500 ft before the hills; the ridges around Kumbhalgarh rise above 3,500 ft. Pass the fort and the temple, then descend west to Sirohi. The airfield of Sirohi has a 1,763 m paved runway on the plain below the hills.",
+        "uk": "**Етап 5 — Удайпур, Кумбхалгарх і Ранакпур.** Удайпур, заснований у XVI столітті правителями Мевара, розкинувся довкола озера Пічола з Міським палацом на східному березі й білим Озерним палацом на острові. На північ від міста маршрут піднімається в найвищу частину Араваллі. На гребені стоїть Кумбхалгарх, збудований у XV столітті Раною Кумбхою; його мури, такі широкі, що ними могли проїхати вершники, звиваються на багато миль пагорбами. Це ще одна з гірських фортець Раджастану в списку ЮНЕСКО. У лісистій долині трохи нижче лежить Ранакпур — джайнський храм XV століття з білого мармуру, відомий сотнями різьблених колон. На захід від пагорбів земля спускається до рівнини Сірохі.\n\n*Навігація:* вилітайте з Удайпура на північний захід і наберіть 5500 футів до пагорбів; гребені біля Кумбхалгарха вищі за 3500 футів. Пройдіть фортецю й храм, тоді знижуйтеся на захід до Сірохі. Аеродром Сірохі має бетонну смугу 1763 м на рівнині під пагорбами."
+      }
+    },
+    {
+      "from": "VA38",
+      "to": "VIJO",
+      "via": [
+        {
+          "name": { "en": "Pali", "uk": "Пали" },
+          "lat": 25.7711,
+          "lon": 73.3234
+        },
+        {
+          "name": { "en": "Umaid Bhawan Palace", "uk": "Палац Умайд-Бхаван" },
+          "lat": 26.2808,
+          "lon": 73.0476
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Along the Aravalli to Jodhpur.** North of Sirohi the route follows the western foot of the Aravalli across the dry plain of Marwar, crossed by the sandy beds of streams that flow to the Luni river and dotted with villages, wells and small reservoirs. Pali is a busy market and textile town on this plain. As the route approaches Jodhpur the land turns into the edge of the Thar Desert, and on a hill south-east of the city rises Umaid Bhawan Palace, built for Maharaja Umaid Singh and completed in 1943, its sandstone dome visible from far away. Across the city Mehrangarh fort stands on its cliff above the blue houses of the old town.\n\n*Navigation:* fly north along the foot of the hills at 3,000 ft to Pali, staying at least 1,500 ft above the town, then continue north-west to Jodhpur. Umaid Bhawan Palace lies right beside the approach. Jodhpur is an Indian Air Force station with a 2,747 m paved runway; obtain clearance and follow ATC closely.",
+        "uk": "**Етап 6 — Уздовж Араваллі до Джодхпура.** На північ від Сірохі маршрут іде вздовж західного підніжжя Араваллі над сухою рівниною Марвара, порізаною піщаними руслами струмків, що течуть до річки Луні, і поцяткованою селами, колодязями й невеликими водоймами. Пали — жваве торгове й текстильне місто на цій рівнині. Ближче до Джодхпура земля переходить у край пустелі Тар, і на пагорбі на південний схід від міста постає палац Умайд-Бхаван, збудований для магараджі Умайд Сінгха й завершений 1943 року; його купол із пісковику видно здалеку. По той бік міста фортеця Мехрангарх стоїть на своїй скелі над синіми будинками старого міста.\n\n*Навігація:* летіть на північ уздовж підніжжя пагорбів на висоті 3000 футів до Пали, щонайменше 1500 футів над містом, далі на північний захід до Джодхпура. Палац Умайд-Бхаван — просто біля траєкторії заходу. Джодхпур — станція ВПС Індії з бетонною смугою 2747 м; отримайте дозвіл і чітко виконуйте вказівки диспетчера."
+      }
+    },
+    {
+      "from": "VIJO",
+      "to": "VI73",
+      "via": [
+        {
+          "name": { "en": "Mandore Gardens", "uk": "Сади Мандора" },
+          "lat": 26.3538,
+          "lon": 73.0335
+        },
+        {
+          "name": { "en": "Ahhichatragarh, Nagaur", "uk": "Аххічатрагарх, Нагаур" },
+          "lat": 27.2025,
+          "lon": 73.7339
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Mandore and the fort of Nagaur.** Just north of Jodhpur lies Mandore, the capital of Marwar before Rao Jodha founded Jodhpur in 1459; in its gardens stand the temple-like cenotaphs of the later rulers in red sandstone. Beyond it the route heads north-east over the Thar, a land of sand ridges, thorn scrub, fields of millet and villages of flat-roofed houses gathered round their wells. Nagaur is an old caravan town with a large fort, Ahhichatragarh, whose walls enclose palaces with painted rooms and gardens; every winter the town holds one of the largest cattle and camel fairs of Rajasthan on the open ground outside its walls.\n\n*Navigation:* depart Jodhpur north past Mandore as ATC directs, then hold north-east across the desert to Nagaur at 2,500 ft; there are few landmarks, so keep track of the roads and the railway. The airfield of Nagaur lies just west of the fort with a 1,175 m paved runway; expect heat and dust in the afternoon.",
+        "uk": "**Етап 7 — Мандор і фортеця Нагаура.** Трохи на північ від Джодхпура лежить Мандор — столиця Марвара до того, як Рао Джодха 1459 року заснував Джодхпур; у його садах стоять схожі на храми кенотафи пізніших правителів із червоного пісковику. За ним маршрут іде на північний схід над Таром — краєм піщаних гряд, колючих чагарників, просяних полів і сіл із пласкими дахами, що тулляться до своїх колодязів. Нагаур — старе караванне місто з великою фортецею Аххічатрагарх, мури якої оточують палаци з розписаними кімнатами й сади; щозими за його мурами відбувається один із найбільших у Раджастані ярмарків худоби й верблюдів.\n\n*Навігація:* вилітайте з Джодхпура на північ повз Мандор за вказівками диспетчера, тоді тримайте курс на північний схід над пустелею до Нагаура на висоті 2500 футів; орієнтирів мало, тож стежте за дорогами й залізницею. Аеродром Нагаура — трохи на захід від фортеці, бетонна смуга 1175 м; після полудня чекайте спеки й пилу."
+      }
+    },
+    {
+      "from": "VI73",
+      "to": "VIBK",
+      "via": [
+        {
+          "name": { "en": "Karni Mata Temple, Deshnoke", "uk": "Храм Карні Мати, Дешноке" },
+          "lat": 27.7904,
+          "lon": 73.3412
+        },
+        {
+          "name": { "en": "Junagarh Fort, Bikaner", "uk": "Фортеця Джунагарх, Біканер" },
+          "lat": 28.0222,
+          "lon": 73.3183
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Deshnoke and Bikaner.** North of Nagaur the desert grows emptier, with long sand ridges, scattered khejri trees and camel herds. At Deshnoke stands the temple of Karni Mata, known for the thousands of rats that live in it and are revered there. Bikaner, founded in 1488 by Rao Bika, grew rich on the caravan trade across the Thar. In its centre rises Junagarh Fort, built at the end of the 16th century on the flat plain rather than on a hill, with lavish palaces inside its walls; outside the city lie a camel research farm and the red sandstone cenotaphs of the rulers.\n\n*Navigation:* fly north-west from Nagaur at 2,500 ft to Deshnoke, then follow the road north to Bikaner, staying at least 1,500 ft above the city. Bikaner's airport is at Nal, west of the city, an Indian Air Force station with a 2,768 m paved runway; obtain clearance in advance. Areas farther west towards the border are closed to civil flying.",
+        "uk": "**Етап 8 — Дешноке й Біканер.** На північ від Нагаура пустеля стає порожнішою — довгі піщані гряди, поодинокі дерева кхеджрі й стада верблюдів. У Дешноке стоїть храм Карні Мати, відомий тисячами щурів, які в ньому живуть і яких там шанують. Біканер, заснований 1488 року Рао Бікою, розбагатів на караванній торгівлі через Тар. У його центрі здіймається фортеця Джунагарх, збудована наприкінці XVI століття на пласкій рівнині, а не на пагорбі, з розкішними палацами за мурами; за містом лежать дослідна верблюжа ферма й кенотафи правителів із червоного пісковику.\n\n*Навігація:* летіть від Нагаура на північний захід на висоті 2500 футів до Дешноке, тоді вздовж дороги на північ до Біканера, щонайменше 1500 футів над містом. Аеропорт Біканера — у Налі, на захід від міста; це станція ВПС Індії з бетонною смугою 2768 м, дозвіл потрібен заздалегідь. Райони західніше, ближче до кордону, закриті для цивільних польотів."
+      }
+    },
+    {
+      "from": "VIBK",
+      "to": "VI69",
+      "via": [
+        {
+          "name": { "en": "Fatehpur, Shekhawati", "uk": "Фатехпур, Шекхаваті" },
+          "lat": 27.9925,
+          "lon": 74.9567
+        },
+        {
+          "name": { "en": "Mandawa", "uk": "Мандава" },
+          "lat": 28.0554,
+          "lon": 75.149
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The painted towns of Shekhawati.** East of Bikaner the route crosses a long stretch of sandy desert with small villages, fields that turn green only after the monsoon, and the occasional line of the canal and railway. Then it reaches Shekhawati, the home region of the Marwari merchant families who made their fortunes in trade across India in the 18th, 19th and early 20th centuries. They covered their havelis, temples and wells in Fatehpur, Mandawa, Jhunjhunu and the towns around with wall paintings, from gods and legends to trains and early motor cars, which have made the region known as an open-air art gallery. Mandawa's small fort rises above the town.\n\n*Navigation:* fly east from Nal at 2,500 ft over the desert; landmarks are sparse until Fatehpur, so use the roads and the railway. From Fatehpur continue east to Mandawa and Jhunjhunu, at least 1,500 ft above the towns. The airfield of Jhunjhunu lies south of the town with a 1,390 m paved runway.",
+        "uk": "**Етап 9 — Розписні містечка Шекхаваті.** На схід від Біканера маршрут перетинає довгу смугу піщаної пустелі з невеликими селами, полями, що зеленіють лише після мусону, і рідкими лініями каналу та залізниці. Тоді він виходить до Шекхаваті — батьківщини купецьких родин марварі, які в XVIII, XIX і на початку XX століття розбагатіли на торгівлі по всій Індії. Свої хавелі, храми й колодязі у Фатехпурі, Мандаві, Джунджхуну й сусідніх містечках вони вкрили настінними розписами — від богів і легенд до потягів і перших автомобілів, — завдяки яким край називають мистецькою галереєю просто неба. Над Мандавою височіє невеликий форт.\n\n*Навігація:* летіть від Налу на схід на висоті 2500 футів над пустелею; до Фатехпура орієнтирів мало, тож користуйтеся дорогами й залізницею. Від Фатехпура тримайте курс на схід до Мандави й Джунджхуну, щонайменше 1500 футів над містечками. Аеродром Джунджхуну — на південь від міста, бетонна смуга 1390 м."
+      }
+    },
+    {
+      "from": "VI69",
+      "to": "VIDD",
+      "via": [
+        {
+          "name": { "en": "Neemrana Fort", "uk": "Фортеця Німрана" },
+          "lat": 27.9886,
+          "lon": 76.3858
+        },
+        {
+          "name": { "en": "Sultanpur National Park", "uk": "Національний парк Султанпур" },
+          "lat": 28.4623,
+          "lon": 76.8899,
+          "q": "Q2985097"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Neemrana and back to Delhi.** East of Jhunjhunu the route crosses the northern spurs of the Aravalli, low rocky ridges with old hilltop forts and mining scars, and comes down to the plain at Neemrana. Its 15th-century fort, built in terraces down a hillside, has been restored as a heritage hotel. North-east of it the land fills with farms, highways and fast-growing towns on the approach to the capital. Sultanpur National Park, a small lake and wetland west of Gurgaon, is a winter home for migrant waterbirds. The last miles cross the southern edge of Delhi to Safdarjung, where the loop began.\n\n*Navigation:* fly east from Jhunjhunu at 3,000 ft over the ridges to Neemrana, then north-east to Sultanpur. Contact Delhi early: the area is under the control zone of Indira Gandhi International, and ATC will give you the route to Safdarjung. Avoid the prohibited areas over central Delhi. Safdarjung has a 1,373 m paved runway in the middle of the city.",
+        "uk": "**Етап 10 — Німрана й назад до Делі.** На схід від Джунджхуну маршрут перетинає північні відроги Араваллі — низькі скелясті гребені зі старими фортами на вершинах і слідами кар'єрів — і спускається до рівнини біля Німрани. Її фортецю XV століття, збудовану терасами вниз по схилу, відновили як готель-пам'ятку. На північний схід від неї на підступах до столиці земля заповнюється фермами, автострадами й містами, що швидко ростуть. Національний парк Султанпур — невелике озеро з болотами на захід від Гургаона — зимівля перелітних водоплавних птахів. Останні милі перетинають південний край Делі до Сафдарджанга, де коло почалося.\n\n*Навігація:* летіть від Джунджхуну на схід на висоті 3000 футів над гребенями до Німрани, тоді на північний схід до Султанпура. Зв'яжіться з Делі завчасно: район лежить під контрольованою зоною аеропорту імені Індіри Ганді, і диспетчер дасть вам маршрут до Сафдарджанга. Обходьте заборонені зони над центром Делі. Сафдарджанг має бетонну смугу 1373 м посеред міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://api.parliament.uk/historic-hansard/commons/1929/dec/23/air-services-karachi-delhi-calcutta",
+    "https://www.nzsgb.org.uk/air-external-eastern-easternroute/"
+  ]
+}

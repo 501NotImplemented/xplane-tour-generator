@@ -1,0 +1,357 @@
+{
+  "id": "world-vfr-br-coast",
+  "countries": ["BR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Brazil: The Atlantic Coast from Paraty to Recife",
+    "uk": "Бразилія: атлантичне узбережжя від Парати до Ресіфі"
+  },
+  "summary": {
+    "en": "Fifteen legs up the Atlantic coast from Paraty past Rio, Vitória, Porto Seguro and Salvador to Recife, on the route of the 1922 South Atlantic crossing and the Aéropostale mail line, with the Zeppelin hangar at Santa Cruz and the Zeppelin tower at Recife.",
+    "uk": "П'ятнадцять етапів уздовж Атлантики від Парати повз Ріо, Віторію, Порту-Сегуру й Салвадор до Ресіфі — шляхом першого перельоту через Південну Атлантику 1922 року й поштової лінії «Аеропосталь», з ангаром цепелінів у Санта-Крус і щоглою цепелінів у Ресіфі."
+  },
+  "story": {
+    "en": "This tour follows about 1,250 NM of the Brazilian coast in fifteen legs, from the colonial port of Paraty to Recife: the beaches and mountains of Rio de Janeiro, the lagoons and capes beyond it, the cocoa coast of Bahia, the old capital Salvador and the reefs of the north-east. It is also one of the historic air routes of South America.\n\nIn 1922 the Portuguese naval aviators Gago Coutinho and Sacadura Cabral made the first aerial crossing of the South Atlantic, from Lisbon to Rio de Janeiro. After reaching Fernando de Noronha and Recife in June, they flew their Fairey III seaplane *Santa Cruz* down this coast with stops at Salvador, Porto Seguro and Vitória, and alighted in Guanabara Bay on 17 June 1922. You fly their last stages in reverse.\n\nA few years later the French Aéropostale company built its mail line from Natal to Buenos Aires along the same shore, with airfields at places such as Recife, Maceió, Salvador, Caravelas, Vitória and Rio; from 1930 its mail crossed the ocean from Africa to Natal. In the 1930s the German Zeppelin service to South America made Recife its first landfall: the *Graf Zeppelin* arrived there on 22 May 1930, and the mooring tower at Jiquiá still stands. For the airships, the Zeppelin company built a huge hangar at Santa Cruz, west of Rio, which the *Graf Zeppelin* and the *Hindenburg* used until the service ended in 1938; it now stands at an air force base. You pass both.\n\nRio, Salvador and Recife have busy controlled airspace, and much of the route lies over beaches and the sea's edge: keep within gliding distance of the shore and plan for afternoon sea breezes. Each briefing gives a suggested altitude, at least 1,500 ft above the towns.",
+    "uk": "Цей тур проходить близько 1250 морських миль бразильського узбережжя за п'ятнадцять етапів, від колоніального порту Парати до Ресіфі: пляжі й гори Ріо-де-Жанейро, лагуни й миси за ним, какаове узбережжя Баїї, давня столиця Салвадор і рифи північного сходу. Це й один з історичних повітряних шляхів Південної Америки.\n\n1922 року португальські морські льотчики Гагу Коутінью й Сакадура Кабрал уперше перелетіли через Південну Атлантику — з Лісабона до Ріо-де-Жанейро. Діставшись у червні Фернанду-ді-Норонья й Ресіфі, вони пролетіли на гідролітаку Fairey III *Santa Cruz* уздовж цього узбережжя з посадками в Салвадорі, Порту-Сегуру й Віторії і 17 червня 1922 року сіли в затоці Гуанабара. Ви пройдете їхні останні етапи у зворотному напрямку.\n\nЗа кілька років французька компанія «Аеропосталь» проклала вздовж цього ж берега поштову лінію від Наталя до Буенос-Айреса з аеродромами, зокрема, в Ресіфі, Масейо, Салвадорі, Каравеласі, Віторії та Ріо; з 1930 року її пошта перетинала океан з Африки до Наталя. У 1930-х німецьке сполучення цепелінами з Південною Америкою мало першу зупинку в Ресіфі: *Graf Zeppelin* прибув туди 22 травня 1930 року, і щогла для причалювання в Жикіа стоїть досі. Для дирижаблів компанія Zeppelin збудувала величезний ангар у Санта-Крус на захід від Ріо; ним користувалися *Graf Zeppelin* і *Hindenburg*, доки сполучення не припинилося 1938 року, а тепер він стоїть на авіабазі. Ви пролетите повз обидва.\n\nНад Ріо, Салвадором і Ресіфі щільний контрольований простір, а більша частина маршруту проходить над пляжами й краєм моря: тримайтеся в межах планування до берега й враховуйте пообідній морський бриз. У кожному брифінгу вказано рекомендовану висоту, щонайменше 1500 футів над містами."
+  },
+  "legs": [
+    {
+      "from": "SDTK",
+      "to": "SBJR",
+      "via": [
+        {
+          "name": { "en": "Restinga da Marambaia", "uk": "Рестинга-да-Марамбая" },
+          "lat": -23.065,
+          "lon": -43.8
+        },
+        {
+          "name": { "en": "Zeppelin hangar, Santa Cruz", "uk": "Ангар цепелінів, Санта-Крус" },
+          "lat": -22.9276,
+          "lon": -43.7135
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Paraty, Marambaia and the Zeppelin hangar.** Paraty, a colonial port of white houses and cobbled streets, once shipped the gold of Minas Gerais to Rio. East of it the green mountains of the Serra do Mar drop into the Bay of Ilha Grande, with the big island to the south. The Restinga da Marambaia, a sandbar some 40 km long, then closes off Sepetiba Bay. Beyond it, at Santa Cruz, stands the great airship hangar built by the Zeppelin company in the 1930s, about 270 m long, for the *Graf Zeppelin* and the *Hindenburg*.\n\n*Navigation:* fly east along the bay at 2,000 ft, keeping the mountains to the left, then follow the sandbar. Santa Cruz is an air force base: view the hangar from outside its zone unless cleared. Continue east to Jacarepaguá, inside the Rio terminal area; its paved runway is about 900 m, with rocky peaks to the north.",
+        "uk": "**Етап 1 — Парати, Марамбая й ангар цепелінів.** Парати — колоніальний порт білих будинків і бруківки, звідки колись вивозили до Ріо золото Мінас-Жерайса. На схід від нього зелені гори Серра-ду-Мар спускаються до затоки Ілья-Гранді з великим островом на півдні. Далі Рестинга-да-Марамбая, піщана коса завдовжки близько 40 км, відгороджує затоку Сепетіба. За нею, у Санта-Крус, стоїть величезний ангар для дирижаблів, збудований компанією Zeppelin у 1930-х: близько 270 м завдовжки, для *Graf Zeppelin* і *Hindenburg*.\n\n*Навігація:* летіть на схід уздовж затоки на 2000 футах, тримаючи гори ліворуч, тоді вздовж коси. Санта-Крус — авіабаза: дивіться на ангар ззовні її зони, якщо не маєте дозволу. Далі на схід до Жакарепагуа в термінальному районі Ріо; смуга з твердим покриттям близько 900 м, на півночі скелясті вершини."
+      }
+    },
+    {
+      "from": "SBJR",
+      "to": "SDMC",
+      "via": [
+        {
+          "name": { "en": "Sugarloaf Mountain", "uk": "Гора Цукрова Голова" },
+          "lat": -22.9486,
+          "lon": -43.1566
+        },
+        {
+          "name": {
+            "en": "Niterói Contemporary Art Museum",
+            "uk": "Музей сучасного мистецтва Нітерой"
+          },
+          "lat": -22.9078,
+          "lon": -43.1257
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Rio de Janeiro and Guanabara Bay.** East of Jacarepaguá the coast runs past São Conrado, Ipanema and Copacabana under the granite peaks of Tijuca, with Christ the Redeemer on Corcovado. Sugarloaf Mountain guards the entrance of Guanabara Bay, where Gago Coutinho and Sacadura Cabral alighted on 17 June 1922 at the end of their South Atlantic crossing. Just inside the bay lies Santos Dumont airport, built on reclaimed land and named after the Brazilian aviation pioneer. Across the water, Oscar Niemeyer's saucer-shaped museum in Niterói sits on a headland.\n\n*Navigation:* follow the published VFR route along the beaches at the altitude ATC gives you, passing Sugarloaf and crossing the bay mouth to Niterói. Keep clear of Santos Dumont's approach. Then east along the lagoons to Maricá, a paved runway of about 1,200 m near the coast.",
+        "uk": "**Етап 2 — Ріо-де-Жанейро й затока Гуанабара.** На схід від Жакарепагуа берег проходить повз Сан-Конраду, Іпанему й Копакабану під гранітними вершинами Тіжуки з Христом-Спасителем на Корковаду. Гора Цукрова Голова стереже вхід до затоки Гуанабара, де 17 червня 1922 року сіли на воду Гагу Коутінью й Сакадура Кабрал, завершивши переліт через Південну Атлантику. Одразу всередині затоки — аеропорт Сантус-Дюмон на намивній землі, названий на честь бразильського піонера авіації. За водою на мисі в Нітерої — схожий на летючу тарілку музей Оскара Німейєра.\n\n*Навігація:* ідіть опублікованим ПВП-маршрутом уздовж пляжів на висоті, яку дасть диспетчер, повз Цукрову Голову й через вхід до затоки до Нітероя. Тримайтеся осторонь заходу на Сантус-Дюмон. Далі на схід уздовж лагун до Марики: смуга з твердим покриттям близько 1200 м біля узбережжя."
+      }
+    },
+    {
+      "from": "SDMC",
+      "to": "SBBZ",
+      "via": [
+        {
+          "name": { "en": "Saquarema", "uk": "Сакуарема" },
+          "lat": -22.936,
+          "lon": -42.497
+        },
+        {
+          "name": { "en": "Arraial do Cabo", "uk": "Аррайал-ду-Кабу" },
+          "lat": -22.97,
+          "lon": -42.02
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Lagoons and Cabo Frio.** East of Rio the coast becomes a line of long beaches backed by lagoons. Saquarema, with its white church on a rocky point, is known for its surf. Behind the beaches lies the lagoon of Araruama, a large salt-water lagoon with old salt pans along its shore. At Arraial do Cabo and Cabo Frio the coastline turns sharply north; cold water rising from the deep makes the sea here unusually clear. Búzios, on its peninsula of small bays, became a well-known resort from the 1960s.\n\n*Navigation:* follow the beach east at 1,500 to 2,000 ft, then round the cape off Arraial do Cabo, staying clear of Cabo Frio airport's zone. Búzios has a paved runway of about 1,300 m on the mainland side of the peninsula; expect a strong easterly wind.",
+        "uk": "**Етап 3 — Лагуни й Кабу-Фріу.** На схід від Ріо берег стає низкою довгих пляжів із лагунами за ними. Сакуарема з білою церквою на скелястому мисі відома хвилями для серфінгу. За пляжами — лагуна Арарауама, велика солона лагуна зі старими соляними полями вздовж берега. Біля Аррайал-ду-Кабу й Кабу-Фріу берег різко повертає на північ; холодна вода, що піднімається з глибини, робить тут море незвично прозорим. Бузіус на півострові з невеликими бухтами став відомим курортом із 1960-х.\n\n*Навігація:* ідіть уздовж пляжу на схід на 1500–2000 футах, тоді обійдіть мис біля Аррайал-ду-Кабу, тримаючись осторонь зони аеропорту Кабу-Фріу. У Бузіусі смуга з твердим покриттям близько 1300 м з материкового боку півострова; очікуйте сильного східного вітру."
+      }
+    },
+    {
+      "from": "SBBZ",
+      "to": "SBCP",
+      "via": [
+        {
+          "name": { "en": "Macaé", "uk": "Макае" },
+          "lat": -22.37,
+          "lon": -41.78
+        },
+        {
+          "name": { "en": "Cape São Tomé lighthouse", "uk": "Маяк мису Сан-Томе" },
+          "lat": -22.04,
+          "lon": -41.05
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Macaé and Cape São Tomé.** North of Búzios the beaches continue to Macaé, the onshore base for the offshore oil fields of the Campos Basin; on a clear day you may see platforms and supply ships out at sea. Beyond it the coast bulges out at Cape São Tomé, a low sandy cape with a tall lighthouse and dangerous shoals offshore. Inland lies the flat delta plain of the Paraíba do Sul, long given over to sugar cane, with the city of Campos dos Goytacazes on the river.\n\n*Navigation:* follow the coast north-east at 2,000 ft, staying clear of Macaé airport's busy helicopter traffic. From the lighthouse turn north-west across the plain to Campos. Bartolomeu Lisandro airport has a paved runway of about 1,550 m west of the city.",
+        "uk": "**Етап 4 — Макае й мис Сан-Томе.** На північ від Бузіуса пляжі тягнуться до Макае — берегової бази морських нафтових родовищ басейну Кампус; у ясний день у морі видно платформи й судна постачання. Далі берег випинається мисом Сан-Томе — низьким піщаним мисом із високим маяком і небезпечними мілинами в морі. Углибині суходолу — пласка дельтова рівнина Параїба-ду-Сул, здавна засаджена цукровою тростиною, з містом Кампус-дус-Гойтаказіс на річці.\n\n*Навігація:* ідіть уздовж берега на північний схід на 2000 футах, тримаючись осторонь інтенсивного гелікоптерного руху аеропорту Макае. Від маяка поверніть на північний захід через рівнину до Кампуса. Аеропорт Бартоломеу-Лізандру має смугу з твердим покриттям близько 1550 м на захід від міста."
+      }
+    },
+    {
+      "from": "SBCP",
+      "to": "SNGA",
+      "via": [
+        {
+          "name": {
+            "en": "Mouth of the Paraíba do Sul, Atafona",
+            "uk": "Гирло Параїба-ду-Сул, Атафона"
+          },
+          "lat": -21.62,
+          "lon": -41.02
+        },
+        {
+          "name": { "en": "Marataízes", "uk": "Маратаїзіс" },
+          "lat": -21.04,
+          "lon": -40.83
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Paraíba do Sul and Espírito Santo.** The Paraíba do Sul, which rises in the hills of São Paulo state, reaches the sea at Atafona, where the waves have been eating away the village for decades and ruined houses stand on the beach. North of the river you enter the state of Espírito Santo. The coast of Marataízes is lined with beaches and coastal lagoons, and Guarapari is known for its dark beach sands, rich in the mineral monazite.\n\n*Navigation:* follow the river east to its mouth at 2,000 ft, then the coast north-north-east. The hills come closer to the shore as you go north; stay over the coastal strip. Guarapari has a paved runway of about 1,300 m close to the town.",
+        "uk": "**Етап 5 — Параїба-ду-Сул і Еспіриту-Санту.** Параїба-ду-Сул, що бере початок у горах штату Сан-Паулу, впадає в море біля Атафони, де хвилі вже десятиліттями розмивають селище і на пляжі стоять зруйновані будинки. На північ від річки ви входите в штат Еспіриту-Санту. Узбережжя Маратаїзіса облямоване пляжами й прибережними лагунами, а Гуарапарі відомий темним пляжним піском, багатим на мінерал монацит.\n\n*Навігація:* ідіть уздовж річки на схід до гирла на 2000 футах, тоді берегом на північ-північний схід. Що далі на північ, то ближче до берега підходять пагорби; тримайтеся над прибережною смугою. У Гуарапарі смуга з твердим покриттям близько 1300 м поблизу міста."
+      }
+    },
+    {
+      "from": "SNGA",
+      "to": "SNLN",
+      "via": [
+        {
+          "name": { "en": "Penha Convent, Vila Velha", "uk": "Монастир Пенья, Віла-Велья" },
+          "lat": -20.3293,
+          "lon": -40.2869
+        },
+        {
+          "name": { "en": "Mouth of the Rio Doce, Regência", "uk": "Гирло Ріу-Досі, Ресенсія" },
+          "lat": -19.65,
+          "lon": -39.82
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Vitória and the Rio Doce.** The Penha Convent, founded in the 16th century, stands on a granite hill high above Vila Velha and the entrance to Vitória's harbour. Vitória itself is built on an island in the bay. It was one of the stops of Gago Coutinho and Sacadura Cabral in 1922, and an airfield of the Aéropostale mail line a few years later. North of the city the hills fall back and the coast becomes a long straight beach to the mouth of the Rio Doce, with Linhares inland on the river.\n\n*Navigation:* from Guarapari follow the coast north at 2,000 ft. Vitória lies under its airport's controlled airspace: ask for a coastal transit and pass the convent at 1,500 ft AGL or above. Then along the beach to the Rio Doce and up the river to Linhares, a paved runway of about 1,900 m.",
+        "uk": "**Етап 6 — Віторія й Ріу-Досі.** Монастир Пенья, заснований у XVI столітті, стоїть на гранітному пагорбі високо над Віла-Вельєю і входом до гавані Віторії. Сама Віторія збудована на острові в затоці. 1922 року це була одна із зупинок Гагу Коутінью й Сакадури Кабрала, а за кілька років — аеродром поштової лінії «Аеропосталь». На північ від міста пагорби відступають, і берег стає довгим прямим пляжем до гирла Ріу-Досі; Ліньяріс лежить углибині на річці.\n\n*Навігація:* від Гуарапарі йдіть берегом на північ на 2000 футах. Віторія під контрольованим простором свого аеропорту: запитуйте прохід уздовж берега й проходьте монастир не нижче 1500 футів над землею. Далі пляжем до Ріу-Досі й угору річкою до Ліньяріса: смуга з твердим покриттям близько 1900 м."
+      }
+    },
+    {
+      "from": "SNLN",
+      "to": "SBCV",
+      "via": [
+        {
+          "name": {
+            "en": "Conceição da Barra and the Itaúnas dunes",
+            "uk": "Консейсан-да-Барра й дюни Ітаунас"
+          },
+          "lat": -18.59,
+          "lon": -39.73
+        },
+        {
+          "name": { "en": "Mucuri", "uk": "Мукурі" },
+          "lat": -18.08,
+          "lon": -39.55
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Into Bahia: Caravelas.** North of the Rio Doce the coast is flat and lined with eucalyptus plantations and forest remnants. Near Conceição da Barra the dunes of Itaúnas have buried the old village of that name, which was rebuilt further inland. At Mucuri you cross into Bahia. Caravelas, a quiet town on a mangrove estuary, was an airfield of the Aéropostale mail line. Offshore lies the Abrolhos archipelago, Brazil's first marine national park, where humpback whales gather in the southern winter.\n\n*Navigation:* follow the beach north-north-east at 2,000 ft past São Mateus and Conceição da Barra, then Mucuri. Caravelas airport, with a paved runway of about 1,500 m, lies just inland of the town; the estuary and mangroves make it easy to find.",
+        "uk": "**Етап 7 — Баїя: Каравелас.** На північ від Ріу-Досі берег рівний, із плантаціями евкаліпта й залишками лісу. Біля Консейсан-да-Барра дюни Ітаунас поховали старе однойменне село, яке відбудували далі від моря. Біля Мукурі ви перетинаєте межу Баїї. Каравелас, тихе містечко на мангровому лимані, мав аеродром поштової лінії «Аеропосталь». У морі лежить архіпелаг Аброльюс — перший морський національний парк Бразилії, де південної зими збираються горбаті кити.\n\n*Навігація:* ідіть пляжем на північ-північний схід на 2000 футах повз Сан-Матеус і Консейсан-да-Барра, тоді Мукурі. Аеропорт Каравеласа зі смугою з твердим покриттям близько 1500 м лежить одразу за містом; лиман і мангри допоможуть його знайти."
+      }
+    },
+    {
+      "from": "SBCV",
+      "to": "SBTV",
+      "via": [
+        {
+          "name": { "en": "Prado", "uk": "Праду" },
+          "lat": -17.34,
+          "lon": -39.22
+        },
+        {
+          "name": { "en": "Caraíva, below Monte Pascoal", "uk": "Караїва під Монті-Паскоал" },
+          "lat": -16.81,
+          "lon": -39.15
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — The Discovery Coast.** North of Caravelas the beaches run past Prado and the red cliffs of Cumuruxatiba. Inland rises Monte Pascoal, a rounded peak of about 540 m: it was the first land sighted by Pedro Álvares Cabral's fleet on 22 April 1500, the Portuguese arrival in Brazil, and it is now the heart of a national park. The coast between here and Porto Seguro is called the Discovery Coast. Caraíva is a village at a river mouth with no road traffic; Trancoso stands on a cliff above the sea with its church on a grassy square.\n\n*Navigation:* follow the coast north at 2,000 ft, keeping Monte Pascoal well to the west. Terravista airfield lies on the cliff top south of Trancoso, a paved runway of about 1,500 m; watch for turbulence over the cliff edge in a sea breeze.",
+        "uk": "**Етап 8 — Узбережжя Відкриття.** На північ від Каравеласа пляжі тягнуться повз Праду й червоні скелі Кумурушатіби. Углибині здіймається Монті-Паскоал — округла вершина близько 540 м: 22 квітня 1500 року це була перша земля, яку побачила флотилія Педру Алвариша Кабрала, — прибуття португальців до Бразилії; тепер гора — серце національного парку. Берег звідси до Порту-Сегуру зветься Узбережжям Відкриття. Караїва — село в гирлі річки без автомобільного руху; Транкозу стоїть на скелі над морем із церквою на трав'яному майдані.\n\n*Навігація:* ідіть уздовж берега на північ на 2000 футах, лишаючи Монті-Паскоал далеко на заході. Аеродром Терравішта — на вершині скелі на південь від Транкозу, смуга з твердим покриттям близько 1500 м; за морського бризу зважайте на турбулентність над краєм урвища."
+      }
+    },
+    {
+      "from": "SBTV",
+      "to": "SBIL",
+      "via": [
+        {
+          "name": { "en": "Porto Seguro", "uk": "Порту-Сегуру" },
+          "lat": -16.4455,
+          "lon": -39.065
+        },
+        {
+          "name": { "en": "Coroa Vermelha", "uk": "Коруа-Вермелья" },
+          "lat": -16.335,
+          "lon": -39.015
+        },
+        {
+          "name": {
+            "en": "Belmonte and the Jequitinhonha mouth",
+            "uk": "Белмонті й гирло Жекітіньоньї"
+          },
+          "lat": -15.86,
+          "lon": -38.88
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Porto Seguro and the cocoa coast.** Porto Seguro's old upper town, with its church and colonial houses on a bluff, is one of the earliest Portuguese settlements in Brazil. Gago Coutinho and Sacadura Cabral alighted here in 1922 on their way south. Just north, at Coroa Vermelha, a cross marks the place of the first Mass held in Brazil, on 26 April 1500. Then the coast runs straight past Belmonte at the mouth of the Jequitinhonha and Canavieiras to Ilhéus, the cocoa port described in the novels of Jorge Amado.\n\n*Navigation:* pass Porto Seguro outside its airport's zone and follow the beach north at 2,000 ft. The coast is low and featureless beyond Belmonte, so the river mouths are your checkpoints. Ilhéus Jorge Amado airport, close to the city centre, has a paved runway of about 1,600 m with hills to the west.",
+        "uk": "**Етап 9 — Порту-Сегуру й какаове узбережжя.** Старе верхнє місто Порту-Сегуру з церквою й колоніальними будинками на кручі — одне з найперших португальських поселень у Бразилії. 1922 року тут сіли на воду Гагу Коутінью й Сакадура Кабрал на шляху на південь. Трохи північніше, у Коруа-Вермелья, хрест позначає місце першої меси в Бразилії 26 квітня 1500 року. Далі берег тягнеться прямо повз Белмонті в гирлі Жекітіньоньї й Канавієйрас до Ільєуса — какаового порту з романів Жоржі Амаду.\n\n*Навігація:* пройдіть Порту-Сегуру поза зоною його аеропорту й ідіть пляжем на північ на 2000 футах. За Белмонті берег низький і одноманітний, тож гирла річок — ваші контрольні точки. Аеропорт Ільєус імені Жоржі Амаду поблизу центру міста має смугу з твердим покриттям близько 1600 м; на заході пагорби."
+      }
+    },
+    {
+      "from": "SBIL",
+      "to": "SNVR",
+      "via": [
+        {
+          "name": { "en": "Itacaré", "uk": "Ітакаре" },
+          "lat": -14.28,
+          "lon": -38.995
+        },
+        {
+          "name": {
+            "en": "Morro de São Paulo, Tinharé island",
+            "uk": "Морру-ді-Сан-Паулу, острів Тіньяре"
+          },
+          "lat": -13.38,
+          "lon": -38.913
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Itacaré, Tinharé and the Bay of All Saints.** North of Ilhéus green hills of forest and cocoa groves meet the sea at Itacaré, a fishing town at the mouth of the Rio de Contas. The long Maraú peninsula encloses the Bay of Camamu, and beyond it Tinharé island carries the village of Morro de São Paulo, with a lighthouse and the ruins of a colonial fort on its headland. Ahead opens the Bay of All Saints, Baía de Todos os Santos, with Itaparica island at its mouth and Salvador on the far shore.\n\n*Navigation:* follow the coast north at 2,000 ft, staying offshore of the hills only within gliding distance of the beach. Cross the mouth of Camamu Bay and pass Morro de São Paulo, then fly north across the channel to Itaparica. The Aeroclube da Bahia airfield on the island has a paved runway of about 1,300 m.",
+        "uk": "**Етап 10 — Ітакаре, Тіньяре й затока Всіх Святих.** На північ від Ільєуса зелені пагорби лісів і какаових гаїв сходяться з морем біля Ітакаре — рибальського містечка в гирлі Ріу-ді-Контас. Довгий півострів Марау відгороджує затоку Камаму, а за нею на острові Тіньяре лежить село Морру-ді-Сан-Паулу з маяком і руїнами колоніального форту на мисі. Попереду відкривається затока Всіх Святих, Баїя-ді-Тодус-ус-Сантус, з островом Ітапаріка біля входу й Салвадором на дальньому березі.\n\n*Навігація:* ідіть уздовж берега на північ на 2000 футах, а над морем біля пагорбів тримайтеся в межах планування до пляжу. Перетніть вхід до затоки Камаму й пройдіть Морру-ді-Сан-Паулу, тоді летіть на північ через протоку до Ітапаріки. Аеродром Аероклубу Баїї на острові має смугу з твердим покриттям близько 1300 м."
+      }
+    },
+    {
+      "from": "SNVR",
+      "to": "SNES",
+      "via": [
+        {
+          "name": { "en": "Barra lighthouse, Salvador", "uk": "Маяк Барра, Салвадор" },
+          "lat": -13.0105,
+          "lon": -38.5325
+        },
+        {
+          "name": { "en": "Lacerda Elevator and Pelourinho", "uk": "Ліфт Ласерда й Пелоуріньо" },
+          "lat": -12.9744,
+          "lon": -38.5133
+        },
+        {
+          "name": {
+            "en": "Garcia d'Ávila Castle, Praia do Forte",
+            "uk": "Замок Гарсіа-д'Авіла, Прая-ду-Форті"
+          },
+          "lat": -12.553,
+          "lon": -38.006
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Salvador.** Salvador was the capital of Brazil from 1549 to 1763. The Barra lighthouse stands in an old fort on the point where the bay meets the ocean. The city is built in two levels: the Lacerda Elevator, opened in 1873, links the lower town on the harbour with the upper town and the churches of the Pelourinho. Gago Coutinho and Sacadura Cabral stopped here in 1922, and the Aéropostale line had a stop at Bahia, as the city was then often called. North of the city the coconut coast runs to Praia do Forte, where the ruins of the 16th-century Garcia d'Ávila castle stand above the beach.\n\n*Navigation:* Salvador has busy controlled airspace: ask for the coastal VFR route, pass the lighthouse and the upper town at 1,500 ft AGL or above, and keep clear of the international airport's approach. Then north-east along the coast at 2,000 ft and inland to Esplanada, a paved runway of about 1,200 m.",
+        "uk": "**Етап 11 — Салвадор.** Салвадор був столицею Бразилії з 1549 по 1763 рік. Маяк Барра стоїть у старому форті на мисі, де затока зустрічається з океаном. Місто збудоване на двох рівнях: ліфт Ласерда, відкритий 1873 року, з'єднує нижнє місто біля гавані з верхнім і церквами Пелоуріньо. 1922 року тут зупинялися Гагу Коутінью й Сакадура Кабрал, а лінія «Аеропосталь» мала зупинку в Баїї, як тоді часто називали місто. На північ від міста кокосове узбережжя тягнеться до Прая-ду-Форті, де над пляжем стоять руїни замку Гарсіа-д'Авіла XVI століття.\n\n*Навігація:* над Салвадором щільний контрольований простір: запитуйте прибережний ПВП-маршрут, проходьте маяк і верхнє місто не нижче 1500 футів над землею й тримайтеся осторонь заходу на міжнародний аеропорт. Далі на північний схід уздовж берега на 2000 футах і вглиб суходолу до Еспланади: смуга з твердим покриттям близько 1200 м."
+      }
+    },
+    {
+      "from": "SNES",
+      "to": "SBAR",
+      "via": [
+        {
+          "name": { "en": "Mangue Seco dunes", "uk": "Дюни Манге-Секу" },
+          "lat": -11.46,
+          "lon": -37.36
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Mangue Seco and Aracaju.** From Esplanada the route returns to the coast, where coconut groves line an almost unbroken beach. At Mangue Seco high white dunes stand at the mouth of the Rio Real, which forms the border between Bahia and Sergipe, the smallest state of Brazil. Aracaju, its capital, was laid out in 1855 on a regular grid beside the estuary of the Sergipe river, one of the first planned state capitals in the country.\n\n*Navigation:* fly east-north-east to the coast at 2,000 ft and follow the beach north to the dunes and the river mouth. Aracaju has controlled airspace; ask for clearance before the city. Santa Maria airport lies south of the centre near the beach, with a paved runway of about 2,200 m.",
+        "uk": "**Етап 12 — Манге-Секу й Аракажу.** Від Еспланади маршрут повертається до берега, де кокосові гаї облямовують майже суцільний пляж. Біля Манге-Секу високі білі дюни стоять у гирлі Ріу-Реал — межі між Баїєю й Сержипі, найменшим штатом Бразилії. Його столицю Аракажу заклали 1855 року з регулярною сіткою вулиць біля лиману річки Сержипі; це одна з перших запланованих столиць штатів у країні.\n\n*Навігація:* летіть на схід-північний схід до берега на 2000 футах і йдіть пляжем на північ до дюн і гирла річки. Над Аракажу контрольований простір; запитуйте дозвіл до підходу до міста. Аеропорт Санта-Марія — на південь від центру біля пляжу, смуга з твердим покриттям близько 2200 м."
+      }
+    },
+    {
+      "from": "SBAR",
+      "to": "SNGS",
+      "via": [
+        {
+          "name": { "en": "Mouth of the São Francisco", "uk": "Гирло Сан-Франсіску" },
+          "lat": -10.5,
+          "lon": -36.4
+        },
+        {
+          "name": { "en": "Mundaú Lagoon, Maceió", "uk": "Лагуна Мундау, Масейо" },
+          "lat": -9.6333,
+          "lon": -35.7833,
+          "q": "Q1808731"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The São Francisco and Maceió.** The São Francisco, one of Brazil's great rivers, flows some 2,800 km from the hills of Minas Gerais through the dry interior and reaches the sea between dunes, forming the border between Sergipe and Alagoas. North of it the coast of Alagoas is lined with reefs, coconut palms and lagoons. Maceió lies between the sea and the wide Mundaú lagoon; it was a stop on the Aéropostale mail line between Recife and Salvador.\n\n*Navigation:* follow the coast north-east at 2,000 ft to the river mouth, then along the beaches. Keep clear of Maceió's Zumbi dos Palmares airport to the north. The Aeroclube de Alagoas airfield, south of the city by the lagoon, has a short paved runway of about 950 m: plan a careful approach.",
+        "uk": "**Етап 13 — Сан-Франсіску й Масейо.** Сан-Франсіску, одна з великих річок Бразилії, тече близько 2800 км від гір Мінас-Жерайса через посушливу глибинку й виходить до моря між дюнами, утворюючи межу між Сержипі й Алагоасом. На північ від неї берег Алагоаса облямований рифами, кокосовими пальмами й лагунами. Масейо лежить між морем і широкою лагуною Мундау; це була зупинка поштової лінії «Аеропосталь» між Ресіфі й Салвадором.\n\n*Навігація:* ідіть уздовж берега на північний схід на 2000 футах до гирла річки, далі вздовж пляжів. Тримайтеся осторонь аеропорту Масейо Зумбі-дус-Палмаріс на півночі. Аеродром Аероклубу Алагоаса на південь від міста біля лагуни має коротку смугу з твердим покриттям близько 950 м: заходьте обережно."
+      }
+    },
+    {
+      "from": "SNGS",
+      "to": "SIRF",
+      "via": [
+        {
+          "name": { "en": "Maragogi reefs", "uk": "Рифи Марагожі" },
+          "lat": -9.01,
+          "lon": -35.22
+        },
+        {
+          "name": { "en": "Tamandaré", "uk": "Тамандаре" },
+          "lat": -8.76,
+          "lon": -35.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — The Coral Coast.** North of Maceió a line of coral reefs runs parallel to the shore a few kilometres out. At low tide natural pools form among the reefs off Maragogi, clearly visible from the air as pale patches in the turquoise water. At São José da Coroa Grande you cross into Pernambuco. Tamandaré, on a curved bay, has the small 17th-century fort of Santo Inácio on its point. Inland the coastal plain is covered with sugar cane, the crop that made Pernambuco rich in colonial times.\n\n*Navigation:* follow the beach north-east at 2,000 ft. The reefs are the best visual check of position. After Tamandaré turn inland over the cane fields to José Mucio Monteiro airfield, a short paved runway of about 830 m: keep the speed under control on final.",
+        "uk": "**Етап 14 — Коралове узбережжя.** На північ від Масейо за кілька кілометрів від берега паралельно йому тягнеться смуга коралових рифів. Під час відпливу серед рифів біля Марагожі утворюються природні басейни — з повітря їх добре видно як світлі плями в бірюзовій воді. Біля Сан-Жозе-да-Коруа-Гранді ви входите в Пернамбуку. Тамандаре на вигнутій бухті має на мисі невеликий форт Санту-Інасіу XVII століття. Углибині прибережна рівнина вкрита цукровою тростиною — культурою, що збагатила Пернамбуку в колоніальні часи.\n\n*Навігація:* ідіть пляжем на північний схід на 2000 футах. Рифи — найкраща візуальна перевірка місця. Після Тамандаре поверніть углиб суходолу над полями тростини до аеродрому Жозе-Музіу-Монтейру: коротка смуга з твердим покриттям близько 830 м, на посадковій прямій тримайте швидкість під контролем."
+      }
+    },
+    {
+      "from": "SIRF",
+      "to": "SIFC",
+      "via": [
+        {
+          "name": { "en": "Porto de Galinhas", "uk": "Порту-ді-Галіньяс" },
+          "lat": -8.505,
+          "lon": -35.005
+        },
+        {
+          "name": { "en": "Zeppelin Tower, Jiquiá", "uk": "Щогла цепелінів, Жикіа" },
+          "lat": -8.0783,
+          "lon": -34.9261
+        },
+        {
+          "name": { "en": "Olinda", "uk": "Олінда" },
+          "lat": -8.0136,
+          "lon": -34.8553
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 15 — Recife and Olinda.** The last leg passes the reef pools of Porto de Galinhas and the port of Suape to Recife. In the Jiquiá district stands the steel mooring tower of the Zeppelin service: the *Graf Zeppelin* moored here on 22 May 1930 on its first flight to Brazil, and the tower, rebuilt taller in 1936 for the *Hindenburg*, is the only one of its kind still standing. Recife was also the first mainland stop of Gago Coutinho and Sacadura Cabral in June 1922, and an Aéropostale base. North of the city, the churches of Olinda crown a hill above the sea.\n\n*Navigation:* Recife's Guararapes airport is just south of Jiquiá: ask Recife for a VFR transit along the coast early, and pass the tower and Olinda at 1,500 ft AGL or above as cleared. Coroa do Avião airfield lies north of Olinda near Itamaracá island, a paved runway of about 1,300 m.",
+        "uk": "**Етап 15 — Ресіфі й Олінда.** Останній етап проходить повз рифові басейни Порту-ді-Галіньяс і порт Суапе до Ресіфі. У районі Жикіа стоїть сталева щогла для причалювання цепелінів: *Graf Zeppelin* пришвартувався тут 22 травня 1930 року під час першого польоту до Бразилії, а щогла, яку 1936 року відбудували вищою для *Hindenburg*, — єдина така, що збереглася. Ресіфі був також першою зупинкою на материку для Гагу Коутінью й Сакадури Кабрала в червні 1922 року і базою «Аеропосталі». На північ від міста церкви Олінди вінчають пагорб над морем.\n\n*Навігація:* аеропорт Ресіфі Гуарарапіс — одразу на південь від Жикіа: заздалегідь запитуйте в Ресіфі ПВП-прохід уздовж берега й проходьте щоглу та Олінду не нижче 1500 футів над землею, як дозволять. Аеродром Коруа-ду-Авіан лежить на північ від Олінди біля острова Ітамарака, смуга з твердим покриттям близько 1300 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/First_aerial_crossing_of_the_South_Atlantic",
+    "https://en.wikipedia.org/wiki/Zeppelin_Tower",
+    "https://atlasobscura.com/places/zeppelin-hangar",
+    "https://www.wikiwand.com/en/articles/Santa_Cruz_Air_Force_Base",
+    "https://wikiwand.com/en/articles/A%C3%A9ropostale_(aviation)"
+  ]
+}

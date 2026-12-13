@@ -23,7 +23,7 @@ can tell a tour the pilot has not edited and give it the new texts.
   "id": "world-vfr-ua",
   "countries": ["UA"], // every country the tour stops in (ISO 3166-1 alpha-2)
   "coversWithoutStop": [], // countries only overflown/visited by a sight (no airport there)
-  "aircraftClass": "light-piston", // or "stol"; "turboprop" only with "oceanic": true
+  "aircraftClass": "light-piston", // or "stol"; "turboprop" for oceanic hops or a land gap over 180 NM
   "oceanic": false, // island hops with legs over open sea longer than 130 NM
   "title": { "en": "…", "uk": "…" }, // at most 100 characters
   "summary": { "en": "…", "uk": "…" }, // 1–2 sentences: legs, from where to where, main sights

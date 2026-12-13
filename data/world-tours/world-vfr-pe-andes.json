@@ -1,0 +1,282 @@
+{
+  "id": "world-vfr-pe-andes",
+  "countries": ["PE", "BO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "Andes of Peru and Bolivia: Cusco, the Sacred Valley and Lake Titicaca",
+    "uk": "Анди Перу й Болівії: Куско, Священна долина й озеро Тітікака"
+  },
+  "summary": {
+    "en": "Fourteen high-altitude legs from Lima over the Andes to Sucre: the Mantaro valley, Ayacucho, the last Inca refuge of Vilcabamba, Machu Picchu and the Sacred Valley, Cusco, Lake Titicaca, Tiwanaku, the Salar de Uyuni and Potosí.",
+    "uk": "Чотирнадцять високогірних етапів від Ліми через Анди до Сукре: долина Мантаро, Аякучо, останній притулок інків Вількабамба, Мачу-Пікчу й Священна долина, Куско, озеро Тітікака, Тіуанако, солончак Уюні й Потосі."
+  },
+  "story": {
+    "en": "This tour climbs from the Pacific coast at Lima onto the roof of South America and stays there for fourteen legs, following the old Inca heartland south-east through Peru into Bolivia. Most airfields on the way lie between 9,000 and 13,000 ft, so it is written for a STOL aircraft with a turbocharged engine and oxygen.\n\nThe first legs cross the Western Cordillera to Jauja and follow the Mantaro valley to Ayacucho, then drop to the jungle river of Kiteni past the ruins of Espíritu Pampa, the last refuge of the Inca state of Vilcabamba. Up the Urubamba you reach Machu Picchu, Ollantaytambo and Pisac in the Sacred Valley, and Cusco, the Inca capital. The route then follows the old road to Puno past Raqchi and the funerary towers of Sillustani, crosses Lake Titicaca over the reed islands of the Uros, Taquile and the Isla del Sol, and enters Bolivia at Copacabana. Beyond Tiwanaku and La Paz come the lakes of Oruro, the white Salar de Uyuni, the silver mountain of Potosí and the colonial city of Sucre.\n\nThe aviation history of these mountains is one of daring. The tour starts at Las Palmas in Lima, the field from which Alejandro Velasco Astete took off in August 1925 and flew a biplane across the Andes to Cusco; a month later, on 28 September 1925, he was killed trying to land at Puno among the crowd that had come to see him, and Cusco's airport bears his name. Two Peruvian pilots also wrote the history of the Alps: Jorge Chávez made the first flight over them in 1910, and Juan Bielovucic completed the same Simplon crossing safely in January 1913. In Bolivia, Lloyd Aéreo Boliviano, founded in 1925, began flying on 24 September of that year between Cochabamba and Santa Cruz with a Junkers F 13, one of the first airlines of South America.\n\nPlan every leg for thin air: long take-off runs, reduced climb, strong afternoon winds and building cumulus over the ridges. Fly in the morning and keep mountains to the side, never ahead.",
+    "uk": "Цей тур піднімається від тихоокеанського узбережжя в Лімі на дах Південної Америки й лишається там чотирнадцять етапів, ідучи старим серцем держави інків на південний схід через Перу до Болівії. Більшість аеродромів на шляху лежать на висоті від 9000 до 13 000 футів, тож тур розраховано на STOL-літак із турбонаддувом і кисневим обладнанням.\n\nПерші етапи перетинають Західну Кордильєру до Хаухи й ідуть долиною Мантаро до Аякучо, а тоді спускаються до джунглевої річки біля Кітені повз руїни Еспіріту-Пампа — останнього притулку інкської держави Вількабамба. Угору долиною Урубамби ви долетите до Мачу-Пікчу, Ольянтайтамбо й Пісака у Священній долині та до Куско, столиці інків. Далі маршрут іде старим шляхом на Пуно повз Ракчі й поховальні вежі Сільюстані, перетинає озеро Тітікака над очеретяними островами урос, Такіле й островом Сонця та входить у Болівію в Копакабані. За Тіуанако й Ла-Пасом ідуть озера Оруро, білий солончак Уюні, срібна гора Потосі й колоніальне місто Сукре.\n\nІсторія авіації в цих горах — історія відваги. Тур починається з Лас-Пальмас у Лімі: з цього поля в серпні 1925 року злетів Алехандро Веласко Астете й перелетів на біплані через Анди до Куско. Через місяць, 28 вересня 1925 року, він загинув, намагаючись сісти в Пуно серед натовпу, що зібрався його побачити; аеропорт Куско носить його ім'я. Двоє перуанських льотчиків вписали себе і в історію Альп: Хорхе Чавес у 1910 році першим перелетів через них, а Хуан Бєловучич у січні 1913 року благополучно повторив той самий переліт через Сімплон. У Болівії компанія Lloyd Aéreo Boliviano, заснована 1925 року, почала польоти 24 вересня того ж року між Кочабамбою й Санта-Крусом на «Юнкерсі» F 13 — це одна з перших авіакомпаній Південної Америки.\n\nПлануйте кожен етап з огляду на розріджене повітря: довгий розбіг, слабкий набір висоти, сильний вітер після полудня й купчасті хмари над хребтами. Літайте зранку й тримайте гори збоку, а не попереду."
+  },
+  "legs": [
+    {
+      "from": "SPLP",
+      "to": "SPJJ",
+      "via": [
+        {
+          "name": { "en": "Cathedral of Lima", "uk": "Кафедральний собор Ліми" },
+          "lat": -12.0465,
+          "lon": -77.03,
+          "q": "Q2446793"
+        },
+        {
+          "name": { "en": "Laguna de Paca", "uk": "Лагуна Пака" },
+          "lat": -11.7297,
+          "lon": -75.5067,
+          "q": "Q3303737"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lima, the Rímac and the Western Cordillera.** Las Palmas is a Peruvian Air Force base in the south of Lima, the field from which Velasco Astete set out for Cusco in 1925. North of it lies the colonial centre with the cathedral on the Plaza Mayor. East of the city the Rímac valley climbs steeply into the Andes; the road and the Central Railway, built in the 19th century and for decades among the highest railways in the world, wind up to the Ticlio pass at about 15,800 ft. Beyond the divide lie the mining town of La Oroya and the broad Mantaro valley, where the small Laguna de Paca shines just north of Jauja.\n\n*Navigation:* leave Lima under ATC control, pass the historic centre and turn east up the Rímac valley. Climb early: cruise 17,500 ft with oxygen, and cross the divide near Ticlio only with the ridges clear of cloud. Descend over the Mantaro valley to Laguna de Paca and Jauja. Francisco Carle airport at Jauja has a 2,814 m paved runway at about 11,000 ft elevation.",
+        "uk": "**Етап 1 — Ліма, Рімак і Західна Кордильєра.** Лас-Пальмас — база ВПС Перу на півдні Ліми, поле, з якого 1925 року Веласко Астете вирушив до Куско. На північ від нього лежить колоніальний центр із собором на Пласа-Майор. На схід від міста долина Рімаку круто здіймається в Анди; шосе й Центральна залізниця, збудована в XIX столітті й десятиліттями одна з найвищих залізниць світу, в'ються вгору до перевалу Тікліо на висоті близько 15 800 футів. За вододілом лежать гірниче містечко Ла-Оройя й широка долина Мантаро, де трохи на північ від Хаухи блищить невелика лагуна Пака.\n\n*Навігація:* вилітайте з Ліми під керуванням диспетчера, пройдіть над історичним центром і поверніть на схід угору долиною Рімаку. Набирайте висоту завчасно: крейсерська 17 500 футів із киснем, а вододіл біля Тікліо перетинайте лише тоді, коли хребти вільні від хмар. Знижуйтеся над долиною Мантаро до лагуни Пака й Хаухи. Аеропорт імені Франсиско Карле в Хаусі має бетонну смугу 2814 м на висоті близько 11 000 футів."
+      }
+    },
+    {
+      "from": "SPJJ",
+      "to": "SPHO",
+      "via": [
+        {
+          "name": { "en": "Huancayo", "uk": "Уанкайо" },
+          "lat": -12.0651,
+          "lon": -75.2049
+        },
+        {
+          "name": { "en": "Pampa de Quinua", "uk": "Пампа-де-Кінуа" },
+          "lat": -13.0467,
+          "lon": -74.1286
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Mantaro valley to Ayacucho.** Jauja was the first Spanish capital of Peru before Lima was founded in 1535. South of it the Mantaro valley is one of the most fertile in the Andes, a long chequerboard of fields and villages that ends at Huancayo, the largest city of the central highlands. Below Huancayo the Mantaro river cuts a deep gorge to the east, and the route crosses high puna and side valleys to the plain of Quinua, where the Battle of Ayacucho was fought in December 1824; a white obelisk marks the field. Ayacucho, just beyond, is known for its many colonial churches.\n\n*Navigation:* follow the Mantaro valley south-east to Huancayo, staying at least 1,500 ft above the city, then hold a direct track to Quinua over the uplands. Cruise 15,500 ft; peaks to the east of the track reach well above 16,000 ft, so keep them to the side. Ayacucho's Alfredo Mendívil Duarte airport lies at the edge of the city with a 2,820 m paved runway, at about 9,000 ft.",
+        "uk": "**Етап 2 — Долина Мантаро до Аякучо.** Хауха була першою іспанською столицею Перу, доки 1535 року не заснували Ліму. На південь від неї долина Мантаро — одна з найродючіших в Андах, довга шахівниця полів і сіл, що закінчується в Уанкайо, найбільшому місті центрального високогір'я. Нижче Уанкайо річка Мантаро прорізає глибоку ущелину на схід, а маршрут перетинає високу пуну й бічні долини до рівнини Кінуа, де в грудні 1824 року відбулася битва під Аякучо; поле позначає білий обеліск. Трохи далі лежить Аякучо, відоме численними колоніальними церквами.\n\n*Навігація:* ідіть долиною Мантаро на південний схід до Уанкайо, щонайменше 1500 футів над містом, далі тримайте прямий курс на Кінуа над нагір'ям. Крейсерська висота 15 500 футів; вершини на схід від маршруту значно вищі за 16 000 футів, тож лишайте їх збоку. Аеропорт імені Альфредо Мендівіля Дуарте в Аякучо — на краю міста, бетонна смуга 2820 м на висоті близько 9000 футів."
+      }
+    },
+    {
+      "from": "SPHO",
+      "to": "SPHY",
+      "via": [
+        {
+          "name": { "en": "Vilcashuamán", "uk": "Вількасуаман" },
+          "lat": -13.653,
+          "lon": -73.953
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Vilcashuamán and the Pampas river.** South-east of Ayacucho the land breaks into deep valleys. Vilcashuamán was an important Inca administrative centre on the royal road between Cusco and the north; its stepped stone platform, the ushnu, still stands beside the village square, with the colonial church built on the old temple walls. East of it the Pampas river runs in a canyon thousands of feet deep, and beyond the river rise the green slopes of the Chanka country around Andahuaylas, with its small lake at Pacucha north of the town.\n\n*Navigation:* fly south-east to Vilcashuamán, where the Vilcashuamán airstrip lies just south-east of the village, then turn east across the Pampas canyon to Andahuaylas. Cruise 15,500 ft and expect turbulence over the canyon in the afternoon. Andahuaylas airport has a 2,505 m paved runway on a ridge above the town, above 11,000 ft; check density altitude before landing and plan the next take-off early in the day.",
+        "uk": "**Етап 3 — Вількасуаман і річка Пампас.** На південний схід від Аякучо земля розламується на глибокі долини. Вількасуаман був важливим адміністративним центром інків на царській дорозі між Куско й північчю; його ступінчаста кам'яна платформа ушну досі стоїть біля сільської площі, а колоніальну церкву збудовано на стінах давнього храму. На схід від нього в каньйоні глибиною в тисячі футів тече річка Пампас, а за річкою здіймаються зелені схили краю чанка довкола Андауайласа з невеликим озером Пакуча на північ від міста.\n\n*Навігація:* летіть на південний схід до Вількасуамана, де трохи на південний схід від села лежить злітна смуга, тоді поверніть на схід через каньйон Пампасу до Андауайласа. Крейсерська висота 15 500 футів, після полудня над каньйоном чекайте турбулентності. Аеропорт Андауайласа має бетонну смугу 2505 м на хребті над містом, вище 11 000 футів; перевірте висоту за густиною перед посадкою й плануйте наступний зліт на ранок."
+      }
+    },
+    {
+      "from": "SPHY",
+      "to": "XSBKI",
+      "via": [
+        {
+          "name": { "en": "Espíritu Pampa (Vilcabamba)", "uk": "Еспіріту-Пампа (Вількабамба)" },
+          "lat": -12.904,
+          "lon": -73.203
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Across the Apurímac to the last Inca refuge.** North of Andahuaylas the route crosses the gorge of the Apurímac and the western end of the Vilcabamba range, where the high puna gives way to cloud forest. On the far side, in the warm valley of the Chontabamba at about 4,800 ft, lie the ruins of Espíritu Pampa, identified as Vilcabamba, the town from which the last Inca rulers held out against the Spaniards until 1572. The forest has covered most of the site; from the air look for clearings and terraces along the river. Beyond it the valley opens onto the Urubamba, the great river of the Sacred Valley, here flowing north through the jungle.\n\n*Navigation:* climb to 16,500 ft before the Apurímac and cross the range at its lower western end, keeping the snow peaks of Pumasillo far to the east. Descend over Espíritu Pampa into the Urubamba valley. Kiteni is a short jungle strip of about 1,000 m with a soft surface beside the river, at low elevation: expect heat, humidity and wet grass.",
+        "uk": "**Етап 4 — Через Апурімак до останнього притулку інків.** На північ від Андауайласа маршрут перетинає ущелину Апурімаку й західний край хребта Вількабамба, де висока пуна поступається хмарному лісу. З іншого боку, в теплій долині Чонтабамби на висоті близько 4800 футів, лежать руїни Еспіріту-Пампа, які ототожнюють із Вількабамбою — містом, звідки останні правителі інків опиралися іспанцям до 1572 року. Ліс укрив більшу частину пам'ятки; з повітря шукайте галявини й тераси вздовж річки. За нею долина виходить до Урубамби, великої річки Священної долини, що тут тече на північ крізь джунглі.\n\n*Навігація:* наберіть 16 500 футів до Апурімаку й перетніть хребет у його нижчому західному кінці, тримаючи засніжені вершини Пумасільйо далеко на сході. Знижуйтеся над Еспіріту-Пампа в долину Урубамби. Кітені — коротка джунглева смуга близько 1000 м із ґрунтовим покриттям біля річки на малій висоті: чекайте спеки, вологості й мокрої трави."
+      }
+    },
+    {
+      "from": "XSBKI",
+      "to": "SPZO",
+      "via": [
+        {
+          "name": { "en": "Machu Picchu", "uk": "Мачу-Пікчу" },
+          "lat": -13.1631,
+          "lon": -72.545
+        },
+        {
+          "name": { "en": "Ollantaytambo", "uk": "Ольянтайтамбо" },
+          "lat": -13.2583,
+          "lon": -72.2636
+        },
+        {
+          "name": { "en": "Pisac", "uk": "Пісак" },
+          "lat": -13.4175,
+          "lon": -71.8467
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Up the Urubamba through the Sacred Valley.** This leg follows the Urubamba upstream from the jungle into the Inca heartland. Past the coffee town of Quillabamba the valley narrows into a canyon, and on a ridge above a bend of the river stands Machu Picchu, the 15th-century Inca estate that Hiram Bingham made known to the world in 1911, with the peak of Huayna Picchu behind it. Upstream the Sacred Valley widens: the terraces and temple hill of Ollantaytambo guard its western end, and the fortress terraces of Pisac climb the slope above the market town at its eastern end. A last ridge separates the valley from Cusco.\n\n*Navigation:* follow the river upstream; the canyon is narrow, so stay in its centre and turn back if cloud closes it. The sanctuary of Machu Picchu is protected airspace: view it from the permitted distance. Climb to 13,500 ft over Ollantaytambo and Pisac, then cross the ridge south to Cusco. Alejandro Velasco Astete airport has a 3,389 m paved runway at about 10,900 ft, in a valley closed by hills: follow the published circuit.",
+        "uk": "**Етап 5 — Угору Урубамбою через Священну долину.** Цей етап іде вгору Урубамбою з джунглів у серце держави інків. За кавовим містечком Кільябамба долина звужується в каньйон, і на гребені над закрутом річки стоїть Мачу-Пікчу — маєток інків XV століття, який 1911 року показав світові Гайрам Бінгем, а за ним — вершина Уайна-Пікчу. Вище за течією Священна долина розширюється: її західний край стереже Ольянтайтамбо з терасами й храмовим пагорбом, а над ринковим містечком на східному краю на схил видираються тераси фортеці Пісак. Останній хребет відділяє долину від Куско.\n\n*Навігація:* ідіть угору за течією; каньйон вузький, тож тримайтеся його середини й повертайте, якщо хмари його закривають. Святилище Мачу-Пікчу — під захистом повітряного простору: оглядайте його з дозволеної відстані. Над Ольянтайтамбо й Пісаком наберіть 13 500 футів, тоді перетніть хребет на південь до Куско. Аеропорт імені Алехандро Веласко Астете має бетонну смугу 3389 м на висоті близько 10 900 футів, у долині, замкненій пагорбами: виконуйте опубліковану схему."
+      }
+    },
+    {
+      "from": "SPZO",
+      "to": "SPIY",
+      "via": [
+        {
+          "name": { "en": "Raqchi, Temple of Wiracocha", "uk": "Ракчі, храм Віракочі" },
+          "lat": -14.175,
+          "lon": -71.367
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Cusco and the road to Raqchi.** Cusco was the capital of the Inca empire; its Spanish churches stand on Inca walls, and above the city the zigzag ramparts of Sacsayhuamán are clear from the air. The historic city has been a UNESCO World Heritage Site since 1983. South-east of it the Vilcanota valley carries the road and railway to Puno past villages with colonial churches. At Raqchi the high central wall of the Temple of Wiracocha, adobe on a stone base, stands among rows of round Inca storehouses on a lava field. South of Raqchi the route leaves the valley for the high plateau of Espinar.\n\n*Navigation:* depart Cusco to the south-east along the Vilcanota valley at 13,500 ft, at least 1,500 ft above the towns. After Raqchi climb to 15,500 ft and turn south over the plateau to Yauri. The airstrip of Yauri has a 2,561 m soft runway at close to 13,000 ft: a very long take-off run, so check performance carefully.",
+        "uk": "**Етап 6 — Куско й дорога до Ракчі.** Куско був столицею імперії інків; його іспанські церкви стоять на інкських стінах, а над містом із повітря добре видно зигзагоподібні мури Саксайуамана. Історичне місто входить до Світової спадщини ЮНЕСКО з 1983 року. На південний схід від нього долиною Вількануота біжать шосе й залізниця на Пуно повз села з колоніальними церквами. У Ракчі висока центральна стіна храму Віракочі, глинобитна на кам'яному фундаменті, стоїть серед рядів круглих інкських комор на лавовому полі. На південь від Ракчі маршрут залишає долину й виходить на високе плато Еспінара.\n\n*Навігація:* вилітайте з Куско на південний схід уздовж долини Вількануота на висоті 13 500 футів, щонайменше 1500 футів над містечками. Після Ракчі наберіть 15 500 футів і поверніть на південь над плато до Яурі. Злітна смуга Яурі — ґрунтова, 2561 м, на висоті майже 13 000 футів: розбіг дуже довгий, тож ретельно перевірте льотні характеристики."
+      }
+    },
+    {
+      "from": "SPIY",
+      "to": "SPJL",
+      "via": [
+        {
+          "name": { "en": "Sillustani", "uk": "Сільюстані" },
+          "lat": -15.7206,
+          "lon": -70.1553
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The Altiplano to Sillustani.** South-east of Yauri the land flattens into the Altiplano, a high plain of grass, wetlands and scattered lakes where herds of alpacas and llamas graze. The route crosses the watershed towards Lake Titicaca and comes to the peninsula of Sillustani on Lake Umayo. There the people of the Colla kingdom, and later the Incas, built chullpas, round stone funerary towers up to about 40 ft high, which stand on the hilltop above the water like chess pieces. Juliaca, a busy trading city on the plain, lies just to the north-east.\n\n*Navigation:* fly south-east over the open Altiplano at 15,000 ft; the plain is around 12,500 ft, so the ground stays close beneath you. Circle Sillustani on the shore of Lake Umayo, then turn north-east to Juliaca. Inca Manco Cápac airport has a 4,200 m paved runway at about 12,500 ft; expect strong westerly winds in the afternoon.",
+        "uk": "**Етап 7 — Альтіплано до Сільюстані.** На південний схід від Яурі земля вирівнюється в Альтіплано — високу рівнину з травами, болотами й розкиданими озерами, де пасуться стада альпак і лам. Маршрут перетинає вододіл до озера Тітікака й виходить до півострова Сільюстані на озері Умайо. Там люди королівства колья, а згодом інки будували чульпи — круглі кам'яні поховальні вежі заввишки до 40 футів, які стоять на вершині пагорба над водою, мов шахові фігури. Трохи на північний схід лежить Хуліака, жваве торгове місто на рівнині.\n\n*Навігація:* летіть на південний схід над відкритим Альтіплано на висоті 15 000 футів; рівнина лежить приблизно на 12 500 футах, тож земля під вами близько. Обійдіть Сільюстані на березі озера Умайо, тоді поверніть на північний схід до Хуліаки. Аеропорт Інка-Манко-Капак має бетонну смугу 4200 м на висоті близько 12 500 футів; після полудня чекайте сильного західного вітру."
+      }
+    },
+    {
+      "from": "SPJL",
+      "to": "SLCC",
+      "via": [
+        {
+          "name": { "en": "Uros floating islands", "uk": "Плавучі острови урос" },
+          "lat": -15.8189,
+          "lon": -69.9696,
+          "q": "Q2421160"
+        },
+        {
+          "name": { "en": "Taquile Island", "uk": "Острів Такіле" },
+          "lat": -15.7772,
+          "lon": -69.6842,
+          "q": "Q1761551"
+        },
+        {
+          "name": { "en": "Isla del Sol", "uk": "Острів Сонця" },
+          "lat": -16.02,
+          "lon": -69.176,
+          "q": "Q600282"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Across Lake Titicaca.** Lake Titicaca, at about 12,500 ft, is the largest lake of South America by volume and is shared by Peru and Bolivia. Off the port of Puno, in the reed beds of the bay, float the islands of the Uros, built of layers of totora reeds, with reed houses and boats. Farther out lies Taquile, a long hilly island of stone terraces known for its weaving, and beyond the open water, near the Bolivian shore, the Isla del Sol, where Inca tradition placed the birth of the sun; terraces and Inca ruins cover its slopes. Copacabana, on its peninsula, is a pilgrimage town with a white basilica.\n\n*Navigation:* depart Juliaca south-east to Puno, then fly over the Uros islands and out across the lake to Taquile and the Isla del Sol at 14,000 ft. Over the water keep within gliding reach of the shore or the islands where you can. You enter Bolivia over the lake. Copacabana airfield has a 2,131 m paved runway close to the lake's level.",
+        "uk": "**Етап 8 — Через озеро Тітікака.** Озеро Тітікака на висоті близько 12 500 футів — найбільше за об'ємом озеро Південної Америки, спільне для Перу й Болівії. Біля порту Пуно, в очеретах затоки, плавають острови урос, складені з шарів очерету тотора, з очеретяними хатами й човнами. Далі лежить Такіле — довгий горбистий острів із кам'яними терасами, відомий своїм ткацтвом, а за відкритою водою, біля болівійського берега, — острів Сонця, де за переказами інків народилося сонце; його схили вкривають тераси й інкські руїни. Копакабана на своєму півострові — паломницьке містечко з білою базилікою.\n\n*Навігація:* вилітайте з Хуліаки на південний схід до Пуно, тоді пройдіть над островами урос і далі над озером до Такіле й острова Сонця на висоті 14 000 футів. Над водою, де можливо, тримайтеся в межах планування до берега чи островів. У Болівію ви входите над озером. Аеродром Копакабани має бетонну смугу 2131 м майже на рівні озера."
+      }
+    },
+    {
+      "from": "SLCC",
+      "to": "SLLJ",
+      "via": [
+        {
+          "name": { "en": "Strait of Tiquina", "uk": "Протока Тікіна" },
+          "lat": -16.215,
+          "lon": -68.85
+        },
+        {
+          "name": { "en": "Gate of the Sun, Tiwanaku", "uk": "Ворота Сонця, Тіуанако" },
+          "lat": -16.5544,
+          "lon": -68.6741,
+          "q": "Q2669375"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Tiquina and Tiwanaku.** From Copacabana the route follows the peninsula to the Strait of Tiquina, a narrow channel where small ferries carry buses and cars across between the main lake and its southern basin, Lake Wiñaymarka. To the north-east the white wall of the Cordillera Real appears above the shore. South of the lake lies Tiwanaku, capital of a civilisation that flourished centuries before the Incas and a UNESCO World Heritage Site; the Akapana platform, the Kalasasaya enclosure and the Gate of the Sun, carved from a single block of stone, can be picked out on the plain. Laja, east of Tiwanaku, is a small town on the Altiplano on the way to La Paz.\n\n*Navigation:* follow the peninsula south-east to Tiquina at 14,000 ft, then cross the southern basin to Tiwanaku and turn east to Laja. The airfield of Laja has a 1,501 m paved runway on the plain at over 12,500 ft; it lies close to the El Alto control zone, so contact La Paz before you arrive.",
+        "uk": "**Етап 9 — Тікіна й Тіуанако.** Від Копакабани маршрут іде вздовж півострова до протоки Тікіна — вузького каналу, через який невеликі пороми перевозять автобуси й авто між головним озером і його південною частиною, озером Віньяймарка. На північному сході над берегом з'являється біла стіна Кордильєри-Реаль. На південь від озера лежить Тіуанако — столиця цивілізації, що процвітала за століття до інків, об'єкт Світової спадщини ЮНЕСКО; на рівнині можна розгледіти платформу Акапана, огорожу Каласасая й Ворота Сонця, вирізьблені з однієї кам'яної брили. Лаха на схід від Тіуанако — невелике містечко на Альтіплано на шляху до Ла-Паса.\n\n*Навігація:* ідіть уздовж півострова на південний схід до Тікіни на висоті 14 000 футів, тоді перетніть південну частину озера до Тіуанако й поверніть на схід до Лахи. Аеродром Лахи має бетонну смугу 1501 м на рівнині вище 12 500 футів; він поруч із контрольованою зоною Ель-Альто, тож зв'яжіться з Ла-Пасом заздалегідь."
+      }
+    },
+    {
+      "from": "SLLJ",
+      "to": "SLOR",
+      "via": [
+        {
+          "name": { "en": "Lake Uru Uru", "uk": "Озеро Уру-Уру" },
+          "lat": -18.0944,
+          "lon": -67.0961,
+          "q": "Q1641307"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Past La Paz down the Altiplano.** East of Laja the plain ends at the rim of El Alto, and below it La Paz fills a deep canyon, with the triple summit of Illimani, about 21,000 ft, rising behind the city. El Alto airport on the rim, at about 13,300 ft, is one of the highest international airports in the world. The route then runs south-east down the Altiplano, a flat, dry plain between the Western and the Eastern Cordillera crossed by the road and railway to Oruro, with adobe villages and quinoa fields. Before Oruro lies the shallow Lake Uru Uru, often visited by flamingos.\n\n*Navigation:* leave Laja south-east, keeping clear of the El Alto control zone as ATC directs; Illimani stays far to the east. Cruise 14,500 ft down the plain along the road and railway, then pass Lake Uru Uru and turn north-east to Oruro. Juan Mendoza airport has a 4,016 m paved runway at about 12,100 ft.",
+        "uk": "**Етап 10 — Повз Ла-Пас уздовж Альтіплано.** На схід від Лахи рівнина закінчується краєм Ель-Альто, а під ним глибокий каньйон заповнює Ла-Пас, і за містом здіймається потрійна вершина Ільїмані заввишки близько 21 000 футів. Аеропорт Ель-Альто на краю каньйону, на висоті близько 13 300 футів, — один із найвищих міжнародних аеропортів світу. Далі маршрут іде на південний схід уздовж Альтіплано — пласкої сухої рівнини між Західною й Східною Кордильєрами, яку перетинають шосе й залізниця на Оруро, з глинобитними селами й полями кіноа. Перед Оруро лежить мілке озеро Уру-Уру, куди часто прилітають фламінго.\n\n*Навігація:* вилітайте з Лахи на південний схід, обходячи контрольовану зону Ель-Альто за вказівками диспетчера; Ільїмані лишається далеко на сході. Крейсерська висота 14 500 футів над рівниною вздовж шосе й залізниці, тоді пройдіть озеро Уру-Уру й поверніть на північний схід до Оруро. Аеропорт імені Хуана Мендоси має бетонну смугу 4016 м на висоті близько 12 100 футів."
+      }
+    },
+    {
+      "from": "SLOR",
+      "to": "XSL001K",
+      "via": [
+        {
+          "name": { "en": "Lake Poopó", "uk": "Озеро Поопо" },
+          "lat": -18.7819,
+          "lon": -67.0247,
+          "q": "Q464945"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Oruro and Lake Poopó.** Oruro grew as a mining town at the foot of low hills full of tin and silver mines, and its carnival, with the dance of the devils, is recognised by UNESCO as a masterpiece of the intangible heritage of humanity. South of the city the Desaguadero river feeds Lake Uru Uru and then Lake Poopó, once Bolivia's second-largest lake. Poopó is very shallow and has largely dried out in recent years; depending on the season you may see open water, salt crusts or bare mud flats. On its eastern shore, under the hills, lies the market town of Challapata.\n\n*Navigation:* depart Oruro south over the lakes at 14,000 ft; the flat lake beds make a good reference but poor contrast in bright light. Follow the eastern shore of Poopó to Challapata. The airstrip there has a 2,022 m soft runway at over 12,000 ft; check its condition before landing.",
+        "uk": "**Етап 11 — Оруро й озеро Поопо.** Оруро виросло як гірниче місто біля підніжжя невисоких пагорбів, повних олов'яних і срібних копалень, а його карнавал із танцем дияволів ЮНЕСКО визнало шедевром нематеріальної спадщини людства. На південь від міста річка Десагуадеро живить озеро Уру-Уру, а потім озеро Поопо, колись друге за величиною озеро Болівії. Поопо дуже мілке й останніми роками значною мірою пересохло; залежно від сезону можна побачити відкриту воду, соляну кірку чи голе мулисте дно. На його східному березі, під пагорбами, лежить ринкове містечко Чальяпата.\n\n*Навігація:* вилітайте з Оруро на південь над озерами на висоті 14 000 футів; пласкі озерні улоговини — добрий орієнтир, але при яскравому світлі мають слабкий контраст. Ідіть уздовж східного берега Поопо до Чальяпати. Злітна смуга там ґрунтова, 2022 м, на висоті понад 12 000 футів; перевірте її стан перед посадкою."
+      }
+    },
+    {
+      "from": "XSL001K",
+      "to": "SLUY",
+      "via": [
+        {
+          "name": { "en": "Salar de Uyuni, eastern edge", "uk": "Солончак Уюні, східний край" },
+          "lat": -20.25,
+          "lon": -67.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — To the Salar de Uyuni.** South of Challapata the Altiplano becomes ever drier: brown plains, dry river beds and isolated villages, with the volcanoes of the western border on the horizon. Then the Salar de Uyuni appears, the largest salt flat in the world, about 10,000 square kilometres of white salt crust. In the dry season it is a blinding white plain broken into hexagons; after rain a thin film of water turns it into a mirror of the sky. At its eastern edge the village of Colchani works the salt, and south of it lies the town of Uyuni, founded as a railway junction, with the rusting locomotives of its train cemetery outside the town.\n\n*Navigation:* fly south at 14,000 ft to the eastern edge of the salar, then follow the shore south-east to Uyuni. Over the salt there is no horizon or depth cue in bright light or when it is wet: keep the shore in sight and do not descend low. Uyuni airport has a 3,999 m paved runway at about 12,000 ft.",
+        "uk": "**Етап 12 — До солончака Уюні.** На південь від Чальяпати Альтіплано стає дедалі сухішим: бурі рівнини, сухі русла й поодинокі села, а на обрії — вулкани західного кордону. Тоді з'являється солончак Уюні — найбільший соляний степ світу, близько 10 000 квадратних кілометрів білої соляної кірки. У сухий сезон це сліпучо-біла рівнина, розбита на шестикутники; після дощу тонкий шар води перетворює її на дзеркало неба. На східному краю село Колчані добуває сіль, а на південь від нього лежить місто Уюні, засноване як залізничний вузол, з іржавими паровозами «кладовища потягів» за містом.\n\n*Навігація:* летіть на південь на висоті 14 000 футів до східного краю солончака, тоді вздовж берега на південний схід до Уюні. Над сіллю при яскравому світлі чи коли вона мокра немає ні обрію, ні відчуття висоти: тримайте берег у полі зору й не знижуйтеся. Аеропорт Уюні має бетонну смугу 3999 м на висоті близько 12 000 футів."
+      }
+    },
+    {
+      "from": "SLUY",
+      "to": "SLPO",
+      "via": [
+        {
+          "name": { "en": "Cerro Rico", "uk": "Серро-Ріко" },
+          "lat": -19.6189,
+          "lon": -65.7497,
+          "q": "Q1055970"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 13 — The silver mountain of Potosí.** North-east of Uyuni the route climbs over the eroded ranges of the Eastern Cordillera, red and ochre hills cut by dry canyons, with few roads and scattered mining camps. Then the cone of Cerro Rico rises above Potosí, the mountain whose silver made the city one of the largest and richest of the world in the 16th and 17th centuries. Its slopes are honeycombed with old mine entrances and waste heaps. Below it lies the colonial city with its churches and the Royal Mint, the Casa de la Moneda; Potosí is a UNESCO World Heritage Site and one of the highest cities in the world.\n\n*Navigation:* climb to 16,500 ft before the ranges north-east of Uyuni and follow the valleys towards Potosí. Pass beside Cerro Rico, about 15,800 ft, not over it, and stay at least 1,500 ft above the city. Captain Nicolás Rojas airport has a 2,810 m paved runway at about 12,900 ft, among the highest in the world: very long take-off and landing distances.",
+        "uk": "**Етап 13 — Срібна гора Потосі.** На північний схід від Уюні маршрут піднімається над розмитими хребтами Східної Кордильєри — червоними й вохристими пагорбами, порізаними сухими каньйонами, з небагатьма дорогами й розкиданими гірничими селищами. Тоді над Потосі постає конус Серро-Ріко — гори, срібло якої зробило місто в XVI–XVII століттях одним із найбільших і найбагатших у світі. Її схили поцятковані входами старих шахт і відвалами. Під нею лежить колоніальне місто з церквами й Королівським монетним двором Каса-де-ла-Монеда; Потосі — об'єкт Світової спадщини ЮНЕСКО й одне з найвищих міст світу.\n\n*Навігація:* наберіть 16 500 футів перед хребтами на північний схід від Уюні й ідіть долинами до Потосі. Обійдіть Серро-Ріко заввишки близько 15 800 футів збоку, а не над ним, і тримайтеся щонайменше 1500 футів над містом. Аеропорт імені капітана Ніколаса Рохаса має бетонну смугу 2810 м на висоті близько 12 900 футів, серед найвищих у світі: дуже довгі дистанції зльоту й посадки."
+      }
+    },
+    {
+      "from": "SLPO",
+      "to": "SLAL",
+      "via": [
+        {
+          "name": { "en": "Yotala and the Cachimayu valley", "uk": "Йотала й долина Качимаю" },
+          "lat": -19.159,
+          "lon": -65.264
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 14 — Down to Sucre, the white city.** The last leg descends north-east from the cold heights of Potosí into milder valleys. The road between the two cities winds through deep gorges and farmland, and near Yotala the valleys are green with orchards and old country estates. To the north, on its hills, lies Sucre, the constitutional capital of Bolivia, where independence was declared in 1825; its whitewashed colonial centre is a UNESCO World Heritage Site. The new Alcantarí airport lies in the hills south-east of the city and replaced the old airfield inside Sucre in 2016.\n\n*Navigation:* descend gently north-east from Potosí at 13,500 ft along the road valley to Yotala, staying clear of the ridges either side; Sucre will be visible to the north. Alcantarí airport has a 3,614 m paved runway, lower than Potosí but still above 9,000 ft; winds over the hills can be gusty.",
+        "uk": "**Етап 14 — Униз до Сукре, білого міста.** Останній етап спускається на північний схід із холодних висот Потосі до м'якших долин. Дорога між двома містами в'ється глибокими ущелинами й полями, а біля Йотали долини зеленіють садами й старими сільськими маєтками. На півночі, на своїх пагорбах, лежить Сукре — конституційна столиця Болівії, де 1825 року проголосили незалежність; його побілений колоніальний центр — об'єкт Світової спадщини ЮНЕСКО. Новий аеропорт Алькантарі лежить у пагорбах на південний схід від міста; 2016 року він замінив старий аеродром у самому Сукре.\n\n*Навігація:* плавно знижуйтеся на північний схід від Потосі на висоті 13 500 футів долиною дороги до Йотали, тримаючись подалі від хребтів обабіч; Сукре буде видно на півночі. Аеропорт Алькантарі має бетонну смугу 3614 м — нижче, ніж Потосі, але все одно вище 9000 футів; вітер над пагорбами може бути поривчастим."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Alejandro_Velasco_Astete",
+    "https://www3.congreso.gob.pe/Archivo/?K=4199",
+    "https://en.wikipedia.org/wiki/Juan_Bielovucic",
+    "https://en.wikipedia.org/wiki/Lloyd_A%C3%A9reo_Boliviano",
+    "https://en.wikipedia.org/wiki/Vilcabamba,_Peru"
+  ]
+}
