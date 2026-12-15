@@ -33,7 +33,7 @@ can tell a tour the pilot has not edited and give it the new texts.
       "from": "UKKJ",
       "to": "UKKV", // idents exactly as X-Plane 12's apt.dat has them
       "via": [
-        // 1–3 points on the way, in the order flown
+        // at least one point on the way, in the order flown: as many sights as the leg passes (the app allows up to 60)
         {
           "name": { "en": "Kyiv Pechersk Lavra", "uk": "Києво-Печерська лавра" },
           "lat": 50.4344,
@@ -61,6 +61,9 @@ can tell a tour the pilot has not edited and give it the new texts.
   airports. A tour of micro-states lists every country it stops in.
 - Points on the way: real sights and landmarks seen from the air, with
   correct coordinates (prefer the shipped Wikidata sights and their Q-id).
+  Put every sight the leg passes and the briefing names into `via`, in the
+  order flown, however many there are; leave a sight to the text only when
+  it lies off the line (the detour rule still holds).
   Mountains and volcanoes are passed beside, not over.
 - Texts in English and Ukrainian, factual, as a tour briefing: no invented
   pilot, crew, plot, letters or quotes (the pilot found such stories

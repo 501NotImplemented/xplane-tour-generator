@@ -1,0 +1,227 @@
+{
+  "id": "world-vfr-gb-wessex",
+  "countries": ["GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Wessex: White Horses, Stone Circles and the Jurassic Coast",
+    "uk": "Вессекс: білі коні, кам'яні кола й Юрське узбережжя"
+  },
+  "summary": {
+    "en": "Five legs across the chalk downs of southern England, from Popham past Highclere and the Uffington White Horse to Avebury, Silbury Hill and Bath, over Cheddar Gorge, Wells and Glastonbury to Branscombe, along the Jurassic Coast to Bournemouth, and past Salisbury and Stonehenge to Thruxton.",
+    "uk": "П'ять етапів над крейдяними пагорбами півдня Англії: від Попгема повз Гайклер і Білого коня Уффінгтона до Ейвбері, пагорба Сілбері й Бата, над ущелиною Чеддер, Веллсом і Ґластонбері до Бранскомба, вздовж Юрського узбережжя до Борнмута й повз Солсбері та Стоунгендж до Тракстона."
+  },
+  "story": {
+    "en": "Wessex was an Anglo-Saxon kingdom in the south and west of England; the name lives on for the counties of Hampshire, Wiltshire, Dorset and Somerset. Their chalk downs carry some of the densest groups of prehistoric monuments in Europe, and the coast of Dorset and east Devon exposes rocks of three geological periods. This tour links them in five short legs between small grass fields.\n\nIt starts at Popham in Hampshire and crosses the downs past Highclere Castle to the Uffington White Horse, a stylised figure cut into the chalk in the Bronze Age, beside the Ridgeway, one of the oldest roads in Britain. The second leg visits Avebury, where a Neolithic stone circle encloses part of a village, Silbury Hill, the largest prehistoric man-made mound in Europe, and the Cherhill White Horse of 1780, then passes Lacock Abbey, where William Henry Fox Talbot made one of the earliest photographic negatives in 1835, and the Roman baths of Bath.\n\nFrom Clutton Hill the route crosses the Mendip Hills to Cheddar Gorge, Wells Cathedral and Glastonbury Tor and Abbey, then runs across the Somerset Levels and the Blackdown Hills to Branscombe on the coast of east Devon. The fourth leg follows the Jurassic Coast, a UNESCO World Heritage Site: Lyme Regis and its fossil beaches, Golden Cap, Chesil Beach, the Iron Age hillfort of Maiden Castle, Durdle Door, Lulworth Cove, Corfe Castle and Old Harry Rocks.\n\nThe last leg passes Salisbury Cathedral, whose spire is the tallest in Britain, Old Sarum and Stonehenge. Salisbury Plain is also a cradle of British military aviation: an early flying school opened at Larkhill in 1910, and the Central Flying School was founded at Upavon in 1912. Old Sarum airfield dates from 1917, and Boscombe Down has long been a centre for test flying.\n\nThe airspace is busy: Salisbury Plain danger areas, the Lulworth ranges, the Boscombe Down zone, and the control zones of Bristol, Bournemouth and Southampton all lie on or beside the route. The fields are short grass strips; check each one's prior-permission rules before you fly.",
+    "uk": "Вессекс — англосаксонське королівство на півдні й заході Англії; його назва досі живе для графств Гемпшир, Вілтшир, Дорсет і Сомерсет. На їхніх крейдяних пагорбах — одні з найщільніших у Європі груп доісторичних пам'яток, а узбережжя Дорсета й східного Девона відкриває породи трьох геологічних періодів. Тур поєднує їх п'ятьма короткими етапами між невеликими трав'яними аеродромами.\n\nВін починається в Попгемі в Гемпширі й перетинає пагорби повз замок Гайклер до Білого коня Уффінгтона — стилізованої фігури, вирізаної в крейді ще в бронзову добу, біля Ріджвею, однієї з найдавніших доріг Британії. Другий етап відвідує Ейвбері, де неолітичне кам'яне коло охоплює частину села, пагорб Сілбері — найбільший доісторичний насип у Європі — і Черхіллського білого коня 1780 року, а тоді минає абатство Лакок, де Вільям Генрі Фокс Тальбот 1835 року зробив один із найперших фотографічних негативів, і римські терми Бата.\n\nВід Клаттон-Гілла маршрут перетинає пагорби Мендіп до ущелини Чеддер, собору у Веллсі й пагорба та абатства Ґластонбері, а тоді йде над низовиною Сомерсет-Левелс і пагорбами Блекдаун до Бранскомба на узбережжі східного Девона. Четвертий етап іде вздовж Юрського узбережжя — пам'ятки Світової спадщини ЮНЕСКО: Лайм-Реджіс із його пляжами скам'янілостей, Ґолден-Кеп, Чесіл-Біч, городище залізної доби Мейден-Касл, Дердл-Дор, бухта Лалворт, замок Корф і скелі Олд-Гаррі.\n\nОстанній етап минає Солсберійський собор, чий шпиль найвищий у Британії, Олд-Сарум і Стоунгендж. Солсберійська рівнина — ще й колиска британської військової авіації: 1910 року в Ларкгіллі відкрилася одна з перших льотних шкіл, а 1912 року в Апейвоні заснували Центральну льотну школу. Аеродром Олд-Сарум існує з 1917 року, а Боскомб-Даун віддавна є центром випробувальних польотів.\n\nПовітряний простір насичений: небезпечні зони Солсберійської рівнини, полігони Лалворта, зона Боскомб-Дауна й контрольовані зони Бристоля, Борнмута й Саутгемптона лежать на маршруті або поруч. Аеродроми — короткі трав'яні смуги; перед польотом перевірте правила попереднього дозволу для кожного."
+  },
+  "legs": [
+    {
+      "from": "EGHP",
+      "to": "XEG0060",
+      "via": [
+        {
+          "name": { "en": "Watership Down", "uk": "Пагорб Вотершип-Даун" },
+          "lat": 51.3133,
+          "lon": -1.2747
+        },
+        {
+          "name": { "en": "Highclere Castle", "uk": "Замок Гайклер" },
+          "lat": 51.3267,
+          "lon": -1.3606
+        },
+        {
+          "name": { "en": "Uffington White Horse", "uk": "Білий кінь Уффінгтона" },
+          "lat": 51.5775,
+          "lon": -1.5669
+        },
+        {
+          "name": { "en": "Wayland's Smithy", "uk": "Кузня Вейланда" },
+          "lat": 51.5667,
+          "lon": -1.5961
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Highclere and the Uffington White Horse.** From Popham the route heads north over the Hampshire downs to Watership Down, the chalk ridge that gave its name to Richard Adams's novel, and Highclere Castle, the Victorian seat of the Earls of Carnarvon, in its park below the downs. It then crosses the Kennet valley at Newbury and the Lambourn downs, with their racehorse gallops, to the Vale of White Horse. On the steep scarp above Uffington the white chalk horse runs below the ramparts of Uffington Castle hillfort, and a mile west along the Ridgeway lies Wayland's Smithy, a Neolithic long barrow in a ring of beech trees. Draycot lies to the south-west, just south of Swindon.\n\n*Navigation:* cruise 2,500 ft, keeping Swindon to the north; RAF Brize Norton's control zone lies further north and Lyneham to the west. The horse is best seen from the north. Draycot is a 700 m grass strip on the downs south of Swindon; prior permission required.",
+        "uk": "**Етап 1 — Гайклер і Білий кінь Уффінгтона.** Від Попгема маршрут іде на північ над пагорбами Гемпширу до Вотершип-Дауна — крейдяного хребта, що дав назву романові Річарда Адамса, — і замку Гайклер, вікторіанської резиденції графів Карнарвон у парку під пагорбами. Тоді він перетинає долину Кеннет біля Ньюбері й пагорби Ламборн з їхніми доріжками для скакових коней до Долини Білого коня. На крутому схилі над Уффінгтоном білий крейдяний кінь біжить під валами городища Уффінгтон-Касл, а за милю на захід уздовж Ріджвею лежить Кузня Вейланда — неолітичний довгий курган у колі буків. Дрейкот лежить на південний захід, одразу на південь від Свіндона.\n\n*Навігація:* 2500 футів, Свіндон лишайте на півночі; контрольована зона RAF Брайз-Нортон лежить далі на північ, Лайнгем — на захід. Коня найкраще видно з півночі. Дрейкот — трав'яна смуга 700 м на пагорбах на південь від Свіндона; потрібен попередній дозвіл."
+      }
+    },
+    {
+      "from": "XEG0060",
+      "to": "EG21",
+      "via": [
+        {
+          "name": { "en": "Avebury stone circle", "uk": "Кам'яне коло Ейвбері" },
+          "lat": 51.4286,
+          "lon": -1.8544
+        },
+        {
+          "name": { "en": "Silbury Hill", "uk": "Пагорб Сілбері" },
+          "lat": 51.4156,
+          "lon": -1.8572
+        },
+        {
+          "name": { "en": "West Kennet Long Barrow", "uk": "Довгий курган Вест-Кеннет" },
+          "lat": 51.4086,
+          "lon": -1.8508
+        },
+        {
+          "name": {
+            "en": "Cherhill White Horse and Lansdowne Monument",
+            "uk": "Черхіллський білий кінь і монумент Лансдаун"
+          },
+          "lat": 51.4264,
+          "lon": -1.9461
+        },
+        {
+          "name": { "en": "Lacock Abbey", "uk": "Абатство Лакок" },
+          "lat": 51.4147,
+          "lon": -2.1172,
+          "q": "Q1148460"
+        },
+        {
+          "name": { "en": "Roman Baths, Bath", "uk": "Римські терми, Бат" },
+          "lat": 51.3811,
+          "lon": -2.3597
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Avebury, Silbury Hill and Bath.** Just south-west of Draycot lies Avebury, where a great bank and ditch enclose a Neolithic stone circle with part of the village inside it. South of it rises Silbury Hill, the largest prehistoric man-made mound in Europe, and on the ridge beyond stands West Kennet Long Barrow. A few miles west, on the scarp of Cherhill Down, a white horse cut in 1780 lies below the stone obelisk of the Lansdowne Monument. The route then crosses the Avon valley to Lacock, a village kept almost unchanged around its abbey, and follows the river to Bath, with its Georgian crescents, the abbey and the Roman baths at its centre.\n\n*Navigation:* cruise 2,000 ft over the downs and at least 1,500 ft above Bath. Clutton Hill lies south of Bristol; stay clear of the Bristol control zone and below its controlled airspace, and talk to Bristol. The field has a 617 m grass strip; prior permission required.",
+        "uk": "**Етап 2 — Ейвбері, Сілбері й Бат.** Одразу на південний захід від Дрейкота лежить Ейвбері, де великий вал із ровом оточує неолітичне кам'яне коло, а всередині стоїть частина села. На південь від нього здіймається пагорб Сілбері — найбільший доісторичний насип у Європі, — а на хребті за ним лежить довгий курган Вест-Кеннет. За кілька миль на захід, на схилі Черхілл-Дауна, під кам'яним обеліском монумента Лансдаун лежить білий кінь, вирізаний 1780 року. Тоді маршрут перетинає долину Ейвона до Лакока — села, яке майже не змінилося довкола свого абатства, — і йде вздовж річки до Бата з його георгіанськими півколами будинків, абатством і римськими термами в центрі.\n\n*Навігація:* 2000 футів над пагорбами й щонайменше 1500 футів над Батом. Клаттон-Гілл лежить на південь від Бристоля: тримайтеся осторонь контрольованої зони Бристоля й нижче його контрольованого простору та виходьте на зв'язок із Бристолем. Трав'яна смуга 617 м; потрібен попередній дозвіл."
+      }
+    },
+    {
+      "from": "EG21",
+      "to": "EG33",
+      "via": [
+        {
+          "name": { "en": "Chew Valley Lake", "uk": "Озеро Чу-Веллі" },
+          "lat": 51.3347,
+          "lon": -2.618,
+          "q": "Q3044337"
+        },
+        {
+          "name": { "en": "Cheddar Gorge", "uk": "Ущелина Чеддер" },
+          "lat": 51.2836,
+          "lon": -2.7647
+        },
+        {
+          "name": { "en": "Wells Cathedral", "uk": "Собор у Веллсі" },
+          "lat": 51.2103,
+          "lon": -2.6431
+        },
+        {
+          "name": { "en": "Glastonbury Tor", "uk": "Ґластонберійський Тор" },
+          "lat": 51.1442,
+          "lon": -2.6986
+        },
+        {
+          "name": { "en": "Glastonbury Abbey", "uk": "Ґластонберійське абатство" },
+          "lat": 51.1461,
+          "lon": -2.7153,
+          "q": "Q544113"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Cheddar, Wells and Glastonbury.** West of Clutton Hill lies Chew Valley Lake, a reservoir with wooded shores, and beyond it the Mendip Hills. On their southern edge Cheddar Gorge cuts deep into the limestone in a winding cleft with sheer cliffs. The route turns east along the foot of the hills to Wells, a small city around its Gothic cathedral with a carved west front and the moated Bishop's Palace. South of it, above the flat Somerset Levels, rises Glastonbury Tor with the roofless St Michael's Tower on its summit, and at its foot lie the ruins of Glastonbury Abbey. The route then crosses the Levels and the Blackdown Hills to the Devon coast.\n\n*Navigation:* cruise 2,500 ft; keep clear of Bristol to the north and of the Yeovilton and Merryfield zones east and south of the line. Branscombe is a 709 m grass strip on a cliff-top near the sea; prior permission required, and expect turbulence with a southerly wind.",
+        "uk": "**Етап 3 — Чеддер, Веллс і Ґластонбері.** На захід від Клаттон-Гілла лежить озеро Чу-Веллі — водосховище з лісистими берегами, а за ним пагорби Мендіп. На їхньому південному краю ущелина Чеддер глибоко врізається у вапняк звивистою щілиною з прямовисними скелями. Маршрут повертає на схід уздовж підніжжя пагорбів до Веллса — невеликого міста довкола готичного собору з різьбленим західним фасадом і оточеного ровом єпископського палацу. На південь від нього над пласкою низовиною Сомерсет-Левелс здіймається Ґластонберійський Тор із вежею Святого Михаїла без даху на вершині, а біля його підніжжя лежать руїни Ґластонберійського абатства. Тоді маршрут перетинає низовину й пагорби Блекдаун до узбережжя Девона.\n\n*Навігація:* 2500 футів; тримайтеся осторонь Бристоля на півночі та зон Йовілтона й Меррифілда на схід і на південь від лінії. Бранскомб — трав'яна смуга 709 м на кручі біля моря; потрібен попередній дозвіл, за південного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "EG33",
+      "to": "EGHH",
+      "via": [
+        {
+          "name": { "en": "The Cobb, Lyme Regis", "uk": "Мол Кобб, Лайм-Реджіс" },
+          "lat": 50.7206,
+          "lon": -2.9381
+        },
+        {
+          "name": { "en": "Golden Cap", "uk": "Ґолден-Кеп" },
+          "lat": 50.7228,
+          "lon": -2.8411
+        },
+        {
+          "name": { "en": "Chesil Beach at Abbotsbury", "uk": "Чесіл-Біч біля Абботсбері" },
+          "lat": 50.66,
+          "lon": -2.6
+        },
+        {
+          "name": { "en": "Maiden Castle", "uk": "Городище Мейден-Касл" },
+          "lat": 50.6947,
+          "lon": -2.47
+        },
+        {
+          "name": { "en": "Durdle Door", "uk": "Дердл-Дор" },
+          "lat": 50.6214,
+          "lon": -2.2767
+        },
+        {
+          "name": { "en": "Lulworth Cove", "uk": "Бухта Лалворт" },
+          "lat": 50.6189,
+          "lon": -2.2478
+        },
+        {
+          "name": { "en": "Corfe Castle", "uk": "Замок Корф" },
+          "lat": 50.6399,
+          "lon": -2.0589,
+          "q": "Q1236511"
+        },
+        {
+          "name": { "en": "Old Harry Rocks", "uk": "Скелі Олд-Гаррі" },
+          "lat": 50.6431,
+          "lon": -1.9247
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the Jurassic Coast.** The route follows the coast east into Dorset. At Lyme Regis the curved stone harbour wall of the Cobb shelters the town, and the crumbling cliffs on either side are famous for fossils. Golden Cap, the highest cliff on the south coast of England, glows with its yellow sandstone top. At Abbotsbury begins Chesil Beach, a shingle bank running about 29 km to Portland with a lagoon behind it. Inland, outside Dorchester, the grass ramparts of Maiden Castle, one of the largest Iron Age hillforts in Europe, wrap around a whole hilltop. Back on the coast, the limestone arch of Durdle Door stands in the sea beside the round bay of Lulworth Cove. The route then crosses the Purbeck Hills over the ruins of Corfe Castle, slighted after the Civil War, to the white chalk stacks of Old Harry Rocks.\n\n*Navigation:* fly the coast at 2,000 ft. The Lulworth ranges (D026) begin just east of Lulworth Cove and extend out to sea; check whether they are active and route inland north of them if they are. Contact Bournemouth before Old Harry Rocks. Bournemouth has a 2,269 m paved runway in its own control zone.",
+        "uk": "**Етап 4 — Юрське узбережжя.** Маршрут іде вздовж узбережжя на схід у Дорсет. У Лайм-Реджісі вигнутий кам'яний мол Кобб захищає місто, а осипчасті скелі обабіч славляться скам'янілостями. Ґолден-Кеп, найвища круча на південному узбережжі Англії, сяє жовтою пісковиковою верхівкою. Біля Абботсбері починається Чесіл-Біч — галечниковий вал завдовжки близько 29 км до Портленда з лагуною за ним. Углибині суходолу, за Дорчестером, трав'яні вали Мейден-Касла, одного з найбільших городищ залізної доби в Європі, оперізують цілу вершину пагорба. Знову на березі вапнякова арка Дердл-Дор стоїть у морі поруч із круглою бухтою Лалворт. Тоді маршрут перетинає пагорби Пербек над руїнами замку Корф, зруйнованого після громадянської війни, до білих крейдяних стовпів Олд-Гаррі.\n\n*Навігація:* уздовж берега на 2000 футах. Полігони Лалворта (D026) починаються одразу на схід від бухти Лалворт і заходять у море; перевірте, чи вони активні, і якщо так — обходьте їх з півночі над суходолом. Виходьте на зв'язок із Борнмутом до Олд-Гаррі. У Борнмуті асфальтова смуга 2269 м у власній контрольованій зоні."
+      }
+    },
+    {
+      "from": "EGHH",
+      "to": "EGHO",
+      "via": [
+        {
+          "name": { "en": "Salisbury Cathedral", "uk": "Солсберійський собор" },
+          "lat": 51.0651,
+          "lon": -1.7975
+        },
+        {
+          "name": { "en": "Old Sarum", "uk": "Олд-Сарум" },
+          "lat": 51.0933,
+          "lon": -1.8047,
+          "q": "Q782719"
+        },
+        {
+          "name": { "en": "Stonehenge", "uk": "Стоунгендж" },
+          "lat": 51.1789,
+          "lon": -1.8261,
+          "q": "Q39671"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Salisbury, Old Sarum and Stonehenge.** From Bournemouth the route heads north up the Avon valley, with the heaths and woods of the New Forest to the east, to Salisbury, where the cathedral's spire, the tallest in Britain, rises above the water meadows. Just north of the city is Old Sarum, an Iron Age hillfort that held a Norman castle and the first cathedral, with Old Sarum airfield beside it. The route then follows the Avon up to Stonehenge on the open downs, the great stone circle at the heart of a landscape of barrows and earthworks. From there it turns east past Boscombe Down to Thruxton.\n\n*Navigation:* cruise 2,000 ft and keep clear of the Old Sarum circuit. Stonehenge lies inside the Boscombe Down zone and just south of the Salisbury Plain danger areas: talk to Boscombe Zone, pass the stones on the south side and do not enter the danger areas. Thruxton has a 967 m paved runway inside a motor-racing circuit; expect busy training traffic.",
+        "uk": "**Етап 5 — Солсбері, Олд-Сарум і Стоунгендж.** Від Борнмута маршрут іде на північ долиною Ейвона, лишаючи на сході пустища й ліси Нью-Фореста, до Солсбері, де над заплавними луками здіймається шпиль собору, найвищий у Британії. Одразу на північ від міста — Олд-Сарум, городище залізної доби, де стояли нормандський замок і перший собор, а поруч аеродром Олд-Сарум. Тоді маршрут іде вгору Ейвоном до Стоунгенджа на відкритих пагорбах — великого кам'яного кола посеред краю курганів і земляних валів. Звідти він повертає на схід повз Боскомб-Даун до Тракстона.\n\n*Навігація:* 2000 футів, тримайтеся осторонь кола аеродрому Олд-Сарум. Стоунгендж лежить у зоні Боскомб-Дауна й одразу на південь від небезпечних зон Солсберійської рівнини: виходьте на зв'язок із Boscombe Zone, минайте камені з південного боку й не заходьте в небезпечні зони. У Тракстоні асфальтова смуга 967 м усередині автогоночної траси; чекайте жвавого навчального руху."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Uffington_White_Horse",
+    "https://en.wikipedia.org/wiki/Highclere_Castle",
+    "https://whc.unesco.org/en/list/373",
+    "https://en.wikipedia.org/wiki/Silbury_Hill",
+    "https://en.wikipedia.org/wiki/Cherhill_White_Horse",
+    "https://en.wikipedia.org/wiki/Lacock_Abbey",
+    "https://en.wikipedia.org/wiki/Cheddar_Gorge",
+    "https://en.wikipedia.org/wiki/Glastonbury_Tor",
+    "https://whc.unesco.org/en/list/1029",
+    "https://en.wikipedia.org/wiki/Golden_Cap",
+    "https://en.wikipedia.org/wiki/Chesil_Beach",
+    "https://en.wikipedia.org/wiki/Maiden_Castle,_Dorset",
+    "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+    "https://en.wikipedia.org/wiki/Old_Sarum_Airfield",
+    "https://en.wikipedia.org/wiki/Central_Flying_School"
+  ]
+}

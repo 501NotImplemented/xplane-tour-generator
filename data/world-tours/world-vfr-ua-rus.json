@@ -1,0 +1,261 @@
+{
+  "id": "world-vfr-ua-rus",
+  "countries": ["UA", "PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Old Capitals of Rus: From Chernihiv to Halych",
+    "uk": "Давні столиці Русі: від Чернігова до Галича"
+  },
+  "summary": {
+    "en": "Seven legs east to west from Chernihiv to Ivano-Frankivsk through the princely towns of Kyivan Rus and the Kingdom of Galicia–Volhynia: Chernihiv, Vyshhorod, Bilhorod, Zviahel, Peresopnytsia, Lutsk, Volodymyr, Kholm in Poland, Belz, Lviv and Old Halych.",
+    "uk": "Сім етапів зі сходу на захід, від Чернігова до Івано-Франківська, княжими містами Київської Русі й Галицько-Волинської держави: Чернігів, Вишгород, Білгород, Звягель, Пересопниця, Луцьк, Володимир, Холм у Польщі, Белз, Львів і Давній Галич."
+  },
+  "story": {
+    "en": "Kyivan Rus was a state of princes ruling from many towns, and after the 12th century its centre of gravity shifted west, to the principalities of Volhynia and Galicia, which Roman Mstyslavych and his son Danylo joined into one state. This tour follows that shift from east to west, over the towns where the chronicles were written and the stone churches of the princes still stand.\n\nIt starts at Chernihiv, the seat of a powerful principality, whose Transfiguration Cathedral, begun in the 1030s, is one of the oldest surviving churches of Rus. The first leg follows the Desna past the ruined church at Oster to Vyshhorod above the Dnieper, the town of Princess Olha and of the saints Borys and Hlib, and passes Kyiv with St Sophia's Cathedral on the horizon. West of Kyiv lies Bilhorod, a fortress of Volodymyr the Great, and the route continues through Zhytomyr and old Zviahel to the ruins of Korets castle and on into Volhynia.\n\nIn Volhynia the tour passes Peresopnytsia, where the Peresopnytsia Gospel was written in the 1550s, Lutsk with Lubart's castle, and Volodymyr, the capital of the Volhynian princes, with the Assumption Cathedral of 1160. The fifth leg crosses the Buh into Poland to Chełm, Kholm in the chronicles, the town Danylo of Galicia founded and made his capital; he was buried there in 1264. From Kholm the route turns south past Belz, the seat of a small principality, to Lviv, the town Danylo named after his son Lev. The last leg reaches Krylos, the site of Old Halych, the capital of Galicia, where the foundations of the 12th-century Assumption Cathedral lie open on a hill above the Dniester valley.\n\nThe country is flat and wooded in the east, with marshes and lakes in Volhynia and low hills towards the Carpathians. North of Kyiv the Chornobyl exclusion zone is closed airspace in the real world; the first leg keeps south-east of it. The leg into Poland crosses a state border.",
+    "uk": "Київська Русь була державою князів, що правили з багатьох міст, а після XII століття її центр ваги змістився на захід — до Волинського й Галицького князівств, які Роман Мстиславич і його син Данило об'єднали в одну державу. Цей тур іде за цим зсувом зі сходу на захід, над містами, де писалися літописи й де досі стоять кам'яні храми князів.\n\nПочаток — у Чернігові, столиці могутнього князівства, де Спасо-Преображенський собор, закладений у 1030-х роках, належить до найдавніших збережених храмів Русі. Перший етап іде вздовж Десни повз руїни храму в Острі до Вишгорода над Дніпром — міста княгині Ольги й святих Бориса і Гліба — і минає Київ із Софійським собором на обрії. На захід від Києва лежить Білгород, фортеця Володимира Великого, а маршрут веде далі через Житомир і давній Звягель до руїн Корецького замку й на Волинь.\n\nНа Волині тур минає Пересопницю, де в 1550-х роках створено Пересопницьке Євангеліє, Луцьк із замком Любарта й Володимир, столицю волинських князів, з Успенським собором 1160 року. П'ятий етап перетинає Буг і входить у Польщу, до Холма — міста, яке заснував і зробив своєю столицею Данило Галицький; 1264 року його там і поховали. Від Холма маршрут повертає на південь повз Белз, осідок невеликого князівства, до Львова, міста, яке Данило назвав на честь сина Лева. Останній етап виходить до Крилоса — місця Давнього Галича, столиці Галицького князівства, де на пагорбі над долиною Дністра відкрито фундаменти Успенського собору XII століття.\n\nНа сході край рівнинний і лісистий, на Волині — з болотами й озерами, ближче до Карпат — з низькими пагорбами. На північ від Києва в реальному світі закритий простір Чорнобильської зони відчуження; перший етап обходить її з південного сходу. Етап до Польщі перетинає державний кордон."
+  },
+  "legs": [
+    {
+      "from": "XUK000U",
+      "to": "XUK0012",
+      "via": [
+        {
+          "name": {
+            "en": "Transfiguration Cathedral, Chernihiv",
+            "uk": "Спасо-Преображенський собор, Чернігів"
+          },
+          "lat": 51.4875,
+          "lon": 31.3087
+        },
+        {
+          "name": {
+            "en": "Antonii Caves and Trinity Monastery, Chernihiv",
+            "uk": "Антонієві печери й Троїцький монастир, Чернігів"
+          },
+          "lat": 51.4772,
+          "lon": 31.2797,
+          "q": "Q4463578"
+        },
+        {
+          "name": {
+            "en": "Yurii's Church ruins, Oster",
+            "uk": "Юр'єва божниця, Остер"
+          },
+          "lat": 50.9468,
+          "lon": 30.8792
+        },
+        {
+          "name": {
+            "en": "Kyiv Hydroelectric Power Plant",
+            "uk": "Київська ГЕС"
+          },
+          "lat": 50.5888,
+          "lon": 30.5119,
+          "q": "Q3443779"
+        },
+        {
+          "name": {
+            "en": "Vyshhorod",
+            "uk": "Вишгород"
+          },
+          "lat": 50.584,
+          "lon": 30.489
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Chernihiv, Oster and Vyshhorod.** Just after take-off the route passes over the old centre of Chernihiv, where the Transfiguration Cathedral, begun by Prince Mstyslav in the 1030s, stands among other churches on the high bank of the Desna; the Antonii Caves, a cave monastery of the 11th century, lie on the Boldyni hills nearby, below the Trinity Monastery. The route follows the Desna south-west to Oster, where the apse of the 12th-century Yurii's Church still stands as a ruin. At Vyshhorod on the Dnieper the saints Borys and Hlib were first buried. Kyiv, with St Sophia's Cathedral and the site of the Tithe Church, lies to the south; see it from the edge rather than over the city.\n\n*Navigation:* pass over the old centre and the Boldyni hills, follow the Desna south-west to Oster, then cross the Dnieper near the Kyiv dam at Vyshhorod. Do not stray north: the Chornobyl exclusion zone lies beyond the Kyiv Reservoir. Keep north and west of the Zhuliany control zone. Cruise 2,000 ft. Chaika has a 1,249 m grass runway.",
+        "uk": "**Етап 1 — Чернігів, Остер і Вишгород.** Одразу після зльоту маршрут проходить над старим центром Чернігова, де Спасо-Преображенський собор, закладений князем Мстиславом у 1030-х роках, стоїть серед інших храмів на високому березі Десни; поруч, на Болдиних горах, лежать Антонієві печери — печерний монастир XI століття, над яким стоїть Троїцький монастир. Маршрут іде вздовж Десни на південний захід до Остра, де досі стоїть руїна апсиди Юр'євої божниці XII століття. У Вишгороді над Дніпром уперше поховали святих Бориса і Гліба. Київ із Софійським собором і місцем Десятинної церкви лежить на півдні; оглядайте його з краю, а не над містом.\n\n*Навігація:* пройдіть над старим центром і Болдиними горами, ідіть уздовж Десни на південний захід до Остра, потім перетніть Дніпро біля Київської ГЕС у Вишгороді. Не відхиляйтеся на північ: за Київським водосховищем лежить Чорнобильська зона відчуження. Тримайтеся на північ і захід від зони Жулян. Висота 2000 футів. Чайка має ґрунтову смугу 1249 м."
+      }
+    },
+    {
+      "from": "XUK0012",
+      "to": "XUK000G",
+      "via": [
+        {
+          "name": {
+            "en": "Bilhorod Kyivskyi",
+            "uk": "Білгород Київський"
+          },
+          "lat": 50.3835,
+          "lon": 30.2167,
+          "q": "Q4081707"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Bilhorod and the road to Zhytomyr.** A few miles south-west of Chaika, on the Irpin river, lies the village of Bilohorodka. Here stood Bilhorod, a fortress town founded by Volodymyr the Great at the end of the 10th century to guard the western approach to Kyiv; the earthen ramparts of its citadel can still be traced. The chronicles mention it often until it was destroyed in the Mongol invasion of 1240. Beyond it the route crosses a long stretch of forest and fields along the Kyiv–Zhytomyr highway to Zhytomyr on the Teteriv, a town the chronicles mention in the 13th century.\n\n*Navigation:* fly south-west to Bilohorodka on the Irpin, then west along the highway to Zhytomyr. Cruise 2,000 ft. Zhytomyr has a 1,650 m paved runway east of the city; Ozerne air base lies 6 NM to the south.",
+        "uk": "**Етап 2 — Білгород і дорога на Житомир.** За кілька кілометрів на південний захід від Чайки, над Ірпенем, лежить село Білогородка. Тут стояв Білгород — місто-фортеця, яке Володимир Великий заснував наприкінці X століття для захисту західних підступів до Києва; земляні вали його дитинця видно й досі. Літописи часто згадують його аж до знищення під час монгольської навали 1240 року. Далі маршрут перетинає довгу смугу лісів і полів уздовж траси Київ — Житомир до Житомира над Тетеревом, міста, яке літописи згадують у XIII столітті.\n\n*Навігація:* летіть на південний захід до Білогородки над Ірпенем, потім на захід уздовж траси до Житомира. Висота 2000 футів. Житомир має бетонну смугу 1650 м на схід від міста; за 6 миль на південь лежить військовий аеродром Озерне."
+      }
+    },
+    {
+      "from": "XUK000G",
+      "to": "UKLR",
+      "via": [
+        {
+          "name": {
+            "en": "Zviahel",
+            "uk": "Звягель"
+          },
+          "lat": 50.5833,
+          "lon": 27.6333
+        },
+        {
+          "name": {
+            "en": "Korets castle ruins",
+            "uk": "Руїни Корецького замку"
+          },
+          "lat": 50.6178,
+          "lon": 27.1631
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Zviahel and Korets.** West of Zhytomyr the route crosses the wooded uplands of the Sluch basin to Zviahel, an old town on the Sluch that the chronicles call Vozviahel; it was renamed Novohrad-Volynskyi in the 18th century and has its old name back again. Further west, Korets on the Korchyk river is mentioned in the chronicles as Korchesk. Above the river stand the ruins of the castle of the Koretsky princes, and the town also has a convent with a large church. Ostroh, the seat of the Ostrozky princes, lies about 15 NM south of this leg.\n\n*Navigation:* fly west along the Zhytomyr–Rivne highway to Zviahel on the Sluch and on to Korets, then descend over the open fields towards Rivne. Cruise 2,000 ft. Rivne has a 2,626 m paved runway west of the city.",
+        "uk": "**Етап 3 — Звягель і Корець.** На захід від Житомира маршрут перетинає лісисті височини басейну Случі до Звягеля — давнього міста над Случчю, яке літописи називають Возвяглем; у XVIII столітті його перейменували на Новоград-Волинський, а тепер місту повернуто давню назву. Далі на захід Корець над річкою Корчик літописи згадують як Корческ. Над річкою стоять руїни замку князів Корецьких, а в місті є ще й жіночий монастир із великим храмом. Острог, осідок князів Острозьких, лежить приблизно за 15 миль на південь від цього етапу.\n\n*Навігація:* летіть на захід уздовж траси Житомир — Рівне до Звягеля над Случчю й далі до Корця, тоді знижуйтеся над відкритими полями до Рівного. Висота 2000 футів. Рівне має бетонну смугу 2626 м на захід від міста."
+      }
+    },
+    {
+      "from": "UKLR",
+      "to": "XUK000T",
+      "via": [
+        {
+          "name": {
+            "en": "Peresopnytsia",
+            "uk": "Пересопниця"
+          },
+          "lat": 50.6686,
+          "lon": 25.9931
+        },
+        {
+          "name": {
+            "en": "Olyka Castle",
+            "uk": "Олицький замок"
+          },
+          "lat": 50.7233,
+          "lon": 25.8086,
+          "q": "Q2577195"
+        },
+        {
+          "name": {
+            "en": "Lubart's Castle, Lutsk",
+            "uk": "Замок Любарта, Луцьк"
+          },
+          "lat": 50.7389,
+          "lon": 25.3233,
+          "q": "Q1866166"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Peresopnytsia, Olyka and Lutsk.** North-west of Rivne the village of Peresopnytsia lies on the Stubla. In the 12th century it was the seat of a small principality, and in the 1550s the Peresopnytsia Gospel, a richly illuminated translation of the Gospels into the written language of the time, was made at its monastery. Further west stands the Radziwiłł castle at Olyka, a later fortress of the 16th century. The leg ends at Lutsk on the Styr, the seat of the Lutsk princes, where Lubart's Castle with its brick towers stands in a loop of the river. Dubno and its castle lie about 15 NM south of the route.\n\n*Navigation:* fly north-west to Peresopnytsia, then west over Olyka to Lutsk. Cruise 2,000 ft, at least 1,500 ft over Lutsk. The castle lies in the city south-west of the field; Lutsk air base has a 2,500 m paved runway north-east of the city.",
+        "uk": "**Етап 4 — Пересопниця, Олика й Луцьк.** На північний захід від Рівного над річкою Стублою лежить село Пересопниця. У XII столітті тут був осідок невеликого князівства, а в 1550-х роках у місцевому монастирі створено Пересопницьке Євангеліє — багато ілюстрований переклад Євангелій тогочасною книжною мовою. Далі на захід стоїть замок Радзивіллів в Олиці, пізніша фортеця XVI століття. Етап завершується в Луцьку над Стиром, осідку луцьких князів, де в петлі річки стоїть замок Любарта з цегляними вежами. Дубно з його замком лежить приблизно за 15 миль на південь від маршруту.\n\n*Навігація:* летіть на північний захід до Пересопниці, потім на захід через Олику до Луцька. Висота 2000 футів, над Луцьком щонайменше 1500 футів. Замок стоїть у місті на південний захід від аеродрому; військовий аеродром Луцьк має бетонну смугу 2500 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "XUK000T",
+      "to": "EPCD",
+      "via": [
+        {
+          "name": {
+            "en": "Zymne Monastery",
+            "uk": "Зимненський монастир"
+          },
+          "lat": 50.8017,
+          "lon": 24.3275
+        },
+        {
+          "name": {
+            "en": "Assumption Cathedral, Volodymyr",
+            "uk": "Успенський собор, Володимир"
+          },
+          "lat": 50.8515,
+          "lon": 24.3308
+        },
+        {
+          "name": {
+            "en": "Cathedral Hill, Chełm",
+            "uk": "Соборна гора, Холм"
+          },
+          "lat": 51.1328,
+          "lon": 23.4775
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Volodymyr and Kholm.** West of Lutsk the route crosses the flat fields of Volhynia to the Luha river. On a hill south of Volodymyr stands the walled Zymne Monastery, which tradition links with Volodymyr the Great. Volodymyr itself was the capital of the Volhynian princes; its Assumption Cathedral, built by Prince Mstyslav Iziaslavych in 1160, is one of the oldest surviving churches in Volhynia. Beyond the Buh, now the border with Poland, lies Chełm, the Kholm of the chronicles. Danylo of Galicia founded the town, made it his capital and was buried here in 1264. The basilica on Cathedral Hill stands where his court once was.\n\n*Navigation:* fly west to Volodymyr, then north-west across the Buh to Chełm. This leg crosses a state border. Cruise 2,000 ft, at least 1,500 ft over the towns. Depułtycze Królewskie has a 1,022 m paved runway 3 NM south-west of Chełm.",
+        "uk": "**Етап 5 — Володимир і Холм.** На захід від Луцька маршрут перетинає рівні волинські поля до річки Луги. На пагорбі на південь від Володимира стоїть обнесений мурами Зимненський монастир, який переказ пов'язує з Володимиром Великим. Сам Володимир був столицею волинських князів; Успенський собор, який князь Мстислав Ізяславич звів 1160 року, — один із найдавніших збережених храмів Волині. За Бугом, тепер кордоном із Польщею, лежить Хелм — літописний Холм. Данило Галицький заснував місто, зробив його своєю столицею, і 1264 року його тут поховали. Базиліка на Соборній горі стоїть там, де колись був його двір.\n\n*Навігація:* летіть на захід до Володимира, потім на північний захід через Буг до Холма. Етап перетинає державний кордон. Висота 2000 футів, над містами щонайменше 1500 футів. Депултиче-Крулевське має бетонну смугу 1022 м за 3 милі на південний захід від Холма."
+      }
+    },
+    {
+      "from": "EPCD",
+      "to": "UKLL",
+      "via": [
+        {
+          "name": {
+            "en": "Belz",
+            "uk": "Белз"
+          },
+          "lat": 50.38,
+          "lon": 24.02
+        },
+        {
+          "name": {
+            "en": "Lviv High Castle",
+            "uk": "Високий замок, Львів"
+          },
+          "lat": 49.8483,
+          "lon": 24.0389,
+          "q": "Q2623848"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Belz and Lviv.** From Chełm the route runs south-east, back across the Buh into Ukraine, over flat farmland towards the Solokiia river and Belz. The chronicles first mention Belz in 1030; it was the seat of a small Rus principality and later of a voivodeship, and today it is a quiet town by the Polish border. Further south the land rises into the low hills of Roztochia, and the leg ends at Lviv. The town was founded by Danylo of Galicia and named after his son Lev; it is first mentioned in 1256. Above the old town rises the High Castle hill, where the princely castle once stood and where a mound now stands.\n\n*Navigation:* fly south-east across the border to Belz, then south over Roztochia to Lviv. This leg crosses a state border. Cruise 2,000 ft. Lviv is a large international airport with a 3,305 m paved runway south-west of the city; the High Castle lies 4 NM to its north-east, so see it before joining the circuit.",
+        "uk": "**Етап 6 — Белз і Львів.** Від Холма маршрут іде на південний схід, знову через Буг в Україну, над рівними полями до річки Солокії й Белза. Літописи вперше згадують Белз 1030 року; він був осідком невеликого руського князівства, а згодом воєводства, і нині це тихе місто біля польського кордону. Південніше земля піднімається низькими пагорбами Розточчя, і етап завершується у Львові. Місто заснував Данило Галицький і назвав на честь сина Лева; вперше його згадано 1256 року. Над старим містом підноситься гора Високого замку, де колись стояв княжий замок, а тепер насипано курган.\n\n*Навігація:* летіть на південний схід через кордон до Белза, потім на південь над Розточчям до Львова. Етап перетинає державний кордон. Висота 2000 футів. Львів — великий міжнародний аеропорт зі смугою 3305 м на південний захід від міста; Високий замок лежить за 4 милі на північний схід від нього, тож огляньте його ще до входу в коло."
+      }
+    },
+    {
+      "from": "UKLL",
+      "to": "UKLI",
+      "via": [
+        {
+          "name": {
+            "en": "Zvenyhorod hillfort",
+            "uk": "Городище Звенигорода"
+          },
+          "lat": 49.713,
+          "lon": 24.268
+        },
+        {
+          "name": {
+            "en": "Halych castle",
+            "uk": "Галицький замок"
+          },
+          "lat": 49.1272,
+          "lon": 24.7322
+        },
+        {
+          "name": {
+            "en": "Krylos, site of Old Halych",
+            "uk": "Крилос, Давній Галич"
+          },
+          "lat": 49.0883,
+          "lon": 24.6886
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Zvenyhorod and Old Halych.** South-east of Lviv lies the village of Zvenyhorod, beside the earthworks of a town that in the 11th and 12th centuries was the seat of the Zvenyhorod principality and was destroyed in the Mongol invasion. The route continues over the hills of Opillia to the Dniester at Halych, where the ruins of a later castle stand on a hill above the town. A few miles south, on a high promontory at Krylos, lay Old Halych, the capital of the Galician princes. Archaeologists have uncovered here the foundations of the Assumption Cathedral of the 12th century, and the site is now a historical reserve.\n\n*Navigation:* fly south-east to Zvenyhorod, then over Opillia to the Dniester at Halych, and south past Krylos to Ivano-Frankivsk. Cruise 2,500 ft over the hills. Ivano-Frankivsk has a 2,502 m paved runway south-west of the city centre; the Carpathians rise to the south-west.",
+        "uk": "**Етап 7 — Звенигород і Давній Галич.** На південний схід від Львова лежить село Звенигород, біля валів міста, яке в XI–XII століттях було осідком Звенигородського князівства й загинуло під час монгольської навали. Маршрут веде далі пагорбами Опілля до Дністра біля Галича, де на горі над містом стоять руїни пізнішого замку. За кілька кілометрів на південь, на високому мисі біля Крилоса, лежав Давній Галич — столиця галицьких князів. Археологи відкрили тут фундаменти Успенського собору XII століття, і тепер це історичний заповідник.\n\n*Навігація:* летіть на південний схід до Звенигорода, потім над Опіллям до Дністра біля Галича й на південь повз Крилос до Івано-Франківська. Висота 2500 футів над пагорбами. Івано-Франківськ має бетонну смугу 2502 м на південний захід від центру міста; на південному заході здіймаються Карпати."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Galicia–Volhynia",
+    "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Chernihiv",
+    "https://en.wikipedia.org/wiki/Bilohorodka",
+    "https://en.wikipedia.org/wiki/Peresopnytsia_Gospel",
+    "https://en.wikipedia.org/wiki/Cathedral_of_the_Dormition,_Volodymyr",
+    "https://en.wikipedia.org/wiki/Zymne_Monastery",
+    "https://en.wikipedia.org/wiki/Chełm",
+    "https://en.wikipedia.org/wiki/Danylo_of_Galicia",
+    "https://en.wikipedia.org/wiki/Belz",
+    "https://en.wikipedia.org/wiki/Krylos"
+  ]
+}

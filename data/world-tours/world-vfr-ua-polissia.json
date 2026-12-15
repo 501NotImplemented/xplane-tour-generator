@@ -1,0 +1,150 @@
+{
+  "id": "world-vfr-ua-polissia",
+  "countries": ["PL", "UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Volhynia and Polissia: Svitiaz, the Stokhid and the Basalt Pillars",
+    "uk": "Волинь і Полісся: Світязь, Стохід і базальтові стовпи"
+  },
+  "summary": {
+    "en": "Five legs from Chełm in Poland to Zhytomyr: across the Western Bug to the Zymne monastery and Volodymyr, north over the marshes of the Stokhid and Kamin-Kashyrskyi to Lake Svitiaz and the Shatsk lakes, back by Kovel and Lutsk castle, past Olyka and the Klevan tunnel of love, and over the basalt pillars, Korets and Zviahel.",
+    "uk": "П'ять етапів від польського Холма до Житомира: через Західний Буг до Зимненського монастиря й Володимира, на північ над болотами Стоходу й Каменя-Каширського до Світязя й Шацьких озер, назад через Ковель і Луцький замок, повз Олику й Клеванський тунель кохання та над базальтовими стовпами, Корцем і Звягелем."
+  },
+  "story": {
+    "en": "Polissia is the great lowland of forests, bogs and slow rivers that spreads across northern Ukraine on both sides of the Pripyat. Its western part, Volhynian Polissia, meets the farmland of Volhynia to the south and the valley of the Western Bug to the west. From the air it is a country of pine woods and peat bogs, of rivers that split into many channels, of lakes left by the glaciers and of small villages along sandy roads. This tour crosses it from the Polish border to Zhytomyr and keeps entirely south of the border with Belarus.\n\nThe first leg starts at Chełm, on the Polish side, and crosses the Western Bug at Ustyluh to the walled Zymne monastery and the town of Volodymyr, where the Dormition Cathedral was built in 1160. The second leg goes north from Lutsk over the Stokhid, a river whose name means a hundred passages, where the front of the First World War stood for more than a year in 1916–1917, and over the marshes around Kamin-Kashyrskyi to the Shatsk lakes. Lake Svitiaz, the deepest lake in Ukraine, lies at their centre, in a national park founded in 1983. The flight lands across the Bug at Złobek Mały.\n\nThe way back passes Kovel, a railway junction among the forests, and Lutsk with the brick castle of Lubart above the Styr. East of Lutsk stand the palace-castle of the Radziwiłłs at Olyka and the railway near Klevan, where trains running through the forest have shaped the green arch known as the tunnel of love. The last leg crosses the basalt quarries near Berestovets, where columns of black rock up to 30 m high stand in the quarry walls, then passes the castle ruins of Korets and Zviahel on the Sluch, the birthplace of Lesya Ukrainka, on the way to Zhytomyr.\n\nPolissia is flat, but its bogs and forests offer few landing places, and morning fog over the marshes is common in spring and autumn.",
+    "uk": "Полісся — велика низовина лісів, боліт і повільних річок, що простягається північчю України обабіч Прип'яті. Її західна частина, Волинське Полісся, на півдні межує з полями Волині, а на заході — з долиною Західного Бугу. З повітря це край соснових борів і торфових боліт, річок, що розпадаються на безліч рукавів, озер, залишених льодовиком, і невеликих сіл уздовж піщаних доріг. Тур перетинає його від польського кордону до Житомира й увесь час тримається південніше кордону з Білоруссю.\n\nПерший етап починається в Холмі, на польському боці, і перетинає Західний Буг біля Устилуга до обнесеного мурами Зимненського монастиря та Володимира, де 1160 року збудували Успенський собор. Другий етап іде від Луцька на північ над Стоходом, річкою, чия назва означає «сто ходів», де фронт Першої світової війни стояв понад рік у 1916–1917 роках, і над болотами довкола Каменя-Каширського до Шацьких озер. У їхньому центрі лежить Світязь, найглибше озеро України, у національному парку, заснованому 1983 року. Посадка — за Бугом, у Злобеку-Малому.\n\nЗворотний шлях минає Ковель, залізничний вузол серед лісів, і Луцьк із цегляним замком Любарта над Стиром. На схід від Луцька стоїть палац-замок Радзивіллів в Олиці і залізниця біля Клевані, де потяги, що проходять лісом, сформували зелену арку, відому як тунель кохання. Останній етап проходить над базальтовими кар'єрами біля Берестовця, де в стінах кар'єрів стоять стовпи чорної породи заввишки до 30 м, а тоді минає руїни замку в Корці та Звягель на Случі, батьківщину Лесі Українки, на шляху до Житомира.\n\nПолісся рівне, але його болота й ліси дають мало місць для посадки, а навесні й восени над болотами часто стоїть ранковий туман."
+  },
+  "legs": [
+    {
+      "from": "EPCD",
+      "to": "XUK000T",
+      "via": [
+        {
+          "name": { "en": "Western Bug at Ustyluh", "uk": "Західний Буг біля Устилуга" },
+          "lat": 50.8617,
+          "lon": 24.1528
+        },
+        {
+          "name": { "en": "Zymne Monastery", "uk": "Зимненський монастир" },
+          "lat": 50.8017,
+          "lon": 24.3275
+        },
+        {
+          "name": { "en": "Dormition Cathedral, Volodymyr", "uk": "Успенський собор, Володимир" },
+          "lat": 50.8517,
+          "lon": 24.3172
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Western Bug, Zymne and Volodymyr.** South-east of Chełm, a town on a chalk hill crowned by its basilica, the route crosses the farmland of the Lublin region to the Western Bug, which here forms the border between Poland and Ukraine. At Ustyluh the Luha joins the Bug. A few miles east, on a terrace above the Luha, the Zymne monastery stands within 15th–16th-century walls and towers; its Trinity church dates from 1465–1475 and its Assumption church from 1495. Just north lies Volodymyr, one of the oldest towns of Volhynia, where the Dormition Cathedral was built in 1160 by Prince Mstyslav Izyaslavych. The route then crosses the open fields of Volhynia east to Lutsk.\n\n*Navigation:* fly south-east from Chełm at 2,000 ft to the Bug at Ustyluh, crossing the border as filed. Circle Zymne and Volodymyr at 1,500 ft above the town, then head east over flat farmland to Lutsk. Lutsk air base has a 2,500 m paved runway on the northern edge of the city.",
+        "uk": "**Етап 1 — Західний Буг, Зимне й Володимир.** На південний схід від Холма — міста на крейдяному пагорбі з базилікою на вершині — маршрут перетинає поля Люблінщини до Західного Бугу, що тут є кордоном між Польщею та Україною. Біля Устилуга в Буг впадає Луга. За кілька миль на схід, на терасі над Лугою, стоїть Зимненський монастир у мурах і вежах XV–XVI століть; його Троїцька церква датується 1465–1475 роками, а Успенська — 1495 роком. Одразу на північ лежить Володимир, одне з найдавніших міст Волині, де 1160 року князь Мстислав Ізяславич збудував Успенський собор. Далі маршрут перетинає відкриті поля Волині на схід до Луцька.\n\n*Навігація:* від Холма на південний схід на 2000 футах до Бугу біля Устилуга, перетинаючи кордон за поданим планом. Зробіть коло над Зимним і Володимиром на 1500 футах над містом, далі на схід над рівними полями до Луцька. Луцька авіабаза має смугу з твердим покриттям 2500 м на північному краю міста."
+      }
+    },
+    {
+      "from": "XUK000T",
+      "to": "XEP0005",
+      "via": [
+        {
+          "name": { "en": "Stokhid marshes", "uk": "Болота Стоходу" },
+          "lat": 51.4,
+          "lon": 25.2
+        },
+        {
+          "name": {
+            "en": "Kamin-Kashyrskyi and the upper Pripyat marshes",
+            "uk": "Камінь-Каширський і болота Верхньої Прип'яті"
+          },
+          "lat": 51.624,
+          "lon": 24.961
+        },
+        {
+          "name": {
+            "en": "Lake Svitiaz, Shatsk National Nature Park",
+            "uk": "Озеро Світязь, Шацький національний природний парк"
+          },
+          "lat": 51.4969,
+          "lon": 23.8389,
+          "q": "Q1265476"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Stokhid, Kamin-Kashyrskyi and Lake Svitiaz.** North of Lutsk the farmland gives way to the forests and bogs of Polissia. The Stokhid winds north-east across them towards the Pripyat, splitting into many channels between reed beds and meadows; its name means a hundred passages. In 1916–1917 the Eastern Front stood along this river for more than a year. Further north-west lies Kamin-Kashyrskyi, among the wet meadows and peat bogs of the upper Pripyat basin. The route then runs west over pine forest to the Shatsk lakes, a group of some thirty lakes of glacial origin. Lake Svitiaz, at their centre, is about 25 km² in area and 58 m deep, the deepest lake in Ukraine; the Shatsk National Nature Park around it was founded in 1983. Across the Western Bug lies the Polish airstrip of Złobek Mały.\n\n*Navigation:* fly north from Lutsk at 2,000 ft to the Stokhid and follow it a few miles before turning north-west to Kamin-Kashyrskyi. Keep the Rivne nuclear power plant at Varash well to the east, and stay south of the Belarusian border, which runs some 20–30 km north of Kamin-Kashyrskyi and of the Shatsk lakes. Circle Svitiaz at 1,500 ft, then cross the Bug into Poland as filed. Złobek Mały has a 773 m grass runway in the forest.",
+        "uk": "**Етап 2 — Стохід, Камінь-Каширський і Світязь.** На північ від Луцька поля поступаються лісам і болотам Полісся. Стохід звивається через них на північний схід до Прип'яті, розпадаючись на безліч рукавів між очеретами й луками; його назва означає «сто ходів». У 1916–1917 роках Східний фронт понад рік стояв уздовж цієї річки. Далі на північний захід лежить Камінь-Каширський серед вологих лук і торфових боліт басейну Верхньої Прип'яті. Тоді маршрут іде на захід над сосновими борами до Шацьких озер — групи з приблизно тридцяти озер льодовикового походження. Світязь у їхньому центрі має площу близько 25 км² і глибину 58 м — це найглибше озеро України; Шацький національний природний парк довкола нього заснований 1983 року. За Західним Бугом лежить польський аеродром Злобек-Малий.\n\n*Навігація:* від Луцька на північ на 2000 футах до Стоходу, пройдіть кілька миль уздовж нього й поверніть на північний захід до Каменя-Каширського. Рівненська АЕС у Вараші має лишатися далеко на схід, а кордон із Білоруссю, що проходить приблизно за 20–30 км на північ від Каменя-Каширського й Шацьких озер, — на північ від вас. Зробіть коло над Світязем на 1500 футах і перетніть Буг у Польщу за поданим планом. У Злобеку-Малому ґрунтова смуга 773 м серед лісу."
+      }
+    },
+    {
+      "from": "XEP0005",
+      "to": "XUK000W",
+      "via": [
+        { "name": { "en": "Kovel", "uk": "Ковель" }, "lat": 51.215, "lon": 24.71 },
+        {
+          "name": { "en": "Lubart's Castle, Lutsk", "uk": "Луцький замок Любарта" },
+          "lat": 50.7389,
+          "lon": 25.3233,
+          "q": "Q1866166"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Kovel and Lutsk castle.** From Złobek Mały the route crosses the Western Bug back into Ukraine and flies south-east over the forests and drained fields of Volhynian Polissia to Kovel, a junction where several railway lines meet; the long rail yards are easy to see. South-east of Kovel the forests thin out into the farmland of Volhynia, and the route reaches Lutsk on the Styr. In the old town stands the brick Upper Castle, or Lubart's Castle, begun in the 14th century, with its three gate and corner towers above the river. Lutsk Krupa airfield lies just east of the city.\n\n*Navigation:* cross the Bug back into Ukraine as filed and fly south-east at 2,000 ft to Kovel, then follow the railway towards Lutsk. Keep 1,500 ft above the city and circle the castle on the Styr, then turn east to Krupa. Lutsk Krupa has a 768 m paved runway.",
+        "uk": "**Етап 3 — Ковель і Луцький замок.** Від Злобека-Малого маршрут перетинає Західний Буг назад в Україну й летить на південний схід над лісами й осушеними полями Волинського Полісся до Ковеля — залізничного вузла, де сходяться кілька ліній; довгі колійні парки добре видно. На південний схід від Ковеля ліси рідшають, переходячи в поля Волині, і маршрут виходить до Луцька на Стиру. У старому місті стоїть цегляний Верхній замок, або замок Любарта, розпочатий у XIV столітті, з трьома надбрамною й кутовими вежами над річкою. Аеродром Луцьк-Крупа лежить одразу на схід від міста.\n\n*Навігація:* перетніть Буг назад в Україну за поданим планом і летіть на південний схід на 2000 футах до Ковеля, далі вздовж залізниці до Луцька. Над містом не нижче 1500 футів, зробіть коло над замком на Стиру й поверніть на схід до Крупи. У Луцьку-Крупі смуга з твердим покриттям 768 м."
+      }
+    },
+    {
+      "from": "XUK000W",
+      "to": "UKLR",
+      "via": [
+        {
+          "name": { "en": "Olyka Castle", "uk": "Олицький замок" },
+          "lat": 50.7233,
+          "lon": 25.8086,
+          "q": "Q2577195"
+        },
+        {
+          "name": { "en": "Tunnel of love, Klevan", "uk": "Тунель кохання, Клевань" },
+          "lat": 50.7509,
+          "lon": 26.0461
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Olyka and the Klevan tunnel of love.** East of Lutsk the route crosses farmland and woods to Olyka, where the castle of the Radziwiłł princes, a 16th-century residence later rebuilt as a palace, stands within its earth bastions above the village. Further east, between Klevan and Orzhiv, a branch railway runs for about 4 km through the forest. The trains that once served a woodworking plant in Orzhiv have kept the trees and bushes trimmed into a dense green arch over the track, the tunnel of love, now one of the best-known sights of the region. The thin line of the railway through the forest marks it from the air. Rivne lies a few miles to the south-east.\n\n*Navigation:* fly east from Krupa at 2,000 ft to Olyka, then east-north-east to Klevan and follow the branch line through the forest. Do not descend low over the track. Then call Rivne and join the circuit. Rivne International has a 2,626 m paved runway west of the city.",
+        "uk": "**Етап 4 — Олика й Клеванський тунель кохання.** На схід від Луцька маршрут перетинає поля й ліси до Олики, де над селищем у земляних бастіонах стоїть замок князів Радзивіллів — резиденція XVI століття, пізніше перебудована на палац. Далі на схід, між Клеванню та Оржевом, лісом тягнеться близько 4 км під'їзної колії. Потяги, що колись їздили до деревообробного заводу в Оржеві, підрізали дерева й кущі в густу зелену арку над колією — тунель кохання, тепер одну з найвідоміших пам'яток краю. З повітря його позначає тонка лінія залізниці крізь ліс. Рівне — за кілька миль на південний схід.\n\n*Навігація:* від Крупи на схід на 2000 футах до Олики, далі на схід-північний схід до Клевані й уздовж колії через ліс. Низько над колією не знижуйтеся. Потім викличте Рівне й увійдіть у коло. Міжнародний аеропорт Рівне має смугу з твердим покриттям 2626 м на захід від міста."
+      }
+    },
+    {
+      "from": "UKLR",
+      "to": "XUK000G",
+      "via": [
+        {
+          "name": { "en": "Basalt pillars, Berestovets", "uk": "Базальтові стовпи, Берестовець" },
+          "lat": 50.9225,
+          "lon": 26.2347
+        },
+        {
+          "name": { "en": "Korets Castle", "uk": "Корецький замок" },
+          "lat": 50.6194,
+          "lon": 27.16
+        },
+        { "name": { "en": "Zviahel", "uk": "Звягель" }, "lat": 50.5883, "lon": 27.6164 }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The basalt pillars, Korets and Zviahel.** North of Rivne, near the villages of Bazaltove and Berestovets close to Kostopil, the Ukrainian Crystalline Shield comes to the surface in a field of basalt. In the walls of old quarries stand columns of dark rock from 3 to 30 m high, four- to seven-sided, a protected geological monument; some quarries have filled with water. The route then turns south-east over the forests to Korets, where the ruins of a castle stand on a rock above the Korchyk river, and on to Zviahel on the Sluch, the town where the poet Lesya Ukrainka was born in 1871. Beyond it the forests of Polissia continue east to Zhytomyr.\n\n*Navigation:* fly north from Rivne at 2,000 ft to the quarries near Berestovets and circle them at 1,500 ft above the ground, then head south-east to Korets and along the main road to Zviahel. Continue east-south-east over the forest at 2,500 ft to Zhytomyr, keeping clear of the military field at Ozerne south of the city. Zhytomyr has a 1,650 m paved runway east of the city.",
+        "uk": "**Етап 5 — Базальтові стовпи, Корець і Звягель.** На північ від Рівного, біля сіл Базальтове й Берестовець поблизу Костополя, Український кристалічний щит виходить на поверхню базальтами. У стінах старих кар'єрів стоять стовпи темної породи заввишки від 3 до 30 м, чотири- й семигранні, — охоронювана геологічна пам'ятка; деякі кар'єри заповнилися водою. Далі маршрут повертає на південний схід над лісами до Корця, де на скелі над річкою Корчик стоять руїни замку, і до Звягеля на Случі — міста, де 1871 року народилася поетеса Леся Українка. За ним ліси Полісся тягнуться на схід до Житомира.\n\n*Навігація:* від Рівного на північ на 2000 футах до кар'єрів біля Берестовця й коло над ними на 1500 футах над землею, далі на південний схід до Корця й уздовж головної дороги до Звягеля. Потім на схід-південний схід над лісом на 2500 футах до Житомира, оминаючи військовий аеродром Озерне на південь від міста. У Житомирі смуга з твердим покриттям 1650 м на схід від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Polesia",
+    "https://en.wikipedia.org/wiki/Zymne_Monastery",
+    "https://en.wikipedia.org/wiki/Stokhid",
+    "https://en.wikipedia.org/wiki/Lake_Svitiaz",
+    "https://en.wikipedia.org/wiki/Shatsk_National_Natural_Park",
+    "https://en.wikipedia.org/wiki/Lubart%27s_Castle",
+    "https://en.wikipedia.org/wiki/Olyka_Castle",
+    "https://uk.wikipedia.org/wiki/Тунель_кохання",
+    "https://uk.wikipedia.org/wiki/Базальтові_стовпи",
+    "https://en.wikipedia.org/wiki/Korets_Castle",
+    "https://en.wikipedia.org/wiki/Lesya_Ukrainka"
+  ]
+}

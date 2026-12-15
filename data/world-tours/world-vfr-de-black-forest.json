@@ -1,0 +1,331 @@
+{
+  "id": "world-vfr-de-black-forest",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Round and Through the Black Forest",
+    "uk": "Довкола й крізь Шварцвальд"
+  },
+  "summary": {
+    "en": "Six legs in a loop from Freiburg: Breisach and the Kaiserstuhl up the Rhine plain to Baden-Baden, the Murg valley, Bad Wildbad and Hirsau, Freudenstadt, the Mummelsee and the Allerheiligen falls, the Kinzig valley and the Triberg falls to the source of the Danube, the Wutach gorge, Schluchsee and St. Blasien, and back past Belchen and Schauinsland.",
+    "uk": "Шість етапів колом від Фрайбурга: Брайзах і Кайзерштуль, Рейнською рівниною до Баден-Бадена, долина Мургу, Бад-Вільдбад і Гірзау, Фройденштадт, Муммельзе й водоспади Аллергайлігена, долина Кінцига й Трибергські водоспади до витоку Дунаю, ущелина Вутаха, Шлухзе й Санкт-Блазієн і назад повз Бельхен і Шауїнсланд."
+  },
+  "story": {
+    "en": "The Black Forest rises steeply from the Rhine plain in south-western Germany: a block of granite and sandstone about 150 km long, cut by deep valleys and covered with fir and spruce. Its highest summit, the Feldberg at 1,493 m, is the highest mountain in Germany outside the Alps. The south is a land of rounded high pastures and lakes, the middle of narrow valleys with half-timbered towns and farmhouses under huge roofs, the north of dark forest on sandstone ridges.\n\nThis loop of six legs goes round the range and through it. From Freiburg, with its Gothic minster, it follows the Rhine past Breisach and the volcanic Kaiserstuhl, the warm wine country on the French border, to the spa town of Baden-Baden. It turns into the Murg valley and over the forest to Bad Wildbad and the abbey ruins of Hirsau near Calw, then south to Freudenstadt and its great market square, and back west across the Black Forest High Road past the Mummelsee and the waterfalls of Allerheiligen to Offenburg.\n\nThe fourth leg follows the Kinzig valley past Gengenbach, Hausach, Wolfach and Schiltach, below Alpirsbach, to the Triberg falls and Donaueschingen, where a spring in a palace park is called the source of the Danube. The fifth runs through the Wutach gorge, past the Titisee and the Schluchsee and over the domed church of St. Blasien to the Rhine on the Swiss border. The last leg passes Blauen, Belchen and Schauinsland back to Freiburg.\n\nThe Rhine plain has its own flying history: Lahr and Baden-Söllingen, now Karlsruhe/Baden-Baden airport, were bases of the Canadian forces in Europe until the early 1990s. The mountains make their own weather, with cloud on the ridges and fog in the valleys in autumn and winter.",
+    "uk": "Шварцвальд круто здіймається над Рейнською рівниною на південному заході Німеччини: брила граніту й пісковику завдовжки близько 150 км, порізана глибокими долинами й укрита ялицями та смереками. Його найвища вершина, Фельдберг заввишки 1493 м, — найвища гора Німеччини поза Альпами. Південь — край круглих високих пасовищ і озер, середина — вузьких долин із фахверковими містечками й хуторами під величезними дахами, північ — темного лісу на пісковикових хребтах.\n\nЦя петля із шести етапів іде довкола гір і крізь них. Від Фрайбурга з готичним собором вона йде Рейном повз Брайзах і вулканічний Кайзерштуль — теплий винний край на французькому кордоні — до курортного Баден-Бадена. Далі вона повертає в долину Мургу й над лісом до Бад-Вільдбада та руїн абатства Гірзау біля Кальва, тоді на південь до Фройденштадта з його величезною ринковою площею і назад на захід через Шварцвальдську високогірну дорогу повз Муммельзе й водоспади Аллергайлігена до Оффенбурга.\n\nЧетвертий етап іде долиною Кінцига повз Генгенбах, Гаузах, Вольфах і Шильтах, нижче Альпірсбаха, до Трибергських водоспадів і Донауешінгена, де джерело в палацовому парку називають витоком Дунаю. П'ятий іде ущелиною Вутаха, повз Тітізе й Шлухзе й над купольним храмом Санкт-Блазієна до Рейну на швейцарському кордоні. Останній етап минає Блауен, Бельхен і Шауїнсланд і повертається до Фрайбурга.\n\nРейнська рівнина має свою авіаційну історію: Лар і Баден-Зелінген, нині аеропорт Карлсруе/Баден-Баден, до початку 1990-х років були базами канадських військ у Європі. Гори творять власну погоду — з хмарами на хребтах і туманами в долинах восени й узимку."
+  },
+  "legs": [
+    {
+      "from": "EDTF",
+      "to": "EDTB",
+      "via": [
+        {
+          "name": {
+            "en": "Breisach Minster",
+            "uk": "Брайзахський собор"
+          },
+          "lat": 48.0294,
+          "lon": 7.5803
+        },
+        {
+          "name": {
+            "en": "Kaiserstuhl, west side",
+            "uk": "Кайзерштуль, західний бік"
+          },
+          "lat": 48.095,
+          "lon": 7.635,
+          "q": "Q701516"
+        },
+        {
+          "name": {
+            "en": "Lahr",
+            "uk": "Лар"
+          },
+          "lat": 48.3392,
+          "lon": 7.8728
+        },
+        {
+          "name": {
+            "en": "Offenburg",
+            "uk": "Оффенбург"
+          },
+          "lat": 48.4731,
+          "lon": 7.944
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Breisach, the Kaiserstuhl and the Rhine plain.** West of Freiburg the minster of Breisach stands on a rock above the Rhine, which forms the border with France; across the river lies Neuf-Brisach, the star-shaped fortress town built by Vauban. North of Breisach rises the Kaiserstuhl, a group of old volcanic hills covered with terraced vineyards, one of the warmest corners of Germany. The route then follows the Rhine plain north past Lahr, the edge of the Black Forest always on the right, past Offenburg and the towers of Strasbourg to the left, to Baden-Baden, the spa town at the mouth of the Oos valley.\n\n*Navigation:* fly west to Breisach, pass along the west side of the Kaiserstuhl and follow the plain north-north-east past Lahr and Offenburg, staying east of the Rhine and Strasbourg's controlled airspace. Mind the Lahr airport and, at the end, the Karlsruhe/Baden-Baden control zone, which lies beside Baden-Oos. Cruise 2,500 ft. Baden-Oos has a 785 m unpaved runway on the edge of the town.",
+        "uk": "**Етап 1 — Брайзах, Кайзерштуль і Рейнська рівнина.** На захід від Фрайбурга собор Брайзаха стоїть на скелі над Рейном, що є кордоном із Францією; за річкою лежить Неф-Бризак — зіркоподібне місто-фортеця, яке збудував Вобан. На північ від Брайзаха здіймається Кайзерштуль — група давніх вулканічних пагорбів, укритих терасами виноградників, один із найтепліших куточків Німеччини. Далі маршрут іде Рейнською рівниною на північ повз Лар — праворуч увесь час край Шварцвальду, ліворуч Оффенбург і вежі Страсбурга — до Баден-Бадена, курортного міста в гирлі долини Оос.\n\n*Навігація:* летіть на захід до Брайзаха, пройдіть уздовж західного боку Кайзерштуля й ідіть рівниною на північ-північний схід повз Лар і Оффенбург, тримаючись на схід від Рейну й контрольованого простору Страсбурга. Зважайте на аеропорт Лар, а наприкінці — на контрольовану зону Карлсруе/Баден-Баден поруч із Баден-Оосом. Висота 2500 футів. У Баден-Оосі ґрунтова смуга 785 м на краю міста."
+      }
+    },
+    {
+      "from": "EDTB",
+      "to": "EDSV",
+      "via": [
+        {
+          "name": {
+            "en": "Kurhaus, Baden-Baden",
+            "uk": "Кургауз, Баден-Баден"
+          },
+          "lat": 48.7628,
+          "lon": 8.2397
+        },
+        {
+          "name": {
+            "en": "Lichtenthal Abbey",
+            "uk": "Монастир Ліхтенталь"
+          },
+          "lat": 48.745,
+          "lon": 8.2562,
+          "q": "Q897215"
+        },
+        {
+          "name": {
+            "en": "Forbach in the Murg valley",
+            "uk": "Форбах у долині Мургу"
+          },
+          "lat": 48.6833,
+          "lon": 8.3567
+        },
+        {
+          "name": {
+            "en": "Bad Wildbad",
+            "uk": "Бад-Вільдбад"
+          },
+          "lat": 48.7503,
+          "lon": 8.5506
+        },
+        {
+          "name": {
+            "en": "Hirsau Abbey",
+            "uk": "Абатство Гірзау"
+          },
+          "lat": 48.7378,
+          "lon": 8.7321,
+          "q": "Q532415"
+        },
+        {
+          "name": {
+            "en": "Calw",
+            "uk": "Кальв"
+          },
+          "lat": 48.7144,
+          "lon": 8.74
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — the Murg valley, Bad Wildbad and Hirsau.** Baden-Baden lies below the airfield: its casino and Kurhaus, the Roman bath ruins and the Lichtental abbey belong to the Great Spa Towns of Europe on the World Heritage list. East of the town the route drops into the Murg valley, a deep gorge of granite and forest with the reservoir of the Schwarzenbach dam above it and a long covered wooden bridge at Forbach. Beyond the next ridge lies Bad Wildbad, a spa in the narrow Enz valley. Farther east, at Calw on the Nagold, Hermann Hesse was born; just north of the town the ruins of Hirsau Abbey recall the monastic reform movement that spread from here in the 11th century.\n\n*Navigation:* fly south-east over the Kurhaus and Lichtenthal Abbey into the Murg valley to Forbach, then east over the forest to Bad Wildbad, Hirsau and Calw and south to Wächtersberg. Cruise 4,000 ft over the ridges. Wächtersberg has a short 643 m unpaved runway on a hill above Wildberg.",
+        "uk": "**Етап 2 — долина Мургу, Бад-Вільдбад і Гірзау.** Під аеродромом лежить Баден-Баден: його казино й Кургауз, руїни римських терм і монастир Ліхтенталь належать до Великих курортів Європи зі списку Світової спадщини. На схід від міста маршрут спускається в долину Мургу — глибоку ущелину граніту й лісу, з водосховищем греблі Шварценбах над нею і довгим критим дерев'яним мостом у Форбаху. За наступним хребтом лежить Бад-Вільдбад — курорт у вузькій долині Енцу. Далі на схід, у Кальві на Нагольді, народився Герман Гессе; трохи на північ від міста руїни абатства Гірзау нагадують про монастирську реформу, що звідси поширилася в XI столітті.\n\n*Навігація:* летіть на південний схід над Кургаузом і монастирем Ліхтенталь у долину Мургу до Форбаха, потім на схід над лісом до Бад-Вільдбада, Гірзау й Кальва і на південь до Вехтерсберга. Над хребтами 4000 футів. У Вехтерсберзі коротка ґрунтова смуга 643 м на пагорбі над Вільдбергом."
+      }
+    },
+    {
+      "from": "EDSV",
+      "to": "EDTO",
+      "via": [
+        {
+          "name": {
+            "en": "Freudenstadt market square",
+            "uk": "Ринкова площа Фройденштадта"
+          },
+          "lat": 48.4633,
+          "lon": 8.4111
+        },
+        {
+          "name": {
+            "en": "Mummelsee and Hornisgrinde",
+            "uk": "Муммельзе й Горнісгринде"
+          },
+          "lat": 48.5981,
+          "lon": 8.2008,
+          "q": "Q650335"
+        },
+        {
+          "name": {
+            "en": "Allerheiligen Abbey ruins and waterfalls",
+            "uk": "Руїни абатства й водоспади Аллергайлігена"
+          },
+          "lat": 48.53,
+          "lon": 8.22
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Freudenstadt, the Mummelsee and Allerheiligen.** South-west of the airfield lies Freudenstadt, a planned town laid out in 1599 around one of the largest market squares in Germany, rebuilt after it burned in 1945. The route then follows the Black Forest High Road north along the crest. Below the Hornisgrinde, at 1,164 m the highest summit of the northern Black Forest, lies the Mummelsee, a small dark cirque lake of legends. A few miles south, in a side valley, stand the Gothic ruins of Allerheiligen Abbey, and below them a stream falls in a series of cascades through a gorge. The leg ends in the Rhine plain at Offenburg.\n\n*Navigation:* fly south-west to Freudenstadt, then north-west along the High Road to the Mummelsee, passing the Hornisgrinde to the side, south to Allerheiligen and west down the Rench valley to Offenburg. Cruise 4,500 ft over the crest; expect cloud on the ridge. Offenburg has a 1,149 m paved runway.",
+        "uk": "**Етап 3 — Фройденштадт, Муммельзе й Аллергайліген.** На південний захід від аеродрому лежить Фройденштадт — плановане місто, закладене 1599 року довкола однієї з найбільших ринкових площ Німеччини й відбудоване після пожежі 1945 року. Далі маршрут іде Шварцвальдською високогірною дорогою на північ гребенем. Під Горнісгринде, найвищою вершиною північного Шварцвальду заввишки 1164 м, лежить Муммельзе — невелике темне карове озеро, оповите легендами. За кілька миль на південь, у бічній долині, стоять готичні руїни абатства Аллергайліген, а під ними струмок низкою каскадів падає ущелиною. Етап закінчується на Рейнській рівнині в Оффенбурзі.\n\n*Навігація:* летіть на південний захід до Фройденштадта, потім на північний захід уздовж високогірної дороги до Муммельзе, лишаючи Горнісгринде збоку, на південь до Аллергайлігена й на захід долиною Ренха до Оффенбурга. Над гребенем 4500 футів; на хребті можливі хмари. В Оффенбурзі смуга 1149 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDTO",
+      "to": "EDTD",
+      "via": [
+        {
+          "name": {
+            "en": "Gengenbach",
+            "uk": "Генгенбах"
+          },
+          "lat": 48.4044,
+          "lon": 8.0156
+        },
+        {
+          "name": {
+            "en": "Haslach",
+            "uk": "Гаслах"
+          },
+          "lat": 48.2786,
+          "lon": 8.0869
+        },
+        {
+          "name": {
+            "en": "Hausach",
+            "uk": "Гаузах"
+          },
+          "lat": 48.2844,
+          "lon": 8.1753
+        },
+        {
+          "name": {
+            "en": "Wolfach",
+            "uk": "Вольфах"
+          },
+          "lat": 48.2939,
+          "lon": 8.2197
+        },
+        {
+          "name": {
+            "en": "Schiltach",
+            "uk": "Шильтах"
+          },
+          "lat": 48.2894,
+          "lon": 8.3436
+        },
+        {
+          "name": {
+            "en": "Triberg Waterfalls",
+            "uk": "Трибергські водоспади"
+          },
+          "lat": 48.1261,
+          "lon": 8.2275,
+          "q": "Q650634"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the Kinzig valley, Triberg and the source of the Danube.** South-east of Offenburg the Kinzig valley leads into the mountains. Gengenbach has a walled old town of half-timbered houses, and farther up the river lie Haslach, Hausach and Wolfach. The route follows the Kinzig on to Schiltach, where rafts of timber were once assembled for the journey down to the Rhine; Alpirsbach, with its Romanesque abbey church and brewery, lies a few miles farther up the valley. Turning south it reaches Triberg, where the Gutach falls about 160 m in seven steps through the forest, in the town of cuckoo clocks. Beyond the watershed lies Donaueschingen, where the Brigach and the Breg join and a spring in the palace park is called the source of the Danube.\n\n*Navigation:* follow the Kinzig valley upstream past Gengenbach, Haslach, Hausach and Wolfach to Schiltach, then fly south-west over the hills to Triberg and south-east to Donaueschingen. Cruise 4,000 ft. Donaueschingen-Villingen has a 1,289 m paved runway on the high plateau.",
+        "uk": "**Етап 4 — долина Кінцига, Триберг і витік Дунаю.** На південний схід від Оффенбурга долина Кінцига веде в гори. Генгенбах має обнесене мурами старе місто фахверкових будинків, а вище за річкою лежать Гаслах, Гаузах і Вольфах. Маршрут іде Кінцигом далі до Шильтаха, де колись в'язали плоти з деревини для сплаву до Рейну; за кілька миль вище долиною лежить Альпірсбах із романською абатською церквою та броварнею. Повернувши на південь, маршрут виходить до Триберга — міста годинників із зозулею, де річка Гутах падає крізь ліс приблизно на 160 м сімома уступами. За вододілом лежить Донауешінген, де зливаються Бригах і Брег, а джерело в палацовому парку називають витоком Дунаю.\n\n*Навігація:* ідіть долиною Кінцига вгору повз Генгенбах, Гаслах, Гаузах і Вольфах до Шильтаха, потім летіть на південний захід над пагорбами до Триберга й на південний схід до Донауешінгена. Висота 4000 футів. У Донауешінген-Філлінгені смуга 1289 м із твердим покриттям на високому плато."
+      }
+    },
+    {
+      "from": "EDTD",
+      "to": "EDTR",
+      "via": [
+        {
+          "name": {
+            "en": "Wutach Gorge",
+            "uk": "Ущелина Вутаха"
+          },
+          "lat": 47.86,
+          "lon": 8.36
+        },
+        {
+          "name": {
+            "en": "Titisee",
+            "uk": "Тітізе"
+          },
+          "lat": 47.8933,
+          "lon": 8.1461,
+          "q": "Q700097"
+        },
+        {
+          "name": {
+            "en": "Feldberg, east side",
+            "uk": "Фельдберг, східний бік"
+          },
+          "lat": 47.88,
+          "lon": 8.07
+        },
+        {
+          "name": {
+            "en": "Schluchsee",
+            "uk": "Шлухзе"
+          },
+          "lat": 47.8214,
+          "lon": 8.1528,
+          "q": "Q835671"
+        },
+        {
+          "name": {
+            "en": "St. Blasien Abbey",
+            "uk": "Абатство Санкт-Блазієн"
+          },
+          "lat": 47.76,
+          "lon": 8.13,
+          "q": "Q532367"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — the Wutach gorge, the lakes and St. Blasien.** South-west of Donaueschingen the Wutach has cut a wild, wooded canyon some 30 km long into the plateau, a nature reserve with no roads along it. Beyond it the land rises to the southern Black Forest. The route swings north-west to the Titisee and passes the Feldberg, 1,493 m, on its eastern side. The Schluchsee, the largest lake of the Black Forest, is a reservoir dammed in the 1930s. South of it, in a narrow valley, stands the former abbey of St. Blasien, whose great domed church is one of the largest north of the Alps. The route then drops through the Alb valley to the Rhine and the Swiss border.\n\n*Navigation:* fly south-west along the Wutach gorge, then west to the Titisee, pass the Feldberg well to its east, and turn south-east to the Schluchsee and south to St. Blasien, then south-west down to Herten. Cruise 5,000 ft over the plateau, 5,500 ft near the Feldberg. The Rhine below the airfield is the Swiss border, and Basel-Mulhouse controlled airspace lies to the west. Herten-Rheinfelden has a 749 m unpaved runway.",
+        "uk": "**Етап 5 — ущелина Вутаха, озера й Санкт-Блазієн.** На південний захід від Донауешінгена Вутах прорізав у плато дикий лісистий каньйон завдовжки близько 30 км — заповідник без доріг уздовж русла. За ним земля піднімається до південного Шварцвальду. Маршрут завертає на північний захід до Тітізе й минає Фельдберг, 1493 м, зі східного боку. Шлухзе, найбільше озеро Шварцвальду, — водосховище, перегороджене греблею в 1930-х роках. На південь від нього, у вузькій долині, стоїть колишнє абатство Санкт-Блазієн, чия велика купольна церква — одна з найбільших на північ від Альп. Далі маршрут спускається долиною Альба до Рейну й швейцарського кордону.\n\n*Навігація:* летіть на південний захід уздовж ущелини Вутаха, потім на захід до Тітізе, минайте Фельдберг на відстані зі сходу, поверніть на південний схід до Шлухзе й на південь до Санкт-Блазієна, а далі на південний захід униз до Гертена. Над плато 5000 футів, біля Фельдберга 5500 футів. Рейн під аеродромом — кордон зі Швейцарією, а на заході лежить контрольований простір Базель-Мюлуз. У Гертен-Райнфельдені ґрунтова смуга 749 м."
+      }
+    },
+    {
+      "from": "EDTR",
+      "to": "EDTF",
+      "via": [
+        {
+          "name": {
+            "en": "Blauen, north side",
+            "uk": "Блауен, північний бік"
+          },
+          "lat": 47.79,
+          "lon": 7.68,
+          "q": "Q25630"
+        },
+        {
+          "name": {
+            "en": "Belchen, north-west side",
+            "uk": "Бельхен, північно-західний бік"
+          },
+          "lat": 47.835,
+          "lon": 7.81,
+          "q": "Q515385"
+        },
+        {
+          "name": {
+            "en": "Schauinsland, north-west side",
+            "uk": "Шауїнсланд, північно-західний бік"
+          },
+          "lat": 47.925,
+          "lon": 7.88,
+          "q": "Q650549"
+        },
+        {
+          "name": {
+            "en": "Freiburg Minster",
+            "uk": "Фрайбурзький собор"
+          },
+          "lat": 47.9956,
+          "lon": 7.8522,
+          "q": "Q250212"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Blauen, Belchen and Schauinsland.** North of the Rhine the route climbs along the western edge of the range, above the vineyards of the Markgräflerland. The Blauen, 1,165 m, carries a tower and looks over the Rhine plain to the Vosges. The bare, rounded summit of the Belchen, 1,414 m, is one of the finest viewpoints of the Black Forest and on clear days shows the Alps. Farther north the Schauinsland, Freiburg's own mountain, has been served since 1930 by a long cable car from the valley. Below it the city opens up, with the red sandstone spire of the minster, one of the few Gothic church towers completed in the Middle Ages.\n\n*Navigation:* fly north, passing Blauen, Belchen and Schauinsland on their western sides, then descend over the city and the minster to Freiburg. Cruise 5,000 ft along the ridge, keeping clear of the summits; mind the cable car. Freiburg has a tower and a 1,399 m paved runway: call it in good time.",
+        "uk": "**Етап 6 — Блауен, Бельхен і Шауїнсланд.** На північ від Рейну маршрут піднімається вздовж західного краю гір над виноградниками Маркгрефлерланду. Блауен, 1165 м, має оглядову вежу й дивиться через Рейнську рівнину на Вогези. Гола кругла вершина Бельхена, 1414 м, — одна з найкращих оглядових точок Шварцвальду, і в ясні дні з неї видно Альпи. Далі на північ Шауїнсланд — власна гора Фрайбурга, на яку від 1930 року з долини йде довга канатна дорога. Під нею відкривається місто з червоним пісковиковим шпилем собору — однієї з небагатьох готичних веж, добудованих іще в Середньовіччі.\n\n*Навігація:* летіть на північ, минаючи Блауен, Бельхен і Шауїнсланд із заходу, потім знижуйтеся над містом і собором до Фрайбурга. Уздовж хребта 5000 футів, тримаючись осторонь вершин; зважайте на канатну дорогу. У Фрайбурзі працює диспетчерська вежа — викликайте її завчасно; смуга 1399 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Black_Forest",
+    "https://en.wikipedia.org/wiki/Feldberg_(Black_Forest)",
+    "https://en.wikipedia.org/wiki/Kaiserstuhl",
+    "https://en.wikipedia.org/wiki/Great_Spa_Towns_of_Europe",
+    "https://en.wikipedia.org/wiki/Hirsau_Abbey",
+    "https://en.wikipedia.org/wiki/Freudenstadt",
+    "https://en.wikipedia.org/wiki/Triberg_Waterfalls",
+    "https://en.wikipedia.org/wiki/Danube_Source",
+    "https://en.wikipedia.org/wiki/Wutach_Gorge",
+    "https://en.wikipedia.org/wiki/St._Blasien_Abbey",
+    "https://en.wikipedia.org/wiki/Schauinslandbahn",
+    "https://en.wikipedia.org/wiki/CFB_Lahr"
+  ]
+}

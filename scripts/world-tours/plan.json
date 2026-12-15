@@ -1388,6 +1388,258 @@
       "countries": ["ZA", "BW", "ZM", "TZ", "KE", "ET", "SD", "EG", "ZW", "MW", "UG"],
       "theme": true,
       "hint": "Cape to Cairo, following the 1920s Imperial Airways route; very long tour"
+    },
+    {
+      "id": "world-vfr-cz-music",
+      "region": "europe",
+      "countries": ["CZ"],
+      "theme": true,
+      "hint": "Czech Composers: Dvořák, Mahler, Smetana, Martinů and Janáček"
+    },
+    {
+      "id": "world-vfr-de-bach",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "In the Footsteps of Bach: from Eisenach to Lübeck"
+    },
+    {
+      "id": "world-vfr-de-berlin-airlift",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "The Berlin Airlift 1948–1949"
+    },
+    {
+      "id": "world-vfr-de-black-forest",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "Round and Through the Black Forest"
+    },
+    {
+      "id": "world-vfr-de-eifel",
+      "region": "europe",
+      "countries": ["DE", "BE"],
+      "theme": true,
+      "hint": "Volcanic Eifel, the High Fens and the Moselle"
+    },
+    {
+      "id": "world-vfr-de-limes",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "The Roman Limes: from the Rhine to the Danube"
+    },
+    {
+      "id": "world-vfr-de-saxony",
+      "region": "europe",
+      "countries": ["DE"],
+      "theme": true,
+      "hint": "Saxony: the Elbe, Palaces and Saxon Switzerland"
+    },
+    {
+      "id": "world-vfr-es-canarias",
+      "region": "europe",
+      "countries": ["ES"],
+      "theme": true,
+      "hint": "Canary Islands: Volcano Hopping from Lanzarote to Tenerife"
+    },
+    {
+      "id": "world-vfr-es-cantabria",
+      "region": "europe",
+      "countries": ["ES"],
+      "theme": true,
+      "hint": "Green Spain: Picos de Europa, Altamira and the Basque Coast"
+    },
+    {
+      "id": "world-vfr-fr-alsace-lorraine",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Alsace and Lorraine: the Vosges, Castles and the Maginot Line"
+    },
+    {
+      "id": "world-vfr-fr-auvergne-tarn",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Volcanoes of Auvergne and the Gorges of the Tarn"
+    },
+    {
+      "id": "world-vfr-fr-corsica",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Corsica: Cliffs, Granite and Mountains"
+    },
+    {
+      "id": "world-vfr-fr-dordogne",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "Dordogne and Lot: Caves, Castles and Bastides"
+    },
+    {
+      "id": "world-vfr-fr-western-front",
+      "region": "europe",
+      "countries": ["FR"],
+      "theme": true,
+      "hint": "The Western Front 1914–1918 and the Cradle of Aviation"
+    },
+    {
+      "id": "world-vfr-gb-wessex",
+      "region": "europe",
+      "countries": ["GB"],
+      "theme": true,
+      "hint": "Wessex: White Horses, Stone Circles and the Jurassic Coast"
+    },
+    {
+      "id": "world-vfr-it-dolomites-front",
+      "region": "europe",
+      "countries": ["SI", "IT"],
+      "theme": true,
+      "hint": "The Dolomites and the Italian Front 1915–1918"
+    },
+    {
+      "id": "world-vfr-it-opera",
+      "region": "europe",
+      "countries": ["IT"],
+      "theme": true,
+      "hint": "Italian Opera: From Venice to Pesaro"
+    },
+    {
+      "id": "world-vfr-it-sardinia",
+      "region": "europe",
+      "countries": ["IT", "FR"],
+      "theme": true,
+      "hint": "Sardinia: Nuraghi, Granite Capes and the Gulf of Orosei"
+    },
+    {
+      "id": "world-vfr-it-south",
+      "region": "europe",
+      "countries": ["IT"],
+      "theme": true,
+      "hint": "Southern Italy: Monte Cassino, Pompeii, Amalfi and Matera"
+    },
+    {
+      "id": "world-vfr-music-grand-tour",
+      "region": "europe",
+      "countries": ["DE", "AT", "HU"],
+      "theme": true,
+      "hint": "The Great Music Tour: from Bonn to Budapest"
+    },
+    {
+      "id": "world-vfr-pl-chopin",
+      "region": "europe",
+      "countries": ["PL", "CZ"],
+      "theme": true,
+      "hint": "In the Footsteps of Chopin: from Warsaw to Duszniki"
+    },
+    {
+      "id": "world-vfr-pl-eagles-nests",
+      "region": "europe",
+      "countries": ["PL"],
+      "theme": true,
+      "hint": "Trail of the Eagles' Nests and the Castles of Silesia"
+    },
+    {
+      "id": "world-vfr-pl-piast",
+      "region": "europe",
+      "countries": ["PL"],
+      "theme": true,
+      "hint": "The Piast Route: the Cradle of Poland"
+    },
+    {
+      "id": "world-vfr-pl-pomerania",
+      "region": "europe",
+      "countries": ["PL"],
+      "theme": true,
+      "hint": "Baltic Pomerania: Dunes, Cliffs and Lighthouses"
+    },
+    {
+      "id": "world-vfr-pl-wings",
+      "region": "europe",
+      "countries": ["PL"],
+      "theme": true,
+      "hint": "Wings of Poland: from Warsaw to the Gliders of Żar"
+    },
+    {
+      "id": "world-vfr-ro-saxon-churches",
+      "region": "europe",
+      "countries": ["RO"],
+      "theme": true,
+      "hint": "Transylvania: The Fortified Churches of the Saxons"
+    },
+    {
+      "id": "world-vfr-sudetes",
+      "region": "europe",
+      "countries": ["PL", "CZ"],
+      "theme": true,
+      "hint": "The Sudetes: Castles, Rock Cities and Mountain Ridges"
+    },
+    {
+      "id": "world-vfr-ua-bessarabia",
+      "region": "europe",
+      "countries": ["UA", "MD"],
+      "theme": true,
+      "hint": "Bessarabia: From Khotyn to Akkerman and the Danube Delta"
+    },
+    {
+      "id": "world-vfr-ua-carpathians",
+      "region": "europe",
+      "countries": ["UA"],
+      "theme": true,
+      "hint": "Ukrainian Carpathians: Chornohora and the Polonynas"
+    },
+    {
+      "id": "world-vfr-ua-dniester-buh",
+      "region": "europe",
+      "countries": ["UA", "MD"],
+      "theme": true,
+      "hint": "The Dniester Canyon and the Granite Southern Buh"
+    },
+    {
+      "id": "world-vfr-ua-hetmanate",
+      "region": "europe",
+      "countries": ["UA"],
+      "theme": true,
+      "hint": "The Hetmanate: From Baturyn to Chyhyryn"
+    },
+    {
+      "id": "world-vfr-ua-music",
+      "region": "europe",
+      "countries": ["UA"],
+      "theme": true,
+      "hint": "Ukrainian Music: From Lysenko to Ivasiuk"
+    },
+    {
+      "id": "world-vfr-ua-polissia",
+      "region": "europe",
+      "countries": ["PL", "UA"],
+      "theme": true,
+      "hint": "Volhynia and Polissia: Svitiaz, the Stokhid and the Basalt Pillars"
+    },
+    {
+      "id": "world-vfr-ua-rus",
+      "region": "europe",
+      "countries": ["UA", "PL"],
+      "theme": true,
+      "hint": "Old Capitals of Rus: From Chernihiv to Halych"
+    },
+    {
+      "id": "world-vfr-ua-wings",
+      "region": "europe",
+      "countries": ["UA"],
+      "theme": true,
+      "hint": "Wings of Ukraine: Aviation History from Kyiv to Poltava"
+    },
+    {
+      "id": "world-vfr-za-cape-epic",
+      "region": "africa",
+      "countries": ["ZA"],
+      "theme": true,
+      "hint": "Western Cape: Along the Cape Epic Trails"
     }
   ]
 }

@@ -1,0 +1,252 @@
+{
+  "id": "world-vfr-de-limes",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Roman Limes: from the Rhine to the Danube",
+    "uk": "Римський лімес: від Рейну до Дунаю"
+  },
+  "summary": {
+    "en": "Five legs along the Upper Germanic and Raetian Limes, the World Heritage frontier of the Roman Empire: from its start on the Rhine at Rheinbrohl over the Taunus, the Saalburg and the Main, down the straight line through Hohenlohe to Aalen, Weissenburg and the Danube at Eining and Weltenburg, ending at Regensburg.",
+    "uk": "П'ять етапів уздовж Верхньогерманського й Ретійського лімесу — кордону Римської імперії, пам'ятки Світової спадщини: від його початку на Рейні біля Райнброля через Таунус, Заальбург і Майн, прямою лінією через Гогенлое до Аалена, Вайсенбурга й Дунаю біля Айнінга та Вельтенбурга, з фінішем у Регенсбурзі."
+  },
+  "story": {
+    "en": "For about a century and a half the Roman Empire ended on a line through what is now southern Germany. The Upper Germanic and Raetian Limes ran for some 550 km from the Rhine at Rheinbrohl to the Danube near Eining: a cleared strip with a palisade, a ditch and a bank in Germania Superior, a stone wall in Raetia, watchtowers within sight of each other and forts for the auxiliary troops behind them. It was built up from the late 1st century and given up around AD 260. Since 2005 it has been a World Heritage site, together with Hadrian's Wall and the Antonine Wall in Britain.\n\nLittle of it stands above ground, and from the air it shows best where forest has kept the line of the bank and where forts have been rebuilt or marked out. This tour follows it in five legs between small airfields. It starts on the Rhine, climbs over the Westerwald and the Taunus past Zugmantel to the Saalburg, the fort Kaiser Wilhelm II had rebuilt from 1897, and crosses the Wetterau to the Main, which served as the frontier between Grosskrotzenburg and Miltenberg. From Miltenberg the line runs almost dead straight for about 80 km south past Osterburken and Jagsthausen to the Rotenbach valley near Schwäbisch Gmünd, where the two provinces met.\n\nThe Raetian wall then leads east past Aalen, once home to the largest Roman cavalry fort north of the Alps, past the gate at Dalkingen and the fort park of Ruffenhofen to Weissenburg with its baths. At Eining the frontier reaches the Danube by the fort of Abusina, just below the gorge of Weltenburg. The tour ends at Regensburg, where the legionary fortress of Castra Regina was founded in AD 179.\n\nFrankfurt, passed on the second leg, has its own place in flying history: in 1909 it hosted the International Airship Exhibition, one of the first great aviation shows in Germany.",
+    "uk": "Близько півтора століття Римська імперія закінчувалася на лінії, що перетинала нинішню Південну Німеччину. Верхньогерманський і Ретійський лімес тягнувся приблизно на 550 км від Рейну біля Райнброля до Дунаю біля Айнінга: у Верхній Германії — розчищена смуга з частоколом, ровом і валом, у Реції — кам'яний мур, сторожові вежі в межах видимості одна від одної, а за ними — табори допоміжних військ. Його будували від кінця I століття й покинули близько 260 року. Від 2005 року лімес — пам'ятка Світової спадщини разом із Адріановим і Антоніновим валами в Британії.\n\nНад землею від нього лишилося небагато, і з повітря він найкраще видний там, де ліс зберіг лінію валу і де табори відбудували або позначили на місцевості. Цей тур іде за ним п'ятьма етапами між невеликими аеродромами. Він починається на Рейні, піднімається над Вестервальдом і Таунусом повз Цугмантель до Заальбурга — табору, який відбудували з 1897 року з волі кайзера Вільгельма II, і перетинає Веттерау до Майну, що між Гросскротценбургом і Мільтенбергом сам був кордоном. Від Мільтенберга лінія майже ідеально прямо біжить на південь близько 80 км повз Остербуркен і Ягстгаузен до долини Ротенбах біля Швебіш-Гмюнда, де сходилися дві провінції.\n\nДалі Ретійський мур веде на схід повз Аален, де стояв найбільший римський кінний табір на північ від Альп, повз браму в Далькінгені й парк-табір Руффенгофен до Вайсенбурга з його термами. Біля Айнінга кордон виходить до Дунаю біля табору Абузіна, трохи нижче ущелини Вельтенбурга. Тур закінчується в Регенсбурзі, де 179 року заснували легіонерську фортецю Кастра Регіна.\n\nФранкфурт, повз який іде другий етап, має своє місце в історії польотів: 1909 року тут відбулася Міжнародна виставка повітроплавання, одне з перших великих авіаційних шоу в Німеччині."
+  },
+  "legs": [
+    {
+      "from": "XEDMOEN",
+      "to": "EDFA",
+      "via": [
+        {
+          "name": {
+            "en": "Rheinbrohl, start of the Limes",
+            "uk": "Райнброль, початок лімесу"
+          },
+          "lat": 50.4975,
+          "lon": 7.3375
+        },
+        {
+          "name": {
+            "en": "Lahn crossing at Bad Ems",
+            "uk": "Переправа через Лан біля Бад-Емса"
+          },
+          "lat": 50.3353,
+          "lon": 7.7156
+        },
+        {
+          "name": {
+            "en": "Zugmantel Roman fort",
+            "uk": "Римський табір Цугмантель"
+          },
+          "lat": 50.188,
+          "lon": 8.156
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — from the Rhine over the Westerwald and the Taunus.** Just across the Rhine from Mönchsheide, the Limes began at Rheinbrohl, where a reconstructed watchtower and a museum mark the northern end of the frontier. From there the line climbed south-east through the wooded Westerwald, crossed the Lahn near Bad Ems and ran along the ridges of the Taunus. At Zugmantel near Taunusstein the outlines of a fort and a reconstructed tower stand in the forest beside the road. The leg ends at Neu-Anspach in the eastern Taunus, a few miles from the Saalburg.\n\n*Navigation:* cross the Rhine to Rheinbrohl, then fly south-east over the Westerwald to the Lahn at Bad Ems and on to Zugmantel, and east along the Taunus ridge to Neu-Anspach. Cruise 3,500 ft over the hills. Stay north of the Frankfurt TMA and the Wiesbaden area. Neu-Anspach has a short unpaved runway of 651 m on high ground.",
+        "uk": "**Етап 1 — від Рейну над Вестервальдом і Таунусом.** Просто за Рейном від Менхсгайде, у Райнбролі, починався лімес; реконструйована сторожова вежа й музей позначають тут північний край кордону. Звідти лінія піднімалася на південний схід лісистим Вестервальдом, перетинала Лан біля Бад-Емса й ішла хребтами Таунусу. У Цугмантелі біля Таунусштайна в лісі біля дороги видно обриси табору й реконструйовану вежу. Етап закінчується в Ной-Аншпаху у східному Таунусі, за кілька миль від Заальбурга.\n\n*Навігація:* перетніть Рейн до Райнброля, потім летіть на південний схід над Вестервальдом до Лану біля Бад-Емса й далі до Цугмантеля й на схід уздовж хребта Таунусу до Ной-Аншпаха. Над пагорбами 3500 футів. Тримайтеся на північ від TMA Франкфурта й району Вісбадена. У Ной-Аншпаху коротка ґрунтова смуга 651 м на висоті."
+      }
+    },
+    {
+      "from": "EDFA",
+      "to": "EDFU",
+      "via": [
+        {
+          "name": {
+            "en": "Saalburg Roman fort",
+            "uk": "Римський табір Заальбург"
+          },
+          "lat": 50.2714,
+          "lon": 8.5669
+        },
+        {
+          "name": {
+            "en": "Grosskrotzenburg on the Main",
+            "uk": "Гросскротценбург на Майні"
+          },
+          "lat": 50.0806,
+          "lon": 8.9833
+        },
+        {
+          "name": {
+            "en": "Johannisburg Palace, Aschaffenburg",
+            "uk": "Замок Йоганнісбург, Ашаффенбург"
+          },
+          "lat": 49.9764,
+          "lon": 9.1417
+        },
+        {
+          "name": {
+            "en": "Miltenberg",
+            "uk": "Мільтенберг"
+          },
+          "lat": 49.7033,
+          "lon": 9.26
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — the Saalburg, the Wetterau and the Main.** A few miles east of the airfield lies the Saalburg, a cohort fort on the Taunus pass that was rebuilt from 1897 at the wish of Kaiser Wilhelm II and is now an archaeological park with walls, gates and barracks. The Limes then bent north around the fertile Wetterau and came back south to the Main at Grosskrotzenburg. From there to Miltenberg the river itself was the frontier, guarded by a chain of forts. The route follows the Main upstream past Aschaffenburg into the wooded Spessart and Odenwald to Mainbullau above Miltenberg.\n\n*Navigation:* fly over the Saalburg, then south-east past Hanau to the Main at Grosskrotzenburg and follow the river upstream past Aschaffenburg to Miltenberg, then turn west to the airfield. The Frankfurt TMA lies over the first part: stay below its lower limits. Cruise 2,000–2,500 ft, then climb over the hills. Mainbullau has a 675 m paved runway on a hilltop above the Main.",
+        "uk": "**Етап 2 — Заальбург, Веттерау й Майн.** За кілька миль на схід від аеродрому лежить Заальбург — табір когорти на перевалі Таунусу, який відбудували з 1897 року з волі кайзера Вільгельма II; тепер це археологічний парк зі стінами, брамами й казармами. Далі лімес огинав із півночі родючу Веттерау й повертався на південь до Майну біля Гросскротценбурга. Звідти до Мільтенберга кордоном була сама річка, яку стерег ланцюг таборів. Маршрут іде Майном угору повз Ашаффенбург у лісисті Шпессарт і Оденвальд до Майнбуллау над Мільтенбергом.\n\n*Навігація:* пройдіть над Заальбургом, потім летіть на південний схід повз Ганау до Майну біля Гросскротценбурга й далі вгору річкою повз Ашаффенбург до Мільтенберга, звідки поверніть на захід до аеродрому. Над першою частиною лежить TMA Франкфурта: тримайтеся нижче її нижньої межі. Висота 2000–2500 футів, над пагорбами набирайте. У Майнбуллау смуга 675 м із твердим покриттям на вершині пагорба над Майном."
+      }
+    },
+    {
+      "from": "EDFU",
+      "to": "EDPA",
+      "via": [
+        {
+          "name": {
+            "en": "Walldürn",
+            "uk": "Вальдюрн"
+          },
+          "lat": 49.5847,
+          "lon": 9.3681
+        },
+        {
+          "name": {
+            "en": "Osterburken Roman fort",
+            "uk": "Римський табір Остербуркен"
+          },
+          "lat": 49.4294,
+          "lon": 9.4244
+        },
+        {
+          "name": {
+            "en": "Jagsthausen",
+            "uk": "Ягстгаузен"
+          },
+          "lat": 49.3108,
+          "lon": 9.4697
+        },
+        {
+          "name": {
+            "en": "Rotenbach valley, junction of the two limes",
+            "uk": "Долина Ротенбах, стик двох лімесів"
+          },
+          "lat": 48.8,
+          "lon": 9.77
+        },
+        {
+          "name": {
+            "en": "Limes Museum, Aalen",
+            "uk": "Музей Лімесу, Аален"
+          },
+          "lat": 48.8369,
+          "lon": 10.0867
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the straight line through Hohenlohe.** At Miltenberg, below the airfield, the frontier left the Main. From near Walldürn the outer Limes ran south for about 80 km in an almost perfectly straight line, ignoring hills and valleys. It passes Osterburken, where a fort and its annex lie beside a Roman museum, and Jagsthausen on the Jagst, a fort site better known for the castle where Götz von Berlichingen was born. Farther south the line crosses the Kocher and the forests of the Swabian-Franconian hills to the Rotenbach valley near Schwäbisch Gmünd, where the Upper Germanic Limes met the Raetian wall. The leg ends east of Aalen.\n\n*Navigation:* fly south-east from Mainbullau past Walldürn to Osterburken and follow the line of the Limes over Jagsthausen to Schwäbisch Gmünd, then east along the Rems valley to Aalen and the Limes Museum and on to the airfield. Cruise 3,500 ft. Aalen-Elchingen has a 1,011 m unpaved runway on the Swabian Jura.",
+        "uk": "**Етап 3 — пряма лінія через Гогенлое.** У Мільтенберзі під аеродромом кордон відходив від Майну. Від околиць Вальдюрна зовнішній лімес біг на південь близько 80 км майже ідеально прямою лінією, не зважаючи на пагорби й долини. Він минає Остербуркен, де табір із прибудовою лежить поруч із римським музеєм, і Ягстгаузен на Ягсті — місце табору, відоміше замком, де народився Гец фон Берліхінген. Далі на південь лінія перетинає Кохер і ліси Швабсько-Франконських пагорбів до долини Ротенбах біля Швебіш-Гмюнда, де Верхньогерманський лімес сходився з Ретійським муром. Етап закінчується на схід від Аалена.\n\n*Навігація:* летіть від Майнбуллау на південний схід повз Вальдюрн до Остербуркена й ідіть лінією лімесу над Ягстгаузеном до Швебіш-Гмюнда, потім на схід долиною Ремсу до Аалена з музеєм Лімесу й далі до аеродрому. Висота 3500 футів. В Аален-Ельхінгені ґрунтова смуга 1011 м на Швабському Юрі."
+      }
+    },
+    {
+      "from": "EDPA",
+      "to": "EDMH",
+      "via": [
+        {
+          "name": {
+            "en": "Buch Roman fort, Rainau",
+            "uk": "Римський форт Бух, Райнау"
+          },
+          "lat": 48.9097,
+          "lon": 10.1452
+        },
+        {
+          "name": {
+            "en": "Limes gate at Dalkingen, Rainau",
+            "uk": "Брама лімесу в Далькінгені, Райнау"
+          },
+          "lat": 48.9269,
+          "lon": 10.1556
+        },
+        {
+          "name": {
+            "en": "Ruffenhofen Roman park",
+            "uk": "Римський парк Руффенгофен"
+          },
+          "lat": 49.0753,
+          "lon": 10.53
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the Raetian wall.** West of the airfield lies Aalen, where the largest Roman cavalry fort north of the Alps held a unit of about a thousand riders; the Limes Museum stands on its site. In Raetia the frontier became a stone wall, still called the Devil's Wall in local legend. North of Aalen, at Rainau, a modern glass hall protects the remains of a gateway in the wall at Dalkingen, and a fort and a lake mark the site of Buch. The route follows the line north-east across the Ries country to Ruffenhofen, where the plan of a fort has been laid out in hedges and planting on an open field. The leg ends at Gunzenhausen in the Franconian lake district.\n\n*Navigation:* fly north-west to the fort of Buch and the gate at Dalkingen in Rainau, then north-east along the Limes to Ruffenhofen and east to Gunzenhausen. Cruise 3,000 ft. Gunzenhausen-Reutberg has a 722 m paved runway on a ridge above the town.",
+        "uk": "**Етап 4 — Ретійський мур.** На захід від аеродрому лежить Аален, де в найбільшому римському кінному таборі на північ від Альп стояв загін близько тисячі вершників; на його місці тепер Музей лімесу. У Реції кордон став кам'яним муром, який місцеві легенди досі звуть Чортовою стіною. На північ від Аалена, у Райнау, сучасний скляний павільйон береже рештки брами в мурі біля Далькінгена, а табір і озеро позначають місце Буха. Маршрут іде лінією на північний схід над краєм Ріс до Руффенгофена, де план табору виклали живоплотами й насадженнями посеред поля. Етап закінчується в Гунценгаузені у Франконському озерному краї.\n\n*Навігація:* летіть на північний захід до форту Бух і брами в Далькінгені в Райнау, потім на північний схід уздовж лімесу до Руффенгофена й на схід до Гунценгаузена. Висота 3000 футів. У Гунценгаузен-Ройтберзі смуга 722 м із твердим покриттям на гребені над містом."
+      }
+    },
+    {
+      "from": "EDMH",
+      "to": "EDNR",
+      "via": [
+        {
+          "name": {
+            "en": "Weissenburg, Biriciana fort and baths",
+            "uk": "Вайсенбург, табір Біриціана й терми"
+          },
+          "lat": 49.0306,
+          "lon": 10.9611
+        },
+        {
+          "name": {
+            "en": "End of the Limes at Hienheim",
+            "uk": "Кінець Лімесу біля Гінгайма"
+          },
+          "lat": 48.8834,
+          "lon": 11.7847
+        },
+        {
+          "name": {
+            "en": "Eining, Abusina fort",
+            "uk": "Айнінг, табір Абузіна"
+          },
+          "lat": 48.8467,
+          "lon": 11.7714
+        },
+        {
+          "name": {
+            "en": "Weltenburg Abbey",
+            "uk": "Абатство Вельтенбург"
+          },
+          "lat": 48.8992,
+          "lon": 11.8204,
+          "q": "Q260108"
+        },
+        {
+          "name": {
+            "en": "Befreiungshalle, Kelheim",
+            "uk": "Зала Визволення, Кельгайм"
+          },
+          "lat": 48.9186,
+          "lon": 11.8603,
+          "q": "Q259004"
+        },
+        {
+          "name": {
+            "en": "Porta Praetoria, Regensburg",
+            "uk": "Порта Преторія, Регенсбург"
+          },
+          "lat": 49.0213,
+          "lon": 12.0975
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Weissenburg and the Danube.** Weissenburg kept the north gate of the fort of Biriciana as a reconstruction, and its Roman baths, found in 1977, are among the best preserved in southern Germany. The wall then ran east over the Altmühl hills to the Danube near Hienheim. Across the river at Eining lie the low walls of the fort of Abusina. Just upstream the Danube squeezes through the limestone gorge of Weltenburg, with the baroque abbey and its brewery on a gravel bank at the entrance, and above Kelheim stands the round Befreiungshalle of King Ludwig I. The route follows the river to Regensburg, where the Porta Praetoria of the Roman fortress survives in the old town.\n\n*Navigation:* fly east to Weissenburg, then south-east to the end of the Limes at Hienheim, Eining and the gorge, keeping north of the Ingolstadt-Manching control zone, and follow the Danube past the Befreiungshalle to the old town of Regensburg and north to Oberhub. Cruise 3,000 ft. Regensburg-Oberhub has a 722 m paved runway on the hills north of the city.",
+        "uk": "**Етап 5 — Вайсенбург і Дунай.** У Вайсенбурзі відбудували північну браму табору Біриціана, а його римські терми, знайдені 1977 року, — одні з найкраще збережених у Південній Німеччині. Далі мур ішов на схід пагорбами Альтмюлю до Дунаю біля Гінгайма. За річкою в Айнінгу лежать низькі стіни табору Абузіна. Трохи вище за течією Дунай протискається вапняковою ущелиною Вельтенбурга, біля входу до якої на гальковому березі стоїть барокове абатство зі своєю броварнею, а над Кельгаймом — кругла Зала Визволення короля Людвіга I. Маршрут іде річкою до Регенсбурга, де в старому місті збереглася Porta Praetoria римської фортеці.\n\n*Навігація:* летіть на схід до Вайсенбурга, потім на південний схід до кінця лімесу біля Гінгайма, до Айнінга й ущелини, тримаючись на північ від контрольованої зони Інгольштадт-Манхінг, і далі Дунаєм повз Залу Визволення до старого міста Регенсбурга й на північ до Обергуба. Висота 3000 футів. У Регенсбург-Обергубі смуга 722 м із твердим покриттям на пагорбах на північ від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Limes_Germanicus",
+    "https://whc.unesco.org/en/list/430",
+    "https://en.wikipedia.org/wiki/Saalburg",
+    "https://en.wikipedia.org/wiki/Aalen_Roman_fort",
+    "https://en.wikipedia.org/wiki/Biriciana",
+    "https://en.wikipedia.org/wiki/Abusina",
+    "https://en.wikipedia.org/wiki/Weltenburg_Abbey",
+    "https://en.wikipedia.org/wiki/Castra_Regina",
+    "https://en.wikipedia.org/wiki/Internationale_Luftschiffahrt-Ausstellung"
+  ]
+}

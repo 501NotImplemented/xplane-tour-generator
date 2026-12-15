@@ -1,0 +1,287 @@
+{
+  "id": "world-vfr-fr-auvergne-tarn",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Volcanoes of Auvergne and the Gorges of the Tarn",
+    "uk": "Вулкани Оверні й ущелини Тарну"
+  },
+  "summary": {
+    "en": "Six legs in a loop from Ussel through the Massif Central: the Chaîne des Puys and Gergovia, Lac Pavin and Puy Mary, Salers and the Aubrac plateau, the gorges of the Tarn and the Jonte, Mont Aigoual and Mont Lozère, Le Puy-en-Velay and Polignac, and Brioude on the way back.",
+    "uk": "Шість етапів колом від Юсселя через Центральний масив: ланцюг Пюї й Герговія, озеро Павен і Пюї-Марі, Салер і плато Обрак, ущелини Тарну й Жонти, Мон-Егуаль і Мон-Лозер, Ле-Пюї-ан-Веле й Поліньяк, а дорогою назад — Бріуд."
+  },
+  "story": {
+    "en": "The Massif Central is the old heart of France, a high land of granite plateaus, extinct volcanoes and deep limestone gorges. This tour crosses it from the volcanoes of Auvergne in the north to the Causses and the Cévennes in the south and back.\n\nThe Chaîne des Puys west of Clermont-Ferrand is a line of some eighty young volcanoes, listed with the Limagne fault as a UNESCO World Heritage site in 2018. Its highest summit, the Puy de Dôme, has its own place in aviation history: on 7 March 1911 Eugène Renaux, with a passenger, flew from Paris and landed on its summit to win the Michelin prize. In the First World War Michelin built Breguet bombers in Clermont-Ferrand and laid out the airfield of Aulnat for them, today the city's airport. South of the Puys rise the Monts Dore, with the Puy de Sancy, 1,886 m, the highest point of the Massif Central, and the crater lake of Pavin, and further south the vast eroded volcano of the Cantal around Puy Mary.\n\nBeyond the granite plateau of the Aubrac, crossed by the pilgrim way from Le Puy to Santiago, the land changes to the Causses: high, dry limestone tables cut by the canyons of the Tarn and the Jonte, 400 to 500 m deep. The Causses and the Cévennes are a UNESCO World Heritage site for their agro-pastoral landscape. Griffon vultures, reintroduced in the 1980s, circle over the Jonte. To the east rise Mont Aigoual with its weather observatory, opened in 1894, and Mont Lozère, which Robert Louis Stevenson crossed with his donkey in 1878.\n\nThe last leg reaches the Velay, where the town of Le Puy is built around volcanic needles carrying a chapel and a statue, and follows the Allier back past the Romanesque basilica of Brioude.\n\nTerrain is high throughout: airfields lie between 2,000 and 3,400 ft and summits pass 6,000 ft. Weather can close the plateaus quickly. Clermont-Ferrand has controlled airspace, the military camp of Larzac is a restricted area, and the French military low-flying network is active on weekdays.",
+    "uk": "Центральний масив — давнє серце Франції, високий край гранітних плато, згаслих вулканів і глибоких вапнякових ущелин. Цей тур перетинає його від вулканів Оверні на півночі до Косів і Севенн на півдні й назад.\n\nЛанцюг Пюї на захід від Клермон-Феррана — це низка з приблизно вісімдесяти молодих вулканів, які разом із розломом Ліманя 2018 року внесено до списку Світової спадщини ЮНЕСКО. Його найвища вершина, Пюї-де-Дом, має своє місце в історії авіації: 7 березня 1911 року Ежен Рено з пасажиром прилетів із Парижа й сів на її вершині, вигравши приз Мішлена. У Першу світову війну Мішлен будував у Клермон-Феррані бомбардувальники «Бреге» й облаштував для них летовище Ольна — нині міський аеропорт. На південь від Пюї здіймаються гори Дор із Пюї-де-Сансі заввишки 1886 м, найвищою точкою Центрального масиву, і кратерним озером Павен, а далі на південь — величезний зруйнований ерозією вулкан Канталь довкола Пюї-Марі.\n\nЗа гранітним плато Обрак, яке перетинає паломницький шлях від Ле-Пюї до Сантьяго, край змінюється на Коси: високі сухі вапнякові столи, прорізані каньйонами Тарну й Жонти завглибшки 400–500 м. Коси й Севенни внесено до списку Світової спадщини ЮНЕСКО як агропасторальний ландшафт. Над Жонтою кружляють білоголові сипи, повернені сюди у 1980-х роках. На сході здіймаються Мон-Егуаль із метеообсерваторією, відкритою 1894 року, і Мон-Лозер, який 1878 року перейшов зі своїм віслюком Роберт Луїс Стівенсон.\n\nОстанній етап виходить до Веле, де місто Ле-Пюї збудоване довкола вулканічних голок із каплицею й статуєю, і вздовж Альє повертається повз романську базиліку Бріуда.\n\nМісцевість висока на всьому маршруті: летовища лежать на висоті від 2000 до 3400 футів, а вершини перевищують 6000 футів. Погода може швидко закрити плато. Клермон-Ферран має контрольований простір, військовий табір Ларзак — зона обмежень, а мережа військових маловисотних маршрутів Франції діє в робочі дні."
+  },
+  "legs": [
+    {
+      "from": "LFCU",
+      "to": "LFHA",
+      "via": [
+        {
+          "name": {
+            "en": "Puy de Pariou crater",
+            "uk": "Кратер Пюї-де-Парью"
+          },
+          "lat": 45.7968,
+          "lon": 2.9715
+        },
+        {
+          "name": {
+            "en": "Plateau of Gergovia",
+            "uk": "Плато Герговія"
+          },
+          "lat": 45.7097,
+          "lon": 3.1236
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — the Chaîne des Puys and Gergovia.** From Ussel the route crosses the granite plateau of the Artense north-east towards the Chaîne des Puys, a row of green and wooded volcanic cones standing on the plateau west of Clermont-Ferrand. The leg passes north of the Puy de Dôme, 1,465 m, the highest of them, with its summit mast and the rack railway climbing its flank, and reaches the Puy de Pariou, a near-perfect crater nested inside an older one. Vulcania, the volcano theme park, lies a couple of miles to the north-west. The route then crosses the edge of the Limagne plain south of Clermont to the plateau of Gergovia, where Vercingetorix defeated Julius Caesar's legions in 52 BC, and follows the Allier valley south to Issoire.\n\n*Navigation:* fly north-east over the Artense, pass the Puy de Dôme on its north side at 5,000 ft and turn south-east over the Puy de Pariou. Clermont-Ferrand's control zone lies just east of the Puys: ask for a transit or stay west and south of it. Issoire-Le Broc is a busy gliding centre with an 856 m grass runway; watch for winch launches and glider traffic.",
+        "uk": "**Етап 1 — ланцюг Пюї й Герговія.** Від Юсселя маршрут перетинає гранітне плато Артенс на північний схід до ланцюга Пюї — низки зелених і лісистих вулканічних конусів, що стоять на плато на захід від Клермон-Феррана. Етап минає з півночі Пюї-де-Дом заввишки 1465 м, найвищий із них, із щоглою на вершині й зубчастою залізницею на схилі, і виходить до Пюї-де-Парью — майже ідеального кратера, вкладеного в старіший. За кілька миль на північний захід лежить вулканічний парк Вулканія. Далі маршрут перетинає край рівнини Лімань на південь від Клермона до плато Герговія, де 52 року до н. е. Верцингеторикс розбив легіони Юлія Цезаря, і йде долиною Альє на південь до Іссуара.\n\n*Навігація:* летіть на північний схід над Артенсом, обійдіть Пюї-де-Дом із півночі на 5000 футах і поверніть на південний схід над Пюї-де-Парью. Контрольована зона Клермон-Феррана лежить одразу на схід від Пюї: запитуйте транзит або тримайтеся на захід і південь від неї. Іссуар-Ле-Брок — жвавий планерний центр із трав'яною смугою 856 м; зважайте на лебідкові старти й планери."
+      }
+    },
+    {
+      "from": "LFHA",
+      "to": "LFLW",
+      "via": [
+        {
+          "name": {
+            "en": "Besse-en-Chandesse",
+            "uk": "Бесс-ан-Шандес"
+          },
+          "lat": 45.5131,
+          "lon": 2.9328
+        },
+        {
+          "name": {
+            "en": "Lac Pavin",
+            "uk": "Озеро Павен"
+          },
+          "lat": 45.4958,
+          "lon": 2.8879
+        },
+        {
+          "name": {
+            "en": "Pas de Peyrol, below Puy Mary",
+            "uk": "Перевал Пейроль під Пюї-Марі"
+          },
+          "lat": 45.1139,
+          "lon": 2.6719
+        },
+        {
+          "name": {
+            "en": "Salers",
+            "uk": "Салер"
+          },
+          "lat": 45.1381,
+          "lon": 2.4942
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Lac Pavin, Puy Mary and Salers.** West of Issoire the land climbs over the Couze valleys to Besse, a town of dark volcanic stone at the foot of the Monts Dore. Just beyond lies Lac Pavin, an almost round crater lake about 90 m deep in a ring of beech forest; the Puy de Sancy, the highest summit of the Massif Central, rises about 4 miles to the north-west. The route crosses the high pastures of the Cézallier south to the Cantal, a huge eroded volcano whose valleys spread out like the spokes of a wheel, and passes the pyramid of Puy Mary at the Pas de Peyrol, the highest road pass of the Massif Central. On the west side lies Salers, a small town of grey basalt houses and towers, home of the red Salers cattle, before the descent to Aurillac.\n\n*Navigation:* climb west to Besse and Lac Pavin, passing Sancy on its south side, then fly south over the Cézallier and cross the Cantal at the Pas de Peyrol at 7,000 ft, with Puy Mary beside you on the north; turn back if the ridges are in cloud. Descend west over Salers and south down the Jordanne valley. Aurillac has a 1,700 m paved runway and airline traffic; its field elevation is about 2,100 ft.",
+        "uk": "**Етап 2 — озеро Павен, Пюї-Марі й Салер.** На захід від Іссуара земля піднімається над долинами Кузи до Бесса — містечка з темного вулканічного каменю біля підніжжя гір Дор. Одразу за ним лежить озеро Павен — майже кругле кратерне озеро глибиною близько 90 м у кільці букового лісу; Пюї-де-Сансі, найвища вершина Центрального масиву, здіймається приблизно за 4 милі на північний захід. Маршрут перетинає високі пасовища Сезальє на південь до Канталю — величезного зруйнованого ерозією вулкана, долини якого розходяться, наче спиці колеса, — і минає піраміду Пюї-Марі на перевалі Пейроль, найвищому автомобільному перевалі Центрального масиву. На західному боці лежить Салер — містечко з сірих базальтових будинків і веж, батьківщина рудої худоби салерської породи, — а тоді зниження до Орійака.\n\n*Навігація:* набирайте висоту на захід до Бесса й озера Павен, обходячи Сансі з півдня, далі летіть на південь над Сезальє й перетинайте Канталь на перевалі Пейроль на 7000 футах, лишаючи Пюї-Марі збоку на півночі; якщо гребені в хмарах, повертайте. Знижуйтеся на захід над Салером і на південь долиною Жорданни. В Орійаку смуга 1700 м із твердим покриттям і рейсові літаки; висота летовища близько 2100 футів."
+      }
+    },
+    {
+      "from": "LFLW",
+      "to": "LFNB",
+      "via": [
+        {
+          "name": {
+            "en": "Sarrans Dam on the Truyère",
+            "uk": "Гребля Сарранс на Трюєрі"
+          },
+          "lat": 44.8295,
+          "lon": 2.7404
+        },
+        {
+          "name": {
+            "en": "Laguiole",
+            "uk": "Лагіоль"
+          },
+          "lat": 44.6842,
+          "lon": 2.8472
+        },
+        {
+          "name": {
+            "en": "Aubrac village",
+            "uk": "Село Обрак"
+          },
+          "lat": 44.621,
+          "lon": 2.986
+        },
+        {
+          "name": {
+            "en": "Nasbinals",
+            "uk": "Насбіналь"
+          },
+          "lat": 44.6622,
+          "lon": 3.0464
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the Truyère and the Aubrac plateau.** South-east of Aurillac the route crosses the chestnut country of the Châtaigneraie to the gorge of the Truyère, flooded behind the Sarrans dam, a concrete gravity dam completed in the 1930s, its long lake winding between wooded slopes. Beyond it the land climbs to Laguiole, the village known for its folding knives and cheese, on the western edge of the Aubrac. The plateau is a wide, treeless upland of granite and basalt at 1,200 to 1,400 m, with stone walls, lakes and summer pastures. The route passes the old monastery-hospice of Aubrac and the village of Nasbinals, both on the pilgrim way from Le Puy to Santiago, and descends east across the Lot valley to Mende.\n\n*Navigation:* fly south-east to the Sarrans lake, then east over Laguiole and across the Aubrac at 6,000 ft; the plateau is often in cloud or fog while the valleys are clear. Mende-Brenoux lies on the causse above the Lot valley at about 3,360 ft; its paved runway is 1,300 m long, and the town lies in the valley below.",
+        "uk": "**Етап 3 — Трюєр і плато Обрак.** На південний схід від Орійака маршрут перетинає каштановий край Шатеньре до ущелини Трюєра, затопленої за греблею Сарранс — бетонною гравітаційною греблею, завершеною в 1930-х роках, — довге водосховище якої в'ється між лісистими схилами. За ним земля піднімається до Лагіоля — села, відомого складаними ножами й сиром, на західному краю Обраку. Плато — широке безлісе високогір'я з граніту й базальту на висоті 1200–1400 м із кам'яними огорожами, озерами й літніми пасовищами. Маршрут минає старий монастир-шпиталь Обрак і село Насбіналь — обидва на паломницькому шляху від Ле-Пюї до Сантьяго — і знижується на схід через долину Ло до Манда.\n\n*Навігація:* летіть на південний схід до водосховища Сарранс, далі на схід над Лагіолем і через Обрак на 6000 футах; плато часто в хмарах або тумані, коли в долинах ясно. Манд-Бреню лежить на плато над долиною Ло на висоті близько 3360 футів; смуга з твердим покриттям завдовжки 1300 м, а місто — внизу в долині."
+      }
+    },
+    {
+      "from": "LFNB",
+      "to": "LFCM",
+      "via": [
+        {
+          "name": {
+            "en": "Sainte-Enimie",
+            "uk": "Сент-Енімі"
+          },
+          "lat": 44.3664,
+          "lon": 3.4114
+        },
+        {
+          "name": {
+            "en": "La Malène",
+            "uk": "Ла-Мален"
+          },
+          "lat": 44.3025,
+          "lon": 3.3203
+        },
+        {
+          "name": {
+            "en": "Point Sublime",
+            "uk": "Пуан-Сюблім"
+          },
+          "lat": 44.282,
+          "lon": 3.235
+        },
+        {
+          "name": {
+            "en": "Aven Armand",
+            "uk": "Авен-Арман"
+          },
+          "lat": 44.2208,
+          "lon": 3.3571
+        },
+        {
+          "name": {
+            "en": "Le Rozier, confluence of the Tarn and the Jonte",
+            "uk": "Ле-Розьє, злиття Тарну й Жонти"
+          },
+          "lat": 44.1906,
+          "lon": 3.21
+        },
+        {
+          "name": {
+            "en": "Chaos of Montpellier-le-Vieux",
+            "uk": "Хаос Монпельє-ле-В'є"
+          },
+          "lat": 44.1369,
+          "lon": 3.2028
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the gorges of the Tarn and the Jonte.** South of Mende the route drops into the canyon of the Tarn, which cuts between the Causse de Sauveterre and the Causse Méjean. Sainte-Enimie, a medieval village climbing from the river, and La Malène lie at the bottom of the gorge; below them the walls close in at the Détroits, the narrowest stretch, and the Point Sublime on the northern rim looks down on the great bend of the river. The route climbs over the Causse Méjean to the Aven Armand, a cave discovered in 1897 whose entrance is a hole in the bare plateau, and descends the gorge of the Jonte, where griffon vultures nest in the cliffs, to Le Rozier. South of the Tarn the Chaos of Montpellier-le-Vieux is a maze of dolomite towers and arches in the pine woods, and the leg ends on the Larzac plateau above Millau.\n\n*Navigation:* fly into the Tarn canyon at Sainte-Enimie and follow it downstream above the rims at 4,500 ft, then cross the Causse Méjean to Aven Armand and follow the Jonte west. Watch for vultures and gliders soaring along the cliffs. The military camp of Larzac, a restricted area, lies just north-west of the field: approach from the north-east. Millau-Larzac has a 1,698 m paved runway at about 2,600 ft.",
+        "uk": "**Етап 4 — ущелини Тарну й Жонти.** На південь від Манда маршрут спускається в каньйон Тарну, що прорізає землю між плато Совтер і Межан. Сент-Енімі — середньовічне село, що піднімається від річки, — і Ла-Мален лежать на дні ущелини; нижче стіни сходяться в Детруа, найвужчому місці, а Пуан-Сюблім на північному краю дивиться згори на великий закрут річки. Маршрут піднімається над плато Межан до Авен-Арман — печери, відкритої 1897 року, вхід до якої є діркою в голому плато, — і спускається ущелиною Жонти, де в кручах гніздяться білоголові сипи, до Ле-Розьє. На південь від Тарну Хаос Монпельє-ле-В'є — лабіринт доломітових веж і арок у сосновому лісі, а етап закінчується на плато Ларзак над Мійо.\n\n*Навігація:* входьте в каньйон Тарну біля Сент-Енімі й летіть униз за течією над його краями на 4500 футах, далі перетніть плато Межан до Авен-Арман і йдіть уздовж Жонти на захід. Зважайте на сипів і планери, що ширяють уздовж круч. Військовий табір Ларзак — зона обмежень — лежить одразу на північний захід від летовища: заходьте з північного сходу. У Мійо-Ларзаку смуга 1698 м із твердим покриттям на висоті близько 2600 футів."
+      }
+    },
+    {
+      "from": "LFCM",
+      "to": "LFHP",
+      "via": [
+        {
+          "name": {
+            "en": "Mont Aigoual observatory",
+            "uk": "Обсерваторія Мон-Егуаль"
+          },
+          "lat": 44.1168,
+          "lon": 3.5834,
+          "q": "Q1836325"
+        },
+        {
+          "name": {
+            "en": "Florac",
+            "uk": "Флорак"
+          },
+          "lat": 44.3261,
+          "lon": 3.5931
+        },
+        {
+          "name": {
+            "en": "Le Pont-de-Montvert",
+            "uk": "Ле-Пон-де-Монвер"
+          },
+          "lat": 44.3633,
+          "lon": 3.7436
+        },
+        {
+          "name": {
+            "en": "Lac de Naussac",
+            "uk": "Озеро Носсак"
+          },
+          "lat": 44.7469,
+          "lon": 3.7986
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Mont Aigoual, Florac and Mont Lozère.** From the Larzac the route heads east over the Causse Noir and the Dourbie to Mont Aigoual, 1,567 m, a granite massif whose summit carries a stone weather observatory opened in 1894; on very clear days the view reaches from the Alps to the Pyrenees. The route turns north down the Tarnon to Florac, whose château houses the headquarters of the Cévennes National Park, and up the Tarn to Le Pont-de-Montvert, a village of stone houses around a humpbacked bridge, where the Camisard revolt began in 1702 and Robert Louis Stevenson passed with his donkey in 1878. It crosses the long granite ridge of Mont Lozère and flies north over the plateaus of the Margeride to the reservoir of Naussac by Langogne and the volcanic hills of the Velay.\n\n*Navigation:* fly east to Mont Aigoual and pass the summit to one side at 6,000 ft, then north down the valley to Florac and east to Le Pont-de-Montvert. Cross Mont Lozère west of the Pic de Finiels, 1,699 m, at 7,000 ft and continue north over Naussac. Le Puy-Loudes has a 1,393 m paved runway at about 2,730 ft on the plateau north-west of the town.",
+        "uk": "**Етап 5 — Мон-Егуаль, Флорак і Мон-Лозер.** Від Ларзаку маршрут іде на схід над плато Нуар і долиною Дурбі до Мон-Егуаль заввишки 1567 м — гранітного масиву, на вершині якого стоїть кам'яна метеообсерваторія, відкрита 1894 року; дуже ясного дня звідти видно від Альп до Піренеїв. Маршрут повертає на північ униз долиною Тарнону до Флорака, у замку якого міститься управління Національного парку Севенни, і вгору Тарном до Ле-Пон-де-Монвера — села кам'яних будинків довкола горбатого мосту, де 1702 року почалося повстання камізарів і де 1878 року проходив зі своїм віслюком Роберт Луїс Стівенсон. Він перетинає довге гранітне пасмо Мон-Лозер і летить на північ над плато Маржерид до водосховища Носсак біля Лангоня й вулканічних пагорбів Веле.\n\n*Навігація:* летіть на схід до Мон-Егуаль і обійдіть вершину збоку на 6000 футах, далі на північ долиною до Флорака й на схід до Ле-Пон-де-Монвера. Перетинайте Мон-Лозер на захід від піку Фіньєль (1699 м) на 7000 футах і продовжуйте на північ над Носсаком. У Ле-Пюї-Луд смуга 1393 м із твердим покриттям на висоті близько 2730 футів на плато на північний захід від міста."
+      }
+    },
+    {
+      "from": "LFHP",
+      "to": "LFCU",
+      "via": [
+        {
+          "name": {
+            "en": "Saint-Michel d'Aiguilhe, Le Puy-en-Velay",
+            "uk": "Сен-Мішель-д'Егільє, Ле-Пюї-ан-Веле"
+          },
+          "lat": 45.05,
+          "lon": 3.8825
+        },
+        {
+          "name": {
+            "en": "Fortress of Polignac",
+            "uk": "Фортеця Поліньяк"
+          },
+          "lat": 45.0697,
+          "lon": 3.8594
+        },
+        {
+          "name": {
+            "en": "Lavaudieu Abbey",
+            "uk": "Абатство Лаводьє"
+          },
+          "lat": 45.2636,
+          "lon": 3.4547
+        },
+        {
+          "name": {
+            "en": "Basilica of Saint-Julien, Brioude",
+            "uk": "Базиліка Сен-Жюльєн, Бріуд"
+          },
+          "lat": 45.2936,
+          "lon": 3.3844
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Le Puy, Polignac and Brioude.** The leg begins over Le Puy-en-Velay, a town built in a volcanic basin around rock needles: the chapel of Saint-Michel d'Aiguilhe sits on top of an 80 m spire of volcanic rock, the red statue of Notre-Dame de France, cast from cannon in 1860, stands on the Rocher Corneille, and the cathedral below is the traditional starting point of the pilgrim way to Santiago. Just north-west, the ruined fortress of Polignac crowns a basalt table above its village. The route then crosses the plateau north-west to the Allier at Lavaudieu, a village around a Romanesque abbey with a cloister, and Brioude, whose basilica of Saint-Julien is the largest Romanesque church of Auvergne. The last stretch climbs west over the Cézallier, south of the Monts Dore, and down to Ussel.\n\n*Navigation:* circle Le Puy at 4,500 ft, at least 1,500 ft above the town, then fly north-west over Polignac to the Allier at Lavaudieu and Brioude. Cross the Cézallier at 6,000 ft, keeping the Puy de Sancy well to the north. Ussel-Thalamy has a 1,351 m paved runway at about 2,430 ft.",
+        "uk": "**Етап 6 — Ле-Пюї, Поліньяк і Бріуд.** Етап починається над Ле-Пюї-ан-Веле — містом у вулканічній улоговині довкола скельних голок: каплиця Сен-Мішель-д'Егільє стоїть на вершині 80-метрового шпиля з вулканічної породи, червона статуя Нотр-Дам-де-Франс, відлита з гармат 1860 року, — на скелі Корней, а собор унизу — традиційна відправна точка паломницького шляху до Сантьяго. Одразу на північний захід руїни фортеці Поліньяк вінчають базальтовий стіл над селом. Далі маршрут перетинає плато на північний захід до Альє біля Лаводьє — села довкола романського абатства з клуатром — і Бріуда, базиліка Сен-Жюльєн якого є найбільшою романською церквою Оверні. Останній відтинок піднімається на захід над Сезальє, на південь від гір Дор, і знижується до Юсселя.\n\n*Навігація:* облетіть Ле-Пюї на 4500 футах, щонайменше на 1500 футів над містом, далі летіть на північний захід над Поліньяком до Альє біля Лаводьє й Бріуда. Перетинайте Сезальє на 6000 футах, тримаючи Пюї-де-Сансі далеко на півночі. В Юссель-Таламі смуга 1351 м із твердим покриттям на висоті близько 2430 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/1434",
+    "https://whc.unesco.org/en/list/1153",
+    "https://en.wikipedia.org/wiki/Puy_de_D%C3%B4me",
+    "https://en.wikipedia.org/wiki/Battle_of_Gergovia",
+    "https://en.wikipedia.org/wiki/Lac_Pavin",
+    "https://en.wikipedia.org/wiki/Gorges_du_Tarn",
+    "https://en.wikipedia.org/wiki/Aven_Armand",
+    "https://en.wikipedia.org/wiki/Mont_Aigoual",
+    "https://en.wikipedia.org/wiki/Travels_with_a_Donkey_in_the_C%C3%A9vennes",
+    "https://en.wikipedia.org/wiki/Le_Puy-en-Velay",
+    "https://en.wikipedia.org/wiki/Clermont-Ferrand_Auvergne_Airport"
+  ]
+}

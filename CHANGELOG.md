@@ -6,6 +6,15 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.9
 
+- 36 more themed World VFR tours, 274 in all. History: the Hetmanate, the
+  old capitals of Rus, the Piast route, the Roman Limes, the Western
+  Front, the Berlin Airlift, the Dolomites front, the Saxon churches of
+  Transylvania. Aviation: the wings of Ukraine and of Poland. Music: Bach,
+  a grand tour from Bonn to Budapest, Chopin, Czech and Italian composers,
+  Ukrainian music. Nature: the Carpathians, the Dniester, Polissia,
+  Bessarabia, the Sudetes, the Black Forest, the Eifel, Corsica,
+  Sardinia, the Canaries, Wessex, the Cape Epic trails and more. Every
+  sight a leg of these tours passes is one of its points on the way.
 - The ground along a leg now tells a planned altitude **below** the
   highest ground from one only close above it, and names the lowest
   altitude that clears it by 1,000 ft. A leg planned at 6,500 ft over

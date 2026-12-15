@@ -1,0 +1,273 @@
+{
+  "id": "world-vfr-fr-alsace-lorraine",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Alsace and Lorraine: the Vosges, Castles and the Maginot Line",
+    "uk": "Ельзас і Лотарингія: Вогези, замки й лінія Мажино"
+  },
+  "summary": {
+    "en": "Six legs in a loop from Colmar: over the crest of the Vosges to Épinal, Lunéville and Nancy's Place Stanislas, Metz Cathedral and the Moselle to Villerupt, the Maginot forts of Hackenberg, Simserhof and Four-à-Chaux, the citadel of Bitche and the sandstone castles of the Northern Vosges, then Strasbourg, Mont Sainte-Odile and Haut-Koenigsbourg back to Colmar.",
+    "uk": "Шість етапів колом від Кольмара: через гребінь Вогезів до Епіналя, Люневіль і площа Станіслава в Нансі, Мецький собор і Мозель до Вільрюпа, форти лінії Мажино Акенберг, Симсерхоф і Фур-а-Шо, цитадель Біча й пісковикові замки Північних Вогезів, а тоді Страсбург, Мон-Сент-Оділь і О-Кенігсбур назад до Кольмара."
+  },
+  "story": {
+    "en": "Alsace and Lorraine lie on either side of the Vosges, a range of rounded mountains that reaches 1,424 m at the Grand Ballon. On the east side the vineyards of Alsace run along the foot of the hills above the Rhine plain; on the west the plateaus of Lorraine roll away towards the Moselle and the Meuse. Lorraine was a duchy until the 18th century, and Alsace with the north-east of Lorraine belonged to the German Empire from 1871 to 1918.\n\nThe tour starts at Colmar and crosses the Vosges by the Route des Crêtes, built by the French army in the First World War. On the Lorraine side it passes Épinal and Lunéville, the château where the former Polish king Stanislas Leszczyński held court as the last Duke of Lorraine, and reaches Nancy, whose Place Stanislas, built for him in the 1750s, is a UNESCO World Heritage site with the neighbouring squares. In April 1913 a German army Zeppelin lost in fog landed on the parade ground at Lunéville.\n\nNorth of Nancy the Moselle leads to Metz, whose Gothic cathedral has one of the largest areas of stained glass in the world. Along the northern border runs the Maginot Line, the chain of forts France built between 1929 and 1938; the tour passes several of its largest works, Hackenberg, Simserhof and Four-à-Chaux, all now museums. Between them stand the Vauban-era citadel of Bitche, which held out through the siege of 1870–1871, and the red sandstone castles of the Northern Vosges, such as Fleckenstein, cut into the rock.\n\nThe last leg runs south along the Alsatian side of the Vosges: Strasbourg and the spire of its cathedral, the tallest building in the world from 1647 to 1874, the convent of Mont Sainte-Odile, the castle of Haut-Koenigsbourg, rebuilt for Emperor Wilhelm II, and the wine village of Riquewihr.\n\nThe Vosges collect cloud and rain from the west while the Rhine plain stays dry; check the crests before crossing. Strasbourg, Basel-Mulhouse, Luxembourg and Saarbrücken have controlled airspace near the route, and the Cattenom nuclear power plant has a prohibited area.",
+    "uk": "Ельзас і Лотарингія лежать обабіч Вогезів — пасма округлих гір, що сягають 1424 м на Гран-Бальоні. На східному боці виноградники Ельзасу тягнуться підніжжям пагорбів над Рейнською рівниною; на західному плато Лотарингії хвилями спадають до Мозеля й Маасу. Лотарингія була герцогством до XVIII століття, а з 1871 по 1918 рік Ельзас і північний схід Лотарингії належали Німецькій імперії.\n\nТур починається в Кольмарі й перетинає Вогези Дорогою гребенів, прокладеною французькою армією в Першу світову війну. На лотаринзькому боці він минає Епіналь і Люневіль — палац, де колишній польський король Станіслав Лещинський тримав двір як останній герцог Лотарингії, — і виходить до Нансі, чия площа Станіслава, збудована для нього в 1750-х роках, разом із сусідніми площами внесена до списку Світової спадщини ЮНЕСКО. У квітні 1913 року німецький армійський цепелін, заблукавши в тумані, сів на плацу в Люневілі.\n\nНа північ від Нансі Мозель веде до Меца, готичний собор якого має одну з найбільших площ вітражів у світі. Уздовж північного кордону тягнеться лінія Мажино — ланцюг фортів, які Франція будувала з 1929 по 1938 рік; тур минає кілька найбільших її споруд — Акенберг, Симсерхоф і Фур-а-Шо, тепер музеї. Між ними стоять цитадель Біча часів Вобана, що витримала облогу 1870–1871 років, і замки з червоного пісковику Північних Вогезів, як-от Флекенштайн, вирубаний у скелі.\n\nОстанній етап іде на південь ельзаським боком Вогезів: Страсбург і шпиль його собору, найвища будівля світу з 1647 по 1874 рік, монастир Мон-Сент-Оділь, замок О-Кенігсбур, відбудований для імператора Вільгельма II, і винне село Рикевір.\n\nВогези збирають хмари й дощі із заходу, тоді як над Рейнською рівниною сухо; перевіряйте гребені перед перетином. Біля маршруту лежать контрольовані простори Страсбурга, Базеля-Мюлуза, Люксембурга й Саарбрюккена, а АЕС Каттеном має заборонену зону."
+  },
+  "legs": [
+    {
+      "from": "LFGA",
+      "to": "LFSE",
+      "via": [
+        {
+          "name": {
+            "en": "Colmar, Little Venice",
+            "uk": "Кольмар, Мала Венеція"
+          },
+          "lat": 48.0736,
+          "lon": 7.3589
+        },
+        {
+          "name": {
+            "en": "Kaysersberg",
+            "uk": "Кезерсберг"
+          },
+          "lat": 48.1392,
+          "lon": 7.2608
+        },
+        {
+          "name": {
+            "en": "Lac Blanc",
+            "uk": "Біле озеро (Лак-Блан)"
+          },
+          "lat": 48.1275,
+          "lon": 7.0892
+        },
+        {
+          "name": {
+            "en": "Col de la Schlucht, beside the Hohneck",
+            "uk": "Перевал Шлухт біля гори Онек"
+          },
+          "lat": 48.0639,
+          "lon": 7.0228
+        },
+        {
+          "name": {
+            "en": "Lake Gérardmer",
+            "uk": "Озеро Жерарме"
+          },
+          "lat": 48.0667,
+          "lon": 6.85
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Colmar and the crest of the Vosges.** The leg starts over Colmar, its old town of half-timbered houses along the canals of the Little Venice quarter, and turns north-west to Kaysersberg, a wine town under a ruined castle at the mouth of the Weiss valley, the birthplace of Albert Schweitzer. The route climbs up the valley to the crest of the Vosges at the Lac Blanc, a glacial lake under a granite wall, and follows the Route des Crêtes south to the Col de la Schlucht, with the bare summit of the Hohneck, 1,363 m, just to the south. On the Lorraine side the land drops to Lake Gérardmer, the largest natural lake of the Vosges, and the forested hills fall away north-west to Épinal on the Moselle.\n\n*Navigation:* from Colmar fly up the Weiss valley to the crest, cross at the Col de la Schlucht at 5,500 ft and pass the Hohneck on its north side, then descend west over Gérardmer and the forests to Épinal. Turn back if the crest is in cloud. Épinal-Dogneville has a 710 m grass runway on a plateau north of the town.",
+        "uk": "**Етап 1 — Кольмар і гребінь Вогезів.** Етап починається над Кольмаром — старим містом фахверкових будинків уздовж каналів кварталу Мала Венеція — і повертає на північний захід до Кезерсберга, винного містечка під руїнами замку біля виходу долини Вайс, де народився Альберт Швейцер. Маршрут піднімається долиною до гребеня Вогезів біля Білого озера — льодовикового озера під гранітною стіною — і йде Дорогою гребенів на південь до перевалу Шлухт, а голий верх гори Онек заввишки 1363 м лишається одразу на південь. На лотаринзькому боці земля спадає до озера Жерарме, найбільшого природного озера Вогезів, і лісисті пагорби знижуються на північний захід до Епіналя на Мозелі.\n\n*Навігація:* від Кольмара летіть долиною Вайс до гребеня, перетніть його біля перевалу Шлухт на 5500 футах і обійдіть Онек із півночі, тоді знижуйтеся на захід над Жерарме і лісами до Епіналя. Якщо гребінь у хмарах, повертайте. В Епіналь-Доньвілі трав'яна смуга 710 м на плато на північ від міста."
+      }
+    },
+    {
+      "from": "LFSE",
+      "to": "LFSN",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Lunéville",
+            "uk": "Палац Люневіль"
+          },
+          "lat": 48.5947,
+          "lon": 6.4925,
+          "q": "Q205659"
+        },
+        {
+          "name": {
+            "en": "Basilica of Saint-Nicolas-de-Port",
+            "uk": "Базиліка Сен-Нікола-де-Пор"
+          },
+          "lat": 48.6308,
+          "lon": 6.3022
+        },
+        {
+          "name": {
+            "en": "Place Stanislas, Nancy",
+            "uk": "Площа Станіслава, Нансі"
+          },
+          "lat": 48.6936,
+          "lon": 6.1832
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Lunéville, Saint-Nicolas-de-Port and Nancy.** North of Épinal the route follows the Moselle and then crosses the farmland of the Lorraine plateau to Lunéville on the Meurthe. Its château, often called the Versailles of Lorraine, was the residence of the Dukes of Lorraine and later of Stanislas Leszczyński; its long wings frame a formal garden by the river. Downstream, the twin towers of the basilica of Saint-Nicolas-de-Port, a large late Gothic pilgrimage church, rise above a small town. The leg ends over Nancy and the Place Stanislas, a square of the 1750s with gilded wrought-iron gates, linked by a triumphal arch to the Place de la Carrière.\n\n*Navigation:* follow the Moselle north from Épinal, then turn north-east over open country to Lunéville and follow the Meurthe downstream past Saint-Nicolas-de-Port to Nancy. Cruise 2,500 ft, at least 1,500 ft above Nancy. Nancy-Ochey air base lies west of the route; keep clear of its zone. Nancy-Essey has a 1,601 m paved runway on the north-east edge of the city.",
+        "uk": "**Етап 2 — Люневіль, Сен-Нікола-де-Пор і Нансі.** На північ від Епіналя маршрут іде вздовж Мозеля, а тоді перетинає поля Лотаринзького плато до Люневіля на Мерті. Його палац, який часто називають лотаринзьким Версалем, був резиденцією герцогів Лотарингії, а згодом Станіслава Лещинського; його довгі крила обрамлюють регулярний сад над річкою. Нижче за течією над невеликим містечком здіймаються дві вежі базиліки Сен-Нікола-де-Пор — великої пізньоготичної паломницької церкви. Етап закінчується над Нансі та площею Станіслава — площею 1750-х років із позолоченими кованими брамами, з'єднаною тріумфальною аркою з площею Кар'єр.\n\n*Навігація:* летіть уздовж Мозеля на північ від Епіналя, далі на північний схід над відкритою місцевістю до Люневіля і вниз Мертою повз Сен-Нікола-де-Пор до Нансі. Висота 2500 футів, над Нансі щонайменше 1500 футів. На захід від маршруту — авіабаза Нансі-Оші; тримайтеся поза її зоною. У Нансі-Есе смуга 1601 м із твердим покриттям на північно-східному краю міста."
+      }
+    },
+    {
+      "from": "LFSN",
+      "to": "LFAW",
+      "via": [
+        {
+          "name": {
+            "en": "Premonstratensian Abbey, Pont-à-Mousson",
+            "uk": "Абатство премонстрантів, Понт-а-Муссон"
+          },
+          "lat": 48.9078,
+          "lon": 6.0558
+        },
+        {
+          "name": {
+            "en": "Metz Cathedral",
+            "uk": "Мецький собор"
+          },
+          "lat": 49.1203,
+          "lon": 6.1756
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the Moselle to Metz.** From Nancy the route heads north to the Moselle at Pont-à-Mousson, where the 18th-century abbey of the Premonstratensians stands on the riverbank opposite the old town. The valley leads on through wooded hills, with the battlefields of 1870 on the heights to the west, to Metz. The Gothic cathedral of Saint-Étienne towers over the city in yellow Jaumont stone; its windows, among the largest expanses of stained glass anywhere, earned it the nickname of the Good Lord's lantern. South of it the white canopy of the Centre Pompidou-Metz is easy to spot. The route continues north-west over the old iron-mining country of the Fensch and the Orne to Villerupt, close to the Luxembourg border.\n\n*Navigation:* follow the Moselle north from Pont-à-Mousson to Metz. Metz-Nancy-Lorraine airport lies east of the valley; ask for a transit of its control zone. Cruise 2,500 ft, at least 1,500 ft above Metz. Luxembourg's controlled airspace begins just north-east of the destination. Villerupt has a 666 m grass runway on a plateau.",
+        "uk": "**Етап 3 — Мозелем до Меца.** Від Нансі маршрут іде на північ до Мозеля біля Понт-а-Муссона, де абатство премонстрантів XVIII століття стоїть на березі навпроти старого міста. Долина веде далі між лісистими пагорбами, з полями битв 1870 року на висотах на заході, до Меца. Готичний собор Сент-Етьєн із жовтого жомонського каменю височіє над містом; його вікна, одна з найбільших площ вітражів у світі, принесли йому прізвисько «ліхтар Господа». На південь від нього легко помітити білий дах Центру Помпіду-Мец. Маршрут продовжується на північний захід над колишнім залізорудним краєм Фенша й Орна до Вільрюпа біля кордону з Люксембургом.\n\n*Навігація:* летіть уздовж Мозеля на північ від Понт-а-Муссона до Меца. Аеропорт Мец-Нансі-Лотарингія лежить на схід від долини; запитуйте транзит через його контрольовану зону. Висота 2500 футів, над Мецом щонайменше 1500 футів. Контрольований простір Люксембурга починається одразу на північний схід від летовища призначення. У Вільрюпі трав'яна смуга 666 м на плато."
+      }
+    },
+    {
+      "from": "LFAW",
+      "to": "LFGU",
+      "via": [
+        {
+          "name": {
+            "en": "Thionville",
+            "uk": "Тьонвіль"
+          },
+          "lat": 49.357,
+          "lon": 6.168
+        },
+        {
+          "name": {
+            "en": "Hackenberg fort, Maginot Line",
+            "uk": "Форт Акенберг, лінія Мажино"
+          },
+          "lat": 49.3436,
+          "lon": 6.365
+        },
+        {
+          "name": {
+            "en": "Lorraine American Cemetery, Saint-Avold",
+            "uk": "Американський цвинтар Лотарингії, Сент-Авольд"
+          },
+          "lat": 49.1219,
+          "lon": 6.7175
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Thionville and the Maginot Line.** The route descends from the iron plateau to the Moselle at Thionville. A few miles north, beside the river, stand the four cooling towers of the Cattenom nuclear power plant, inside a prohibited area. East of the Moselle, on a wooded hill near Veckring, lies the Hackenberg, one of the largest works of the Maginot Line, with about 10 km of underground galleries and an electric railway linking its blocks; little shows above ground but the concrete turrets in the forest. The route then crosses the wooded Moselle plateau south-east to Saint-Avold, where the Lorraine American Cemetery holds the graves of more than 10,000 American soldiers of the Second World War, and on to Sarreguemines on the Saar.\n\n*Navigation:* fly east to the Moselle at Thionville and cross it south of Cattenom: stay well clear of the plant's prohibited area. Continue east to the Hackenberg, then south-east to Saint-Avold. Cruise 2,500 ft. Saarbrücken's control zone lies just north-east of Sarreguemines, across the German border. Sarreguemines-Neunkirch has a 714 m grass runway.",
+        "uk": "**Етап 4 — Тьонвіль і лінія Мажино.** Маршрут знижується із залізорудного плато до Мозеля біля Тьонвіля. За кілька миль на північ, поруч із річкою, стоять чотири градирні АЕС Каттеном у забороненій зоні. На схід від Мозеля, на лісистому пагорбі біля Веккрінга, лежить Акенберг — одна з найбільших споруд лінії Мажино з приблизно 10 км підземних галерей і електричною залізницею між блоками; над землею видно лише бетонні башти в лісі. Тоді маршрут перетинає лісисте плато на південний схід до Сент-Авольда, де на американському цвинтарі Лотарингії поховано понад 10 000 американських вояків Другої світової війни, і далі до Сарргеміна на Саарі.\n\n*Навігація:* летіть на схід до Мозеля біля Тьонвіля й перетинайте його на південь від Каттенома: тримайтеся якнайдалі від забороненої зони станції. Далі на схід до Акенберга, тоді на південний схід до Сент-Авольда. Висота 2500 футів. Контрольована зона Саарбрюккена лежить одразу на північний схід від Сарргеміна, за німецьким кордоном. У Сарргемін-Нойнкірху трав'яна смуга 714 м."
+      }
+    },
+    {
+      "from": "LFGU",
+      "to": "LFSH",
+      "via": [
+        {
+          "name": {
+            "en": "Simserhof fort, Maginot Line",
+            "uk": "Форт Симсерхоф, лінія Мажино"
+          },
+          "lat": 49.0589,
+          "lon": 7.3716
+        },
+        {
+          "name": {
+            "en": "Citadel of Bitche",
+            "uk": "Цитадель Біча"
+          },
+          "lat": 49.0528,
+          "lon": 7.4311
+        },
+        {
+          "name": {
+            "en": "Fleckenstein Castle",
+            "uk": "Замок Флекенштайн"
+          },
+          "lat": 49.0447,
+          "lon": 7.7719
+        },
+        {
+          "name": {
+            "en": "Four-à-Chaux fort, Lembach",
+            "uk": "Форт Фур-а-Шо, Лембах"
+          },
+          "lat": 48.9968,
+          "lon": 7.7977
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Simserhof, Bitche and the Northern Vosges.** The route heads south-east over farmland into the forests of the Bitche country. West of the town lies the Simserhof, a large Maginot fort whose entrance block and combat blocks show among the trees; it is now a museum. Bitche itself is dominated by its citadel on a sandstone ridge, rebuilt in the 18th century after Vauban's fort, which was besieged from 1870 to 1871 and never taken. East of it the Northern Vosges are a sea of forest pierced by red sandstone crags, many crowned with castle ruins. Fleckenstein, near the German border, was cut into such a rock in the 12th century, its rooms and stairs carved into the stone. Just south, at Lembach, lies the Maginot fort of Four-à-Chaux, and beyond the forest the land opens to the Forest of Haguenau.\n\n*Navigation:* fly south-east to Simserhof and Bitche, then east along the forested hills to Fleckenstein, staying south of the German border, and south past Lembach to Haguenau. Cruise 2,500 ft; the forest has few fields for an emergency landing. Haguenau has a 1,001 m paved runway west of the town.",
+        "uk": "**Етап 5 — Симсерхоф, Біч і Північні Вогези.** Маршрут іде на південний схід над полями в ліси краю Біча. На захід від міста лежить Симсерхоф — великий форт лінії Мажино, вхідний і бойові блоки якого видно серед дерев; тепер тут музей. Над самим Бічем панує цитадель на пісковиковому пасмі, перебудована у XVIII столітті на місці форту Вобана; у 1870–1871 роках вона витримала облогу й так і не була взята. На схід від неї Північні Вогези — море лісу, пробите скелями червоного пісковику, багато з яких увінчано руїнами замків. Флекенштайн біля німецького кордону вирубали в такій скелі в XII столітті, його кімнати й сходи витесані в камені. Трохи південніше, у Лембаху, лежить форт лінії Мажино Фур-а-Шо, а за лісом відкривається Агенауський ліс.\n\n*Навігація:* летіть на південний схід до Симсерхофа й Біча, далі на схід над лісистими пагорбами до Флекенштайна, тримаючись на південь від німецького кордону, і на південь повз Лембах до Агно. Висота 2500 футів; у лісі мало полів для вимушеної посадки. В Агно смуга 1001 м із твердим покриттям на захід від міста."
+      }
+    },
+    {
+      "from": "LFSH",
+      "to": "LFGA",
+      "via": [
+        {
+          "name": {
+            "en": "Strasbourg Cathedral",
+            "uk": "Страсбурзький собор"
+          },
+          "lat": 48.5819,
+          "lon": 7.7509
+        },
+        {
+          "name": {
+            "en": "Obernai",
+            "uk": "Оберне"
+          },
+          "lat": 48.462,
+          "lon": 7.482
+        },
+        {
+          "name": {
+            "en": "Mont Sainte-Odile",
+            "uk": "Мон-Сент-Оділь"
+          },
+          "lat": 48.4375,
+          "lon": 7.4045,
+          "q": "Q1399857"
+        },
+        {
+          "name": {
+            "en": "Château du Haut-Koenigsbourg",
+            "uk": "Замок О-Кенігсбур"
+          },
+          "lat": 48.2494,
+          "lon": 7.3442,
+          "q": "Q1552366"
+        },
+        {
+          "name": {
+            "en": "Riquewihr",
+            "uk": "Рикевір"
+          },
+          "lat": 48.1667,
+          "lon": 7.2975
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Strasbourg, Mont Sainte-Odile and Haut-Koenigsbourg.** South of Haguenau lies Strasbourg, the single spire of its red sandstone cathedral rising 142 m above the roofs of the Grande Île, with the European Parliament by the river to the north. The route turns south-west across the plain to Obernai, a wine town under the hills, and to Mont Sainte-Odile, a convent on a rocky spur at 764 m dedicated to the patron saint of Alsace, ringed by the stone Pagan Wall of unknown age. Along the edge of the Vosges the Wine Route continues south to the castle of Haut-Koenigsbourg on its ridge above Sélestat, restored between 1900 and 1908 for Emperor Wilhelm II, and to Riquewihr, a walled wine village whose streets keep much of their 16th-century look, before Colmar.\n\n*Navigation:* Strasbourg lies in the Entzheim control zone: ask for a transit and pass the city at the height given, at least 1,500 ft above it, then fly south-west to Obernai and along the foot of the Vosges at 2,500 ft, passing Mont Sainte-Odile and Haut-Koenigsbourg on their east side. Colmar-Houssen has a 1,610 m paved runway north of the city; Basel-Mulhouse airspace lies further south.",
+        "uk": "**Етап 6 — Страсбург, Мон-Сент-Оділь і О-Кенігсбур.** На південь від Агно лежить Страсбург: єдиний шпиль його собору з червоного пісковику здіймається на 142 м над дахами Гранд-Іль, а на півночі біля річки стоїть Європейський парламент. Маршрут повертає на південний захід через рівнину до Оберне — винного містечка під пагорбами — і до Мон-Сент-Оділь, монастиря на скелястому відрозі на висоті 764 м, присвяченого покровительці Ельзасу й оточеного кам'яною Поганською стіною невідомого віку. Уздовж краю Вогезів Винна дорога веде на південь до замку О-Кенігсбур на пасмі над Селеста, відновленого з 1900 по 1908 рік для імператора Вільгельма II, і до Рикевіра — оточеного мурами винного села, вулиці якого значною мірою зберегли вигляд XVI століття, — а тоді до Кольмара.\n\n*Навігація:* Страсбург лежить у контрольованій зоні Ентцайма: запитуйте транзит і проходьте над містом на заданій висоті, щонайменше на 1500 футів над ним, тоді летіть на південний захід до Оберне й уздовж підніжжя Вогезів на 2500 футах, обходячи Мон-Сент-Оділь і О-Кенігсбур зі сходу. У Кольмар-Уссені смуга 1610 м із твердим покриттям на північ від міста; простір Базеля-Мюлуза лежить далі на південь."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/229",
+    "https://en.wikipedia.org/wiki/Route_des_Cr%C3%AAtes",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Lun%C3%A9ville",
+    "https://en.wikipedia.org/wiki/Metz_Cathedral",
+    "https://en.wikipedia.org/wiki/Ouvrage_Hackenberg",
+    "https://en.wikipedia.org/wiki/Lorraine_American_Cemetery_and_Memorial",
+    "https://en.wikipedia.org/wiki/Ouvrage_Simserhof",
+    "https://en.wikipedia.org/wiki/Citadel_of_Bitche",
+    "https://en.wikipedia.org/wiki/Fleckenstein_Castle",
+    "https://en.wikipedia.org/wiki/Strasbourg_Cathedral",
+    "https://en.wikipedia.org/wiki/Haut-Koenigsbourg"
+  ]
+}

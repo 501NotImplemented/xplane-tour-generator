@@ -1,0 +1,207 @@
+{
+  "id": "world-vfr-pl-piast",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Piast Route: the Cradle of Poland",
+    "uk": "Шлях П'ястів: колиска Польщі"
+  },
+  "summary": {
+    "en": "Five legs in a loop from Poznań through the strongholds and churches of the first Piast rulers: Ostrów Lednicki and Gniezno, Strzelno and Kruszwica on Lake Gopło, Płock on the Vistula, Tum and Łęczyca, Uniejów and Kalisz, Gołuchów, Giecz and Poznań Cathedral.",
+    "uk": "П'ять етапів колом від Познані твердинями й храмами перших П'ястів: Острув Ледницький і Гнезно, Стшельно й Крушвиця над озером Гопло, Плоцьк над Віслою, Тум і Ленчиця, Унеюв і Каліш, Голухув, Ґеч і Познанський собор."
+  },
+  "story": {
+    "en": "The Polish state grew in the tenth century out of the lands of the Polans in Greater Poland, between the Warta and the Gopło lake. Its first historical ruler, Mieszko I of the Piast dynasty, accepted Christianity in 966; his son Bolesław the Brave hosted Emperor Otto III at Gniezno in the year 1000, when the archbishopric of Gniezno was founded, and was crowned the first king of Poland in 1025. The rulers moved between fortified residences — Poznań, Gniezno, Ostrów Lednicki, Giecz, Kruszwica — and later dukes made Płock and Łęczyca their seats. Today a tourist route, the Piast Route, links these places, and this tour flies it from the air.\n\nThe loop starts at Kobylnica east of Poznań. The first leg passes the island of Ostrów Lednicki with the ruins of an early palace and chapel, Gniezno with its cathedral and bronze doors, and the Romanesque churches of Strzelno. The second follows Lake Gopło to Kruszwica, whose Mouse Tower is tied to the legend of King Popiel, and crosses Kuyavia past Brześć Kujawski to Płock, the capital of Poland in the late eleventh and early twelfth centuries, where two Piast rulers lie in the cathedral on the Vistula escarpment.\n\nThe third leg runs south to the Romanesque collegiate church of Tum and the castle of Łęczyca. The fourth follows the Warta past Uniejów to Kalisz, often called the oldest town in Poland. The last leg returns past Gołuchów castle and the early stronghold of Giecz to Poznań, where the cathedral on Ostrów Tumski stands on the site of the first Polish bishopric.\n\nThe land is flat and easy: fields, lakes and river valleys, with towns as clear landmarks. Mind the military airfields at Powidz near Gniezno, Inowrocław and Krzesiny near Poznań, and the controlled zone of Poznań-Ławica, the field Greater Poland insurgents captured with its aircraft in January 1919.",
+    "uk": "Польська держава виросла в X столітті із земель полян у Великопольщі, між Вартою та озером Гопло. Її перший історичний правитель, Мешко I з династії П'ястів, прийняв християнство 966 року; його син Болеслав Хоробрий 1000 року приймав у Гнезні імператора Оттона III, коли було засновано Гнезненську архієпархію, а 1025 року коронувався як перший король Польщі. Правителі переїжджали між укріпленими резиденціями — Познанню, Гнезном, Острувом Ледницьким, Ґечем, Крушвицею, — а пізніші князі зробили своїми столицями Плоцьк і Ленчицю. Сьогодні ці місця поєднує туристичний маршрут, Шлях П'ястів, і цей тур пролітає його з повітря.\n\nКоло починається в Кобильниці на схід від Познані. Перший етап минає острів Острув Ледницький із руїнами раннього палацу й каплиці, Гнезно з собором і бронзовими дверима та романські храми Стшельна. Другий іде вздовж озера Гопло до Крушвиці, чию Мишачу вежу пов'язують із легендою про князя Попеля, і перетинає Куявію повз Бжесць-Куявський до Плоцька — столиці Польщі наприкінці XI і на початку XII століття, де в соборі на віслянській кручі спочивають два П'ястівські правителі.\n\nТретій етап іде на південь до романської колегіати в Тумі й замку в Ленчиці. Четвертий — уздовж Варти повз Унеюв до Каліша, якого часто називають найдавнішим містом Польщі. Останній етап повертає повз замок Голухув і раннє городище Ґеч до Познані, де собор на Тумському острові стоїть на місці першої польської єпархії.\n\nЗемля пласка й проста: поля, озера й річкові долини, а містечка — чіткі орієнтири. Зважайте на військові аеродроми Повідз біля Гнезна, Іновроцлав і Кшесіни біля Познані та на контрольовану зону Познані-Лавіци — аеродрому, який великопольські повстанці захопили разом із літаками в січні 1919 року."
+  },
+  "legs": [
+    {
+      "from": "EPPK",
+      "to": "EPIN",
+      "via": [
+        {
+          "name": {
+            "en": "Ostrów Lednicki",
+            "uk": "Острув Ледницький"
+          },
+          "lat": 52.5267,
+          "lon": 17.3778,
+          "q": "Q4180580"
+        },
+        {
+          "name": {
+            "en": "Gniezno Cathedral",
+            "uk": "Гнезненський собор"
+          },
+          "lat": 52.5368,
+          "lon": 17.5926,
+          "q": "Q1236543"
+        },
+        {
+          "name": {
+            "en": "Strzelno",
+            "uk": "Стшельно"
+          },
+          "lat": 52.6281,
+          "lon": 18.1714
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Ostrów Lednicki, Gniezno and Strzelno.** North-east of Poznań lies Lake Lednica. On its island, Ostrów Lednicki, stood one of the main residences of the first Piasts; the stone foundations of a palace and chapel with baptismal pools have been uncovered there. Gniezno, the first capital, is crowned by its Gothic cathedral on Lech's Hill; it keeps the relics of St Adalbert and the twelfth-century bronze Gniezno Doors with scenes from his life. Further east the small town of Strzelno has two Romanesque churches: the round church of St Procopius and the Holy Trinity church with its carved columns.\n\n*Navigation:* fly north-east to Lake Lednica, then east to Gniezno and Strzelno. Cruise 2,000 ft. Powidz military airfield lies south-east of Gniezno; stay north of it. Inowrocław has a 772 m grass runway; the military field of Inowrocław is close by to the east.",
+        "uk": "**Етап 1 — Острув Ледницький, Гнезно й Стшельно.** На північний схід від Познані лежить озеро Ледниця. На його острові, Острові Ледницькому, стояла одна з головних резиденцій перших П'ястів; там відкрито кам'яні фундаменти палацу й каплиці з хрестильними басейнами. Гнезно, перша столиця, увінчане готичним собором на Лехівському пагорбі; він береже мощі святого Войцеха й бронзові Гнезненські двері XII століття зі сценами з його життя. Далі на схід у містечку Стшельно є два романські храми: ротонда Святого Прокопія й костел Святої Трійці з різьбленими колонами.\n\n*Навігація:* летіть на північний схід до озера Ледниця, далі на схід до Гнезна й Стшельна. Висота 2000 футів. На південний схід від Гнезна лежить військовий аеродром Повідз; тримайтеся на північ від нього. Іновроцлав має ґрунтову смугу 772 м; поруч на схід — військовий аеродром Іновроцлава."
+      }
+    },
+    {
+      "from": "EPIN",
+      "to": "EPPL",
+      "via": [
+        {
+          "name": {
+            "en": "Mouse Tower, Kruszwica",
+            "uk": "Мишача вежа, Крушвиця"
+          },
+          "lat": 52.6772,
+          "lon": 18.3303
+        },
+        {
+          "name": {
+            "en": "Brześć Kujawski",
+            "uk": "Бжесць-Куявський"
+          },
+          "lat": 52.6058,
+          "lon": 18.9017
+        },
+        {
+          "name": {
+            "en": "Włocławek Reservoir",
+            "uk": "Влоцлавське водосховище"
+          },
+          "lat": 52.628,
+          "lon": 19.31
+        },
+        {
+          "name": {
+            "en": "Płock Cathedral",
+            "uk": "Плоцький собор"
+          },
+          "lat": 52.5411,
+          "lon": 19.6898,
+          "q": "Q1434756"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Kruszwica, Kuyavia and Płock.** Kruszwica lies at the northern end of Lake Gopło, a long narrow lake. The brick Mouse Tower, the last part of a fourteenth-century castle, stands over the shore; the legend of the wicked King Popiel eaten by mice was attached to it, and the Romanesque collegiate church of Sts Peter and Paul stands across the water. East over the Kuyavian fields lies Brześć Kujawski, traditionally the birthplace of King Władysław the Elbow-high. Beyond the Włocławek reservoir on the Vistula the route reaches Płock, capital of Poland from 1079 to 1138; the cathedral on Tumskie Hill holds the tombs of Władysław Herman and Bolesław Wrymouth.\n\n*Navigation:* fly south to the head of Lake Gopło, then east over Brześć Kujawski to the Włocławek reservoir and follow the Vistula to Płock. Cruise 2,000 ft; the refinery chimneys north of Płock are tall. Płock has an 853 m grass runway.",
+        "uk": "**Етап 2 — Крушвиця, Куявія й Плоцьк.** Крушвиця лежить на північному краю озера Гопло — довгого й вузького. Над берегом стоїть цегляна Мишача вежа, остання частина замку XIV століття; до неї прив'язали легенду про лихого князя Попеля, якого з'їли миші, а через воду стоїть романська колегіата Святих Петра й Павла. На схід через куявські поля лежить Бжесць-Куявський, за переказом місце народження короля Владислава Локетка. За Влоцлавським водосховищем на Віслі маршрут сягає Плоцька, столиці Польщі з 1079 до 1138 року; у соборі на Тумському пагорбі — гробниці Владислава Германа й Болеслава Кривоустого.\n\n*Навігація:* летіть на південь до північного краю озера Гопло, далі на схід над Бжесцем-Куявським до Влоцлавського водосховища й уздовж Вісли до Плоцька. Висота 2000 футів; труби нафтопереробного заводу на північ від Плоцька високі. Плоцьк має ґрунтову смугу 853 м."
+      }
+    },
+    {
+      "from": "EPPL",
+      "to": "EPLY",
+      "via": [
+        {
+          "name": {
+            "en": "Tum Collegiate Church",
+            "uk": "Колегіата в Тумі"
+          },
+          "lat": 52.046,
+          "lon": 19.241
+        },
+        {
+          "name": {
+            "en": "Łęczyca Castle",
+            "uk": "Ленчицький замок"
+          },
+          "lat": 52.0589,
+          "lon": 19.2038,
+          "q": "Q4258675"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Across Masovia to Tum and Łęczyca.** From Płock the route crosses the Vistula and heads south over the farmland of western Masovia and the valley of the Bzura. At Tum, just east of Łęczyca, stands one of the largest Romanesque churches in Poland, the twin-towered collegiate church of the Virgin Mary and St Alexius, built of granite and sandstone and consecrated in 1161. Łęczyca was the seat of a Piast duchy; its brick castle on the Bzura was built by Casimir the Great in the fourteenth century, and local legend makes it the home of the devil Boruta.\n\n*Navigation:* cross the Vistula south of Płock and fly south over Gąbin to the Bzura valley, then over Tum to Łęczyca. Cruise 2,000 ft. Łęczyca has a long former military runway of about 2,480 m south-west of the town; plan the circuit as for a small field.",
+        "uk": "**Етап 3 — Через Мазовію до Тума й Ленчиці.** Від Плоцька маршрут перетинає Віслу й прямує на південь над полями західної Мазовії та долиною Бзури. У Тумі, трохи на схід від Ленчиці, стоїть один із найбільших романських храмів Польщі — двовежова колегіата Діви Марії та святого Алексія, збудована з граніту й пісковику й освячена 1161 року. Ленчиця була столицею П'ястівського князівства; її цегляний замок над Бзурою звів Казимир Великий у XIV столітті, а місцева легенда оселяє в ньому чорта Боруту.\n\n*Навігація:* перетніть Віслу на південь від Плоцька й летіть на південь над Ґомбіном до долини Бзури, далі над Тумом до Ленчиці. Висота 2000 футів. Ленчиця має довгу колишню військову смугу близько 2480 м на південний захід від міста; будуйте коло як для невеликого аеродрому."
+      }
+    },
+    {
+      "from": "EPLY",
+      "to": "EPOM",
+      "via": [
+        {
+          "name": {
+            "en": "Uniejów Castle",
+            "uk": "Унеювський замок"
+          },
+          "lat": 51.9725,
+          "lon": 18.7922
+        },
+        {
+          "name": {
+            "en": "Kalisz-Zawodzie stronghold",
+            "uk": "Городище Каліш-Заводзе"
+          },
+          "lat": 51.744,
+          "lon": 18.095
+        },
+        {
+          "name": {
+            "en": "Kalisz",
+            "uk": "Каліш"
+          },
+          "lat": 51.7575,
+          "lon": 18.08
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Along the Warta to Uniejów and Kalisz.** West of Łęczyca the route meets the Warta at Uniejów, a spa town with hot springs, where a fourteenth-century castle of the archbishops of Gniezno stands on the river bank. The leg follows the wide Warta valley and then the Prosna to Kalisz. The town is often called the oldest in Poland, as it is linked with Calisia, a place named by the geographer Ptolemy in the second century; on its southern edge, at Zawodzie, an early Piast stronghold has been excavated and partly reconstructed. The old town lies on islands between arms of the Prosna.\n\n*Navigation:* fly west to the Warta at Uniejów, then south-west down the valley to the Zawodzie stronghold and Kalisz, passing the city at 1,500 ft at least. Cruise 2,000 ft. Michałków, near Ostrów Wielkopolski, has a 951 m grass runway.",
+        "uk": "**Етап 4 — Уздовж Варти до Унеюва й Каліша.** На захід від Ленчиці маршрут виходить до Варти в Унеюві — курортному містечку з гарячими джерелами, де на березі річки стоїть замок гнезненських архієпископів XIV століття. Етап іде широкою долиною Варти, а тоді вздовж Просни до Каліша. Місто часто називають найдавнішим у Польщі, бо його пов'язують із Калісією — місцем, яке в II столітті назвав географ Птолемей; на його південному краю, в Заводзі, розкопано й частково відтворено раннє П'ястівське городище. Старе місто лежить на островах між рукавами Просни.\n\n*Навігація:* летіть на захід до Варти в Унеюві, далі на південний захід долиною до городища Заводзе й Каліша, минаючи місто щонайменше на 1500 футах. Висота 2000 футів. Міхалкув біля Острува-Великопольського має ґрунтову смугу 951 м."
+      }
+    },
+    {
+      "from": "EPOM",
+      "to": "EPPK",
+      "via": [
+        {
+          "name": {
+            "en": "Gołuchów Castle",
+            "uk": "Голухівський замок"
+          },
+          "lat": 51.8526,
+          "lon": 17.9333,
+          "q": "Q9386639"
+        },
+        {
+          "name": {
+            "en": "Giecz stronghold",
+            "uk": "Городище Ґеч"
+          },
+          "lat": 52.3203,
+          "lon": 17.3717
+        },
+        {
+          "name": {
+            "en": "Poznań Cathedral",
+            "uk": "Познанський собор"
+          },
+          "lat": 52.4114,
+          "lon": 16.9478,
+          "q": "Q2064095"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Gołuchów, Giecz and Poznań.** North of Ostrów Wielkopolski stands Gołuchów, a Renaissance castle rebuilt in the French style in the 1870s for Izabela Działyńska, set in a large arboretum. The route then crosses the plain north-west to Giecz, one of the main strongholds of the early Piast state, where the ramparts of the tenth-century fortress and a Romanesque church survive in an archaeological reserve. The leg ends over Poznań: on Ostrów Tumski, the island in the Warta, the cathedral of Sts Peter and Paul stands on the site of the first bishopric in Poland, founded in 968, and its Golden Chapel honours Mieszko I and Bolesław the Brave.\n\n*Navigation:* fly north to Gołuchów, then north-west over Jarocin to Giecz. Poznań-Ławica's control zone covers the city: ask for a crossing over Ostrów Tumski or pass east of it, and keep clear of Krzesiny military airfield to the south. Kobylnica has a 751 m grass runway.",
+        "uk": "**Етап 5 — Голухув, Ґеч і Познань.** На північ від Острува-Великопольського стоїть Голухув — ренесансний замок, перебудований у французькому стилі в 1870-х роках для Ізабели Дзялинської, серед великого дендропарку. Далі маршрут перетинає рівнину на північний захід до Ґеча — однієї з головних твердинь ранньої П'ястівської держави, де в археологічному заповіднику збереглися вали фортеці X століття й романський храм. Етап завершується над Познанню: на Тумському острові на Варті собор Святих Петра й Павла стоїть на місці першої польської єпархії, заснованої 968 року, а його Золота каплиця вшановує Мешка I і Болеслава Хороброго.\n\n*Навігація:* летіть на північ до Голухува, далі на північний захід над Яроцином до Ґеча. Контрольована зона Познані-Лавіци охоплює місто: попросіть дозвіл пролетіти над Тумським островом або обійдіть його зі сходу й тримайтеся осторонь військового аеродрому Кшесіни на півдні. Кобильниця має ґрунтову смугу 751 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Piast_Route",
+    "https://en.wikipedia.org/wiki/Ostr%C3%B3w_Lednicki",
+    "https://en.wikipedia.org/wiki/Gniezno_Doors",
+    "https://en.wikipedia.org/wiki/Congress_of_Gniezno",
+    "https://en.wikipedia.org/wiki/P%C5%82ock_Cathedral",
+    "https://en.wikipedia.org/wiki/Tum_Collegiate_Church",
+    "https://en.wikipedia.org/wiki/Kalisz",
+    "https://en.wikipedia.org/wiki/Poznan_Cathedral"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "world-vfr-fr-corsica",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Corsica: Cliffs, Granite and Mountains",
+    "uk": "Корсика: кручі, граніт і гори"
+  },
+  "summary": {
+    "en": "Five legs around Corsica from Bastia: Patrimonio, Saint-Florent and the Agriates to Calvi, the Scandola reserve and the Calanques de Piana to Ajaccio, Filitosa and Sartène to Figari, the cliffs of Bonifacio and the Bavella needles to Ghisonaccia, and Aléria and the lagoons home to Bastia-Poretta, where Saint-Exupéry took off on his last flight.",
+    "uk": "П'ять етапів довкола Корсики від Бастії: Патримоньйо, Сен-Флоран і Агріат до Кальві, заповідник Скандола й каланки П'яни до Аяччо, Філітоза й Сартен до Фігарі, кручі Боніфачо й голки Бавелли до Гізоначчі, а тоді Алерія й лагуни назад до Бастії-Поретти, звідки Сент-Екзюпері вилетів у свій останній політ."
+  },
+  "story": {
+    "en": "Corsica is a mountain standing in the sea. Dozens of summits pass 2,000 m, Monte Cinto reaches 2,706 m, and the granite falls straight into the water along much of the west coast. The east coast is a flat plain of vineyards and lagoons. The tour flies round the island close to the shore.\n\nFrom Bastia the route crosses the neck of Cap Corse to the vineyards of Patrimonio and the gulf of Saint-Florent, then follows the wild coast of the Désert des Agriates to L'Île-Rousse and Calvi, whose Genoese citadel stands on a rocky headland; Horatio Nelson lost the sight of his right eye at the siege of Calvi in 1794. South of Calvi lies the most spectacular coast of the island: the red porphyry cliffs of the Scandola nature reserve and the Calanques de Piana, listed together with the Gulf of Porto as a UNESCO World Heritage site. Ajaccio, the capital, is the town where Napoleon Bonaparte was born in 1769; its airport bears his name.\n\nThe south has older history. At Filitosa stand prehistoric statue-menhirs with carved faces and weapons, and above the Gulf of Valinco rises the granite town of Sartène. At the southern tip the white limestone cliffs of Bonifacio, undercut by the sea, carry the old town right to their edge, and Sardinia is in sight across the strait. Inland, the jagged granite needles of Bavella rise above pine forest.\n\nThe east coast was covered with Allied airfields in 1944. On 31 July 1944 Antoine de Saint-Exupéry, author of The Little Prince, took off from the airfield of Borgo, next to today's Bastia-Poretta, in a reconnaissance Lightning and did not return; the remains of his aircraft were found in the sea off Marseille decades later. The tour passes the Roman town of Aléria and the lagoons of Diane and Biguglia on its way back to Poretta.\n\nCorsican weather can change fast: the libeccio from the south-west and the tramontane from the north bring strong winds and turbulence in the lee of the mountains, and cloud often caps the peaks while the coast is clear.",
+    "uk": "Корсика — це гора, що стоїть у морі. Десятки вершин перевищують 2000 м, Монте-Чінто сягає 2706 м, а вздовж більшої частини західного берега граніт обривається просто у воду. Східний берег — пласка рівнина виноградників і лагун. Тур облітає острів близько до берега.\n\nВід Бастії маршрут перетинає основу мису Кап-Корс до виноградників Патримоньйо й затоки Сен-Флоран, а тоді йде вздовж дикого берега пустелі Агріат до Іль-Русса й Кальві, генуезька цитадель якого стоїть на скелястому мисі; під час облоги Кальві 1794 року Гораціо Нельсон утратив зір на праве око. На південь від Кальві лежить найефектніший берег острова: червоні порфірові кручі заповідника Скандола й каланки П'яни, які разом із затокою Порто внесено до списку Світової спадщини ЮНЕСКО. Аяччо, столиця острова, — місто, де 1769 року народився Наполеон Бонапарт; його ім'я носить аеропорт.\n\nПівдень має давнішу історію. У Філітозі стоять доісторичні статуї-менгіри з вирізьбленими обличчями й зброєю, а над затокою Валінко здіймається гранітне містечко Сартен. На південному краю білі вапнякові кручі Боніфачо, підмиті морем, несуть старе місто до самого обриву, а через протоку видно Сардинію. У глибині острова над сосновим лісом здіймаються зубчасті гранітні голки Бавелли.\n\n1944 року східний берег був густо вкритий летовищами союзників. 31 липня 1944 року Антуан де Сент-Екзюпері, автор «Маленького принца», злетів з летовища Борго поруч із нинішньою Бастією-Пореттою на розвідувальному «Лайтнінгу» і не повернувся; рештки його літака знайшли в морі біля Марселя через кілька десятиліть. По дорозі назад до Поретти тур минає римське місто Алерія та лагуни Діана й Бігулья.\n\nПогода на Корсиці змінюється швидко: лібеччо з південного заходу й трамонтана з півночі приносять сильний вітер і турбулентність із підвітряного боку гір, а хмари часто накривають вершини, коли над берегом ясно."
+  },
+  "legs": [
+    {
+      "from": "LFKB",
+      "to": "LFKC",
+      "via": [
+        {
+          "name": {
+            "en": "Patrimonio vineyards",
+            "uk": "Виноградники Патримоньйо"
+          },
+          "lat": 42.6975,
+          "lon": 9.3619
+        },
+        {
+          "name": {
+            "en": "Saint-Florent and its citadel",
+            "uk": "Сен-Флоран і його цитадель"
+          },
+          "lat": 42.6808,
+          "lon": 9.3025
+        },
+        {
+          "name": {
+            "en": "Désert des Agriates",
+            "uk": "Пустеля Агріат"
+          },
+          "lat": 42.7001,
+          "lon": 9.1647
+        },
+        {
+          "name": {
+            "en": "L'Île-Rousse",
+            "uk": "Іль-Русс"
+          },
+          "lat": 42.635,
+          "lon": 8.9375
+        },
+        {
+          "name": {
+            "en": "Citadel of Calvi",
+            "uk": "Цитадель Кальві"
+          },
+          "lat": 42.5684,
+          "lon": 8.7607
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Patrimonio, the Agriates and Calvi.** From Poretta the route turns north-west over the ridge behind Bastia to the vineyards of Patrimonio, terraced on the slopes above the Gulf of Saint-Florent. Saint-Florent sits at the head of the gulf under its round Genoese citadel. West of it begins the Désert des Agriates, an empty land of scrub-covered hills and white beaches without a road along the coast. The route follows the coast to L'Île-Rousse, a town founded in the 18th century beside a red granite islet, and on along the Balagne coast to Calvi, its citadel walls standing on a headland above the bay.\n\n*Navigation:* climb north-west and cross the ridge west of Bastia at 3,500 ft, or follow the valley of the Bevinco if the ridge is in cloud, then descend over the Gulf of Saint-Florent and follow the coast west at 2,000 ft. Bastia's control zone covers the departure. Calvi has a 2,316 m paved runway in the valley south-east of the town, with high ground close to the east and south: fly the approach as published and expect strong gusts with a south-westerly wind.",
+        "uk": "**Етап 1 — Патримоньйо, Агріат і Кальві.** Від Поретти маршрут повертає на північний захід через пасмо за Бастією до виноградників Патримоньйо, що терасами вкривають схили над затокою Сен-Флоран. Сен-Флоран лежить у вершині затоки під круглою генуезькою цитаделлю. На захід від нього починається пустеля Агріат — безлюдний край пагорбів, порослих чагарником, і білих пляжів без дороги вздовж берега. Маршрут іде берегом до Іль-Русса — міста, заснованого у XVIII столітті біля острівця з червоного граніту, — і далі вздовж берега Баланьї до Кальві, мури цитаделі якого стоять на мисі над затокою.\n\n*Навігація:* набирайте висоту на північний захід і перетинайте пасмо на захід від Бастії на 3500 футах або, якщо пасмо в хмарах, ідіть долиною Бевінко, тоді знижуйтеся над затокою Сен-Флоран і летіть берегом на захід на 2000 футах. Виліт — у контрольованій зоні Бастії. У Кальві смуга 2316 м із твердим покриттям у долині на південний схід від міста, з високими горами близько на сході й півдні: виконуйте опублікований захід і чекайте сильних поривів при південно-західному вітрі."
+      }
+    },
+    {
+      "from": "LFKC",
+      "to": "LFKJ",
+      "via": [
+        {
+          "name": {
+            "en": "Scandola Nature Reserve",
+            "uk": "Заповідник Скандола"
+          },
+          "lat": 42.3569,
+          "lon": 8.5667
+        },
+        {
+          "name": {
+            "en": "Calanques de Piana",
+            "uk": "Каланки П'яни"
+          },
+          "lat": 42.247,
+          "lon": 8.645
+        },
+        {
+          "name": {
+            "en": "Cargèse",
+            "uk": "Каржез"
+          },
+          "lat": 42.1353,
+          "lon": 8.5947
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Scandola, Piana and Cargèse.** South of Calvi the coast grows wilder. The Scandola peninsula, a nature reserve since 1975, is a block of red volcanic rock cut into columns, caves and sea stacks, with the tiny village of Girolata in its bay to the south, reachable only by boat or on foot. Across the Gulf of Porto the Calanques de Piana are pinnacles of orange granite carved by wind and water, rising some 300 m above the sea. Further south, Cargèse stands on a promontory with its two churches facing each other, one Latin and one Greek, a reminder of the Greek settlers who founded the village. The route then crosses the hills to the Gulf of Ajaccio; the Sanguinaires islands mark its northern entrance to the west.\n\n*Navigation:* fly south-west along the coast to Scandola, keeping at least 1,000 ft above the reserve, cross the Gulf of Porto to Piana and follow the coast south to Cargèse at 2,000 ft, then turn south-east over the low hills to Ajaccio. Ajaccio has a control zone: call before Cargèse. Its paved runway is 2,409 m long, with high ground to the north and east.",
+        "uk": "**Етап 2 — Скандола, П'яна й Каржез.** На південь від Кальві берег стає дикішим. Півострів Скандола, заповідник із 1975 року, — це брила червоної вулканічної породи, порізаної на колони, гроти й скелі-останці, з крихітним селом Жиролата в затоці на півдні, куди можна дістатися тільки човном або пішки. За затокою Порто каланки П'яни — шпилі помаранчевого граніту, вирізьблені вітром і водою, що здіймаються приблизно на 300 м над морем. Далі на південь Каржез стоїть на мисі з двома церквами, повернутими одна до одної, латинською й грецькою, — пам'ять про грецьких поселенців, які заснували село. Тоді маршрут перетинає пагорби до затоки Аяччо; на заході її північний вхід позначають острови Сангвінер.\n\n*Навігація:* летіть на південний захід уздовж берега до Скандоли, тримаючись щонайменше на 1000 футів над заповідником, перетніть затоку Порто до П'яни й ідіть берегом на південь до Каржеза на 2000 футах, тоді поверніть на південний схід над низькими пагорбами до Аяччо. Аяччо має контрольовану зону: викликайте до Каржеза. Смуга з твердим покриттям завдовжки 2409 м, на півночі й сході — високі гори."
+      }
+    },
+    {
+      "from": "LFKJ",
+      "to": "LFKF",
+      "via": [
+        {
+          "name": {
+            "en": "Filitosa statue-menhirs",
+            "uk": "Статуї-менгіри Філітози"
+          },
+          "lat": 41.7472,
+          "lon": 8.8714
+        },
+        {
+          "name": {
+            "en": "Propriano, Gulf of Valinco",
+            "uk": "Пропріано, затока Валінко"
+          },
+          "lat": 41.675,
+          "lon": 8.9042
+        },
+        {
+          "name": {
+            "en": "Sartène",
+            "uk": "Сартен"
+          },
+          "lat": 41.6208,
+          "lon": 8.9736
+        },
+        {
+          "name": {
+            "en": "Lion of Roccapina",
+            "uk": "Лев Рокапіни"
+          },
+          "lat": 41.4972,
+          "lon": 8.9342
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Filitosa, Sartène and Roccapina.** The route leaves Ajaccio southward over the Capo di Muro hills to the valley of the Taravo. On a spur above the river lies Filitosa, a prehistoric site where granite statue-menhirs, some with carved faces and swords, stand among olive trees beside the remains of Bronze Age monuments. Ahead opens the Gulf of Valinco with the port of Propriano, and on the hills beyond it the grey granite town of Sartène. The route crosses to the south-west coast at Roccapina, where a rock on the ridge above the beach has the shape of a lying lion, watched over by a Genoese tower, and turns east over the scrubland to Figari.\n\n*Navigation:* fly south-east over the hills to the Taravo valley and Filitosa, then along the Gulf of Valinco past Propriano, over Sartène and south to the coast at Roccapina. Cruise 2,500 ft, at least 1,500 ft above Sartène. Figari has a control zone and airline traffic, busiest in summer. Its paved runway is 2,481 m long in open maquis country.",
+        "uk": "**Етап 3 — Філітоза, Сартен і Рокапіна.** Маршрут залишає Аяччо на південь над пагорбами Капо-ді-Муро до долини Тараво. На відрозі над річкою лежить Філітоза — доісторична пам'ятка, де серед оливкових дерев поруч із рештками споруд бронзової доби стоять гранітні статуї-менгіри, деякі з вирізьбленими обличчями й мечами. Попереду відкривається затока Валінко з портом Пропріано, а на пагорбах за нею — сіре гранітне містечко Сартен. Маршрут виходить до південно-західного берега біля Рокапіни, де скеля на гребені над пляжем має форму лева, що лежить, а поруч стоїть генуезька вежа, і повертає на схід над чагарниками до Фігарі.\n\n*Навігація:* летіть на південний схід над пагорбами до долини Тараво й Філітози, далі вздовж затоки Валінко повз Пропріано, над Сартеном і на південь до берега біля Рокапіни. Висота 2500 футів, над Сартеном щонайменше 1500 футів. Фігарі має контрольовану зону й рейсові літаки, найбільше влітку. Смуга з твердим покриттям завдовжки 2481 м серед відкритих маквісів."
+      }
+    },
+    {
+      "from": "LFKF",
+      "to": "LFKG",
+      "via": [
+        {
+          "name": {
+            "en": "Cliffs and old town of Bonifacio",
+            "uk": "Кручі й старе місто Боніфачо"
+          },
+          "lat": 41.3875,
+          "lon": 9.1597
+        },
+        {
+          "name": {
+            "en": "Col de Bavella, below the Bavella needles",
+            "uk": "Перевал Бавелла під голками Бавелли"
+          },
+          "lat": 41.7958,
+          "lon": 9.2247
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Bonifacio and the needles of Bavella.** The route heads south to the tip of the island. Bonifacio stands on a narrow ridge of white limestone, its old town built to the very edge of cliffs that the sea has undercut, and its harbour hidden in a fjord-like inlet behind. Across the Strait of Bonifacio, about 6 NM wide, lies Sardinia. The route turns north, inland of Porto-Vecchio and its gulf a few miles to the east, over the cork-oak and pine forest of L'Ospedale to the Col de Bavella at 1,218 m. Around the pass rise the needles of Bavella, jagged towers of reddish granite. Beyond the pass the land falls steeply to the Solenzara valley and the flat east coast.\n\n*Navigation:* fly south to Bonifacio, keeping offshore of the town, then north over the forest to the Col de Bavella at 6,000 ft, passing the needles beside you rather than over them; turn back if cloud covers the pass. Solenzara air base, a military field with restricted airspace, lies just east of the descent: contact it or stay west and north of its zone. Ghisonaccia has an 800 m paved runway on the coastal plain.",
+        "uk": "**Етап 4 — Боніфачо й голки Бавелли.** Маршрут іде на південь до краю острова. Боніфачо стоїть на вузькому пасмі білого вапняку, старе місто збудоване до самого обриву круч, підмитих морем, а гавань схована позаду у вузькій, схожій на фіорд затоці. За протокою Боніфачо завширшки близько 6 NM лежить Сардинія. Маршрут повертає на північ углиб острова — Порто-Веккьо з його затокою лишається за кілька миль на схід — над лісом коркового дуба й сосни Л'Оспедале до перевалу Бавелла на висоті 1218 м. Довкола перевалу здіймаються голки Бавелли — зубчасті вежі червонуватого граніту. За перевалом земля круто спадає до долини Соленцари й плаского східного берега.\n\n*Навігація:* летіть на південь до Боніфачо, тримаючись над морем біля міста, далі на північ над лісом до перевалу Бавелла на 6000 футах, лишаючи голки збоку, а не під собою; якщо перевал у хмарах, повертайте. Авіабаза Соленцара — військове летовище із зоною обмежень — лежить одразу на схід від траєкторії зниження: зв'яжіться з нею або тримайтеся на захід і північ від її зони. У Гізоначчі смуга 800 м із твердим покриттям на прибережній рівнині."
+      }
+    },
+    {
+      "from": "LFKG",
+      "to": "LFKB",
+      "via": [
+        {
+          "name": {
+            "en": "Aléria, Roman town and fort",
+            "uk": "Алерія, римське місто й форт"
+          },
+          "lat": 42.1056,
+          "lon": 9.5136
+        },
+        {
+          "name": {
+            "en": "Étang de Diane",
+            "uk": "Лагуна Діана"
+          },
+          "lat": 42.13,
+          "lon": 9.53
+        },
+        {
+          "name": {
+            "en": "Étang de Biguglia",
+            "uk": "Лагуна Бігулья"
+          },
+          "lat": 42.6,
+          "lon": 9.4833
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Aléria and the lagoons of the east coast.** From Ghisonaccia the route crosses the plain to Aléria at the mouth of the Tavignano. Greek colonists from Phocaea founded Alalia here in the 6th century BC, and the Romans later made it their main town on the island; the excavated forum lies on a low plateau beside a Genoese fort. Just north is the Étang de Diane, a lagoon where oysters have been farmed since Roman times. The route then follows the straight coast of the Casinca north, with vineyards on one side and long beaches on the other, to the Étang de Biguglia, the largest lagoon of Corsica and a nature reserve, which reaches up to the southern edge of Bastia. Poretta lies on its southern shore, near the old airfield of Borgo from which Saint-Exupéry took off on 31 July 1944.\n\n*Navigation:* fly north-east to Aléria, then north along the coast at 1,500 ft with the mountains on your left. Bastia's control zone begins north of the Golo: call early. Bastia-Poretta has a 2,520 m paved runway between the lagoon and the sea.",
+        "uk": "**Етап 5 — Алерія й лагуни східного берега.** Від Гізоначчі маршрут перетинає рівнину до Алерії в гирлі Тавіньяно. Грецькі колоністи з Фокеї заснували тут Алалію в VI столітті до н. е., а згодом римляни зробили її своїм головним містом на острові; розкопаний форум лежить на невисокому плато поруч із генуезьким фортом. Трохи північніше — лагуна Діана, де устриць розводять іще з римських часів. Далі маршрут іде прямим берегом Казінки на північ, з виноградниками з одного боку й довгими пляжами з другого, до лагуни Бігулья — найбільшої лагуни Корсики й заповідника, що сягає південного краю Бастії. Поретта лежить на її південному березі, поруч зі старим летовищем Борго, звідки 31 липня 1944 року злетів Сент-Екзюпері.\n\n*Навігація:* летіть на північний схід до Алерії, далі на північ уздовж берега на 1500 футах, з горами ліворуч. Контрольована зона Бастії починається на північ від Голо: викликайте заздалегідь. У Бастії-Поретті смуга 2520 м із твердим покриттям між лагуною й морем."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/258",
+    "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+    "https://en.wikipedia.org/wiki/Siege_of_Calvi",
+    "https://en.wikipedia.org/wiki/Filitosa",
+    "https://en.wikipedia.org/wiki/Aleria",
+    "https://en.wikipedia.org/wiki/Bonifacio,_Corse-du-Sud",
+    "https://en.wikipedia.org/wiki/Cargèse",
+    "https://en.wikipedia.org/wiki/Solenzara_Air_Base"
+  ]
+}

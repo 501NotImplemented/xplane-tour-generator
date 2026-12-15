@@ -1,0 +1,248 @@
+{
+  "id": "world-vfr-pl-pomerania",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Baltic Pomerania: Dunes, Cliffs and Lighthouses",
+    "uk": "Балтійське Помор'я: дюни, кліфи й маяки"
+  },
+  "summary": {
+    "en": "Six legs in a loop from Szczecin along the Polish Baltic coast and back through the lake districts: the cliffs of Wolin, Kamień Pomorski and Trzęsacz, Darłowo and Ustka, the moving dunes of Łeba, Rozewie and the Hel peninsula, Kashubian Switzerland, Bytów, Szczecinek, Lake Drawsko and Stargard.",
+    "uk": "Шість етапів колом від Щецина вздовж польського узбережжя Балтики й назад через поозер'я: кліфи Воліна, Камінь-Поморський і Тшенсач, Дарлово й Устка, рухомі дюни Леби, Розеве й Гельська коса, Кашубська Швейцарія, Битів, Щецинек, озеро Дравсько й Старгард."
+  },
+  "story": {
+    "en": "The Polish coast of the Baltic runs for about 500 km from the mouth of the Oder to the Vistula Spit. It is a coast of sand: long beaches backed by dunes and pine forest, coastal lakes cut off from the sea by sand bars, and here and there cliffs where the hills of the moraine reach the shore. Behind it lies the Pomeranian Lake District, a belt of hills, forests and hundreds of lakes left by the last ice sheet.\n\nThe tour starts at Szczecin-Dąbie on the lake of the same name, crosses the Szczecin Lagoon and follows the coast east. Wolin National Park has the highest cliffs of the Polish coast, near Międzyzdroje. Kamień Pomorski keeps a Romanesque-Gothic cathedral, and at Trzęsacz a single wall of a medieval church stands on the edge of the cliff the sea has been eating away. Past Kołobrzeg the route reaches Darłowo, where King Eric of Pomerania, once ruler of Denmark, Norway and Sweden, spent his last years in the castle of the Pomeranian dukes, and the lighthouse port of Ustka.\n\nFrom Krępa near Słupsk the route flies over the Słowiński National Park, whose moving dunes of white sand advance across the bar between Lake Łebsko and the sea, and on past Rozewie to the narrow Hel peninsula. It then turns inland over Puck, where Poland's \"wedding to the sea\" was celebrated in 1920, into Kashubian Switzerland, a hilly lake land around Kartuzy and Wieżyca. The way back passes the Teutonic castle of Bytów, Szczecinek on its lake and deep Lake Drawsko, and ends over the medieval walls of Stargard.\n\nThe weather comes from the sea: sea breezes, coastal fog in spring and strong westerly winds in autumn. Mind the controlled zones of Szczecin-Goleniów and Gdańsk, the military airfields at Gdynia-Oksywie and Darłowo, the danger areas over the sea, and the Drawsko training area inland.",
+    "uk": "Польське узбережжя Балтики тягнеться приблизно на 500 км від гирла Одри до Віслянської коси. Це піщаний берег: довгі пляжі з дюнами й сосновими лісами за ними, прибережні озера, відрізані від моря піщаними косами, і подекуди кліфи там, де до моря підходять моренні пагорби. За ним лежить Поморське поозер'я — смуга пагорбів, лісів і сотень озер, залишених останнім льодовиком.\n\nТур починається в Щецині-Домбє над однойменним озером, перетинає Щецинську затоку й іде на схід уздовж берега. Волінський національний парк має найвищі кліфи польського узбережжя, біля Мендзиздроє. Камінь-Поморський береже романсько-готичний собор, а в Тшенсачі на краю кліфу, який море поволі з'їдає, стоїть одна-єдина стіна середньовічного костелу. За Колобжегом маршрут сягає Дарлова, де король Ерік Померанський, колись правитель Данії, Норвегії та Швеції, провів останні роки в замку поморських князів, і порту Устка з маяком.\n\nВід Кшемпи біля Слупська маршрут пролітає над Слов'інським національним парком, чиї рухомі дюни білого піску сунуть косою між озером Лебсько й морем, і далі повз Розеве до вузької Гельської коси. Потім він повертає вглиб суходолу над Пуцьком, де 1920 року відсвяткували «заручини Польщі з морем», у Кашубську Швейцарію — горбистий озерний край довкола Картуз і Вежиці. Дорога назад минає тевтонський замок у Битові, Щецинек над озером і глибоке озеро Дравсько та завершується над середньовічними мурами Старгарда.\n\nПогода приходить із моря: бризи, прибережні тумани навесні й сильні західні вітри восени. Зважайте на контрольовані зони Щецина-Голенюва й Гданська, військові аеродроми Гдиня-Оксив'я та Дарлово, небезпечні зони над морем і Дравський полігон углибині суходолу."
+  },
+  "legs": [
+    {
+      "from": "EPSD",
+      "to": "EPKG",
+      "via": [
+        {
+          "name": {
+            "en": "Wolin cliffs near Międzyzdroje",
+            "uk": "Волінські кліфи біля Мендзиздроє"
+          },
+          "lat": 53.935,
+          "lon": 14.49
+        },
+        {
+          "name": {
+            "en": "Kamień Pomorski Cathedral",
+            "uk": "Собор у Камені-Поморському"
+          },
+          "lat": 53.9706,
+          "lon": 14.7739
+        },
+        {
+          "name": {
+            "en": "Church ruin, Trzęsacz",
+            "uk": "Руїна костелу, Тшенсач"
+          },
+          "lat": 54.0461,
+          "lon": 14.9719
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Szczecin Lagoon, Wolin and Trzęsacz.** From Lake Dąbie the route flies north over the Szczecin Lagoon to the island of Wolin. Wolin National Park, founded in 1960, covers beech forest and the highest cliffs of the Polish coast, rising to about 90 m at Gosań near Międzyzdroje. East of the Dziwna strait lies Kamień Pomorski, whose cathedral of St John the Baptist, begun in the twelfth century, is known for its Baroque organ. On the coast at Trzęsacz a fragment of the south wall of a fourteenth-century church stands at the cliff edge; the rest of the church fell into the sea as the cliff retreated.\n\n*Navigation:* keep below the Szczecin-Goleniów control zone or call for a crossing, cross the lagoon north to Międzyzdroje, then follow the coast east. Cruise 1,500 ft. Kołobrzeg has an 893 m paved runway east of the town.",
+        "uk": "**Етап 1 — Щецинська затока, Волін і Тшенсач.** Від озера Домбє маршрут летить на північ над Щецинською затокою до острова Волін. Волінський національний парк, заснований 1960 року, охоплює букові ліси й найвищі кліфи польського узбережжя, що сягають близько 90 м біля Ґосані поблизу Мендзиздроє. На схід від протоки Дзівна лежить Камінь-Поморський, чий собор Святого Івана Хрестителя, закладений у XII столітті, славиться бароковим органом. На узбережжі в Тшенсачі на краю кліфу стоїть уламок південної стіни костелу XIV століття; решта храму впала в море, коли кліф відступав.\n\n*Навігація:* тримайтеся під контрольованою зоною Щецина-Голенюва або попросіть дозвіл на перетин, перетніть затоку на північ до Мендзиздроє, далі вздовж берега на схід. Висота 1500 футів. Колобжег має бетонну смугу 893 м на схід від міста."
+      }
+    },
+    {
+      "from": "EPKG",
+      "to": "EPSK",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Jamno",
+            "uk": "Озеро Ямно"
+          },
+          "lat": 54.29,
+          "lon": 16.14,
+          "q": "Q1681471"
+        },
+        {
+          "name": {
+            "en": "Lake Bukowo",
+            "uk": "Озеро Буково"
+          },
+          "lat": 54.355,
+          "lon": 16.28,
+          "q": "Q753573"
+        },
+        {
+          "name": {
+            "en": "Darłowo Castle",
+            "uk": "Дарловський замок"
+          },
+          "lat": 54.4195,
+          "lon": 16.4123,
+          "q": "Q2243270"
+        },
+        {
+          "name": {
+            "en": "Ustka Lighthouse",
+            "uk": "Маяк в Устці"
+          },
+          "lat": 54.5879,
+          "lon": 16.8546
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Kołobrzeg, Darłowo and Ustka.** Kołobrzeg, a spa and port at the mouth of the Parsęta, became the seat of one of the first Polish bishoprics in the year 1000; its brick co-cathedral and lighthouse stand near the shore. East along the coast lie the lakes of Jamno and Bukowo behind their sand bars. Darłowo has the castle of the Pomeranian dukes, where Eric of Pomerania, the former king of the Kalmar Union, lived from the 1440s until his death in 1459. Ustka is a fishing port and resort at the mouth of the Słupia, with a red-brick lighthouse beside the harbour.\n\n*Navigation:* follow the coast east at 1,500 ft along the sand bars of Lakes Jamno and Bukowo to Darłowo and Ustka. Darłowo military airfield lies just south of the town; there are military danger areas over the sea off Ustka and Wicko, so check that they are not active. Krępa has a 1,028 m grass runway south-west of Słupsk.",
+        "uk": "**Етап 2 — Колобжег, Дарлово й Устка.** Колобжег, курорт і порт у гирлі Парсенти, 1000 року став осідком однієї з перших польських єпархій; його цегляний прокатедральний собор і маяк стоять біля берега. На схід уздовж узбережжя лежать озера Ямно й Буково за піщаними косами. У Дарлові є замок поморських князів, де Ерік Померанський, колишній король Кальмарської унії, жив від 1440-х років до смерті 1459 року. Устка — рибальський порт і курорт у гирлі Слупі з червоним цегляним маяком біля гавані.\n\n*Навігація:* ідіть уздовж берега на схід на 1500 футах, над косами озер Ямно й Буково, до Дарлова й Устки. Військовий аеродром Дарлово лежить одразу на південь від міста; над морем біля Устки й Віцка є військові небезпечні зони, тож перевірте, чи вони не активні. Кшемпа має ґрунтову смугу 1028 м на південний захід від Слупська."
+      }
+    },
+    {
+      "from": "EPSK",
+      "to": "EPJA",
+      "via": [
+        {
+          "name": {
+            "en": "Łebsko Lake",
+            "uk": "Озеро Лебсько"
+          },
+          "lat": 54.7136,
+          "lon": 17.4089,
+          "q": "Q345353"
+        },
+        {
+          "name": {
+            "en": "Łącka Góra dune",
+            "uk": "Дюна Лонцька Гура"
+          },
+          "lat": 54.758,
+          "lon": 17.479
+        },
+        {
+          "name": {
+            "en": "Łeba",
+            "uk": "Леба"
+          },
+          "lat": 54.76,
+          "lon": 17.556
+        },
+        {
+          "name": {
+            "en": "Jastrzębia Góra",
+            "uk": "Ястшембя Гура"
+          },
+          "lat": 54.8317,
+          "lon": 18.3175
+        },
+        {
+          "name": {
+            "en": "Rozewie Lighthouse",
+            "uk": "Маяк Розеве"
+          },
+          "lat": 54.8304,
+          "lon": 18.3363
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The moving dunes of Łeba and Rozewie.** North-east of Słupsk lies the Słowiński National Park, a UNESCO biosphere reserve. Lake Łebsko, one of the largest lakes in Poland, is separated from the sea by a sand bar on which bare white dunes drift inland with the wind, burying the forest; Łącka Góra is the best known of them. Beyond the resort of Łeba the coast rises to the cliffs of Rozewie, where a lighthouse stands on the headland; the northernmost point of Poland is at nearby Jastrzębia Góra. The route ends on the Hel peninsula, a sand spit about 35 km long between the open sea and Puck Bay.\n\n*Navigation:* fly north to Lake Łebsko and along the bar at 2,000 ft — do not fly low over the national park — then follow the coast east past Łeba and Jastrzębia Góra to Rozewie and the spit. Jastarnia has a 600 m grass runway on the narrow peninsula; expect crosswind from the sea.",
+        "uk": "**Етап 3 — Рухомі дюни Леби й Розеве.** На північний схід від Слупська лежить Слов'інський національний парк, біосферний заповідник ЮНЕСКО. Озеро Лебсько, одне з найбільших озер Польщі, відокремлене від моря піщаною косою, на якій голі білі дюни з вітром сунуть углиб, засипаючи ліс; найвідоміша з них — Лонцька Гура. За курортом Леба берег піднімається до кліфів Розеве, де на мисі стоїть маяк; найпівнічніша точка Польщі — поруч, у Ястшембій Гурі. Маршрут завершується на Гельській косі — піщаній смузі завдовжки близько 35 км між відкритим морем і Пуцькою затокою.\n\n*Навігація:* летіть на північ до озера Лебсько й уздовж коси на 2000 футах — не знижуйтеся над національним парком, — далі вздовж берега на схід повз Лебу та Ястшембю Гуру до Розеве й коси. Ястарня має ґрунтову смугу 600 м на вузькій косі; чекайте бокового вітру з моря."
+      }
+    },
+    {
+      "from": "EPJA",
+      "to": "EPKO",
+      "via": [
+        {
+          "name": {
+            "en": "Puck",
+            "uk": "Пуцьк"
+          },
+          "lat": 54.7181,
+          "lon": 18.4092
+        },
+        {
+          "name": {
+            "en": "Kartuzy",
+            "uk": "Картузи"
+          },
+          "lat": 54.3333,
+          "lon": 18.2
+        },
+        {
+          "name": {
+            "en": "Wieżyca",
+            "uk": "Вежиця"
+          },
+          "lat": 54.2244,
+          "lon": 18.1236,
+          "q": "Q360129"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Puck Bay and Kashubian Switzerland.** From Jastarnia the route crosses the shallow Puck Bay to Puck, where on 10 February 1920 Poland's return to the Baltic was marked by the \"wedding to the sea\". It then heads south into Kashubia, the land of the Kashubian people with their own language. Kartuzy grew around a Carthusian monastery whose church has a roof shaped like a coffin lid. South of it lies Kashubian Switzerland, a hilly lake land; Wieżyca, at about 329 m the highest hill of the region, carries an observation tower. Pass it to the side.\n\n*Navigation:* cross Puck Bay to Puck, then fly south over Kartuzy, keeping west of the Gdynia-Oksywie and Gdańsk zones. Cruise 2,000 ft. Korne, near Kościerzyna, has a 695 m grass runway among lakes and forest.",
+        "uk": "**Етап 4 — Пуцька затока й Кашубська Швейцарія.** Від Ястарні маршрут перетинає мілку Пуцьку затоку до Пуцька, де 10 лютого 1920 року повернення Польщі до Балтики відзначили «заручинами з морем». Далі він прямує на південь, у Кашуби — край кашубів із власною мовою. Картузи виросли довкола картузіанського монастиря, дах костелу якого має форму віка труни. На південь лежить Кашубська Швейцарія — горбистий озерний край; на Вежиці, найвищому пагорбі краю (близько 329 м), стоїть оглядова вежа. Минайте її збоку.\n\n*Навігація:* перетніть Пуцьку затоку до Пуцька, далі летіть на південь над Картузами, тримаючись на захід від зон Гдині-Оксив'я й Гданська. Висота 2000 футів. Корне біля Косцежини має ґрунтову смугу 695 м серед озер і лісу."
+      }
+    },
+    {
+      "from": "EPKO",
+      "to": "EP77",
+      "via": [
+        {
+          "name": {
+            "en": "Bytów Castle",
+            "uk": "Замок у Битові"
+          },
+          "lat": 54.17,
+          "lon": 17.495
+        },
+        {
+          "name": {
+            "en": "Szczecinek and Lake Trzesiecko",
+            "uk": "Щецинек і озеро Тшесєцько"
+          },
+          "lat": 53.7086,
+          "lon": 16.6964
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Bytów and Szczecinek.** West of Kościerzyna the forests and lakes of the Kashubian Lakeland continue to Bytów, where a castle built by the Teutonic Knights around 1400 stands over the town, one of the last they raised in Pomerania. The route then turns south-west across the wooded watershed of the Pomeranian Lakeland, with lakes in every direction, to Szczecinek, a town wrapped around the long Lake Trzesiecko. South of it lie the forests around Borne Sulinowo, for decades a closed military garrison town.\n\n*Navigation:* fly west to Bytów, then south-west over the lakes to Szczecinek. Cruise 2,000 ft. Wilcze Laski, south of Szczecinek, has a long paved runway of about 2,285 m with few facilities.",
+        "uk": "**Етап 5 — Битів і Щецинек.** На захід від Косцежини ліси й озера Кашубського поозер'я тягнуться до Битова, де над містом стоїть замок, збудований тевтонськими лицарями близько 1400 року, — один із останніх, які вони звели в Помор'ї. Далі маршрут повертає на південний захід через лісистий вододіл Поморського поозер'я, з озерами на всі боки, до Щецинка — міста, що огортає довге озеро Тшесєцько. На південь лежать ліси довкола Борне-Сулінова, що десятиліттями було закритим військовим містечком.\n\n*Навігація:* летіть на захід до Битова, далі на південний захід над озерами до Щецинка. Висота 2000 футів. Вільче Ляскі на південь від Щецинка має довгу бетонну смугу близько 2285 м із мінімумом інфраструктури."
+      }
+    },
+    {
+      "from": "EP77",
+      "to": "EPSD",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Drawsko",
+            "uk": "Озеро Дравсько"
+          },
+          "lat": 53.5914,
+          "lon": 16.185,
+          "q": "Q1256020"
+        },
+        {
+          "name": {
+            "en": "Stargard",
+            "uk": "Старгард"
+          },
+          "lat": 53.3333,
+          "lon": 15.0333
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Lake Drawsko and Stargard.** West of Szczecinek the route reaches Lake Drawsko near Czaplinek, a branching lake among wooded hills and one of the deepest lakes in Poland, close to 80 m. South of it lie the Drawa National Park and the large Drawsko military training area. The route then crosses the plain of western Pomerania to Stargard on the Ina, whose medieval walls, the Mill Gate over the river and the huge brick church of St Mary rise above the old town. Lake Dąbie and Szczecin lie ahead.\n\n*Navigation:* fly west to Lake Drawsko and keep north of the Drawsko training area if it is active, then follow the railway west to Stargard. Cruise 2,000 ft. Szczecin-Dąbie has an 834 m grass runway on the shore of the lake, inside the Szczecin area; call early.",
+        "uk": "**Етап 6 — Озеро Дравсько й Старгард.** На захід від Щецинка маршрут сягає озера Дравсько біля Чаплінка — розгалуженого озера серед лісистих пагорбів і одного з найглибших у Польщі, глибиною майже 80 м. На південь від нього лежать Дравський національний парк і великий Дравський військовий полігон. Далі маршрут перетинає рівнину західного Помор'я до Старгарда над Іною, чиї середньовічні мури, Млинова брама над річкою й величезний цегляний костел Святої Марії здіймаються над старим містом. Попереду — озеро Домбє й Щецин.\n\n*Навігація:* летіть на захід до озера Дравсько й тримайтеся на північ від Дравського полігона, якщо він активний, далі вздовж залізниці на захід до Старгарда. Висота 2000 футів. Щецин-Домбє має ґрунтову смугу 834 м на березі озера, у районі Щецина; виходьте на зв'язок заздалегідь."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wolin_National_Park",
+    "https://en.wikipedia.org/wiki/Trz%C4%99sacz",
+    "https://en.wikipedia.org/wiki/Eric_of_Pomerania",
+    "https://en.wikipedia.org/wiki/S%C5%82owi%C5%84ski_National_Park",
+    "https://en.wikipedia.org/wiki/Poland%27s_Wedding_to_the_Sea",
+    "https://en.wikipedia.org/wiki/Byt%C3%B3w_Castle",
+    "https://en.wikipedia.org/wiki/Drawsko_Lake"
+  ]
+}

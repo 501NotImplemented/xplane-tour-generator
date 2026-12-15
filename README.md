@@ -63,9 +63,10 @@ and planning, the ferry planner and the tour list all use it.
 
 - **World VFR tours, ready to fly:** at least one VFR tour for every
   country X-Plane has an airfield in, plus themed routes such as Route 66,
-  coast to coast or the Aéropostale line, 238 in all and most of them loops, leg by leg past
-  castles, volcanoes and the places of aviation history, with briefings in
-  English and Ukrainian.
+  coast to coast, the Aéropostale line or the music of Bach and Chopin,
+  274 in all and most of them loops, leg by leg past castles, volcanoes
+  and the places of aviation history, with briefings in English and
+  Ukrainian.
 - **Kinds of trips:** loops from a home base, point to point, hub and
   spoke, or your own route built from the best pieces of several
   suggestions.

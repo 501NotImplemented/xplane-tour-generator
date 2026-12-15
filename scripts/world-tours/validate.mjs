@@ -36,7 +36,7 @@ const Rules = {
   minRunwayM: 500,
   legNm: { min: 30, max: 130, hardMin: 12, hardMax: 180 },
   detour: { warn: 1.4, max: 1.7 },
-  viaPerLeg: { min: 1, max: 3 },
+  viaPerLeg: { min: 1, max: 60 }, // the app's TourLimit.maxWaypoints
   sightMatchKm: 3,
   poiRadiusNm: 1.5,
   maxNameLength: 100,
