@@ -1,0 +1,257 @@
+{
+  "id": "world-vfr-es-cantabria",
+  "countries": ["ES"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Green Spain: Picos de Europa, Altamira and the Basque Coast",
+    "uk": "Зелена Іспанія: Пікос-де-Еуропа, Альтаміра й Баскське узбережжя"
+  },
+  "summary": {
+    "en": "Six legs in a loop from León over the Cantabrian Mountains to Oviedo and its pre-Romanesque churches, past Covadonga and the Picos de Europa to Altamira and Santander, along the Basque coast to San Sebastián, and back through Loyola, Vitoria, the salt valley of Añana and the Romanesque churches of northern Castile.",
+    "uk": "Шість етапів колом від Леона через Кантабрійські гори до Ов'єдо з його дороманськими церквами, повз Ковадонгу й Пікос-де-Еуропа до Альтаміри й Сантандера, уздовж Баскського узбережжя до Сан-Себастьяна і назад через Лойолу, Віторію, соляну долину Аньяна й романські церкви півночі Кастилії."
+  },
+  "story": {
+    "en": "Northern Spain between the Cantabrian Mountains and the Bay of Biscay is often called Green Spain: Atlantic weather keeps its valleys and hills green all year, in sharp contrast with the dry plateau of Castile to the south. This loop starts on that plateau at León and crosses the mountains to the coast, follows the coast east to the French border, and returns along the southern side of the range.\n\nLeón's Gothic cathedral is famous for its stained glass, and the Romanesque basilica of San Isidoro holds a royal pantheon with twelfth-century wall paintings. North of the mountains, around Oviedo, stand the small churches built by the kings of Asturias in the ninth century, Santa Cristina de Lena, Santa María del Naranco and San Miguel de Lillo among them, now on the UNESCO World Heritage list.\n\nEast of Oviedo the limestone walls of the Picos de Europa rise above the coast. The mountains around Covadonga became Spain's first national park in 1918. Near Santillana del Mar lies the cave of Altamira, whose Palaeolithic paintings of bison were among the first such works recognised; the cave itself is closed to protect them, and visitors see a replica.\n\nThe Basque coast is a line of cliffs and fishing harbours: the hermitage of San Juan de Gaztelugatxe on its islet, the town of Gernika, bombed from the air on 26 April 1937 by the German Condor Legion and Italian aircraft, and the folded rock strata of the flysch at Zumaia. San Sebastián curves around the bay of La Concha.\n\nThe return leads inland to the sanctuary of Loyola, Vitoria-Gasteiz, the salt pans of Añana, used for more than a thousand years, the Ebro gorges at Frías and Oña, and the Romanesque churches of Aguilar de Campoo and San Miguel de Escalada.\n\nAtlantic fronts bring low cloud and rain to the coast at any time of year, while the mountains, up to 2,650 m in the Picos, are often in cloud when the plateau is clear. Plan each crossing of the range with care, and mind the control zones of Asturias, Santander, Bilbao, San Sebastián, Vitoria and León.",
+    "uk": "Північ Іспанії між Кантабрійськими горами й Біскайською затокою часто називають Зеленою Іспанією: атлантична погода тримає її долини й пагорби зеленими цілий рік, на відміну від сухого плато Кастилії на півдні. Це коло починається на тому плато в Леоні, перетинає гори до узбережжя, іде вздовж берега на схід до французького кордону й повертається південним боком хребта.\n\nГотичний собор Леона славиться вітражами, а романська базиліка Сан-Ісідоро зберігає королівський пантеон із розписами XII століття. На північ від гір, довкола Ов'єдо, стоять невеликі церкви, збудовані астурійськими королями в IX столітті, — серед них Санта-Крістіна-де-Лена, Санта-Марія-дель-Наранко й Сан-Мігель-де-Лільйо; тепер вони у списку Світової спадщини ЮНЕСКО.\n\nНа схід від Ов'єдо над узбережжям здіймаються вапнякові стіни Пікос-де-Еуропа. Гори довкола Ковадонги 1918 року стали першим національним парком Іспанії. Біля Сантільяна-дель-Мар лежить печера Альтаміра, чиї палеолітичні зображення бізонів були серед перших визнаних творів такого роду; саму печеру закрито, щоб уберегти розписи, і відвідувачі бачать копію.\n\nБаскське узбережжя — це низка скель і рибальських гаваней: скит Сан-Хуан-де-Гастелугаче на острівці, місто Герніка, яке 26 квітня 1937 року бомбардували німецький легіон «Кондор» та італійська авіація, і зібрані в складки шари флишу біля Сумаї. Сан-Себастьян вигинається довкола затоки Ла-Конча.\n\nЗворотний шлях веде вглиб суходолу — до святилища Лойоли, Віторії-Гастейс, соляних ставків Аньяни, якими користуються понад тисячу років, ущелин Ебро біля Фріаса й Оньї та романських церков Агілар-де-Кампоо й Сан-Мігель-де-Ескалади.\n\nАтлантичні фронти будь-якої пори року приносять на узбережжя низьку хмарність і дощ, а гори заввишки до 2650 м у Пікос часто в хмарах, коли над плато ясно. Кожен перехід хребта плануйте ретельно й зважайте на контрольовані зони Астурії, Сантандера, Більбао, Сан-Себастьяна, Віторії й Леона."
+  },
+  "legs": [
+    {
+      "from": "LELN",
+      "to": "LEMR",
+      "via": [
+        {
+          "name": { "en": "León Cathedral", "uk": "Леонський собор" },
+          "lat": 42.5994,
+          "lon": -5.5667,
+          "q": "Q175874"
+        },
+        {
+          "name": { "en": "Basilica of San Isidoro, León", "uk": "Базиліка Сан-Ісідоро, Леон" },
+          "lat": 42.6007,
+          "lon": -5.5709,
+          "q": "Q383659"
+        },
+        {
+          "name": { "en": "Santa Cristina de Lena", "uk": "Санта-Крістіна-де-Лена" },
+          "lat": 43.1273,
+          "lon": -5.8143,
+          "q": "Q665154"
+        },
+        {
+          "name": { "en": "Oviedo Cathedral", "uk": "Собор Ов'єдо" },
+          "lat": 43.3626,
+          "lon": -5.8431,
+          "q": "Q1534288"
+        },
+        {
+          "name": {
+            "en": "San Miguel de Lillo and Santa María del Naranco",
+            "uk": "Сан-Мігель-де-Лільйо й Санта-Марія-дель-Наранко"
+          },
+          "lat": 43.3803,
+          "lon": -5.8683,
+          "q": "Q1812874"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — León and the pass to Oviedo.** After take-off the route turns east over León: the Gothic cathedral with its tall twin towers and, a few streets west, the Romanesque basilica of San Isidoro by the old Roman walls. It then heads north across the plateau and climbs up the valley of the Bernesga to the Pajares pass and the Cantabrian watershed. On the Asturian side, above the motorway in the Huerna and Lena valleys, stands the small ninth-century church of Santa Cristina de Lena. The valley opens out towards Oviedo, with its Gothic cathedral, and on the slope of Monte Naranco above the city stand Santa María del Naranco and San Miguel de Lillo, built for King Ramiro I of Asturias.\n\n*Navigation:* stay clear of the León control zone, then follow the N-630 and AP-66 north over the pass; the ridge reaches about 1,400 m at Pajares and higher on both sides, so cruise at least 7,500 ft and turn back if the pass is in cloud. Over Oviedo keep 2,000 ft above the city and mind Asturias airport's airspace to the north-west. La Morgal has a 922 m paved runway in hilly country.",
+        "uk": "**Етап 1 — Леон і перевал до Ов'єдо.** Після зльоту маршрут повертає на схід над Леоном: готичний собор із двома високими вежами і за кілька вулиць на захід романська базиліка Сан-Ісідоро біля старих римських мурів. Далі він іде на північ через плато й піднімається долиною Бернесги до перевалу Пахарес і Кантабрійського вододілу. На астурійському боці, над автомагістраллю в долинах Уерна й Лена, стоїть невелика церква IX століття Санта-Крістіна-де-Лена. Долина розширюється до Ов'єдо з його готичним собором, а на схилі гори Наранко над містом стоять Санта-Марія-дель-Наранко й Сан-Мігель-де-Лільйо, збудовані для астурійського короля Раміро I.\n\n*Навігація:* оминайте контрольовану зону Леона, тоді летіть уздовж трас N-630 і AP-66 на північ через перевал; хребет сягає близько 1400 м біля Пахареса й вище обабіч, тож тримайте щонайменше 7500 футів і повертайте назад, якщо перевал у хмарах. Над Ов'єдо тримайтеся на 2000 футів над містом і зважайте на простір аеропорту Астурії на північному заході. У Ла-Морґалі асфальтова смуга 922 м серед пагорбів."
+      }
+    },
+    {
+      "from": "LEMR",
+      "to": "LEXJ",
+      "via": [
+        {
+          "name": { "en": "Basilica of Covadonga", "uk": "Базиліка Ковадонги" },
+          "lat": 43.3086,
+          "lon": -5.0561
+        },
+        {
+          "name": { "en": "Lake Enol", "uk": "Озеро Еноль" },
+          "lat": 43.2722,
+          "lon": -4.9913,
+          "q": "Q5195553"
+        },
+        {
+          "name": { "en": "Lake Ercina", "uk": "Озеро Ерсіна" },
+          "lat": 43.2676,
+          "lon": -4.9811,
+          "q": "Q5197524"
+        },
+        {
+          "name": { "en": "Cave of Altamira", "uk": "Печера Альтаміра" },
+          "lat": 43.3769,
+          "lon": -4.1197,
+          "q": "Q133575"
+        },
+        {
+          "name": {
+            "en": "Collegiate Church of Santa Juliana, Santillana del Mar",
+            "uk": "Колегіальна церква Санта-Хуліана, Сантільяна-дель-Мар"
+          },
+          "lat": 43.3922,
+          "lon": -4.106,
+          "q": "Q1609022"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Covadonga, the lakes and Altamira.** The route runs east across the green hills of Asturias to Covadonga, where the pink stone basilica stands on a spur above the gorge and the Holy Cave shrine, tied to the battle of Covadonga that tradition dates to 722. Above it lie the two glacial lakes, Enol and Ercina, at about 1,100 m in the western massif of the Picos de Europa. To the south-east the limestone peaks rise to over 2,500 m, with the sheer tower of Naranjo de Bulnes in the central massif. The route then turns north-east to the coast and follows it into Cantabria to Santillana del Mar, a medieval village around its Romanesque collegiate church, with the hill of the Altamira cave just south-west of it.\n\n*Navigation:* climb to 6,500 ft before the lakes and stay north of the high peaks; the Picos make their own cloud and turbulence. Then descend to 2,500 ft along the coast and contact Santander early. Santander has a 2,310 m paved runway on the shore of the bay; expect gusty wind from the south.",
+        "uk": "**Етап 2 — Ковадонга, озера й Альтаміра.** Маршрут іде на схід над зеленими пагорбами Астурії до Ковадонги, де на виступі над ущелиною стоїть базиліка з рожевого каменю і святиня Святої печери, пов'язана з битвою при Ковадонзі, яку традиція датує 722 роком. Вище лежать два льодовикові озера, Еноль і Ерсіна, на висоті близько 1100 м у західному масиві Пікос-де-Еуропа. На південному сході вапнякові вершини піднімаються понад 2500 м, серед них прямовисна вежа Наранхо-де-Бульнес у центральному масиві. Тоді маршрут повертає на північний схід до узбережжя й уздовж нього входить у Кантабрію до Сантільяна-дель-Мар — середньовічного села довкола романської колегіальної церкви; пагорб із печерою Альтаміра лежить одразу на південний захід від нього.\n\n*Навігація:* наберіть 6500 футів до озер і тримайтеся на північ від високих вершин: Пікос творять власні хмари й турбулентність. Тоді знижуйтеся до 2500 футів над узбережжям і заздалегідь виходьте на зв'язок із Сантандером. У Сантандері асфальтова смуга 2310 м на березі затоки; чекайте поривчастого південного вітру."
+      }
+    },
+    {
+      "from": "LEXJ",
+      "to": "LESO",
+      "via": [
+        {
+          "name": { "en": "Castro Urdiales", "uk": "Кастро-Урдьялес" },
+          "lat": 43.3822,
+          "lon": -3.2147
+        },
+        {
+          "name": { "en": "San Juan de Gaztelugatxe", "uk": "Сан-Хуан-де-Гастелугаче" },
+          "lat": 43.4472,
+          "lon": -2.7847
+        },
+        {
+          "name": { "en": "Gernika", "uk": "Герніка" },
+          "lat": 43.3139,
+          "lon": -2.6783
+        },
+        {
+          "name": { "en": "Zumaia flysch", "uk": "Флиш Сумаї" },
+          "lat": 43.3,
+          "lon": -2.26
+        },
+        {
+          "name": { "en": "Santa Clara Island", "uk": "Острів Санта-Клара" },
+          "lat": 43.3214,
+          "lon": -1.9989,
+          "q": "Q28247"
+        },
+        {
+          "name": { "en": "Monte Urgull", "uk": "Гора Урґуль" },
+          "lat": 43.3247,
+          "lon": -1.9889,
+          "q": "Q2030934"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the Basque coast to San Sebastián.** From Santander the route follows the coast east to Castro Urdiales, with its Gothic church of Santa María and castle-lighthouse on the harbour rock. Passing north of Bilbao, it reaches San Juan de Gaztelugatxe, a hermitage on a rocky islet joined to the shore by a stone bridge and a long stairway. It then turns inland up the estuary of Urdaibai to Gernika, the town bombed from the air on 26 April 1937, and returns to the coast at Zumaia, where layers of flysch rock stand on edge along the cliffs. The route ends over the bay of La Concha in San Sebastián, between Santa Clara island and Monte Urgull.\n\n*Navigation:* fly the coast at 2,000 ft and request a coastal transit from Bilbao, whose control zone reaches the shore. The hills inland rise above 1,000 m. San Sebastián has a 1,754 m paved runway at Hondarribia on the French border, between the Bidasoa estuary and Mount Jaizkibel; follow the published VFR procedures and expect turbulence.",
+        "uk": "**Етап 3 — Баскським узбережжям до Сан-Себастьяна.** Від Сантандера маршрут іде вздовж узбережжя на схід до Кастро-Урдьялес із готичною церквою Санта-Марія й замком-маяком на скелі над гаванню. Минаючи Більбао з півночі, він досягає Сан-Хуан-де-Гастелугаче — скиту на скелястому острівці, з'єднаному з берегом кам'яним мостом і довгими сходами. Тоді він повертає вглиб суходолу вгору естуарієм Урдайбай до Герніки — міста, яке 26 квітня 1937 року бомбардували з повітря, — і повертається на узбережжя біля Сумаї, де шари флишу стоять сторч уздовж скель. Етап закінчується над затокою Ла-Конча в Сан-Себастьяні, між островом Санта-Клара й горою Урґуль.\n\n*Навігація:* ідіть уздовж берега на 2000 футах і просіть у Більбао транзит уздовж узбережжя — його контрольована зона доходить до берега. Пагорби вглиб суходолу вищі за 1000 м. У Сан-Себастьяні асфальтова смуга 1754 м в Ондаррібії на французькому кордоні, між естуарієм Бідасоа й горою Хайскібель; виконуйте опубліковані процедури VFR і чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LESO",
+      "to": "LEVT",
+      "via": [
+        {
+          "name": { "en": "Sanctuary of Loyola", "uk": "Святилище Лойоли" },
+          "lat": 43.1744,
+          "lon": -2.2824,
+          "q": "Q2167317"
+        },
+        {
+          "name": {
+            "en": "Cathedral of Santa María, Vitoria-Gasteiz",
+            "uk": "Собор Санта-Марія, Віторія-Гастейс"
+          },
+          "lat": 42.8508,
+          "lon": -2.6725,
+          "q": "Q2942524"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Loyola and Vitoria.** The route leaves the coast south-west over the wooded Basque hills to the valley of the Urola, where the domed basilica of the sanctuary of Loyola stands between Azpeitia and Azkoitia, built around the birthplace of Ignatius of Loyola, founder of the Jesuits. Further south the limestone ridge of Aizkorri, about 1,500 m, lies off to the left as the route crosses the watershed onto the plain of Álava. Vitoria-Gasteiz, the Basque capital, spreads across the plain, its old town on a low hill crowned by the Gothic cathedral of Santa María.\n\n*Navigation:* climb to 5,500 ft for the hills and keep Aizkorri on the left; the ridges often hold cloud with a north wind. Descend over the plain and contact Vitoria before the city. Vitoria has a 3,499 m paved runway, a cargo airport with little traffic; fog is common in winter.",
+        "uk": "**Етап 4 — Лойола й Віторія.** Маршрут залишає узбережжя на південний захід над лісистими пагорбами Країни Басків до долини Урола, де між Аспейтією та Аскойтією стоїть увінчана куполом базиліка святилища Лойоли, збудована довкола родинного дому Ігнатія Лойоли, засновника ордену єзуїтів. Південніше ліворуч лишається вапняковий хребет Айскоррі заввишки близько 1500 м, а маршрут перетинає вододіл і виходить на рівнину Алави. Віторія-Гастейс, столиця Країни Басків, розкинулася на рівнині; її старе місто стоїть на невисокому пагорбі, увінчаному готичним собором Санта-Марія.\n\n*Навігація:* наберіть 5500 футів для пагорбів і лишайте Айскоррі ліворуч; за північного вітру хребти часто в хмарах. Над рівниною знижуйтеся й виходьте на зв'язок із Віторією до міста. У Віторії асфальтова смуга 3499 м; це вантажний аеропорт із невеликим рухом; узимку часто туман."
+      }
+    },
+    {
+      "from": "LEVT",
+      "to": "XLE001A",
+      "via": [
+        {
+          "name": { "en": "Salt Valley of Añana", "uk": "Соляна долина Аньяна" },
+          "lat": 42.8003,
+          "lon": -2.9861
+        },
+        {
+          "name": {
+            "en": "Santa María de Garoña nuclear power plant",
+            "uk": "АЕС Санта-Марія-де-Гаронья"
+          },
+          "lat": 42.775,
+          "lon": -3.2083,
+          "q": "Q1695264"
+        },
+        {
+          "name": { "en": "Frías", "uk": "Фріас" },
+          "lat": 42.7631,
+          "lon": -3.2939
+        },
+        {
+          "name": { "en": "Monastery of San Salvador, Oña", "uk": "Монастир Сан-Сальвадор, Онья" },
+          "lat": 42.7336,
+          "lon": -3.4131,
+          "q": "Q1226855"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Añana, the Ebro gorges and Oña.** West of Vitoria the route crosses low ridges to the Salt Valley of Añana, a narrow valley filled with wooden terraces of salt pans fed by salt springs and worked for more than a thousand years. It then follows the Ebro, which cuts through the hills in a series of gorges. On a loop of the river stands the shut-down Garoña nuclear power plant, and a few miles further Frías, a tiny town on a rock crowned by its castle, with a medieval bridge over the Ebro. The route then passes Oña, where the monastery of San Salvador, founded in 1011, fills the end of a gorge, and turns north to Medina de Pomar.\n\n*Navigation:* cruise 4,500 ft and follow the Ebro from Garoña to Frías; the ridges around rise to over 1,000 m. Medina de Pomar has a 1,047 m unpaved runway on the plain north of the town at about 1,900 ft; check its condition after rain.",
+        "uk": "**Етап 5 — Аньяна, ущелини Ебро й Онья.** На захід від Віторії маршрут перетинає невисокі хребти до Соляної долини Аньяна — вузької долини, заповненої дерев'яними терасами соляних ставків, які живлять солоні джерела і в яких добувають сіль понад тисячу років. Далі він іде вздовж Ебро, що прорізає пагорби низкою ущелин. На петлі річки стоїть зупинена АЕС Гаронья, а за кілька миль — Фріас, крихітне містечко на скелі, увінчаній замком, із середньовічним мостом через Ебро. Тоді маршрут минає Онью, де монастир Сан-Сальвадор, заснований 1011 року, заповнює кінець ущелини, і повертає на північ до Медіна-де-Помар.\n\n*Навігація:* 4500 футів, від Гароньї до Фріаса вздовж Ебро; хребти довкола вищі за 1000 м. У Медіна-де-Помар ґрунтова смуга 1047 м на рівнині на північ від міста, на висоті близько 1900 футів; після дощу перевірте її стан."
+      }
+    },
+    {
+      "from": "XLE001A",
+      "to": "LELN",
+      "via": [
+        {
+          "name": { "en": "Peña Amaya", "uk": "Пенья-Амая" },
+          "lat": 42.6422,
+          "lon": -4.1629,
+          "q": "Q455933"
+        },
+        {
+          "name": {
+            "en": "Monastery of Santa María la Real, Aguilar de Campoo",
+            "uk": "Монастир Санта-Марія-ла-Реаль, Агілар-де-Кампоо"
+          },
+          "lat": 42.7942,
+          "lon": -4.2611
+        },
+        {
+          "name": {
+            "en": "Monastery of San Miguel de Escalada",
+            "uk": "Монастир Сан-Мігель-де-Ескалада"
+          },
+          "lat": 42.5711,
+          "lon": -5.3028,
+          "q": "Q203741"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Amaya, Aguilar de Campoo and Escalada.** The last leg crosses the high moors of northern Burgos west to Peña Amaya, a flat-topped rock mesa that was an ancient stronghold of the Cantabrians and later of the Visigoths. It then turns north to Aguilar de Campoo, a small town under its castle beside a reservoir, where the Romanesque monastery of Santa María la Real stands by the Pisuerga; the area holds one of the densest groups of Romanesque village churches in Spain. The route then runs west across the open plateau, with the Cantabrian range on the right, to San Miguel de Escalada, a monastery church with horseshoe arches consecrated in 913, and on to León.\n\n*Navigation:* cruise 5,500 ft; the plateau lies at 800–1,000 m and Amaya rises to about 1,360 m, so pass it abeam. Mind the León control zone and the military activity around the airport. León has a 2,995 m paved runway at about 3,000 ft elevation; expect strong westerly wind and thermal turbulence in summer.",
+        "uk": "**Етап 6 — Амая, Агілар-де-Кампоо й Ескалада.** Останній етап перетинає високі пустища півночі провінції Бургос на захід до Пенья-Амая — скелі-столової гори з пласкою верхівкою, що була давньою твердинею кантабрів, а згодом вестготів. Тоді він повертає на північ до Агілар-де-Кампоо — містечка під замком біля водосховища, де над Пісуергою стоїть романський монастир Санта-Марія-ла-Реаль; цей край має одну з найщільніших в Іспанії груп романських сільських церков. Далі маршрут іде на захід над відкритим плато, лишаючи Кантабрійський хребет праворуч, до Сан-Мігель-де-Ескалади — монастирської церкви з підковоподібними арками, освяченої 913 року, — і далі до Леона.\n\n*Навігація:* 5500 футів; плато лежить на висоті 800–1000 м, Амая сягає близько 1360 м, тож проходьте її збоку. Зважайте на контрольовану зону Леона й військові польоти довкола аеропорту. У Леоні асфальтова смуга 2995 м на висоті близько 3000 футів; чекайте сильного західного вітру, а влітку — термічної турбулентності."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Le%C3%B3n_Cathedral",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Isidoro,_Le%C3%B3n",
+    "https://whc.unesco.org/en/list/312",
+    "https://en.wikipedia.org/wiki/Covadonga",
+    "https://en.wikipedia.org/wiki/Picos_de_Europa_National_Park",
+    "https://whc.unesco.org/en/list/310",
+    "https://en.wikipedia.org/wiki/San_Juan_de_Gaztelugatxe",
+    "https://en.wikipedia.org/wiki/Bombing_of_Guernica",
+    "https://en.wikipedia.org/wiki/Zumaia",
+    "https://en.wikipedia.org/wiki/Sanctuary_of_Loyola",
+    "https://en.wikipedia.org/wiki/A%C3%B1ana_Salt_Valley",
+    "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_de_Garo%C3%B1a_Nuclear_Power_Plant",
+    "https://en.wikipedia.org/wiki/San_Salvador_de_O%C3%B1a",
+    "https://en.wikipedia.org/wiki/San_Miguel_de_Escalada"
+  ]
+}

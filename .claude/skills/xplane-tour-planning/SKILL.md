@@ -37,8 +37,11 @@ user wants an example.
 For a ready VFR tour of a country, look in the library first: the app ships
 the World VFR tours: at least one VFR tour for every country X-Plane has an
 airfield in, and themed tours along a route or of a subject (Route 66, the
-Danube, castles of the Loire, up to 60 legs), all tagged `world-vfr` and
-`country-<iso code>` (`list_tours` with `tag`).
+Danube, castles of the Loire, the Western Front, the music of Bach or
+Chopin, the Carpathians, the Cape Epic trails; up to 60 legs), all tagged
+`world-vfr` and `country-<iso code>` (`list_tours` with `tag`). When you
+write such a tour, every sight a leg passes goes into its points on the
+way, as many as there are (the app takes up to 60 a leg).
 
 ## 2. Generate and compare
 

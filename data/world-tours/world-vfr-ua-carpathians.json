@@ -1,0 +1,185 @@
+{
+  "id": "world-vfr-ua-carpathians",
+  "countries": ["UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Ukrainian Carpathians: Chornohora and the Polonynas",
+    "uk": "Українські Карпати: Чорногора й полонини"
+  },
+  "summary": {
+    "en": "Five legs in a loop from Ivano-Frankivsk through the Ukrainian Carpathians: the Probiy waterfall at Yaremche, Hutsul Kosiv, the Chornohora ridge with Pip Ivan and Hoverla, the Valley of Narcissi near Khust, the castles of Mukachevo and the Uzh valley, the Uzhok pass, the source of the Dniester and the Dovbush rocks.",
+    "uk": "П'ять етапів колом від Івано-Франківська Українськими Карпатами: водоспад Пробій у Яремчі, гуцульський Косів, хребет Чорногора з Попом Іваном і Говерлою, Долина нарцисів біля Хуста, замки Мукачева й долина Ужа, Ужоцький перевал, витік Дністра та скелі Довбуша."
+  },
+  "story": {
+    "en": "The Ukrainian Carpathians are a band of forested ridges between the Podolian plain and the Tysa lowland. They are not high by Alpine standards, but their long ridges of beech and spruce, the open summer pastures above the tree line called polonynas, and the wooden villages of the Hutsuls and Boikos make them the most varied country in Ukraine to fly over. This loop crosses the range twice, east and west of the highest peaks.\n\nThe first leg follows the Prut up into the mountains to Yaremche, where the river drops over the Probiy waterfall, and turns east to Sheshory and Kosiv, the market town of Hutsul crafts. The second leg is the highest of the tour. It passes Verkhovyna and runs along the northern side of the Chornohora, the highest ridge in Ukraine. On Pip Ivan stand the stone ruins of an observatory built in the late 1930s and known as the White Elephant; at the western end of the ridge rises Hoverla, 2,061 m, the highest summit of the country. Beyond Rakhiv and the Tysa the route descends to the Valley of Narcissi near Khust, which flowers white in May.\n\nIn Zakarpattia the tour passes the monastery and the castle of Mukachevo, the ruins of Nevytske above the Uzh and the castle of Uzhhorod. From Uzhhorod it climbs the Uzh valley past the Polonyna Runa to the Uzhok pass, where the railway from Hungary to Galicia has crossed the watershed since 1872, and over the Boikivshchyna National Park to the spring of the Dniester near Vovche. The last leg crosses the Skole Beskids foothills past the sandstone Dovbush rocks and Bolekhiv back to Ivano-Frankivsk.\n\nThe Carpathians make their own weather. Clouds build over the ridges on summer afternoons, valleys fill with fog on autumn mornings, and wind over the ridges brings turbulence on the lee side. The best season is from June to September, with an early start.",
+    "uk": "Українські Карпати — смуга лісистих хребтів між Подільською рівниною та Притиссянською низовиною. За альпійськими мірками вони невисокі, але довгі хребти з буком і смерекою, відкриті літні пасовища над межею лісу — полонини — та дерев'яні села гуцулів і бойків роблять їх найрізноманітнішим для польоту краєм України. Це коло двічі перетинає гори: на схід і на захід від найвищих вершин.\n\nПерший етап іде вгору долиною Пруту до Яремчі, де річка спадає водоспадом Пробій, і повертає на схід до Шешор і Косова — торгового містечка гуцульських ремесел. Другий етап найвищий у турі. Він минає Верховину й іде вздовж північного боку Чорногори, найвищого хребта України. На Попі Івані стоять кам'яні руїни обсерваторії, збудованої наприкінці 1930-х років, яку називають «Білим слоном»; на західному краю хребта здіймається Говерла заввишки 2061 м — найвища вершина країни. За Раховом і Тисою маршрут спускається до Долини нарцисів біля Хуста, яка в травні біліє від квітів.\n\nНа Закарпатті тур минає монастир і замок Мукачева, руїни Невицького замку над Ужем і Ужгородський замок. Від Ужгорода маршрут піднімається долиною Ужа повз полонину Руна до Ужоцького перевалу, яким від 1872 року залізниця з Угорщини до Галичини перетинає вододіл, і над Національним парком «Бойківщина» до витоку Дністра біля Вовчого. Останній етап перетинає передгір'я Сколівських Бескидів повз скелі Довбуша з пісковику й Болехів назад до Івано-Франківська.\n\nКарпати мають власну погоду. Літніми пообіддями над хребтами наростають хмари, восени зранку долини заповнює туман, а вітер над хребтами дає турбулентність з підвітряного боку. Найкращий сезон — від червня до вересня, з раннім вильотом."
+  },
+  "legs": [
+    {
+      "from": "UKLI",
+      "to": "XUK001K",
+      "via": [
+        {
+          "name": { "en": "Probiy waterfall, Yaremche", "uk": "Водоспад Пробій, Яремче" },
+          "lat": 48.4495,
+          "lon": 24.556
+        },
+        { "name": { "en": "Sheshory", "uk": "Шешори" }, "lat": 48.333, "lon": 24.983 },
+        { "name": { "en": "Kosiv", "uk": "Косів" }, "lat": 48.315, "lon": 25.095 }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Yaremche, Sheshory and Kosiv.** South of Ivano-Frankivsk the plain gives way to the foothills, and the Prut leads into the mountains past Delyatyn. At Yaremche the river squeezes through a rocky channel and falls over the Probiy waterfall, a few metres high; the town lies in the Carpathian National Nature Park, the first national park of Ukraine, created in 1980. The route then turns east over wooded ridges to Sheshory on the Pistynka, a village of small waterfalls, and to Kosiv, the market town of Hutsul woodcarving, weaving and painted ceramics; Kosiv ceramics are on the UNESCO list of intangible heritage.\n\n*Navigation:* fly south along the Prut valley to Yaremche at 4,500 ft, the ridges on both sides reaching about 4,000 ft. Turn east over the lower hills to Sheshory and Kosiv, keeping 1,500 ft above the towns. Smodna has a 1,036 m paved runway on the eastern edge of the hills near Kosiv.",
+        "uk": "**Етап 1 — Яремче, Шешори й Косів.** На південь від Івано-Франківська рівнина переходить у передгір'я, і Прут веде в гори повз Делятин. У Яремчі річка протискається кам'янистим руслом і спадає водоспадом Пробій заввишки кілька метрів; місто лежить у Карпатському національному природному парку — першому національному парку України, створеному 1980 року. Далі маршрут повертає на схід над лісистими пасмами до Шешор на Пістинці, села маленьких водоспадів, і до Косова — торгового містечка гуцульського різьблення, ткацтва й мальованої кераміки; косівська кераміка внесена до списку нематеріальної спадщини ЮНЕСКО.\n\n*Навігація:* летіть на південь долиною Пруту до Яремчі на 4500 футах, пасма обабіч сягають близько 4000 футів. Поверніть на схід над нижчими горами до Шешор і Косова, не нижче 1500 футів над містечками. У Смодні смуга з твердим покриттям 1036 м на східному краю гір біля Косова."
+      }
+    },
+    {
+      "from": "XUK001K",
+      "to": "XUK002B",
+      "via": [
+        { "name": { "en": "Verkhovyna", "uk": "Верховина" }, "lat": 48.155, "lon": 24.814 },
+        {
+          "name": {
+            "en": "Pip Ivan Chornohirskyi and the White Elephant observatory (pass beside)",
+            "uk": "Піп Іван Чорногірський і обсерваторія «Білий слон» (обминути збоку)"
+          },
+          "lat": 48.0469,
+          "lon": 24.6272,
+          "q": "Q2003560"
+        },
+        {
+          "name": { "en": "Hoverla (pass beside)", "uk": "Говерла (обминути збоку)" },
+          "lat": 48.1603,
+          "lon": 24.5,
+          "q": "Q627508"
+        },
+        { "name": { "en": "Rakhiv", "uk": "Рахів" }, "lat": 48.054, "lon": 24.204 },
+        {
+          "name": { "en": "Valley of Narcissi", "uk": "Долина нарцисів" },
+          "lat": 48.1815,
+          "lon": 23.3573
+        },
+        {
+          "name": { "en": "Khust Castle", "uk": "Хустський замок" },
+          "lat": 48.1681,
+          "lon": 23.3014,
+          "q": "Q722424"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Chornohora, Hoverla and the Valley of Narcissi.** West of Kosiv the route climbs the Black Cheremosh valley to Verkhovyna, the Hutsul centre among high pastures. Ahead lies the Chornohora, the highest ridge of Ukraine, its bare crest above the forest. At its south-eastern end, on Pip Ivan, just over 2,000 m, stand the stone ruins of an astronomical and meteorological observatory built in the late 1930s and known as the White Elephant. The ridge runs north-west past a chain of summits to Hoverla, 2,061 m, the highest point of the country; the Prut rises on its slopes. Beyond lies Rakhiv on the Tysa. West along the Tysa lowland, near Khust, the Valley of Narcissi, part of the Carpathian Biosphere Reserve, turns white with wild narcissi in May; the ruins of Khust castle stand on a hill above the town.\n\n*Navigation:* climb to 8,500 ft before Verkhovyna and pass the Chornohora along its northern side, never over the summits; the ridge reaches 6,760 ft and the Romanian border runs just south of Pip Ivan. Cross west of Hoverla to Rakhiv, then descend along the Tysa to Khust at 3,000 ft. Expect turbulence and quick weather changes over the ridge. Irshava has a 556 m grass runway.",
+        "uk": "**Етап 2 — Чорногора, Говерла й Долина нарцисів.** На захід від Косова маршрут піднімається долиною Чорного Черемошу до Верховини — гуцульського осередку серед високих пасовищ. Попереду Чорногора, найвищий хребет України, з голим гребенем над лісом. На її південно-східному краю, на Попі Івані заввишки понад 2000 м, стоять кам'яні руїни астрономічно-метеорологічної обсерваторії, збудованої наприкінці 1930-х років, яку називають «Білим слоном». Хребет тягнеться на північний захід ланцюгом вершин до Говерли, 2061 м, найвищої точки країни; на її схилах бере початок Прут. За нею Рахів на Тисі. Далі на захід Притиссянською низовиною, біля Хуста, лежить Долина нарцисів, частина Карпатського біосферного заповідника, яка в травні біліє від диких нарцисів; руїни Хустського замку стоять на пагорбі над містом.\n\n*Навігація:* наберіть 8500 футів перед Верховиною й минайте Чорногору з північного боку, ніколи не над вершинами; хребет сягає 6760 футів, а кордон із Румунією проходить одразу на південь від Попа Івана. Перетніть гори на захід від Говерли до Рахова, далі знижуйтеся вздовж Тиси до Хуста на 3000 футів. Над хребтом зважайте на турбулентність і швидку зміну погоди. В Іршаві ґрунтова смуга 556 м."
+      }
+    },
+    {
+      "from": "XUK002B",
+      "to": "UKLU",
+      "via": [
+        {
+          "name": {
+            "en": "St Nicholas Monastery, Mukachevo",
+            "uk": "Свято-Миколаївський монастир, Мукачево"
+          },
+          "lat": 48.455,
+          "lon": 22.7336,
+          "q": "Q1846297"
+        },
+        {
+          "name": { "en": "Palanok Castle, Mukachevo", "uk": "Замок Паланок, Мукачево" },
+          "lat": 48.4315,
+          "lon": 22.6878,
+          "q": "Q1013472"
+        },
+        {
+          "name": { "en": "Nevytske Castle", "uk": "Невицький замок" },
+          "lat": 48.6808,
+          "lon": 22.4092,
+          "q": "Q722107"
+        },
+        {
+          "name": { "en": "Uzhhorod Castle", "uk": "Ужгородський замок" },
+          "lat": 48.6217,
+          "lon": 22.3067,
+          "q": "Q832656"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Mukachevo, Nevytske and Uzhhorod.** From Irshava the route crosses the low volcanic hills at the edge of the Tysa lowland to Mukachevo. On Chernecha Hora, at the north-eastern edge of the town, stands the St Nicholas Monastery, and on a lone volcanic hill to the south-west rises Palanok castle, its walls and towers above the vineyards. North-west of the town the route enters the Uzh valley. Nevytske castle, a ruined medieval stronghold, stands on a wooded hill above the river, and downstream the Uzh flows through Uzhhorod past the castle on its hill and the twin towers of the Greek Catholic cathedral.\n\n*Navigation:* fly west from Irshava to Mukachevo at 2,500 ft, then north-west over the hills to the Uzh at Nevytske and down the valley to Uzhhorod. Keep at least 1,500 ft above the towns. Uzhhorod's 2,038 m paved runway lies right beside the Slovak border, so the approach from the west crosses Slovak airspace; plan to join from the east.",
+        "uk": "**Етап 3 — Мукачево, Невицьке й Ужгород.** Від Іршави маршрут перетинає невисокі вулканічні пагорби на краю Притиссянської низовини до Мукачева. На Чернечій горі, на північно-східному краю міста, стоїть Свято-Миколаївський монастир, а на самотньому вулканічному пагорбі на південний захід здіймається замок Паланок зі стінами й вежами над виноградниками. На північний захід від міста маршрут входить у долину Ужа. Невицький замок, зруйнована середньовічна твердиня, стоїть на лісистому пагорбі над річкою, а нижче за течією Уж тече через Ужгород повз замок на пагорбі й дві вежі греко-католицького собору.\n\n*Навігація:* летіть на захід від Іршави до Мукачева на 2500 футах, далі на північний захід над пагорбами до Ужа біля Невицького й униз долиною до Ужгорода. Тримайтеся не нижче 1500 футів над містами. Смуга з твердим покриттям 2038 м в Ужгороді лежить упритул до кордону зі Словаччиною, тож захід із заходу перетинає словацький простір; плануйте вхід у коло зі сходу."
+      }
+    },
+    {
+      "from": "UKLU",
+      "to": "XUK001B",
+      "via": [
+        {
+          "name": {
+            "en": "Uzh valley at Velykyi Bereznyi",
+            "uk": "Долина Ужа біля Великого Березного"
+          },
+          "lat": 48.894,
+          "lon": 22.457
+        },
+        {
+          "name": { "en": "Polonyna Runa (pass beside)", "uk": "Полонина Руна (обминути збоку)" },
+          "lat": 48.7992,
+          "lon": 22.8094
+        },
+        {
+          "name": { "en": "Uzhok Pass", "uk": "Ужоцький перевал" },
+          "lat": 49.0028,
+          "lon": 22.8875
+        },
+        {
+          "name": {
+            "en": "Boikivshchyna National Nature Park",
+            "uk": "Національний природний парк «Бойківщина»"
+          },
+          "lat": 49.0772,
+          "lon": 22.9547,
+          "q": "Q63284212"
+        },
+        {
+          "name": {
+            "en": "Source of the Dniester near Vovche",
+            "uk": "Витік Дністра біля Вовчого"
+          },
+          "lat": 49.211,
+          "lon": 22.909
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Uzh valley, the Uzhok pass and the source of the Dniester.** North of Uzhhorod the Uzh valley narrows between forested ridges to Velykyi Bereznyi, at the edge of the Uzhanskyi National Nature Park, part of the East Carpathians Biosphere Reserve shared with Poland and Slovakia. To the east rises the Polonyna Runa, 1,479 m, a flat-topped massif with open meadows on its crest. The valley climbs to the Uzhok pass on the main watershed, about 889 m, where the San rises on the northern side and the Uzh on the southern; the railway from Hungary to Galicia has crossed it since 1872. Beyond lie the Boikivshchyna National Nature Park and, near the village of Vovche, the spring where the Dniester begins its journey to the Black Sea. The route then descends north-east over the foothills to Drohobych.\n\n*Navigation:* follow the Uzh valley north at 5,500 ft, passing the Polonyna Runa on your right, never over it. Cross the Uzhok pass with the ridges clear; the Polish border lies a few kilometres west of the pass. Continue north to Vovche, then north-east over the foothills to Drohobych. Drohobych has a 900 m paved runway.",
+        "uk": "**Етап 4 — Долина Ужа, Ужоцький перевал і витік Дністра.** На північ від Ужгорода долина Ужа звужується між лісистими хребтами до Великого Березного, на краю Ужанського національного природного парку — частини біосферного резервату «Східні Карпати», спільного з Польщею та Словаччиною. На схід здіймається полонина Руна заввишки 1479 м — масив із пласкою вершиною і відкритими луками на гребені. Долина піднімається до Ужоцького перевалу на головному вододілі, близько 889 м, де на північному боці бере початок Сян, а на південному — Уж; від 1872 року перевал перетинає залізниця з Угорщини до Галичини. Далі лежать Національний природний парк «Бойківщина» і, біля села Вовче, джерело, з якого Дністер починає шлях до Чорного моря. Тоді маршрут спускається на північний схід над передгір'ям до Дрогобича.\n\n*Навігація:* ідіть долиною Ужа на північ на 5500 футах, лишаючи полонину Руна праворуч, ніколи не над нею. Перетинайте Ужоцький перевал лише з чистими хребтами; кордон із Польщею за кілька кілометрів на захід від перевалу. Далі на північ до Вовчого, тоді на північний схід над передгір'ям до Дрогобича. У Дрогобичі смуга з твердим покриттям 900 м."
+      }
+    },
+    {
+      "from": "XUK001B",
+      "to": "UKLI",
+      "via": [
+        {
+          "name": { "en": "Dovbush Rocks near Bubnyshche", "uk": "Скелі Довбуша біля Бубнища" },
+          "lat": 49.0517,
+          "lon": 23.6789
+        },
+        { "name": { "en": "Bolekhiv", "uk": "Болехів" }, "lat": 49.067, "lon": 23.85 }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Dovbush rocks and Bolekhiv.** South of Drohobych the route crosses the foothills of the Skole Beskids, a country of beech woods and long ridges. In the forest near the village of Bubnyshche stands a group of sandstone outcrops 20 to 30 m high, with rooms and passages cut into the rock; they carry the name of Oleksa Dovbush, the 18th-century leader of the opryshky, and lie in the Polianytskyi Regional Landscape Park. Bolekhiv, a small old town of salt-making, lies just east of them at the foot of the hills. Beyond it the route leaves the mountains and crosses the farmland of the Pre-Carpathian plain past Kalush to Ivano-Frankivsk.\n\n*Navigation:* fly south-south-east from Drohobych over the foothills at 4,000 ft to the rocks, which stand on a wooded ridge above the valley; circle them at 1,500 ft above the ground. Turn east past Bolekhiv and descend over the plain at 2,500 ft. Ivano-Frankivsk has a 2,502 m paved runway on the western edge of the city.",
+        "uk": "**Етап 5 — Скелі Довбуша й Болехів.** На південь від Дрогобича маршрут перетинає передгір'я Сколівських Бескидів — край букових лісів і довгих пасм. У лісі біля села Бубнище стоїть група скель із пісковику заввишки від 20 до 30 м із вирубаними в камені кімнатами й проходами; вони носять ім'я Олекси Довбуша, ватажка опришків XVIII століття, і лежать у Поляницькому регіональному ландшафтному парку. Болехів, невелике старе місто солеваріння, лежить одразу на схід від них біля підніжжя гір. За ним маршрут виходить із гір і перетинає поля Передкарпатської рівнини повз Калуш до Івано-Франківська.\n\n*Навігація:* від Дрогобича на південь-південний схід над передгір'ям на 4000 футах до скель, які стоять на лісистому пасмі над долиною; зробіть коло над ними на 1500 футах над землею. Поверніть на схід повз Болехів і знижуйтеся над рівниною до 2500 футів. В Івано-Франківську смуга з твердим покриттям 2502 м на західному краю міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hoverla",
+    "https://en.wikipedia.org/wiki/Pip_Ivan_(Chornohora)",
+    "https://uk.wikipedia.org/wiki/Долина_нарцисів",
+    "https://uk.wikipedia.org/wiki/Ужоцький_перевал",
+    "https://uk.wikipedia.org/wiki/Полонина_Руна",
+    "https://uk.wikipedia.org/wiki/Вовче_(Самбірський_район)",
+    "https://en.wikipedia.org/wiki/Dovbush_rocks",
+    "https://en.wikipedia.org/wiki/Carpathian_National_Nature_Park",
+    "https://en.wikipedia.org/wiki/Kosiv_painted_ceramics"
+  ]
+}

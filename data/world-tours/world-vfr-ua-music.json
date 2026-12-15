@@ -1,0 +1,330 @@
+{
+  "id": "world-vfr-ua-music",
+  "countries": ["UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Ukrainian Music: From Lysenko to Ivasiuk",
+    "uk": "Українська музика: від Лисенка до Івасюка"
+  },
+  "summary": {
+    "en": "Ten legs from Kyiv to Lviv through the places of Ukrainian music: Lysenko's Kyiv and his birthplace at Hrynky, Kotliarevsky's Poltava, the theatre town of Kropyvnytskyi, Leontovych's Tulchyn, Ivasiuk's Kitsman and Chernivtsi, and Krushelnytska's Biliavyntsi, Bila and the Lviv Opera.",
+    "uk": "Десять етапів від Києва до Львова місцями української музики: Київ Лисенка і його рідні Гриньки, Полтава Котляревського, театральний Кропивницький, Тульчин Леонтовича, Кіцмань і Чернівці Івасюка, Білявинці, Біла й Львівська опера Крушельницької."
+  },
+  "story": {
+    "en": "This tour follows Ukrainian music across the country, from the founders of its classical tradition in the 19th century to the popular songs of the 1970s. It starts in Kyiv, where Mykola Lysenko, born in 1842 at Hrynky in the Poltava region, lived and worked for most of his life. He collected folk songs, set much of Taras Shevchenko's poetry to music, wrote the operas Natalka Poltavka and Taras Bulba, and founded a music and drama school. His apartment in Kyiv is a museum, and the National Opera stands in the city centre. The first leg passes Kaniv, where Shevchenko is buried, and the second Hrynky itself.\n\nPoltava is the town of Ivan Kotliarevsky, whose play Natalka Poltavka of 1819 became the base of Lysenko's opera. Kropyvnytskyi, the former Yelysavethrad, saw the founding of the first professional Ukrainian theatre company by Marko Kropyvnytskyi in 1882; the actors of this company are remembered as the corypheuses of the Ukrainian stage. The pianist Heinrich Neuhaus was born in the same town.\n\nIn Podillia the route reaches Tulchyn, where Mykola Leontovych taught music from 1908. His choral arrangement of the winter song Shchedryk was first performed in Kyiv in December 1916 and later became known around the world as Carol of the Bells. From Kamianets-Podilskyi the tour crosses the Dniester to Bukovyna: Volodymyr Ivasiuk was born in Kitsman in 1949, and his songs Chervona Ruta and Vodohrai, first performed in September 1970, made him famous across the Soviet Union. A museum in Chernivtsi keeps his memory.\n\nThe last legs belong to Solomiia Krushelnytska, the soprano who sang on the great stages of Italy and was the heroine of the successful Brescia revival of Madama Butterfly in 1904. She was born in Biliavyntsi, grew up in Bila near Ternopil, and the opera house in Lviv bears her name. Hlukhiv, the home of the composers Dmytro Bortniansky and Maksym Berezovsky, lies near the northern border and is not part of this route.\n\nMost of the way is flat; Podillia has deep river canyons, and Bukovyna lies at the foot of the Carpathians.",
+    "uk": "Цей тур іде слідами української музики через усю країну — від засновників її класичної традиції в XIX столітті до популярних пісень 1970-х. Він починається в Києві, де більшу частину життя прожив і працював Микола Лисенко, який народився 1842 року в Гриньках на Полтавщині. Він збирав народні пісні, поклав на музику чимало поезій Тараса Шевченка, написав опери «Наталка Полтавка» й «Тарас Бульба» та заснував музично-драматичну школу. Його київська квартира тепер музей, а в центрі міста стоїть Національна опера. Перший етап минає Канів, де похований Шевченко, а другий — самі Гриньки.\n\nПолтава — місто Івана Котляревського, чия п'єса «Наталка Полтавка» 1819 року стала основою опери Лисенка. У Кропивницькому, колишньому Єлисаветграді, Марко Кропивницький 1882 року заснував першу професійну українську театральну трупу; її акторів пам'ятають як корифеїв української сцени. У цьому ж місті народився піаніст Генріх Нейгауз.\n\nНа Поділлі маршрут виходить до Тульчина, де від 1908 року викладав музику Микола Леонтович. Його хорову обробку щедрівки «Щедрик» уперше виконали в Києві в грудні 1916 року, а згодом вона облетіла світ як Carol of the Bells. Від Кам'янця-Подільського тур перетинає Дністер і входить на Буковину: у Кіцмані 1949 року народився Володимир Івасюк, а його пісні «Червона рута» й «Водограй», уперше виконані у вересні 1970 року, прославили його на весь Радянський Союз. Пам'ять про нього береже музей у Чернівцях.\n\nОстанні етапи належать Соломії Крушельницькій — співачці-сопрано, яка виступала на великих сценах Італії й була героїнею успішного відновлення «Мадам Баттерфляй» у Брешії 1904 року. Вона народилася в Білявинцях, виросла в Білій біля Тернополя, а оперний театр у Львові носить її ім'я. Глухів, батьківщина композиторів Дмитра Бортнянського й Максима Березовського, лежить біля північного кордону й до маршруту не входить.\n\nБільша частина шляху рівнинна; на Поділлі — глибокі річкові каньйони, а Буковина лежить біля підніжжя Карпат."
+  },
+  "legs": [
+    {
+      "from": "XUK0012",
+      "to": "UKKE",
+      "via": [
+        {
+          "name": {
+            "en": "Golden Gate, Kyiv",
+            "uk": "Золоті ворота, Київ"
+          },
+          "lat": 50.4483,
+          "lon": 30.5131,
+          "q": "Q1427503"
+        },
+        {
+          "name": {
+            "en": "National Opera of Ukraine, Kyiv",
+            "uk": "Національна опера України, Київ"
+          },
+          "lat": 50.4467,
+          "lon": 30.5125
+        },
+        {
+          "name": {
+            "en": "Lysenko house museum, Kyiv",
+            "uk": "Будинок-музей Миколи Лисенка, Київ"
+          },
+          "lat": 50.4396,
+          "lon": 30.5007
+        },
+        {
+          "name": {
+            "en": "Baikove Cemetery, Kyiv",
+            "uk": "Байкове кладовище, Київ"
+          },
+          "lat": 50.4167,
+          "lon": 30.5058
+        },
+        {
+          "name": {
+            "en": "Trypillia",
+            "uk": "Трипілля"
+          },
+          "lat": 50.115,
+          "lon": 30.7764
+        },
+        {
+          "name": {
+            "en": "Taras Hill, Kaniv",
+            "uk": "Тарасова гора, Канів"
+          },
+          "lat": 49.7331,
+          "lon": 31.5147,
+          "q": "Q13365510"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Kyiv and Kaniv.** The tour begins over Kyiv. The National Opera of Ukraine, opened in 1901, stands in the centre near the Golden Gate; a few streets away is the apartment of Mykola Lysenko, now a museum, and he is buried at the Baikove cemetery. The route then follows the Dnieper south-east past the Trypillia bend and the Kaniv Reservoir to Kaniv. On Taras Hill above the river lies the grave of Taras Shevchenko, whose poems Lysenko set to music in a long cycle of songs and choral works.\n\n*Navigation:* the city centre is inside the Zhuliany control zone; in the real world fly it only with clearance, or view it from the western edge of the city. Then follow the right bank of the Dnieper south-east past Trypillia to Kaniv and on to Cherkasy. Cruise 2,000 ft, at least 1,500 ft over Kyiv. Cherkasy has a 2,500 m paved runway south-west of the city.",
+        "uk": "**Етап 1 — Київ і Канів.** Тур починається над Києвом. Національна опера України, відкрита 1901 року, стоїть у центрі біля Золотих воріт; за кілька кварталів від неї — квартира Миколи Лисенка, тепер музей, а поховали композитора на Байковому кладовищі. Далі маршрут іде вздовж Дніпра на південний схід повз Трипільську луку й Канівське водосховище до Канева. На Тарасовій горі над річкою лежить могила Тараса Шевченка, чиї поезії Лисенко поклав на музику в довгому циклі пісень і хорів.\n\n*Навігація:* центр міста лежить у зоні Жулян; у реальному світі пролітайте його лише з дозволу диспетчера або оглядайте з західного краю міста. Потім ідіть правим берегом Дніпра на південний схід повз Трипілля до Канева й далі до Черкас. Висота 2000 футів, над Києвом щонайменше 1500 футів. Черкаси мають бетонну смугу 2500 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "UKKE",
+      "to": "XUK000Q",
+      "via": [
+        {
+          "name": {
+            "en": "Hrynky, Lysenko's birthplace",
+            "uk": "Гриньки, батьківщина Лисенка"
+          },
+          "lat": 49.4581,
+          "lon": 33.0289
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Hrynky, Lysenko's birthplace.** From Cherkasy the route crosses the wide Kremenchuk Reservoir to the left bank. Beyond the water lies the village of Hrynky, where Mykola Lysenko was born in March 1842 into a family of the local gentry. He later studied at Kyiv University and the Leipzig Conservatory, and spent his life collecting and arranging the folk songs of this country. The leg then runs south over the fields to Kremenchuk on the Dnieper.\n\n*Navigation:* cross the reservoir east to its left bank and Hrynky, then turn south-south-east to Kremenchuk. Over the open water keep enough height to glide to shore: cruise 2,500 ft. Kremenchuk has a 1,586 m grass runway north-east of the city.",
+        "uk": "**Етап 2 — Гриньки, батьківщина Лисенка.** Від Черкас маршрут перетинає широке Кременчуцьке водосховище до лівого берега. За водою лежить село Гриньки, де в березні 1842 року в родині місцевої шляхти народився Микола Лисенко. Згодом він навчався в Київському університеті й Лейпцизькій консерваторії, а все життя збирав і обробляв народні пісні цього краю. Далі етап іде на південь над полями до Кременчука на Дніпрі.\n\n*Навігація:* перетніть водосховище на схід до лівого берега й Гриньок, тоді поверніть на південь-південний схід до Кременчука. Над відкритою водою тримайте висоту, з якої можна спланувати до берега: 2500 футів. Кременчук має ґрунтову смугу 1586 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "XUK000Q",
+      "to": "UKHP",
+      "via": [
+        {
+          "name": {
+            "en": "Round Square, Poltava",
+            "uk": "Кругла площа, Полтава"
+          },
+          "lat": 49.5896,
+          "lon": 34.5512
+        },
+        {
+          "name": {
+            "en": "Kotliarevsky estate museum, Poltava",
+            "uk": "Садиба Котляревського, Полтава"
+          },
+          "lat": 49.5925,
+          "lon": 34.5555
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Poltava of Kotliarevsky.** The route crosses the Left Bank north-east over the Vorskla to Poltava. On the hill above the old town, beside the Assumption Cathedral, stands the restored house of Ivan Kotliarevsky, the author of the Eneida and of the play Natalka Poltavka, first staged in Poltava in 1819. The play became the libretto of Lysenko's opera of the same name and remains one of the best-loved works of the Ukrainian stage. The city's white Round Square with its column is easy to pick out from the air.\n\n*Navigation:* fly north-east across the Vorskla to the Round Square and the old centre of Poltava, then turn west to the airport. Cruise 2,000 ft, at least 1,500 ft over the city; Poltava air base lies north-west of the centre. Poltava has a 2,541 m paved runway south-west of the city.",
+        "uk": "**Етап 3 — Полтава Котляревського.** Маршрут перетинає Лівобережжя на північний схід через Ворсклу до Полтави. На горі над старим містом, біля Успенського собору, стоїть відновлена садиба Івана Котляревського — автора «Енеїди» й п'єси «Наталка Полтавка», яку вперше поставили в Полтаві 1819 року. П'єса стала лібрето однойменної опери Лисенка й досі належить до найулюбленіших творів української сцени. Білу Круглу площу з колоною в центрі міста легко розгледіти з повітря.\n\n*Навігація:* летіть на північний схід через Ворсклу до Круглої площі й старого центру Полтави, потім поверніть на захід до аеропорту. Висота 2000 футів, над містом щонайменше 1500 футів; на північний захід від центру лежить військовий аеродром. Полтава має бетонну смугу 2541 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "UKHP",
+      "to": "XUK0008",
+      "via": [
+        {
+          "name": {
+            "en": "Kremenchuk dam",
+            "uk": "Кременчуцька ГЕС"
+          },
+          "lat": 49.0775,
+          "lon": 33.2506,
+          "q": "Q3379438"
+        },
+        {
+          "name": {
+            "en": "Kropyvnytskyi Music and Drama Theatre",
+            "uk": "Кропивницький музично-драматичний театр"
+          },
+          "lat": 48.5106,
+          "lon": 32.2633
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — To the theatre town of Kropyvnytskyi.** The route runs south-west over the Left Bank and crosses the Dnieper on the Kremenchuk dam, then continues over the steppe to Kropyvnytskyi on the Inhul. In 1882 Marko Kropyvnytskyi founded in this town, then called Yelysavethrad, the first professional Ukrainian theatre company. Its actors and writers, among them Mykola Sadovsky, Panas Saksahansky, Ivan Karpenko-Karyi and Maria Zankovetska, are remembered as the corypheuses of the Ukrainian stage, and museums in the city keep their memory. The city has borne Kropyvnytskyi's name since 2016.\n\n*Navigation:* fly south-west to the dam at Svitlovodsk, then on over the steppe to Kropyvnytskyi. Cruise 2,500 ft, at least 1,500 ft over the city. Kropyvnytskyi has a 1,600 m grass runway; expect flight academy training traffic.",
+        "uk": "**Етап 4 — До театрального Кропивницького.** Маршрут іде на південний захід Лівобережжям, перетинає Дніпро над греблею Кременчуцької ГЕС і далі степом летить до Кропивницького над Інгулом. 1882 року Марко Кропивницький заснував у цьому місті, тоді Єлисаветграді, першу професійну українську театральну трупу. Її акторів і драматургів — серед них Микола Садовський, Панас Саксаганський, Іван Карпенко-Карий і Марія Заньковецька — пам'ятають як корифеїв української сцени, і міські музеї бережуть пам'ять про них. Від 2016 року місто носить ім'я Кропивницького.\n\n*Навігація:* летіть на південний захід до греблі біля Світловодська, потім далі степом до Кропивницького. Висота 2500 футів, над містом щонайменше 1500 футів. Кропивницький має ґрунтову смугу 1600 м; очікуйте навчальні польоти льотної академії."
+      }
+    },
+    {
+      "from": "XUK0008",
+      "to": "XUK0011",
+      "via": [
+        {
+          "name": {
+            "en": "Synyukha river",
+            "uk": "Річка Синюха"
+          },
+          "lat": 48.66,
+          "lon": 30.8
+        },
+        {
+          "name": {
+            "en": "Sofiyivka Park, Uman",
+            "uk": "Парк «Софіївка», Умань"
+          },
+          "lat": 48.7628,
+          "lon": 30.2228
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Across the steppe to Uman.** A leg of open country west from Kropyvnytskyi: wide fields, shelter belts and small rivers cut into the granite of the Ukrainian Shield. The route crosses the Synyukha, which winds between rocky banks, and reaches Uman. On its northern edge lies Sofiyivka, a landscape park laid out at the end of the 18th century for Count Stanisław Potocki, with ponds, grottoes, waterfalls and granite rocks. The park is easy to see from the air as a dark green patch beside the city.\n\n*Navigation:* fly west over the fields to the Synyukha, then west-north-west to Uman, passing the park on the north side of the city. Cruise 2,500 ft. Uman air base has a 2,498 m paved runway north of the city; treat it as a military field.",
+        "uk": "**Етап 5 — Степом до Умані.** Етап відкритою місцевістю на захід від Кропивницького: широкі поля, лісосмуги й невеликі річки, що врізаються в граніти Українського щита. Маршрут перетинає Синюху, яка петляє між скелястими берегами, і виходить до Умані. На північній околиці міста лежить «Софіївка» — ландшафтний парк, закладений наприкінці XVIII століття для графа Станіслава Потоцького, зі ставками, гротами, водоспадами й гранітними брилами. З повітря парк добре видно темно-зеленою плямою біля міста.\n\n*Навігація:* летіть на захід над полями до Синюхи, потім на захід-північний захід до Умані, минаючи парк із північного боку міста. Висота 2500 футів. Аеродром Умань має бетонну смугу 2498 м на північ від міста; поводьтеся тут як на військовому аеродромі."
+      }
+    },
+    {
+      "from": "XUK0011",
+      "to": "UKWW",
+      "via": [
+        {
+          "name": {
+            "en": "Tulchyn, Potocki Palace",
+            "uk": "Тульчин, палац Потоцьких"
+          },
+          "lat": 48.6744,
+          "lon": 28.8497
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Leontovych's Tulchyn.** West of Uman the route crosses the uplands of eastern Podillia to Tulchyn, a town dominated by the large classical palace of the Potocki family. From 1908 Mykola Leontovych taught music at the diocesan school for girls here, and he founded the town's first music school in 1919. In these years he worked on his choral arrangements of folk songs, among them Shchedryk, first sung by the Kyiv University choir in December 1916 and known in English as Carol of the Bells. His apartment in Tulchyn is a museum. The leg then turns north to Vinnytsia on the Southern Buh.\n\n*Navigation:* fly west-south-west over the fields to Tulchyn, then north-north-west to Vinnytsia. Cruise 2,500 ft, at least 1,500 ft over the towns. Vinnytsia has a 2,501 m paved runway north-east of the city.",
+        "uk": "**Етап 6 — Тульчин Леонтовича.** На захід від Умані маршрут перетинає височини східного Поділля до Тульчина — міста, над яким панує великий класицистичний палац Потоцьких. Від 1908 року Микола Леонтович викладав тут музику в єпархіальному жіночому училищі, а 1919 року заснував у місті першу музичну школу. У ці роки він працював над хоровими обробками народних пісень, серед них «Щедрик», який уперше проспівав хор Київського університету в грудні 1916 року і який англійською знають як Carol of the Bells. Його тульчинська квартира тепер музей. Далі етап повертає на північ до Вінниці над Південним Бугом.\n\n*Навігація:* летіть на захід-південний захід над полями до Тульчина, тоді на північ-північний захід до Вінниці. Висота 2500 футів, над містами щонайменше 1500 футів. Вінниця має бетонну смугу 2501 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "UKWW",
+      "to": "XUK001Q",
+      "via": [
+        {
+          "name": {
+            "en": "Bar",
+            "uk": "Бар"
+          },
+          "lat": 49.077,
+          "lon": 27.683
+        },
+        {
+          "name": {
+            "en": "Kamianets-Podilskyi Castle",
+            "uk": "Кам'янець-Подільська фортеця"
+          },
+          "lat": 48.6733,
+          "lon": 26.5625,
+          "q": "Q2375603"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Across Podillia to Kamianets.** A leg across the heart of Podillia, the land of many of the folk songs that Leontovych and Lysenko arranged. The route runs south-west over rolling fields and orchards to Bar on the Riv, an old fortress town, and on towards the Dniester. Near Kamianets-Podilskyi the rivers cut deep canyons into the limestone. The old town stands on a rocky island in a loop of the Smotrych, and its castle guards the old bridge across the gorge, one of the most striking sights in Ukraine from the air.\n\n*Navigation:* fly south-west to Bar, then on to Kamianets-Podilskyi; circle the canyon at a safe height before landing. Cruise 2,500 ft. Kamianets-Podilskyi has a 672 m grass runway north-east of the town: plan a short-field landing.",
+        "uk": "**Етап 7 — Поділлям до Кам'янця.** Етап через серце Поділля — краю, звідки походить чимало народних пісень, які обробляли Леонтович і Лисенко. Маршрут іде на південний захід над хвилястими полями й садами до Бара над Ровом, давнього міста-фортеці, і далі в бік Дністра. Біля Кам'янця-Подільського річки врізаються глибокими каньйонами у вапняк. Старе місто стоїть на скелястому острові в петлі Смотрича, а фортеця охороняє давній міст через ущелину — одне з найвражаючих видовищ України з повітря.\n\n*Навігація:* летіть на південний захід до Бара, потім до Кам'янця-Подільського; перед посадкою облетіть каньйон на безпечній висоті. Висота 2500 футів. Кам'янець-Подільський має ґрунтову смугу 672 м на північний схід від міста: плануйте посадку на коротку смугу."
+      }
+    },
+    {
+      "from": "XUK001Q",
+      "to": "UKLN",
+      "via": [
+        {
+          "name": {
+            "en": "Kitsman, Ivasiuk's birthplace",
+            "uk": "Кіцмань, батьківщина Івасюка"
+          },
+          "lat": 48.4411,
+          "lon": 25.7669
+        },
+        {
+          "name": {
+            "en": "Theatre Square, Chernivtsi",
+            "uk": "Театральна площа, Чернівці"
+          },
+          "lat": 48.2925,
+          "lon": 25.9347
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Kitsman and Chernivtsi.** South of Kamianets the route crosses the Dniester canyon, where the river winds between high wooded banks, into Bukovyna. Kitsman, a small town among the hills, is where Volodymyr Ivasiuk was born in March 1949; a monument to him stands in the town. The leg ends at Chernivtsi on the Prut. On Theatre Square stands the ornate theatre building of 1905 by the Viennese architects Fellner and Helmer, and in the city a museum is devoted to Ivasiuk, whose songs Chervona Ruta and Vodohrai were first performed in September 1970. Khotyn fortress lies a few miles east of the route, on the Dniester.\n\n*Navigation:* fly south-west across the Dniester to Kitsman, then south-east to Chernivtsi. Cruise 2,500 ft, at least 1,500 ft over the city. Chernivtsi has a 2,217 m paved runway south-east of the centre; the Romanian border is about 12 NM south.",
+        "uk": "**Етап 8 — Кіцмань і Чернівці.** На південь від Кам'янця маршрут перетинає каньйон Дністра, де річка петляє між високими лісистими берегами, і входить на Буковину. У Кіцмані, невеликому місті серед пагорбів, у березні 1949 року народився Володимир Івасюк; у місті йому стоїть пам'ятник. Етап завершується в Чернівцях над Прутом. На Театральній площі стоїть пишна будівля театру 1905 року віденських архітекторів Фельнера й Гельмера, а в місті працює музей Івасюка, чиї пісні «Червона рута» й «Водограй» уперше прозвучали у вересні 1970 року. Хотинська фортеця лежить за кілька кілометрів на схід від маршруту, над Дністром.\n\n*Навігація:* летіть на південний захід через Дністер до Кіцманя, потім на південний схід до Чернівців. Висота 2500 футів, над містом щонайменше 1500 футів. Чернівці мають бетонну смугу 2217 м на південний схід від центру; кордон із Румунією приблизно за 12 миль на південь."
+      }
+    },
+    {
+      "from": "UKLN",
+      "to": "UKLT",
+      "via": [
+        {
+          "name": {
+            "en": "Buchach",
+            "uk": "Бучач"
+          },
+          "lat": 49.0647,
+          "lon": 25.3872
+        },
+        {
+          "name": {
+            "en": "Biliavyntsi, Krushelnytska's birthplace",
+            "uk": "Білявинці, батьківщина Крушельницької"
+          },
+          "lat": 49.1503,
+          "lon": 25.3672
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Biliavyntsi, Krushelnytska's birthplace.** From Chernivtsi the route heads north-west, crosses the Dniester canyon again and continues over the plateau of western Podillia, cut by the deep valleys of its left-bank tributaries. Near Buchach lies the village of Biliavyntsi, where the soprano Solomiia Krushelnytska was born in 1872, the daughter of a priest. Beyond it the route crosses the Seret basin to Ternopil.\n\n*Navigation:* fly north-west across the Dniester, over Buchach to Biliavyntsi just north of it, then north-east to Ternopil. Cruise 2,500 ft. Ternopil has a 2,009 m paved runway south-east of the city; the large Ternopil pond lies on the west side of the centre.",
+        "uk": "**Етап 9 — Білявинці, батьківщина Крушельницької.** Від Чернівців маршрут іде на північний захід, знову перетинає каньйон Дністра й летить над плато західного Поділля, порізаним глибокими долинами лівих приток. Біля Бучача лежить село Білявинці, де 1872 року в родині священника народилася співачка-сопрано Соломія Крушельницька. Далі маршрут перетинає басейн Серету до Тернополя.\n\n*Навігація:* летіть на північний захід через Дністер, над Бучачем до Білявинців трохи північніше, потім на північний схід до Тернополя. Висота 2500 футів. Тернопіль має бетонну смугу 2009 м на південний схід від міста; великий Тернопільський став лежить на західному боці центру."
+      }
+    },
+    {
+      "from": "UKLT",
+      "to": "UKLL",
+      "via": [
+        {
+          "name": {
+            "en": "Krushelnytska museum, Bila",
+            "uk": "Музей Крушельницької, Біла"
+          },
+          "lat": 49.5805,
+          "lon": 25.5741
+        },
+        {
+          "name": {
+            "en": "Zolochiv Castle",
+            "uk": "Золочівський замок"
+          },
+          "lat": 49.802,
+          "lon": 24.9062,
+          "q": "Q2971093"
+        },
+        {
+          "name": {
+            "en": "Lviv Opera House",
+            "uk": "Львівський оперний театр"
+          },
+          "lat": 49.8441,
+          "lon": 24.0262
+        },
+        {
+          "name": {
+            "en": "Krushelnytska memorial museum, Lviv",
+            "uk": "Меморіальний музей Соломії Крушельницької, Львів"
+          },
+          "lat": 49.8368,
+          "lon": 24.0198
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Bila, Zolochiv and the Lviv Opera.** Just north-west of Ternopil lies the village of Bila, where Krushelnytska spent her childhood; the family house is now a memorial museum. The route continues west over the Podillia uplands and the Voroniaky ridge to Zolochiv and its 17th-century castle, and on to Lviv. Krushelnytska made her debut at the Lviv opera in 1893, sang at La Scala and on other great stages, and returned to Lviv, where she taught at the conservatory and died in 1952. The opera house of 1900 on Svobody Avenue now bears her name, and her apartment nearby is a museum.\n\n*Navigation:* fly north-west to Bila, then west over the hills to Zolochiv and on to Lviv; see the opera from the edge of the city before joining for the airport. Cruise 2,500 ft, at least 1,500 ft over Lviv. Lviv has a 3,305 m paved runway south-west of the city.",
+        "uk": "**Етап 10 — Біла, Золочів і Львівська опера.** Одразу на північний захід від Тернополя лежить село Біла, де минуло дитинство Крушельницької; родинний будинок тепер меморіальний музей. Маршрут веде далі на захід над Подільською височиною й Вороняками до Золочева з його замком XVII століття і далі до Львова. Крушельницька дебютувала у львівській опері 1893 року, співала в «Ла Скала» та на інших великих сценах, а потім повернулася до Львова, де викладала в консерваторії й померла 1952 року. Оперний театр 1900 року на проспекті Свободи тепер носить її ім'я, а її квартира неподалік — музей.\n\n*Навігація:* летіть на північний захід до Білої, потім на захід пагорбами до Золочева й далі до Львова; огляньте оперу з краю міста, перш ніж заходити на аеропорт. Висота 2500 футів, над Львовом щонайменше 1500 футів. Львів має бетонну смугу 3305 м на південний захід від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mykola_Lysenko",
+    "https://en.wikipedia.org/wiki/Ivan_Kotliarevsky",
+    "https://en.wikipedia.org/wiki/Marko_Kropyvnytskyi",
+    "https://en.wikipedia.org/wiki/Mykola_Leontovych",
+    "https://en.wikipedia.org/wiki/Shchedryk_(song)",
+    "https://en.wikipedia.org/wiki/Volodymyr_Ivasyuk",
+    "https://en.wikipedia.org/wiki/Solomiya_Krushelnytska",
+    "https://en.wikipedia.org/wiki/Lviv_Theatre_of_Opera_and_Ballet",
+    "https://en.wikipedia.org/wiki/Chernivtsi_Regional_Music_and_Drama_Theatre",
+    "https://www.kuladig.de/Objektansicht/KLD-343716"
+  ]
+}

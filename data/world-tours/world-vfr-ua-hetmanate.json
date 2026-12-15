@@ -1,0 +1,266 @@
+{
+  "id": "world-vfr-ua-hetmanate",
+  "countries": ["UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Hetmanate: From Baturyn to Chyhyryn",
+    "uk": "Гетьманщина: від Батурина до Чигирина"
+  },
+  "summary": {
+    "en": "Eight legs in a loop from Chaika near Kyiv through the lands of the Cossack Hetmanate: Kozelets and Chernihiv, the hetmans' capital at Baturyn, Hadiach and the Poltava battlefield, Chyhyryn and Subotiv, Korsun and Bila Tserkva.",
+    "uk": "Вісім етапів колом від Чайки під Києвом землями козацької Гетьманщини: Козелець і Чернігів, гетьманська столиця Батурин, Гадяч і поле Полтавської битви, Чигирин і Суботів, Корсунь і Біла Церква."
+  },
+  "story": {
+    "en": "The Cossack Hetmanate grew out of the rising led by Bohdan Khmelnytsky in 1648 and lasted, in one form or another, until the office of hetman was abolished in 1764. This loop links the towns where its history was made: capitals, battlefields, regimental towns and the churches the Cossack officers built in the style now called Cossack Baroque.\n\nFrom Chaika the route crosses the Dnieper north of Kyiv to Kozelets, where the Rozumovsky family raised a large cathedral in the 1750s, and to Chernihiv, a regimental town of the Hetmanate. The second leg passes Sedniv, the estate of the Lyzohub family of Cossack officers, and reaches Baturyn on the Seym, the hetmans' capital from 1669 until it was destroyed in 1708 and again under Kyrylo Rozumovsky, the last hetman. Its citadel has been rebuilt as a museum, and the classical palace of Rozumovsky stands nearby.\n\nThe longest leg runs south across the Left Bank to Hadiach, where the treaty of 1658 with the Polish-Lithuanian Commonwealth was signed, past Dykanka, the Kochubey estate, to the field of the Battle of Poltava of 1709. The beaten Swedish army and Hetman Ivan Mazepa retreated down the Vorskla to Perevolochna on the Dnieper; the next leg follows that valley towards Kremenchuk.\n\nOn the Right Bank lies Chyhyryn, Khmelnytsky's capital, with Subotiv, his family seat, and the forest of Kholodnyi Yar. The loop turns north to Cherkasy, then to Korsun on the Ros, where the Cossacks won a battle in 1648, and along the river to Bila Tserkva, known for the treaty of 1651. The last leg closes the loop past Vasylkiv. Pereiaslav and Trypillia lie a little east of the route, and the Zaporozhian Sich on the island of Khortytsia far downstream; they are left out of this tour and mentioned only in the briefings.\n\nThe country is mostly flat: wide river valleys, fields and forest, with steep banks above the Dnieper. The tour is best flown from May to October.",
+    "uk": "Козацька Гетьманщина постала з повстання, яке 1648 року підняв Богдан Хмельницький, і в тій чи іншій формі проіснувала до скасування гетьманства 1764 року. Це коло поєднує міста, де творилася її історія: столиці, поля битв, полкові міста й храми, які зводила козацька старшина у стилі, що його тепер називають козацьким бароко.\n\nВід Чайки маршрут перетинає Дніпро на північ від Києва до Козельця, де родина Розумовських у 1750-х роках звела великий собор, і до Чернігова, полкового міста Гетьманщини. Другий етап минає Седнів, маєток старшинського роду Лизогубів, і виходить до Батурина над Сеймом — гетьманської столиці з 1669 року до знищення 1708 року, а згодом знову за останнього гетьмана Кирила Розумовського. Цитадель відбудовано як музей, а поруч стоїть класицистичний палац Розумовського.\n\nНайдовший етап іде на південь Лівобережжям до Гадяча, де 1658 року підписали договір із Річчю Посполитою, повз Диканьку, маєток Кочубеїв, до поля Полтавської битви 1709 року. Розбите шведське військо й гетьман Іван Мазепа відступали долиною Ворскли до Переволочної над Дніпром; наступний етап іде цією долиною в бік Кременчука.\n\nНа Правобережжі лежить Чигирин, столиця Хмельницького, а поруч Суботів, його родове гніздо, і ліси Холодного Яру. Далі коло повертає на північ до Черкас, потім до Корсуня над Россю, де козаки 1648 року здобули перемогу, і вздовж річки до Білої Церкви, відомої договором 1651 року. Останній етап замикає коло повз Васильків. Переяслав і Трипілля лежать трохи на схід від маршруту, а Запорозька Січ на Хортиці — далеко вниз по Дніпру; їх у тур не включено, вони згадані лише в брифінгах.\n\nКрай здебільшого рівнинний: широкі річкові долини, поля й ліси, круті береги над Дніпром. Найкраще летіти з травня по жовтень."
+  },
+  "legs": [
+    {
+      "from": "XUK0012",
+      "to": "XUK000U",
+      "via": [
+        {
+          "name": {
+            "en": "Vyshhorod",
+            "uk": "Вишгород"
+          },
+          "lat": 50.584,
+          "lon": 30.489
+        },
+        {
+          "name": {
+            "en": "Kyiv Hydroelectric Power Plant",
+            "uk": "Київська ГЕС"
+          },
+          "lat": 50.5888,
+          "lon": 30.5119,
+          "q": "Q3443779"
+        },
+        {
+          "name": {
+            "en": "Nativity Cathedral, Kozelets",
+            "uk": "Собор Різдва Богородиці, Козелець"
+          },
+          "lat": 50.9128,
+          "lon": 31.1162
+        },
+        {
+          "name": {
+            "en": "Catherine's Church, Chernihiv",
+            "uk": "Катерининська церква, Чернігів"
+          },
+          "lat": 51.4871,
+          "lon": 31.3054,
+          "q": "Q2062732"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Vyshhorod, Kozelets and Chernihiv.** From Chaika the route runs north-east past the edge of Kyiv to Vyshhorod, an old town on the high right bank of the Dnieper beside the dam of the Kyiv Reservoir. Beyond the river it crosses the forests and meadows of the Desna to Kozelets, a regimental town of the Hetmanate. Its five-domed Nativity Cathedral was built in the 1750s and 1760s with money from the Rozumovsky family and is one of the largest Cossack Baroque churches. The leg ends at Chernihiv, where Catherine's Church on the high bank of the Desna is linked by tradition with the Lyzohub family of Cossack officers.\n\n*Navigation:* keep north of the Zhuliany control zone, cross the Dnieper at the Kyiv dam and follow the Kyiv–Chernihiv highway north-east. Do not stray north over the Kyiv Reservoir: the Chornobyl exclusion zone lies beyond it. Cruise 2,000 ft, at least 1,500 ft above the towns. Chernihiv air base has a 2,492 m paved runway north of the city.",
+        "uk": "**Етап 1 — Вишгород, Козелець і Чернігів.** Від Чайки маршрут іде на північний схід повз околиці Києва до Вишгорода — давнього міста на високому правому березі Дніпра біля греблі Київського водосховища. За річкою він перетинає ліси й луки Подесення до Козельця, полкового міста Гетьманщини. П'ятибанний собор Різдва Богородиці збудовано в 1750–1760-х роках коштом родини Розумовських; це один із найбільших храмів козацького бароко. Етап завершується в Чернігові, де Катерининську церкву на високому березі Десни переказ пов'язує з родом старшини Лизогубів.\n\n*Навігація:* тримайтеся на північ від зони Жулян, перетніть Дніпро біля Київської ГЕС і йдіть уздовж траси Київ — Чернігів на північний схід. Не відхиляйтеся на північ над Київським водосховищем: за ним лежить Чорнобильська зона відчуження. Висота 2000 футів, над містами щонайменше 1500 футів. Аеродром Чернігів має бетонну смугу 2492 м на північ від міста."
+      }
+    },
+    {
+      "from": "XUK000U",
+      "to": "XUK0010",
+      "via": [
+        {
+          "name": {
+            "en": "Sedniv",
+            "uk": "Седнів"
+          },
+          "lat": 51.6433,
+          "lon": 31.5689
+        },
+        {
+          "name": {
+            "en": "Baturyn citadel",
+            "uk": "Цитадель Батурина"
+          },
+          "lat": 51.339,
+          "lon": 32.88
+        },
+        {
+          "name": {
+            "en": "Rozumovsky Palace, Baturyn",
+            "uk": "Палац Розумовського, Батурин"
+          },
+          "lat": 51.3345,
+          "lon": 32.8938
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Sedniv and Baturyn.** North-east of Chernihiv the Snov river winds past Sedniv, a village on a high bank where the Lyzohub family of Cossack officers had their estate; their house and an 18th-century church survive. The route then crosses a wide country of fields and pine forest to the Seym and Baturyn, the capital of the hetmans from 1669. In November 1708, after Hetman Ivan Mazepa had gone over to the Swedish king, the town was taken and destroyed by the tsar's troops. Baturyn rose again as the residence of Kyrylo Rozumovsky, the last hetman. The wooden citadel has been rebuilt as a museum, and his classical palace from the turn of the 19th century stands on the edge of the town.\n\n*Navigation:* head north-east to Sedniv on the Snov, then east-south-east across the forests to the Seym valley and Baturyn, passing the citadel above the river and then the palace on the south-eastern edge of the town. Cruise 2,000 ft. Konotop air base, 12 NM beyond Baturyn, has a 1,997 m paved runway; keep well clear of the Russian border, some 40–50 NM to the north-east.",
+        "uk": "**Етап 2 — Седнів і Батурин.** На північний схід від Чернігова річка Снов петляє повз Седнів — село на високому березі, де мав маєток старшинський рід Лизогубів; їхній будинок і церква XVIII століття збереглися. Далі маршрут перетинає широкий край полів і соснових лісів до Сейму й Батурина, гетьманської столиці від 1669 року. У листопаді 1708 року, після того як гетьман Іван Мазепа перейшов на бік шведського короля, місто взяли й знищили царські війська. Батурин відродився як резиденція Кирила Розумовського, останнього гетьмана. Дерев'яну цитадель відбудовано як музей, а його класицистичний палац межі XVIII–XIX століть стоїть на краю міста.\n\n*Навігація:* ідіть на північний схід до Седнева над Сновом, тоді на схід-південний схід лісами до долини Сейму й Батурина, повз цитадель над річкою, а потім палац на південно-східному краю міста. Висота 2000 футів. Аеродром Конотоп за 12 миль від Батурина має бетонну смугу 1997 м; тримайтеся подалі від кордону з Росією, що лежить за 40–50 миль на північний схід."
+      }
+    },
+    {
+      "from": "XUK0010",
+      "to": "UKHP",
+      "via": [
+        {
+          "name": {
+            "en": "Hadiach",
+            "uk": "Гадяч"
+          },
+          "lat": 50.3667,
+          "lon": 34
+        },
+        {
+          "name": {
+            "en": "Dykanka",
+            "uk": "Диканька"
+          },
+          "lat": 49.8206,
+          "lon": 34.5297
+        },
+        {
+          "name": {
+            "en": "Poltava battlefield",
+            "uk": "Поле Полтавської битви"
+          },
+          "lat": 49.6314,
+          "lon": 34.5528
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Hadiach, Dykanka and the Poltava battlefield.** The longest leg of the tour crosses the Left Bank southwards. Hadiach lies on the Psel; in 1658 Hetman Ivan Vyhovsky signed here the Treaty of Hadiach with the Polish-Lithuanian Commonwealth. Further south, Dykanka was the estate of the Kochubey family, and Nikolai Gogol later set his first book of stories there. North of Poltava the leg reaches the field of the battle of June 1709, where the army of Peter I defeated the Swedish army of Charles XII. A museum, monuments and the common grave of the fallen stand on the field.\n\n*Navigation:* fly south across the Sula and the Psel to Hadiach, then south-south-east over the fields to Dykanka and the battlefield on the northern edge of Poltava. Cruise 2,500 ft, at least 1,500 ft over the towns. Poltava air base lies just west of the battlefield; join for Poltava's 2,541 m paved runway south-west of the city.",
+        "uk": "**Етап 3 — Гадяч, Диканька й поле Полтавської битви.** Найдовший етап туру перетинає Лівобережжя на південь. Гадяч стоїть над Пслом; 1658 року гетьман Іван Виговський підписав тут Гадяцький договір із Річчю Посполитою. Південніше лежить Диканька, маєток Кочубеїв, де згодом Микола Гоголь розгорнув дію своєї першої книжки повістей. На північ від Полтави етап виходить до поля битви червня 1709 року, де армія Петра I розбила шведське військо Карла XII. На полі стоять музей, пам'ятники й братська могила полеглих.\n\n*Навігація:* летіть на південь через Сулу й Псел до Гадяча, тоді на південь-південний схід над полями до Диканьки й поля битви на північній околиці Полтави. Висота 2500 футів, над містами щонайменше 1500 футів. Відразу на захід від поля битви лежить військовий аеродром Полтава; заходьте на цивільний аеропорт Полтава з бетонною смугою 2541 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "UKHP",
+      "to": "XUK000Q",
+      "via": [
+        {
+          "name": {
+            "en": "Kobeliaky on the Vorskla",
+            "uk": "Кобеляки над Ворсклою"
+          },
+          "lat": 49.1333,
+          "lon": 34.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Down the Vorskla to the Dnieper.** After the battle the Swedish army and Hetman Mazepa retreated south along the Vorskla, and this leg follows the same valley. The river winds through meadows and oak woods past Kobeliaky. Further down, at Perevolochna near the mouth of the Vorskla, some 15 NM south of this route, the remains of the Swedish army surrendered on 1 July 1709, while Charles XII and Mazepa crossed the Dnieper and escaped to Ottoman Bender. The route then turns west along the wide Dnieper to Kremenchuk. North of Poltava lies Opishnia, a village of potters, a little off this route.\n\n*Navigation:* follow the Vorskla south-south-west to Kobeliaky, then turn west along the left bank of the Dnieper to Kremenchuk. Cruise 2,000 ft. Kremenchuk has a 1,586 m grass runway; the city lies south-west of the field, so keep at least 1,500 ft above it.",
+        "uk": "**Етап 4 — Долиною Ворскли до Дніпра.** Після битви шведське військо й гетьман Мазепа відступали на південь уздовж Ворскли, і цей етап іде тією ж долиною. Річка в'ється луками й дібровами повз Кобеляки. Нижче, біля Переволочної в гирлі Ворскли, миль за 15 на південь від маршруту, 1 липня 1709 року рештки шведської армії склали зброю, а Карл XII і Мазепа переправилися через Дніпро й подалися до османських Бендер. Далі маршрут повертає на захід уздовж широкого Дніпра до Кременчука. На північ від Полтави, трохи осторонь маршруту, лежить Опішня — село гончарів.\n\n*Навігація:* ідіть уздовж Ворскли на південь-південний захід до Кобеляк, тоді поверніть на захід лівим берегом Дніпра до Кременчука. Висота 2000 футів. Кременчук має ґрунтову смугу 1586 м; місто лежить на південний захід від аеродрому, тож тримайтеся над ним щонайменше 1500 футів."
+      }
+    },
+    {
+      "from": "XUK000Q",
+      "to": "UKKE",
+      "via": [
+        {
+          "name": {
+            "en": "Bohdan's Hill, Chyhyryn",
+            "uk": "Богданова гора, Чигирин"
+          },
+          "lat": 49.0772,
+          "lon": 32.6492
+        },
+        {
+          "name": {
+            "en": "Subotiv",
+            "uk": "Суботів"
+          },
+          "lat": 49.0961,
+          "lon": 32.5556
+        },
+        {
+          "name": {
+            "en": "Motronynskyi Monastery, Kholodnyi Yar",
+            "uk": "Мотронинський монастир, Холодний Яр"
+          },
+          "lat": 49.1539,
+          "lon": 32.2556
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Chyhyryn, Subotiv and Kholodnyi Yar.** Across the Kremenchuk dam the route enters the Right Bank. Chyhyryn on the Tiasmyn was Bohdan Khmelnytsky's capital; on Bohdan's Hill above the town stand a monument to the hetman and the rebuilt bastion of the old castle. A few miles upstream, Subotiv was the family seat of the Khmelnytskys; the stone St Elijah Church he built in 1653 still stands, and by tradition he was buried there. West of Chyhyryn the land rises into the oak forests of Kholodnyi Yar, with the Motronynskyi Holy Trinity Monastery, linked with the Koliivshchyna rising of 1768.\n\n*Navigation:* cross the Dnieper at the Kremenchuk dam, follow the Tiasmyn valley to Chyhyryn and Subotiv, then the edge of the forest west to the monastery, and turn north to Cherkasy. Cruise 2,000 ft. Cherkasy has a 2,500 m paved runway south-west of the city, near the Kremenchuk Reservoir.",
+        "uk": "**Етап 5 — Чигирин, Суботів і Холодний Яр.** Через греблю Кременчуцької ГЕС маршрут переходить на Правобережжя. Чигирин над Тясмином був столицею Богдана Хмельницького; на Богдановій горі над містом стоять пам'ятник гетьманові й відбудований бастіон давнього замку. За кілька кілометрів угору річкою лежить Суботів, родове гніздо Хмельницьких; кам'яна Іллінська церква, яку гетьман звів 1653 року, стоїть досі, і за переказом там його й поховали. На захід від Чигирина земля піднімається до дібров Холодного Яру з Мотронинським Свято-Троїцьким монастирем, пов'язаним із Коліївщиною 1768 року.\n\n*Навігація:* перетніть Дніпро над греблею Кременчуцької ГЕС, ідіть долиною Тясмину до Чигирина й Суботова, потім краєм лісу на захід до монастиря, і поверніть на північ до Черкас. Висота 2000 футів. Черкаси мають бетонну смугу 2500 м на південний захід від міста, біля Кременчуцького водосховища."
+      }
+    },
+    {
+      "from": "UKKE",
+      "to": "XUK002Q",
+      "via": [
+        {
+          "name": {
+            "en": "Moshny hills",
+            "uk": "Мошногір'я"
+          },
+          "lat": 49.525,
+          "lon": 31.705
+        },
+        {
+          "name": {
+            "en": "Palace park, Korsun",
+            "uk": "Палацово-парковий ансамбль, Корсунь"
+          },
+          "lat": 49.4167,
+          "lon": 31.2617
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Moshny and Korsun.** A short leg west from Cherkasy over the wooded ridge of Moshnohiria, a line of forested hills north-west of the city. Beyond it the land opens into fields towards the Ros. Korsun stands where the river cuts through granite rocks and rapids. In May 1648 Khmelnytsky's Cossacks and their Crimean Tatar allies defeated the Polish crown army near the town, the second great victory of the rising after Zhovti Vody. Above the Ros stands a palace in a landscape park from the end of the 18th century, later owned by the Lopukhin family.\n\n*Navigation:* fly north-west over the Moshny hills, then west-south-west across the fields to the Ros at Korsun. Cruise 2,000 ft, at least 1,500 ft over the town. Korsun has a paved runway only 505 m long: plan a short-field landing and check the wind before the approach.",
+        "uk": "**Етап 6 — Мошни й Корсунь.** Короткий етап на захід від Черкас над лісистим пасмом Мошногір'я — смугою вкритих лісом пагорбів на північний захід від міста. За ним відкриваються поля до Росі. Корсунь стоїть там, де річка прорізає гранітні скелі й пороги. У травні 1648 року козаки Хмельницького разом із кримськими татарами розбили біля міста коронне військо — це була друга велика перемога повстання після Жовтих Вод. Над Россю стоїть палац у ландшафтному парку кінця XVIII століття, згодом власність Лопухіних.\n\n*Навігація:* летіть на північний захід над Мошногір'ям, потім на захід-південний захід полями до Росі біля Корсуня. Висота 2000 футів, над містом щонайменше 1500 футів. Смуга в Корсуні бетонна, завдовжки лише 505 м: плануйте посадку на коротку смугу й перевірте вітер перед заходом."
+      }
+    },
+    {
+      "from": "XUK002Q",
+      "to": "XUK000L",
+      "via": [
+        {
+          "name": {
+            "en": "Bohuslav on the Ros",
+            "uk": "Богуслав над Россю"
+          },
+          "lat": 49.5467,
+          "lon": 30.8728
+        },
+        {
+          "name": {
+            "en": "Oleksandriia Park, Bila Tserkva",
+            "uk": "Парк «Олександрія», Біла Церква"
+          },
+          "lat": 49.779,
+          "lon": 30.087
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Along the Ros to Bila Tserkva.** The Ros runs north-west between granite banks, and the route follows it upstream. Bohuslav was a Cossack town on the river; its granite cliffs and islands are clear from the air. Bila Tserkva gave its name to the treaty of 1651, signed after the defeat at Berestechko, which cut down the Hetmanate's territory and registered army. South-west of the centre lies Oleksandriia, one of the largest landscape parks in Ukraine, laid out for the Branicki family from the 1790s, with ponds, pavilions and colonnades among the trees.\n\n*Navigation:* follow the Ros upstream to Bohuslav and on to Bila Tserkva, passing the park on the south-west side of the city. Cruise 2,000 ft, at least 1,500 ft over the city. Bila Tserkva airfield has a 2,500 m paved runway on the western edge of the city.",
+        "uk": "**Етап 7 — Уздовж Росі до Білої Церкви.** Рось тече на північний захід між гранітними берегами, і маршрут іде нею вгору за течією. Богуслав був козацьким містом над річкою; його гранітні скелі й острови добре видно з повітря. Біла Церква дала назву договорові 1651 року, підписаному після поразки під Берестечком: він урізав територію Гетьманщини й козацький реєстр. На південний захід від центру лежить «Олександрія» — один із найбільших ландшафтних парків України, закладений для Браницьких від 1790-х років, зі ставками, павільйонами й колонадами серед дерев.\n\n*Навігація:* ідіть уздовж Росі вгору за течією до Богуслава й далі до Білої Церкви, минаючи парк із південно-західного боку міста. Висота 2000 футів, над містом щонайменше 1500 футів. Аеродром Біла Церква має бетонну смугу 2500 м на західній околиці міста."
+      }
+    },
+    {
+      "from": "XUK000L",
+      "to": "XUK0012",
+      "via": [
+        {
+          "name": {
+            "en": "Cathedral of Saints Anthony and Theodosius, Vasylkiv",
+            "uk": "Собор Антонія і Феодосія, Васильків"
+          },
+          "lat": 50.1797,
+          "lon": 30.3208
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Vasylkiv and back to Kyiv.** The last leg runs north over fields and woods to Vasylkiv on the Stuhna. Its Cathedral of Saints Anthony and Theodosius, built in the 1750s, is a fine example of Cossack Baroque with its pear-shaped domes. Two places of the Cossack age lie east of this leg, by the Dnieper: Trypillia, and further downstream Pereiaslav, where the council of January 1654 was held. Far to the south, on the island of Khortytsia, the Zaporozhian Sich had its first strongholds; it lies near the front line and is not part of this tour.\n\n*Navigation:* fly north to Vasylkiv, keeping west of the town and its military airfield, then north-north-west to Chaika. Stay clear of the Zhuliany control zone to the east. Cruise 2,000 ft. Chaika has a 1,249 m grass runway; expect sport and light aircraft traffic.",
+        "uk": "**Етап 8 — Васильків і повернення до Києва.** Останній етап іде на північ над полями й лісами до Василькова над Стугною. Собор Антонія і Феодосія, збудований у 1750-х роках, — гарний зразок козацького бароко з грушоподібними банями. На схід від цього етапу, над Дніпром, лежать два місця козацької доби: Трипілля, а нижче за течією — Переяслав, де в січні 1654 року відбулася рада. Далеко на півдні, на острові Хортиця, мала свої перші укріплення Запорозька Січ; це біля лінії фронту, тож до туру вона не входить.\n\n*Навігація:* летіть на північ до Василькова, тримаючись на захід від міста та його військового аеродрому, потім на північ-північний захід до Чайки. Тримайтеся подалі від зони Жулян на сході. Висота 2000 футів. Чайка має ґрунтову смугу 1249 м; очікуйте спортивні та легкі літаки."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cossack_Hetmanate",
+    "https://en.wikipedia.org/wiki/Baturyn",
+    "https://en.wikipedia.org/wiki/Treaty_of_Hadiach",
+    "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+    "https://en.wikipedia.org/wiki/Surrender_at_Perevolochna",
+    "https://en.wikipedia.org/wiki/Subotiv",
+    "https://en.wikipedia.org/wiki/Battle_of_Korsuń",
+    "https://en.wikipedia.org/wiki/Treaty_of_Bila_Tserkva",
+    "https://en.wikipedia.org/wiki/Oleksandriia_Park"
+  ]
+}

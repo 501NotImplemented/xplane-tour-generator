@@ -1,0 +1,173 @@
+{
+  "id": "world-vfr-it-south",
+  "countries": ["IT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Southern Italy: Monte Cassino, Pompeii, Amalfi and Matera",
+    "uk": "Південь Італії: Монте-Кассіно, Помпеї, Амальфі й Матера"
+  },
+  "summary": {
+    "en": "Five legs from Aquino under Monte Cassino to Lecce: the Volturno and Capua, the Royal Palace of Caserta, Pompeii beside Vesuvius, the Amalfi Coast, the temples of Paestum, the Sassi of Matera, Metaponto and Taranto, white Ostuni and baroque Lecce.",
+    "uk": "П'ять етапів від Акуїно під Монте-Кассіно до Лечче: Вольтурно й Капуя, Королівський палац у Казерті, Помпеї під Везувієм, Амальфітанське узбережжя, храми Пестума, Сассі Матери, Метапонт і Таранто, біле Остуні й барокове Лечче."
+  },
+  "story": {
+    "en": "This tour crosses the south of the Italian mainland from the Tyrrhenian to the heel of the boot, through four regions: Lazio, Campania, Basilicata and Apulia.\n\nIt starts at Aquino, below the hill of Monte Cassino. The abbey St Benedict founded there around 529 was destroyed by Allied bombers on 15 February 1944, during the months-long battle for the Gustav Line; Polish troops raised their flag over the ruins on 18 May 1944, and the rebuilt abbey was consecrated again in 1964. The route follows the Volturno to Capua and passes the Royal Palace of Caserta, built for the Bourbon kings of Naples to designs by Luigi Vanvitelli from 1752. In the same palace the surrender of the German forces in Italy was signed in April 1945.\n\nEast of Naples the route skirts Vesuvius. Its eruption of AD 79 buried Pompeii; its last eruption, in March 1944, destroyed dozens of B-25 bombers of the US 340th Bombardment Group parked on an airfield at its foot. Over the Lattari Mountains lie Positano and Amalfi, once a maritime republic, and the Gulf of Salerno, where the Allies landed in September 1943.\n\nBeyond Salerno stand the Greek Doric temples of Paestum, the charterhouse of Padula in the Vallo di Diano and, across the Apennines of Basilicata, the cave town of Matera, its Sassi a UNESCO site since 1993. On the Ionian shore the columns of the Tavole Palatine mark the Greek city of Metapontum, and Taranto keeps its Aragonese castle. In its harbour, on the night of 11 November 1940, British Swordfish torpedo bombers from the carrier HMS Illustrious crippled part of the Italian battle fleet. The last leg crosses the olive groves of Apulia to whitewashed Ostuni and Lecce, a city of carved honey-coloured baroque.\n\nThe Naples control zone, the military fields of Grazzanise, Gioia del Colle and Galatina, and the airports of Taranto and Brindisi all lie close to the route.",
+    "uk": "Цей тур перетинає південь материкової Італії від Тірренського моря до «підбора» чобота через чотири регіони: Лаціо, Кампанію, Базилікату й Апулію.\n\nВін починається в Акуїно, під пагорбом Монте-Кассіно. Абатство, яке святий Бенедикт заснував тут близько 529 року, 15 лютого 1944 року зруйнували бомбардувальники союзників під час багатомісячної битви за лінію Густава; 18 травня 1944 року польські війська підняли прапор над руїнами, а відбудоване абатство знову освятили 1964 року. Маршрут іде вздовж Вольтурно до Капуї й минає Королівський палац у Казерті, який від 1752 року будували для бурбонських королів Неаполя за проєктом Луїджі Ванвітеллі. У цьому палаці у квітні 1945 року підписали капітуляцію німецьких військ в Італії.\n\nНа схід від Неаполя маршрут обминає Везувій. Його виверження 79 року поховало Помпеї, а останнє, у березні 1944 року, знищило десятки бомбардувальників B-25 американської 340-ї бомбардувальної групи на аеродромі біля підніжжя вулкана. За горами Латтарі лежать Позітано й Амальфі, колись морська республіка, і Салернська затока, де у вересні 1943 року висадилися союзники.\n\nЗа Салерно стоять грецькі доричні храми Пестума, картузіанський монастир Падули в долині Валло-ді-Діано, а за Апеннінами Базилікати — печерне місто Матера, чиї Сассі від 1993 року внесено до списку ЮНЕСКО. На іонійському березі колони Таволе-Палатіне позначають грецьке місто Метапонт, а Таранто зберігає Арагонський замок. У його гавані в ніч на 12 листопада 1940 року британські торпедоносці «Свордфіш» з авіаносця «Ілластріос» вивели з ладу частину італійського лінійного флоту. Останній етап перетинає оливкові гаї Апулії до побіленого Остуні й Лечче — міста різьбленого бароко медового кольору.\n\nПоблизу маршруту лежать контрольована зона Неаполя, військові аеродроми Граццанізе, Джоя-дель-Колле й Галатина та аеропорти Таранто й Бриндізі."
+  },
+  "legs": [
+    {
+      "from": "LIAQ",
+      "to": "LIAU",
+      "via": [
+        {
+          "name": { "en": "Abbey of Monte Cassino", "uk": "Абатство Монте-Кассіно" },
+          "lat": 41.49,
+          "lon": 13.8139,
+          "q": "Q154372"
+        },
+        {
+          "name": { "en": "Sant'Angelo in Formis", "uk": "Сант'Анджело-ін-Форміс" },
+          "lat": 41.1182,
+          "lon": 14.2606,
+          "q": "Q3603264"
+        },
+        {
+          "name": { "en": "Capua Cathedral", "uk": "Собор Капуї" },
+          "lat": 41.109,
+          "lon": 14.2113,
+          "q": "Q950002"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Monte Cassino, the Volturno and Capua.** Right after take-off from Aquino the abbey of Monte Cassino appears on its hill to the east, white and rebuilt after its destruction in February 1944; the Polish war cemetery lies on the slope below it. The route then turns south-east down the Liri and Volturno lowlands. Sant'Angelo in Formis, a Romanesque basilica with 11th-century frescoes, stands on the slope of Monte Tifata above the Volturno, and the old town of Capua lies in a loop of the river with its cathedral.\n\n*Navigation:* climb out of Aquino and pass the abbey on its south side at 3,000 ft or more (the hill is 520 m), then follow the A1 motorway and the Volturno south-east to Sant'Angelo and Capua. Grazzanise military airfield lies just west of Capua: call its controllers. Capua has a 936 m grass runway.",
+        "uk": "**Етап 1 — Монте-Кассіно, Вольтурно й Капуя.** Одразу після зльоту з Акуїно на сході з'являється на своєму пагорбі абатство Монте-Кассіно — біле, відбудоване після руйнування в лютому 1944 року; на схилі під ним лежить польський військовий цвинтар. Далі маршрут повертає на південний схід низовинами Лірі й Вольтурно. Сант'Анджело-ін-Форміс — романська базиліка з фресками XI століття — стоїть на схилі гори Тіфата над Вольтурно, а старе місто Капуя лежить у петлі річки разом зі своїм собором.\n\n*Навігація:* наберіть висоту після Акуїно й пройдіть абатство з південного боку на висоті щонайменше 3000 футів (пагорб — 520 м), далі вздовж автостради A1 і Вольтурно на південний схід до Сант'Анджело й Капуї. Одразу на захід від Капуї — військовий аеродром Граццанізе: виходьте на зв'язок з його диспетчерами. У Капуї трав'яна смуга 936 м."
+      }
+    },
+    {
+      "from": "LIAU",
+      "to": "LIRI",
+      "via": [
+        {
+          "name": { "en": "Royal Palace of Caserta", "uk": "Королівський палац у Казерті" },
+          "lat": 41.0733,
+          "lon": 14.3267
+        },
+        {
+          "name": { "en": "Nola Cathedral", "uk": "Собор Ноли" },
+          "lat": 40.9258,
+          "lon": 14.5282,
+          "q": "Q2942741"
+        },
+        {
+          "name": { "en": "Pompeii, Temple of Apollo", "uk": "Помпеї, храм Аполлона" },
+          "lat": 40.7492,
+          "lon": 14.4844,
+          "q": "Q2699249"
+        },
+        {
+          "name": { "en": "Positano", "uk": "Позітано" },
+          "lat": 40.6281,
+          "lon": 14.4842
+        },
+        {
+          "name": { "en": "Amalfi", "uk": "Амальфі" },
+          "lat": 40.634,
+          "lon": 14.6026
+        },
+        {
+          "name": { "en": "Salerno Cathedral", "uk": "Собор Салерно" },
+          "lat": 40.6801,
+          "lon": 14.7604,
+          "q": "Q2738834"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Caserta, Pompeii and the Amalfi Coast.** East of Capua the long façade of the Royal Palace of Caserta faces its park and the cascades that climb the hill behind it. The route passes Nola and keeps Vesuvius on the right, its crater open to the sky, then reaches the excavated streets of Pompeii at its southern foot. Beyond the town the Lattari Mountains rise steeply; on their southern side Positano tumbles down to the sea, and Amalfi, once a maritime republic, sits in its narrow valley. The coast road leads east to Salerno and its cathedral.\n\n*Navigation:* this leg lies inside or under the Naples control zone: ask Napoli for the VFR route east of Vesuvius and stay clear of the crater. Cross the Lattari ridge (up to 1,440 m at Monte Faito) at 5,500 ft, then follow the coast east at 2,500 ft. Salerno has a 2,198 m paved runway.",
+        "uk": "**Етап 2 — Казерта, Помпеї й Амальфітанське узбережжя.** На схід від Капуї довгий фасад Королівського палацу в Казерті дивиться на парк і каскади, що підіймаються на пагорб позаду нього. Маршрут минає Нолу, лишаючи праворуч Везувій із відкритим кратером, і виходить до розкопаних вулиць Помпеїв біля південного підніжжя вулкана. За містом круто здіймаються гори Латтарі; на їхньому південному боці Позітано спадає до моря, а Амальфі, колись морська республіка, лежить у вузькій долині. Прибережна дорога веде на схід до Салерно та його собору.\n\n*Навігація:* етап проходить у контрольованій зоні Неаполя або під нею: запитайте в «Наполі» візуальний маршрут на схід від Везувію й тримайтеся подалі від кратера. Хребет Латтарі (до 1440 м на Монте-Файто) перетинайте на 5500 футах, далі вздовж берега на схід на 2500 футах. У Салерно бетонна смуга 2198 м."
+      }
+    },
+    {
+      "from": "LIRI",
+      "to": "XLI001X",
+      "via": [
+        {
+          "name": { "en": "Temples of Paestum", "uk": "Храми Пестума" },
+          "lat": 40.42,
+          "lon": 15.0056,
+          "q": "Q453634"
+        },
+        {
+          "name": { "en": "Certosa di Padula", "uk": "Картузіанський монастир Падули" },
+          "lat": 40.3389,
+          "lon": 15.6522
+        },
+        {
+          "name": { "en": "Sassi of Matera", "uk": "Сассі Матери" },
+          "lat": 40.6668,
+          "lon": 16.6113,
+          "q": "Q2942710"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Paestum, Padula and the Sassi of Matera.** South along the Gulf of Salerno the three Doric temples of Paestum stand in the plain near the shore, built by Greek colonists in the 6th and 5th centuries BC. The route turns inland over the Alburni and Cilento hills to the Vallo di Diano, where the huge charterhouse of Padula, founded in 1306, lies at the foot of its town. Then come the bare uplands and valleys of Basilicata and, on the edge of a ravine, Matera: the cave houses of the Sassi climb the slopes below the Romanesque cathedral.\n\n*Navigation:* follow the coast to Paestum, then fly east over the mountains at 7,500 ft (peaks of the Alburni and the Val d'Agri reach about 1,800 m). From Matera descend south-west over the Basento valley; Gioia del Colle military airfield lies north of Matera. Pisticci has a 1,399 m paved runway in open farmland.",
+        "uk": "**Етап 3 — Пестум, Падула й Сассі Матери.** На південь уздовж Салернської затоки на рівнині біля берега стоять три доричні храми Пестума, зведені грецькими колоністами у VI–V століттях до н. е. Маршрут повертає вглиб суходолу над пагорбами Альбурні й Чіленто до долини Валло-ді-Діано, де біля підніжжя свого містечка лежить величезний картузіанський монастир Падули, заснований 1306 року. Далі тягнуться голі нагір'я й долини Базилікати, а на краю ущелини — Матера: печерні оселі Сассі підіймаються схилами під романським собором.\n\n*Навігація:* ідіть уздовж берега до Пестума, далі на схід над горами на 7500 футах (вершини Альбурні й долини Аґрі сягають близько 1800 м). Від Матери знижуйтеся на південний захід над долиною Базенто; на північ від Матери — військовий аеродром Джоя-дель-Колле. У Пістіччі бетонна смуга 1399 м серед відкритих полів."
+      }
+    },
+    {
+      "from": "XLI001X",
+      "to": "LIBG",
+      "via": [
+        {
+          "name": { "en": "Tavole Palatine, Metaponto", "uk": "Таволе-Палатіне, Метапонт" },
+          "lat": 40.4186,
+          "lon": 16.8153
+        },
+        {
+          "name": { "en": "Aragonese Castle, Taranto", "uk": "Арагонський замок, Таранто" },
+          "lat": 40.4731,
+          "lon": 17.234,
+          "q": "Q450145"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Metaponto and Taranto.** From Pisticci the route runs down to the Ionian Sea. Near the mouth of the Bradano fifteen Doric columns of a temple of Hera, the Tavole Palatine, stand among fields, a remnant of the Greek city of Metapontum. The flat shore curves east to Taranto, founded by Spartan colonists. The old town sits on an island between the open Mar Grande and the inner lagoon of the Mar Piccolo, guarded by the round towers of the Aragonese castle beside its swing bridge; the naval harbour lies around the lagoon.\n\n*Navigation:* follow the coast north-east at 2,000 ft past Metaponto to Taranto, then turn inland to Grottaglie, 7 NM east of the city. Grottaglie is a large airfield with a 3,204 m runway and an aircraft factory; call the tower early and expect military and test traffic.",
+        "uk": "**Етап 4 — Метапонт і Таранто.** Від Пістіччі маршрут спускається до Іонічного моря. Біля гирла Брадано серед полів стоять п'ятнадцять доричних колон храму Гери — Таволе-Палатіне, залишок грецького міста Метапонт. Пласкі береги вигинаються на схід до Таранто, заснованого спартанськими колоністами. Старе місто стоїть на острові між відкритим Мар-Гранде й внутрішньою лагуною Мар-Пікколо, а охороняють його круглі вежі Арагонського замку біля розвідного мосту; військова гавань лежить довкола лагуни.\n\n*Навігація:* ідіть уздовж берега на північний схід на 2000 футах повз Метапонт до Таранто, далі повертайте вглиб суходолу до Гроттальє, за 7 NM на схід від міста. Гроттальє — великий аеродром зі смугою 3204 м і авіазаводом: виходьте на зв'язок із вежею заздалегідь і зважайте на військові та випробувальні польоти."
+      }
+    },
+    {
+      "from": "LIBG",
+      "to": "LINL",
+      "via": [
+        {
+          "name": { "en": "Ostuni", "uk": "Остуні" },
+          "lat": 40.7297,
+          "lon": 17.5775
+        },
+        {
+          "name": { "en": "Lecce Cathedral", "uk": "Собор Лечче" },
+          "lat": 40.3517,
+          "lon": 18.1694,
+          "q": "Q843722"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Ostuni and Lecce.** North-east of Grottaglie the plain of olive groves and dry-stone walls rises to the edge of the Murge. Ostuni, the white town, covers its hill with whitewashed houses around a late Gothic cathedral and looks out to the Adriatic. The route then turns south-east across the flat Salento, among ancient olive trees and farmhouses, to Lecce. Its old centre is built of a soft local limestone carved into the ornate baroque of churches such as the cathedral and Santa Croce.\n\n*Navigation:* fly north-east to Ostuni at 2,500 ft, then south-east to Lecce; Brindisi control zone lies to the north-east and Galatina military airfield, a flying school, lies south of Lecce: call them. Lecce Lepore has an 881 m paved runway just east of the city.",
+        "uk": "**Етап 5 — Остуні й Лечче.** На північний схід від Гроттальє рівнина оливкових гаїв і мурів із сухої кладки підіймається до краю плато Мурдже. Остуні, «біле місто», вкриває свій пагорб побіленими будинками довкола пізньоготичного собору й дивиться на Адріатику. Далі маршрут повертає на південний схід через пласкі краї Саленто, між давніми оливами й садибами, до Лечче. Його старий центр збудовано з м'якого місцевого вапняку, вирізьбленого в пишне бароко церков, як-от собору й Санта-Кроче.\n\n*Навігація:* летіть на північний схід до Остуні на 2500 футах, далі на південний схід до Лечче; на північному сході — контрольована зона Бриндізі, а на південь від Лечче — військовий аеродром Галатина з льотною школою: виходьте з ними на зв'язок. У Лечче-Лепоре бетонна смуга 881 м одразу на схід від міста."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monte_Cassino",
+    "https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta",
+    "https://en.wikipedia.org/wiki/Surrender_of_Caserta",
+    "https://en.wikipedia.org/wiki/1944_eruption_of_Mount_Vesuvius",
+    "https://en.wikipedia.org/wiki/Paestum",
+    "https://en.wikipedia.org/wiki/Padula_Charterhouse",
+    "https://en.wikipedia.org/wiki/Sassi_di_Matera",
+    "https://en.wikipedia.org/wiki/Metapontum",
+    "https://en.wikipedia.org/wiki/Battle_of_Taranto",
+    "https://en.wikipedia.org/wiki/Lecce"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "world-vfr-klondike-yukon",
+  "countries": ["US", "CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Klondike Trail: Juneau and Skagway to Dawson City",
+    "uk": "Шляхом на Клондайк: від Джуно й Скагвея до Доусона"
+  },
+  "summary": {
+    "en": "Five legs along the road of the Klondike gold rush: from Juneau up the Lynn Canal past Haines to Skagway, over the White Pass and Lake Bennett to Whitehorse, past Lake Laberge, Five Finger Rapids and Fort Selkirk to the goldfields of Bonanza Creek and Dawson City.",
+    "uk": "П'ять етапів дорогою клондайкської золотої лихоманки: від Джуно протокою Лінн-Канал повз Гейнс до Скагвея, через перевал Вайт-Пас і озеро Беннетт до Вайтгорса, повз озеро Лаберж, пороги Файв-Фінгер і Форт-Селкерк до золотих полів Бонанза-Кріку й Доусона."
+  },
+  "story": {
+    "en": "On 16 August 1896 gold was found on Rabbit Creek, soon renamed Bonanza Creek, a tributary of the Klondike River; George Carmack, Skookum Jim and Tagish Charlie staked the claims the next day. When the news reached the south in 1897, tens of thousands set out for the Klondike. This tour follows their road from the sea to the goldfields: five legs from Juneau in Alaska up the Lynn Canal to Skagway, over the White Pass and down the Yukon River country to Dawson City.\n\nSteamers carried them up the Lynn Canal to Skagway, founded in 1897, which grew within a year into a town of several thousand. From it the White Pass trail climbed to the border, so hard on pack animals that it became known as the Dead Horse Trail; the Chilkoot Trail from nearby Dyea was the other way over. At Lake Bennett, beyond the passes, the stampeders built boats: in May 1898 the North-West Mounted Police counted about 850 under construction around Bennett alone. They sailed down the lakes past Carcross, ran Miles Canyon and the White Horse Rapids, crossed Lake Laberge and followed the Yukon past Five Finger Rapids and Fort Selkirk to Dawson, which by 1898 had some 16,000 people. The White Pass and Yukon Route railway, built from 1898 to 1900, linked Skagway with Whitehorse, and sternwheelers such as the SS Klondike took over the river.\n\nAviation came to the Yukon in August 1920, when US Army DH-4 biplanes on a flight from New York to Nome landed at Whitehorse and Dawson. In 1927 the Ryan monoplane *Queen of the Yukon* began the first commercial flying in the territory, and in 1941 and 1942 Whitehorse became a station of the Northwest Staging Route, which ferried aircraft to Alaska and on to the Soviet Union.\n\nThis is mountain and bush flying: valleys can fill with cloud, distances between fuel stops are long, and summer smoke from forest fires can cut the visibility.",
+    "uk": "16 серпня 1896 року на струмку Реббіт-Крік, невдовзі перейменованому на Бонанза-Крік, притоці річки Клондайк, знайшли золото; наступного дня Джордж Кармак, Скукум Джим і Тегіш Чарлі застовпили ділянки. Коли 1897 року звістка дійшла на південь, до Клондайку рушили десятки тисяч людей. Цей тур повторює їхню дорогу від моря до золотих родовищ: п'ять етапів від Джуно на Алясці протокою Лінн-Канал до Скагвея, через перевал Вайт-Пас і краєм річки Юкон до Доусона.\n\nПароплави везли їх протокою Лінн-Канал до Скагвея, заснованого 1897 року, який за рік виріс у місто з кількома тисячами мешканців. Звідси до кордону піднімалася стежка Вайт-Пас, така важка для в'ючних тварин, що її прозвали Стежкою мертвих коней; другим шляхом через гори була стежка Чилкут від сусіднього Дайї. На озері Беннетт за перевалами шукачі золота будували човни: у травні 1898 року Північно-Західна кінна поліція нарахувала близько 850 човнів на стапелях лише довкола Беннетта. Вони пливли озерами повз Каркросс, проходили каньйон Майлз і пороги Вайт-Горс, перетинали озеро Лаберж і спускалися Юконом повз пороги Файв-Фінгер і Форт-Селкерк до Доусона, де 1898 року жило близько 16 тисяч людей. Залізниця White Pass and Yukon Route, збудована в 1898–1900 роках, з'єднала Скагвей із Вайтгорсом, а річкою стали ходити колісні пароплави, як-от «Клондайк».\n\nАвіація прийшла на Юкон у серпні 1920 року, коли біплани DH-4 армії США, що летіли з Нью-Йорка до Нома, сіли у Вайтгорсі й Доусоні. 1927 року моноплан «Раян» «Королева Юкону» почав перші комерційні польоти на території, а в 1941–1942 роках Вайтгорс став станцією Північно-Західного перегінного маршруту, яким літаки переганяли на Аляску й далі до Радянського Союзу.\n\nЦе польоти над горами й тайгою: долини можуть заповнюватися хмарами, відстані між заправками великі, а влітку дим лісових пожеж може погіршити видимість."
+  },
+  "legs": [
+    {
+      "from": "PAJN",
+      "to": "PAGY",
+      "via": [
+        {
+          "name": {
+            "en": "Eldred Rock Lighthouse",
+            "uk": "Маяк Елдред-Рок"
+          },
+          "lat": 58.971,
+          "lon": -135.2203
+        },
+        {
+          "name": {
+            "en": "Haines and Fort William H. Seward",
+            "uk": "Гейнс і форт Вільям-Г.-Сьюард"
+          },
+          "lat": 59.2339,
+          "lon": -135.4469
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Juneau, the Lynn Canal, Haines and Skagway.** Juneau, founded on a gold strike in 1880 and Alaska's capital since 1906, lies on the Gastineau Channel under the mountains of the Juneau Icefield. The route heads north-west up the Lynn Canal, a fjord some 140 km long and more than 600 m deep, the waterway the gold-rush steamers took to Skagway and Dyea. Halfway up stands Eldred Rock Lighthouse on its islet, completed in 1906. At the head of the canal lies Haines, with the white buildings of Fort William H. Seward, once the only US Army post in Alaska; during the gold rush the Dalton Trail led inland from here. The route then turns up the narrow Taiya Inlet to Skagway.\n\n*Navigation:* leave the Juneau control zone to the north-west and follow the middle of the Lynn Canal at 2,500 ft, with mountains above 5,000 ft on both sides. Wind funnels hard along the canal. Skagway has a 1,078 m paved runway squeezed between the river and the mountains; expect gusts and turbulence on the approach and plan it over the water.",
+        "uk": "**Етап 1 — Джуно, протока Лінн-Канал, Гейнс і Скагвей.** Джуно, засноване на місці знахідки золота 1880 року і столиця Аляски з 1906 року, лежить на протоці Гастіно під горами льодовикового поля Джуно. Маршрут іде на північний захід протокою Лінн-Канал — фіордом завдовжки близько 140 км і глибиною понад 600 м, яким під час золотої лихоманки пароплави ходили до Скагвея й Дайї. На півдорозі на острівці стоїть маяк Елдред-Рок, добудований 1906 року. У вершині протоки лежить Гейнс із білими будинками форту Вільям-Г.-Сьюард, колись єдиного поста армії США на Алясці; під час золотої лихоманки звідси вглиб суходолу вела стежка Далтона. Далі маршрут повертає у вузьку затоку Тайя до Скагвея.\n\n*Навігація:* вийдіть із контрольованої зони Джуно на північний захід і тримайтеся середини Лінн-Каналу на 2500 футах; гори обабіч підносяться вище 5000 футів. Уздовж протоки вітер дме, як у трубі. У Скагвеї смуга 1078 м із твердим покриттям, затиснута між річкою й горами; чекайте поривів і турбулентності на заході на посадку і плануйте його над водою."
+      }
+    },
+    {
+      "from": "PAGY",
+      "to": "CYXY",
+      "via": [
+        {
+          "name": {
+            "en": "Skagway historic district",
+            "uk": "Історичний центр Скагвея"
+          },
+          "lat": 59.4686,
+          "lon": -135.3058
+        },
+        {
+          "name": {
+            "en": "White Pass summit",
+            "uk": "Перевал Вайт-Пас"
+          },
+          "lat": 59.6247,
+          "lon": -135.1381
+        },
+        {
+          "name": {
+            "en": "Bennett",
+            "uk": "Беннетт"
+          },
+          "lat": 59.85,
+          "lon": -135.0
+        },
+        {
+          "name": {
+            "en": "Bennett Lake",
+            "uk": "Озеро Беннетт"
+          },
+          "lat": 59.925,
+          "lon": -134.939
+        },
+        {
+          "name": {
+            "en": "Carcross",
+            "uk": "Каркросс"
+          },
+          "lat": 60.166,
+          "lon": -134.706
+        },
+        {
+          "name": {
+            "en": "Miles Canyon",
+            "uk": "Каньйон Майлз"
+          },
+          "lat": 60.6622,
+          "lon": -135.0289
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Skagway, the White Pass, Lake Bennett and Whitehorse.** Out of Skagway the route passes over the gold-rush town, now part of the Klondike Gold Rush National Historical Park, and climbs north up the Skagway River valley beside the White Pass and Yukon Route railway to the White Pass summit at 873 m, the border with Canada. Beyond it lie small lakes and bare rock, then the abandoned town of Bennett at the head of Lake Bennett, where the stampeders built their boats. The route follows the lake to Carcross, crosses the dry hills north of it and reaches the Yukon River at Miles Canyon, the narrow basalt gorge the boats had to run, just south of Whitehorse.\n\n*Navigation:* climb in the valley to at least 4,500 ft before the summit; the peaks on both sides rise above 6,000 ft and cloud often closes the pass, so turn back early. Then follow the lakes and the Klondike Highway north. Whitehorse is an airport of entry: arrange Canadian customs before you leave Skagway, and call Whitehorse before its control zone. Whitehorse has a 2,896 m paved runway.",
+        "uk": "**Етап 2 — Скагвей, перевал Вайт-Пас, озеро Беннетт і Вайтгорс.** Зі Скагвея маршрут минає місто часів золотої лихоманки, тепер частину Національного історичного парку «Клондайкська золота лихоманка», і піднімається на північ долиною річки Скагвей поряд із залізницею White Pass and Yukon Route до перевалу Вайт-Пас на висоті 873 м, де проходить кордон із Канадою. За ним лежать невеликі озера й голі скелі, а далі покинуте містечко Беннетт у вершині озера Беннетт, де шукачі золота будували човни. Маршрут іде вздовж озера до Каркросса, перетинає сухі пагорби на північ від нього й виходить до Юкону біля каньйону Майлз — вузької базальтової ущелини, яку човни мусили пройти, — одразу на південь від Вайтгорса.\n\n*Навігація:* наберіть у долині щонайменше 4500 футів до перевалу; вершини обабіч підносяться вище 6000 футів, а хмари часто закривають перевал, тож повертайте назад завчасно. Далі йдіть уздовж озер і Клондайкського шосе на північ. Вайтгорс — аеропорт із митним пунктом: домовтеся про канадську митницю ще в Скагвеї і зв'яжіться з Вайтгорсом перед його контрольованою зоною. У Вайтгорсі смуга 2896 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "CYXY",
+      "to": "EX4",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Laberge",
+            "uk": "Озеро Лаберж"
+          },
+          "lat": 61.1694,
+          "lon": -135.1694,
+          "q": "Q937444"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Lake Laberge and the Yukon valley to Carmacks.** North of Whitehorse the Yukon River widens into Lake Laberge, about 50 km long, which the stampeders crossed in their boats and whose late ice troubled the sternwheelers. Robert Service set his poem *The Cremation of Sam McGee* on its shore. Beyond the lake the route crosses rolling forest and the valley of the Klondike Highway to Carmacks, a village on the bank of the Yukon River.\n\n*Navigation:* leave the Whitehorse control zone to the north and follow the west shore of Lake Laberge at 4,500 ft, then the highway north-west. The hills on both sides rise to about 5,000–6,000 ft. Carmacks has a 1,786 m unpaved runway; check its condition after rain. Fuel is not assured here, so plan the next legs from Whitehorse.",
+        "uk": "**Етап 3 — Озеро Лаберж і долина Юкону до Кармакса.** На північ від Вайтгорса Юкон розширюється в озеро Лаберж завдовжки близько 50 км, яке шукачі золота перетинали на човнах і пізня крига якого заважала колісним пароплавам. На його березі Роберт Сервіс розгорнув дію свого вірша «Кремація Сема Макгі». За озером маршрут перетинає хвилясту тайгу й долину Клондайкського шосе до Кармакса — селища на березі Юкону.\n\n*Навігація:* вийдіть із контрольованої зони Вайтгорса на північ і летіть уздовж західного берега озера Лаберж на 4500 футах, а далі вздовж шосе на північний захід. Пагорби обабіч підносяться приблизно до 5000–6000 футів. У Кармаксі ґрунтова смуга 1786 м; після дощу перевірте її стан. Пальне тут не гарантоване, тож плануйте наступні етапи з урахуванням заправки у Вайтгорсі."
+      }
+    },
+    {
+      "from": "EX4",
+      "to": "CFQ6",
+      "via": [
+        {
+          "name": {
+            "en": "Five Finger Rapids",
+            "uk": "Пороги Файв-Фінгер"
+          },
+          "lat": 62.2697,
+          "lon": -136.3505
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Five Finger Rapids and Pelly Crossing.** Downstream of Carmacks the Yukon River squeezes between four rock islands at Five Finger Rapids, splitting into five narrow channels; boats keep to the eastern one, which was widened by blasting between about 1900 and 1927. A viewing platform beside the highway looks down on it. The route then leaves the river and crosses forested plateau to Pelly Crossing, a Selkirk First Nation village where the highway bridges the Pelly River.\n\n*Navigation:* follow the Yukon River north-west from Carmacks at 3,500 ft and pass the rapids, then pick up the Klondike Highway north to the Pelly River. The country is mostly forest with few clearings, so keep the highway in sight. Pelly Crossing has a 1,053 m unpaved runway beside the village; mind people and vehicles near the strip.",
+        "uk": "**Етап 4 — Пороги Файв-Фінгер і Пеллі-Кроссінг.** Нижче Кармакса Юкон протискається між чотирма скелястими островами на порогах Файв-Фінгер і розділяється на п'ять вузьких проток; човни тримаються східної, яку приблизно між 1900 і 1927 роками розширили вибухами. З оглядового майданчика біля шосе на пороги можна подивитися згори. Далі маршрут залишає річку й перетинає лісисте плато до Пеллі-Кроссінгу — селища першої нації селкерк, де шосе перетинає мостом річку Пеллі.\n\n*Навігація:* ідіть уздовж Юкону на північний захід від Кармакса на 3500 футах повз пороги, а тоді вийдіть до Клондайкського шосе й летіть на північ до річки Пеллі. Місцевість переважно лісова, з небагатьма галявинами, тож тримайте шосе в полі зору. У Пеллі-Кроссінгу ґрунтова смуга 1053 м біля селища; стежте за людьми й машинами поблизу смуги."
+      }
+    },
+    {
+      "from": "CFQ6",
+      "to": "CYDA",
+      "via": [
+        {
+          "name": {
+            "en": "Fort Selkirk",
+            "uk": "Форт-Селкерк"
+          },
+          "lat": 62.767,
+          "lon": -137.383
+        },
+        {
+          "name": {
+            "en": "Dredge No. 4, Bonanza Creek",
+            "uk": "Драга № 4, Бонанза-Крік"
+          },
+          "lat": 63.9439,
+          "lon": -139.3363
+        },
+        {
+          "name": {
+            "en": "Dawson City",
+            "uk": "Доусон"
+          },
+          "lat": 64.06,
+          "lon": -139.432
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Fort Selkirk, the Yukon River and the Klondike goldfields.** West of Pelly Crossing the route reaches the Yukon at Fort Selkirk, where the Pelly joins it. The Hudson's Bay Company post was founded nearby by Robert Campbell in 1848 and looted in 1852; the restored buildings can be reached only by river or air. The route then crosses the wild country between the Yukon and the Stewart and comes down to Bonanza Creek, its valley floor still covered with the worked gravel of a century of mining. Dredge No. 4, a wooden bucket-line dredge that worked from 1913 to 1959, stands beside the road. Beyond lies Dawson City, at the meeting of the Klondike and the Yukon.\n\n*Navigation:* fly along the Yukon River valley to Fort Selkirk at 4,000 ft, then hold about 320° over the hills, which rise to some 4,000–5,000 ft. Follow Bonanza Creek to Dawson, pass the town and turn south-east up the Klondike valley to the airport. Dawson City has a 1,524 m paved runway. Fuel is available; this leg is long and remote, so carry full reserves.",
+        "uk": "**Етап 5 — Форт-Селкерк, Юкон і золоті поля Клондайку.** На захід від Пеллі-Кроссінгу маршрут виходить до Юкону біля Форт-Селкерка, де в нього впадає Пеллі. Факторію Компанії Гудзонової затоки заснував неподалік Роберт Кемпбелл 1848 року, а 1852 року її пограбували; до відновлених будівель можна дістатися лише річкою або повітрям. Далі маршрут перетинає дикий край між Юконом і річкою Стюарт і спускається до Бонанза-Кріку, дно долини якого досі вкрите перемитим гравієм століття золотодобування. Біля дороги стоїть драга № 4 — дерев'яна багатоковшова драга, що працювала з 1913 по 1959 рік. За нею лежить Доусон, біля злиття Клондайку з Юконом.\n\n*Навігація:* летіть долиною Юкону до Форт-Селкерка на 4000 футах, далі тримайте курс близько 320° над пагорбами, що підносяться приблизно до 4000–5000 футів. Ідіть уздовж Бонанза-Кріку до Доусона, пройдіть місто й поверніть на південний схід долиною Клондайку до аеропорту. У Доусоні смуга 1524 м із твердим покриттям. Пальне є; етап довгий і безлюдний, тож майте повний резерв."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Discovery_Claim",
+    "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "https://en.wikipedia.org/wiki/Lynn_Canal",
+    "https://en.wikipedia.org/wiki/Eldred_Rock_Light",
+    "https://en.wikipedia.org/wiki/Haines,_Alaska",
+    "https://en.wikipedia.org/wiki/Skagway,_Alaska",
+    "https://en.wikipedia.org/wiki/White_Pass",
+    "https://en.wikipedia.org/wiki/Bennett,_British_Columbia",
+    "https://en.wikipedia.org/wiki/Bennett_Lake",
+    "https://explorenorth.com/yukon/miles_canyon.html",
+    "https://en.wikipedia.org/wiki/Whitehorse,_Yukon",
+    "https://en.wikipedia.org/wiki/SS_Klondike",
+    "https://en.wikipedia.org/wiki/Lake_Laberge",
+    "https://en.wikipedia.org/wiki/Five_Finger_Rapids",
+    "https://en.wikipedia.org/wiki/Fort_Selkirk",
+    "https://en.wikipedia.org/wiki/Dredge_No._4",
+    "https://en.wikipedia.org/wiki/Dawson_City",
+    "https://explorenorth.com/library/aviation/yukon_aviation_to_1938.html"
+  ]
+}

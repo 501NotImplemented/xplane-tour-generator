@@ -1,0 +1,254 @@
+{
+  "id": "world-vfr-lapland-three-countries",
+  "countries": ["FI", "SE", "NO"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Lapland of Three Countries: Kiruna, Narvik 1940, Tromsø and Alta",
+    "uk": "Лапландія трьох країн: Кіруна, Нарвік 1940, Тромсе й Альта"
+  },
+  "summary": {
+    "en": "Nine legs in a loop from Rovaniemi on the Arctic Circle through Finland, Sweden and Norway: the Torne valley, the iron-ore town of Kiruna, Abisko and the pass to Narvik, Bardufoss, Tromsø, the Lyngen Alps, the Alta rock carvings and back across the Sámi uplands of Kautokeino and Enontekiö.",
+    "uk": "Дев'ять етапів колом від Рованіемі на Полярному колі через Фінляндію, Швецію й Норвегію: долина Торніо, рудне місто Кіруна, Абіску й перевал до Нарвіка, Бардуфосс, Тромсе, Люнгенські Альпи, наскельні малюнки Альти й назад через саамські височини Каутокейно та Енонтекіє."
+  },
+  "story": {
+    "en": "The Sámi call Lapland Sápmi, and the borders of Finland, Sweden and Norway run across it. This tour flies a loop of nine legs through the north of all three countries: from Rovaniemi on the Arctic Circle along the Torne valley to the iron-ore town of Kiruna, over the mountains past Abisko to Narvik and the fjords, north to Tromsø and Alta, and back across the Sámi uplands of Kautokeino and Enontekiö.\n\nRovaniemi was almost entirely burned by the withdrawing German army in October 1944, at the end of the Lapland War, and Alvar Aalto drew its new plan in the shape of a reindeer's head and antlers. Kiruna, founded in 1900, stands on the iron-ore body of Kiirunavaara, mined by LKAB since the early 20th century. The mine is undermining the town, so its centre is moving about 3 km east, and in August 2025 its wooden church was carried there. The ore railway runs from Kiruna past Abisko and the lake Torneträsk to the ice-free port of Narvik.\n\nOn 9 April 1940 German troops landed at Narvik, and two naval battles were fought in the fjord on 10 and 13 April. Allied troops retook the town at the end of May, while RAF Gladiators of No. 263 Squadron and Hurricanes of No. 46 Squadron flew from Bardufoss over the Narvik front; in early June the Allies left again. On 18 June 1928 Roald Amundsen took off from Tromsø in a Latham 47 flying boat to search for the airship Italia and never returned. On 12 November 1944 Lancasters of Nos. 9 and 617 Squadrons sank the battleship Tirpitz off the island of Håkøya. Before that she had lain in Kåfjord near Alta, where rock carvings made between about 4200 and 500 BC have been on the World Heritage List since 1985.\n\nThe three countries meet at Treriksröset, a cairn in a lake north-west of the route. The Esrange rocket range near Kiruna and the Vidsel test range further south have restricted airspace, so check NOTAMs.",
+    "uk": "Саами називають Лапландію Сапмі, а через неї проходять кордони Фінляндії, Швеції й Норвегії. Цей тур — коло з дев'яти етапів північчю всіх трьох країн: від Рованіемі на Полярному колі долиною Торніо до рудного міста Кіруна, через гори повз Абіску до Нарвіка й фіордів, на північ до Тромсе й Альти і назад через саамські височини Каутокейно та Енонтекіє.\n\nРованіемі майже повністю спалила німецька армія, відступаючи в жовтні 1944 року наприкінці Лапландської війни, і Алвар Аалто накреслив новий план міста у формі голови й рогів північного оленя. Кіруна, заснована 1900 року, стоїть на рудному тілі гори Кіірунаваара, яке компанія LKAB розробляє з початку XX століття. Шахта підточує місто, тож його центр переносять приблизно на 3 км на схід, а в серпні 2025 року туди перевезли дерев'яну церкву. Рудна залізниця йде від Кіруни повз Абіску й озеро Турнетреск до незамерзного порту Нарвік.\n\n9 квітня 1940 року в Нарвіку висадилися німецькі війська, а 10 і 13 квітня у фіорді відбулися дві морські битви. Наприкінці травня союзники відбили місто, а біплани Gladiator 263-ї ескадрильї RAF і Hurricane 46-ї ескадрильї літали з Бардуфосса над нарвіцьким фронтом; на початку червня союзники пішли. 18 червня 1928 року Руаль Амундсен вилетів із Тромсе на летючому човні Latham 47 шукати дирижабль «Італія» і не повернувся. 12 листопада 1944 року «Ланкастери» 9-ї та 617-ї ескадрилей потопили лінкор «Тірпіц» біля острова Гокея. Перед тим він стояв у Кофіорді біля Альти, де наскельні малюнки, створені приблизно між 4200 і 500 роками до н. е., з 1985 року внесено до Списку світової спадщини.\n\nТри країни сходяться біля Треріксрьосета — кам'яної піраміди в озері на північний захід від маршруту. Ракетний полігон Есрейндж біля Кіруни й випробувальний полігон Відсель південніше мають зони обмежень, тож перевіряйте NOTAM."
+  },
+  "legs": [
+    {
+      "from": "EFRO",
+      "to": "ESUP",
+      "via": [
+        {
+          "name": {
+            "en": "Santa Claus Village on the Arctic Circle",
+            "uk": "Село Санта-Клауса на Полярному колі"
+          },
+          "lat": 66.5436,
+          "lon": 25.8473
+        },
+        {
+          "name": { "en": "Pello on the Torne river", "uk": "Пелло на річці Торніо" },
+          "lat": 66.775,
+          "lon": 23.967
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Arctic Circle and the Torne valley to Pajala.** Rovaniemi airport lies on the Arctic Circle, and Santa Claus Village, with the line of 66°33′ N painted across its square, is just south-east of the runway. The route heads west over forest, bogs and low wooded hills to the Torne river at Pello. For much of its length the river is the border between Finland and Sweden, with villages and churches on both banks. The route then follows the valley north-west into Sweden to Pajala, where the botanist and preacher Lars Levi Laestadius lived and worked in the mid-19th century.\n\n*Navigation:* leave Rovaniemi's control zone to the west, pass Santa Claus Village, cross the forest to Pello and follow the Torne river north-west; the border runs along the river. Cruise 2,500 ft. Lakes and bogs leave few landing options, so stay near the road along the valley. Pajala has a 2,300 m paved runway.",
+        "uk": "**Етап 1 — Полярне коло й долина Торніо до Паяли.** Аеропорт Рованіемі лежить на Полярному колі, а Село Санта-Клауса з лінією 66°33′ пн. ш., прокресленою через площу, — одразу на південний схід від смуги. Маршрут іде на захід над лісами, болотами й низькими лісистими пагорбами до річки Торніо біля Пелло. На більшій частині течії річка є кордоном між Фінляндією та Швецією, і на обох берегах стоять села й церкви. Далі маршрут іде долиною на північний захід у Швецію до Паяли, де в середині XIX століття жив і працював ботанік і проповідник Ларс Леві Лестадіус.\n\n*Навігація:* виходьте з контрольованої зони Рованіемі на захід, минайте Село Санта-Клауса, перетинайте ліс до Пелло й летіть уздовж Торніо на північний захід; кордон проходить річкою. Крейсерська висота 2500 футів. Озера й болота лишають мало місць для вимушеної посадки, тож тримайтеся дороги долиною. У Паялі смуга 2300 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ESUP",
+      "to": "ESUK",
+      "via": [
+        {
+          "name": { "en": "Vittangi", "uk": "Віттангі" },
+          "lat": 67.667,
+          "lon": 21.633
+        },
+        {
+          "name": {
+            "en": "Kiirunavaara iron-ore mountain, Kiruna",
+            "uk": "Рудна гора Кіірунаваара, Кіруна"
+          },
+          "lat": 67.8269,
+          "lon": 20.1847
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Vittangi and the iron mountain of Kiruna.** West of Pajala the land rises slowly through forest and wide bogs to the village of Vittangi, founded in 1674; in February 1985 it recorded a monthly mean temperature of −27.2 °C. Beyond it the first bare fells appear on the horizon, and the dark mass of Kiirunavaara rises over Kiruna, its top cut away by more than a century of mining. LKAB's mine now follows the ore deep underground beneath the town, and the subsidence is moving Kiruna's centre about 3 km east. Kalixfors airfield lies on the river plain just south-east of the town.\n\n*Navigation:* fly west over the forest to Vittangi, then follow the road west to Kiruna. Cruise 3,000 ft and keep at least 1,500 ft above the town and the mine. Kalixfors lies close to Kiruna airport: call Kiruna before entering its control zone. Esrange Space Center lies about 40 km east of Kiruna, north of this line; its restricted areas (ES R01) are active during launches. Kalixfors has an 859 m paved runway.",
+        "uk": "**Етап 2 — Віттангі й залізна гора Кіруни.** На захід від Паяли земля повільно підіймається лісами й широкими болотами до села Віттангі, заснованого 1674 року; у лютому 1985 року тут зафіксували середню місячну температуру −27,2 °C. За ним на обрії з'являються перші голі сопки, а над Кіруною здіймається темна гора Кіірунаваара з верхівкою, зрізаною понад століттям гірничих робіт. Тепер шахта LKAB іде за рудою глибоко під містом, і через просідання ґрунту центр Кіруни переносять приблизно на 3 км на схід. Аеродром Каліксфорс лежить на річковій рівнині одразу на південний схід від міста.\n\n*Навігація:* летіть на захід над лісом до Віттангі, далі вздовж дороги на захід до Кіруни. Крейсерська висота 3000 футів, над містом і шахтою щонайменше 1500 футів. Каліксфорс лежить поруч з аеропортом Кіруни: перед входом у його контрольовану зону виходьте на зв'язок із Кіруною. Космічний центр Есрейндж — приблизно за 40 км на схід від Кіруни, на північ від цієї лінії; його зони обмежень (ES R01) діють під час запусків. У Каліксфорсі смуга 859 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ESUK",
+      "to": "ENEV",
+      "via": [
+        {
+          "name": { "en": "Torneträsk", "uk": "Озеро Турнетреск" },
+          "lat": 68.3667,
+          "lon": 19.1
+        },
+        {
+          "name": { "en": "Abisko", "uk": "Абіску" },
+          "lat": 68.35,
+          "lon": 18.817
+        },
+        {
+          "name": { "en": "Riksgränsen", "uk": "Ріксгренсен" },
+          "lat": 68.4278,
+          "lon": 18.1222
+        },
+        {
+          "name": { "en": "Narvik", "uk": "Нарвік" },
+          "lat": 68.4206,
+          "lon": 17.56
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Torneträsk, Abisko and down to Narvik.** From Kiruna the route follows the ore railway north-west to Torneträsk, a long mountain lake and one of the largest in Sweden. On its south shore lies Abisko, at the edge of the national park founded in 1909; to the south-east the deep U-shaped valley of Lapporten cuts through the fells. At Riksgränsen, a ski resort that grew up with the railway around 1900, the line crosses into Norway, and the land drops steeply through gorges to the Rombaksfjord and Narvik, the ice-free port that ships the Swedish ore. In April 1940 two naval battles were fought in the fjord in front of the town.\n\n*Navigation:* follow the railway and the E10 road north-west to the lake and along its south shore past Abisko, with Lapporten on your left. Cruise 5,500 ft; the pass at Riksgränsen is about 500 m high with fells of 1,500 m on both sides. Do not enter it if cloud is on the ridges. Descend over the Rombaksfjord past Narvik and follow the Ofotfjord west to Evenes, shared with the Norwegian air force, with a 2,800 m paved runway.",
+        "uk": "**Етап 3 — Турнетреск, Абіску й спуск до Нарвіка.** Від Кіруни маршрут іде вздовж рудної залізниці на північний захід до Турнетреска — довгого гірського озера, одного з найбільших у Швеції. На його південному березі лежить Абіску, на краю національного парку, заснованого 1909 року; на південному сході сопки прорізає глибока U-подібна долина Лаппортен. У Ріксгренсені, гірськолижному курорті, що виріс разом із залізницею близько 1900 року, колія переходить у Норвегію, і земля круто спадає ущелинами до Ромбакс-фіорду й Нарвіка — незамерзного порту, звідки вивозять шведську руду. У квітні 1940 року у фіорді перед містом відбулися дві морські битви.\n\n*Навігація:* летіть уздовж залізниці й дороги E10 на північний захід до озера й далі його південним берегом повз Абіску, лишаючи Лаппортен ліворуч. Крейсерська висота 5500 футів; перевал біля Ріксгренсена лежить на висоті близько 500 м, обабіч сопки до 1500 м. Не заходьте в перевал, якщо хмари лежать на хребтах. Знижуйтеся над Ромбакс-фіордом повз Нарвік і летіть Офот-фіордом на захід до Евенеса, який аеропорт ділить із норвезькими ВПС; смуга 2800 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ENEV",
+      "to": "ENTC",
+      "via": [
+        {
+          "name": { "en": "Bardufoss air station", "uk": "Авіабаза Бардуфосс" },
+          "lat": 69.056,
+          "lon": 18.54
+        },
+        {
+          "name": { "en": "Arctic Cathedral, Tromsø", "uk": "Арктичний собор, Тромсе" },
+          "lat": 69.6482,
+          "lon": 18.9871
+        },
+        {
+          "name": {
+            "en": "Håkøya, where the Tirpitz was sunk",
+            "uk": "Гокея, де потопили «Тірпіц»"
+          },
+          "lat": 69.647,
+          "lon": 18.807
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Bardufoss and Tromsø.** North of Evenes the route crosses a land of lakes, birch forest and steep fells to the Målselv valley and Bardufoss, which counts as Norway's oldest air station still in use: the first aircraft, a Tiger Moth, landed there on 26 March 1938. In May and June 1940 RAF Gladiators and Hurricanes flew from it over the Narvik front. The route then follows the Balsfjord north to Tromsø. On the mainland shore stands the Arctic Cathedral of 1965, its white triangular roof facing the city across the sound. West of the island of Tromsøya lies Håkøya, off which the battleship Tirpitz capsized under Lancaster attack on 12 November 1944.\n\n*Navigation:* fly north-east through the valleys to Bardufoss, a military airport with its own control zone: call it before passing over the field or keep clear. Then follow the Balsfjord north at 3,500 ft with high fells on both sides. Over Tromsø keep at least 1,500 ft and follow the tower's instructions: pass the cathedral, cross the island to Håkøya and turn back to the airport. Tromsø has a 2,444 m paved runway.",
+        "uk": "**Етап 4 — Бардуфосс і Тромсе.** На північ від Евенеса маршрут перетинає край озер, березових лісів і крутих сопок до долини Мользелв і Бардуфосса, який вважають найстарішою чинною авіабазою Норвегії: перший літак, Tiger Moth, сів тут 26 березня 1938 року. У травні й червні 1940 року звідси над нарвіцьким фронтом літали «Гладіатори» й «Гаррікейни» RAF. Далі маршрут іде Балс-фіордом на північ до Тромсе. На материковому березі стоїть Арктичний собор 1965 року, його білий трикутний дах дивиться на місто через протоку. На захід від острова Тромсея лежить Гокея, біля якої 12 листопада 1944 року під ударами «Ланкастерів» перекинувся лінкор «Тірпіц».\n\n*Навігація:* летіть на північний схід долинами до Бардуфосса — військового аеропорту з власною контрольованою зоною: перед прольотом над аеродромом виходьте на зв'язок або обминайте його. Далі Балс-фіордом на північ на 3500 футах, з високими сопками обабіч. Над Тромсе тримайте щонайменше 1500 футів і виконуйте вказівки диспетчера: минайте собор, перетинайте острів до Гокеї й повертайте до аеропорту. У Тромсе смуга 2444 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ENTC",
+      "to": "ENAT",
+      "via": [
+        {
+          "name": {
+            "en": "Lyngseidet, gap in the Lyngen Alps",
+            "uk": "Люнгсейдет, прохід у Люнгенських Альпах"
+          },
+          "lat": 69.576,
+          "lon": 20.22
+        },
+        {
+          "name": {
+            "en": "Kåfjord, Tirpitz anchorage 1943–44",
+            "uk": "Кофіорд, стоянка «Тірпіца» 1943–1944"
+          },
+          "lat": 69.9389,
+          "lon": 23.0286
+        },
+        {
+          "name": {
+            "en": "Alta Museum and rock carvings, Hjemmeluft",
+            "uk": "Музей Альти й наскельні малюнки, Єммелуфт"
+          },
+          "lat": 69.9475,
+          "lon": 23.1866
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Lyngen Alps, Kåfjord and the rock carvings.** East of Tromsø the route crosses the Ullsfjord to Lyngseidet, a village on a low neck of land between the two halves of the Lyngen Alps. To the south the glaciers rise towards Jiehkkevárri, at 1,833 m the highest summit of the range; to the north the jagged ridges run out to the sea. Beyond the Lyngenfjord the route crosses the fjords and plateaus of the coast to Kåfjord, an arm of the Altafjord where the Tirpitz lay from March 1943. British midget submarines damaged her here in September 1943, and carrier aircraft attacked her on 3 April 1944. At Hjemmeluft, on the edge of Alta, the Alta Museum stands beside rock carvings of reindeer, boats and hunters.\n\n*Navigation:* climb to 5,500 ft before the Ullsfjord and cross the Lyngen Alps only through the low gap at Lyngseidet, well clear of the glaciers. Then fly east over the coast, keeping the higher plateau inland on your right; expect strong wind and turbulence over the ridges. Descend over Kåfjord along the fjord. Alta has a 2,244 m paved runway at the head of the fjord.",
+        "uk": "**Етап 5 — Люнгенські Альпи, Кофіорд і наскельні малюнки.** На схід від Тромсе маршрут перетинає Ульс-фіорд до Люнгсейдета — села на низькому перешийку між двома половинами Люнгенських Альп. На півдні льодовики здіймаються до Єккеваррі заввишки 1833 м, найвищої вершини хребта; на півночі зубчасті гребені тягнуться до моря. За Люнген-фіордом маршрут перетинає фіорди й плато узбережжя до Кофіорда — рукава Альта-фіорду, де з березня 1943 року стояв «Тірпіц». Британські надмалі підводні човни пошкодили його тут у вересні 1943 року, а 3 квітня 1944 року його атакували палубні літаки. У Єммелуфті, на околиці Альти, Музей Альти стоїть поруч із наскельними малюнками оленів, човнів і мисливців.\n\n*Навігація:* наберіть 5500 футів перед Ульс-фіордом і перетинайте Люнгенські Альпи тільки низьким проходом біля Люнгсейдета, далеко від льодовиків. Далі летіть на схід над узбережжям, лишаючи вище плато праворуч; над хребтами чекайте сильного вітру й турбулентності. Знижуйтеся над Кофіордом уздовж фіорду. В Альті смуга 2244 м із твердим покриттям у кінці фіорду."
+      }
+    },
+    {
+      "from": "ENAT",
+      "to": "ENKA",
+      "via": [
+        {
+          "name": { "en": "Alta Canyon", "uk": "Каньйон Альти" },
+          "lat": 69.7666,
+          "lon": 23.7029
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Alta Canyon to Kautokeino.** South of Alta the river climbs through pine forest into a deep gorge: the Alta Canyon, about 12 km long and 300–400 m deep, often called the largest canyon in Northern Europe. Beyond it the land opens onto Finnmarksvidda, a wide upland of birch scrub, lakes and bogs where Sámi families herd reindeer. The river, here called the Kautokeino river, leads south to Guovdageaidnu – Kautokeino. Nearly everyone in the municipality speaks Northern Sámi, the Sámi University of Applied Sciences has its seat here, and the Sámi Easter Festival is the largest event of the year.\n\n*Navigation:* follow the Alta river south-east to the canyon and look down into it from 3,500 ft; do not descend into it. Then follow the river and road 93 south over the plateau. Cruise 3,500 ft; the upland has few landmarks and the weather can close in fast. Kautokeino has a 1,117 m unpaved runway; do not count on fuel there and fill up at Alta.",
+        "uk": "**Етап 6 — Каньйон Альти до Каутокейно.** На південь від Альти річка підіймається сосновим лісом у глибоку ущелину — каньйон Альти, завдовжки близько 12 км і завглибшки 300–400 м, який часто називають найбільшим каньйоном Північної Європи. За ним відкривається Фінмарксвідда — широка височина з березовим чагарником, озерами й болотами, де саамські родини випасають північних оленів. Річка, яку тут звуть Каутокейно, веде на південь до Гуовдагейну — Каутокейно. Майже всі в цій громаді говорять північносаамською, тут розташований Саамський університет прикладних наук, а саамський Великодній фестиваль — найбільша подія року.\n\n*Навігація:* летіть уздовж річки Альта на південний схід до каньйону й дивіться в нього з 3500 футів, не знижуючись у нього. Далі вздовж річки й дороги 93 на південь над плато. Крейсерська висота 3500 футів; на височині мало орієнтирів, а погода може швидко зіпсуватися. У Каутокейно смуга 1117 м без твердого покриття; не розраховуйте там на пальне й заправтеся в Альті."
+      }
+    },
+    {
+      "from": "ENKA",
+      "to": "EFET",
+      "via": [
+        {
+          "name": { "en": "Hetta on Lake Ounasjärvi", "uk": "Гетта на озері Оунас'ярві" },
+          "lat": 68.385,
+          "lon": 23.639
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Across the border to Hetta.** South of Kautokeino the route stays over the open upland, a land of low rounded fells, lakes, bogs and reindeer fences, and crosses from Norway into Finland. The land falls gently towards Lake Ounasjärvi and the village of Hetta, the centre of Enontekiö, the north-western arm of Finland, where about a fifth of the people are Sámi and Northern Sámi is an official language beside Finnish. Hetta is one end of the Hetta–Pallas trail, marked in 1934 and the oldest marked hiking trail in Finland. North-west of here, beyond the fells, the three borders meet at the cairn of Treriksröset.\n\n*Navigation:* follow the road south from Kautokeino over the upland to the border and on to Hetta. Cruise 3,000 ft; the terrain is low but remote, with few roads and no villages between. Enontekiö airport lies just west of Hetta and is busiest in the winter season, so check its opening hours. It has a 1,992 m paved runway.",
+        "uk": "**Етап 7 — Через кордон до Гетти.** На південь від Каутокейно маршрут лишається над відкритою височиною — краєм низьких округлих сопок, озер, боліт і оленячих огорож — і переходить із Норвегії до Фінляндії. Земля полого спадає до озера Оунас'ярві й села Гетта, центру Енонтекіє — північно-західного виступу Фінляндії, де близько п'ятої частини людей — саами, а північносаамська мова має офіційний статус поряд із фінською. Гетта — один кінець стежки Гетта — Паллас, позначеної 1934 року, найстарішої маркованої туристичної стежки Фінляндії. На північний захід звідси, за сопками, три кордони сходяться біля кам'яної піраміди Треріксрьосет.\n\n*Навігація:* летіть уздовж дороги на південь від Каутокейно над височиною до кордону й далі до Гетти. Крейсерська висота 3000 футів; рельєф невисокий, але безлюдний, між селами мало доріг. Аеропорт Енонтекіє лежить одразу на захід від Гетти й найжвавіший узимку, тож перевірте години роботи. Смуга 1992 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EFET",
+      "to": "EFKT",
+      "via": [
+        {
+          "name": { "en": "Pallas fells, west side", "uk": "Сопки Паллас, західний бік" },
+          "lat": 68.15,
+          "lon": 23.93
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Past the Pallas fells to Kittilä.** From Hetta the route turns south-east along the chain of bare, rounded fells of Pallas-Yllästunturi National Park, one of the first national parks in Finland, founded in 1938 and now the third largest in the country. The highest of the Pallas fells, Taivaskero, reaches 809 m, and the Hetta–Pallas trail runs over their tops. South of them forest takes over again, and the route comes down into the valley of the Ounasjoki at Kittilä, with the ski slopes of Levi on the fell north of the airport.\n\n*Navigation:* fly south-east from Hetta and keep the Pallas fells on your left, passing their west side at 3,500 ft; do not cross the tops in cloud. Then follow the valley south-east to Kittilä. Kittilä's control zone is busy in the ski season with charter flights. Kittilä has a 2,486 m paved runway.",
+        "uk": "**Етап 8 — Повз сопки Паллас до Кіттіля.** Від Гетти маршрут повертає на південний схід уздовж ланцюга голих округлих сопок національного парку Паллас-Юлляестунтурі — одного з перших національних парків Фінляндії, заснованого 1938 року, а тепер третього за розміром у країні. Найвища із сопок Паллас, Тайваскеро, сягає 809 м, і стежка Гетта — Паллас проходить їхніми верхівками. На південь від них знову починається ліс, і маршрут спускається в долину річки Оунасйокі біля Кіттіля, де на сопці на північ від аеропорту видно гірськолижні схили Леві.\n\n*Навігація:* летіть від Гетти на південний схід, лишаючи сопки Паллас ліворуч, і минайте їх із заходу на 3500 футах; не перетинайте вершини в хмарах. Далі долиною на південний схід до Кіттіля. У гірськолижний сезон контрольована зона Кіттіля зайнята чартерними рейсами. У Кіттілі смуга 2486 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EFKT",
+      "to": "EFRO",
+      "via": [
+        {
+          "name": {
+            "en": "Arktikum museum on the Ounasjoki, Rovaniemi",
+            "uk": "Музей Арктикум над Оунасйокі, Рованіемі"
+          },
+          "lat": 66.5085,
+          "lon": 25.7263
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Down the Ounasjoki to Rovaniemi.** The last leg follows the Ounasjoki south through forest, bog and scattered villages to Rovaniemi, where it joins the Kemijoki between the hills of Ounasvaara and Korkalovaara. The withdrawing German army burned about nine tenths of the town in October 1944, and Alvar Aalto's plan of 1945 laid out its main roads in the shape of a reindeer's head and antlers. On the bank of the Ounasjoki stands the Arktikum, a science museum of the Arctic built into the river bank. The airport lies north of the city, on the Arctic Circle where the tour began.\n\n*Navigation:* follow the Ounasjoki south at 2,500 ft, call Rovaniemi before entering its control zone, pass the Arktikum and the river confluence at least 1,500 ft above the city, and turn north to the airport. Rovaniemi has a 3,004 m paved runway and is busy with charter flights before Christmas.",
+        "uk": "**Етап 9 — Униз Оунасйокі до Рованіемі.** Останній етап іде вздовж Оунасйокі на південь лісами, болотами й рідкими селами до Рованіемі, де вона впадає в Кемійокі між пагорбами Оунасваара й Коркаловаара. Відступаючи в жовтні 1944 року, німецька армія спалила близько дев'яти десятих міста, а план Алвара Аалто 1945 року проклав головні вулиці у формі голови й рогів північного оленя. На березі Оунасйокі стоїть Арктикум — науковий музей Арктики, вбудований у річковий берег. Аеропорт лежить на північ від міста, на Полярному колі, де тур починався.\n\n*Навігація:* летіть уздовж Оунасйокі на південь на 2500 футах, перед входом у контрольовану зону Рованіемі виходьте на зв'язок, минайте Арктикум і злиття річок щонайменше на 1500 футах над містом і повертайте на північ до аеропорту. У Рованіемі смуга 3004 м із твердим покриттям; перед Різдвом тут багато чартерних рейсів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rovaniemi",
+    "https://en.wikipedia.org/wiki/Pajala",
+    "https://en.wikipedia.org/wiki/Pello",
+    "https://en.wikipedia.org/wiki/Vittangi",
+    "https://en.wikipedia.org/wiki/Kiruna",
+    "https://en.wikipedia.org/wiki/Kiruna_Church",
+    "https://en.wikipedia.org/wiki/Kiirunavaara",
+    "https://en.wikipedia.org/wiki/Esrange",
+    "https://sscspace.com/esrange/safety-information/",
+    "https://en.wikipedia.org/wiki/North_European_Aerospace_Test_range",
+    "https://en.wikipedia.org/wiki/Abisko_National_Park",
+    "https://en.wikipedia.org/wiki/Abisko",
+    "https://en.wikipedia.org/wiki/Lapporten",
+    "https://en.wikipedia.org/wiki/Riksgränsen",
+    "https://en.wikipedia.org/wiki/Battles_of_Narvik",
+    "https://en.wikipedia.org/wiki/Bardufoss_Air_Station",
+    "https://en.wikipedia.org/wiki/Arctic_Cathedral",
+    "https://en.wikipedia.org/wiki/Håkøya",
+    "https://en.wikipedia.org/wiki/Operation_Catechism",
+    "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "https://en.wikipedia.org/wiki/Latham_47",
+    "https://en.wikipedia.org/wiki/Lyngen_Alps",
+    "https://en.wikipedia.org/wiki/Kåfjord,_Alta",
+    "https://en.wikipedia.org/wiki/Rock_Art_of_Alta",
+    "https://en.wikipedia.org/wiki/Alta_Museum",
+    "https://en.wikipedia.org/wiki/Alta_Canyon",
+    "https://en.wikipedia.org/wiki/Kautokeino_Municipality",
+    "https://en.wikipedia.org/wiki/Enontekiö",
+    "https://en.wikipedia.org/wiki/Three-Country_Cairn",
+    "https://en.wikipedia.org/wiki/Pallas-Yllästunturi_National_Park"
+  ]
+}

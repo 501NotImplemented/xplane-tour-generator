@@ -1,0 +1,228 @@
+{
+  "id": "world-vfr-ua-wings",
+  "countries": ["UA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Wings of Ukraine: Aviation History from Kyiv to Poltava",
+    "uk": "Крила України: авіаційна історія від Києва до Полтави"
+  },
+  "summary": {
+    "en": "Eight legs in a loop from Zhuliany and its aviation museum: Antonov's airfields, Korolev's Zhytomyr, the flight schools of Kropyvnytskyi and Kremenchuk, the Operation Frantic bases of 1944 at Poltava, Myrhorod and Pyriatyn, and back to Kyiv past the field where Nesterov flew the first loop.",
+    "uk": "Вісім етапів колом від Жулян і їхнього музею авіації: аеродроми Антонова, Житомир Корольова, льотні школи Кропивницького й Кременчука, бази операції «Френтік» 1944 року в Полтаві, Миргороді й Пирятині — і назад до Києва повз поле, де Нестеров виконав першу петлю."
+  },
+  "story": {
+    "en": "Kyiv was one of the early centres of aviation in the Russian Empire. Ihor Sikorsky, born in the city in 1889, built his first helicopter attempts and aeroplanes there in 1909–1911. On 27 August (9 September) 1913 the army pilot Petr Nesterov flew the first loop over the Syrets field on the north-west edge of the city. Later the city became the home of Oleh Antonov's design bureau, which moved there in 1952 and built transport aircraft from the An-2 to the An-225.\n\nThe tour starts at Zhuliany, where the State Aviation Museum shows dozens of aircraft beside the runway, and passes the Antonov airfields at Sviatoshyn and Hostomel. It flies west to Zhytomyr, where Serhii Korolev, the chief designer of the first Soviet rockets and spacecraft, was born in 1907; a museum of cosmonautics bears his name. The loop then turns south-east over Bila Tserkva to Kropyvnytskyi, where the Flight Academy of the National Aviation University trains airline pilots, and to Kremenchuk with its flight college.\n\nThe heart of the tour is Operation Frantic. In 1944 the United States Army Air Forces flew shuttle bombing missions from Britain and Italy to three airfields in Ukraine: B-17 bombers landed at Poltava and Myrhorod, P-51 Mustang fighters at Pyriatyn. The first mission arrived on 2 June 1944. On the night of 21–22 June German bombers struck Poltava and destroyed 47 B-17s on the ground. The last shuttle mission flew in September 1944. Poltava air base now houses the Museum of Long-Range Aviation.\n\nFrom Myrhorod the route runs north past Pyriatyn and the Pryluky air base to Nizhyn, and back across the Desna and the Dnieper to Kyiv. Kharkiv, with its aviation institute and aircraft plant, and the air base at Chuhuiv also belong to this story, but they lie near the front line and are not part of this tour.\n\nThe land is flat, with wide river valleys; several destinations are former military airfields with long runways.",
+    "uk": "Київ був одним із перших осередків авіації в Російській імперії. Ігор Сікорський, який народився в цьому місті 1889 року, збудував тут у 1909–1911 роках свої перші гелікоптери-спроби й літаки. 27 серпня (9 вересня) 1913 року військовий льотчик Петро Нестеров виконав над Сирецьким полем на північно-західній околиці міста першу «мертву петлю». Згодом у Києві оселилося конструкторське бюро Олега Антонова, яке переїхало сюди 1952 року й будувало транспортні літаки від Ан-2 до Ан-225.\n\nТур починається в Жулянах, де біля злітної смуги Державний музей авіації показує десятки літаків, і минає аеродроми Антонова у Святошині й Гостомелі. Він летить на захід до Житомира, де 1907 року народився Сергій Корольов, головний конструктор перших радянських ракет і космічних кораблів; його ім'я носить музей космонавтики. Далі коло повертає на південний схід через Білу Церкву до Кропивницького, де Льотна академія Національного авіаційного університету готує пілотів авіаліній, і до Кременчука з його льотним коледжем.\n\nСерце туру — операція «Френтік». 1944 року Військово-повітряні сили армії США виконували човникові бомбардування з Британії та Італії з посадкою на трьох аеродромах в Україні: бомбардувальники B-17 сідали в Полтаві й Миргороді, винищувачі P-51 «Мустанг» — у Пирятині. Перша місія прибула 2 червня 1944 року. У ніч на 22 червня німецькі бомбардувальники вдарили по Полтаві й знищили на землі 47 B-17. Остання човникова місія відбулася у вересні 1944 року. Нині на полтавській авіабазі працює Музей далекої авіації.\n\nВід Миргорода маршрут іде на північ повз Пирятин і авіабазу Прилуки до Ніжина й через Десну та Дніпро повертається до Києва. До цієї історії належать і Харків з авіаційним інститутом та авіазаводом, і авіабаза в Чугуєві, але вони лежать біля лінії фронту, тож до туру не входять.\n\nКрай рівнинний, із широкими річковими долинами; кілька пунктів призначення — колишні військові аеродроми з довгими смугами."
+  },
+  "legs": [
+    {
+      "from": "UKKK",
+      "to": "XUK000G",
+      "via": [
+        {
+          "airport": "XUK000K",
+          "action": "low-pass",
+          "lat": 50.4783,
+          "lon": 30.385
+        },
+        {
+          "airport": "UKKM",
+          "action": "low-pass",
+          "lat": 50.6003,
+          "lon": 30.1936
+        },
+        {
+          "name": {
+            "en": "Korolev Museum of Cosmonautics, Zhytomyr",
+            "uk": "Музей космонавтики імені Корольова, Житомир"
+          },
+          "lat": 50.2549,
+          "lon": 28.6575
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Zhuliany, Sviatoshyn, Hostomel and Zhytomyr.** The tour starts at Zhuliany, Kyiv's city airport, where the State Aviation Museum displays airliners, military aircraft and helicopters along the edge of the field. A short hop north-west brings you to Sviatoshyn, the factory airfield of the Antonov company, and then to Hostomel, Antonov's long-runway airfield for test flights and heavy cargo aircraft. From there the route turns west over the forests along the Zhytomyr highway to Zhytomyr, the birthplace of Serhii Korolev. The Korolev Museum of Cosmonautics in the city centre shows rockets and spacecraft.\n\n*Navigation:* leave the Zhuliany control zone to the north-west, low-pass Sviatoshyn and Hostomel only with clearance in the real world, then fly west along the highway. Cruise 2,000 ft, at least 1,500 ft over Kyiv and Zhytomyr. Zhytomyr has a 1,650 m paved runway east of the city; the museum lies a few miles west of the field.",
+        "uk": "**Етап 1 — Жуляни, Святошин, Гостомель і Житомир.** Тур починається в Жулянах, міському аеропорту Києва, де вздовж краю летовища Державний музей авіації показує пасажирські й військові літаки та гелікоптери. Короткий переліт на північний захід приводить до Святошина — заводського аеродрому підприємства «Антонов», а тоді до Гостомеля, аеродрому Антонова з довгою смугою для випробувань і важких вантажних літаків. Звідти маршрут повертає на захід над лісами вздовж Житомирської траси до Житомира, батьківщини Сергія Корольова. Музей космонавтики імені Корольова в центрі міста показує ракети й космічні апарати.\n\n*Навігація:* виходьте із зони Жулян на північний захід, проліт над Святошином і Гостомелем у реальному світі — лише з дозволу диспетчера, далі летіть на захід уздовж траси. Висота 2000 футів, над Києвом і Житомиром щонайменше 1500 футів. Житомир має бетонну смугу 1650 м на схід від міста; музей лежить за кілька кілометрів на захід від аеродрому."
+      }
+    },
+    {
+      "from": "XUK000G",
+      "to": "XUK000L",
+      "via": [
+        {
+          "airport": "XUK000H",
+          "action": "low-pass",
+          "lat": 50.1583,
+          "lon": 28.7383
+        },
+        {
+          "name": {
+            "en": "Carmelite Monastery, Berdychiv",
+            "uk": "Монастир босих кармелітів, Бердичів"
+          },
+          "lat": 49.8975,
+          "lon": 28.6031
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Ozerne, Berdychiv and Bila Tserkva.** Just south of Zhytomyr lies Ozerne, a large military air base with a runway over 3 km long. The route continues south over fields and woods to Berdychiv, where the fortified Discalced Carmelite monastery stands on a hill above the Hnylopiat river, a landmark easy to recognise from the air. From Berdychiv the leg turns east across the plain to Bila Tserkva on the Ros, whose airfield is a former military base now also used by civil aircraft.\n\n*Navigation:* fly south past Ozerne, staying clear of it in the real world, then on to Berdychiv; turn east-south-east across open country to Bila Tserkva. Cruise 2,000 ft, at least 1,500 ft over the towns. Bila Tserkva has a 2,500 m paved runway on the western edge of the city.",
+        "uk": "**Етап 2 — Озерне, Бердичів і Біла Церква.** Одразу на південь від Житомира лежить Озерне — велика військова авіабаза зі смугою понад 3 км. Маршрут іде далі на південь над полями й лісами до Бердичева, де на пагорбі над річкою Гнилоп'ять стоїть укріплений монастир босих кармелітів — орієнтир, який легко впізнати з повітря. Від Бердичева етап повертає на схід рівниною до Білої Церкви над Россю, чий аеродром — колишня військова база, яка тепер приймає й цивільні літаки.\n\n*Навігація:* летіть на південь повз Озерне, у реальному світі не заходячи в його зону, і далі до Бердичева; поверніть на схід-південний схід відкритою місцевістю до Білої Церкви. Висота 2000 футів, над містами щонайменше 1500 футів. Біла Церква має бетонну смугу 2500 м на західній околиці міста."
+      }
+    },
+    {
+      "from": "XUK000L",
+      "to": "XUK0008",
+      "via": [
+        {
+          "name": {
+            "en": "Moryntsi, Shevchenko's birthplace",
+            "uk": "Моринці, батьківщина Шевченка"
+          },
+          "lat": 49.2581,
+          "lon": 31.0083
+        },
+        {
+          "name": {
+            "en": "Zvenyhorodka",
+            "uk": "Звенигородка"
+          },
+          "lat": 49.0697,
+          "lon": 30.9678
+        },
+        {
+          "airport": "XUK000O",
+          "action": "low-pass",
+          "lat": 48.5592,
+          "lon": 32.3878
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Across the Right Bank to Kropyvnytskyi.** The longest leg of the tour crosses the Right Bank of the Dnieper to the south-east. Past the Ros, the route flies over rolling farmland and the valleys of the Hnylyi Tikych past Moryntsi, where Taras Shevchenko was born, to Zvenyhorodka a few miles further south. Further on, the land opens into the wide fields of the upper Inhul. Kanatove, east of Kropyvnytskyi, is a military airfield. Kropyvnytskyi itself is home to the Flight Academy of the National Aviation University, one of the main schools for airline pilots in Ukraine; its training aircraft are often in the air around the city.\n\n*Navigation:* fly south-east to Moryntsi and south to Zvenyhorodka, then on over the fields towards Kropyvnytskyi; pass Kanatove at a respectful height and turn west to the academy field. Cruise 2,500 ft. Kropyvnytskyi has a 1,600 m grass runway; expect training traffic.",
+        "uk": "**Етап 3 — Правобережжям до Кропивницького.** Найдовший етап туру перетинає Правобережжя на південний схід. За Россю маршрут іде над хвилястими полями й долинами Гнилого Тікичу повз Моринці, де народився Тарас Шевченко, до Звенигородки за кілька миль південніше. Далі земля розкривається широкими полями верхнього Інгулу. Канатове на схід від Кропивницького — військовий аеродром. А в самому Кропивницькому працює Льотна академія Національного авіаційного університету, одна з головних шкіл пілотів авіаліній в Україні; її навчальні літаки часто кружляють над околицями.\n\n*Навігація:* летіть на південний схід до Моринців і на південь до Звенигородки, потім далі над полями до Кропивницького; пройдіть Канатове на безпечній висоті й поверніть на захід до летовища академії. Висота 2500 футів. Кропивницький має ґрунтову смугу 1600 м; очікуйте навчальні польоти."
+      }
+    },
+    {
+      "from": "XUK0008",
+      "to": "XUK000Q",
+      "via": [
+        {
+          "name": {
+            "en": "Kremenchuk dam",
+            "uk": "Кременчуцька ГЕС"
+          },
+          "lat": 49.0775,
+          "lon": 33.2506,
+          "q": "Q3379438"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — To the Dnieper at Kremenchuk.** From Kropyvnytskyi the route runs north-east over the steppe and the upper Inhulets to the Dnieper. At Svitlovodsk the river is held back by the dam of the Kremenchuk hydroelectric plant, behind which the Kremenchuk Reservoir spreads out as far as the eye can see. Just downstream lies Kremenchuk, an industrial city on both banks. Its flight college has a long history of training helicopter pilots, and its helicopters often fly over the area.\n\n*Navigation:* fly north-east to the dam at Svitlovodsk and follow the Dnieper downstream to Kremenchuk. Cruise 2,000 ft, at least 1,500 ft over the city; watch for helicopter traffic. Kremenchuk has a 1,586 m grass runway north-east of the city.",
+        "uk": "**Етап 4 — До Дніпра біля Кременчука.** Від Кропивницького маршрут іде на північний схід над степом і верхів'ям Інгульця до Дніпра. Біля Світловодська річку перегороджує гребля Кременчуцької ГЕС, за якою, скільки сягає око, розливається Кременчуцьке водосховище. Трохи нижче за течією лежить Кременчук — промислове місто на обох берегах. Тутешній льотний коледж має давню історію підготовки пілотів гелікоптерів, і його гелікоптери часто літають над околицями.\n\n*Навігація:* летіть на північний схід до греблі біля Світловодська й далі вниз Дніпром до Кременчука. Висота 2000 футів, над містом щонайменше 1500 футів; стежте за гелікоптерами. Кременчук має ґрунтову смугу 1586 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "XUK000Q",
+      "to": "UKHP",
+      "via": [
+        {
+          "airport": "XUK000N",
+          "action": "low-pass",
+          "lat": 49.6269,
+          "lon": 34.4864
+        },
+        {
+          "name": {
+            "en": "Poltava battlefield",
+            "uk": "Поле Полтавської битви"
+          },
+          "lat": 49.6314,
+          "lon": 34.5528
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Poltava, the Frantic bomber base.** The route crosses the Left Bank north-east over fields and the Vorskla valley to Poltava. On 2 June 1944 American B-17 bombers of the first Frantic shuttle mission landed at the Poltava air base after bombing targets in Hungary. On the night of 21–22 June a German raid destroyed 47 of them on the ground, the heaviest loss of the operation. The air base, north-west of the city centre, is now home to the Museum of Long-Range Aviation, with strategic bombers such as the Tu-160, Tu-95 and Tu-22M3 parked in the open. The field of the Battle of Poltava of 1709 lies just east of the base.\n\n*Navigation:* fly north-east across the Vorskla, low-pass the air base north of the city, circle the battlefield just east of it, then turn south-west to Poltava airport. Cruise 2,000 ft, at least 1,500 ft over the city. Poltava has a 2,541 m paved runway south-west of the city.",
+        "uk": "**Етап 5 — Полтава, база бомбардувальників «Френтіку».** Маршрут перетинає Лівобережжя на північний схід над полями й долиною Ворскли до Полтави. 2 червня 1944 року американські бомбардувальники B-17 першої човникової місії «Френтіку» сіли на полтавській авіабазі після бомбардування цілей в Угорщині. У ніч на 22 червня німецький наліт знищив на землі 47 із них — це найбільша втрата за всю операцію. На авіабазі на північний захід від центру міста тепер працює Музей далекої авіації, де просто неба стоять стратегічні бомбардувальники Ту-160, Ту-95 і Ту-22М3. Поле Полтавської битви 1709 року лежить одразу на схід від бази.\n\n*Навігація:* летіть на північний схід через Ворсклу, пройдіть низько над авіабазою на північ від міста, облетіть поле битви одразу на схід від неї, тоді поверніть на південний захід до аеропорту Полтава. Висота 2000 футів, над містом щонайменше 1500 футів. Полтава має бетонну смугу 2541 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "UKHP",
+      "to": "XUK000E",
+      "via": [
+        {
+          "name": {
+            "en": "Velyki Sorochyntsi",
+            "uk": "Великі Сорочинці"
+          },
+          "lat": 50.0233,
+          "lon": 33.9425
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Velyki Sorochyntsi and Myrhorod.** A short leg north over the fields to the Psel valley at Velyki Sorochyntsi, the village where Nikolai Gogol was born and where a large fair has been held for centuries. From there the route follows the river west to Myrhorod on the Khorol. The air base south of the town was the second B-17 base of Operation Frantic in 1944; after the war it became a fighter base.\n\n*Navigation:* fly north to the Psel at Velyki Sorochyntsi, then west-south-west to Myrhorod. Cruise 2,000 ft. Myrhorod air base has a 2,495 m paved runway; treat it as a military field.",
+        "uk": "**Етап 6 — Великі Сорочинці й Миргород.** Короткий етап на північ над полями до долини Псла біля Великих Сорочинців — села, де народився Микола Гоголь і де віддавна відбувається великий ярмарок. Звідти маршрут іде на захід до Миргорода над Хоролом. Авіабаза на південь від міста 1944 року була другою базою B-17 операції «Френтік»; після війни тут стала база винищувачів.\n\n*Навігація:* летіть на північ до Псла біля Великих Сорочинців, тоді на захід-південний захід до Миргорода. Висота 2000 футів. Авіабаза Миргород має бетонну смугу 2495 м; поводьтеся тут як на військовому аеродромі."
+      }
+    },
+    {
+      "from": "XUK000E",
+      "to": "XUK000A",
+      "via": [
+        {
+          "name": {
+            "en": "Pyriatyn",
+            "uk": "Пирятин"
+          },
+          "lat": 50.2436,
+          "lon": 32.5133
+        },
+        {
+          "airport": "XUK0014",
+          "action": "low-pass",
+          "lat": 50.5667,
+          "lon": 32.3167
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Pyriatyn and Pryluky.** The route heads west-north-west across the Sula basin to Pyriatyn on the Udai. In 1944 the airfield here was the base of the P-51 Mustang escort fighters of Operation Frantic, which flew in with the bombers from Italy and Britain. Today the Pyriatyn national nature park protects the river meadows around the town. North of it lies Pryluky, a large air base that was home to heavy bombers in the Soviet era. The leg ends at Nizhyn, another former military field.\n\n*Navigation:* fly west-north-west to Pyriatyn, follow the Udai north to Pryluky, staying clear of the air base in the real world, then north-west to Nizhyn. Cruise 2,000 ft. Nizhyn has a 2,990 m paved runway north of the town.",
+        "uk": "**Етап 7 — Пирятин і Прилуки.** Маршрут іде на захід-північний захід через басейн Сули до Пирятина над Удаєм. 1944 року тут був аеродром винищувачів супроводу P-51 «Мустанг» операції «Френтік», які прилітали разом із бомбардувальниками з Італії та Британії; нині заплавні луки довкола міста охороняє Пирятинський національний природний парк. На північ звідти лежать Прилуки — велика авіабаза, де за радянських часів стояли важкі бомбардувальники. Етап завершується в Ніжині, ще одному колишньому військовому аеродромі.\n\n*Навігація:* летіть на захід-північний захід до Пирятина, вздовж Удаю на північ до Прилук, у реальному світі не заходячи в зону авіабази, потім на північний захід до Ніжина. Висота 2000 футів. Ніжин має бетонну смугу 2990 м на північ від міста."
+      }
+    },
+    {
+      "from": "XUK000A",
+      "to": "XUK0012",
+      "via": [
+        {
+          "name": {
+            "en": "Kozelets",
+            "uk": "Козелець"
+          },
+          "lat": 50.9,
+          "lon": 31.1167
+        },
+        {
+          "name": {
+            "en": "Syrets field, Kyiv",
+            "uk": "Сирецьке поле, Київ"
+          },
+          "lat": 50.477,
+          "lon": 30.435
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Kozelets and Nesterov's field.** The last leg runs south-west past Kozelets and its large baroque cathedral, across the Desna and the Dnieper to the north-western edge of Kyiv. Here, over the Syrets field, then a military parade ground, Petr Nesterov flew the first loop in history on 27 August (9 September) 1913 in a Nieuport IV monoplane. A year later he died in the first aerial ramming, over Galicia. Kyiv's early aviators, Sikorsky among them, worked in the city in the same years. The tour ends at Chaika, a sport and general aviation airfield just west of the city.\n\n*Navigation:* fly south-west over Kozelets, cross the Dnieper north of Kyiv and pass Syrets on the edge of the city, keeping north of the Zhuliany control zone; then head west to Chaika. Cruise 2,000 ft, at least 1,500 ft over Kyiv. Chaika has a 1,249 m grass runway.",
+        "uk": "**Етап 8 — Козелець і поле Нестерова.** Останній етап іде на південний захід повз Козелець із його великим бароковим собором, через Десну й Дніпро до північно-західної околиці Києва. Тут, над Сирецьким полем, тоді військовим плацом, Петро Нестеров 27 серпня (9 вересня) 1913 року на моноплані «Ньюпор IV» виконав першу в історії «мертву петлю». Через рік він загинув, здійснивши перший повітряний таран над Галичиною. У ті самі роки в Києві працювали й інші перші авіатори, серед них Сікорський. Тур завершується в Чайці — аеродромі спортивної й загальної авіації одразу на захід від міста.\n\n*Навігація:* летіть на південний захід над Козельцем, перетніть Дніпро на північ від Києва й пройдіть Сирець на краю міста, тримаючись на північ від зони Жулян; потім ідіть на захід до Чайки. Висота 2000 футів, над Києвом щонайменше 1500 футів. Чайка має ґрунтову смугу 1249 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Operation_Frantic",
+    "https://en.wikipedia.org/wiki/Pyotr_Nesterov",
+    "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+    "https://en.wikipedia.org/wiki/Sergei_Korolev",
+    "https://en.wikipedia.org/wiki/Antonov",
+    "https://en.wikipedia.org/wiki/State_Aviation_Museum",
+    "https://en.wikipedia.org/wiki/Poltava_Air_Base",
+    "https://en.wikipedia.org/wiki/Flight_Academy_of_the_National_Aviation_University"
+  ]
+}

@@ -224,6 +224,14 @@ describe('readWorldTours', () => {
     expect(read.broken.map((entry) => entry.file)).toEqual(['world-vfr-bad.json']);
   });
 
+  it('reads a helicopter tour', async () => {
+    const { directory: folder } = await setUp();
+    const helicopter = { ...Tour, id: 'world-vfr-heli', aircraftClass: 'helicopter' };
+    await writeFile(path.join(folder, 'world-vfr-heli.json'), JSON.stringify(helicopter));
+    const read = await readWorldTours(folder);
+    expect(read.tours.map((tour) => tour.aircraftClass)).toEqual(['helicopter']);
+  });
+
   it('finds no tours where there is no folder', async () => {
     expect(await readWorldTours(path.join(os.tmpdir(), 'xtour-no-such-folder'))).toEqual({
       tours: [],

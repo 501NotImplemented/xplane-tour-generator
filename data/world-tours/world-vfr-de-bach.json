@@ -1,0 +1,280 @@
+{
+  "id": "world-vfr-de-bach",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "In the Footsteps of Bach: from Eisenach to Lübeck",
+    "uk": "Шляхами Баха: від Айзенаха до Любека"
+  },
+  "summary": {
+    "en": "Seven legs through the life of Johann Sebastian Bach: from his birthplace Eisenach past Ohrdruf, Arnstadt and Dornheim to Weimar, Mühlhausen, Köthen and Leipzig, then north past Handel's Halle and Telemann's Magdeburg to Lüneburg, where he went to school, and Lübeck, where he went to hear Buxtehude.",
+    "uk": "Сім етапів життям Йоганна Себастьяна Баха: від рідного Айзенаха повз Ордруф, Арнштадт і Дорнгайм до Веймара, Мюльгаузена, Кетена й Лейпцига, далі на північ повз Генделеве Галле й Телеманів Магдебург до Люнебурга, де він навчався, і Любека, куди він ходив слухати Букстегуде."
+  },
+  "story": {
+    "en": "Johann Sebastian Bach spent his whole life in a small part of central and northern Germany, and nearly all the places of that life can be linked by short flights. He was born in Eisenach in March 1685 into a large family of musicians. Orphaned at nine, he lived with his elder brother in Ohrdruf, and at fifteen he went north to Lüneburg as a choral scholar at St Michael's school, from where he heard the organists of Hamburg and, very likely, the French court orchestra of Celle.\n\nHis first posts were in Thuringia: organist of the New Church in Arnstadt from 1703, from where he travelled to Lübeck in the winter of 1705, by tradition on foot, to hear Dieterich Buxtehude; organist of St Blasius in Mühlhausen in 1707, the year he married his cousin Maria Barbara in the village church of Dornheim; court organist and concertmaster in Weimar from 1708. In 1717 he became Kapellmeister to Prince Leopold of Anhalt-Köthen, where much of his instrumental music was written and the Brandenburg Concertos were dedicated in 1721. From 1723 until his death in 1750 he was Thomaskantor in Leipzig, and he is buried in St Thomas Church.\n\nThe tour follows that life in seven legs, south to north. Along the way it passes the birthplaces of two of his great contemporaries, George Frideric Handel, born in Halle a month before Bach, and Georg Philipp Telemann, born in Magdeburg in 1681, and Weissenfels, whose court first heard his Hunting Cantata in 1713. It ends at Lübeck's St Mary's Church, where Buxtehude played.\n\nThe country is flat to gently hilly, but busy: the control zones of Erfurt, Leipzig/Halle, Hamburg and Lübeck lie close to the route. Dessau, where Hugo Junkers built the first all-metal airliners, is a few miles north of Köthen.",
+    "uk": "Йоганн Себастьян Бах прожив усе життя в невеликій частині середньої та північної Німеччини, і майже всі місця цього життя можна поєднати короткими перельотами. Він народився в Айзенаху в березні 1685 року у великій родині музикантів. Осиротівши в дев'ять років, жив у старшого брата в Ордруфі, а в п'ятнадцять поїхав на північ, до Люнебурга, хористом-стипендіатом школи при церкві Святого Михаїла; звідти він слухав гамбурзьких органістів і, найпевніше, французький придворний оркестр у Целле.\n\nПерші посади він обіймав у Тюрингії: органіст Нової церкви в Арнштадті від 1703 року — звідти взимку 1705 року він подався до Любека, за переказами пішки, слухати Дітеріха Букстегуде; органіст церкви Святого Власія в Мюльгаузені 1707 року — того самого року він обвінчався зі своєю кузиною Марією Барбарою в сільській церкві Дорнгайма; придворний органіст і концертмейстер у Веймарі від 1708 року. 1717 року він став капельмейстером князя Леопольда Ангальт-Кетенського; тут постала велика частина його інструментальної музики, а 1721 року він присвятив Бранденбурзькі концерти. Від 1723 року до смерті 1750 року він був кантором Томаскірхе в Лейпцигу і похований у цій церкві.\n\nТур іде цим життям сімома етапами з півдня на північ. Дорогою він минає батьківщини двох великих сучасників Баха — Георга Фрідріха Генделя, що народився в Галле на місяць раніше за Баха, і Георга Філіппа Телемана, що народився в Магдебурзі 1681 року, — а також Вайсенфельс, при дворі якого 1713 року вперше прозвучала його Мисливська кантата. Закінчується тур біля любецької Марієнкірхе, де грав Букстегуде.\n\nКрай рівний або злегка горбистий, але жвавий: біля маршруту лежать контрольовані зони Ерфурта, Лейпцига/Галле, Гамбурга й Любека. Дессау, де Гуго Юнкерс будував перші суцільнометалеві лайнери, — за кілька миль на північ від Кетена."
+  },
+  "legs": [
+    {
+      "from": "EDGE",
+      "to": "EDOU",
+      "via": [
+        {
+          "name": {
+            "en": "Ohrdruf",
+            "uk": "Ордруф"
+          },
+          "lat": 50.8272,
+          "lon": 10.7328
+        },
+        {
+          "name": {
+            "en": "Bach Church, Arnstadt",
+            "uk": "Церква Баха, Арнштадт"
+          },
+          "lat": 50.8344,
+          "lon": 10.9469
+        },
+        {
+          "name": {
+            "en": "Dornheim village church",
+            "uk": "Сільська церква Дорнгайма"
+          },
+          "lat": 50.8297,
+          "lon": 11.0122
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Eisenach, Ohrdruf, Arnstadt and Dornheim.** Bach was born in Eisenach in 1685; the Bach House museum stands in the old town below the Wartburg, which is seen on its ridge after take-off. The route follows the northern edge of the Thuringian Forest south-east to Ohrdruf, where the orphaned boy lived with his brother from 1695 to 1700. Arnstadt, the next town, gave him his first post as organist of the New Church, now called the Bach Church, in 1703. Just east of it lies the village of Dornheim, where he married Maria Barbara Bach in 1707. The route then crosses the Ilm valley to Weimar.\n\n*Navigation:* fly south-east along the foot of the Thuringian Forest to Ohrdruf, east to Arnstadt and Dornheim, then north-east to Weimar-Umpferstedt, keeping south of the Erfurt-Weimar control zone. Ohrdruf has a military training area south of the town. Cruise 3,000 ft. Weimar-Umpferstedt has a 661 m unpaved runway.",
+        "uk": "**Етап 1 — Айзенах, Ордруф, Арнштадт і Дорнгайм.** Бах народився в Айзенаху 1685 року; музей «Дім Баха» стоїть у старому місті під Вартбургом, який після зльоту видно на гребені. Маршрут іде північним краєм Тюринзького лісу на південний схід до Ордруфа, де хлопчик-сирота жив у брата з 1695 до 1700 року. Наступне місто, Арнштадт, дало йому 1703 року першу посаду — органіста Нової церкви, яку тепер звуть церквою Баха. Трохи на схід лежить село Дорнгайм, де 1707 року він обвінчався з Марією Барбарою Бах. Далі маршрут перетинає долину Ільму до Веймара.\n\n*Навігація:* летіть на південний схід уздовж підніжжя Тюринзького лісу до Ордруфа, на схід до Арнштадта й Дорнгайма, потім на північний схід до Веймар-Умпферштедта, тримаючись на південь від контрольованої зони Ерфурт-Веймар. На південь від Ордруфа — військовий полігон. Висота 3000 футів. У Веймар-Умпферштедті ґрунтова смуга 661 м."
+      }
+    },
+    {
+      "from": "EDOU",
+      "to": "EDEQ",
+      "via": [
+        {
+          "name": {
+            "en": "City Palace, Weimar",
+            "uk": "Міський палац, Веймар"
+          },
+          "lat": 50.981,
+          "lon": 11.3325
+        },
+        {
+          "name": {
+            "en": "Erfurt Cathedral",
+            "uk": "Ерфуртський собор"
+          },
+          "lat": 50.9756,
+          "lon": 11.0233
+        },
+        {
+          "name": {
+            "en": "St Blasius Church, Mühlhausen",
+            "uk": "Церква Святого Власія, Мюльгаузен"
+          },
+          "lat": 51.2081,
+          "lon": 10.4519
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Weimar, Erfurt and Mühlhausen.** Bach served the Weimar court from 1708 to 1717 as organist and later concertmaster, and wrote many of his organ works there; his time ended with a month under arrest when he asked to leave. West of Weimar lies Erfurt, where his parents had married and many Bachs worked as town musicians; its cathedral and the church of St Severus stand side by side above the old town. The route then crosses the open farmland of the Thuringian Basin north-west to Mühlhausen, a walled imperial city of many churches. Bach was organist of St Blasius there in 1707 and 1708, and his cantata for the town council was the first of his works to be printed.\n\n*Navigation:* fly west over Weimar to Erfurt, calling Erfurt Tower or passing north of the control zone, then north-west to Mühlhausen. Cruise 2,500 ft. Mühlhausen has a 901 m unpaved runway east of the town.",
+        "uk": "**Етап 2 — Веймар, Ерфурт і Мюльгаузен.** Бах служив при веймарському дворі з 1708 до 1717 року органістом, а згодом концертмейстером, і написав тут багато органних творів; його служба закінчилася місяцем під арештом, коли він попросився у відставку. На захід від Веймара лежить Ерфурт, де одружилися його батьки і де багато Бахів були міськими музикантами; собор і церква Святого Северія стоять поряд над старим містом. Далі маршрут перетинає відкриті поля Тюринзької котловини на північний захід до Мюльгаузена — оточеного мурами імперського міста багатьох церков. Бах був органістом церкви Святого Власія у 1707–1708 роках, і його кантата для міської ради стала першим його друкованим твором.\n\n*Навігація:* летіть на захід над Веймаром до Ерфурта, викликаючи Erfurt Tower або обходячи контрольовану зону з півночі, потім на північний захід до Мюльгаузена. Висота 2500 футів. У Мюльгаузені ґрунтова смуга 901 м на схід від міста."
+      }
+    },
+    {
+      "from": "EDEQ",
+      "to": "EDCK",
+      "via": [
+        {
+          "name": {
+            "en": "Bad Langensalza",
+            "uk": "Бад-Лангензальца"
+          },
+          "lat": 51.1078,
+          "lon": 10.6464
+        },
+        {
+          "name": {
+            "en": "Kyffhäuser Monument, south side",
+            "uk": "Пам'ятник Кіффгойзер, південний бік"
+          },
+          "lat": 51.39,
+          "lon": 11.105,
+          "q": "Q573639"
+        },
+        {
+          "name": {
+            "en": "Sangerhausen",
+            "uk": "Зангергаузен"
+          },
+          "lat": 51.4722,
+          "lon": 11.2978
+        },
+        {
+          "name": {
+            "en": "Eisleben",
+            "uk": "Айслебен"
+          },
+          "lat": 51.5283,
+          "lon": 11.5481
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — across the Kyffhäuser country to Köthen.** South-east of Mühlhausen lies Bad Langensalza, a spa town of gardens. The route turns north-east past the wooded Kyffhäuser hills with their tall monument, seen on the left, and the Golden Meadow to Sangerhausen. In 1702 the seventeen-year-old Bach applied for the organist's post here; the council chose him, but the duke appointed another candidate. Beyond the old copper-mining country of Mansfeld lies Eisleben, where Martin Luther was born and died. The leg ends at Köthen in the flat farmland of Anhalt.\n\n*Navigation:* fly south-east to Bad Langensalza, then north-east, keeping the Kyffhäuser and its monument on the left, to Sangerhausen and Eisleben, and east to Köthen. Cruise 3,000 ft. Leipzig/Halle airport and its control zone lie south-east of the destination. Köthen has an 801 m paved runway.",
+        "uk": "**Етап 3 — через край Кіффгойзера до Кетена.** На південний схід від Мюльгаузена лежить Бад-Лангензальца — курортне місто садів. Маршрут повертає на північний схід повз лісисті пагорби Кіффгойзера з високим пам'ятником, які видно ліворуч, і Золотий Луг до Зангергаузена. 1702 року сімнадцятирічний Бах претендував тут на посаду органіста; рада обрала його, але герцог призначив іншого кандидата. За старим мідним краєм Мансфельда лежить Айслебен, де народився й помер Мартін Лютер. Етап закінчується в Кетені серед рівних полів Ангальту.\n\n*Навігація:* летіть на південний схід до Бад-Лангензальци, потім на північний схід, лишаючи Кіффгойзер і пам'ятник ліворуч, до Зангергаузена й Айслебена і на схід до Кетена. Висота 3000 футів. Аеропорт Лейпциг/Галле та його контрольована зона лежать на південний схід від пункту призначення. У Кетені смуга 801 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDCK",
+      "to": "EDOE",
+      "via": [
+        {
+          "name": {
+            "en": "Köthen Palace",
+            "uk": "Кетенський палац"
+          },
+          "lat": 51.7533,
+          "lon": 11.9747
+        },
+        {
+          "name": {
+            "en": "Handel House, Halle",
+            "uk": "Дім Генделя, Галле"
+          },
+          "lat": 51.4867,
+          "lon": 11.9708
+        },
+        {
+          "name": {
+            "en": "St Thomas Church, Leipzig",
+            "uk": "Томаскірхе, Лейпциг"
+          },
+          "lat": 51.3392,
+          "lon": 12.3725
+        },
+        {
+          "name": {
+            "en": "St Nicholas Church, Leipzig",
+            "uk": "Церква Святого Миколая, Лейпциг"
+          },
+          "lat": 51.3403,
+          "lon": 12.3797
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Köthen, Halle and Leipzig.** In the palace of Köthen Bach served Prince Leopold as Kapellmeister from 1717 to 1723, a music-loving court where much of his chamber and orchestral music was written. South of it lies Halle on the Saale, where George Frideric Handel was born in February 1685; his birth house is a museum. The route then turns south-east to Leipzig. From 1723 until his death in 1750 Bach was cantor of St Thomas, writing cantatas week after week for its choir and for St Nicholas; his grave has been in St Thomas Church since 1950. The leg ends at Böhlen, south of the city.\n\n*Navigation:* fly south over Köthen to Halle, then south-east to St Thomas and St Nicholas in Leipzig and south to Böhlen. Leipzig/Halle airport lies between Halle and Leipzig: call Leipzig Tower for a crossing of its control zone south of the airport. Cruise 2,500 ft, at least 2,000 ft over the cities. Böhlen has a 950 m unpaved runway.",
+        "uk": "**Етап 4 — Кетен, Галле й Лейпциг.** У Кетенському палаці Бах служив капельмейстером князя Леопольда з 1717 до 1723 року — при музичному дворі, де постала велика частина його камерної й оркестрової музики. На південь від нього лежить Галле на Заале, де в лютому 1685 року народився Георг Фрідріх Гендель; його рідний дім — музей. Далі маршрут повертає на південний схід до Лейпцига. Від 1723 року до смерті 1750 року Бах був кантором Томаскірхе й тиждень за тижнем писав кантати для її хору та для церкви Святого Миколая; від 1950 року його могила — у Томаскірхе. Етап закінчується в Белені на південь від міста.\n\n*Навігація:* летіть на південь над Кетеном до Галле, потім на південний схід до церков Святого Фоми й Святого Миколая в Лейпцигу й на південь до Белена. Між Галле й Лейпцигом лежить аеропорт Лейпциг/Галле: попросіть у Leipzig Tower дозвіл на перетин його контрольованої зони на південь від аеропорту. Висота 2500 футів, над містами щонайменше 2000 футів. У Белені ґрунтова смуга 950 м."
+      }
+    },
+    {
+      "from": "EDOE",
+      "to": "EDBM",
+      "via": [
+        {
+          "name": {
+            "en": "Weissenfels Palace",
+            "uk": "Вайсенфельський палац"
+          },
+          "lat": 51.2033,
+          "lon": 11.9706
+        },
+        {
+          "name": {
+            "en": "Merseburg Cathedral",
+            "uk": "Мерзебурзький собор"
+          },
+          "lat": 51.3575,
+          "lon": 11.9922
+        },
+        {
+          "name": {
+            "en": "Magdeburg Cathedral",
+            "uk": "Магдебурзький собор"
+          },
+          "lat": 52.1247,
+          "lon": 11.6344,
+          "q": "Q668341"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Weissenfels and Magdeburg.** West of Böhlen the white palace of Neu-Augustusburg stands above the Saale at Weissenfels. Its dukes loved music: the Hunting Cantata, Bach's earliest surviving secular cantata, was first performed for the duke's birthday in 1713, and Bach later held the title of Kapellmeister of Weissenfels. The route then follows the Saale north past Merseburg and Halle and crosses the fertile Magdeburg Börde to the Elbe. Magdeburg, the birthplace of Georg Philipp Telemann in 1681, is marked by its Gothic cathedral on the riverbank.\n\n*Navigation:* fly west to Weissenfels, then north along the Saale past Merseburg, passing west of Halle and the Leipzig/Halle control zone, and over the Börde to Magdeburg. Cruise 2,500 ft. Magdeburg-City has a 1,000 m paved runway close to the city.",
+        "uk": "**Етап 5 — Вайсенфельс і Магдебург.** На захід від Белена над Заале у Вайсенфельсі стоїть білий палац Ной-Аугустусбург. Його герцоги любили музику: Мисливська кантата, найраніша збережена світська кантата Баха, уперше прозвучала тут на день народження герцога 1713 року, а згодом Бах мав титул вайсенфельського капельмейстера. Далі маршрут іде Заале на північ повз Мерзебург і Галле й перетинає родючу Магдебурзьку Берде до Ельби. Магдебург, де 1681 року народився Георг Філіпп Телеман, позначає готичний собор на березі річки.\n\n*Навігація:* летіть на захід до Вайсенфельса, потім на північ уздовж Заале повз Мерзебург, на захід від Галле й контрольованої зони Лейпцига/Галле, і над Берде до Магдебурга. Висота 2500 футів. У Магдебург-Сіті смуга 1000 м із твердим покриттям поблизу міста."
+      }
+    },
+    {
+      "from": "EDBM",
+      "to": "EDHG",
+      "via": [
+        {
+          "name": {
+            "en": "Wolfsburg",
+            "uk": "Вольфсбург"
+          },
+          "lat": 52.4227,
+          "lon": 10.7865
+        },
+        {
+          "name": {
+            "en": "Celle Palace",
+            "uk": "Палац Целле"
+          },
+          "lat": 52.6253,
+          "lon": 10.0811
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Celle and the Lüneburg Heath.** North-west of Magdeburg the route crosses the Mittelland Canal and the Aller lowlands, past Wolfsburg, to Celle. Its ducal palace, painted white, had a court orchestra of French musicians around 1700, and the young Bach very likely heard it while at school in Lüneburg, which helped to shape his knowledge of French style. North of Celle spread the heaths, pine woods and juniper slopes of the Lüneburg Heath, purple with heather in August. The leg ends at Lüneburg, a salt town of brick gables.\n\n*Navigation:* fly north-west past Wolfsburg to Celle, keeping clear of the Celle military airfield south of the town, then north over the heath to Lüneburg, passing Fassberg air base and the Munster training areas to the west. Cruise 2,500 ft. Lüneburg has a 980 m unpaved runway east of the town.",
+        "uk": "**Етап 6 — Целле й Люнебурзьке вересовище.** На північний захід від Магдебурга маршрут перетинає Середньонімецький канал і низовини Аллера, повз Вольфсбург, до Целле. Близько 1700 року при його білому герцогському палаці був придворний оркестр французьких музикантів, і юний Бах, навчаючись у Люнебурзі, найпевніше слухав його — це допомогло йому опанувати французький стиль. На північ від Целле розкинулися вересовища, соснові ліси й ялівцеві схили Люнебурзького вересовища, у серпні фіолетові від вересу. Етап закінчується в Люнебурзі, місті солі з цегляними фронтонами.\n\n*Навігація:* летіть на північний захід повз Вольфсбург до Целле, обходячи військовий аеродром на південь від міста, потім на північ над вересовищем до Люнебурга, лишаючи авіабазу Фасберг і полігони Мунстера на заході. Висота 2500 футів. У Люнебурзі ґрунтова смуга 980 м на схід від міста."
+      }
+    },
+    {
+      "from": "EDHG",
+      "to": "EDHL",
+      "via": [
+        {
+          "name": {
+            "en": "St Michael's Church, Lüneburg",
+            "uk": "Церква Святого Михаїла, Люнебург"
+          },
+          "lat": 53.2489,
+          "lon": 10.4006
+        },
+        {
+          "name": {
+            "en": "Mölln",
+            "uk": "Мельн"
+          },
+          "lat": 53.6281,
+          "lon": 10.6875
+        },
+        {
+          "name": {
+            "en": "St Mary's Church, Lübeck",
+            "uk": "Марієнкірхе, Любек"
+          },
+          "lat": 53.8678,
+          "lon": 10.6856
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Lüneburg, Mölln and Lübeck.** From 1700 to 1702 Bach was a choral scholar at the school of St Michael's in Lüneburg, and from there he walked to Hamburg to hear Johann Adam Reincken. The church still stands above the old town. The route heads north across the Elbe and the Elbe-Lübeck Canal to Mölln, a small lake town, and on to Lübeck, the old queen of the Hanseatic League. At St Mary's Church Dieterich Buxtehude was organist for nearly forty years; Bach came from Arnstadt in the winter of 1705 to hear him and stayed for months. Lübeck-Blankensee lies south of the city.\n\n*Navigation:* circle Lüneburg, then fly north across the Elbe to Mölln and along the canal to Lübeck, passing well east of the Hamburg control zone. Call Lübeck Tower before entering its control zone to view the old town. Cruise 2,000 ft. Lübeck has a 2,094 m paved runway.",
+        "uk": "**Етап 7 — Люнебург, Мельн і Любек.** З 1700 до 1702 року Бах був хористом-стипендіатом школи при церкві Святого Михаїла в Люнебурзі й звідти ходив до Гамбурга слухати Йоганна Адама Райнкена. Церква досі стоїть над старим містом. Маршрут іде на північ через Ельбу й канал Ельба-Любек до Мельна — невеликого міста серед озер — і далі до Любека, давньої королеви Ганзи. У Марієнкірхе Дітеріх Букстегуде був органістом майже сорок років; Бах приїхав з Арнштадта взимку 1705 року, щоб послухати його, і лишився на кілька місяців. Любек-Бланкензее лежить на південь від міста.\n\n*Навігація:* облетіть Люнебург, потім летіть на північ через Ельбу до Мельна й уздовж каналу до Любека, далеко на схід від контрольованої зони Гамбурга. Перед входом у контрольовану зону Любека, щоб оглянути старе місто, викликайте Lübeck Tower. Висота 2000 футів. У Любеку смуга 2094 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "https://en.wikipedia.org/wiki/Bachkirche_Arnstadt",
+    "https://en.wikipedia.org/wiki/Divi_Blasii",
+    "https://en.wikipedia.org/wiki/Was_mir_beh%C3%A4gt,_ist_nur_die_muntre_Jagd!,_BWV_208",
+    "https://en.wikipedia.org/wiki/Brandenburg_Concertos",
+    "https://en.wikipedia.org/wiki/St._Thomas_Church,_Leipzig",
+    "https://en.wikipedia.org/wiki/St._Mary%27s_Church,_L%C3%BCbeck",
+    "https://en.wikipedia.org/wiki/George_Frideric_Handel",
+    "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann"
+  ]
+}

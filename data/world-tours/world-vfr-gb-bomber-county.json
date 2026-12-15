@@ -1,0 +1,194 @@
+{
+  "id": "world-vfr-gb-bomber-county",
+  "countries": ["GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "Bomber County: Lincolnshire and the Dambusters",
+    "uk": "Графство бомбардувальників: Лінкольншир і «Руйнівники гребель»"
+  },
+  "summary": {
+    "en": "Five short legs in a loop from Wickenby: over Lincoln Cathedral and the International Bomber Command Centre, west to the Derwent reservoirs where 617 Squadron practised, back past Conisbrough to Sturgate, then Scampton, Woodhall Spa and Coningsby to the Lancaster at East Kirkby, and home past Bardney.",
+    "uk": "П'ять коротких етапів колом від Вікенбі: над Лінкольнським собором і Міжнародним центром Бомбардувального командування, на захід до водосховищ Дервенту, де тренувалася 617-та ескадрилья, назад повз Конісбро до Стергейта, далі Скемптон, Вудголл-Спа й Конінгсбі до «Ланкастера» в Іст-Кірбі і додому повз Бардні."
+  },
+  "story": {
+    "en": "Lincolnshire is often called Bomber County. Its flat farmland faces the North Sea, and in the Second World War dozens of airfields were built across it for the heavy bombers of the RAF. This tour links some of the places of that history in a short-field aircraft, with one excursion west to the reservoirs of the Peak District. It is a sightseeing route and is not connected with any museum or memorial organisation.\n\nThe loop starts at Wickenby, a wartime Lancaster station of 12 and 626 Squadrons, and flies over Lincoln Cathedral, a landmark for crews coming home, and the International Bomber Command Centre on Canwick Hill, opened in 2018 around a memorial spire as tall as a Lancaster's wingspan. It crosses the Trent to Retford Gamston and goes on to the Upper Derwent valley, where No. 617 Squadron practised low flying over the Derwent reservoir before the dams raid. Ladybower, Derwent and Howden reservoirs lie one above another in the valley.\n\nFrom Huddersfield the route returns east past Conisbrough Castle and Gainsborough to Sturgate, and then flies the heart of the story. No. 617 Squadron was formed at Scampton on 21 March 1943, and on the night of 16 to 17 May 1943 nineteen of its Lancasters took off from there for Operation Chastise. They breached the Möhne and Eder dams in western Germany; eight aircraft and 53 aircrew did not return, and the leader, Guy Gibson, was awarded the Victoria Cross. From January 1944 the squadron flew from Woodhall Spa, where a memorial shaped like a breached dam stands in the village.\n\nThe route passes Tattershall Castle and Coningsby, home since 1976 of the Battle of Britain Memorial Flight and its Lancaster, and lands at East Kirkby, where the Lincolnshire Aviation Heritage Centre keeps the Lancaster Just Jane. The last leg passes Bardney and returns to Wickenby.\n\nMilitary flying is still intense here: call Waddington and Coningsby for their zones, and check NOTAMs for display and flypast activity.",
+    "uk": "Лінкольншир часто називають графством бомбардувальників. Його пласкі поля звернені до Північного моря, і під час Другої світової війни тут збудували десятки аеродромів для важких бомбардувальників Королівських ВПС. Цей тур поєднує деякі місця тієї історії на літаку з коротким розбігом і робить один виліт на захід — до водосховищ Пік-Дистрикту. Це оглядовий маршрут, не пов'язаний із жодним музеєм чи меморіальною організацією.\n\nКоло починається у Вікенбі — воєнній базі «Ланкастерів» 12-ї та 626-ї ескадрилій — і пролітає над Лінкольнським собором, орієнтиром для екіпажів, що поверталися додому, та Міжнародним центром Бомбардувального командування на пагорбі Канвік, відкритим 2018 року довкола пам'ятного шпиля заввишки з розмах крил «Ланкастера». Далі маршрут перетинає Трент до Ретфорд-Гемстона й іде до долини Верхнього Дервенту, де 617-та ескадрилья перед рейдом на греблі тренувала низькі польоти над водосховищем Дервент. Водосховища Ледібауер, Дервент і Гауден лежать у долині одне над одним.\n\nВід Гаддерсфілда маршрут повертає на схід повз замок Конісбро й Гейнсборо до Стергейта, а тоді пролітає саме серце цієї історії. 617-ту ескадрилью сформували у Скемптоні 21 березня 1943 року, і в ніч з 16 на 17 травня 1943 року дев'ятнадцять її «Ланкастерів» злетіли звідти на операцію «Честайз». Вони прорвали греблі Мене та Едер на заході Німеччини; вісім літаків і 53 члени екіпажів не повернулися, а командир, Гай Гібсон, отримав Хрест Вікторії. З січня 1944 року ескадрилья літала з Вудголл-Спа, де в селищі стоїть пам'ятник у формі прорваної греблі.\n\nМаршрут минає замок Таттерсхолл і Конінгсбі, де з 1976 року базується Меморіальна ланка Битви за Британію з її «Ланкастером», і сідає в Іст-Кірбі, де Лінкольнширський центр авіаційної спадщини зберігає «Ланкастер» «Джаст Джейн». Останній етап минає Бардні й повертається до Вікенбі.\n\nВійськові польоти тут досі інтенсивні: викликайте Ваддінгтон і Конінгсбі щодо їхніх зон і перевіряйте NOTAM на авіашоу та пам'ятні проліти."
+  },
+  "legs": [
+    {
+      "from": "EGNW",
+      "to": "EGNE",
+      "via": [
+        {
+          "name": {
+            "en": "Lincoln Cathedral",
+            "uk": "Лінкольнський собор"
+          },
+          "lat": 53.2344,
+          "lon": -0.5361
+        },
+        {
+          "name": {
+            "en": "International Bomber Command Centre, Canwick Hill",
+            "uk": "Міжнародний центр Бомбардувального командування, пагорб Канвік"
+          },
+          "lat": 53.2139,
+          "lon": -0.531
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Wickenby, Lincoln Cathedral and the Bomber Command spire.** Wickenby was a Lancaster station of 12 Squadron from 1942 and of 626 Squadron from its formation in November 1943; some 1,080 men who served there lost their lives, and a figure of Icarus on an obelisk at the gate remembers them. The route heads south-west to Lincoln, where the cathedral stands on its hill above the city. Its central spire, blown down in a storm in 1548, is thought to have made it the tallest building in the world for over two centuries, and for bomber crews its towers were the sign of home. Just south, on Canwick Hill, the steel spire of the International Bomber Command Centre rises among walls carrying the names of the command's dead. The route then crosses the Trent to Retford Gamston.\n\n*Navigation:* fly south-west to Lincoln Cathedral and the spire on Canwick Hill, then west across the Trent to Gamston. Cruise 2,000 ft, at least 1,500 ft above the city. Both sights lie inside Waddington's military zone: call Waddington for a transit. Retford Gamston has a 1,809 m paved runway.",
+        "uk": "**Етап 1 — Вікенбі, Лінкольнський собор і шпиль Бомбардувального командування.** Вікенбі з 1942 року був базою «Ланкастерів» 12-ї ескадрильї, а з листопада 1943-го — і 626-ї, сформованої тут; близько 1080 людей, що служили на цьому аеродромі, загинули, і їх вшановує фігура Ікара на обеліску біля в'їзду. Маршрут іде на південний захід до Лінкольна, де над містом на пагорбі стоїть собор. Його центральний шпиль, повалений бурею 1548 року, імовірно, понад два століття робив собор найвищою будівлею світу, а для екіпажів бомбардувальників його вежі були знаком дому. Трохи південніше, на пагорбі Канвік, серед стін з іменами загиблих льотчиків командування здіймається сталевий шпиль Міжнародного центру Бомбардувального командування. Далі маршрут перетинає Трент до Ретфорд-Гемстона.\n\n*Навігація:* летіть на південний захід до Лінкольнського собору й шпиля на пагорбі Канвік, тоді на захід через Трент до Гемстона. Крейсерська висота 2000 футів, щонайменше 1500 футів над містом. Обидва об'єкти лежать у військовій зоні Ваддінгтона: просіть у Ваддінгтона транзит. У Ретфорд-Гемстоні смуга 1809 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EGNE",
+      "to": "EGND",
+      "via": [
+        {
+          "name": {
+            "en": "Ladybower Reservoir",
+            "uk": "Водосховище Ледібауер"
+          },
+          "lat": 53.3833,
+          "lon": -1.7167,
+          "q": "Q1800100"
+        },
+        {
+          "name": {
+            "en": "Derwent Dam",
+            "uk": "Гребля Дервент"
+          },
+          "lat": 53.408,
+          "lon": -1.741
+        },
+        {
+          "name": {
+            "en": "Howden Dam",
+            "uk": "Гребля Гауден"
+          },
+          "lat": 53.435,
+          "lon": -1.746
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Upper Derwent reservoirs.** West of Gamston the farmland gives way to the edge of the Pennines south of Sheffield, and the route drops into the Derwent valley at Ladybower Reservoir, built between 1935 and 1943 and opened in 1945; the villages of Ashopton and Derwent lie beneath its water. Upstream stands the stone Derwent Dam with its two towers, begun in 1902. In 1943 the crews of 617 Squadron flew low over this reservoir to practise for the dams raid, and Lancasters of the Battle of Britain Memorial Flight have since flown commemorative passes along it. Above it lies Howden Dam, and beyond the moors open north towards Huddersfield.\n\n*Navigation:* fly west past the south of Sheffield to Ladybower, then follow the reservoirs north along the valley to Howden and cross the moors to Huddersfield. Cruise 3,000 ft; the moors on both sides rise above 2,000 ft, with Kinder Scout to the west and Bleaklow to the north-west. Keep below Manchester's controlled airspace. Huddersfield has a 791 m grass runway on high ground.",
+        "uk": "**Етап 2 — Водосховища Верхнього Дервенту.** На захід від Гемстона поля поступаються краєві Пеннінських гір на південь від Шеффілда, і маршрут спускається в долину Дервенту над водосховищем Ледібауер, збудованим у 1935–1943 роках і відкритим 1945-го; під його водою лежать села Ешоптон і Дервент. Вище за течією стоїть кам'яна гребля Дервент із двома вежами, яку почали будувати 1902 року. 1943 року екіпажі 617-ї ескадрильї літали низько над цим водосховищем, готуючись до рейду на греблі, а згодом «Ланкастери» Меморіальної ланки Битви за Британію не раз пролітали над ним на згадку. Ще вище лежить гребля Гауден, а за нею на північ до Гаддерсфілда відкриваються вересові пустища.\n\n*Навігація:* летіть на захід повз південь Шеффілда до Ледібауера, тоді вздовж водосховищ долиною на північ до Гаудена й через пустища до Гаддерсфілда. Крейсерська висота 3000 футів; пустища обабіч здіймаються вище 2000 футів, з Кіндер-Скаутом на заході й Блікло на північному заході. Тримайтеся нижче від контрольованого простору Манчестера. У Гаддерсфілді трав'яна смуга 791 м на височині."
+      }
+    },
+    {
+      "from": "EGND",
+      "to": "EGCS",
+      "via": [
+        {
+          "name": {
+            "en": "Conisbrough Castle",
+            "uk": "Замок Конісбро"
+          },
+          "lat": 53.4843,
+          "lon": -1.2261,
+          "q": "Q3662579"
+        },
+        {
+          "name": {
+            "en": "Gainsborough Old Hall",
+            "uk": "Старий маєток Гейнсборо"
+          },
+          "lat": 53.4007,
+          "lon": -0.7776
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Conisbrough and the Trent to Sturgate.** From Huddersfield the route descends east off the Pennine foothills over the towns of South Yorkshire to the valley of the Don. Conisbrough Castle stands on a mound above the river, its tall round keep of pale stone built in the 12th century. Beyond Doncaster the land flattens into the levels of the lower Trent, crossed by drains and dotted with power stations. Gainsborough lies on the east bank of the Trent, where the Old Hall, a large medieval manor house with a timber-framed great hall, stands in the town centre. A few miles east is Sturgate, opened as an RAF station in 1944.\n\n*Navigation:* fly east to Conisbrough and the Don, pass south of Doncaster and cross the Trent at Gainsborough to Sturgate. Cruise 2,500 ft, higher over the towns. Keep clear of the former Doncaster Sheffield Airport south-east of Doncaster and check NOTAMs for its status. Sturgate has a 794 m paved runway.",
+        "uk": "**Етап 3 — Конісбро і Трент до Стергейта.** Від Гаддерсфілда маршрут спускається на схід із передгір'їв Пеннінів над містами Південного Йоркширу до долини річки Дон. Замок Конісбро стоїть на насипу над річкою, а його висока кругла вежа зі світлого каменю збудована в XII столітті. За Донкастером земля вирівнюється в низини нижньої течії Тренту, перетяті дренажними каналами й поцятковані електростанціями. Гейнсборо лежить на східному березі Тренту, і в центрі міста стоїть Старий маєток — великий середньовічний панський будинок із фахверковою залою. За кілька миль на схід — Стергейт, відкритий як станція Королівських ВПС 1944 року.\n\n*Навігація:* летіть на схід до Конісбро й річки Дон, минайте Донкастер із півдня й перетинайте Трент біля Гейнсборо до Стергейта. Крейсерська висота 2500 футів, над містами вище. Тримайтеся осторонь від колишнього аеропорту Донкастер-Шеффілд на південний схід від Донкастера й перевіряйте NOTAM щодо його статусу. У Стергейті смуга 794 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EGCS",
+      "to": "XEG0052",
+      "via": [
+        {
+          "name": {
+            "en": "RAF Scampton",
+            "uk": "Авіабаза Скемптон"
+          },
+          "lat": 53.3078,
+          "lon": -0.5508
+        },
+        {
+          "name": {
+            "en": "Dambusters memorial, Woodhall Spa",
+            "uk": "Пам'ятник «Руйнівникам гребель», Вудголл-Спа"
+          },
+          "lat": 53.1512,
+          "lon": -0.2177
+        },
+        {
+          "name": {
+            "en": "Tattershall Castle",
+            "uk": "Замок Таттерсхолл"
+          },
+          "lat": 53.1013,
+          "lon": -0.1926,
+          "q": "Q2628361"
+        },
+        {
+          "name": {
+            "en": "RAF Coningsby",
+            "uk": "Авіабаза Конінгсбі"
+          },
+          "lat": 53.093,
+          "lon": -0.166
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Scampton, Woodhall Spa and Coningsby.** East of Sturgate the long runway of Scampton lies on the ridge north of Lincoln. No. 617 Squadron was formed here on 21 March 1943, and nineteen of its Lancasters took off from it on the night of 16 to 17 May 1943 to attack the dams of the Ruhr; the station was later the home of the Red Arrows and closed in 2023. The route crosses the Witham fens to Woodhall Spa, 617's base from January 1944, where in the village a memorial shaped like a breached dam carries the names of the 204 men of the squadron who died in the war. South of it rises the 15th-century brick tower of Tattershall Castle, and beside it Coningsby, base of the Battle of Britain Memorial Flight. East Kirkby lies among fields to the east.\n\n*Navigation:* fly east over Scampton (closed, do not land), then south-east over the fens to Woodhall Spa, Tattershall and Coningsby, and east to East Kirkby. Cruise 2,000 ft. Woodhall Spa and Tattershall lie in Coningsby's military zone: call Coningsby, which is busy with Typhoons. East Kirkby has a 609 m grass strip: arrange your visit with the heritage centre beforehand.",
+        "uk": "**Етап 4 — Скемптон, Вудголл-Спа і Конінгсбі.** На схід від Стергейта на пасмі на північ від Лінкольна лежить довга смуга Скемптона. Тут 21 березня 1943 року сформували 617-ту ескадрилью, і звідси в ніч з 16 на 17 травня 1943 року дев'ятнадцять її «Ланкастерів» злетіли атакувати греблі Руру; згодом тут базувалася пілотажна група «Червоні стріли», а 2023 року базу закрили. Маршрут перетинає болотисту рівнину Візема до Вудголл-Спа — бази 617-ї з січня 1944 року, де в селищі пам'ятник у формі прорваної греблі несе імена 204 льотчиків ескадрильї, що загинули у війні. На південь від нього здіймається цегляна вежа замку Таттерсхолл XV століття, а поруч — Конінгсбі, база Меморіальної ланки Битви за Британію. Іст-Кірбі лежить серед полів на сході.\n\n*Навігація:* летіть на схід над Скемптоном (закритий, не сідайте), тоді на південний схід над рівниною до Вудголл-Спа, Таттерсхолла й Конінгсбі і на схід до Іст-Кірбі. Крейсерська висота 2000 футів. Вудголл-Спа і Таттерсхолл лежать у військовій зоні Конінгсбі: викликайте Конінгсбі, де інтенсивно літають «Тайфуни». В Іст-Кірбі трав'яна смуга 609 м: домовтеся про візит із центром спадщини заздалегідь."
+      }
+    },
+    {
+      "from": "XEG0052",
+      "to": "EGNW",
+      "via": [
+        {
+          "name": {
+            "en": "Horncastle",
+            "uk": "Горнкасл"
+          },
+          "lat": 53.208,
+          "lon": -0.115
+        },
+        {
+          "name": {
+            "en": "Former RAF Bardney",
+            "uk": "Колишня авіабаза Бардні"
+          },
+          "lat": 53.2253,
+          "lon": -0.2919
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — East Kirkby, Horncastle and Bardney.** East Kirkby was the wartime home of 57 and 630 Squadrons, and its old control tower and hangars are now the Lincolnshire Aviation Heritage Centre, where the Lancaster NX611 Just Jane is kept. The strip on the old airfield opened to visiting aircraft in 2008. The route heads north-west under the edge of the Lincolnshire Wolds to Horncastle, a market town on the River Bain, and then west over the Witham valley to Bardney. No. 9 Squadron flew Lancasters from here from April 1943 to July 1945; on 12 November 1944 its crews and those of 617 Squadron attacked and sank the battleship Tirpitz in Norway. The leg ends back at Wickenby.\n\n*Navigation:* fly north-west to Horncastle with the Wolds rising to the north-east, then west to Bardney and north-west to Wickenby. Cruise 2,000 ft. Coningsby's zone lies to the south; listen out for Waddington and the busy circuits of the area. Wickenby has a 636 m paved runway.",
+        "uk": "**Етап 5 — Іст-Кірбі, Горнкасл і Бардні.** Іст-Кірбі під час війни був базою 57-ї та 630-ї ескадрилій, а його стара вежа керування польотами й ангари тепер належать Лінкольнширському центру авіаційної спадщини, де зберігають «Ланкастер» NX611 «Джаст Джейн». Смугу на старому аеродромі відкрили для гостьових літаків 2008 року. Маршрут іде на північний захід під краєм пагорбів Лінкольнширські Волдс до Горнкасла — торгового містечка над річкою Бейн, а тоді на захід над долиною Візема до Бардні. Звідси з квітня 1943 по липень 1945 року літала на «Ланкастерах» 9-та ескадрилья; 12 листопада 1944 року її екіпажі разом з екіпажами 617-ї атакували й потопили лінкор «Тірпіц» у Норвегії. Етап закінчується знову у Вікенбі.\n\n*Навігація:* летіть на північний захід до Горнкасла, маючи пагорби Волдс на північному сході, тоді на захід до Бардні й на північний захід до Вікенбі. Крейсерська висота 2000 футів. Зона Конінгсбі лежить на півдні; слухайте Ваддінгтон і зважайте на жваві кола довколишніх аеродромів. У Вікенбі смуга 636 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Operation_Chastise",
+    "https://en.wikipedia.org/wiki/No._617_Squadron_RAF",
+    "https://en.wikipedia.org/wiki/RAF_Scampton",
+    "https://en.wikipedia.org/wiki/RAF_Woodhall_Spa",
+    "https://www.tracesofwar.com/sights/9108/Memorial-Fallen-617-Squadron-Dambusters.htm",
+    "https://en.wikipedia.org/wiki/RAF_East_Kirkby",
+    "https://en.wikipedia.org/wiki/Battle_of_Britain_Memorial_Flight",
+    "https://en.wikipedia.org/wiki/International_Bomber_Command_Centre",
+    "https://steelconstruction.info/structural-steel-design-awards/the-memorial-spire-international-bomber-command-centre-lincoln/",
+    "https://en.wikipedia.org/wiki/Lincoln_Cathedral",
+    "https://en.wikipedia.org/wiki/RAF_Wickenby",
+    "https://en.wikipedia.org/wiki/RAF_Bardney",
+    "https://en.wikipedia.org/wiki/Derwent_Reservoir_(Derbyshire)",
+    "https://en.wikipedia.org/wiki/Ladybower_Reservoir"
+  ]
+}

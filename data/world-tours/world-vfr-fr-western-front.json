@@ -1,0 +1,278 @@
+{
+  "id": "world-vfr-fr-western-front",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Western Front 1914–1918 and the Cradle of Aviation",
+    "uk": "Західний фронт 1914–1918 і колиска авіації"
+  },
+  "summary": {
+    "en": "Five legs from Nancy to Artois along the old Western Front: the Saint-Mihiel salient, Verdun and Douaumont, Valmy and Reims, where the first city-to-city flight landed in 1908 and the first great air meeting was held in 1909, the Chemin des Dames, the Armistice glade at Rethondes and the memorials of the Somme, Vimy and Notre-Dame-de-Lorette.",
+    "uk": "П'ять етапів від Нансі до Артуа вздовж колишнього Західного фронту: виступ Сен-Мієль, Верден і Дуомон, Вальмі й Реймс, де 1908 року завершився перший переліт із міста до міста, а 1909-го відбувся перший великий авіаційний тиждень, Шмен-де-Дам, галявина перемир'я в Ретонді й меморіали Сомми, Вімі та Нотр-Дам-де-Лорет."
+  },
+  "story": {
+    "en": "From the Swiss border to the North Sea, the trenches of the First World War cut across eastern and northern France for four years. This tour follows the northern half of that line, from Lorraine to Artois,, a country that was also one of the cradles of aviation.\n\nThe first leg crosses the Saint-Mihiel salient, held by the German army from 1914 until the American First Army took it in September 1918. That offensive was supported by some 1,500 Allied aircraft under the American air commander William Mitchell, one of the largest air operations of the war. Verdun itself, fought over from February to December 1916, is marked by the Douaumont Ossuary, which holds the remains of about 130,000 unidentified French and German soldiers; in the skies above it the French air service learned to fight for control of the air, and the American volunteer pilots of the Escadrille Lafayette flew in this sector.\n\nWest of the Argonne the route passes the windmill of Valmy, where the armies of the young French Republic stopped the Prussians in 1792, and reaches the plain of Champagne. On 30 October 1908 Henri Farman flew his Voisin biplane from Bouy, on the edge of the military camp of Châlons, to Reims, about 27 km in some twenty minutes: the first flight from one town to another. In August 1909 the Bétheny plain north of Reims hosted the Grande Semaine d'Aviation de la Champagne, the first large international flying meeting, where Glenn Curtiss won the first Gordon Bennett Cup for speed.\n\nBeyond Reims the route follows the Chemin des Dames, the ridge of the failed French offensive of April 1917, and passes the glade near Rethondes in the Forest of Compiègne, where the Armistice was signed in a railway carriage on 11 November 1918. The last leg crosses the Somme battlefield of 1916, with the Lochnagar crater and the Thiepval Memorial, and the ridge of Vimy, taken by the Canadian Corps in April 1917, before landing in the former coal country near Lens.\n\nMilitary camps in Champagne are restricted areas and must be avoided.",
+    "uk": "Від швейцарського кордону до Північного моря окопи Першої світової війни чотири роки перетинали схід і північ Франції. Цей тур іде північною половиною тієї лінії, від Лотарингії до Артуа, — край, що був і однією з колисок авіації.\n\nПерший етап перетинає виступ Сен-Мієль, який німецька армія утримувала з 1914 року, аж доки у вересні 1918-го його не взяла американська Перша армія. Наступ підтримували близько 1500 літаків союзників під командою американського авіаційного командира Вільяма Мітчелла — одна з найбільших повітряних операцій війни. Верден, за який бої тривали з лютого по грудень 1916 року, позначає оссуарій Дуомон, де лежать останки близько 130 000 невпізнаних французьких і німецьких вояків; у небі над ним французька авіація вчилася виборювати панування в повітрі, а в цьому секторі літали американські пілоти-добровольці ескадрильї «Лафаєт».\n\nНа захід від Аргонну маршрут минає вітряк Вальмі, де 1792 року армії молодої Французької республіки зупинили пруссаків, і виходить на рівнину Шампані. 30 жовтня 1908 року Анрі Фарман пролетів на біплані «Вуазен» від Буї, на краю військового табору Шалон, до Реймса — близько 27 км приблизно за двадцять хвилин. Це був перший переліт з одного міста до іншого. У серпні 1909 року на рівнині Бетені на північ від Реймса відбувся «Великий тиждень авіації в Шампані» — перший великий міжнародний авіаційний зліт, де Гленн Кертісс виграв перший Кубок Гордона Беннетта за швидкість.\n\nЗа Реймсом маршрут іде вздовж Шмен-де-Дам — гряди невдалого французького наступу у квітні 1917 року — і минає галявину біля Ретонда в Комп'єнському лісі, де 11 листопада 1918 року в залізничному вагоні підписали перемир'я. Останній етап перетинає поле битви на Соммі 1916 року з кратером Лохнагар і меморіалом Тьєпваль та гряду Вімі, яку Канадський корпус узяв у квітні 1917 року, і завершується в колишньому вугільному краї біля Ланса.\n\nВійськові табори в Шампані — зони обмежень, їх треба обминати."
+  },
+  "legs": [
+    {
+      "from": "LFSN",
+      "to": "LFGW",
+      "via": [
+        {
+          "name": {
+            "en": "St. Mihiel American Cemetery, Thiaucourt",
+            "uk": "Американський цвинтар Сен-Мієль, Тьокур"
+          },
+          "lat": 48.957,
+          "lon": 5.8531
+        },
+        {
+          "name": {
+            "en": "Montsec American Monument",
+            "uk": "Американський монумент на пагорбі Монсек"
+          },
+          "lat": 48.8894,
+          "lon": 5.7128
+        },
+        {
+          "name": {
+            "en": "Saint-Mihiel on the Meuse",
+            "uk": "Сен-Мієль на Маасі"
+          },
+          "lat": 48.8894,
+          "lon": 5.54
+        },
+        {
+          "name": {
+            "en": "Les Éparges ridge",
+            "uk": "Гряда Лез-Епарж"
+          },
+          "lat": 49.065,
+          "lon": 5.5939
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — the Saint-Mihiel salient.** From Nancy the route heads north-west over the plateau of the Woëvre to Thiaucourt, where the white crosses of the St. Mihiel American Cemetery mark the dead of the offensive of September 1918. A few miles west rises the isolated hill of Montsec, crowned by a round colonnade, the American monument to the battle that cut off the salient. The route then reaches the Meuse at Saint-Mihiel, the town that gave the salient its name, and turns north along the Côtes de Meuse to the ridge of Les Éparges, fought over in 1915 and still pitted with mine craters. Verdun's airfield lies just beyond, at Sommedieue.\n\n*Navigation:* fly north-west over open farmland to Thiaucourt and Montsec, then follow the Meuse valley north from Saint-Mihiel and the wooded ridge of the Côtes de Meuse to Les Éparges. Cruise 2,500 ft. The military air base of Nancy-Ochey lies south-west of the departure; stay clear of its zone. Verdun-Sommedieue has a 1,113 m paved runway on a plateau between woods.",
+        "uk": "**Етап 1 — виступ Сен-Мієль.** Від Нансі маршрут іде на північний захід над плато Воевр до Тьокура, де білі хрести американського цвинтаря Сен-Мієль позначають полеглих у наступі вересня 1918 року. За кілька миль на захід здіймається самотній пагорб Монсек, увінчаний круглою колонадою — американським монументом битві, що відрізала виступ. Далі маршрут виходить до Маасу біля Сен-Мієля, містечка, яке дало виступу назву, і повертає на північ уздовж пагорбів Кот-де-Мез до гряди Лез-Епарж, за яку билися 1915 року і яка досі вкрита вирвами від мін. Відразу за нею — аеродром Вердена.\n\n*Навігація:* летіть на північний захід над відкритими полями до Тьокура й Монсека, далі від Сен-Мієля вздовж долини Маасу на північ і над лісистим пасмом Кот-де-Мез до Лез-Епаржа. Висота 2500 футів. На південний захід від аеродрому вильоту — військова авіабаза Нансі-Оші, тримайтеся поза її зоною. На аеродромі Верден смуга 1113 м із твердим покриттям на плато між лісами."
+      }
+    },
+    {
+      "from": "LFGW",
+      "to": "LFQA",
+      "via": [
+        {
+          "name": {
+            "en": "Verdun Cathedral and citadel",
+            "uk": "Верденський собор і цитадель"
+          },
+          "lat": 49.1595,
+          "lon": 5.3823
+        },
+        {
+          "name": {
+            "en": "Douaumont Ossuary",
+            "uk": "Оссуарій Дуомон"
+          },
+          "lat": 49.2083,
+          "lon": 5.4237
+        },
+        {
+          "name": {
+            "en": "Butte de Vauquois",
+            "uk": "Пагорб Вокуа"
+          },
+          "lat": 49.2057,
+          "lon": 5.0696
+        },
+        {
+          "name": {
+            "en": "Valmy windmill",
+            "uk": "Вітряк Вальмі"
+          },
+          "lat": 49.0797,
+          "lon": 4.7674
+        },
+        {
+          "name": {
+            "en": "Châlons-en-Champagne",
+            "uk": "Шалон-ан-Шампань"
+          },
+          "lat": 48.9567,
+          "lon": 4.3644
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Verdun, Douaumont, Vauquois and Valmy.** The leg begins over Verdun, its cathedral and citadel above the Meuse, and climbs north-east onto the battlefield of 1916. The long vaulted Douaumont Ossuary with its tower stands among woods that still show the shell-churned ground; the fort of Douaumont is just beyond it. The route turns west across the Meuse and the Argonne Forest to the Butte de Vauquois, a hill whose village was blown apart by mine warfare, leaving a row of huge craters along its crest. Further west the restored windmill of Valmy marks the battle of 1792. The route then swings south-west to Châlons-en-Champagne to keep clear of the military camps, and turns north-west to Reims; Bouy, where Farman took off in 1908, lies a few miles east of this line, on the edge of the camp of Mourmelon.\n\n*Navigation:* from Verdun follow the Meuse north to Douaumont, then fly west over the Argonne Forest to Vauquois and across the open Champagne to Valmy and Châlons. Cruise 2,500 ft. The military camps of Suippes and Mourmelon north of Châlons are restricted areas: do not cut across them, stay west of them. Reims-Prunay has a 1,151 m paved runway; the Fort de la Pompelle is just west of the field.",
+        "uk": "**Етап 2 — Верден, Дуомон, Вокуа й Вальмі.** Етап починається над Верденом — собором і цитаделлю над Маасом — і набирає висоту на північний схід над полем битви 1916 року. Довгий склепінчастий оссуарій Дуомон із вежею стоїть серед лісів, де земля досі зрита снарядами; одразу за ним — форт Дуомон. Маршрут повертає на захід через Маас і Аргоннський ліс до пагорба Вокуа, село на якому знищила мінна війна, лишивши вздовж гребеня ряд величезних вирв. Далі на захід відновлений вітряк Вальмі позначає битву 1792 року. Тоді маршрут завертає на південний захід до Шалон-ан-Шампані, щоб обійти військові табори, і повертає на північний захід до Реймса; Буї, звідки 1908 року злетів Фарман, лежить за кілька миль на схід від цієї лінії, на краю табору Мурмелон.\n\n*Навігація:* від Вердена летіть уздовж Маасу на північ до Дуомона, далі на захід над Аргоннським лісом до Вокуа і над відкритою Шампанню до Вальмі й Шалона. Висота 2500 футів. Військові табори Сюїп і Мурмелон на північ від Шалона — зони обмежень: не перетинайте їх, тримайтеся західніше. У Реймс-Прюне смуга 1151 м із твердим покриттям; форт Ла-Помпель — одразу на захід від летовища."
+      }
+    },
+    {
+      "from": "LFQA",
+      "to": "LFJS",
+      "via": [
+        {
+          "name": {
+            "en": "Fort de la Pompelle",
+            "uk": "Форт Ла-Помпель"
+          },
+          "lat": 49.2161,
+          "lon": 4.1292
+        },
+        {
+          "name": {
+            "en": "Reims Cathedral",
+            "uk": "Реймський собор"
+          },
+          "lat": 49.2539,
+          "lon": 4.0342
+        },
+        {
+          "name": {
+            "en": "Bétheny, site of the 1909 aviation week",
+            "uk": "Бетені, місце авіаційного тижня 1909 року"
+          },
+          "lat": 49.2847,
+          "lon": 4.0569
+        },
+        {
+          "name": {
+            "en": "Craonne, Chemin des Dames",
+            "uk": "Краон, Шмен-де-Дам"
+          },
+          "lat": 49.44,
+          "lon": 3.7867
+        },
+        {
+          "name": {
+            "en": "Caverne du Dragon",
+            "uk": "Драконова печера"
+          },
+          "lat": 49.4415,
+          "lon": 3.7324
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Reims and the Chemin des Dames.** Just after take-off the Fort de la Pompelle passes on the left, a fort the French army held throughout the war, now a museum. Ahead lies Reims, its Gothic cathedral, the coronation church of the French kings, set on fire by shelling in September 1914 and restored over the following decades. North of the city is Bétheny, where the Grande Semaine d'Aviation de la Champagne was held in August 1909 and crowds watched Blériot, Latham, Curtiss and Farman compete. The route then follows the Aisne valley north-west to the long limestone ridge of the Chemin des Dames: Craonne, a village destroyed in 1917 and rebuilt below its old site, and the Caverne du Dragon, an old quarry under the ridge used by both armies, now a museum.\n\n*Navigation:* pass Reims on its east side and fly north over Bétheny, then north-west to the ridge of the Chemin des Dames and follow its crest west. Cruise 2,500 ft. Keep clear of the military camp of Sissonne north of the ridge. Soissons-Courmelles has an 871 m grass runway on the plateau south of the town.",
+        "uk": "**Етап 3 — Реймс і Шмен-де-Дам.** Одразу після зльоту ліворуч минає форт Ла-Помпель, який французька армія утримувала всю війну; тепер тут музей. Попереду Реймс і його готичний собор, де коронували французьких королів; у вересні 1914 року він загорівся від обстрілу, а відновлювали його кілька десятиліть. На північ від міста — Бетені, де в серпні 1909 року відбувся «Великий тиждень авіації в Шампані» і натовпи дивилися, як змагаються Блеріо, Латам, Кертісс і Фарман. Далі маршрут іде долиною Ени на північний захід до довгої вапнякової гряди Шмен-де-Дам: Краон — село, знищене 1917 року й відбудоване нижче від старого місця, — і Драконова печера, давня каменоломня під грядою, яку використовували обидві армії, а тепер це музей.\n\n*Навігація:* обійдіть Реймс зі сходу й летіть на північ над Бетені, тоді на північний захід до гряди Шмен-де-Дам і вздовж її гребеня на захід. Висота 2500 футів. Тримайтеся подалі від військового табору Сиссонн на північ від гряди. У Суассон-Курмелі трав'яна смуга 871 м на плато на південь від міста."
+      }
+    },
+    {
+      "from": "LFJS",
+      "to": "LFAG",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Pierrefonds",
+            "uk": "Замок П'єрфон"
+          },
+          "lat": 49.3469,
+          "lon": 2.9803,
+          "q": "Q376699"
+        },
+        {
+          "name": {
+            "en": "Glade of the Armistice, Rethondes",
+            "uk": "Галявина перемир'я, Ретонд"
+          },
+          "lat": 49.4272,
+          "lon": 2.9064
+        },
+        {
+          "name": {
+            "en": "Noyon Cathedral",
+            "uk": "Нуайонський собор"
+          },
+          "lat": 49.5821,
+          "lon": 3.0006,
+          "q": "Q932828"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Pierrefonds, Rethondes and Noyon.** West of Soissons the route crosses the Forest of Retz and reaches the Forest of Compiègne at Pierrefonds, a medieval castle rebuilt in the 19th century by Viollet-le-Duc for Napoleon III, its towers rising above the village and its lake. North of it, in a clearing of the forest near Rethondes, is the Glade of the Armistice, where the armistice that ended the fighting was signed in a railway carriage on 11 November 1918; a replica carriage and a museum stand there today. The route crosses the Oise to Noyon, a town close to the front line for much of the war, with its early Gothic cathedral, and runs north over the Somme plain to Péronne, whose castle houses the Historial de la Grande Guerre.\n\n*Navigation:* fly west along the Aisne valley to Pierrefonds, then north over the forest to Rethondes and the Oise, and north-east to Noyon. Cruise 2,000 ft; the forest has few landing options. Péronne-Saint-Quentin has a 1,356 m paved runway east of the town, near the A1 motorway.",
+        "uk": "**Етап 4 — П'єрфон, Ретонд і Нуайон.** На захід від Суассона маршрут перетинає ліс Рец і виходить до Комп'єнського лісу біля П'єрфона — середньовічного замку, який у XIX столітті відбудував Віолле-ле-Дюк для Наполеона III; його вежі височіють над селом і ставком. На північ від нього, на галявині лісу біля Ретонда, — галявина перемир'я, де 11 листопада 1918 року в залізничному вагоні підписали перемир'я, яке припинило бої; тепер тут копія вагона й музей. Маршрут перетинає Уазу до Нуайона, що більшу частину війни лежав поблизу лінії фронту, з його ранньоготичним собором, і йде на північ над рівниною Сомми до Перонна, у замку якого міститься Історіаль Великої війни.\n\n*Навігація:* летіть на захід долиною Ени до П'єрфона, далі на північ над лісом до Ретонда й Уази і на північний схід до Нуайона. Висота 2000 футів; над лісом мало місць для вимушеної посадки. У Перонн-Сен-Кантені смуга 1356 м із твердим покриттям на схід від міста, біля автомагістралі A1."
+      }
+    },
+    {
+      "from": "LFAG",
+      "to": "LFQL",
+      "via": [
+        {
+          "name": {
+            "en": "Historial de la Grande Guerre, Péronne",
+            "uk": "Історіаль Великої війни, Перонн"
+          },
+          "lat": 49.9292,
+          "lon": 2.9308
+        },
+        {
+          "name": {
+            "en": "Lochnagar crater",
+            "uk": "Кратер Лохнагар"
+          },
+          "lat": 50.0156,
+          "lon": 2.6974
+        },
+        {
+          "name": {
+            "en": "Thiepval Memorial",
+            "uk": "Меморіал Тьєпваль"
+          },
+          "lat": 50.0506,
+          "lon": 2.6858
+        },
+        {
+          "name": {
+            "en": "Ulster Tower",
+            "uk": "Ольстерська вежа"
+          },
+          "lat": 50.0612,
+          "lon": 2.6803
+        },
+        {
+          "name": {
+            "en": "Belfry of Arras",
+            "uk": "Белфорт Арраса"
+          },
+          "lat": 50.2911,
+          "lon": 2.777
+        },
+        {
+          "name": {
+            "en": "Canadian National Vimy Memorial",
+            "uk": "Канадський національний меморіал Вімі"
+          },
+          "lat": 50.3794,
+          "lon": 2.7736
+        },
+        {
+          "name": {
+            "en": "Notre-Dame-de-Lorette and the Ring of Remembrance",
+            "uk": "Нотр-Дам-де-Лорет і Кільце пам'яті"
+          },
+          "lat": 50.3996,
+          "lon": 2.72
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — the Somme, Arras and Vimy.** The leg starts over Péronne and its castle, home of the Historial de la Grande Guerre, and heads west up the Somme valley onto the battlefield of 1916. Near La Boisselle the Lochnagar crater, blown under the German line on the morning of 1 July 1916, is still a wide grassy pit. Just north stands the Thiepval Memorial, Lutyens's great brick arch carrying the names of more than 72,000 missing soldiers, and beside it the Ulster Tower. The route then heads north to Arras, its rebuilt Flemish squares and belfry, and onto the ridge of Vimy, where twin white pylons of the Canadian memorial rise above the Douai plain. The last sight is the hill of Notre-Dame-de-Lorette, with France's largest military cemetery and the oval Ring of Remembrance, which lists the names of some 580,000 soldiers who died in this region.\n\n*Navigation:* fly west along the Somme, then north-west over the Ancre valley to Thiepval, north over Arras and up to the ridge of Vimy and Lorette. Cruise 2,000 ft, at least 1,500 ft above Arras. Lille's controlled airspace lies to the north-east. Bénifontaine has a 1,078 m grass runway in former coal-mining country; the spoil heaps of Loos-en-Gohelle rise just south-west of the field.",
+        "uk": "**Етап 5 — Сомма, Аррас і Вімі.** Етап починається над Перонном і його замком, де міститься Історіаль Великої війни, і йде на захід угору долиною Сомми над полем битви 1916 року. Біля Ла-Буассель кратер Лохнагар, підірваний під німецькими позиціями вранці 1 липня 1916 року, досі лишається широкою порослою травою ямою. Трохи північніше стоїть меморіал Тьєпваль — велика цегляна арка Лаченса з іменами понад 72 000 зниклих безвісти вояків, а поруч Ольстерська вежа. Тоді маршрут іде на північ до Арраса з його відбудованими фламандськими площами й белфортом і виходить на гряду Вімі, де над рівниною Дуе здіймаються два білі пілони канадського меморіалу. Остання пам'ятка — пагорб Нотр-Дам-де-Лорет із найбільшим військовим цвинтарем Франції та овальним Кільцем пам'яті, на якому викарбувано імена близько 580 000 вояків, що загинули в цьому краї.\n\n*Навігація:* летіть на захід уздовж Сомми, далі на північний захід над долиною Анкру до Тьєпваля, на північ над Аррасом і до гряди Вімі та Лорету. Висота 2000 футів, над Аррасом щонайменше 1500 футів. На північному сході — контрольований простір Лілля. У Бенфонтені трав'яна смуга 1078 м у колишньому вугільному краї; одразу на південний захід від летовища здіймаються терикони Лооса-ан-Гоель."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Henri_Farman",
+    "https://en.wikipedia.org/wiki/Grande_Semaine_d%27Aviation_de_la_Champagne",
+    "https://en.wikipedia.org/wiki/Battle_of_Saint-Mihiel",
+    "https://en.wikipedia.org/wiki/Douaumont_Ossuary",
+    "https://en.wikipedia.org/wiki/Butte_de_Vauquois",
+    "https://en.wikipedia.org/wiki/Chemin_des_Dames",
+    "https://en.wikipedia.org/wiki/Glade_of_the_Armistice",
+    "https://en.wikipedia.org/wiki/Lochnagar_mine",
+    "https://en.wikipedia.org/wiki/Thiepval_Memorial",
+    "https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial",
+    "https://en.wikipedia.org/wiki/Ring_of_Remembrance"
+  ]
+}

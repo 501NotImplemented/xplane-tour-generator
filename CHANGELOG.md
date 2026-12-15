@@ -6,6 +6,24 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.9
 
+- 51 more themed World VFR tours, 289 in all. History: the Hetmanate, the
+  old capitals of Rus, the Piast route, the Roman Limes, the Western
+  Front, the Berlin Airlift, the Dolomites front, the Saxon churches of
+  Transylvania. Aviation: the wings of Ukraine and of Poland. Music: Bach,
+  a grand tour from Bonn to Budapest, Chopin, Czech and Italian composers,
+  Ukrainian music. Nature: the Carpathians, the Dniester, Polissia,
+  Bessarabia, the Sudetes, the Black Forest, the Eifel, Corsica,
+  Sardinia, the Canaries, Wessex, the Cape Epic trails and more. Around
+  the world: the Channel of Blériot and Dunkirk, Newfoundland and the
+  first Atlantic flights, the Azores clippers, Market Garden, Lincolnshire's
+  bomber county, the Viking road, Lapland of three countries, Sibelius,
+  the US space road, the Civil War, the Colorado Plateau, the Klondike,
+  Okinawa, the Kimberley, Ladakh. Every sight a leg of these tours passes
+  is one of its points on the way.
+- A World VFR tour's legs now suit its aircraft class: a helicopter tour
+  (new) hops 5–80 NM and may use helipads, a STOL tour 15–130 NM and
+  strips from 150 m, a
+  turboprop tour up to 200 NM. Light piston tours keep 30–130 NM.
 - The ground along a leg now tells a planned altitude **below** the
   highest ground from one only close above it, and names the lowest
   altitude that clears it by 1,000 ft. A leg planned at 6,500 ft over

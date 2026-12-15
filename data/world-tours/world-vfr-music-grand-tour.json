@@ -1,0 +1,492 @@
+{
+  "id": "world-vfr-music-grand-tour",
+  "countries": ["DE", "AT", "HU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Great Music Tour: from Bonn to Budapest",
+    "uk": "Великий музичний тур: від Бонна до Будапешта"
+  },
+  "summary": {
+    "en": "Twelve legs through three countries and three centuries of music: Beethoven's Bonn, Spohr's Kassel, Bach's Eisenach, Arnstadt and Leipzig, Liszt's Weimar, Schumann's Zwickau, Wagner's Bayreuth, Mozart's Salzburg, Bruckner's St Florian, Beethoven's Baden, Haydn's Eisenstadt and Esterháza, Liszt's Raiding and finally Budapest.",
+    "uk": "Дванадцять етапів трьома країнами й трьома століттями музики: Бонн Бетховена, Кассель Шпора, Айзенах, Арнштадт і Лейпциг Баха, Веймар Ліста, Цвікау Шумана, Байройт Вагнера, Зальцбург Моцарта, Санкт-Флоріан Брукнера, Баден Бетховена, Айзенштадт і Естергаза Гайдна, Райдінг Ліста й наостанок Будапешт."
+  },
+  "story": {
+    "en": "Much of the music of the 18th and 19th centuries was written in a band of country from the Rhine to the Danube: at small courts, in town churches and in the capitals of the Habsburg lands. This tour links its places in twelve legs between small airfields, from Bonn on the Rhine to Budapest on the Danube.\n\nIt starts at Bonn, where Ludwig van Beethoven was born in 1770 and played in the court orchestra before he left for Vienna in 1792. It crosses to Kassel, where Louis Spohr led the court music for some 35 years, and into Thuringia and Saxony, the country of Bach: Eisenach, where he was born, Arnstadt, Weimar and Leipzig, where he was Thomaskantor for 27 years. Weimar was also the town of Franz Liszt, who conducted the first performance of Wagner's Lohengrin there in 1850, and Leipzig the town of Mendelssohn's Gewandhaus concerts and of Wagner's birth. Robert Schumann was born in Zwickau, and at Bayreuth Richard Wagner built his own festival theatre, opened in 1876.\n\nThe route then turns south-east past Regensburg and the Walhalla to Passau and over the Inn to Salzburg, the birthplace of Wolfgang Amadeus Mozart. In Upper Austria Anton Bruckner was a choirboy and organist at the abbey of St Florian, where he lies buried beneath the organ. Beyond Melk and the Wienerwald lies Baden, where Beethoven spent many summers and wrote much of his Ninth Symphony, with Vienna just to the north. Over the Hungarian border, Joseph Haydn served the Esterházy princes at Eisenstadt and Esterháza for nearly thirty years, and Liszt was born at Raiding in 1811. The tour ends at Budapest, home of the music academy Liszt helped to found in 1875.\n\nThe airspace grows busier at both ends: Cologne/Bonn, Leipzig/Halle, Salzburg, Linz, Vienna and Budapest all have control zones close to the route.",
+    "uk": "Чимало музики XVIII і XIX століть постало в смузі між Рейном і Дунаєм — при невеликих дворах, у міських церквах і в столицях габсбурзьких земель. Цей тур поєднує її місця дванадцятьма етапами між невеликими аеродромами, від Бонна на Рейні до Будапешта на Дунаї.\n\nВін починається в Бонні, де 1770 року народився Людвіг ван Бетховен і де він грав у придворному оркестрі, доки 1792 року не поїхав до Відня. Далі маршрут іде до Касселя, де Луї Шпор близько 35 років керував придворною музикою, і в Тюрингію та Саксонію — край Баха: Айзенах, де він народився, Арнштадт, Веймар і Лейпциг, де він 27 років був кантором Томаскірхе. Веймар був також містом Ференца Ліста, який 1850 року диригував тут прем'єрою Вагнерового «Лоенгріна», а Лейпциг — містом концертів Мендельсона в Гевандгаузі й батьківщиною Вагнера. Роберт Шуман народився в Цвікау, а в Байройті Ріхард Вагнер збудував власний фестивальний театр, відкритий 1876 року.\n\nДалі маршрут повертає на південний схід повз Регенсбург і Вальгаллу до Пассау й через Інн до Зальцбурга, батьківщини Вольфганга Амадея Моцарта. У Верхній Австрії Антон Брукнер був хористом і органістом в абатстві Санкт-Флоріан, де його поховано під органом. За Мельком і Віденським лісом лежить Баден, де Бетховен провів багато літ і написав значну частину Дев'ятої симфонії, а трохи на північ — Відень. За угорським кордоном Йозеф Гайдн майже тридцять років служив князям Естергазі в Айзенштадті й Естергазі, а в Райдінгу 1811 року народився Ліст. Тур закінчується в Будапешті, де Ліст 1875 року допоміг заснувати музичну академію.\n\nПовітряний простір густішає на обох кінцях: біля маршруту лежать контрольовані зони Кельна/Бонна, Лейпцига/Галле, Зальцбурга, Лінца, Відня й Будапешта."
+  },
+  "legs": [
+    {
+      "from": "EDKB",
+      "to": "EDVK",
+      "via": [
+        {
+          "name": {
+            "en": "Beethoven House, Bonn",
+            "uk": "Дім Бетховена, Бонн"
+          },
+          "lat": 50.7372,
+          "lon": 7.0997
+        },
+        {
+          "name": {
+            "en": "Drachenfels, Siebengebirge",
+            "uk": "Драхенфельс, Зібенгебірге"
+          },
+          "lat": 50.672,
+          "lon": 7.195,
+          "q": "Q703922"
+        },
+        {
+          "name": {
+            "en": "Edersee dam",
+            "uk": "Гребля Едерзе"
+          },
+          "lat": 51.1833,
+          "lon": 9.0611
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Beethoven's Bonn and the Rothaar hills.** Across the Rhine from Hangelar lies the old town of Bonn, where Beethoven was born in December 1770 in the house in the Bonngasse that is now a museum; as a young man he played viola in the elector's orchestra. South of the city the Siebengebirge rises from the river, the castle ruin of Drachenfels on its steep west face. The route then heads north-east over the Westerwald and the Rothaar hills, passing the Edersee reservoir to the side, to Kassel, where Louis Spohr led the court music from 1822 for some 35 years.\n\n*Navigation:* Hangelar lies under the Cologne/Bonn control zone and TMA: leave by its published VFR routes, pass Bonn and the Drachenfels on its north side, then fly north-east past the Edersee dam to Kassel-Calden. Cruise 4,000 ft over the hills. Kassel-Calden has a control zone and a 2,502 m paved runway.",
+        "uk": "**Етап 1 — Бонн Бетховена й пагорби Ротгаар.** За Рейном від Ганґелара лежить старе місто Бонна, де в грудні 1770 року в будинку на Бонгассе, тепер музеї, народився Бетховен; юнаком він грав на альті в оркестрі курфюрста. На південь від міста над річкою здіймається Зібенгебірге з руїною замку Драхенфельс на крутому західному схилі. Далі маршрут іде на північний схід над Вестервальдом і пагорбами Ротгаар, лишаючи збоку водосховище Едерзе, до Касселя, де Луї Шпор від 1822 року близько 35 років керував придворною музикою.\n\n*Навігація:* Ганґелар лежить під контрольованою зоною й TMA Кельна/Бонна: вилітайте опублікованими маршрутами ПВП, минайте Бонн і Драхенфельс із північного боку, потім летіть на північний схід повз греблю Едерзе до Кассель-Кальдена. Над пагорбами 4000 футів. Кассель-Кальден має контрольовану зону й смугу 2502 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDVK",
+      "to": "EDGE",
+      "via": [
+        {
+          "name": {
+            "en": "Hercules monument, Kassel",
+            "uk": "Статуя Геркулеса, Кассель"
+          },
+          "lat": 51.3159,
+          "lon": 9.3929
+        },
+        {
+          "name": {
+            "en": "Wilhelmshöhe Palace, Kassel",
+            "uk": "Палац Вільгельмсгее, Кассель"
+          },
+          "lat": 51.315,
+          "lon": 9.4161,
+          "q": "Q687186"
+        },
+        {
+          "name": {
+            "en": "Wartburg",
+            "uk": "Вартбург"
+          },
+          "lat": 50.9661,
+          "lon": 10.3064,
+          "q": "Q151545"
+        },
+        {
+          "name": {
+            "en": "Bach House, Eisenach",
+            "uk": "Дім Баха, Айзенах"
+          },
+          "lat": 50.9719,
+          "lon": 10.3197
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Kassel, the Wartburg and Eisenach.** South of the airfield the Bergpark Wilhelmshöhe climbs the hill above Kassel, from the palace to the Hercules statue at the top, with cascades between them; it is a World Heritage site. The route crosses the wooded hills of northern Hesse and the Werra valley to the Wartburg above Eisenach. The castle's legendary contest of minstrels is the setting of Wagner's opera Tannhäuser, first performed in 1845, and Luther translated the New Testament there. In the town below, Johann Sebastian Bach was born in 1685; the Bach House museum shows his family's world.\n\n*Navigation:* fly south over Kassel, the Hercules and the Wilhelmshöhe palace, then south-east over the hills to the Werra and the Wartburg, and north-east to Eisenach-Kindel. Cruise 3,500 ft. Eisenach-Kindel has a 1,715 m paved runway.",
+        "uk": "**Етап 2 — Кассель, Вартбург і Айзенах.** На південь від аеродрому парк Вільгельмсгее піднімається пагорбом над Касселем від палацу до статуї Геркулеса на вершині, з каскадами між ними; це пам'ятка Світової спадщини. Маршрут перетинає лісисті пагорби північного Гессену й долину Верри до Вартбурга над Айзенахом. Легендарне змагання міннезінгерів у замку стало сюжетом опери Вагнера «Тангейзер», уперше поставленої 1845 року, а Лютер переклав тут Новий Заповіт. У місті під замком 1685 року народився Йоганн Себастьян Бах; музей «Дім Баха» показує світ його родини.\n\n*Навігація:* летіть на південь над Касселем, Геркулесом і палацом Вільгельмсгее, потім на південний схід над пагорбами до Верри й Вартбурга і на північний схід до Айзенах-Кінделя. Висота 3500 футів. В Айзенах-Кінделі смуга 1715 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDGE",
+      "to": "EDOU",
+      "via": [
+        {
+          "name": {
+            "en": "Ohrdruf",
+            "uk": "Ордруф"
+          },
+          "lat": 50.8272,
+          "lon": 10.7328
+        },
+        {
+          "name": {
+            "en": "Bach Church, Arnstadt",
+            "uk": "Церква Баха, Арнштадт"
+          },
+          "lat": 50.8344,
+          "lon": 10.9469
+        },
+        {
+          "name": {
+            "en": "Erfurt Cathedral",
+            "uk": "Ерфуртський собор"
+          },
+          "lat": 50.9756,
+          "lon": 11.0233
+        },
+        {
+          "name": {
+            "en": "German National Theatre, Weimar",
+            "uk": "Німецький національний театр, Веймар"
+          },
+          "lat": 50.9797,
+          "lon": 11.3253
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Bach's Thuringia and Liszt's Weimar.** South-east of Eisenach lies Ohrdruf, where the young Bach lived with his elder brother after his parents died, and Arnstadt, where he became organist of the New Church, now the Bach Church, in 1703. Erfurt, with its cathedral and St Severus on the Domberg, was home to generations of Bach musicians. The leg ends at Weimar, where Bach served the court from 1708 to 1717. In 1848 Franz Liszt settled in Weimar as court Kapellmeister and made it a centre of new music; in 1850 he conducted the first performance of Wagner's Lohengrin in its theatre.\n\n*Navigation:* fly south-east along the Thuringian Forest to Ohrdruf, east to Arnstadt and north to Erfurt, calling Erfurt Tower for its control zone, then east over the theatre in Weimar to Umpferstedt. Ohrdruf has a military training area to the south. Cruise 3,000 ft. Weimar-Umpferstedt has a 661 m unpaved runway.",
+        "uk": "**Етап 3 — Тюрингія Баха й Веймар Ліста.** На південний схід від Айзенаха лежить Ордруф, де юний Бах після смерті батьків жив у старшого брата, і Арнштадт, де 1703 року він став органістом Нової церкви, тепер церкви Баха. Ерфурт із собором і церквою Святого Северія на Домберзі був домом для поколінь музикантів Бахів. Етап закінчується у Веймарі, де Бах служив при дворі з 1708 до 1717 року. 1848 року у Веймарі оселився Ференц Ліст як придворний капельмейстер і зробив місто осередком нової музики; 1850 року він диригував у тутешньому театрі прем'єрою Вагнерового «Лоенгріна».\n\n*Навігація:* летіть на південний схід уздовж Тюринзького лісу до Ордруфа, на схід до Арнштадта й на північ до Ерфурта, викликаючи Erfurt Tower для перетину його контрольованої зони, потім на схід над театром у Веймарі до Умпферштедта. На південь від Ордруфа — військовий полігон. Висота 3000 футів. У Веймар-Умпферштедті ґрунтова смуга 661 м."
+      }
+    },
+    {
+      "from": "EDOU",
+      "to": "EDOE",
+      "via": [
+        {
+          "name": {
+            "en": "Naumburg Cathedral",
+            "uk": "Наумбурзький собор"
+          },
+          "lat": 51.1547,
+          "lon": 11.8039
+        },
+        {
+          "name": {
+            "en": "St Thomas Church, Leipzig",
+            "uk": "Томаскірхе, Лейпциг"
+          },
+          "lat": 51.3392,
+          "lon": 12.3725
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Naumburg and Leipzig.** North-east of Weimar the Saale winds between vineyards to Naumburg, whose cathedral with its famous 13th-century founder statues is a World Heritage site. The route then crosses to Leipzig. Bach was cantor of St Thomas from 1723 to 1750 and is buried in the church. Felix Mendelssohn led the Gewandhaus Orchestra from 1835 and founded the conservatory in 1843; Robert and Clara Schumann lived in the city in their first married years; and Richard Wagner was born here in 1813. The leg ends at Böhlen, south of the city.\n\n*Navigation:* fly north-east along the Saale to Naumburg, then east-north-east to Leipzig and south to Böhlen. Leipzig/Halle airport lies north-west of the city: call Leipzig Tower if your track enters its control zone. Cruise 2,500 ft, at least 2,000 ft over the city. Böhlen has a 950 m unpaved runway.",
+        "uk": "**Етап 4 — Наумбург і Лейпциг.** На північний схід від Веймара Заале в'ється між виноградниками до Наумбурга, чий собор зі славетними статуями фундаторів XIII століття — пам'ятка Світової спадщини. Далі маршрут іде до Лейпцига. Бах був кантором Томаскірхе з 1723 до 1750 року й похований у цій церкві. Фелікс Мендельсон від 1835 року очолював оркестр Гевандгауза і 1843 року заснував консерваторію; Роберт і Клара Шуман жили тут у перші роки шлюбу; а 1813 року тут народився Ріхард Вагнер. Етап закінчується в Белені на південь від міста.\n\n*Навігація:* летіть на північний схід уздовж Заале до Наумбурга, потім на схід-північний схід до Лейпцига й на південь до Белена. Аеропорт Лейпциг/Галле лежить на північний захід від міста: викликайте Leipzig Tower, якщо ваш курс заходить у його контрольовану зону. Висота 2500 футів, над містом щонайменше 2000 футів. У Белені ґрунтова смуга 950 м."
+      }
+    },
+    {
+      "from": "EDOE",
+      "to": "EDBI",
+      "via": [
+        {
+          "name": {
+            "en": "Altenburg Castle",
+            "uk": "Замок Альтенбург"
+          },
+          "lat": 50.9858,
+          "lon": 12.4344
+        },
+        {
+          "name": {
+            "en": "Robert Schumann House, Zwickau",
+            "uk": "Дім Роберта Шумана, Цвікау"
+          },
+          "lat": 50.7186,
+          "lon": 12.4961
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Altenburg and Schumann's Zwickau.** South of Böhlen the route crosses the old lignite country to Altenburg, a residence town whose castle on a porphyry rock has a church with a baroque organ by Heinrich Gottfried Trost. Farther south, on the Zwickau Mulde, lies Zwickau. Robert Schumann was born there on 8 June 1810, the son of a bookseller; his birth house on the market square is a museum, and the city holds a Schumann festival. Zwickau is also a town of car making, from Horch and Audi to the Trabant.\n\n*Navigation:* fly south to Altenburg, keeping clear of the Leipzig-Altenburg airfield to the east, then south to Zwickau. Cruise 2,500 ft. Zwickau has a 1,151 m unpaved runway west of the town.",
+        "uk": "**Етап 5 — Альтенбург і Цвікау Шумана.** На південь від Белена маршрут перетинає старий буровугільний край до Альтенбурга — резиденційного міста, чий замок на порфіровій скелі має церкву з бароковим органом Генріха Готфріда Троста. Далі на південь, на Цвікауській Мульде, лежить Цвікау. Тут 8 червня 1810 року в родині книгаря народився Роберт Шуман; його рідний дім на ринковій площі — музей, а місто проводить фестиваль Шумана. Цвікау — ще й місто автомобілів, від «Горьха» й «Ауді» до «Трабанта».\n\n*Навігація:* летіть на південь до Альтенбурга, оминаючи аеродром Лейпциг-Альтенбург на сході, потім на південь до Цвікау. Висота 2500 футів. У Цвікау ґрунтова смуга 1151 м на захід від міста."
+      }
+    },
+    {
+      "from": "EDBI",
+      "to": "EDQD",
+      "via": [
+        {
+          "name": {
+            "en": "Göltzsch Viaduct",
+            "uk": "Віадук Гельчтальбрюкке"
+          },
+          "lat": 50.6231,
+          "lon": 12.2408
+        },
+        {
+          "name": {
+            "en": "Fichtelgebirge, west side",
+            "uk": "Фіхтельгебірге, західний бік"
+          },
+          "lat": 50.06,
+          "lon": 11.76
+        },
+        {
+          "name": {
+            "en": "Bayreuth Festival Theatre",
+            "uk": "Байройтський фестивальний театр"
+          },
+          "lat": 49.9597,
+          "lon": 11.5797
+        },
+        {
+          "name": {
+            "en": "Villa Wahnfried, Bayreuth",
+            "uk": "Вілла Ванфрід, Байройт"
+          },
+          "lat": 49.9411,
+          "lon": 11.5822
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — the Vogtland and Wagner's Bayreuth.** South-west of Zwickau the Göltzsch Viaduct carries the railway across a valley of the Vogtland on four tiers of arches; finished in 1851, it is the largest brick-built bridge in the world. The route crosses the hills of the Vogtland and the Fichtelgebirge, left on the side, to Bayreuth. On the Green Hill north of the town stands the Festival Theatre Richard Wagner built for his own operas; it opened in 1876 with the first complete Ring cycle, and the festival still plays only his works. Wagner lived at the Villa Wahnfried and is buried in its garden; Franz Liszt died in Bayreuth in 1886.\n\n*Navigation:* fly south-west to the viaduct, then south over the Vogtland and west of the Fichtelgebirge to Bayreuth, over the Festival Theatre and Wahnfried, then north-east to the airfield. Cruise 4,000 ft. Bayreuth has a 1,082 m unpaved runway north-east of the town.",
+        "uk": "**Етап 6 — Фогтланд і Байройт Вагнера.** На південний захід від Цвікау віадук Гельчталь несе залізницю через долину Фогтланду на чотирьох ярусах арок; завершений 1851 року, він — найбільший у світі цегляний міст. Маршрут перетинає пагорби Фогтланду й Фіхтельгебірге, які лишаються збоку, до Байройта. На Зеленому пагорбі на північ від міста стоїть фестивальний театр, який Ріхард Вагнер збудував для власних опер; його відкрили 1876 року першим повним циклом «Персня Нібелунга», і фестиваль досі ставить лише його твори. Вагнер жив на віллі «Ванфрід» і похований у її саду; 1886 року в Байройті помер Ференц Ліст.\n\n*Навігація:* летіть на південний захід до віадука, потім на південь над Фогтландом і на захід від Фіхтельгебірге до Байройта, над Фестивальним театром і Ванфрідом, потім на північний схід до аеродрому. Висота 4000 футів. У Байройті ґрунтова смуга 1082 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "EDQD",
+      "to": "EDNR",
+      "via": [
+        {
+          "name": {
+            "en": "Weiden in der Oberpfalz",
+            "uk": "Вайден-ін-дер-Оберпфальц"
+          },
+          "lat": 49.6769,
+          "lon": 12.1561
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — the Upper Palatinate.** South-east of Bayreuth the route crosses the wooded hills of the Upper Palatinate, a land of ponds, small towns and old iron works. Weiden in der Oberpfalz, on the Naab, is where the composer and organist Max Reger grew up after his birth in nearby Brand in 1873; the town keeps his memory in concerts and a memorial. The route then follows the Naab valley south towards the Danube and Regensburg, whose cathedral choir, the Regensburger Domspatzen, traces its roots back more than a thousand years.\n\n*Navigation:* fly south-east to Weiden, then south along the Naab valley to Regensburg-Oberhub. Grafenwöhr military training area lies west of Weiden: keep clear of its restricted airspace. Cruise 3,500 ft. Regensburg-Oberhub has a 722 m paved runway on the hills north of the city.",
+        "uk": "**Етап 7 — Верхній Пфальц.** На південний схід від Байройта маршрут перетинає лісисті пагорби Верхнього Пфальцу — краю ставків, невеликих містечок і старих залізоробних майстерень. У Вайдені-ін-дер-Оберпфальц на Наабі виріс композитор і органіст Макс Регер, який народився 1873 року в недалекому Бранді; місто шанує його концертами й меморіалом. Далі маршрут іде долиною Наабу на південь до Дунаю й Регенсбурга, чий соборний хор «Регенсбурзькі горобці» веде свою історію понад тисячу років.\n\n*Навігація:* летіть на південний схід до Вайдена, потім на південь долиною Наабу до Регенсбург-Обергуба. На захід від Вайдена лежить військовий полігон Графенвер: тримайтеся осторонь його зони обмежень. Висота 3500 футів. У Регенсбург-Обергубі смуга 722 м із твердим покриттям на пагорбах на північ від міста."
+      }
+    },
+    {
+      "from": "EDNR",
+      "to": "LOWS",
+      "via": [
+        {
+          "name": {
+            "en": "Regensburg Cathedral",
+            "uk": "Регенсбурзький собор"
+          },
+          "lat": 49.0195,
+          "lon": 12.0985
+        },
+        {
+          "name": {
+            "en": "Walhalla",
+            "uk": "Вальгалла"
+          },
+          "lat": 49.0314,
+          "lon": 12.2228
+        },
+        {
+          "name": {
+            "en": "Straubing",
+            "uk": "Штраубінг"
+          },
+          "lat": 48.8819,
+          "lon": 12.5739
+        },
+        {
+          "name": {
+            "en": "Deggendorf",
+            "uk": "Деггендорф"
+          },
+          "lat": 48.8353,
+          "lon": 12.9597
+        },
+        {
+          "name": {
+            "en": "St Stephen's Cathedral, Passau",
+            "uk": "Собор Святого Стефана, Пассау"
+          },
+          "lat": 48.5742,
+          "lon": 13.4655,
+          "q": "Q267182"
+        },
+        {
+          "name": {
+            "en": "Mozart's birthplace, Salzburg",
+            "uk": "Будинок, де народився Моцарт, Зальцбург"
+          },
+          "lat": 47.8,
+          "lon": 13.0433
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Regensburg, the Danube, Passau and Salzburg.** The Gothic towers of Regensburg Cathedral rise above the old town, the home of the Domspatzen boys' choir. A few miles downstream the white marble temple of the Walhalla, built for King Ludwig I and opened in 1842, holds busts of famous Germans, composers among them. The route follows the Danube past Straubing and Deggendorf to Passau, where three rivers meet; St Stephen's Cathedral holds one of the largest church organs in the world. It then crosses the Inn into Austria and the hills of the Innviertel to Salzburg, where Wolfgang Amadeus Mozart was born on 27 January 1756 in the Getreidegasse.\n\n*Navigation:* fly south over Regensburg and east to the Walhalla, follow the Danube past Straubing and Deggendorf to Passau, then south across the Inn to Salzburg. Call Salzburg well before its control zone, follow the published VFR routes and ask for a pass over the old town and the Getreidegasse. Cruise 3,000 ft along the Danube, 4,500 ft towards Salzburg. Salzburg has a 2,748 m paved runway.",
+        "uk": "**Етап 8 — Регенсбург, Дунай, Пассау й Зальцбург.** Над старим містом здіймаються готичні вежі Регенсбурзького собору, дому хору хлопчиків «Регенсбурзькі горобці». Кількома милями нижче за течією стоїть білий мармуровий храм Вальгалли, збудований для короля Людвіга I і відкритий 1842 року; у ньому бюсти славетних німців, серед них і композитори. Маршрут іде Дунаєм повз Штраубінг і Деггендорф до Пассау, де сходяться три річки; у соборі Святого Стефана — один із найбільших церковних органів світу. Далі він перетинає Інн до Австрії й пагорби Інфіртелю до Зальцбурга, де 27 січня 1756 року на Ґетрайдеґассе народився Вольфганг Амадей Моцарт.\n\n*Навігація:* летіть на південь над Регенсбургом і на схід до Вальгалли, ідіть Дунаєм повз Штраубінг і Деггендорф до Пассау, потім на південь через Інн до Зальцбурга. Викликайте Зальцбург задовго до його контрольованої зони, летіть опублікованими маршрутами ПВП і попросіть дозвіл на проліт над старим містом і Гетрайдегассе. Над Дунаєм 3000 футів, до Зальцбурга 4500 футів. У Зальцбурзі смуга 2748 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "LOWS",
+      "to": "LOLO",
+      "via": [
+        {
+          "name": {
+            "en": "Mondsee Abbey",
+            "uk": "Абатство Мондзее"
+          },
+          "lat": 47.8565,
+          "lon": 13.3505,
+          "q": "Q378012"
+        },
+        {
+          "name": {
+            "en": "Attersee",
+            "uk": "Аттерзее"
+          },
+          "lat": 47.8658,
+          "lon": 13.545,
+          "q": "Q698516"
+        },
+        {
+          "name": {
+            "en": "Traunsee, Gmunden",
+            "uk": "Траунзее, Гмунден"
+          },
+          "lat": 47.8667,
+          "lon": 13.8,
+          "q": "Q250907"
+        },
+        {
+          "name": {
+            "en": "Ansfelden",
+            "uk": "Ансфельден"
+          },
+          "lat": 48.2092,
+          "lon": 14.29
+        },
+        {
+          "name": {
+            "en": "St Florian Abbey",
+            "uk": "Абатство Санкт-Флоріан"
+          },
+          "lat": 48.2069,
+          "lon": 14.3783,
+          "q": "Q877136"
+        },
+        {
+          "name": {
+            "en": "Old Cathedral, Linz",
+            "uk": "Старий собор, Лінц"
+          },
+          "lat": 48.305,
+          "lon": 14.2879,
+          "q": "Q437807"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — the Salzkammergut and Bruckner's St Florian.** East of Salzburg the route passes the lakes of the Salzkammergut, a summer retreat for composers: Brahms spent several summers in Bad Ischl, where Franz Lehár later had his villa. The Traunsee lies at the foot of the Traunstein, passed on the side, with Gmunden at its northern end. The route then crosses the Alpine foreland to St Florian, a great baroque abbey south of Linz. Anton Bruckner, born in nearby Ansfelden in 1824, was a choirboy and later organist here, and he is buried in the crypt beneath the organ. In Linz he was cathedral organist, and Mozart wrote his Linz Symphony there in 1783.\n\n*Navigation:* leave the Salzburg control zone to the east, fly past the Mondsee and the Attersee to the Traunsee, keeping north of the Traunstein, then north-east past Ansfelden to St Florian, north to the Old Cathedral in Linz and east to Linz-Ost. The Linz control zone lies west of St Florian and may reach the city: call Linz Tower if your track enters it. Cruise 4,500 ft. Linz-Ost has a 1,035 m unpaved runway east of the city.",
+        "uk": "**Етап 9 — Зальцкаммергут і Санкт-Флоріан Брукнера.** На схід від Зальцбурга маршрут минає озера Зальцкаммергуту — літній притулок композиторів: Брамс провів кілька літ у Бад-Ішлі, де згодом мав віллу Франц Легар. Траунзее лежить біля підніжжя Траунштайну, який лишають збоку, а на його північному кінці — Гмунден. Далі маршрут перетинає передгір'я Альп до Санкт-Флоріана — великого барокового абатства на південь від Лінца. Антон Брукнер, що народився 1824 року в недалекому Ансфельдені, був тут хористом, а згодом органістом, і похований у крипті під органом. У Лінці він був соборним органістом, а Моцарт 1783 року написав тут свою «Лінцьку» симфонію.\n\n*Навігація:* виходьте з контрольованої зони Зальцбурга на схід, летіть повз Мондзее й Аттерзее до Траунзее, тримаючись на північ від Траунштайну, потім на північний схід повз Ансфельден до Санкт-Флоріана, на північ до Старого собору в Лінці й на схід до Лінц-Оста. Контрольована зона Лінца лежить на захід від Санкт-Флоріана й може сягати міста: якщо ваш курс заходить у неї, викликайте Linz Tower. Висота 4500 футів. У Лінц-Ості ґрунтова смуга 1035 м на схід від міста."
+      }
+    },
+    {
+      "from": "LOLO",
+      "to": "LOAV",
+      "via": [
+        {
+          "name": {
+            "en": "Strudengau at Grein",
+            "uk": "Штруденгау біля Грайна"
+          },
+          "lat": 48.2275,
+          "lon": 14.8556
+        },
+        {
+          "name": {
+            "en": "Melk Abbey",
+            "uk": "Мелькське абатство"
+          },
+          "lat": 48.2284,
+          "lon": 15.3312,
+          "q": "Q660082"
+        },
+        {
+          "name": {
+            "en": "Baden bei Wien",
+            "uk": "Баден-бай-Він"
+          },
+          "lat": 48.0069,
+          "lon": 16.2344
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Melk, the Wienerwald and Beethoven's Baden.** Downstream of Linz the Danube passes the Strudengau to Melk, where the yellow baroque abbey towers on a rock above the river at the head of the Wachau. The route turns east over the hills of the Wienerwald, with Vienna, the city of Mozart, Beethoven, Schubert, Haydn and the Strausses, just beyond the ridge to the north-east. At Baden, a spa town of sulphur springs, Beethoven spent many summers; in 1823 he wrote much of his Ninth Symphony in a house now called the House of the Ninth, and Mozart composed his Ave verum corpus here in 1791. Bad Vöslau lies just to the south.\n\n*Navigation:* follow the Danube through the Strudengau to Melk, then fly east over the Wienerwald to Baden and south to Vöslau, staying south-west of the Vienna TMA and its control zones. Cruise 3,500 ft. Vöslau has a 950 m paved runway at the edge of the Vienna basin.",
+        "uk": "**Етап 10 — Мельк, Віденський ліс і Баден Бетховена.** Нижче Лінца Дунай минає Штруденгау до Мелька, де жовте барокове абатство височить на скелі над річкою на початку Вахау. Маршрут повертає на схід над пагорбами Віденського лісу; на північному сході, одразу за хребтом, лежить Відень — місто Моцарта, Бетховена, Шуберта, Гайдна й Штраусів. У Бадені, курорті сірчаних джерел, Бетховен провів багато літ; 1823 року він написав значну частину Дев'ятої симфонії в будинку, який тепер звуть Домом Дев'ятої, а Моцарт 1791 року написав тут своє «Ave verum corpus». Бад-Феслау лежить трохи на південь.\n\n*Навігація:* летіть Дунаєм через Штруденгау до Мелька, потім на схід над Віденським лісом до Бадена й на південь до Феслау, тримаючись на південний захід від TMA Відня та його контрольованих зон. Висота 3500 футів. У Феслау смуга 950 м із твердим покриттям на краю Віденської котловини."
+      }
+    },
+    {
+      "from": "LOAV",
+      "to": "LHFM",
+      "via": [
+        {
+          "name": {
+            "en": "Esterházy Palace, Eisenstadt",
+            "uk": "Палац Естергазі, Айзенштадт"
+          },
+          "lat": 47.8465,
+          "lon": 16.5193,
+          "q": "Q686787"
+        },
+        {
+          "name": {
+            "en": "Liszt's birthplace, Raiding",
+            "uk": "Рідний дім Ліста, Райдінг"
+          },
+          "lat": 47.5653,
+          "lon": 16.5317
+        },
+        {
+          "name": {
+            "en": "Esterháza Palace, Fertőd",
+            "uk": "Палац Естергаза, Фертед"
+          },
+          "lat": 47.6186,
+          "lon": 16.8711
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 11 — Haydn's Eisenstadt, Liszt's Raiding and Esterháza.** South-east of Vöslau the route crosses the Leitha hills to Eisenstadt, where Joseph Haydn entered the service of the Esterházy princes in 1761; the palace and its Haydn Hall still host concerts, and he is buried in the Bergkirche. Farther south, in the village of Raiding, Franz Liszt was born in 1811, the son of an Esterházy steward; his birth house is a museum. The route then turns east across the border into Hungary. Beside the destination stands the palace of Esterháza at Fertőd, the summer seat where Haydn worked for many years and wrote his Farewell Symphony in 1772. Lake Neusiedl lies to the north.\n\n*Navigation:* fly south-east to Eisenstadt, south to Raiding, then north-east over the border to the palace at Fertőd and south to Fertőszentmiklós. Cruise 2,500 ft. Fertőszentmiklós has a 986 m paved runway; the palace of Fertőd is just north of it.",
+        "uk": "**Етап 11 — Айзенштадт Гайдна, Райдінг Ліста й Естергаза.** На південний схід від Феслау маршрут перетинає пагорби Лайта до Айзенштадта, де 1761 року Йозеф Гайдн вступив на службу до князів Естергазі; у палаці та його Залі Гайдна досі звучать концерти, а сам композитор похований у Бергкірхе. Далі на південь, у селі Райдінг, 1811 року в родині управителя маєтків Естергазі народився Ференц Ліст; його рідний дім — музей. Далі маршрут повертає на схід через кордон до Угорщини. Поруч із пунктом призначення стоїть палац Естергаза у Фертеді — літня резиденція, де Гайдн працював багато років і 1772 року написав «Прощальну» симфонію. На півночі лежить озеро Нойзідлер-Зе.\n\n*Навігація:* летіть на південний схід до Айзенштадта, на південь до Райдінга, потім на північний схід через кордон до палацу у Фертеді й на південь до Фертесентміклоша. Висота 2500 футів. У Фертесентміклоші смуга 986 м із твердим покриттям; палац у Фертеді — трохи на північ."
+      }
+    },
+    {
+      "from": "LHFM",
+      "to": "LHBS",
+      "via": [
+        {
+          "name": {
+            "en": "Győr Basilica",
+            "uk": "Базиліка в Дьйорі"
+          },
+          "lat": 47.6875,
+          "lon": 17.635,
+          "q": "Q1030709"
+        },
+        {
+          "name": {
+            "en": "Pannonhalma Archabbey",
+            "uk": "Архіабатство Паннонгалма"
+          },
+          "lat": 47.5531,
+          "lon": 17.7553,
+          "q": "Q936285"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 12 — Győr, Pannonhalma and Budapest.** East of Fertőd the route reaches Győr, a baroque town where the Rába meets an arm of the Danube, its basilica on the Chapter Hill. South-east of it, on a hill above the plain, stands Pannonhalma Archabbey, founded in 996 and a World Heritage site. The route then crosses the Bakony foothills and the Vértes and Gerecse hills to Budaörs at the gates of Budapest. The capital's music academy was founded in 1875 with Liszt as its first president; Béla Bartók and Zoltán Kodály later taught there, and the Hungarian State Opera opened in 1884.\n\n*Navigation:* fly east to Győr, south-east to Pannonhalma, then east over the hills to Budaörs. Budapest airspace begins east of the hills: contact Budapest early and follow the published VFR entry points. Cruise 3,000 ft. Budaörs has a 977 m unpaved runway beside its 1937 terminal.",
+        "uk": "**Етап 12 — Дьйор, Паннонгалма й Будапешт.** На схід від Фертеда маршрут виходить до Дьйора — барокового міста, де Раба впадає в рукав Дунаю, з базилікою на Капітульному пагорбі. На південний схід від нього, на пагорбі над рівниною, стоїть архіабатство Паннонгалма, засноване 996 року, — пам'ятка Світової спадщини. Далі маршрут перетинає передгір'я Баконю та пагорби Вертеш і Герече до Будаерша біля воріт Будапешта. Музичну академію столиці заснували 1875 року, і першим її президентом був Ліст; згодом тут викладали Бела Барток і Золтан Кодай, а 1884 року відкрилася Угорська державна опера.\n\n*Навігація:* летіть на схід до Дьйора, на південний схід до Паннонгалми, потім на схід над пагорбами до Будаерша. На схід від пагорбів починається повітряний простір Будапешта: зв'яжіться з Будапештом завчасно й летіть через опубліковані точки входу ПВП. Висота 3000 футів. У Будаерші ґрунтова смуга 977 м біля терміналу 1937 року."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Beethoven_House",
+    "https://en.wikipedia.org/wiki/Louis_Spohr",
+    "https://en.wikipedia.org/wiki/Tannh%C3%A4user_(opera)",
+    "https://en.wikipedia.org/wiki/Lohengrin_(opera)",
+    "https://en.wikipedia.org/wiki/Gewandhaus_Orchestra",
+    "https://en.wikipedia.org/wiki/Robert-Schumann-Haus",
+    "https://en.wikipedia.org/wiki/G%C3%B6ltzsch_Viaduct",
+    "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus",
+    "https://en.wikipedia.org/wiki/Max_Reger",
+    "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Passau",
+    "https://en.wikipedia.org/wiki/Mozart%27s_birthplace",
+    "https://en.wikipedia.org/wiki/St._Florian_Monastery",
+    "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+    "https://en.wikipedia.org/wiki/Esterh%C3%A1za",
+    "https://en.wikipedia.org/wiki/Franz_Liszt",
+    "https://en.wikipedia.org/wiki/Franz_Liszt_Academy_of_Music"
+  ]
+}

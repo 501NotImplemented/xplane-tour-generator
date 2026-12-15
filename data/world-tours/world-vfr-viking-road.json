@@ -1,0 +1,233 @@
+{
+  "id": "world-vfr-viking-road",
+  "countries": ["DK", "NO", "SE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Viking Road: Roskilde, Jelling, Oseberg, Birka and Uppsala",
+    "uk": "Шлях вікінгів: Роскілле, Єллінг, Осеберг, Бірка й Уппсала"
+  },
+  "summary": {
+    "en": "Eight legs from Roskilde to Uppsala through the Viking Age of Denmark, Norway and Sweden: the Roskilde ships, the ring fortresses of Trelleborg and Fyrkat, the Ladby ship, the Jelling stones, Lindholm Høje, a Kattegat and Skagerrak crossing to the Oseberg mound and Borre, then across Sweden to Anundshög, Birka, Sigtuna and the royal mounds of Gamla Uppsala.",
+    "uk": "Вісім етапів від Роскілле до Уппсали добою вікінгів Данії, Норвегії та Швеції: кораблі Роскілле, кільцеві фортеці Треллеборг і Фюркат, корабель із Ладбю, камені Єллінга, Ліндгольм-Гьойє, переліт через Каттегат і Скагеррак до кургану Осеберг і Борре, а тоді через Швецію до Анундсгьоґа, Бірки, Сіґтуни й королівських курганів Старої Уппсали."
+  },
+  "story": {
+    "en": "Between about 800 and 1050 the peoples of Denmark, Norway and Sweden sailed as traders, raiders and settlers from Dublin to the rivers of Eastern Europe. They left behind no cities of stone, but ships, mounds, runestones and ring-shaped forts, many easy to see from a low aircraft. This tour links the best-known of them in eight legs, from the Danish islands across the Kattegat and the Skagerrak to the Oslofjord and on to Lake Mälaren and Uppsala.\n\nIt starts at Roskilde, where five ships sunk around 1070 to block the fjord were raised in 1962 and now fill the Viking Ship Museum; one of them, a 30 m warship, was built near Dublin around 1042. On Zealand the ring fortress of Trelleborg was built from timber felled in 980, probably on the orders of Harald Bluetooth; with Fyrkat and three other forts it has been on the World Heritage List since 2023. Near Kerteminde on Funen lies the Ladby ship, the only Viking ship burial found in Denmark. At Jelling Harald raised the great runestone for his parents Gorm and Thyra, saying that he won all of Denmark and made the Danes Christian. Above the Limfjord about 700 graves, many marked by stones set in the outline of a ship, cover the hill of Lindholm Høje.\n\nIn Norway the Oseberg ship was dug out of a mound near Tønsberg in 1904; two women were buried in it in 834. The Gokstad ship came from a mound near Sandefjord in 1880, and the mounds of Borre stand above the fjord near Horten. In Sweden the tour passes Anundshög, the largest burial mound in the country, then Birka, a trading town on an island in Lake Mälaren from about 750, visited by the missionary Ansgar in 829. Sigtuna, founded around 980, minted the first Swedish coins, and the three royal mounds of Gamla Uppsala date from the 5th and 6th centuries.\n\nThe longest sea leg, from Læsø to the Norwegian coast, is about 95 NM of open water: carry life jackets and a raft and file a flight plan.",
+    "uk": "Приблизно між 800 і 1050 роками люди з Данії, Норвегії та Швеції плавали як купці, нападники й поселенці від Дубліна до річок Східної Європи. Кам'яних міст вони не лишили, але лишили кораблі, кургани, рунічні камені й кільцеві фортеці, і багато з них добре видно з низького літака. Цей тур поєднує найвідоміші з них у вісім етапів — від данських островів через Каттегат і Скагеррак до Осло-фіорду й далі до озера Меларен і Уппсали.\n\nВін починається в Роскілле, де п'ять кораблів, затоплених близько 1070 року, щоб перегородити фіорд, підняли 1962 року; тепер вони заповнюють Музей кораблів вікінгів. Один із них, 30-метровий бойовий корабель, збудували біля Дубліна близько 1042 року. На Зеландії кільцеву фортецю Треллеборг звели з дерева, зрубаного 980 року, імовірно з наказу Гаральда Синьозубого; разом із Фюркатом і ще трьома фортецями вона з 2023 року в Списку світової спадщини. Біля Кертемінне на Фюні лежить корабель із Ладбю — єдине корабельне поховання вікінгів, знайдене в Данії. В Єллінгу Гаральд поставив великий рунічний камінь на честь батьків, Горма й Тіри, з написом, що він здобув усю Данію й навернув данців до християнства. Над Лім-фіордом пагорб Ліндгольм-Гьойє вкривають близько 700 поховань, багато з них обкладено каменями у формі корабля.\n\nУ Норвегії корабель Осеберг 1904 року розкопали в кургані біля Тенсберга; 834 року в ньому поховали двох жінок. Корабель Гокстад вийняли з кургану біля Саннефіорда 1880 року, а кургани Борре стоять над фіордом біля Гортена. У Швеції тур минає Анундсгьоґ — найбільший курган країни, тоді Бірку, торгове місто на острові в озері Меларен, яке існувало приблизно від 750 року й куди 829 року прибув місіонер Ансгар. Сіґтуна, заснована близько 980 року, карбувала перші шведські монети, а три королівські кургани Старої Уппсали датують V–VI століттями.\n\nНайдовший морський етап, від Лесе до норвезького берега, — близько 95 морських миль відкритої води: візьміть рятувальні жилети й пліт і подайте план польоту."
+  },
+  "legs": [
+    {
+      "from": "EKRK",
+      "to": "EKVD",
+      "via": [
+        {
+          "name": {
+            "en": "Viking Ship Museum, Roskilde",
+            "uk": "Музей кораблів вікінгів, Роскілле"
+          },
+          "lat": 55.651,
+          "lon": 12.081
+        },
+        {
+          "name": { "en": "Trelleborg ring fortress", "uk": "Кільцева фортеця Треллеборг" },
+          "lat": 55.3942,
+          "lon": 11.2653
+        },
+        {
+          "name": { "en": "Ladby ship burial", "uk": "Корабельне поховання в Ладбю" },
+          "lat": 55.4453,
+          "lon": 10.6151
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Roskilde, Trelleborg and the Ladby ship.** From Roskilde airport the route turns north to the town on the fjord, where the cathedral stands on the hill and the Viking Ship Museum on the shore below, with its harbour of reconstructed ships. It then crosses the farmland of western Zealand to Trelleborg near Slagelse, a perfect circle of earth rampart 137 m across, built around 980. Over the Great Belt lies Funen; near Kerteminde a modern mound covers the Ladby ship, an early 10th-century chieftain's grave found in 1935. The route then crosses Funen and the Little Belt to Jutland and Vamdrup near Kolding.\n\n*Navigation:* stay below Copenhagen's terminal area and follow Roskilde's departure instructions north to the fjord. Cruise 2,000 ft across Zealand; the Great Belt is about 10 NM of water. Odense's control zone lies just west of Ladby: call Odense or pass north of it. Skrydstrup air base lies just south of Vamdrup. Kolding Vamdrup has a 975 m paved runway.",
+        "uk": "**Етап 1 — Роскілле, Треллеборг і корабель із Ладбю.** Від аеропорту Роскілле маршрут повертає на північ до міста над фіордом, де на пагорбі стоїть собор, а на березі під ним — Музей кораблів вікінгів із гаванню реконструйованих кораблів. Далі він перетинає поля західної Зеландії до Треллеборга біля Слагельсе — ідеального кола земляного валу діаметром 137 м, зведеного близько 980 року. За протокою Великий Бельт лежить Фюн; біля Кертемінне сучасний курган накриває корабель із Ладбю — поховання вождя початку X століття, знайдене 1935 року. Тоді маршрут перетинає Фюн і Малий Бельт до Ютландії та Вамдрупа біля Колдінга.\n\n*Навігація:* тримайтеся нижче термінального району Копенгагена й виконуйте вказівки Роскілле на виліт на північ до фіорду. Над Зеландією 2000 футів; Великий Бельт — близько 10 морських миль води. Контрольована зона Оденсе лежить одразу на захід від Ладбю: виходьте на зв'язок з Оденсе або минайте її з півночі. Авіабаза Скрюдструп — одразу на південь від Вамдрупа. У Колдінг-Вамдрупі смуга 975 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EKVD",
+      "to": "EKYT",
+      "via": [
+        {
+          "name": {
+            "en": "Jelling mounds, runestones and church",
+            "uk": "Кургани, рунічні камені й церква Єллінга"
+          },
+          "lat": 55.7567,
+          "lon": 9.4194
+        },
+        {
+          "name": { "en": "Fyrkat ring fortress", "uk": "Кільцева фортеця Фюркат" },
+          "lat": 56.6232,
+          "lon": 9.7705
+        },
+        {
+          "name": { "en": "Lindholm Høje burial ground", "uk": "Могильник Ліндгольм-Гьойє" },
+          "lat": 57.0773,
+          "lon": 9.9123
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Jelling, Fyrkat and Lindholm Høje.** North of Vamdrup the route reaches Jelling, where two great mounds flank a small whitewashed church. Beside it stand the two runestones: the smaller raised by King Gorm for his wife Thyra, the larger by their son Harald Bluetooth, with a figure of Christ carved on one face. The route then crosses the hills and lakes of central Jutland to Fyrkat near Hobro, at the head of Mariager Fjord, a ring fortress built around 980. Beyond the Limfjord, on the hill of Lindholm Høje above Nørresundby, about 700 graves lie among the grass, many marked by stone ship settings.\n\n*Navigation:* fly north to Jelling, keeping clear of Billund's control zone a few miles to the west, then north-north-east across Jutland at 2,000 ft. Karup air base lies well to the west. Fyrkat is just south-west of Hobro. Call Aalborg before the Limfjord: Lindholm Høje lies beside the airport, which is shared with the air force. Aalborg has a 2,645 m paved runway.",
+        "uk": "**Етап 2 — Єллінг, Фюркат і Ліндгольм-Гьойє.** На північ від Вамдрупа маршрут сягає Єллінга, де два великі кургани обступають маленьку білену церкву. Поруч стоять два рунічні камені: менший поставив король Горм на честь дружини Тіри, більший — їхній син Гаральд Синьозубий, і на одній його грані вирізьблено Христа. Далі маршрут перетинає пагорби й озера середньої Ютландії до Фюркату біля Гобро, у верхів'ї Маріагер-фіорду, — кільцевої фортеці, зведеної близько 980 року. За Лім-фіордом, на пагорбі Ліндгольм-Гьойє над Нерресуннбю, у траві лежать близько 700 поховань, багато з них позначено кам'яними обрисами кораблів.\n\n*Навігація:* летіть на північ до Єллінга, оминаючи контрольовану зону Біллунна за кілька миль на захід, далі на північ-північний схід через Ютландію на 2000 футах. Авіабаза Карруп лежить далеко на заході. Фюркат — одразу на південний захід від Гобро. Перед Лім-фіордом виходьте на зв'язок з Ольборгом: Ліндгольм-Гьойє лежить поруч з аеропортом, який ділять цивільні й ВПС. В Ольборзі смуга 2645 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EKYT",
+      "to": "EKLS",
+      "via": [
+        {
+          "name": { "en": "Mouth of the Limfjord at Hals", "uk": "Гирло Лім-фіорду біля Гальса" },
+          "lat": 56.995,
+          "lon": 10.31
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Down the Limfjord and out to Læsø.** From Aalborg the route follows the Limfjord east, the channel that cuts across the north of Jutland from the North Sea to the Kattegat and that Viking fleets used as a sheltered way between the two seas. At Hals the fjord opens into the Kattegat. Ahead lies Læsø, the largest island in the Kattegat, low and flat, with salt meadows and old farmhouses roofed with eelgrass. In the Middle Ages its salt works burned so much wood that sand drifted over the treeless island.\n\n*Navigation:* follow the Limfjord east at 1,500 ft to its mouth at Hals, then head north-east over the Kattegat, about 20 NM of water. Carry life jackets. Watch for birds over the salt meadows on Læsø. Læsø has a 928 m paved runway.",
+        "uk": "**Етап 3 — Униз Лім-фіордом до Лесе.** Від Ольборга маршрут іде Лім-фіордом на схід — протокою, що перетинає північ Ютландії від Північного моря до Каттегату; флоти вікінгів ходили нею як захищеним шляхом між двома морями. Біля Гальса фіорд відкривається в Каттегат. Попереду лежить Лесе — найбільший острів Каттегату, низький і плаский, із солоними луками й старими хатами під дахами з морської трави. У Середньовіччі солеварні спалили тут стільки лісу, що безлісий острів занесло піском.\n\n*Навігація:* летіть Лім-фіордом на схід на 1500 футах до гирла біля Гальса, тоді на північний схід над Каттегатом — близько 20 морських миль води. Візьміть рятувальні жилети. Над солоними луками Лесе зважайте на птахів. На Лесе смуга 928 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EKLS",
+      "to": "ENJB",
+      "via": [
+        {
+          "name": { "en": "Færder Lighthouse", "uk": "Маяк Фердер" },
+          "lat": 59.0268,
+          "lon": 10.5246
+        },
+        {
+          "name": { "en": "Oseberg mound", "uk": "Курган Осеберг" },
+          "lat": 59.3077,
+          "lon": 10.4468
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Across the Skagerrak to the Oseberg mound.** This is the long sea crossing: from Læsø north over the eastern Kattegat and the Skagerrak, where the two seas meet, to the mouth of the Oslofjord. The first land ahead is the Færder Lighthouse, a 43 m tower first lit in 1857 on a skerry at the outer edge of the fjord. The route then runs north up the fjord past the islands of Tjøme and Nøtterøy to Tønsberg. North of the town, at Slagen, a low grassy mound marks where the Oseberg ship was dug out in 1904; it is now shown in the Viking Ship Museum in Oslo.\n\n*Navigation:* file a flight plan, carry life jackets and a raft and climb to at least 4,000 ft for the crossing of about 95 NM of open water. Contact Norwegian air traffic control before you reach the coast. Make landfall at Færder and follow the fjord north at 2,000 ft. Jarlsberg lies close to Sandefjord Torp's control zone. It has an 800 m paved runway.",
+        "uk": "**Етап 4 — Через Скагеррак до кургану Осеберг.** Це довгий морський переліт: від Лесе на північ над східним Каттегатом і Скагерраком, де сходяться два моря, до входу в Осло-фіорд. Перший берег попереду — маяк Фердер, 43-метрова вежа, вперше запалена 1857 року на шхері на зовнішньому краю фіорду. Далі маршрут іде фіордом на північ повз острови Тйоме й Неттерей до Тенсберга. На північ від міста, у Слагені, низький трав'янистий курган позначає місце, де 1904 року розкопали корабель Осеберг; тепер його показують у Музеї кораблів вікінгів в Осло.\n\n*Навігація:* подайте план польоту, візьміть рятувальні жилети й пліт і наберіть щонайменше 4000 футів для перельоту близько 95 морських миль над відкритою водою. Ще до берега виходьте на зв'язок із норвезьким диспетчером. Виходьте до берега біля Фердера й летіть фіордом на північ на 2000 футах. Ярлсберг лежить поруч із контрольованою зоною Саннефіорд-Торп. Смуга 800 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ENJB",
+      "to": "ESKV",
+      "via": [
+        {
+          "name": { "en": "Borre mound cemetery", "uk": "Курганний могильник Борре" },
+          "lat": 59.3834,
+          "lon": 10.4713
+        },
+        {
+          "name": { "en": "Moss", "uk": "Мосс" },
+          "lat": 59.434,
+          "lon": 10.659
+        },
+        {
+          "name": { "en": "Ørje on the border lakes", "uk": "Ер'є на прикордонних озерах" },
+          "lat": 59.4817,
+          "lon": 11.6536
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Borre and across Østfold to Arvika.** North of Tønsberg the route reaches Borre near Horten, where great burial mounds, some more than 45 m across and up to 6 m high, stand in a beech wood above the shore. The oldest date from about 600, before the Viking Age, and the Borre style of animal and knot ornament takes its name from finds here. The route crosses the Oslofjord to Moss and flies east over the farmland and forests of Østfold to Ørje, where the lakes of the Halden canal mark the border with Sweden. Beyond lie the forests and long lakes of Värmland and the town of Arvika at the head of the Glafsfjorden.\n\n*Navigation:* climb out north-east to Borre, cross the fjord at 2,500 ft and pass Moss, keeping north of Rygge air station's control zone. Then fly east over Østfold to Ørje and the border. Cruise 2,500 ft over the forests. Arvika has a 1,148 m paved runway.",
+        "uk": "**Етап 5 — Борре й через Естфолл до Арвіки.** На північ від Тенсберга маршрут сягає Борре біля Гортена, де в буковому лісі над берегом стоять великі кургани — деякі понад 45 м у поперечнику й до 6 м заввишки. Найстаріші з них датують близько 600 року, ще до доби вікінгів, а стиль Борре з його звіриним і плетеним орнаментом названо за тутешніми знахідками. Маршрут перетинає Осло-фіорд до Мосса й летить на схід над полями й лісами Естфолла до Ер'є, де озера каналу Галден позначають кордон зі Швецією. Далі лежать ліси й довгі озера Вермланда та місто Арвіка у верхів'ї затоки Глафс-фіорд.\n\n*Навігація:* набирайте висоту на північний схід до Борре, перетинайте фіорд на 2500 футах і минайте Мосс, тримаючись на північ від контрольованої зони авіабази Рюгге. Далі на схід над Естфоллом до Ер'є й кордону. Над лісами 2500 футів. В Арвіці смуга 1148 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ESKV",
+      "to": "ESKK",
+      "via": [
+        {
+          "name": {
+            "en": "Karlstad on the Klarälven delta",
+            "uk": "Карлстад у дельті Кларельвена"
+          },
+          "lat": 59.3793,
+          "lon": 13.5036
+        },
+        {
+          "name": { "en": "Kristinehamn", "uk": "Крістінегамн" },
+          "lat": 59.3098,
+          "lon": 14.1081
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Along the north shore of Vänern.** East of Arvika the route crosses the forests and lakes of Värmland to Karlstad, built on the delta where the Klarälven river runs into Vänern, the largest lake in Sweden. The lake stretches south beyond the horizon, dotted with islands and skerries. The route follows the north shore east to Kristinehamn at the head of a long bay, and then turns inland over the forest to Karlskoga, an industrial town between lakes.\n\n*Navigation:* fly east from Arvika at 2,500 ft to Karlstad and call Karlstad before entering its control zone; keep at least 1,500 ft over the town. Then follow the north shore of Vänern to Kristinehamn and turn east to Karlskoga. Over the lake keep within gliding distance of the shore. Karlskoga has a 1,496 m paved runway.",
+        "uk": "**Етап 6 — Північним берегом Венерна.** На схід від Арвіки маршрут перетинає ліси й озера Вермланда до Карлстада, збудованого в дельті, де річка Кларельвен впадає у Венерн — найбільше озеро Швеції. Озеро тягнеться на південь за обрій, усіяне островами й шхерами. Маршрут іде північним берегом на схід до Крістінегамна у вершині довгої затоки, а тоді повертає вглиб суходолу над лісом до Карлскуги — промислового міста між озерами.\n\n*Навігація:* летіть від Арвіки на схід на 2500 футах до Карлстада й перед входом у його контрольовану зону виходьте на зв'язок; над містом щонайменше 1500 футів. Далі північним берегом Венерна до Крістінегамна й на схід до Карлскуги. Над озером тримайтеся на відстані планування від берега. У Карлскузі смуга 1496 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "ESKK",
+      "to": "ESSE",
+      "via": [
+        {
+          "name": { "en": "Anundshög", "uk": "Анундсгьоґ" },
+          "lat": 59.6304,
+          "lon": 16.6462
+        },
+        {
+          "name": { "en": "Hovgården on Adelsö", "uk": "Говґорден на Адельсе" },
+          "lat": 59.358,
+          "lon": 17.524
+        },
+        {
+          "name": { "en": "Birka on Björkö", "uk": "Бірка на острові Бйоркьо" },
+          "lat": 59.336,
+          "lon": 17.545
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Anundshög, Hovgården and Birka.** East of Karlskoga the route crosses the forests of Bergslagen and the farmland north of Lake Mälaren to Anundshög near Västerås, the largest burial mound in Sweden, about 60 m across and 9 m high. Two stone ship settings over 50 m long lie end to end at its foot, beside a row of standing stones. The route then crosses Mälaren, a maze of islands and channels, to Adelsö, where the royal estate of Hovgården stood, and to the neighbouring island of Björkö. Here lay Birka, a trading town from about 750 to the late 10th century; both islands have been on the World Heritage List since 1993.\n\n*Navigation:* fly east at 2,500 ft, passing north of Örebro's control zone. Anundshög lies just north of Västerås airport: call Västerås before entering its control zone. Over Mälaren stay below the Stockholm terminal area and keep within gliding distance of the islands. Bromma's control zone lies a few miles east of Ska-Edeby, which has a 968 m grass runway.",
+        "uk": "**Етап 7 — Анундсгьоґ, Говґорден і Бірка.** На схід від Карлскуги маршрут перетинає ліси Берґслаґена й поля на північ від озера Меларен до Анундсгьоґа біля Вестероса — найбільшого кургану Швеції, близько 60 м у поперечнику й 9 м заввишки. Біля його підніжжя одна за одною лежать дві кам'яні корабельні викладки завдовжки понад 50 м, поряд із рядом стоячих каменів. Далі маршрут перетинає Меларен — лабіринт островів і проток — до Адельсе, де стояла королівська садиба Говґорден, і до сусіднього острова Бйоркьо. Тут лежала Бірка — торгове місто, що існувало приблизно від 750 року до кінця X століття; обидва острови з 1993 року в Списку світової спадщини.\n\n*Навігація:* летіть на схід на 2500 футах, на північ від контрольованої зони Еребру. Анундсгьоґ лежить одразу на північ від аеропорту Вестероса: перед входом у його контрольовану зону виходьте на зв'язок. Над Меларен тримайтеся нижче термінального району Стокгольма й на відстані планування від островів. Контрольована зона Бромми лежить за кілька миль на схід від Шо-Едебю, де трав'яна смуга 968 м."
+      }
+    },
+    {
+      "from": "ESSE",
+      "to": "ESKC",
+      "via": [
+        {
+          "name": { "en": "Sigtuna", "uk": "Сіґтуна" },
+          "lat": 59.617,
+          "lon": 17.723
+        },
+        {
+          "name": {
+            "en": "Royal mounds of Gamla Uppsala",
+            "uk": "Королівські кургани Старої Уппсали"
+          },
+          "lat": 59.898,
+          "lon": 17.63
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Sigtuna and the royal mounds of Uppsala.** The last leg heads north over the bays of Mälaren to Sigtuna, a small town on the shore founded around 980, where the first Swedish coins were struck and many runestones still stand along the streets. North of it the land opens into the plain of Uppland. At Gamla Uppsala, just north of the city of Uppsala, three great royal mounds of the 5th and 6th centuries stand in a row beside the medieval church that was the seat of the Swedish archbishops until 1273. The tour ends at Sundbro, a grass field on the plain north-west of Uppsala.\n\n*Navigation:* fly north at 1,500 ft below the Stockholm terminal area. Sigtuna lies just west of Arlanda's control zone: stay west of it or ask Arlanda for clearance. Continue north over the farmland to Gamla Uppsala and turn west to Sundbro, keeping clear of the Uppsala military control zone next door or calling it. Uppsala Sundbro has an 863 m grass runway.",
+        "uk": "**Етап 8 — Сіґтуна й королівські кургани Уппсали.** Останній етап іде на північ над затоками Меларена до Сіґтуни — невеликого міста на березі, заснованого близько 980 року, де карбували перші шведські монети і де вздовж вулиць досі стоїть чимало рунічних каменів. На північ від нього відкривається рівнина Уппланда. У Старій Уппсалі, одразу на північ від міста Уппсала, рядком стоять три великі королівські кургани V–VI століть поруч із середньовічною церквою, де до 1273 року була кафедра шведських архієпископів. Тур закінчується в Сундбру — трав'яному аеродромі на рівнині на північний захід від Уппсали.\n\n*Навігація:* летіть на північ на 1500 футах, нижче термінального району Стокгольма. Сіґтуна лежить одразу на захід від контрольованої зони Арланди: тримайтеся західніше або запитайте дозволу в Арланди. Далі на північ над полями до Старої Уппсали й на захід до Сундбру, оминаючи сусідню військову контрольовану зону Уппсали або виходячи з нею на зв'язок. В Уппсалі-Сундбру трав'яна смуга 863 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Viking_Ship_Museum_(Roskilde)",
+    "https://en.wikipedia.org/wiki/Skuldelev_ships",
+    "https://en.wikipedia.org/wiki/Trelleborg_(Slagelse)",
+    "https://en.wikipedia.org/wiki/Ladby_ship",
+    "https://aroundus.com/p/163803033-ladby-ship",
+    "https://en.wikipedia.org/wiki/Jelling_stones",
+    "https://en.wikipedia.org/wiki/Fyrkat",
+    "https://aroundus.com/p/11180583-fyrkat",
+    "https://en.wikipedia.org/wiki/Lindholm_Høje",
+    "https://aroundus.com/p/11182661-lindholm-hoje",
+    "https://en.wikipedia.org/wiki/Læsø",
+    "https://en.wikipedia.org/wiki/Færder_Lighthouse",
+    "https://en.wikipedia.org/wiki/Oseberg_ship",
+    "https://aroundus.com/p/9911953-oseberg-tumulus",
+    "https://en.wikipedia.org/wiki/Gokstad_ship",
+    "https://en.wikipedia.org/wiki/Borre_mound_cemetery",
+    "https://aroundus.com/p/8939194-borre-mound-cemetery",
+    "https://en.wikipedia.org/wiki/Anundshög",
+    "https://aroundus.com/p/9496773-anundshog",
+    "https://en.wikipedia.org/wiki/Birka",
+    "https://en.wikipedia.org/wiki/Sigtuna",
+    "https://en.wikipedia.org/wiki/Gamla_Uppsala",
+    "https://aroundus.com/p/9509095-old-uppsala-archaeological-area"
+  ]
+}

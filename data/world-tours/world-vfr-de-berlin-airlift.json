@@ -1,0 +1,258 @@
+{
+  "id": "world-vfr-de-berlin-airlift",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Berlin Airlift 1948–1949",
+    "uk": "Повітряний міст до Берліна 1948–1949"
+  },
+  "summary": {
+    "en": "Eight legs in a loop from Egelsbach near Frankfurt that trace the three air corridors of the Berlin Airlift: out along the southern corridor past Fulda and Erfurt to the Junkers museum in Dessau and Gatow in Berlin, back along the northern one to Lübeck, Fassberg and Celle, and home past Wunstorf, Bückeburg and Fritzlar.",
+    "uk": "Вісім етапів колом від Егельсбаха біля Франкфурта слідами трьох повітряних коридорів Берлінського повітряного мосту: південним коридором повз Фульду й Ерфурт до музею Юнкерса в Дессау й Гатова в Берліні, назад північним — до Любека, Фасберга й Целле, і додому повз Вунсторф, Бюкебург і Фріцлар."
+  },
+  "story": {
+    "en": "In June 1948 the Soviet authorities closed the roads, railways and canals between the western zones of Germany and the western sectors of Berlin. The United States and Britain answered by supplying two million people from the air. Operation Vittles and Operation Plainfare ran until the blockade was lifted on 12 May 1949, and the flights went on until the end of September to build up stocks. In some 278,000 flights the aircraft carried about 2.3 million tonnes, most of it coal and food.\n\nThe aircraft could use only three air corridors, each 20 miles wide, from Frankfurt, from Hamburg and from the Hanover and Bückeburg area. Most of them flew to Berlin in the southern and northern corridors and returned west through the central one, landing at Tempelhof in the American sector, at Gatow in the British sector and, from November 1948, at Tegel in the French sector, an airport built in about three months. Short Sunderland flying boats landed on the Havel next to Gatow until the lake froze.\n\nThis loop follows the corridors at a light aircraft's pace. It starts at Egelsbach beside Frankfurt, where Rhein-Main air base was the main American terminal, and runs roughly under the southern corridor past Fulda, Eisenach and Erfurt to Halle and Dessau, where Hugo Junkers built the first all-metal airliners. From Schönhagen it touches Berlin at Gatow, now the air force museum, then returns along the northern corridor to Lübeck-Blankensee, one of the RAF's airlift bases. The British bases at Fassberg and Celle, where American C-54s flew coal, and Wunstorf, where the RAF began its lift in June 1948, lead back towards the central corridor and Bückeburg, and the last leg crosses northern Hesse to Frankfurt.\n\nWunstorf, Fassberg, Celle, Bückeburg and Fritzlar are still military airfields: they are passed beside, not over. Copies of the airlift memorial of Tempelhof stand at Frankfurt airport and in Celle.",
+    "uk": "У червні 1948 року радянська влада перекрила дороги, залізниці й канали між західними зонами Німеччини та західними секторами Берліна. Сполучені Штати й Британія відповіли тим, що почали постачати два мільйони людей повітрям. Операції Vittles і Plainfare тривали, доки 12 травня 1949 року блокаду не зняли, а польоти тривали до кінця вересня, щоб створити запаси. Приблизно за 278 000 рейсів літаки перевезли близько 2,3 мільйона тонн вантажу, переважно вугілля й харчі.\n\nЛітаки могли користуватися лише трьома повітряними коридорами завширшки 20 миль кожен — із Франкфурта, з Гамбурга й з району Ганновера та Бюкебурга. Більшість летіла до Берліна південним і північним коридорами, а поверталася на захід центральним. Сідали в Темпельгофі в американському секторі, у Гатові в британському і, від листопада 1948 року, у Тегелі у французькому — аеропорт збудували приблизно за три місяці. Летючі човни Short Sunderland сідали на Гафель поруч із Гатовом, доки озеро не замерзло.\n\nЦя петля йде коридорами в темпі легкомоторного літака. Вона починається в Егельсбаху біля Франкфурта, де авіабаза Райн-Майн була головним американським терміналом, і йде приблизно під південним коридором повз Фульду, Айзенах і Ерфурт до Галле й Дессау, де Гуго Юнкерс будував перші суцільнометалеві лайнери. Від Шенгагена вона торкається Берліна в Гатові, де тепер музей військової авіації, і повертається північним коридором до Любек-Бланкензее, однієї з баз RAF під час повітряного мосту. Британські бази у Фасберзі й Целле, звідки американські C-54 возили вугілля, і Вунсторф, звідки RAF у червні 1948 року почали свої рейси, ведуть назад до центрального коридору й Бюкебурга, а останній етап перетинає північний Гессен до Франкфурта.\n\nВунсторф, Фасберг, Целле, Бюкебург і Фріцлар і нині військові аеродроми: їх минають збоку, не над ними. Копії пам'ятника повітряному мосту з Темпельгофа стоять в аеропорту Франкфурта й у Целле."
+  },
+  "legs": [
+    {
+      "from": "EDFE",
+      "to": "EDGE",
+      "via": [
+        {
+          "name": {
+            "en": "Gelnhausen, Imperial Palace",
+            "uk": "Гельнгаузен, імператорський палац"
+          },
+          "lat": 50.2003,
+          "lon": 9.1897
+        },
+        {
+          "name": {
+            "en": "Fulda Cathedral",
+            "uk": "Фульдський собор"
+          },
+          "lat": 50.5528,
+          "lon": 9.6756,
+          "q": "Q661240"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Frankfurt and the southern corridor.** Behind the departure, across the Main, lies Frankfurt airport; its southern part was Rhein-Main air base, the main American terminal of the airlift, and a copy of the Tempelhof airlift memorial stands beside it. The route heads north-east up the Kinzig valley past Gelnhausen, with the ruins of Barbarossa's imperial palace on an island in the river, and over the hills between the Vogelsberg and the Spessart to Fulda, the baroque bishop's town with its cathedral. The southern corridor to Berlin began over this country. The leg goes on past the Rhön to Eisenach.\n\n*Navigation:* leave Egelsbach by the published VFR routes below the Frankfurt TMA, then follow the Kinzig valley and the motorway to Fulda and on to Eisenach. Cruise 2,000 ft until clear of the TMA, then 3,500 ft over the hills. Eisenach-Kindel has a 1,715 m paved runway.",
+        "uk": "**Етап 1 — Франкфурт і південний коридор.** Позаду, за Майном, лежить аеропорт Франкфурта; його південна частина була авіабазою Райн-Майн — головним американським терміналом повітряного мосту, і поруч стоїть копія пам'ятника з Темпельгофа. Маршрут іде на північний схід долиною Кінціга повз Гельнгаузен із руїнами імператорського палацу Барбаросси на острові посеред річки й над пагорбами між Фоґельсбергом і Шпессартом до Фульди — барокового єпископського міста з собором. Над цим краєм починався південний коридор до Берліна. Далі етап іде повз Рен до Айзенаха.\n\n*Навігація:* вилітайте з Егельсбаха опублікованими маршрутами ПВП нижче TMA Франкфурта, потім ідіть долиною Кінціга й автобаном до Фульди й далі до Айзенаха. Висота 2000 футів до виходу з TMA, далі 3500 футів над пагорбами. В Айзенах-Кінделі смуга 1715 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDGE",
+      "to": "EDAQ",
+      "via": [
+        {
+          "name": {
+            "en": "Erfurt Cathedral",
+            "uk": "Ерфуртський собор"
+          },
+          "lat": 50.9756,
+          "lon": 11.0233
+        },
+        {
+          "name": {
+            "en": "Weimar",
+            "uk": "Веймар"
+          },
+          "lat": 50.9795,
+          "lon": 11.3235
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — under the corridor across Thuringia.** The straight line from Frankfurt to Berlin crosses Thuringia close to Eisenach and north of Erfurt, so this leg follows the southern corridor almost exactly. Behind the departure the Wartburg stands on its ridge. Erfurt shows its cathedral and the church of St Severus side by side on the Domberg above the old town, and Weimar, the town of Goethe and Schiller, lies a few miles further east. The route then crosses the Saale valley and the farmland of the Leipzig plain to Halle.\n\n*Navigation:* fly east along the motorway to Erfurt, keeping clear of the Erfurt-Weimar control zone or calling Erfurt Tower, pass Weimar and fly north-east over the Saale to Halle-Oppin. Leipzig/Halle airport lies just south of the destination: mind its control zone. Cruise 3,000 ft. Halle-Oppin has a 1,118 m paved runway.",
+        "uk": "**Етап 2 — під коридором через Тюрингію.** Пряма лінія з Франкфурта до Берліна перетинає Тюрингію поблизу Айзенаха й на північ від Ерфурта, тож цей етап майже точно йде південним коридором. Позаду на гребені стоїть Вартбург. Ерфурт показує собор і церкву Святого Северія поряд на Домберзі над старим містом, а Веймар, місто Гете й Шиллера, лежить за кілька миль на схід. Далі маршрут перетинає долину Заале й поля Лейпцизької рівнини до Галле.\n\n*Навігація:* летіть на схід уздовж автобана до Ерфурта, обходячи контрольовану зону Ерфурт-Веймар або викликаючи Erfurt Tower, минайте Веймар і летіть на північний схід над Заале до Галле-Оппіна. Аеропорт Лейпциг/Галле лежить трохи південніше від пункту призначення: зважайте на його контрольовану зону. Висота 3000 футів. У Галле-Оппіні смуга 1118 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDAQ",
+      "to": "EDAZ",
+      "via": [
+        {
+          "name": {
+            "en": "Hugo Junkers Technical Museum, Dessau",
+            "uk": "Технічний музей Гуго Юнкерса, Дессау"
+          },
+          "lat": 51.832,
+          "lon": 12.205
+        },
+        {
+          "name": {
+            "en": "Bauhaus Building, Dessau",
+            "uk": "Будівля Баугаузу, Дессау"
+          },
+          "lat": 51.8396,
+          "lon": 12.2275
+        },
+        {
+          "name": {
+            "en": "Wittenberg",
+            "uk": "Віттенберг"
+          },
+          "lat": 51.8664,
+          "lon": 12.6436
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Dessau and Wittenberg.** North of Halle the route reaches Dessau, where Hugo Junkers built aircraft from 1915; the F 13 of 1919 was the first all-metal airliner, and the Ju 52 followed. The technical museum on the site of the old works shows a Ju 52 and other Junkers designs, and the Bauhaus building stands in the same town. The route crosses the Elbe meadows east to Wittenberg, the town of Luther's theses, and then the pine heaths of the Fläming north to Schönhagen, a busy general-aviation field south of Berlin.\n\n*Navigation:* fly north to Dessau and the Bauhaus, then east along the Elbe to Wittenberg and north over the Fläming to Schönhagen. Cruise 2,500 ft. The Berlin TMA begins north of Schönhagen: check its lower limits. Schönhagen has a 1,509 m paved runway and much training traffic.",
+        "uk": "**Етап 3 — Дессау й Віттенберг.** На північ від Галле маршрут виходить до Дессау, де Гуго Юнкерс будував літаки від 1915 року; F 13 1919 року став першим суцільнометалевим лайнером, а за ним прийшов Ju 52. Технічний музей на місці старого заводу показує Ju 52 та інші конструкції Юнкерса, а в тому самому місті стоїть будівля Баугаузу. Маршрут перетинає луки Ельби на схід до Віттенберга, міста Лютерових тез, а тоді соснові пустища Флемінгу на північ до Шенгагена — жвавого аеродрому авіації загального призначення на південь від Берліна.\n\n*Навігація:* летіть на північ до Дессау й будівлі Баугаузу, потім на схід уздовж Ельби до Віттенберга й на північ над Флемінгом до Шенгагена. Висота 2500 футів. На північ від Шенгагена починається TMA Берліна: перевірте її нижні межі. У Шенгагені смуга 1509 м із твердим покриттям і багато навчальних польотів."
+      }
+    },
+    {
+      "from": "EDAZ",
+      "to": "XEDEZ",
+      "via": [
+        {
+          "name": {
+            "en": "Sanssouci, Potsdam",
+            "uk": "Сансусі, Потсдам"
+          },
+          "lat": 52.4033,
+          "lon": 13.0386,
+          "q": "Q151330"
+        },
+        {
+          "name": {
+            "en": "Gatow, former RAF airfield and air force museum",
+            "uk": "Гатов, колишній аеродром RAF і музей військової авіації"
+          },
+          "lat": 52.4769,
+          "lon": 13.14
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Gatow and the Havel.** North of Schönhagen the route passes Potsdam and reaches the Havel lakes on the western edge of Berlin. Gatow was the airfield of the British sector; RAF transports landed there day and night, and Sunderland flying boats from Hamburg came down on the Havel beside it until the winter ice. Today the airfield houses the Military History Museum of the German air force. Tempelhof and Tegel lie farther east inside the city and are not overflown. The route then turns north-west over the lakes and woods of the Havelland and the Prignitz to Perleberg.\n\n*Navigation:* fly north over Sanssouci in Potsdam to the Havel at Gatow, staying below the Berlin TMA and well west of the city centre and its restricted area, then head north-west to Perleberg. Cruise 1,500–2,000 ft near Berlin, then 2,500 ft. Perleberg has a 1,406 m unpaved runway.",
+        "uk": "**Етап 4 — Гатов і Гафель.** На північ від Шенгагена маршрут минає Потсдам і виходить до озер Гафелю на західному краю Берліна. Гатов був аеродромом британського сектору; транспортні літаки RAF сідали тут удень і вночі, а летючі човни Sunderland із Гамбурга сідали на Гафель поруч, доки зимова крига не стала. Нині на аеродромі — Військово-історичний музей німецьких ВПС. Темпельгоф і Тегель лежать східніше, усередині міста, і над ними маршрут не йде. Далі він повертає на північний захід над озерами й лісами Гафельланду та Прігніцу до Перлеберга.\n\n*Навігація:* летіть на північ над Сансусі в Потсдамі до Гафелю біля Гатова, тримаючись нижче TMA Берліна й далеко на захід від центру міста та його зони обмежень, потім беріть курс на північний захід до Перлеберга. Біля Берліна 1500–2000 футів, далі 2500 футів. У Перлеберзі ґрунтова смуга 1406 м."
+      }
+    },
+    {
+      "from": "XEDEZ",
+      "to": "EDHL",
+      "via": [
+        {
+          "name": {
+            "en": "Dömitz on the Elbe",
+            "uk": "Деміц на Ельбі"
+          },
+          "lat": 53.1414,
+          "lon": 11.2508
+        },
+        {
+          "name": {
+            "en": "Ratzeburg Cathedral",
+            "uk": "Ратцебурзький собор"
+          },
+          "lat": 53.7042,
+          "lon": 10.7736
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — the northern corridor.** The northern corridor ran from Hamburg and Lübeck to Berlin over this flat country of the Prignitz and western Mecklenburg. The route crosses the Elbe at Dömitz, a small fortress town where the river later formed the inner German border, and continues north-west over the forests of the Elbe valley biosphere reserve and the lakes around Ratzeburg to Lübeck. Lübeck-Blankensee was one of the airlift bases from which RAF Dakotas flew to Berlin, and the brick towers of the Hanseatic city appear ahead.\n\n*Navigation:* fly west to the Elbe at Dömitz, then north-west past Ratzeburg to Lübeck. Keep at least 2,000 ft above the biosphere reserve; cruise 2,500 ft. Lübeck has a control zone and a 2,094 m paved runway: call the tower in good time.",
+        "uk": "**Етап 5 — північний коридор.** Північний коридор ішов із Гамбурга й Любека до Берліна над цим рівним краєм Прігніцу й західного Мекленбургу. Маршрут перетинає Ельбу біля Деміца — невеликого містечка-фортеці, де річка згодом стала внутрішньонімецьким кордоном, і йде далі на північний захід над лісами біосферного заповідника долини Ельби та озерами довкола Ратцебурга до Любека. Любек-Бланкензее був однією з баз, звідки «Дакоти» RAF літали до Берліна, а попереду з'являються цегляні вежі ганзейського міста.\n\n*Навігація:* летіть на захід до Ельби біля Деміца, потім на північний захід повз Ратцебург до Любека. Над біосферним заповідником тримайтеся щонайменше 2000 футів над рельєфом; висота 2500 футів. Любек має контрольовану зону й смугу 2094 м із твердим покриттям: викликайте вежу завчасно."
+      }
+    },
+    {
+      "from": "EDHL",
+      "to": "EDVC",
+      "via": [
+        {
+          "name": {
+            "en": "Lüneburg",
+            "uk": "Люнебург"
+          },
+          "lat": 53.2492,
+          "lon": 10.4142
+        },
+        {
+          "name": {
+            "en": "Fassberg air base",
+            "uk": "Авіабаза Фасберг"
+          },
+          "lat": 52.9047,
+          "lon": 10.1828
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Lüneburg, Fassberg and Celle.** South of Lübeck the route passes east of Hamburg, whose Fuhlsbüttel airport served the airlift too, and crosses the Elbe to Lüneburg, a salt town of brick gables. Beyond it spread the heaths and pine forests of the Lüneburg Heath. Fassberg in the middle of them was an RAF station from which American C-54s flew coal to Berlin from August 1948; a memorial and a small museum recall it. Celle, with its ducal palace and half-timbered streets, was the other base for C-54s, and the leg ends at the civil field of Arloh north of the town.\n\n*Navigation:* fly south past Hamburg's control zone on its east side to Lüneburg, then south-west over the heath, passing Fassberg air base beside, not over, and south to Celle-Arloh. Celle air base (Wietzenbruch) lies south of the town. Cruise 2,500 ft. Celle-Arloh has an 897 m unpaved runway.",
+        "uk": "**Етап 6 — Люнебург, Фасберг і Целле.** На південь від Любека маршрут минає Гамбург зі сходу — його аеропорт Фюльсбюттель теж працював на повітряний міст — і перетинає Ельбу до Люнебурга, міста солі з цегляними фронтонами. За ним розкинулися вересовища й соснові ліси Люнебурзького вересовища. Фасберг посеред них був станцією RAF, звідки від серпня 1948 року американські C-54 возили до Берліна вугілля; про це нагадують меморіал і невеликий музей. Целле з герцогським палацом і фахверковими вулицями було другою базою C-54, а етап закінчується на цивільному аеродромі Арлох на північ від міста.\n\n*Навігація:* летіть на південь, обходячи контрольовану зону Гамбурга зі сходу, до Люнебурга, потім на південний захід над вересовищем, минаючи авіабазу Фасберг збоку, а не над нею, і на південь до Целле-Арлоха. Авіабаза Целле (Віценбрух) лежить на південь від міста. Висота 2500 футів. У Целле-Арлосі ґрунтова смуга 897 м."
+      }
+    },
+    {
+      "from": "EDVC",
+      "to": "EDVK",
+      "via": [
+        {
+          "name": {
+            "en": "Wunstorf air base",
+            "uk": "Авіабаза Вунсторф"
+          },
+          "lat": 52.4575,
+          "lon": 9.4272
+        },
+        {
+          "name": {
+            "en": "Steinhuder Meer",
+            "uk": "Озеро Штайнгудер-Меєр"
+          },
+          "lat": 52.4667,
+          "lon": 9.3333,
+          "q": "Q165782"
+        },
+        {
+          "name": {
+            "en": "Bückeburg Helicopter Museum",
+            "uk": "Музей гелікоптерів у Бюкебурзі"
+          },
+          "lat": 52.2597,
+          "lon": 9.0464
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Wunstorf, Bückeburg and the Weser hills.** West of Hanover lies Wunstorf, where the RAF began its part of the airlift at the end of June 1948 with Dakotas and then Yorks; it is still an air force base, now for A400M transports. Beside it lies the Steinhuder Meer, the largest lake in north-western Germany. The central corridor, used for the return flights from Berlin, ended over this area near Bückeburg, a small residence town with a palace and a helicopter museum next to the army aviation base. The route then follows the Weser upstream through the wooded hills of the Weser Uplands to Kassel.\n\n*Navigation:* fly south-west, passing north of the Hanover control zone or asking for a crossing, then beside Wunstorf and its control zone along the Steinhuder Meer to Bückeburg, and south along the Weser valley to Kassel-Calden. Cruise 2,500 ft, 3,500 ft over the hills. Kassel-Calden has a control zone and a 2,502 m paved runway.",
+        "uk": "**Етап 7 — Вунсторф, Бюкебург і пагорби Везеру.** На захід від Ганновера лежить Вунсторф, звідки наприкінці червня 1948 року RAF почали свою частину повітряного мосту на «Дакотах», а потім на «Йорках»; це й нині база ВПС, тепер для транспортників A400M. Поруч лежить Штайнгудер-Меер, найбільше озеро північно-західної Німеччини. Центральний коридор, яким поверталися з Берліна, закінчувався над цим краєм біля Бюкебурга — невеликого резиденційного міста з палацом і музеєм гелікоптерів поруч із базою армійської авіації. Далі маршрут іде вгору Везером лісистими пагорбами Везерського нагір'я до Касселя.\n\n*Навігація:* летіть на південний захід, обходячи контрольовану зону Ганновера з півночі або попросивши дозвіл на проліт, потім збоку від Вунсторфа та його зони вздовж озера Штайнгудер-Меєр до Бюкебурга й на південь долиною Везеру до Кассель-Кальдена. Висота 2500 футів, над пагорбами 3500 футів. Кассель-Кальден має контрольовану зону й смугу 2502 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDVK",
+      "to": "EDFE",
+      "via": [
+        {
+          "name": {
+            "en": "Fritzlar",
+            "uk": "Фріцлар"
+          },
+          "lat": 51.13,
+          "lon": 9.275
+        },
+        {
+          "name": {
+            "en": "Friedberg, Wetterau",
+            "uk": "Фрідберг, Веттерау"
+          },
+          "lat": 50.3353,
+          "lon": 8.7553
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — northern Hesse and home to Frankfurt.** South of Kassel the route passes Fritzlar, an old cathedral town on the Eder with an army aviation base beside it, and crosses the wooded hills of the Knüll and the Vogelsberg's western slopes. The Wetterau opens up south of them, wide farmland around the castle town of Friedberg. Ahead lie the towers of Frankfurt and the airport where the airlift began and ended for the Americans; the loop closes at Egelsbach, south of the city.\n\n*Navigation:* fly south past Fritzlar and its military control zone, then south over the hills to Friedberg and into the Frankfurt area by the published VFR routes to Egelsbach, below the Frankfurt TMA. Cruise 3,500 ft over the hills, 1,500–2,000 ft near Frankfurt. Egelsbach has a 1,396 m paved runway and dense traffic.",
+        "uk": "**Етап 8 — північний Гессен і додому до Франкфурта.** На південь від Касселя маршрут минає Фріцлар — старе соборне місто на Едері з базою армійської авіації поруч — і перетинає лісисті пагорби Кнюлля та західні схили Фоґельсберга. За ними відкривається Веттерау — широкі поля довкола замкового міста Фрідберг. Попереду вежі Франкфурта й аеропорт, де для американців повітряний міст починався й закінчувався; петля замикається в Егельсбаху на південь від міста.\n\n*Навігація:* летіть на південь повз Фріцлар і його військову контрольовану зону, потім на південь над пагорбами до Фрідберга й у район Франкфурта опублікованими маршрутами ПВП до Егельсбаха, нижче TMA Франкфурта. Над пагорбами 3500 футів, біля Франкфурта 1500–2000 футів. В Егельсбаху смуга 1396 м із твердим покриттям і щільний рух."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Berlin_Blockade",
+    "https://en.wikipedia.org/wiki/Rhein-Main_Air_Base",
+    "https://en.wikipedia.org/wiki/RAF_Gatow",
+    "https://en.wikipedia.org/wiki/Berlin_Tegel_Airport",
+    "https://en.wikipedia.org/wiki/Wunstorf_Air_Base",
+    "https://en.wikipedia.org/wiki/Fa%C3%9Fberg_Air_Base",
+    "https://en.wikipedia.org/wiki/Junkers_F_13",
+    "https://en.wikipedia.org/wiki/Hubschraubermuseum_B%C3%BCckeburg"
+  ]
+}

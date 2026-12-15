@@ -1,0 +1,158 @@
+{
+  "id": "world-vfr-ua-bessarabia",
+  "countries": ["UA", "MD"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Bessarabia: From Khotyn to Akkerman and the Danube Delta",
+    "uk": "Бессарабія: від Хотина до Аккермана й дельти Дунаю"
+  },
+  "summary": {
+    "en": "Five legs across old Bessarabia from Chernivtsi to the Dniester estuary: Khotyn fortress, the cave monastery of Orheiul Vechi, Hîncești and Comrat, the mouth of the Prut and the Danube lakes of Kahul and Yalpuh, then along the Kilia arm of the Danube to Vylkove, past the Sasyk and Tuzly lagoons to Shabo and the fortress of Akkerman.",
+    "uk": "П'ять етапів старою Бессарабією від Чернівців до Дністровського лиману: Хотинська фортеця, печерний монастир Старого Орхея, Хинчешти й Комрат, гирло Пруту й придунайські озера Кагул та Ялпуг, а далі вздовж Кілійського гирла Дунаю до Вилкового, повз лимани Сасик і Тузли до Шабо та Аккерманської фортеці."
+  },
+  "story": {
+    "en": "Bessarabia is the land between the Prut and the Dniester, from the hills of Khotyn in the north to the Danube and the Black Sea in the south. Its name comes from the Basarab dynasty of Wallachia and was first given to the southern steppe, the Budjak; in the 19th century it spread to the whole region. Today the north and centre belong to Moldova and the south to Ukraine. From the air it is a land of long ridges and wide valleys in the north, of vineyards in the centre, and of flat steppe, lakes and lagoons in the south, ending in the reed beds of the Danube delta.\n\nThe tour starts at Chernivtsi and crosses to Khotyn, where a stone fortress stands on the bank of the Dniester; in 1621 its walls saw a long siege by an Ottoman army. The route then crosses northern Moldova to Bălți and goes on to Orheiul Vechi, where the Răut has carved a gorge in limestone with a monastery cut into the cliffs and the ruins of a Golden Horde town of the 14th century. After Chișinău it passes the Manuc Bey manor at Hîncești and Comrat, the centre of the Gagauz, on the way to Cahul.\n\nThe south begins at the mouth of the Prut, where the river joins the Danube near Reni. The Danube lakes of Kahul and Yalpuh lie beside it, and Izmail keeps the ramparts of its Ottoman fortress. The last leg follows the Kilia arm of the Danube past Kilia to Vylkove, a town of canals in the Danube Biosphere Reserve, then turns north-east along the coast past the Sasyk lagoon and the Tuzly lagoons to Shabo, founded by Swiss winemakers, and the great fortress of Akkerman on the Dniester estuary.\n\nThe Danube is the border with Romania; the tour stays on the Ukrainian side of the Kilia arm and well west of the Dniester and of Odesa.",
+    "uk": "Бессарабія — край між Прутом і Дністром, від пагорбів Хотина на півночі до Дунаю й Чорного моря на півдні. Назва походить від волоської династії Басарабів і спершу стосувалася південного степу, Буджака; у XIX столітті її поширили на весь край. Нині північ і центр належать Молдові, а південь — Україні. З повітря це край довгих пасом і широких долин на півночі, виноградників у центрі та рівного степу, озер і лиманів на півдні, що закінчується очеретами дельти Дунаю.\n\nТур починається в Чернівцях і йде до Хотина, де на березі Дністра стоїть кам'яна фортеця; 1621 року її стіни пережили довгу облогу османським військом. Далі маршрут перетинає північ Молдови до Бєльців і йде до Старого Орхея, де Реут прорізав ущелину у вапняку з монастирем, вирубаним у кручах, і руїнами золотоординського міста XIV століття. Після Кишинева він минає садибу Манук-бея в Хинчештах і Комрат, осередок гагаузів, на шляху до Кагула.\n\nПівдень починається від гирла Пруту, де річка впадає в Дунай біля Рені. Поруч лежать придунайські озера Кагул і Ялпуг, а Ізмаїл зберігає вали своєї османської фортеці. Останній етап іде вздовж Кілійського гирла Дунаю повз Кілію до Вилкового — міста каналів у Дунайському біосферному заповіднику, а тоді повертає на північний схід уздовж узбережжя повз лиман Сасик і Тузлівські лимани до Шабо, заснованого швейцарськими виноробами, і великої Аккерманської фортеці над Дністровським лиманом.\n\nДунай — кордон із Румунією; тур тримається українського боку Кілійського гирла й далеко на захід від Дністра та Одеси."
+  },
+  "legs": [
+    {
+      "from": "UKLN",
+      "to": "LUBL",
+      "via": [
+        {
+          "name": { "en": "Khotyn Fortress", "uk": "Хотинська фортеця" },
+          "lat": 48.5219,
+          "lon": 26.4983,
+          "q": "Q141012"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Khotyn and northern Moldova.** North-east of Chernivtsi the route crosses the hills between the Prut and the Dniester to Khotyn. On a rocky spur above the Dniester stands the fortress, its stone walls and towers rebuilt in the 15th century; in 1621 the Polish-Lithuanian army and the Zaporozhian Cossacks held it for weeks against a much larger Ottoman army. In the 19th century Khotyn was the northernmost district town of Bessarabia. The route then turns south-east into Moldova, over the rolling plateau of the north with its long villages, fields and orchards, to Bălți, the main city of northern Moldova.\n\n*Navigation:* fly north-east from Chernivtsi at 2,500 ft to the Dniester at Khotyn and circle the fortress at 1,500 ft above the river. Then head south-east over the plateau, crossing into Moldova, to Bălți; the terrain stays below 1,000 ft. Bălți-Leadoveni has a 2,241 m paved runway north-west of the city.",
+        "uk": "**Етап 1 — Хотин і північ Молдови.** На північний схід від Чернівців маршрут перетинає пагорби між Прутом і Дністром до Хотина. На скелястому мисі над Дністром стоїть фортеця з кам'яними стінами й вежами, перебудованими в XV столітті; 1621 року військо Речі Посполитої й запорозькі козаки тижнями тримали її проти значно більшого османського війська. У XIX столітті Хотин був найпівнічнішим повітовим містом Бессарабії. Далі маршрут повертає на південний схід у Молдову, над горбистим плато півночі з довгими селами, полями й садами, до Бєльців — головного міста півночі Молдови.\n\n*Навігація:* від Чернівців на північний схід на 2500 футах до Дністра в Хотині й коло над фортецею на 1500 футах над річкою. Далі на південний схід над плато, перетинаючи кордон із Молдовою, до Бєльців; рельєф нижчий за 1000 футів. Аеропорт Бєльці-Лядовени має смугу з твердим покриттям 2241 м на північний захід від міста."
+      }
+    },
+    {
+      "from": "LUBL",
+      "to": "LUKK",
+      "via": [
+        {
+          "name": {
+            "en": "Orheiul Vechi, Orhei National Park",
+            "uk": "Старий Орхей, національний парк «Орхей»"
+          },
+          "lat": 47.3,
+          "lon": 28.9667,
+          "q": "Q15838244"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Răut gorge and Orheiul Vechi.** South-east of Bălți the route follows the valley of the Răut across the central Moldovan plateau. Near the village of Trebujeni the river winds through a narrow gorge in limestone, and on the cliff above it is Orheiul Vechi: a cave monastery cut into the rock, used since about the 14th century and still kept by a few monks, a church on the hilltop, and the remains of Shehr al-Jedid, a town of the Golden Horde of the 14th century. The area forms part of the Orhei National Park. The route then turns south over the forested hills of the Codri to Chișinău.\n\n*Navigation:* follow the Răut south-east at 2,500 ft to the loop of the gorge at Trebujeni and circle it at 1,500 ft above the ground. Stay west of the Dniester. Then call Chișinău and fly south as cleared into the control zone. Chișinău International has a 3,590 m paved runway south-east of the city.",
+        "uk": "**Етап 2 — Ущелина Реуту й Старий Орхей.** На південний схід від Бєльців маршрут іде долиною Реуту над центральним Молдовським плато. Біля села Требужени річка звивається вузькою ущелиною у вапняку, а на кручі над нею — Старий Орхей: печерний монастир, вирубаний у скелі, який діє приблизно з XIV століття й досі має кількох ченців, церква на вершині пагорба й рештки Шехр аль-Джедіда, золотоординського міста XIV століття. Ця місцевість входить до національного парку «Орхей». Далі маршрут повертає на південь над лісистими пагорбами Кодр до Кишинева.\n\n*Навігація:* ідіть уздовж Реуту на південний схід на 2500 футах до петлі ущелини біля Требужен і зробіть коло на 1500 футах над землею. Тримайтеся на захід від Дністра. Потім викличте Кишинів і летіть на південь у контрольовану зону за вказівками диспетчера. Міжнародний аеропорт Кишинева має смугу з твердим покриттям 3590 м на південний схід від міста."
+      }
+    },
+    {
+      "from": "LUKK",
+      "to": "LUCH",
+      "via": [
+        {
+          "name": { "en": "Manuc Bey manor, Hîncești", "uk": "Садиба Манук-бея, Хинчешти" },
+          "lat": 46.8253,
+          "lon": 28.5856
+        },
+        { "name": { "en": "Comrat", "uk": "Комрат" }, "lat": 46.2956, "lon": 28.6567 }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Hîncești and Comrat.** South-west of Chișinău the forested Codri hills reach Hîncești, where the 19th-century manor of the Manuc Bey family stands in a park, its castle-like hunting lodge visible above the trees. South of it the forest gives way to the open steppe of southern Moldova, a land of vineyards, wide valleys and long villages. Comrat is the centre of the Gagauz, a Turkic-speaking Orthodox people who settled here from the Balkans in the early 19th century. The route follows the valleys south to Cahul, near the lower Prut.\n\n*Navigation:* leave the Chișinău control zone to the south-west as cleared and fly to Hîncești at 2,500 ft, then south over the steppe to Comrat, keeping 1,500 ft above the towns. Continue south-south-west to Cahul, which has a 1,702 m paved runway south-east of the town.",
+        "uk": "**Етап 3 — Хинчешти й Комрат.** На південний захід від Кишинева лісисті Кодри доходять до Хинчешт, де в парку стоїть садиба родини Манук-бея XIX століття, і її схожий на замок мисливський будинок видно над деревами. На південь від неї ліс поступається відкритому степу південної Молдови — краю виноградників, широких долин і довгих сіл. Комрат — осередок гагаузів, тюркомовного православного народу, який переселився сюди з Балкан на початку XIX століття. Маршрут іде долинами на південь до Кагула поблизу нижнього Пруту.\n\n*Навігація:* вийдіть із контрольованої зони Кишинева на південний захід за вказівками диспетчера й летіть до Хинчешт на 2500 футах, далі на південь над степом до Комрата, не нижче 1500 футів над містами. Потім на південь-південний захід до Кагула, де смуга з твердим покриттям 1702 м на південний схід від міста."
+      }
+    },
+    {
+      "from": "LUCH",
+      "to": "XUK002L",
+      "via": [
+        {
+          "name": { "en": "Reni and the mouth of the Prut", "uk": "Рені й гирло Пруту" },
+          "lat": 45.456,
+          "lon": 28.283
+        },
+        {
+          "name": { "en": "Lake Kahul", "uk": "Озеро Кагул" },
+          "lat": 45.3714,
+          "lon": 28.3968,
+          "q": "Q2635906"
+        },
+        {
+          "name": { "en": "Lake Yalpuh", "uk": "Озеро Ялпуг" },
+          "lat": 45.4167,
+          "lon": 28.6167,
+          "q": "Q2330113"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The mouth of the Prut and the Danube lakes.** South of Cahul the route follows the lower Prut through its floodplain of lakes and reeds to the Danube. The Prut joins the Danube just west of Reni, the Ukrainian river port, with the Moldovan port of Giurgiulești on the other side of the mouth. East of Reni lies Lake Kahul, a wide, shallow lake in the Danube floodplain, and beyond it Lake Yalpuh, which stretches north for almost 40 km towards Bolhrad and is one of the largest natural lakes in Ukraine. Izmail lies on the Danube south of the lakes; its Ottoman fortress, stormed in 1790, survives as earthen ramparts and a former mosque in a park just south of the airfield.\n\n*Navigation:* fly south from Cahul along the Prut at 2,000 ft to Reni, keeping north of the Danube, which is the Romanian border. Then east over Lake Kahul and Lake Yalpuh to Izmail. Izmail has an 1,800 m paved runway north of the town; the fortress park is easy to see on the river bank to the south.",
+        "uk": "**Етап 4 — Гирло Пруту й придунайські озера.** На південь від Кагула маршрут іде вздовж нижнього Пруту, його заплавою з озерами й очеретами, до Дунаю. Прут впадає в Дунай одразу на захід від Рені, українського річкового порту, а з іншого боку гирла лежить молдовський порт Джурджулешти. На схід від Рені розкинулося озеро Кагул, широке й мілке, у заплаві Дунаю, а за ним — Ялпуг, що тягнеться на північ майже на 40 км до Болграда й належить до найбільших природних озер України. Ізмаїл стоїть на Дунаї на південь від озер; його османська фортеця, взята штурмом 1790 року, збереглася у вигляді земляних валів і колишньої мечеті в парку одразу на південь від аеродрому.\n\n*Навігація:* від Кагула на південь уздовж Пруту на 2000 футах до Рені, тримаючись на північ від Дунаю — кордону з Румунією. Далі на схід над озерами Кагул і Ялпуг до Ізмаїла. В Ізмаїлі смуга з твердим покриттям 1800 м на північ від міста; парк фортеці добре видно на березі річки на півдні."
+      }
+    },
+    {
+      "from": "XUK002L",
+      "to": "XUK002N",
+      "via": [
+        {
+          "name": { "en": "Lake Katlabuh", "uk": "Озеро Катлабуг" },
+          "lat": 45.4306,
+          "lon": 28.9924,
+          "q": "Q4217412"
+        },
+        { "name": { "en": "Kilia", "uk": "Кілія" }, "lat": 45.455, "lon": 29.267 },
+        {
+          "name": {
+            "en": "Vylkove, Danube Biosphere Reserve",
+            "uk": "Вилкове, Дунайський біосферний заповідник"
+          },
+          "lat": 45.404,
+          "lon": 29.586
+        },
+        {
+          "name": { "en": "Sasyk Lagoon", "uk": "Лиман Сасик" },
+          "lat": 45.6414,
+          "lon": 29.6586,
+          "q": "Q2166147"
+        },
+        {
+          "name": {
+            "en": "Tuzly Lagoons National Nature Park",
+            "uk": "Національний природний парк «Тузлівські лимани»"
+          },
+          "lat": 45.783,
+          "lon": 30.0
+        },
+        { "name": { "en": "Shabo", "uk": "Шабо" }, "lat": 46.133, "lon": 30.383 },
+        {
+          "name": { "en": "Akkerman Fortress", "uk": "Аккерманська фортеця" },
+          "lat": 46.2006,
+          "lon": 30.3507,
+          "q": "Q1968086"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Kilia arm, Vylkove and the road to Akkerman.** East of Izmail the route passes Lake Katlabuh and follows the Kilia arm of the Danube, the northern branch of the delta, past the old town of Kilia. At Vylkove the houses stand along canals instead of streets; the town was founded in the 18th century by Old Believer Lipovans, and it is the centre of the Ukrainian part of the Danube Biosphere Reserve. A few miles further east the Kilia arm reaches the sea at the marker of the Danube's zero kilometre. The route turns north-east over the Sasyk lagoon, cut off from the sea by a dam in the late 1970s, and along the coastal lagoons of the Tuzly Lagoons National Nature Park, rich in water birds. Then come the vineyards of Shabo, founded by Swiss winemakers from the Vaud in 1822, and the fortress of Akkerman, built mostly in the 15th century on the shore of the Dniester estuary and one of the largest in Ukraine.\n\n*Navigation:* fly east from Izmail along the Danube at 1,500 ft, staying on the Ukrainian bank of the Kilia arm; the river is the Romanian border. Keep 1,500 ft above Vylkove and avoid low flying over the reserve. Then follow the coast north-east at 1,500 ft past Sasyk and the lagoons to Shabo and Akkerman, and turn back south-west to Pol'ove. Do not continue towards Odesa. Pol'ove has an 865 m grass runway.",
+        "uk": "**Етап 5 — Кілійське гирло, Вилкове й шлях до Аккермана.** На схід від Ізмаїла маршрут минає озеро Катлабуг і йде вздовж Кілійського гирла Дунаю, північного рукава дельти, повз давнє місто Кілію. У Вилковому будинки стоять уздовж каналів замість вулиць; місто заснували у XVIII столітті старообрядці-липовани, і тут осередок української частини Дунайського біосферного заповідника. За кілька миль на схід Кілійське гирло виходить до моря біля знака нульового кілометра Дунаю. Маршрут повертає на північний схід над лиманом Сасик, який наприкінці 1970-х років греблею відокремили від моря, і вздовж прибережних лиманів Національного природного парку «Тузлівські лимани», багатого на водоплавних птахів. Далі виноградники Шабо, заснованого 1822 року швейцарськими виноробами з кантону Во, і Аккерманська фортеця, збудована здебільшого в XV столітті на березі Дністровського лиману, одна з найбільших в Україні.\n\n*Навігація:* від Ізмаїла на схід уздовж Дунаю на 1500 футах, тримаючись українського берега Кілійського гирла; річка — кордон із Румунією. Над Вилковим не нижче 1500 футів, низько над заповідником не літайте. Далі вздовж узбережжя на північний схід на 1500 футах повз Сасик і лимани до Шабо й Аккермана, а тоді назад на південний захід до Польового. До Одеси не летіть. У Польовому ґрунтова смуга 865 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bessarabia",
+    "https://en.wikipedia.org/wiki/Khotyn_Fortress",
+    "https://en.wikipedia.org/wiki/Orheiul_Vechi",
+    "https://en.wikipedia.org/wiki/Gagauz_people",
+    "https://en.wikipedia.org/wiki/Lake_Yalpuh",
+    "https://en.wikipedia.org/wiki/Izmail_Fortress",
+    "https://en.wikipedia.org/wiki/Vylkove",
+    "https://en.wikipedia.org/wiki/Sasyk_Lagoon",
+    "https://en.wikipedia.org/wiki/Tuzly_Lagoons_National_Nature_Park",
+    "https://en.wikipedia.org/wiki/Shabo",
+    "https://en.wikipedia.org/wiki/Bilhorod-Dnistrovskyi_fortress"
+  ]
+}

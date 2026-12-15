@@ -1,0 +1,375 @@
+{
+  "id": "world-vfr-us-colorado-plateau",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Colorado Plateau: Grand Canyon, Zion, Bryce, Moab and Monument Valley",
+    "uk": "Плато Колорадо: Гранд-Каньйон, Зайон, Брайс, Моаб і Долина монументів"
+  },
+  "summary": {
+    "en": "Nine legs in a loop from Grand Canyon airport across the Colorado Plateau: north through the Dragon Corridor to Kanab, past Zion, Cedar Breaks and Bryce, over Capitol Reef to Moab, Arches and Canyonlands, south to Monument Valley and Rainbow Bridge, and from Page and Glen Canyon Dam back through the Zuni Point Corridor.",
+    "uk": "Дев'ять етапів колом від аеропорту Гранд-Каньйону через плато Колорадо: на північ коридором Драгон до Кенаба, повз Зайон, Сідар-Брейкс і Брайс, над Капітол-Рифом до Моаба, Арок і Каньйонлендсу, на південь до Долини монументів і Райдужного мосту, а від Пейджа й дамби Глен-Каньйон назад коридором Зуні-Пойнт."
+  },
+  "story": {
+    "en": "The Colorado Plateau is a high tableland of red, white and grey sandstone, cut by the Colorado River and its tributaries into canyons, cliffs, arches and buttes. Most of the land lies between 5,000 and 8,000 ft, and the plateaus of southern Utah rise above 10,000 ft. This tour links its best-known parks in a loop of short legs between small airports.\n\nThe Grand Canyon has its own place in aviation history. On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the canyon; all 128 people aboard died. The accident led to the Federal Aviation Act of 1958 and the creation of the Federal Aviation Agency. In June 1986 a Twin Otter and a helicopter on scenic flights collided over the park, killing 25. Congress passed the National Parks Overflights Act in 1987, and in 1988 the FAA set up flight-free zones inside a Special Flight Rules Area. Today a private pilot may cross the canyon only through four published corridors or above the zones. This tour flies north through the Dragon Corridor and returns south through the Zuni Point Corridor.\n\nNorth of the canyon the route passes Zion, Cedar Breaks and Bryce, whose amphitheatres of orange hoodoos are not true canyons, and crosses the Waterpocket Fold of Capitol Reef. Goblin Valley lies on the way to Moab, where the Colorado runs between Arches and the mesa of Island in the Sky in Canyonlands. South of Blanding the San Juan River winds through the Goosenecks, and Monument Valley rises on the Navajo Nation, the backdrop of John Ford's westerns from Stagecoach (1939) to The Searchers (1956).\n\nThe last legs pass Rainbow Bridge, a natural arch about 88 m high, and Lake Powell, held back since the 1960s by Glen Canyon Dam at Page, before following the Colorado down Marble Canyon. Expect high density altitude in summer, afternoon thunderstorms in July and August, and few places to land between the airports.",
+    "uk": "Плато Колорадо — високе плоскогір'я з червоних, білих і сірих пісковиків, яке річка Колорадо та її притоки розрізали на каньйони, урвища, арки й останці. Більша частина краю лежить на висоті 5000–8000 футів, а плато південної Юти здіймаються понад 10 000 футів. Цей тур поєднує найвідоміші парки краю колом коротких етапів між невеликими аеродромами.\n\nГранд-Каньйон має своє місце в історії авіації. 30 червня 1956 року над каньйоном зіткнулися Super Constellation компанії TWA і DC-7 компанії United; загинули всі 128 людей на борту. Ця катастрофа привела до ухвалення Закону про федеральну авіацію 1958 року й створення Федерального авіаційного агентства. У червні 1986 року над парком зіткнулися літак Twin Otter і гелікоптер, що виконували екскурсійні польоти; загинули 25 людей. 1987 року Конгрес ухвалив закон про польоти над національними парками, а 1988 року FAA запровадило зони, заборонені для польотів, у межах району особливих правил польотів. Сьогодні приватний пілот може перетнути каньйон лише чотирма опублікованими коридорами або над зонами. Цей тур летить на північ коридором Драгон і повертається на південь коридором Зуні-Пойнт.\n\nНа північ від каньйону маршрут минає Зайон, Сідар-Брейкс і Брайс, чиї амфітеатри помаранчевих кам'яних стовпів насправді не є каньйонами, і перетинає складку Вотерпокет у Капітол-Рифі. Дорогою до Моаба лежить Долина гоблінів, а біля Моаба Колорадо тече між Арками й столовою горою Айленд-ін-зе-Скай у Каньйонлендсі. На південь від Бландінга річка Сан-Хуан петляє меандрами Гузнекс, а на землях Нації навахо здіймається Долина монументів — тло вестернів Джона Форда від «Диліжанса» (1939) до «Шукачів» (1956).\n\nОстанні етапи минають Райдужний міст — природну арку заввишки близько 88 м — і озеро Павелл, яке з 1960-х років стримує дамба Глен-Каньйон біля Пейджа, а тоді йдуть униз Мармуровим каньйоном Колорадо. Улітку зважайте на велику висоту за щільністю, у липні й серпні — на післяобідні грози, а між аеродромами майже немає де сісти."
+  },
+  "legs": [
+    {
+      "from": "KGCN",
+      "to": "KKNB",
+      "via": [
+        {
+          "name": {
+            "en": "Dragon Corridor, south entry",
+            "uk": "Коридор Драгон, південний вхід"
+          },
+          "lat": 36.083,
+          "lon": -112.306
+        },
+        {
+          "name": {
+            "en": "Dragon Corridor over the Grand Canyon",
+            "uk": "Коридор Драгон над Гранд-Каньйоном"
+          },
+          "lat": 36.1695,
+          "lon": -112.2047
+        },
+        {
+          "name": {
+            "en": "Dragon Corridor, north end above the North Rim",
+            "uk": "Коридор Драгон, північний кінець над Північним краєм"
+          },
+          "lat": 36.3435,
+          "lon": -112.1267
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — The Grand Canyon by the Dragon Corridor to Kanab.** From the pine forest of the South Rim the route turns north-west and enters the Dragon Corridor, a gap between two flight-free zones over the widest and deepest part of the Grand Canyon. Below lie the side canyons and buttes of the inner gorge and, far down, the Colorado River. The North Rim rises higher than the south, covered in forest on the Kaibab Plateau, and beyond it the land falls in steps to the Vermilion Cliffs and the town of Kanab.\n\n*Navigation:* the whole canyon lies inside the Grand Canyon Special Flight Rules Area. Leave Grand Canyon's Class D (call the tower) to the north-west, keeping south of the Bright Angel flight-free zone, and fly the Dragon Corridor by its GPS points northbound at 11,500 ft (northbound corridor altitudes 11,500 or 13,500 ft; check the current Grand Canyon VFR chart). Descend over the Kaibab Plateau. Kanab has a 1,893 m paved runway at about 4,900 ft.",
+        "uk": "**Етап 1 — Гранд-Каньйон коридором Драгон до Кенаба.** Від соснового лісу Південного краю маршрут повертає на північний захід і входить у коридор Драгон — проміжок між двома зонами, забороненими для польотів, над найширшою й найглибшою частиною Гранд-Каньйону. Унизу лежать бічні каньйони й останці внутрішньої ущелини, а глибоко на дні — річка Колорадо. Північний край вищий за південний і вкритий лісом плато Кайбаб, а за ним земля сходинками спадає до Вермілійонових скель і міста Кенаб.\n\n*Навігація:* увесь каньйон лежить у районі особливих правил польотів Гранд-Каньйону. Виходьте з простору класу D аеропорту Гранд-Каньйон (зв'яжіться з диспетчерською вежею) на північний захід, тримаючись на південь від зони Брайт-Енджел, і пролітайте коридор Драгон за його GPS-точками на північ на висоті 11 500 футів (для руху на північ у коридорах — 11 500 або 13 500 футів; перевірте чинну VFR-карту Гранд-Каньйону). Знижуйтеся над плато Кайбаб. У Кенабі смуга 1893 м із твердим покриттям на висоті близько 4900 футів."
+      }
+    },
+    {
+      "from": "KKNB",
+      "to": "KCDC",
+      "via": [
+        {
+          "name": {
+            "en": "Zion Canyon, Angels Landing",
+            "uk": "Каньйон Зайон, Енджелс-Лендінг"
+          },
+          "lat": 37.2694,
+          "lon": -112.9481,
+          "q": "Q2563959"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Zion Canyon to Cedar City.** West of Kanab the route crosses the slickrock country of white and pink Navajo sandstone east of Zion National Park and reaches the main canyon of the North Fork of the Virgin River. Its walls rise straight up for hundreds of metres. Angels Landing is a narrow fin of rock in the middle of the canyon, about 454 m high, with a famous trail along its crest. North of the canyon the Kolob Terrace climbs toward the high plateau, and the route then descends to the valley of Cedar City.\n\n*Navigation:* fly west from Kanab to Zion Canyon and pass it at 10,500 ft, at least 2,000 ft above the rims as the FAA asks over national parks, then turn north-west along the edge of the Kolob Terrace to Cedar City. The terrain rises to above 8,000 ft beside the line. Cedar City has a 2,639 m paved runway at about 5,600 ft.",
+        "uk": "**Етап 2 — Каньйоном Зайон до Сідар-Сіті.** На захід від Кенаба маршрут перетинає край голого скельного каменю з білого й рожевого пісковику навахо на схід від національного парку Зайон і виходить до головного каньйону Північного рукава річки Верджин. Його стіни прямовисно здіймаються на сотні метрів. Енджелс-Лендінг — вузький скельний гребінь посеред каньйону заввишки близько 454 м із відомою стежкою по верху. На північ від каньйону тераса Колоб піднімається до високого плато, а тоді маршрут спускається в долину Сідар-Сіті.\n\n*Навігація:* летіть на захід від Кенаба до каньйону Зайон і минайте його на висоті 10 500 футів, щонайменше на 2000 футів вище за краї, як FAA просить над національними парками, тоді поверніть на північний захід уздовж краю тераси Колоб до Сідар-Сіті. Обабіч лінії місцевість піднімається вище 8000 футів. У Сідар-Сіті смуга 2639 м із твердим покриттям на висоті близько 5600 футів."
+      }
+    },
+    {
+      "from": "KCDC",
+      "to": "KBCE",
+      "via": [
+        {
+          "name": {
+            "en": "Cedar Breaks National Monument",
+            "uk": "Національна пам'ятка Сідар-Брейкс"
+          },
+          "lat": 37.6425,
+          "lon": -112.8488
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Cedar Breaks and the Markagunt Plateau to Bryce.** From Cedar City the route climbs east onto the Markagunt Plateau. Cedar Breaks is an amphitheatre about 5 km across and more than 600 m deep, eroded into the plateau's western edge, with a rim above 10,000 ft. Its slopes of orange, white and purple limestone are a smaller cousin of Bryce. Beyond the rim the plateau is a rolling land of meadows, aspen and lava fields, which drops to the valley of the Sevier River and rises again to the Paunsaugunt Plateau and Bryce Canyon airport.\n\n*Navigation:* climb to at least 11,500 ft before the plateau, pass over the Cedar Breaks rim and keep Brian Head Peak (11,307 ft) just to the north, then continue east over the Sevier valley. Watch density altitude in summer. Bryce Canyon has a 2,253 m paved runway at about 7,600 ft, the highest field of the tour.",
+        "uk": "**Етап 3 — Сідар-Брейкс і плато Маркагант до Брайса.** Від Сідар-Сіті маршрут піднімається на схід на плато Маркагант. Сідар-Брейкс — амфітеатр завширшки близько 5 км і завглибшки понад 600 м, вимитий у західному краї плато, з бровою вище 10 000 футів. Його схили з помаранчевого, білого й фіолетового вапняку — менший родич Брайса. За бровою плато хвилясте: луки, осикові гаї й лавові поля, а тоді воно спадає до долини річки Сев'єр і знову піднімається до плато Пансагант і аеропорту Брайс-Каньйон.\n\n*Навігація:* наберіть щонайменше 11 500 футів до підходу до плато, пролітайте над бровою Сідар-Брейкс, лишаючи вершину Браян-Гед (11 307 футів) трохи на північ, і продовжуйте на схід над долиною Сев'єр. Улітку зважайте на висоту за щільністю. У Брайс-Каньйоні смуга 2253 м із твердим покриттям на висоті близько 7600 футів — найвищий аеродром туру."
+      }
+    },
+    {
+      "from": "KBCE",
+      "to": "KHVE",
+      "via": [
+        {
+          "name": {
+            "en": "Bryce Amphitheater, Bryce Canyon National Park",
+            "uk": "Амфітеатр Брайс, національний парк Брайс-Каньйон"
+          },
+          "lat": 37.62,
+          "lon": -112.165,
+          "q": "Q219562"
+        },
+        {
+          "name": {
+            "en": "Boulder",
+            "uk": "Болдер"
+          },
+          "lat": 37.906,
+          "lon": -111.424
+        },
+        {
+          "name": {
+            "en": "Fruita, Capitol Reef National Park",
+            "uk": "Фруїта, національний парк Капітол-Риф"
+          },
+          "lat": 38.2856,
+          "lon": -111.2442
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Bryce Amphitheater, Boulder and Capitol Reef.** Just south of the airport the Paunsaugunt Plateau ends in the Bryce Amphitheater, about 19 km long and 240 m deep, crowded with orange and white hoodoos. Bryce is not a canyon at all but a row of basins eroded into the plateau edge. The route then crosses the slickrock canyons of the Escalante country to the village of Boulder and passes east of Boulder Mountain to Capitol Reef. There the Waterpocket Fold, a wrinkle in the earth's crust nearly 160 km long, rises in a wall of domes and cliffs above the orchards of Fruita. Beyond lies the grey desert around Hanksville.\n\n*Navigation:* turn south over the amphitheater, then fly north-east over Boulder and keep the high top of Boulder Mountain (over 11,000 ft) to the north-west. Cruise 11,500 ft and descend past Fruita along the Fremont River. Hanksville has a 1,560 m unpaved runway; do not count on fuel there.",
+        "uk": "**Етап 4 — Амфітеатр Брайс, Болдер і Капітол-Риф.** Одразу на південь від аеропорту плато Пансагант обривається амфітеатром Брайс — завдовжки близько 19 км і завглибшки 240 м, тісно заставленим помаранчевими й білими кам'яними стовпами. Брайс зовсім не каньйон, а низка улоговин, вимитих у краї плато. Далі маршрут перетинає скельні каньйони краю Ескаланте до селища Болдер і минає гору Болдер зі сходу до Капітол-Рифу. Там складка Вотерпокет — зморшка земної кори завдовжки майже 160 км — здіймається стіною куполів і урвищ над садами Фруїти. За нею лежить сіра пустеля довкола Ганксвілла.\n\n*Навігація:* поверніть на південь над амфітеатром, тоді летіть на північний схід над Болдером, лишаючи високу вершину гори Болдер (понад 11 000 футів) на північному заході. Крейсерська висота 11 500 футів, знижуйтеся повз Фруїту вздовж річки Фрімонт. У Ганксвіллі смуга 1560 м без твердого покриття; на пальне там не розраховуйте."
+      }
+    },
+    {
+      "from": "KHVE",
+      "to": "KCNY",
+      "via": [
+        {
+          "name": {
+            "en": "Goblin Valley State Park",
+            "uk": "Парк штату Долина гоблінів"
+          },
+          "lat": 38.5667,
+          "lon": -110.71
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Goblin Valley and the Green River to Moab.** North of Hanksville the route reaches Goblin Valley, a basin of thousands of small rounded hoodoos carved from Entrada sandstone, which locals call goblins. The valley stood in for an alien planet in the film Galaxy Quest. Beyond it the San Rafael Reef rises in a jagged wall to the west, and the route turns north-east across empty desert to the deep meanders of the Green River and on to the Colorado near Moab, with the snowy La Sal Mountains ahead.\n\n*Navigation:* fly north to Goblin Valley, then north-east across the Green River to Canyonlands Field north of Moab. Cruise 7,500 ft; the land is flat and empty, with few roads. Canyonlands Field has a 2,244 m paved runway at about 4,600 ft; the La Sal Mountains rise to over 12,000 ft to the south-east.",
+        "uk": "**Етап 5 — Долина гоблінів і річка Грін до Моаба.** На північ від Ганксвілла маршрут виходить до Долини гоблінів — улоговини з тисяч невеликих заокруглених кам'яних стовпів, вирізаних з пісковику Ентрада, які місцеві називають гоблінами. Долина зіграла чужу планету у фільмі «У пошуках галактики». За нею на заході зубчастою стіною здіймається риф Сан-Рафаел, а маршрут повертає на північний схід через порожню пустелю до глибоких меандрів річки Грін і далі до Колорадо біля Моаба, із засніженими горами Ла-Саль попереду.\n\n*Навігація:* летіть на північ до Долини гоблінів, тоді на північний схід через річку Грін до аеродрому Каньйонлендс-Філд на північ від Моаба. Крейсерська висота 7500 футів; край плаский і порожній, доріг мало. У Каньйонлендс-Філд смуга 2244 м із твердим покриттям на висоті близько 4600 футів; гори Ла-Саль на південному сході здіймаються понад 12 000 футів."
+      }
+    },
+    {
+      "from": "KCNY",
+      "to": "KBDG",
+      "via": [
+        {
+          "name": {
+            "en": "Delicate Arch, Arches National Park",
+            "uk": "Делікатна арка, національний парк Арки"
+          },
+          "lat": 38.7435,
+          "lon": -109.4993
+        },
+        {
+          "name": {
+            "en": "Moab",
+            "uk": "Моаб"
+          },
+          "lat": 38.5733,
+          "lon": -109.5498
+        },
+        {
+          "name": {
+            "en": "Dead Horse Point",
+            "uk": "Дед-Горс-Пойнт"
+          },
+          "lat": 38.5083,
+          "lon": -109.7422
+        },
+        {
+          "name": {
+            "en": "Grand View Point, Island in the Sky",
+            "uk": "Гранд-В'ю-Пойнт, Айленд-ін-зе-Скай"
+          },
+          "lat": 38.3597,
+          "lon": -109.8651
+        },
+        {
+          "name": {
+            "en": "Canyonlands National Park",
+            "uk": "Національний парк Каньйонлендс"
+          },
+          "lat": 38.1669,
+          "lon": -109.7597,
+          "q": "Q541856"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Arches, Moab and Canyonlands.** East of the airport lie the fins and arches of Arches National Park; Delicate Arch, about 16 m tall, stands alone on a slickrock bowl. The route turns south over Moab in its green valley on the Colorado, then west to Dead Horse Point, a narrow neck of mesa high above a loop of the river. Island in the Sky is the great mesa of Canyonlands between the Colorado and the Green; from Grand View Point at its tip the White Rim and the canyons drop away in steps. South of the confluence the spires of the Needles rise east of the river.\n\n*Navigation:* fly east to Delicate Arch, south over Moab, west to Dead Horse Point and down the mesa to Grand View Point, then south-east over the Needles to Blanding. Cruise 8,500 ft. Keep the La Sal Mountains well east and the Abajo Mountains (over 11,000 ft) on the left before Blanding. Blanding has a 1,765 m paved runway at about 5,900 ft.",
+        "uk": "**Етап 6 — Арки, Моаб і Каньйонлендс.** На схід від аеродрому лежать скельні гребені й арки національного парку Арки; Делікатна арка заввишки близько 16 м самотньо стоїть над скельною чашею. Маршрут повертає на південь над Моабом у зеленій долині Колорадо, а тоді на захід до Дед-Горс-Пойнту — вузького перешийка столової гори високо над петлею річки. Айленд-ін-зе-Скай — велика столова гора Каньйонлендсу між Колорадо й Гріном; від Гранд-В'ю-Пойнту на її краю сходинками спадають Білий уступ і каньйони. На південь від злиття річок на схід від Колорадо здіймаються шпилі Нідлс.\n\n*Навігація:* летіть на схід до Делікатної арки, на південь над Моабом, на захід до Дед-Горс-Пойнту й уздовж столової гори до Гранд-В'ю-Пойнту, тоді на південний схід над Нідлс до Бландінга. Крейсерська висота 8500 футів. Тримайте гори Ла-Саль далеко на сході, а гори Абахо (понад 11 000 футів) — ліворуч перед Бландінгом. У Бландінгу смуга 1765 м із твердим покриттям на висоті близько 5900 футів."
+      }
+    },
+    {
+      "from": "KBDG",
+      "to": "0V7",
+      "via": [
+        {
+          "name": {
+            "en": "Bluff",
+            "uk": "Блафф"
+          },
+          "lat": 37.284,
+          "lon": -109.552
+        },
+        {
+          "name": {
+            "en": "Valley of the Gods",
+            "uk": "Долина богів"
+          },
+          "lat": 37.2364,
+          "lon": -109.8136
+        },
+        {
+          "name": {
+            "en": "Goosenecks of the San Juan",
+            "uk": "Меандри Гузнекс на Сан-Хуані"
+          },
+          "lat": 37.1747,
+          "lon": -109.9269
+        },
+        {
+          "name": {
+            "en": "Monument Valley",
+            "uk": "Долина монументів"
+          },
+          "lat": 36.983,
+          "lon": -110.1
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Bluff, the Valley of the Gods and Monument Valley.** South of Blanding the route drops to Bluff on the San Juan River and turns west to the Valley of the Gods, a smaller and quieter set of red buttes and towers north of the river. At the Goosenecks the San Juan has cut a chain of tight meanders more than 300 m deep into the plateau. South of the river the buttes and mesas of Monument Valley rise up to 300 m from the desert floor on the Navajo Nation, the scenery of Stagecoach, Fort Apache and The Searchers. The leg ends at Kayenta on the edge of the Black Mesa.\n\n*Navigation:* fly south to Bluff, west along the San Juan to the Valley of the Gods and the Goosenecks, then south-west over Monument Valley. Cruise 8,500 ft and pass the buttes beside, not low over them; the tribal park is a place of homes and herds. Kayenta has a 2,160 m paved runway at about 5,700 ft; it is unattended.",
+        "uk": "**Етап 7 — Блафф, Долина богів і Долина монументів.** На південь від Бландінга маршрут спускається до Блаффа на річці Сан-Хуан і повертає на захід до Долини богів — меншого й тихішого скупчення червоних останців і веж на північ від річки. Біля Гузнекс Сан-Хуан прорізала в плато ланцюг тісних меандрів завглибшки понад 300 м. На південь від річки, на землях Нації навахо, з пустельної рівнини на висоту до 300 м здіймаються останці й столові гори Долини монументів — краєвиди «Диліжанса», «Форту Апачі» та «Шукачів». Етап закінчується в Каєнті на краю Блек-Меси.\n\n*Навігація:* летіть на південь до Блаффа, на захід уздовж Сан-Хуану до Долини богів і Гузнекс, тоді на південний захід над Долиною монументів. Крейсерська висота 8500 футів; минайте останці збоку, а не низько над ними: у племінному парку живуть люди й пасуться отари. У Каєнті смуга 2160 м із твердим покриттям на висоті близько 5700 футів; аеродром без персоналу."
+      }
+    },
+    {
+      "from": "0V7",
+      "to": "KPGA",
+      "via": [
+        {
+          "name": {
+            "en": "Navajo National Monument, Betatakin",
+            "uk": "Національна пам'ятка Навахо, Бетатакін"
+          },
+          "lat": 36.6839,
+          "lon": -110.5408
+        },
+        {
+          "name": {
+            "en": "Rainbow Bridge National Monument",
+            "uk": "Національна пам'ятка Райдужний міст"
+          },
+          "lat": 37.0772,
+          "lon": -110.9642
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Navajo National Monument, Rainbow Bridge and Lake Powell.** West of Kayenta the route passes the canyons of Navajo National Monument, where the cliff dwelling of Betatakin sits in a great alcove. It then crosses the high, broken Rainbow Plateau toward the dome of Navajo Mountain. At its north-western foot, in a side canyon of Lake Powell, stands Rainbow Bridge, a natural arch about 88 m high and 84 m across, a national monument since 1910. Beyond it the arms of Lake Powell reach far into the red rock, and the route follows the lake west to Page.\n\n*Navigation:* fly west to Navajo National Monument, then north-west toward Rainbow Bridge, keeping Navajo Mountain (10,348 ft) on the right and several miles away. Cruise 10,500 ft, then descend along Lake Powell past the marinas. Page has a 1,817 m paved runway at about 4,300 ft, busy with scenic flights.",
+        "uk": "**Етап 8 — Національна пам'ятка Навахо, Райдужний міст і озеро Павелл.** На захід від Каєнти маршрут минає каньйони національної пам'ятки Навахо, де у великій скельній ніші стоїть скельне поселення Бетатакін. Далі він перетинає високе, порізане плато Рейнбоу до купола гори Навахо. Біля її північно-західного підніжжя, у бічному каньйоні озера Павелл, стоїть Райдужний міст — природна арка заввишки близько 88 м і прольотом 84 м, національна пам'ятка з 1910 року. За ним рукави озера Павелл глибоко врізаються в червоні скелі, і маршрут іде вздовж озера на захід до Пейджа.\n\n*Навігація:* летіть на захід до пам'ятки Навахо, тоді на північний захід до Райдужного мосту, тримаючи гору Навахо (10 348 футів) праворуч і на відстані кількох миль. Крейсерська висота 10 500 футів, далі знижуйтеся вздовж озера Павелл повз марини. У Пейджі смуга 1817 м із твердим покриттям на висоті близько 4300 футів; там багато екскурсійних польотів."
+      }
+    },
+    {
+      "from": "KPGA",
+      "to": "KGCN",
+      "via": [
+        {
+          "name": {
+            "en": "Glen Canyon Dam",
+            "uk": "Дамба Глен-Каньйон"
+          },
+          "lat": 36.9375,
+          "lon": -111.4844,
+          "q": "Q667507"
+        },
+        {
+          "name": {
+            "en": "Horseshoe Bend",
+            "uk": "Хорсшу-Бенд"
+          },
+          "lat": 36.88,
+          "lon": -111.51
+        },
+        {
+          "name": {
+            "en": "Lees Ferry",
+            "uk": "Ліс-Феррі"
+          },
+          "lat": 36.865,
+          "lon": -111.588
+        },
+        {
+          "name": {
+            "en": "Navajo Bridge",
+            "uk": "Міст Навахо"
+          },
+          "lat": 36.8178,
+          "lon": -111.6317
+        },
+        {
+          "name": {
+            "en": "Marble Canyon",
+            "uk": "Мармуровий каньйон"
+          },
+          "lat": 36.45,
+          "lon": -111.85
+        },
+        {
+          "name": {
+            "en": "Zuni Point Corridor, north end",
+            "uk": "Коридор Зуні-Пойнт, північний кінець"
+          },
+          "lat": 36.27,
+          "lon": -111.88
+        },
+        {
+          "name": {
+            "en": "Zuni Point Corridor over the Grand Canyon",
+            "uk": "Коридор Зуні-Пойнт над Гранд-Каньйоном"
+          },
+          "lat": 36.206,
+          "lon": -111.876
+        },
+        {
+          "name": {
+            "en": "Zuni Point Corridor, south end",
+            "uk": "Коридор Зуні-Пойнт, південний кінець"
+          },
+          "lat": 35.989,
+          "lon": -111.904
+        },
+        {
+          "name": {
+            "en": "South of the Bright Angel flight-free zone",
+            "uk": "На південь від зони Брайт-Енджел"
+          },
+          "lat": 35.955,
+          "lon": -111.98
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — Glen Canyon Dam, Marble Canyon and the Zuni Point Corridor.** Out of Page the route passes Glen Canyon Dam, a concrete arch about 220 m high finished in 1966, and Horseshoe Bend, where the Colorado loops around a sandstone spur. At Lees Ferry the river leaves Glen Canyon, and a few miles downstream the two steel arches of Navajo Bridge, of 1929 and 1995, span Marble Canyon about 140 m above the water, under the Vermilion Cliffs. The canyon deepens southward until the route turns into the Zuni Point Corridor and crosses the Grand Canyon west of Desert View, back to the South Rim.\n\n*Navigation:* follow the river south-west at 8,000 ft or higher (the minimum in the Marble Canyon sector of the SFRA), climb to 10,500 ft before the corridor and fly it southbound at 10,500 ft (southbound corridor altitudes 10,500 or 12,500 ft; check the current chart). Exit south, stay south of the Bright Angel zone and call Grand Canyon Tower. The airport has a 2,745 m paved runway at about 6,600 ft.",
+        "uk": "**Етап 9 — Дамба Глен-Каньйон, Мармуровий каньйон і коридор Зуні-Пойнт.** Після зльоту з Пейджа маршрут минає дамбу Глен-Каньйон — бетонну арку заввишки близько 220 м, завершену 1966 року, — і Хорсшу-Бенд, де Колорадо петлею огинає пісковиковий виступ. У Ліс-Феррі річка виходить із Глен-Каньйону, а за кілька миль нижче за течією дві сталеві арки мосту Навахо, 1929 і 1995 років, перекидаються через Мармуровий каньйон приблизно за 140 м над водою, під Вермілійоновими скелями. Каньйон на південь стає дедалі глибшим, аж поки маршрут не повертає в коридор Зуні-Пойнт і не перетинає Гранд-Каньйон на захід від Дезерт-В'ю, повертаючись до Південного краю.\n\n*Навігація:* летіть уздовж річки на південний захід на висоті 8000 футів або вище (мінімум у секторі Мармурового каньйону району особливих правил), наберіть 10 500 футів перед коридором і пролітайте його на південь на 10 500 футах (для руху на південь у коридорах — 10 500 або 12 500 футів; перевірте чинну карту). Виходьте на південь, тримайтеся на південь від зони Брайт-Енджел і викличте вежу Гранд-Каньйону. В аеропорту смуга 2745 м із твердим покриттям на висоті близько 6600 футів."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-93/subpart-U",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-93/subpart-U/section-93.305",
+    "https://aerosavvy.com/flying-grand-canyon/",
+    "https://www.nps.gov/grca/learn/nature/airoverflights_chrono.htm",
+    "https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision",
+    "https://en.wikipedia.org/wiki/1986_Grand_Canyon_mid-air_collision",
+    "https://en.wikipedia.org/wiki/Angels_Landing",
+    "https://en.wikipedia.org/wiki/Cedar_Breaks_National_Monument",
+    "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park",
+    "https://en.wikipedia.org/wiki/Capitol_Reef_National_Park",
+    "https://en.wikipedia.org/wiki/Fruita,_Utah",
+    "https://en.wikipedia.org/wiki/Goblin_Valley_State_Park",
+    "https://en.wikipedia.org/wiki/Delicate_Arch",
+    "https://en.wikipedia.org/wiki/Dead_Horse_Point_State_Park",
+    "https://en.wikipedia.org/wiki/Canyonlands_National_Park",
+    "https://www.topozone.com/utah/san-juan-ut/ridge/grand-view-point-4/",
+    "https://en.wikipedia.org/wiki/Valley_of_the_Gods",
+    "https://en.wikipedia.org/wiki/Goosenecks_State_Park",
+    "https://en.wikipedia.org/wiki/Monument_Valley",
+    "https://en.wikipedia.org/wiki/Rainbow_Bridge_National_Monument",
+    "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+    "https://en.wikipedia.org/wiki/Navajo_Bridge",
+    "https://www.airnav.com/airport/KBCE",
+    "https://www.airnav.com/airport/KHVE",
+    "https://www.airnav.com/airport/KBDG",
+    "https://www.airnav.com/airport/0V7"
+  ]
+}

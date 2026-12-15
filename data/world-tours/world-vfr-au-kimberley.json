@@ -1,0 +1,272 @@
+{
+  "id": "world-vfr-au-kimberley",
+  "countries": ["AU"],
+  "coversWithoutStop": [],
+  "aircraftClass": "stol",
+  "oceanic": false,
+  "title": {
+    "en": "The Kimberley: Bungle Bungle, King George Falls and the Gibb River Road",
+    "uk": "Кімберлі: Бангл-Бангл, водоспад Кінг-Джордж і дорога Ґібб-Рівер"
+  },
+  "summary": {
+    "en": "Ten legs across the Kimberley of Western Australia, from Kununurra over Lake Argyle to the Bungle Bungle in Purnululu, north by El Questro and Wyndham to King George Falls, Kalumburu, Truscott and Mitchell Falls, then down the Gibb River Road past Manning, Bell and Windjana gorges to Derby, landing on station strips and bush fields.",
+    "uk": "Десять етапів через Кімберлі в Західній Австралії: від Кунунурри над озером Аргайл до Бангл-Бангл у Пурнулулу, на північ через Ель-Кестро й Віндем до водоспаду Кінг-Джордж, Калумбуру, Трускотта й водоспаду Мітчелл, а тоді вздовж дороги Ґібб-Рівер повз ущелини Меннінг, Белл і Віндджана до Дербі, із посадками на смугах скотарських станцій і ґрунтових аеродромах."
+  },
+  "story": {
+    "en": "The Kimberley is the north-western corner of Australia: a land of sandstone ranges, gorges, cattle stations and long rivers, larger than many countries and home to only a few tens of thousands of people. It has a wet season from about December to March, when rivers flood and roads close, and a dry season, the time to fly it. Distances are long, fuel is scarce and most landing grounds are unpaved strips on stations, so every leg of this tour is short enough for a STOL aircraft and every briefing has a fuel note.\n\nThe loop starts at Kununurra, the town of the Ord River irrigation scheme. Its dam, finished in 1971, holds back Lake Argyle, one of the largest reservoirs in Australia. To the south lies the Bungle Bungle Range in Purnululu National Park: striped sandstone domes that were little known outside the Aboriginal people and stockmen of the area until film-makers came in 1982. The park was declared in 1987 and listed as World Heritage in 2003.\n\nThe north coast has its own aviation history. In May 1932 the German pilot Hans Bertram and his mechanic Adolf Klausmann were forced down in a Junkers W 33 seaplane near the Berkeley River. They were lost for 39 days before Aboriginal people found them near Cape Bernier, east of the King George River. During the Second World War Kalumburu mission had a frontline RAAF airfield; Japanese bombers raided it on 27 September 1943, and in 1944 Truscott airfield was built to the north as a staging base for Allied bombers. Wyndham's aerodrome was attacked four times in 1942.\n\nThe last legs follow the Gibb River Road, a beef road finished in 1956 for trucking cattle, past the gorges of the King Leopold Ranges and the Devonian reef of Windjana Gorge to Derby on King Sound, where the tides can exceed 12 m.",
+    "uk": "Кімберлі — північно-західний куток Австралії: край пісковикових хребтів, ущелин, скотарських станцій і довгих річок, більший за багато країн, де живе лише кілька десятків тисяч людей. Сезон дощів тут триває приблизно з грудня по березень, коли річки розливаються й дороги закриваються, а сухий сезон — час для польотів. Відстані великі, пального мало, а більшість посадкових майданчиків — ґрунтові смуги на станціях, тому кожен етап цього туру досить короткий для літака короткого зльоту й посадки, а кожен брифінг має примітку про пальне.\n\nКоло починається в Кунунуррі, містечку зрошувальної системи річки Орд. Її дамба, завершена 1971 року, стримує озеро Аргайл, одне з найбільших водосховищ Австралії. На південь лежить хребет Бангл-Бангл у національному парку Пурнулулу — смугасті пісковикові куполи, про які поза місцевими аборигенами й скотарями мало хто знав, доки 1982 року сюди не приїхали кінематографісти. Парк створили 1987 року, а 2003 року його внесли до списку Світової спадщини.\n\nПівнічне узбережжя має свою авіаційну історію. У травні 1932 року німецький пілот Ганс Бертрам і його механік Адольф Клаусман здійснили вимушену посадку на гідролітаку Junkers W 33 біля річки Берклі. Вони блукали 39 днів, доки аборигени не знайшли їх біля мису Берньє, на схід від річки Кінг-Джордж. Під час Другої світової війни біля місії Калумбуру був прифронтовий аеродром RAAF; 27 вересня 1943 року його бомбили японські літаки, а 1944 року на північ від нього збудували аеродром Трускотт — проміжну базу для бомбардувальників союзників. Аеродром Віндема 1942 року атакували чотири рази.\n\nОстанні етапи йдуть уздовж дороги Ґібб-Рівер — скотарської траси, завершеної 1956 року для перевезення худоби вантажівками, — повз ущелини хребтів Кінг-Леопольд і девонський риф ущелини Віндджана до Дербі на затоці Кінг-Саунд, де припливи можуть перевищувати 12 м."
+  },
+  "legs": [
+    {
+      "from": "YPKU",
+      "to": "YBEB",
+      "via": [
+        {
+          "name": {
+            "en": "Ord River Dam",
+            "uk": "Дамба на річці Орд"
+          },
+          "lat": -16.1215,
+          "lon": 128.7387
+        },
+        {
+          "name": {
+            "en": "Lake Argyle",
+            "uk": "Озеро Аргайл"
+          },
+          "lat": -16.3355,
+          "lon": 128.7435,
+          "q": "Q1757739"
+        },
+        {
+          "name": {
+            "en": "Argyle diamond mine",
+            "uk": "Алмазна копальня Аргайл"
+          },
+          "lat": -16.7122,
+          "lon": 128.3975
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lake Argyle and the Argyle mine to Purnululu.** South of Kununurra the irrigated fields of the Ord valley give way to red ranges. The Ord River Dam, a rock-fill wall 98 m high finished in 1971, closes a gap in the hills, and behind it Lake Argyle spreads south for more than 60 km, its islands the tops of drowned hills. South-west of the lake lies the Argyle mine, from 1985 to 2020 the source of most of the world's pink diamonds, its pit now closed. Beyond, the land opens into the Ord's upper plains, and the striped domes of the Bungle Bungle appear ahead.\n\n*Navigation:* fly south over the dam and down the length of Lake Argyle, then south-west over the old mine to Purnululu. Cruise 4,500 ft. Bellburn has a 1,312 m unpaved runway, open about April to November and busy with helicopters in the season. *Fuel:* fill up at Kununurra; do not expect fuel at Bellburn.",
+        "uk": "**Етап 1 — Озеро Аргайл і копальня Аргайл до Пурнулулу.** На південь від Кунунурри зрошувані поля долини Орд поступаються червоним хребтам. Дамба на річці Орд — кам'яно-накидна стіна заввишки 98 м, завершена 1971 року, — замикає прохід між пагорбами, а за нею озеро Аргайл тягнеться на південь понад 60 км, і його острови — це вершини затоплених пагорбів. На південний захід від озера лежить копальня Аргайл, яка з 1985 по 2020 рік давала більшість рожевих алмазів світу; тепер кар'єр закритий. Далі відкриваються рівнини верхньої течії Орду, і попереду з'являються смугасті куполи Бангл-Бангл.\n\n*Навігація:* летіть на південь над дамбою і вздовж усього озера Аргайл, тоді на південний захід над старою копальнею до Пурнулулу. Крейсерська висота 4500 футів. У Беллберні ґрунтова смуга 1312 м, відкрита приблизно з квітня по листопад; у сезон там багато гелікоптерів. *Пальне:* заправтеся в Кунунуррі; у Беллберні пального не чекайте."
+      }
+    },
+    {
+      "from": "YBEB",
+      "to": "YEQO",
+      "via": [
+        {
+          "name": {
+            "en": "Cathedral Gorge, Bungle Bungle Range",
+            "uk": "Ущелина Катедрал, хребет Бангл-Бангл"
+          },
+          "lat": -17.486,
+          "lon": 128.3777
+        },
+        {
+          "name": {
+            "en": "Echidna Chasm",
+            "uk": "Ущелина Єхидни"
+          },
+          "lat": -17.3295,
+          "lon": 128.4164
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Bungle Bungle domes to El Questro.** Right after take-off the route crosses the domes of the Bungle Bungle Range, banded orange and grey: the orange layers hold iron oxides, the grey ones dark films of cyanobacteria where the rock stays moist. Cathedral Gorge is a vast rounded chamber cut into the south-western side; Echidna Chasm, on the north-west, is a narrow slot between tall rock walls. North of the park the route crosses the cattle country of the Ord and the Durack Ranges to El Questro, an old station on the eastern end of the Gibb River Road.\n\n*Navigation:* circle north over the domes to Echidna Chasm at 3,000 ft or higher, then fly north-north-west at 4,500 ft. The country between is empty, with few tracks. El Questro has a 1,332 m unpaved runway; it is private, so ask permission first. *Fuel:* carry enough for the leg and reserves from Kununurra; none is assured on the way.",
+        "uk": "**Етап 2 — Куполи Бангл-Бангл до Ель-Кестро.** Одразу після зльоту маршрут перетинає куполи хребта Бангл-Бангл у помаранчево-сірих смугах: у помаранчевих шарах — оксиди заліза, у сірих — темні плівки ціанобактерій там, де камінь довше лишається вологим. Ущелина Катедрал — величезна заокруглена зала, вирізана в південно-західному боці хребта; ущелина Єхидни на північному заході — вузька щілина між високими скельними стінами. На північ від парку маршрут перетинає скотарський край Орду й хребти Дюрак до Ель-Кестро — старої станції на східному кінці дороги Ґібб-Рівер.\n\n*Навігація:* облетіть куполи на північ до ущелини Єхидни на висоті 3000 футів або вище, тоді летіть на північ-північний захід на 4500 футах. Край між ними порожній, доріг мало. В Ель-Кестро ґрунтова смуга 1332 м; аеродром приватний, тож заздалегідь попросіть дозволу. *Пальне:* візьміть із Кунунурри достатньо на етап і резерв; дорогою пальне не гарантоване."
+      }
+    },
+    {
+      "from": "YEQO",
+      "to": "YWYM",
+      "via": [
+        {
+          "name": {
+            "en": "Pentecost River crossing, Gibb River Road",
+            "uk": "Брід через річку Пентекост, дорога Ґібб-Рівер"
+          },
+          "lat": -15.7968,
+          "lon": 127.881
+        },
+        {
+          "name": {
+            "en": "Five Rivers Lookout, the Bastion",
+            "uk": "Оглядовий майданчик П'яти річок, хребет Бастіон"
+          },
+          "lat": -15.451,
+          "lon": 128.1199
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Pentecost River and the Five Rivers Lookout to Wyndham.** North of El Questro the Gibb River Road fords the wide Pentecost River a few kilometres above its tidal estuary, where saltwater crocodiles are seen. East of the crossing the Cockburn Range rises in a long wall of sandstone cliffs above the plain. The route follows the river's mudflats north to the Bastion, a ridge above Wyndham. From the Five Rivers Lookout on its top the Ord, Forrest, King, Durack and Pentecost rivers can be seen meeting the Cambridge Gulf. Wyndham, founded in 1886, lies at its foot.\n\n*Navigation:* fly north-west to the Pentecost crossing, then north along the river and the western side of the Cockburn Range to the Bastion, passing beside the ridge, not over it. Cruise 3,500 ft. Wyndham has a 1,611 m paved runway beside the gulf. *Fuel:* check the current ERSA entry for fuel at Wyndham; otherwise carry it from Kununurra.",
+        "uk": "**Етап 3 — Річка Пентекост і оглядовий майданчик П'яти річок до Віндема.** На північ від Ель-Кестро дорога Ґібб-Рівер перетинає бродом широку річку Пентекост за кілька кілометрів вище її припливного гирла, де бачили морських крокодилів. На схід від броду над рівниною довгою стіною пісковикових урвищ здіймається хребет Кокберн. Маршрут іде на північ уздовж мулистих берегів річки до Бастіону — хребта над Віндемом. З оглядового майданчика П'яти річок на його вершині видно, як річки Орд, Форрест, Кінг, Дюрак і Пентекост впадають у затоку Кембридж. Біля його підніжжя лежить Віндем, заснований 1886 року.\n\n*Навігація:* летіть на північний захід до броду через Пентекост, тоді на північ уздовж річки й західного боку хребта Кокберн до Бастіону, минаючи хребет збоку, а не над ним. Крейсерська висота 3500 футів. У Віндемі смуга 1611 м із твердим покриттям біля затоки. *Пальне:* перевірте в чинному ERSA, чи є пальне у Віндемі; інакше беріть його з Кунунурри."
+      }
+    },
+    {
+      "from": "YWYM",
+      "to": "YFWY",
+      "via": [
+        {
+          "name": {
+            "en": "King George Falls",
+            "uk": "Водоспад Кінг-Джордж"
+          },
+          "lat": -14.0415,
+          "lon": 127.3219
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Over the wild north coast to King George Falls.** North-west of Wyndham there are no roads at all. The route crosses the lower Forrest River and a plateau of bare sandstone cut by gorges, then the Berkeley River, near whose mouth Bertram and Klausmann came down in 1932. At King George Falls the river drops over sandstone cliffs about 100 m high in two falls side by side, about 12 km from the sea. They are at full force from late December to early May and shrink to a trickle by September. Faraway Bay lies a short way west on the coast.\n\n*Navigation:* fly north-west across the plateau to the falls, circle them at 2,000 ft or higher and turn west to Faraway Bay. Cruise 4,500 ft. There is nowhere to land on the way. Faraway Bay has a 950 m unpaved private strip; get permission first. *Fuel:* none on this coast: plan Wyndham or Kununurra to Kalumburu or Truscott with full reserves.",
+        "uk": "**Етап 4 — Над диким північним узбережжям до водоспаду Кінг-Джордж.** На північний захід від Віндема доріг немає зовсім. Маршрут перетинає нижню течію річки Форрест і плато голого пісковику, порізане ущелинами, а тоді річку Берклі, біля гирла якої 1932 року сіли Бертрам і Клаусман. Біля водоспаду Кінг-Джордж річка падає з пісковикових урвищ заввишки близько 100 м двома водоспадами поруч, приблизно за 12 км від моря. На повну силу вони шумлять з кінця грудня до початку травня, а до вересня міліють до тоненьких струмків. Затока Фаравей лежить трохи на захід на узбережжі.\n\n*Навігація:* летіть на північний захід через плато до водоспаду, облетіть його на висоті 2000 футів або вище й поверніть на захід до затоки Фаравей. Крейсерська висота 4500 футів. Дорогою сісти ніде. У Фаравей-Бей приватна ґрунтова смуга 950 м; заздалегідь отримайте дозвіл. *Пальне:* на цьому узбережжі його немає: плануйте переліт від Віндема чи Кунунурри до Калумбуру або Трускотта з повним резервом."
+      }
+    },
+    {
+      "from": "YFWY",
+      "to": "YTST",
+      "via": [
+        {
+          "name": {
+            "en": "Kalumburu mission",
+            "uk": "Місія Калумбуру"
+          },
+          "lat": -14.295,
+          "lon": 126.642
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Kalumburu mission and Truscott.** West of Faraway Bay the route crosses more sandstone country and the estuary of the Drysdale River to Kalumburu, a remote Aboriginal community near the north coast. Benedictine monks founded a mission near the Drysdale River in 1908 and moved it to Kalumburu Pool on the King Edward River in 1937. In the Second World War an RAAF airfield here served aircraft between Darwin and Fremantle; on 27 September 1943 Japanese bombers attacked it, killing six people, among them the mission superior. A year later Truscott airfield was built about 32 km to the north and took over its role.\n\n*Navigation:* fly west-south-west to Kalumburu, pass beside the community and its strip without overflying houses, then turn north-west to Truscott. Cruise 4,500 ft. Truscott has a 1,806 m paved runway; today it serves offshore gas fields and rescue flights, so prior permission is required. *Fuel:* arrange it in advance; do not count on buying any.",
+        "uk": "**Етап 5 — Місія Калумбуру і Трускотт.** На захід від затоки Фаравей маршрут перетинає ще один пісковиковий край і гирло річки Драйсдейл до Калумбуру — віддаленої громади аборигенів поблизу північного узбережжя. Ченці-бенедиктинці заснували місію біля річки Драйсдейл 1908 року, а 1937 року перенесли її до плеса Калумбуру на річці Кінг-Едвард. Під час Другої світової війни тутешній аеродром RAAF обслуговував літаки між Дарвіном і Фрімантлом; 27 вересня 1943 року його атакували японські бомбардувальники, загинули шестеро людей, серед них настоятель місії. Через рік приблизно за 32 км на північ збудували аеродром Трускотт, який перебрав його роль.\n\n*Навігація:* летіть на захід-південний захід до Калумбуру, минайте громаду та її смугу збоку, не пролітаючи над будинками, тоді поверніть на північний захід до Трускотта. Крейсерська висота 4500 футів. У Трускотті смуга 1806 м із твердим покриттям; тепер він обслуговує морські газові родовища й рятувальні польоти, тож потрібен попередній дозвіл. *Пальне:* домовтеся про нього заздалегідь; не розраховуйте його купити."
+      }
+    },
+    {
+      "from": "YTST",
+      "to": "YMIP",
+      "via": [
+        {
+          "name": {
+            "en": "Mitchell Falls (Punamii-Uunpuu)",
+            "uk": "Водоспад Мітчелл (Пунаміі-Уунпуу)"
+          },
+          "lat": -14.8231,
+          "lon": 125.695
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Mitchell Plateau and Mitchell Falls.** South-west of Truscott the route crosses the deep inlets of Admiralty Gulf and climbs over the Mitchell Plateau, which the Wunambal people call Ngauwudu, a tableland of woodland and fan palms. Mitchell River National Park, declared in 2000, protects much of it. Mitchell Falls is a series of four falls on the Mitchell River, dropping from pool to pool through a sandstone gorge; it flows strongest in May and June and is a trickle by September. Walkers reach it on a 4.3 km track from the campground, and some return by helicopter.\n\n*Navigation:* fly south-west over the inlets and the plateau to the falls, circle them at 2,000 ft or higher above the plateau, then turn east to the airstrip. Cruise 4,500 ft. Mitchell Plateau has a 1,700 m unpaved runway. *Fuel:* not available for the public; plan to carry it.",
+        "uk": "**Етап 6 — Плато Мітчелл і водоспад Мітчелл.** На південний захід від Трускотта маршрут перетинає глибокі затоки Адміралті-Галф і піднімається над плато Мітчелл, яке народ вунамбал називає Нгаувуду, — плоскогір'ям рідколісся й віялових пальм. Більшу його частину охороняє національний парк Мітчелл-Рівер, створений 2000 року. Водоспад Мітчелл — це низка з чотирьох водоспадів на річці Мітчелл, які спадають із плеса в плесо пісковиковою ущелиною; найповноводніші вони в травні й червні, а до вересня міліють. Пішоходи доходять до них стежкою завдовжки 4,3 км від кемпінгу, а дехто повертається гелікоптером.\n\n*Навігація:* летіть на південний захід над затоками й плато до водоспаду, облетіть його на висоті щонайменше 2000 футів над плато, тоді поверніть на схід до смуги. Крейсерська висота 4500 футів. На плато Мітчелл ґрунтова смуга 1700 м. *Пальне:* для сторонніх його немає; беріть із собою."
+      }
+    },
+    {
+      "from": "YMIP",
+      "to": "YDRD",
+      "via": [
+        {
+          "name": {
+            "en": "King Edward River crossing",
+            "uk": "Брід через річку Кінг-Едвард"
+          },
+          "lat": -14.8998,
+          "lon": 126.2017
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — The King Edward River to Drysdale River Station.** From the plateau the route descends east over open woodland to the King Edward River, where the Kalumburu Road crosses it at Munurru, a camping ground among sandstone outcrops. From here the leg follows the Kalumburu Road south through the savanna, across creeks lined with paperbarks and pandanus, to Drysdale River Station, a cattle station near the river of the same name and one of the few places with travellers' services on this road.\n\n*Navigation:* fly east to the King Edward River crossing, then follow the Kalumburu Road south-south-east to the station. Cruise 5,500 ft. The land is flat to rolling with a few low ranges. Drysdale River has a 1,301 m unpaved runway; after rain unpaved strips may be closed, so call ahead. *Fuel:* ask the station in advance whether avgas is available; otherwise plan to carry it from Truscott or Kununurra.",
+        "uk": "**Етап 7 — Річка Кінг-Едвард до станції Драйсдейл-Рівер.** З плато маршрут спускається на схід над рідколіссям до річки Кінг-Едвард, яку дорога Калумбуру перетинає біля Мунурру — кемпінгу серед пісковикових скель. Звідси етап іде вздовж дороги Калумбуру на південь саваною, через струмки, облямовані паперовими деревами й пандансами, до Драйсдейл-Рівер — скотарської станції біля однойменної річки, одного з небагатьох місць на цій дорозі, де мандрівникам пропонують послуги.\n\n*Навігація:* летіть на схід до броду через Кінг-Едвард, тоді вздовж дороги Калумбуру на південь-південний схід до станції. Крейсерська висота 5500 футів. Місцевість рівна або хвиляста, з кількома невисокими хребтами. У Драйсдейл-Рівер ґрунтова смуга 1301 м; після дощу ґрунтові смуги можуть закривати, тож зателефонуйте заздалегідь. *Пальне:* наперед запитайте станцію, чи є авіаційний бензин; інакше беріть його з Трускотта чи Кунунурри."
+      }
+    },
+    {
+      "from": "YDRD",
+      "to": "YBAN",
+      "via": [
+        {
+          "name": {
+            "en": "Manning Gorge",
+            "uk": "Ущелина Меннінг"
+          },
+          "lat": -16.655,
+          "lon": 125.9256
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Along the Kalumburu Road to Manning Gorge.** South of Drysdale River the route follows the Kalumburu Road to its junction with the Gibb River Road and crosses the high, stony country of the central Kimberley, a land of spinifex, boab trees and red sandstone ridges. Manning Gorge lies just north of Mount Barnett: Manning Creek falls into a wide pool between sandstone walls, reached on foot from the campground. The roadhouse at Mount Barnett is one of the few stops on the Gibb River Road.\n\n*Navigation:* fly south along the Kalumburu Road to the Gibb River Road, then south-west to Manning Gorge and the strip just beyond. Cruise 4,500 ft. Mount Barnett has a 1,301 m unpaved runway. The Gibb River Road is often closed by flooding from about November to March, and the strips with it. *Fuel:* ask ahead about avgas at Mount Barnett; carry enough to reach Derby with reserves.",
+        "uk": "**Етап 8 — Уздовж дороги Калумбуру до ущелини Меннінг.** На південь від Драйсдейл-Рівер маршрут іде дорогою Калумбуру до її перехрестя з дорогою Ґібб-Рівер і перетинає високий кам'янистий край центрального Кімберлі — край спініфексу, баобабів і червоних пісковикових гребенів. Ущелина Меннінг лежить трохи на північ від Маунт-Барнетта: струмок Меннінг падає в широке плесо між пісковиковими стінами, до якого ходять пішки від кемпінгу. Придорожня станція Маунт-Барнетт — одна з небагатьох зупинок на дорозі Ґібб-Рівер.\n\n*Навігація:* летіть на південь уздовж дороги Калумбуру до дороги Ґібб-Рівер, тоді на південний захід до ущелини Меннінг і смуги трохи далі. Крейсерська висота 4500 футів. У Маунт-Барнетті ґрунтова смуга 1301 м. Дорогу Ґібб-Рівер приблизно з листопада по березень часто закривають через повені, а разом із нею й смуги. *Пальне:* наперед дізнайтеся про авіаційний бензин у Маунт-Барнетті; візьміть достатньо, щоб із резервом долетіти до Дербі."
+      }
+    },
+    {
+      "from": "YBAN",
+      "to": "YWDJ",
+      "via": [
+        {
+          "name": {
+            "en": "Bell Gorge (Dalmanyi)",
+            "uk": "Ущелина Белл (Далманьї)"
+          },
+          "lat": -16.99,
+          "lon": 125.2016
+        },
+        {
+          "name": {
+            "en": "Windjana Gorge",
+            "uk": "Ущелина Віндджана"
+          },
+          "lat": -17.4283,
+          "lon": 124.9764,
+          "q": "Q2072918"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The King Leopold Ranges, Bell Gorge and Windjana Gorge.** West of Mount Barnett the Gibb River Road winds through the folded ridges of the King Leopold Ranges, now also called Wunaamin Miliwundi. Bell Gorge lies on their south side, where Bell Creek falls into a deep pool between rock walls. South-west of the ranges the land falls to the plains of the Lennard River and the long grey wall of the Napier Range. At Windjana Gorge the Lennard has cut through the range, part of a Devonian reef more than 375 million years old, where fossils of ancient sea life are seen in the walls.\n\n*Navigation:* follow the Gibb River Road west through the ranges at 4,500 ft to Bell Gorge, then fly south-west to Windjana Gorge, circling it beside the range, not low over it. Tunnel Creek lies off the line to the south-east. Windjana Gorge has a 1,247 m unpaved strip. *Fuel:* none; the next fuel is at Derby or Fitzroy Crossing.",
+        "uk": "**Етап 9 — Хребти Кінг-Леопольд, ущелини Белл і Віндджана.** На захід від Маунт-Барнетта дорога Ґібб-Рівер в'ється між зім'ятими гребенями хребтів Кінг-Леопольд, які тепер називають також Вунаамін-Міливунді. Ущелина Белл лежить на їхньому південному боці: там струмок Белл падає в глибоке плесо між скельними стінами. На південний захід від хребтів земля спадає до рівнин річки Леннард і довгої сірої стіни хребта Нейпір. В ущелині Віндджана Леннард прорізала хребет — частину девонського рифу віком понад 375 мільйонів років, у стінах якого видно скам'янілості давніх морських істот.\n\n*Навігація:* летіть уздовж дороги Ґібб-Рівер на захід через хребти на висоті 4500 футів до ущелини Белл, тоді на південний захід до ущелини Віндджана, облітаючи її вздовж хребта, а не низько над нею. Тоннел-Крік лежить осторонь лінії на південному сході. У Віндджані ґрунтова смуга 1247 м. *Пальне:* його немає; найближче — у Дербі чи Фіцрой-Кросингу."
+      }
+    },
+    {
+      "from": "YWDJ",
+      "to": "YDBY",
+      "via": [
+        {
+          "name": {
+            "en": "Derby Jetty, King Sound",
+            "uk": "Причал Дербі, затока Кінг-Саунд"
+          },
+          "lat": -17.2912,
+          "lon": 123.607
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — The Lennard plains to Derby and King Sound.** The last leg runs west-north-west from the Napier Range across the flat cattle plains of the lower Lennard River, dotted with boab trees, to the coast. Derby, the town at the western end of the Gibb River Road, stands on a low peninsula in King Sound, surrounded by wide mudflats. Its jetty reaches out into the sound, where the tides are among the largest in Australia and can exceed 12 m, flooding and draining the flats twice a day.\n\n*Navigation:* fly west-north-west over the plains to the coast at Derby Jetty, then turn south-east to the airport. Cruise 2,500 ft, at least 1,500 ft above the town. RAAF Base Curtin lies about 15 NM south of Derby airport: check the status of its military airspace before the flight. Derby has a 1,734 m paved runway. *Fuel:* refuel at Derby before any onward flight.",
+        "uk": "**Етап 10 — Рівнинами Леннарду до Дербі й затоки Кінг-Саунд.** Останній етап іде на захід-північний захід від хребта Нейпір над пласкими скотарськими рівнинами нижньої течії Леннарду, поцяткованими баобабами, до узбережжя. Дербі — містечко на західному кінці дороги Ґібб-Рівер — стоїть на низькому півострові в затоці Кінг-Саунд серед широких мулистих мілин. Його причал виходить далеко в затоку, де припливи — одні з найбільших в Австралії й можуть перевищувати 12 м, двічі на добу заливаючи й оголюючи мілини.\n\n*Навігація:* летіть на захід-північний захід над рівнинами до узбережжя біля причалу Дербі, тоді поверніть на південний схід до аеропорту. Крейсерська висота 2500 футів, щонайменше на 1500 футів вище за місто. Приблизно за 15 морських миль на південь від аеропорту Дербі лежить база RAAF Кертін: перед польотом перевірте стан її військового простору. У Дербі смуга 1734 м із твердим покриттям. *Пальне:* заправтеся в Дербі перед подальшим польотом."
+      }
+    }
+  ],
+  "sources": [
+    "https://www.exploroz.com/places/102920/wa+ord-river-dam",
+    "https://en.wikipedia.org/wiki/Lake_Argyle",
+    "https://en.wikipedia.org/wiki/Argyle_diamond_mine",
+    "https://en.wikipedia.org/wiki/Purnululu_National_Park",
+    "https://en.wikipedia.org/wiki/Bungle_Bungle_Range",
+    "https://exploreparks.dbca.wa.gov.au/site/bellburn-airstrip",
+    "https://www.exploroz.com/places/56587/wa+cathedral-gorge",
+    "https://www.exploroz.com/places/76184/wa+echidna-chasm",
+    "https://www.exploroz.com/places/13979/wa+pentecost-river-crossing",
+    "https://exploroz.com/places/13973/wa+5-rivers-lookout",
+    "https://en.wikipedia.org/wiki/Wyndham,_Western_Australia",
+    "https://en.wikipedia.org/wiki/King_George_Falls",
+    "https://exploroz.com/places/278495/wa+king-george-falls",
+    "https://en.wikipedia.org/wiki/King_George_River",
+    "https://en.wikipedia.org/wiki/1932_Kimberley_rescue",
+    "https://en.wikipedia.org/wiki/Kalumburu,_Western_Australia",
+    "https://en.wikipedia.org/wiki/Truscott_Airfield",
+    "https://en.wikipedia.org/wiki/Mitchell_River_National_Park_(Western_Australia)",
+    "https://www.exploroz.com/places/78373/wa+mitchell-falls",
+    "https://exploroz.com/treks/mitchell-plateau",
+    "https://exploroz.com/places/14014/wa+king-edward-river-crossing",
+    "https://exploroz.com/places/13990/wa+manning-gorge",
+    "https://en.wikipedia.org/wiki/Gibb_River_Road",
+    "https://www.exploroz.com/places/55922/wa+bell-gorge",
+    "https://en.wikipedia.org/wiki/Windjana_Gorge_National_Park",
+    "https://www.exploroz.com/places/14002/wa+tunnel-creek",
+    "https://www.exploroz.com/places/102757/wa+derby-jetty-and-king-tides"
+  ]
+}

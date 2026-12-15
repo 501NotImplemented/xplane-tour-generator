@@ -1,0 +1,171 @@
+{
+  "id": "world-vfr-ca-newfoundland-atlantic",
+  "countries": ["CA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Newfoundland: Where the Atlantic Flights Began",
+    "uk": "Ньюфаундленд: звідки починалися перельоти через Атлантику"
+  },
+  "summary": {
+    "en": "Five legs in a loop from St. John's to the island's transatlantic sites: Lester's Field of Alcock and Brown and Marconi's Signal Hill, Earhart's strip at Harbour Grace, Fogo Island, the flying-boat harbour of Botwood, the wartime ferry base at Gander and the cable station of Heart's Content.",
+    "uk": "П'ять етапів колом від Сент-Джонса до трансатлантичних місць острова: Лестерс-Філд Алкока й Брауна і Сигнал-Гілл Марконі, смуга Ергарт у Гарбор-Грейс, острів Фого, гавань летючих човнів Ботвуд, воєнна база перегону літаків у Гандері й кабельна станція Гартс-Контент."
+  },
+  "story": {
+    "en": "Newfoundland juts farther east into the North Atlantic than any other part of North America, and for the first aviators who tried to cross the ocean it was the natural place to start. This tour links the island's transatlantic sites in a loop from St. John's.\n\nIn May 1919 two teams set out from fields around St. John's for the *Daily Mail* prize. Hawker and Mackenzie-Grieve left Mount Pearl and came down in the sea, where a ship picked them up; Raynham and Morgan crashed on take-off. On 14 June 1919 John Alcock and Arthur Whitten Brown lifted their Vickers Vimy off Lester's Field in the west end of the city and landed the next morning in a bog near Clifden in Ireland after about 16 hours: the first non-stop flight across the Atlantic. Monuments now stand on Lemarchant Road and Patrick Street. Above the harbour, on Signal Hill, Guglielmo Marconi received the first transatlantic wireless signal on 12 December 1901.\n\nAcross Conception Bay lies the grass strip of Harbour Grace, built by the town in 1927. Many of the ocean flights of the next five years stopped there, and on 20 May 1932 Amelia Earhart took off from it in a red Lockheed Vega and landed in a pasture near Derry about 15 hours later, the first woman to fly the Atlantic alone.\n\nGander, opened in 1938 as Newfoundland Airport, became the main base of the Atlantic ferry. On 10 November 1940 seven Lockheed Hudsons left it for Northern Ireland, the start of a wartime operation that delivered thousands of aircraft. In September 2001 the same runways took in 38 airliners when North American airspace closed. On the Bay of Exploits, Botwood was the flying-boat terminal: on 5 and 6 July 1937 Imperial Airways' *Caledonia* and Pan American's *Clipper III* crossed between Botwood and Foynes in opposite directions, and the Boeing 314 clippers followed in 1939.\n\nThe last leg passes Heart's Content, where the Great Eastern landed the first lasting transatlantic telegraph cable on 27 July 1866. Expect fog, low cloud and strong wind at any season.",
+    "uk": "Ньюфаундленд висувається в Північну Атлантику далі на схід, ніж будь-яка інша частина Північної Америки, тож для перших льотчиків, що намагалися перелетіти океан, він був природним місцем старту. Цей тур колом від Сент-Джонса поєднує трансатлантичні місця острова.\n\nУ травні 1919 року з полів довкола Сент-Джонса стартували дві команди, що змагалися за приз газети *Daily Mail*. Гокер і Маккензі-Грів злетіли з Маунт-Перла й сіли на воду, де їх підібрало судно; Рейнем і Морган розбилися на зльоті. 14 червня 1919 року Джон Алкок і Артур Віттен Браун підняли свій «Віккерс Вімі» з поля Лестерс-Філд у західній частині міста й наступного ранку, приблизно через 16 годин, сіли на болото біля Кліфдена в Ірландії — це був перший безпосадковий переліт через Атлантику. Тепер на Лемаршант-роуд і Патрік-стріт стоять пам'ятники. Над гаванню, на Сигнал-Гілл, Гульєльмо Марконі 12 грудня 1901 року прийняв перший трансатлантичний радіосигнал.\n\nЗа затокою Консепшн лежить трав'яна смуга Гарбор-Грейс, яку місто збудувало 1927 року. На ній зупинялося багато океанських перельотів наступних п'яти років, а 20 травня 1932 року звідси на червоному «Локгід Веґа» злетіла Амелія Ергарт і приблизно через 15 годин сіла на пасовищі біля Деррі — перша жінка, що сама перелетіла Атлантику.\n\nГандер, відкритий 1938 року як аеропорт Ньюфаундленду, став головною базою перегону літаків через Атлантику. 10 листопада 1940 року сім «Локгід Гадсонів» вилетіли звідси до Північної Ірландії — так почалася воєнна операція, що доставила тисячі літаків. У вересні 2001 року, коли закрили повітряний простір Північної Америки, ці самі смуги прийняли 38 авіалайнерів. На затоці Експлойтс був термінал летючих човнів Ботвуд: 5–6 липня 1937 року «Каледонія» компанії Imperial Airways і «Кліппер III» компанії Pan American перелетіли між Ботвудом і Фойнсом назустріч одне одному, а 1939 року сюди прийшли «Боїнги 314».\n\nОстанній етап минає Гартс-Контент, куди пароплав «Грейт Істерн» 27 липня 1866 року привів перший довговічний трансатлантичний телеграфний кабель. Туман, низька хмарність і сильний вітер тут можливі в будь-яку пору року."
+  },
+  "legs": [
+    {
+      "from": "CYYT",
+      "to": "CCZ3",
+      "via": [
+        {
+          "name": {
+            "en": "Signal Hill and Cabot Tower",
+            "uk": "Сигнал-Гілл і вежа Кабота"
+          },
+          "lat": 47.5703,
+          "lon": -52.6818
+        },
+        {
+          "name": {
+            "en": "Lester's Field (Alcock and Brown take-off site)",
+            "uk": "Лестерс-Філд (місце зльоту Алкока й Брауна)"
+          },
+          "lat": 47.5565,
+          "lon": -52.7215
+        },
+        {
+          "name": {
+            "en": "Harbour Grace airstrip",
+            "uk": "Злітна смуга Гарбор-Грейс"
+          },
+          "lat": 47.686,
+          "lon": -53.254
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Signal Hill, Lester's Field, Harbour Grace and Clarenville.** From St. John's the route first turns east to Signal Hill above the harbour mouth, where Cabot Tower stands and Marconi received the first transatlantic wireless signal in 1901. It then crosses the west end of the city over Lester's Field, now built over, where Alcock and Brown took off in June 1919. Beyond Conception Bay lies Harbour Grace and its grass strip on the hill behind the town, from which Amelia Earhart left for Ireland in May 1932. The last part crosses the Bay de Verde peninsula and Trinity Bay to Clarenville.\n\n*Navigation:* St. John's lies in controlled airspace, so ask the tower for a departure east over the harbour and then west over the city at 2,500 ft, at least 1,500 ft above the houses. Cross Conception Bay to Harbour Grace and go on west over the head of Trinity Bay. Clarenville has a 1,197 m paved runway. Fog often rolls in from the sea; have a way back inland.",
+        "uk": "**Етап 1 — Сигнал-Гілл, Лестерс-Філд, Гарбор-Грейс і Кларенвілл.** Із Сент-Джонса маршрут спершу повертає на схід до Сигнал-Гілл над входом до гавані, де стоїть вежа Кабота і де 1901 року Марконі прийняв перший трансатлантичний радіосигнал. Далі він перетинає західну частину міста над Лестерс-Філд — тепер забудованим полем, з якого в червні 1919 року злетіли Алкок і Браун. За затокою Консепшн лежить Гарбор-Грейс із трав'яною смугою на пагорбі за містом, звідки в травні 1932 року Амелія Ергарт вирушила до Ірландії. Остання частина перетинає півострів Бей-де-Верд і затоку Триніті до Кларенвілла.\n\n*Навігація:* Сент-Джонс лежить у контрольованому просторі, тож попросіть у диспетчера вихід на схід над гаванню, а потім на захід над містом на 2500 футах — щонайменше 1500 футів над забудовою. Перетніть затоку Консепшн до Гарбор-Грейс і йдіть далі на захід над вершиною затоки Триніті. У Кларенвіллі смуга 1197 м із твердим покриттям. З моря часто насувається туман; майте шлях відходу вглиб суходолу."
+      }
+    },
+    {
+      "from": "CCZ3",
+      "to": "CDY3",
+      "via": [
+        {
+          "name": {
+            "en": "Terra Nova National Park",
+            "uk": "Національний парк Тера-Нова"
+          },
+          "lat": 48.5306,
+          "lon": -53.9281,
+          "q": "Q1422693"
+        },
+        {
+          "name": {
+            "en": "Carmanville, Hamilton Sound",
+            "uk": "Карманвілл, протока Гамільтон"
+          },
+          "lat": 49.4,
+          "lon": -54.29
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Terra Nova, Hamilton Sound and Fogo Island.** North of Clarenville the route crosses Terra Nova National Park, established in 1957: forested hills, ponds and the long fjords of Bonavista Bay. Farther north it crosses the barrens and bogs east of Gander and reaches the coast at Carmanville on Hamilton Sound. Across the sound lies Fogo Island, a rocky island of small fishing outports, with Change Islands to its west. In spring and early summer icebergs drifting south from Greenland often lie offshore.\n\n*Navigation:* follow the Trans-Canada Highway north through the park, then hold a heading of about 345° over the barrens, keeping east of the Gander control zone. Cruise 2,500 ft. Cross Hamilton Sound, some 8 NM of water, from Carmanville to Fogo. Fogo has an 898 m paved runway; there are no services to count on, so carry fuel for the next two legs. Expect gusts off the sea.",
+        "uk": "**Етап 2 — Тера-Нова, протока Гамільтон і острів Фого.** На північ від Кларенвілла маршрут перетинає національний парк Тера-Нова, створений 1957 року: лісисті пагорби, озерця й довгі фіорди затоки Бонавіста. Далі на північ він минає пустища й болота на схід від Гандера і виходить до узбережжя в Карманвіллі на протоці Гамільтон. За протокою лежить Фого — скелястий острів із маленькими рибальськими селищами, а на захід від нього острови Чейндж. Навесні й на початку літа біля берега часто стоять айсберги, що дрейфують на південь від Гренландії.\n\n*Навігація:* ідіть уздовж Трансканадського шосе на північ через парк, далі тримайте курс близько 345° над пустищами, оминаючи контрольовану зону Гандера зі сходу. Висота 2500 футів. Перетніть протоку Гамільтон, близько 8 морських миль води, від Карманвілла до Фого. На Фого смуга 898 м із твердим покриттям; на обслуговування не розраховуйте, тож майте пальне на два наступні етапи. Чекайте поривів вітру з моря."
+      }
+    },
+    {
+      "from": "CDY3",
+      "to": "CCP2",
+      "via": [
+        {
+          "name": {
+            "en": "Twillingate",
+            "uk": "Твіллінгейт"
+          },
+          "lat": 49.644,
+          "lon": -54.744
+        },
+        {
+          "name": {
+            "en": "Botwood, flying-boat base on the Bay of Exploits",
+            "uk": "Ботвуд, база летючих човнів на затоці Експлойтс"
+          },
+          "lat": 49.15,
+          "lon": -55.367
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Twillingate, the Bay of Exploits and Botwood.** West of Fogo the route crosses to the Twillingate Islands in Notre Dame Bay, a fishing town known for the icebergs that ground off its headlands in late May and June. It then turns south-west over the islands of the Bay of Exploits to Botwood, the sheltered harbour where the transatlantic flying boats of Imperial Airways and Pan American moored from 1937, and where Royal Canadian Air Force Cansos flew anti-submarine patrols in the Second World War. The airfield lies on the hill south of the town, above the Exploits River.\n\n*Navigation:* cruise 2,500 ft along the islands, which keep the open water short. From Twillingate hold about 225° to Botwood and fly over the harbour, then turn south to the field. Exploits Valley (Botwood) has a 1,217 m paved runway. Low cloud can sit on the hills inland while the coast is clear.",
+        "uk": "**Етап 3 — Твіллінгейт, затока Експлойтс і Ботвуд.** На захід від Фого маршрут переходить до островів Твіллінгейт у затоці Нотр-Дам — рибальського містечка, відомого айсбергами, що наприкінці травня й у червні сідають на мілину біля його мисів. Далі він повертає на південний захід над островами затоки Експлойтс до Ботвуда — захищеної гавані, де з 1937 року швартувалися трансатлантичні летючі човни Imperial Airways і Pan American, а в Другу світову війну літаки «Кансо» Королівських військово-повітряних сил Канади вилітали на протичовнове патрулювання. Аеродром лежить на пагорбі на південь від міста, над річкою Експлойтс.\n\n*Навігація:* висота 2500 футів уздовж островів, що скорочують відкриту воду. Від Твіллінгейта тримайте курс близько 225° до Ботвуда, пройдіть над гаванню й поверніть на південь до аеродрому. В Експлойтс-Веллі (Ботвуд) смуга 1217 м із твердим покриттям. Низька хмарність може лежати на пагорбах углибині острова, коли над узбережжям ясно."
+      }
+    },
+    {
+      "from": "CCP2",
+      "to": "CYQX",
+      "via": [
+        {
+          "name": {
+            "en": "Gander Lake",
+            "uk": "Озеро Гандер"
+          },
+          "lat": 48.9311,
+          "lon": -54.7342,
+          "q": "Q2345030"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Over the forest to Gander Lake and Gander.** From Botwood the route runs east over spruce forest and bog, crossing the Gander River valley, to the long, narrow Gander Lake. The airport sits on the plateau just north of the lake, with the town beside it. Gander opened in 1938 and in the Second World War was the main departure point of the Atlantic ferry: from November 1940 bombers built in North America left these runways for Britain. A memorial to Ferry Command stands by the airport, and the North Atlantic Aviation Museum is in the town.\n\n*Navigation:* follow the Trans-Canada Highway east at 2,500 ft, then pick up the western end of Gander Lake and fly along its north shore. Call Gander before entering the control zone. Gander has a 3,105 m paved runway and a second long runway; expect airline and military traffic and wake turbulence. Fuel is available.",
+        "uk": "**Етап 4 — Над лісом до озера Гандер і Гандера.** Від Ботвуда маршрут іде на схід над ялиновим лісом і болотами, перетинає долину річки Гандер і виходить до довгого вузького озера Гандер. Аеропорт стоїть на плато одразу на північ від озера, а поруч місто. Гандер відкрили 1938 року, і в Другу світову війну він був головною точкою вильоту літаків, яких переганяли через Атлантику: з листопада 1940 року бомбардувальники, збудовані в Північній Америці, злітали з цих смуг до Британії. Біля аеропорту стоїть пам'ятник Командуванню перегону, а в місті працює Північноатлантичний авіаційний музей.\n\n*Навігація:* ідіть уздовж Трансканадського шосе на схід на 2500 футах, тоді вийдіть до західного краю озера Гандер і летіть уздовж його північного берега. Зв'яжіться з Гандером перед входом у контрольовану зону. У Гандері смуга 3105 м із твердим покриттям і друга довга смуга; чекайте рейсових і військових літаків та супутного сліду. Пальне є."
+      }
+    },
+    {
+      "from": "CYQX",
+      "to": "CYYT",
+      "via": [
+        {
+          "name": {
+            "en": "Heart's Content Cable Station",
+            "uk": "Кабельна станція Гартс-Контент"
+          },
+          "lat": 47.8725,
+          "lon": -53.3686
+        },
+        {
+          "name": {
+            "en": "Bell Island",
+            "uk": "Острів Белл"
+          },
+          "lat": 47.6327,
+          "lon": -52.9657,
+          "q": "Q815709"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Heart's Content, Bell Island and St. John's.** The last leg runs south-east over the forest and the heads of Bonavista and Trinity Bays to Heart's Content, a small town on the east shore of Trinity Bay. Here the steamship Great Eastern brought ashore the first lasting transatlantic telegraph cable in July 1866, and the station worked until 1965; it is now a museum. The route then crosses Conception Bay past Bell Island, where iron ore was mined from 1895 to 1966 and where German submarines sank four ore carriers in 1942. St. John's lies beyond the hills.\n\n*Navigation:* cruise 3,000 ft, keeping east of Clarenville, to the Heart's Content shore, then hold about 120° across Conception Bay over Bell Island. Call St. John's before the control zone. St. John's has a 2,583 m paved runway; it is an airline airport, often in fog, so check the weather before you leave Gander.",
+        "uk": "**Етап 5 — Гартс-Контент, острів Белл і Сент-Джонс.** Останній етап іде на південний схід над лісом і вершинами заток Бонавіста й Триніті до Гартс-Контента — містечка на східному березі затоки Триніті. Сюди в липні 1866 року пароплав «Грейт Істерн» вивів на берег перший довговічний трансатлантичний телеграфний кабель, і станція працювала до 1965 року; тепер у ній музей. Далі маршрут перетинає затоку Консепшн повз острів Белл, де з 1895 по 1966 рік добували залізну руду і де 1942 року німецькі підводні човни потопили чотири рудовози. За пагорбами лежить Сент-Джонс.\n\n*Навігація:* висота 3000 футів; тримайтеся на схід від Кларенвілла до берега Гартс-Контента, а тоді тримайте курс близько 120° через затоку Консепшн над островом Белл. Зв'яжіться з Сент-Джонсом перед контрольованою зоною. У Сент-Джонсі смуга 2583 м із твердим покриттям; це аеропорт рейсових ліній, часто в тумані, тож перевірте погоду ще в Гандері."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown",
+    "https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=1043",
+    "https://www.heritage.nf.ca/articles/economy/aviation-pioneer-period.php",
+    "https://en.wikipedia.org/wiki/Harbour_Grace_Airport",
+    "https://en.wikipedia.org/wiki/Signal_Hill,_St._John%27s",
+    "https://en.wikipedia.org/wiki/Gander_International_Airport",
+    "https://www.heritage.nf.ca/articles/politics/gander-base.php",
+    "https://veterans.gc.ca/en/node/150181",
+    "https://en.wikipedia.org/wiki/Botwood",
+    "https://www.nature.com/articles/140056b0",
+    "https://en.wikipedia.org/wiki/Heart%27s_Content_Cable_Station",
+    "https://en.wikipedia.org/wiki/Bell_Island_(Newfoundland_and_Labrador)",
+    "https://en.wikipedia.org/wiki/Twillingate",
+    "https://en.wikipedia.org/wiki/Terra_Nova_National_Park",
+    "https://en.wikipedia.org/wiki/Gander_Lake"
+  ]
+}

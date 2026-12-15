@@ -20,11 +20,16 @@ tours** and **Catalog**.
   the list down.
 - **All**, **Mine**, **Community**, **Examples** and **World VFR** say
   whose tours to show. Examples are the test tours the app adds by itself
-  once the airports are read. World VFR are the 238 VFR tours that come
+  once the airports are read. World VFR are the 289 VFR tours that come
   with the app: at least one for every country X-Plane has an airfield
   in, and themed tours along a route or of a subject (Route 66, coast to
   coast, the Aéropostale line, the Danube, castles of the Loire or of
-  Podillia), some of them 20 to 50 legs long. Most are loops that come
+  Podillia, the Western Front, the Berlin Airlift, Market Garden, the
+  music of Bach, Mozart and Chopin, the Azores, Okinawa, the Klondike, the
+  Grand Canyon), some of them 20 to 50 legs long. Each is planned for an
+  aircraft class: most for a light piston aircraft, a few for a STOL
+  aircraft with short hops between bush strips or battlefields, and a few
+  for a turboprop with legs up to 200 NM over sea or high mountains. Most are loops that come
   back to the airfield they start from by another way. Each has a briefing
   for every leg in English and Ukrainian: the sights below, the real
   aviation history of the places, and where to fly. A newer version of the
