@@ -77,6 +77,7 @@ export const WorldTourSchema = z.object({
     AircraftClassId.lightPiston,
     AircraftClassId.stol,
     AircraftClassId.turboprop,
+    AircraftClassId.helicopter,
   ]),
   /** Island hops with legs over open sea longer than a VFR leg usually is. */
   oceanic: z.boolean().optional(),

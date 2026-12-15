@@ -1640,6 +1640,111 @@
       "countries": ["ZA"],
       "theme": true,
       "hint": "Western Cape: Along the Cape Epic Trails"
+    },
+    {
+      "id": "world-vfr-channel-bleriot-dunkirk",
+      "region": "europe",
+      "countries": ["FR", "GB"],
+      "theme": true,
+      "hint": "The Channel: Blériot 1909 and Dunkirk 1940"
+    },
+    {
+      "id": "world-vfr-nordic-music",
+      "region": "europe",
+      "countries": ["FI"],
+      "theme": true,
+      "hint": "Nordic music: Sibelius country in southern Finland"
+    },
+    {
+      "id": "world-vfr-ca-newfoundland-atlantic",
+      "region": "north-america",
+      "countries": ["CA"],
+      "theme": true,
+      "hint": "Newfoundland: Where the Atlantic Flights Began"
+    },
+    {
+      "id": "world-vfr-pt-azores",
+      "region": "europe",
+      "countries": ["PT"],
+      "theme": true,
+      "hint": "The Azores: Clippers at Horta, Lajes and Santa Maria"
+    },
+    {
+      "id": "world-vfr-nl-market-garden",
+      "region": "europe",
+      "countries": ["BE", "NL"],
+      "theme": true,
+      "hint": "Market Garden 1944: From Joe's Bridge to Arnhem"
+    },
+    {
+      "id": "world-vfr-gb-bomber-county",
+      "region": "europe",
+      "countries": ["GB"],
+      "theme": true,
+      "hint": "Bomber County: Lincolnshire and the Dambusters"
+    },
+    {
+      "id": "world-vfr-us-space-road",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "US Space Road: Huntsville, Stennis, Houston and the Cape"
+    },
+    {
+      "id": "world-vfr-jp-okinawa",
+      "region": "asia",
+      "countries": ["JP"],
+      "theme": true,
+      "hint": "Okinawa and the Ryukyus: Gusuku Castles, 1945 and Coral Islands"
+    },
+    {
+      "id": "world-vfr-us-colorado-plateau",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Colorado Plateau: Grand Canyon, Zion, Bryce, Moab and Monument Valley"
+    },
+    {
+      "id": "world-vfr-lapland-three-countries",
+      "region": "europe",
+      "countries": ["FI", "SE", "NO"],
+      "theme": true,
+      "hint": "Lapland of Three Countries: Kiruna, Narvik 1940, Tromsø and Alta"
+    },
+    {
+      "id": "world-vfr-au-kimberley",
+      "region": "oceania",
+      "countries": ["AU"],
+      "theme": true,
+      "hint": "The Kimberley: Bungle Bungle, King George Falls and the Gibb River Road"
+    },
+    {
+      "id": "world-vfr-in-ladakh-himachal",
+      "region": "asia",
+      "countries": ["IN"],
+      "theme": true,
+      "hint": "Ladakh and Himachal: Shimla, Kullu and the High Passes to Leh"
+    },
+    {
+      "id": "world-vfr-klondike-yukon",
+      "region": "north-america",
+      "countries": ["US", "CA"],
+      "theme": true,
+      "hint": "The Klondike Trail: Juneau and Skagway to Dawson City"
+    },
+    {
+      "id": "world-vfr-viking-road",
+      "region": "europe",
+      "countries": ["DK", "NO", "SE"],
+      "theme": true,
+      "hint": "The Viking Road: Roskilde, Jelling, Oseberg, Birka and Uppsala"
+    },
+    {
+      "id": "world-vfr-us-civil-war",
+      "region": "north-america",
+      "countries": ["US"],
+      "theme": true,
+      "hint": "Civil War Battlefields: Gettysburg to Appomattox"
     }
   ]
 }

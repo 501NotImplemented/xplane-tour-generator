@@ -1,0 +1,353 @@
+{
+  "id": "world-vfr-in-ladakh-himachal",
+  "countries": ["IN"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": false,
+  "title": {
+    "en": "Ladakh and Himachal: Shimla, Kullu and the High Passes to Leh",
+    "uk": "Ладакх і Гімачал: Шимла, Кулу й високі перевали до Леха"
+  },
+  "summary": {
+    "en": "Seven high-altitude legs in a loop from Chandigarh: Shimla, the Jalori Pass and the Kullu valley, over Rohtang and the Manali–Leh passes to Leh, across Khardung La to Thoise in the Nubra valley, down the Indus to Kargil, and through Suru, Zanskar and Chamba to Kangra and back.",
+    "uk": "Сім високогірних етапів колом від Чандігарха: Шимла, перевал Джалорі й долина Кулу, через Ротанг і перевали дороги Маналі — Лех до Леха, через Кхардунг-Ла до Тойсе в долині Нубра, униз Індом до Каргіла, а тоді через Суру, Занскар і Чамбу до Кангри й назад."
+  },
+  "story": {
+    "en": "This tour climbs from the plain of the Punjab to the high desert of Ladakh and back, over some of the highest mountain terrain in the world. It is flown in a turbocharged turboprop or a turbocharged piston aircraft, with legs of up to about 190 NM and cruise altitudes up to 19,500 ft, so supplemental oxygen is part of the plan on every Ladakh leg.\n\nThe loop starts at Chandigarh and climbs past Kasauli to Shimla, which became the summer capital of British India in 1864 and is still reached by the narrow-gauge Kalka–Shimla railway of 1903, a UNESCO World Heritage Site since 2008. It crosses the Jalori Pass into the Kullu valley and follows the Beas to Manali and over the Rohtang Pass, now bypassed by the Atal Tunnel opened in 2020, to Lahaul and the high passes of Baralacha La and Tanglang La.\n\nLeh is where air links to Ladakh began. On 24 May 1948 Air Commodore Mehar Singh landed a Dakota on a strip shaped by the Ladakhi engineer Sonam Norbu. Today the airport belongs to the Indian Air Force, its civil flights operate only in the morning because of the afternoon winds, and at 10,682 ft its runway is among the highest in regular airline use. Thoise in the Nubra valley, beyond Khardung La, was built in 1960 and supplies the Siachen area; Kargil's strip dates from 1996 and is also run by the Air Force.\n\nFrom Kargil the route goes south through the Suru valley under Nun-Kun into Zanskar, crosses the Great Himalaya and the Pir Panjal to Chamba and Kangra, and returns past the Bhakra Dam to Chandigarh.\n\nLeh, Thoise and Kargil are military airfields, and the Line of Control and the Line of Actual Control lie close to Ladakh: the route stays well south and west of both. Expect high density altitude: on a 25 °C afternoon at Leh it is around 14,000 ft. Plan the tour for the summer months and fly in the morning.",
+    "uk": "Цей тур піднімається з Пенджабської рівнини до високогірної пустелі Ладакху й повертається назад — над одними з найвищих гір світу. Його літають на турбогвинтовому літаку або поршневому з турбонаддувом, з етапами до приблизно 190 морських миль і крейсерськими висотами до 19 500 футів, тож кисень входить у план кожного етапу над Ладакхом.\n\nКоло починається в Чандігарсі й піднімається повз Касаулі до Шимли, яка 1864 року стала літньою столицею Британської Індії. До неї досі веде вузькоколійна залізниця Калка — Шимла 1903 року, з 2008 року — пам'ятка Світової спадщини ЮНЕСКО. Далі маршрут перетинає перевал Джалорі в долину Кулу, йде Беасом до Маналі й через перевал Ротанг, який тепер оминає тунель Атал, відкритий 2020 року, до Лахулу й високих перевалів Бара-Лача-Ла й Тангланг-Ла.\n\nЗ Леха почалося повітряне сполучення з Ладакхом. 24 травня 1948 року комодор авіації Мехар Сінгх посадив «Дакоту» на смугу, яку спорудив ладакхський інженер Сонам Норбу. Сьогодні аеропорт належить Повітряним силам Індії, цивільні рейси літають лише вранці через пообідні вітри, а його смуга на висоті 10 682 фути — серед найвищих у регулярному авіасполученні. Тойсе в долині Нубра, за перевалом Кхардунг-Ла, збудували 1960 року для постачання району Сіачену; смугу в Каргілі проклали 1996 року, нею теж опікуються Повітряні сили.\n\nВід Каргіла маршрут іде на південь долиною Суру під масивом Нун-Кун у Занскар, перетинає Великі Гімалаї й Пір-Панджал до Чамби й Кангри і повертається повз греблю Бхакра до Чандігарха.\n\nЛех, Тойсе й Каргіл — військові аеродроми, а Лінія контролю й Лінія фактичного контролю проходять близько від Ладакху: маршрут тримається далеко на південь і захід від обох. Зважайте на велику густинну висоту: о 25 °C по обіді в Лехові вона сягає близько 14 000 футів. Плануйте тур на літні місяці й літайте вранці."
+  },
+  "legs": [
+    {
+      "from": "VICG",
+      "to": "VISM",
+      "via": [
+        {
+          "name": {
+            "en": "Pinjore Gardens",
+            "uk": "Сади Пінджор"
+          },
+          "lat": 30.7933,
+          "lon": 76.9133
+        },
+        {
+          "name": {
+            "en": "Kasauli",
+            "uk": "Касаулі"
+          },
+          "lat": 30.9,
+          "lon": 76.96
+        },
+        {
+          "name": {
+            "en": "Christ Church on the Ridge, Shimla",
+            "uk": "Христова церква на Ріджі, Шимла"
+          },
+          "lat": 31.104,
+          "lon": 77.176
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Pinjore, Kasauli and Shimla.** From the plain at Chandigarh the route runs north-east to Pinjore Gardens, the terraced Mughal garden laid out in the 17th century for Aurangzeb's foster-brother Fidai Khan. Behind it the Shivalik foothills rise abruptly. The road and the narrow-gauge Kalka–Shimla railway climb in loops to Kasauli, a hill cantonment the British founded in 1842 on a ridge near 1,800 m. The leg then follows the ridges north-east to Shimla, spread along its hills, with the yellow neo-Gothic Christ Church standing on the Ridge, before turning back west to the airport at Jubbarhatti.\n\n*Navigation:* leave Chandigarh's controlled airspace (the airport shares its runway with an Indian Air Force station) to the north-east, pass over Pinjore and climb along the Kalka–Shimla road. Cruise 9,500 ft, at least 1,500 ft above Kasauli and Shimla. Shimla's 1,193 m paved runway lies at 5,072 ft on high ground with falling terrain around it; expect turbulence over the ridges in the afternoon.",
+        "uk": "**Етап 1 — Пінджор, Касаулі й Шимла.** Від рівнини Чандігарха маршрут іде на північний схід до садів Пінджор — терасового могольського саду, закладеного в XVII столітті для молочного брата Аурангзеба Фідаї-хана. За ним різко здіймаються передгір'я Сівалік. Шосе й вузькоколійна залізниця Калка — Шимла петлями піднімаються до Касаулі — гірського військового містечка, яке британці заснували 1842 року на хребті на висоті близько 1800 м. Далі етап іде хребтами на північний схід до Шимли, що розкинулася по пагорбах, із жовтою неоготичною Христовою церквою на Ріджі, і повертає на захід до аеропорту в Джуббархатті.\n\n*Навігація:* виходьте з контрольованого простору Чандігарха (аеропорт ділить смугу з базою Повітряних сил Індії) на північний схід, пройдіть над Пінджором і набирайте висоту вздовж дороги Калка — Шимла. Крейсерська висота 9500 футів, щонайменше на 1500 футів вище Касаулі й Шимли. Смуга Шимли — 1193 м із твердим покриттям на висоті 5072 фути, на підвищенні, довкола якого земля спадає; по обіді над хребтами чекайте турбулентності."
+      }
+    },
+    {
+      "from": "VISM",
+      "to": "VIBR",
+      "via": [
+        {
+          "name": {
+            "en": "Jalori Pass",
+            "uk": "Перевал Джалорі"
+          },
+          "lat": 31.5372,
+          "lon": 77.373
+        },
+        {
+          "name": {
+            "en": "Banjar, Tirthan valley",
+            "uk": "Банджар, долина Тіртхан"
+          },
+          "lat": 31.6375,
+          "lon": 77.3444
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Sutlej, Jalori Pass and the Kullu valley.** North of Shimla the route crosses the deep gorge of the Sutlej and climbs over forested ridges to the Jalori Pass, a saddle above 3,000 m covered in deodar and oak, crossed by a narrow road that links the Shimla hills with the inner Kullu valleys. On the far side lies Banjar in the Tirthan valley, a river of trout farms and pine forest at the edge of the Great Himalayan National Park. The Tirthan runs down to the Beas at Larji, and the route follows the Beas north into the wide Kullu valley to Bhuntar.\n\n*Navigation:* track north over the Sutlej to the Jalori Pass, cross it at 12,500 ft with the higher summits to the east, then descend over Banjar and follow the Beas north. Bhuntar's 1,127 m paved runway lies at 3,573 ft beside the river in a deep valley, with peaks several thousand feet higher on both sides; plan the approach early and expect valley winds.",
+        "uk": "**Етап 2 — Сатледж, перевал Джалорі й долина Кулу.** На північ від Шимли маршрут перетинає глибоку ущелину Сатледжу й піднімається над лісистими хребтами до перевалу Джалорі — сідловини понад 3000 м, порослої гімалайським кедром і дубом. Вузька дорога через неї з'єднує пагорби Шимли з внутрішніми долинами Кулу. По той бік лежить Банджар у долині Тіртхан — річки форелевих господарств і соснових лісів на межі Великого Гімалайського національного парку. Тіртхан стікає до Беасу біля Ларджі, і маршрут іде вгору Беасом на північ, у широку долину Кулу, до Бхунтара.\n\n*Навігація:* тримайте на північ через Сатледж до перевалу Джалорі, перетинайте його на 12 500 футах, лишаючи вищі вершини на сході, тоді знижуйтеся над Банджаром і йдіть уздовж Беасу на північ. Смуга Бхунтара — 1127 м із твердим покриттям на висоті 3573 фути біля річки в глибокій долині, з вершинами на кілька тисяч футів вищими з обох боків; готуйте захід завчасно й зважайте на долинні вітри."
+      }
+    },
+    {
+      "from": "VIBR",
+      "to": "VILH",
+      "via": [
+        {
+          "name": {
+            "en": "Kullu",
+            "uk": "Кулу"
+          },
+          "lat": 31.95,
+          "lon": 77.11
+        },
+        {
+          "name": {
+            "en": "Manali",
+            "uk": "Маналі"
+          },
+          "lat": 32.2432,
+          "lon": 77.1892
+        },
+        {
+          "name": {
+            "en": "Rohtang Pass",
+            "uk": "Перевал Ротанг"
+          },
+          "lat": 32.3714,
+          "lon": 77.2464
+        },
+        {
+          "name": {
+            "en": "Keylong",
+            "uk": "Кейлонг"
+          },
+          "lat": 32.5708,
+          "lon": 77.0317
+        },
+        {
+          "name": {
+            "en": "Baralacha La",
+            "uk": "Перевал Бара-Лача-Ла"
+          },
+          "lat": 32.7586,
+          "lon": 77.4203
+        },
+        {
+          "name": {
+            "en": "Tanglang La",
+            "uk": "Перевал Тангланг-Ла"
+          },
+          "lat": 33.5078,
+          "lon": 77.77
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Manali, Rohtang and the high passes to Leh.** The longest leg follows the old road over the Great Himalaya. It runs up the Kullu valley past Kullu town and the orchards around Naggar to Manali, then climbs to the Rohtang Pass at 3,978 m; since 2020 the Atal Tunnel carries the road beneath it. Beyond lies the bare Lahaul valley and Keylong on the Bhaga river. The road climbs on to Baralacha La, about 4,890 m, where the Chandra and the Bhaga, the headwaters of the Chenab, rise. Then come the high plains near Sarchu and the More plains, Tanglang La at 5,328 m, and the descent to the Indus at Leh.\n\n*Navigation:* follow the Beas to Manali and the Manali–Leh road throughout, crossing each pass with the summits beside the track. Climb early: cruise 18,500 ft and use oxygen for the whole leg. Leh's 3,127 m paved runway lies at 10,682 ft; approaches are flown from the west only, as the ground rises at the eastern end. Arrive in the morning, before the afternoon winds.",
+        "uk": "**Етап 3 — Маналі, Ротанг і високі перевали до Леха.** Найдовший етап іде старою дорогою через Великі Гімалаї. Він піднімається долиною Кулу повз місто Кулу й сади довкола Наггара до Маналі, а тоді — до перевалу Ротанг на висоті 3978 м; з 2020 року дорога проходить під ним тунелем Атал. За ним лежить гола долина Лахул і Кейлонг на річці Бхага. Дорога піднімається далі до перевалу Бара-Лача-Ла, близько 4890 м, де беруть початок Чандра й Бхага — витоки Ченабу. Далі тягнуться високі рівнини біля Сарчу й рівнини Море, перевал Тангланг-Ла на висоті 5328 м і спуск до Інду в Лехові.\n\n*Навігація:* ідіть уздовж Беасу до Маналі, а далі весь час за дорогою Маналі — Лех, перетинаючи кожен перевал так, щоб вершини лишалися обабіч. Набирайте висоту рано: крейсерська висота 18 500 футів, кисень на весь етап. Смуга Леха — 3127 м із твердим покриттям на висоті 10 682 фути; заходять лише із заходу, бо на східному кінці земля підіймається. Прибувайте вранці, до пообідніх вітрів."
+      }
+    },
+    {
+      "from": "VILH",
+      "to": "VI57",
+      "via": [
+        {
+          "name": {
+            "en": "Leh Palace",
+            "uk": "Лехський палац"
+          },
+          "lat": 34.1663,
+          "lon": 77.5864
+        },
+        {
+          "name": {
+            "en": "Khardung La",
+            "uk": "Перевал Кхардунг-Ла"
+          },
+          "lat": 34.2783,
+          "lon": 77.6042
+        },
+        {
+          "name": {
+            "en": "Diskit Monastery",
+            "uk": "Монастир Діскіт"
+          },
+          "lat": 34.5411,
+          "lon": 77.5603
+        },
+        {
+          "name": {
+            "en": "Hunder dunes",
+            "uk": "Дюни Гундера"
+          },
+          "lat": 34.5758,
+          "lon": 77.4948
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Leh Palace, Khardung La and the Nubra valley.** From the airport the route passes over Leh, where the nine-storey palace built around 1600 by King Sengge Namgyal stands on the rock above the old town. It then climbs north to Khardung La, a road pass at 5,359 m (signs on the pass give a higher figure) and one of the highest motorable roads in the world. On the far side the land drops into the Nubra valley. Diskit Monastery, founded in the 14th century, stands on a spur with a 32 m Maitreya statue below it, and the sand dunes between Diskit and Hunder, home to Bactrian camels, lead west to Thoise.\n\n*Navigation:* climb in a wide circle over the Indus valley before heading north, then cross Khardung La at 18,500 ft with the peaks on either side; oxygen required. Descend over Diskit and Hunder. Thoise is an Indian Air Force station at 10,070 ft with a 3,037 m paved runway; do not continue north-west along the Shyok, towards the Siachen area and the Line of Control.",
+        "uk": "**Етап 4 — Лехський палац, Кхардунг-Ла й долина Нубра.** Від аеропорту маршрут проходить над Лехом, де на скелі над старим містом стоїть дев'ятиповерховий палац, збудований близько 1600 року царем Сенгге Намгьялом. Далі він піднімається на північ до Кхардунг-Ла — дорожнього перевалу на висоті 5359 м (таблички на перевалі подають більшу цифру), однієї з найвищих автомобільних доріг світу. З іншого боку земля обривається в долину Нубра. Монастир Діскіт, заснований у XIV столітті, стоїть на відрозі, під ним — 32-метрова статуя Майтреї, а піщані дюни між Діскітом і Гундером, де живуть двогорбі верблюди, ведуть на захід до Тойсе.\n\n*Навігація:* наберіть висоту широким колом над долиною Інду, перш ніж повернути на північ, тоді перетинайте Кхардунг-Ла на 18 500 футах, лишаючи вершини обабіч; кисень обов'язковий. Знижуйтеся над Діскітом і Гундером. Тойсе — база Повітряних сил Індії на висоті 10 070 футів зі смугою 3037 м із твердим покриттям; не продовжуйте на північний захід уздовж Шайоку, до району Сіачену й Лінії контролю."
+      }
+    },
+    {
+      "from": "VI57",
+      "to": "VI65",
+      "via": [
+        {
+          "name": {
+            "en": "Alchi Monastery",
+            "uk": "Монастир Алчі"
+          },
+          "lat": 34.223,
+          "lon": 77.175
+        },
+        {
+          "name": {
+            "en": "Lamayuru Monastery",
+            "uk": "Монастир Ламаюру"
+          },
+          "lat": 34.2828,
+          "lon": 76.7744
+        },
+        {
+          "name": {
+            "en": "Mulbekh Maitreya",
+            "uk": "Майтрея в Мулбеху"
+          },
+          "lat": 34.3833,
+          "lon": 76.3667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Across the Ladakh Range to Alchi, Lamayuru and Mulbekh.** From Thoise the route crosses the Ladakh Range south-west to the Indus at Alchi, whose small temples keep Buddhist wall paintings from the 12th and 13th centuries. It follows the Indus and the Srinagar–Leh highway west to Lamayuru, a monastery perched at 3,510 m above eroded yellow clay known as the moonland. Over the Fotu La and Namika La passes the road drops into the Wakha valley, where a Maitreya about 9 m tall is carved into the rock at Mulbekh, and follows it down to Kargil.\n\n*Navigation:* cross the Ladakh Range at 19,500 ft through a saddle, peaks to either side, with oxygen; then follow the Indus and the highway at 16,500 ft. Kargil is an Indian Air Force field at 9,604 ft with a 1,833 m paved runway. The Line of Control lies about 6 NM north of the town: arrive from the south-east down the Wakha valley and keep the circuit south of the field.",
+        "uk": "**Етап 5 — Через Ладакхський хребет до Алчі, Ламаюру й Мулбеха.** Від Тойсе маршрут перетинає Ладакхський хребет на південний захід до Інду біля Алчі, чиї невеликі храми зберігають буддійські розписи XII–XIII століть. Далі він іде на захід уздовж Інду й шосе Срінагар — Лех до Ламаюру — монастиря на висоті 3510 м над розмитою жовтою глиною, яку називають місячним краєвидом. Через перевали Фоту-Ла й Наміка-Ла дорога спускається в долину Вакха, де в Мулбеху у скелі висічено Майтрею заввишки близько 9 м, і нею вниз до Каргіла.\n\n*Навігація:* перетинайте Ладакхський хребет на 19 500 футах через сідловину, з вершинами обабіч і з киснем; далі йдіть уздовж Інду й шосе на 16 500 футах. Каргіл — аеродром Повітряних сил Індії на висоті 9604 фути зі смугою 1833 м із твердим покриттям. Лінія контролю проходить приблизно за 6 морських миль на північ від міста: заходьте з південного сходу долиною Вакха й тримайте коло на південь від аеродрому."
+      }
+    },
+    {
+      "from": "VI65",
+      "to": "VIGG",
+      "via": [
+        {
+          "name": {
+            "en": "Sankoo, Suru valley",
+            "uk": "Санку, долина Суру"
+          },
+          "lat": 34.2672,
+          "lon": 76.0018
+        },
+        {
+          "name": {
+            "en": "Parkachik Glacier",
+            "uk": "Льодовик Паркачик"
+          },
+          "lat": 34.0567,
+          "lon": 75.9976
+        },
+        {
+          "name": {
+            "en": "Rangdum",
+            "uk": "Рангдум"
+          },
+          "lat": 34.0558,
+          "lon": 76.3249
+        },
+        {
+          "name": {
+            "en": "Pensi La",
+            "uk": "Перевал Пенсі-Ла"
+          },
+          "lat": 33.8678,
+          "lon": 76.3553
+        },
+        {
+          "name": {
+            "en": "Padum, Zanskar",
+            "uk": "Падум, Занскар"
+          },
+          "lat": 33.4639,
+          "lon": 76.8786
+        },
+        {
+          "name": {
+            "en": "Sach Pass",
+            "uk": "Перевал Сач"
+          },
+          "lat": 33.006,
+          "lon": 76.24
+        },
+        {
+          "name": {
+            "en": "Chamba",
+            "uk": "Чамба"
+          },
+          "lat": 32.57,
+          "lon": 76.13
+        },
+        {
+          "name": {
+            "en": "McLeod Ganj",
+            "uk": "Мак-Леод-Гандж"
+          },
+          "lat": 32.2386,
+          "lon": 76.3236
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Suru, Zanskar and over the Pir Panjal to Kangra.** The route turns south up the Suru valley past Sankoo to the Parkachik Glacier, which falls into the river under the Nun-Kun massif, whose two summits top 7,000 m. Past Rangdum and its 18th-century monastery the valley climbs to Pensi La at 4,400 m, with the Drang-Drung Glacier on its eastern flank, and drops into Zanskar at Padum. The leg then crosses the Great Himalaya to the Chenab and the Sach Pass in the Pir Panjal, descends to Chamba on the Ravi with its Lakshmi Narayan temple complex, begun in the 10th century, and crosses the Dhauladhar to McLeod Ganj above Dharamshala.\n\n*Navigation:* climb in the Suru valley, keep Nun-Kun to the west and south, and cruise 19,500 ft over Zanskar and the Great Himalaya with oxygen throughout; 16,500 ft over the Dhauladhar. No fuel is to be counted on at Kargil, so plan this leg with reserve. Kangra's 1,378 m paved runway lies at 2,530 ft; monsoon cloud often covers the Dhauladhar from July to September.",
+        "uk": "**Етап 6 — Суру, Занскар і через Пір-Панджал до Кангри.** Маршрут повертає на південь угору долиною Суру повз Санку до льодовика Паркачик, що сповзає до річки під масивом Нун-Кун, дві вершини якого перевищують 7000 м. За Рангдумом і його монастирем XVIII століття долина піднімається до перевалу Пенсі-Ла на висоті 4400 м, зі східного боку якого лежить льодовик Дранг-Друнг, і спускається в Занскар до Падума. Далі етап перетинає Великі Гімалаї до Ченабу й перевалу Сач у хребті Пір-Панджал, знижується до Чамби на Раві з її храмовим комплексом Лакшмі-Нараяни, започаткованим у X столітті і перетинає Дхауладхар до Мак-Леод-Ганджа над Дхарамсалою.\n\n*Навігація:* набирайте висоту в долині Суру, лишайте Нун-Кун на заході й півдні, над Занскаром і Великими Гімалаями тримайте 19 500 футів із киснем увесь час; над Дхауладхаром — 16 500 футів. На пальне в Каргілі не розраховуйте, тож плануйте етап із запасом. Смуга Кангри — 1378 м із твердим покриттям на висоті 2530 футів; з липня по вересень Дхауладхар часто ховається в мусонних хмарах."
+      }
+    },
+    {
+      "from": "VIGG",
+      "to": "VICG",
+      "via": [
+        {
+          "name": {
+            "en": "Kangra Fort",
+            "uk": "Форт Кангра"
+          },
+          "lat": 32.0881,
+          "lon": 76.2578
+        },
+        {
+          "name": {
+            "en": "Bhakra Dam",
+            "uk": "Гребля Бхакра"
+          },
+          "lat": 31.4108,
+          "lon": 76.4333
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Kangra Fort, Bhakra and back to Chandigarh.** Just south of the airport Kangra Fort stands on a hillock between the Manjhi and Banganga rivers, outside Kangra town; a British garrison held it until the earthquake of 4 April 1905 left it in ruins. The route then crosses the low Shivalik hills south-east to the Sutlej, where the Bhakra Dam, 226 m high and completed at the end of 1963, holds back the long reservoir of Gobind Sagar. From the dam the hills fall away to the Punjab plain and the leg ends at Chandigarh.\n\n*Navigation:* fly over Kangra Fort, then track south-east over the Shivaliks to the head of the dam at 5,500 ft and descend over the plain to 3,500 ft. Call Chandigarh early; it is a joint civil and Indian Air Force field, and Ambala Air Force Station lies a short way south. Chandigarh has a 3,170 m paved runway at 1,030 ft; haze is common on the plain in the dry season.",
+        "uk": "**Етап 7 — Форт Кангра, Бхакра й назад до Чандігарха.** Одразу на південь від аеропорту на пагорбі між річками Манджхі й Бангангою, на околиці міста Кангра, стоїть форт Кангра; британський гарнізон тримав його до землетрусу 4 квітня 1905 року, після якого фортеця лежить у руїнах. Далі маршрут перетинає невисокі пагорби Сівалік на південний схід до Сатледжу, де гребля Бхакра заввишки 226 м, завершена наприкінці 1963 року, стримує довге водосховище Гобінд-Сагар. Від греблі пагорби спадають до Пенджабської рівнини, і етап закінчується в Чандігарсі.\n\n*Навігація:* пройдіть над фортом Кангра, тоді тримайте на південний схід над Сіваліками до гребеня греблі на 5500 футах і знижуйтеся над рівниною до 3500 футів. Викликайте Чандігарх завчасно: це спільний аеродром цивільної авіації й Повітряних сил Індії, а трохи на південь лежить база Повітряних сил Амбала. Смуга Чандігарха — 3170 м із твердим покриттям на висоті 1030 футів; у сухий сезон над рівниною часто стоїть серпанок."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kushok_Bakula_Rimpochee_Airport",
+    "https://en.wikipedia.org/wiki/Thoise_Air_Force_Station",
+    "https://en.wikipedia.org/wiki/Kargil_Airport",
+    "https://en.wikipedia.org/wiki/Kargil",
+    "https://en.wikipedia.org/wiki/Kullu%E2%80%93Manali_Airport",
+    "https://en.wikipedia.org/wiki/Shimla_Airport",
+    "https://en.wikipedia.org/wiki/Kangra_Airport",
+    "https://en.wikipedia.org/wiki/Chandigarh_International_Airport",
+    "https://www.outlooktraveller.com/News/leh-in-the-summer-of-1948",
+    "https://en.wikipedia.org/wiki/Shimla",
+    "https://en.wikipedia.org/wiki/Kasauli",
+    "https://en.wikipedia.org/wiki/Pinjore_Gardens",
+    "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+    "https://en.wikipedia.org/wiki/Banjar,_India",
+    "https://en.wikipedia.org/wiki/Rohtang_Pass",
+    "https://en.wikipedia.org/wiki/Atal_Tunnel",
+    "https://en.wikipedia.org/wiki/Bara-lacha_la",
+    "https://en.wikipedia.org/wiki/Taglang_La",
+    "https://en.wikipedia.org/wiki/Leh_Palace",
+    "https://en.wikipedia.org/wiki/Khardung_La",
+    "https://en.wikipedia.org/wiki/Diskit_Monastery",
+    "https://en.wikipedia.org/wiki/Hunder",
+    "https://en.wikipedia.org/wiki/Alchi_Monastery",
+    "https://en.wikipedia.org/wiki/Lamayuru_Monastery",
+    "https://en.wikipedia.org/wiki/Mulbekh_Monastery",
+    "https://en.wikipedia.org/wiki/Suru_Valley",
+    "https://en.wikipedia.org/wiki/Parkachik_Glacier",
+    "https://en.wikipedia.org/wiki/Nun_Kun",
+    "https://en.wikipedia.org/wiki/Rangdum",
+    "https://en.wikipedia.org/wiki/Pensi_La",
+    "https://en.wikipedia.org/wiki/Padum",
+    "https://en.wikipedia.org/wiki/Saach_Pass",
+    "https://en.wikipedia.org/wiki/Chamba,_Himachal_Pradesh",
+    "https://en.wikipedia.org/wiki/McLeod_Ganj",
+    "https://en.wikipedia.org/wiki/Kangra_Fort",
+    "https://en.wikipedia.org/wiki/Bhakra_Dam"
+  ]
+}

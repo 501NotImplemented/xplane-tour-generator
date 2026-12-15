@@ -1,0 +1,156 @@
+{
+  "id": "world-vfr-nordic-music",
+  "countries": ["FI"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Nordic music: Sibelius country in southern Finland",
+    "uk": "Північна музика: край Сібеліуса на півдні Фінляндії"
+  },
+  "summary": {
+    "en": "Five legs from Helsinki-Malmi through the places of Jean Sibelius: Porvoo and Loviisa on the Gulf of Finland, Sibelius Hall in Lahti, Hämeenlinna where he was born, the lakes towards Tampere, and Ainola at Järvenpää.",
+    "uk": "П'ять етапів від Гельсінкі-Мальмі місцями Яна Сібеліуса: Порвоо й Ловііса на Фінській затоці, Зала Сібеліуса в Лахті, Гяменлінна, де він народився, озера в напрямку Тампере та Айнола в Ярвенпяя."
+  },
+  "story": {
+    "en": "Jean Sibelius, born in Hämeenlinna in 1865, is the composer most closely tied to Finland, and the places of his life are packed into the south of the country, within a few hours' flying time of Helsinki. This tour follows them in a loop from Helsinki-Malmi, the capital's older airport, which was Helsinki's main airport until Vantaa took over around the 1952 Olympic Games.\n\nThe first leg goes east along the Gulf of Finland past Porvoo, with its medieval cathedral and wooden old town, to Loviisa, where Sibelius spent his boyhood summers and which he later remembered as a place of sun and happiness. From the grass strip at Kymi the route turns inland to Lahti and Sibelius Hall, a concert house of glued laminated timber that opened in 2000 on the Vesijärvi shore.\n\nThe third leg follows the Häme lake chain west to Hämeenlinna, where Sibelius was born and went to school and where the medieval Häme Castle stands on the water. It continues over Lake Vanajavesi to Tampere, a city built on the isthmus between two lakes. A fourth leg returns through the lakes of Pirkanmaa to Räyskälä, a field used for gliding and parachuting. The tour ends at Ainola, the house Lars Sonck designed beside Lake Tuusula in Järvenpää. Sibelius and his family moved there in September 1904, and he lived there until his death in 1957.\n\nThe companion composer of the Nordic theme is Edvard Grieg, born in Bergen in 1843. Norway and Finland are separated by Sweden and the Gulf of Bothnia, and no continuous route of light-aircraft legs links them, so the Norwegian half is left out of this tour and Grieg appears here only in the story.\n\nSouthern Finland is flat, forested and full of water, with few landmarks between the lakes, so keep track of your position. Helsinki's Vantaa and Tampere-Pirkkala have control zones, and restricted areas near the coast and the eastern border need checking in the AIP before departure.",
+    "uk": "Ян Сібеліус, який народився в Гяменлінні 1865 року, — композитор, найтісніше пов'язаний із Фінляндією, а місця його життя сконцентровані на півдні країни, за кілька годин польоту від Гельсінкі. Цей тур веде ними колом від Гельсінкі-Мальмі — старішого аеропорту столиці, який був головним аеропортом Гельсінкі, доки його не змінив Вантаа близько Олімпійських ігор 1952 року.\n\nПерший етап іде на схід уздовж Фінської затоки повз Порвоо з його середньовічним собором і дерев'яним старим містом до Ловііси, де Сібеліус проводив літо ще хлопцем і яку згодом згадував як місце сонця й щастя. З аеродрому Кімі маршрут повертає вглиб суходолу до Лахті та Зали Сібеліуса — концертного будинку з клеєної деревини, відкритого 2000 року на березі озера Весіярві.\n\nТретій етап іде ланцюгом озер Гяме на захід до Гяменлінни, де Сібеліус народився й навчався і де на воді стоїть середньовічний замок Гяме. Далі маршрут веде над озером Ванаявесі до Тампере — міста на перешийку між двома озерами. Четвертий етап повертає крізь озера Пірканмаа до Рюйскяля — поля для планеризму та парашутного спорту. Тур завершується в Айнолі — будинку, який Ларс Сонк спроєктував на березі озера Туусула в Ярвенпяя. Сібеліус із родиною оселився там у вересні 1904 року й жив до смерті 1957 року.\n\nДругий композитор північної теми — Едвард Григ, який народився в Бергені 1843 року. Норвегію й Фінляндію розділяють Швеція та Ботнічна затока, і безперервного маршруту з етапів для легкого літака між ними немає, тому норвезьку половину з цього туру прибрано, а Григ з'являється лише в історії.\n\nПівдень Фінляндії рівний, лісистий і сповнений води, між озерами мало орієнтирів, тож стежте за своїм положенням. У Гельсінкі-Вантаа й Тампере-Пірккала є контрольовані зони, а обмежені зони біля узбережжя та східного кордону слід перевірити за AIP перед вильотом."
+  },
+  "legs": [
+    {
+      "from": "EFHF",
+      "to": "EFKY",
+      "via": [
+        {
+          "name": {
+            "en": "Porvoo Cathedral",
+            "uk": "Кафедральний собор Порвоо"
+          },
+          "lat": 60.3972,
+          "lon": 25.6578,
+          "q": "Q1236616"
+        },
+        {
+          "name": {
+            "en": "Loviisa old town",
+            "uk": "Старе місто Ловііси"
+          },
+          "lat": 60.4566,
+          "lon": 26.2245
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Porvoo and Loviisa.** From Helsinki-Malmi the route leaves the capital's controlled airspace to the east and follows the Gulf of Finland coast. The first landmark is Porvoo, where the medieval cathedral stands above the river and the old wooden town; the Diet of Finland met in the cathedral in 1809. Further east lies Loviisa, founded in 1745 as Lovisa. Jean Sibelius spent summers there as a boy, and wrote later that Loviisa meant sun and happiness to him. The leg ends at Kymi, an airfield inland from the coast.\n\n*Navigation:* leave Malmi to the east under the Helsinki control rules, then keep the coast on your right to Porvoo cathedral and on to Loviisa. Cruise 1,500–2,000 ft, no lower over the towns. Check the AIP for restricted areas near Loviisa and eastwards before you go. Kymi has a 1,380 m unpaved runway; confirm its condition before landing.",
+        "uk": "**Етап 1 — Порвоо і Ловііса.** З Гельсінкі-Мальмі маршрут виходить зі столичного контрольованого простору на схід і йде вздовж узбережжя Фінської затоки. Перший орієнтир — Порвоо, де середньовічний собор стоїть над річкою та старим дерев'яним містом; у цьому соборі 1809 року збирався фінський сейм. Далі на схід лежить Ловііса, заснована 1745 року як Ловіса. Ян Сібеліус проводив там літо ще хлопцем і згодом писав, що Ловііса для нього — сонце й щастя. Етап закінчується в Кімі, на аеродромі в глибині суходолу.\n\n*Навігація:* вилетіть з Мальмі на схід за правилами гельсінського контрольованого простору, далі тримайте узбережжя праворуч до собору в Порвоо і до Ловііси. Висота 1500–2000 футів, над містами не нижче. Перед польотом перевірте за AIP обмежені зони біля Ловііси та на схід від неї. У Кімі смуга 1380 м без твердого покриття; перевірте її стан перед посадкою."
+      }
+    },
+    {
+      "from": "EFKY",
+      "to": "EFLA",
+      "via": [
+        {
+          "name": {
+            "en": "Sibelius Hall, Lahti",
+            "uk": "Зала Сібеліуса, Лахті"
+          },
+          "lat": 60.995,
+          "lon": 25.6511
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — to Lahti and Sibelius Hall.** From Kymi the route turns north-west across forest and lake country to Lahti, a town at the southern end of the Vesijärvi lake system. On the harbour shore stands Sibelius Hall, opened in 2000 and built largely of glued laminated timber; it is the home of the Lahti Symphony Orchestra. The hall was designed by Kimmo Lintula and Hannu Tikka. The airfield, Lahti-Vesivehmaa, lies a little to the north-east of the town.\n\n*Navigation:* fly north-west over unbroken forest with few landmarks; the lakes around Lahti appear well before the town. Pass the harbour and Sibelius Hall on the left of your track, then continue to the field. Cruise 2,000 ft. Lahti-Vesivehmaa has a 1,199 m paved runway; check for gliders and parachutists near the field.",
+        "uk": "**Етап 2 — до Лахті та Зали Сібеліуса.** З Кімі маршрут повертає на північний захід над лісами й озерним краєм до Лахті — міста на південному краю озерної системи Весіярві. На березі гавані стоїть Зала Сібеліуса: її відкрили 2000 року, і збудована вона здебільшого з клеєної деревини; тут працює Симфонічний оркестр Лахті. Залу спроєктували Кіммо Лінтула та Ханну Тікка. Аеродром Лахті-Весівехмаа лежить трохи північніше від міста.\n\n*Навігація:* летіть на північний захід над суцільним лісом із кількома орієнтирами; озера довкола Лахті видно задовго до міста. Пройдіть гавань і Залу Сібеліуса ліворуч від траси, далі до аеродрому. Висота 2000 футів. У Лахті-Весівехмаа смуга 1199 м із твердим покриттям; біля поля зважайте на планери й парашутистів."
+      }
+    },
+    {
+      "from": "EFLA",
+      "to": "EFTP",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Vesijärvi",
+            "uk": "Озеро Весіярві"
+          },
+          "lat": 61.0417,
+          "lon": 25.585,
+          "q": "Q1784076"
+        },
+        {
+          "name": {
+            "en": "Häme Castle, Hämeenlinna",
+            "uk": "Замок Гяме, Гяменлінна"
+          },
+          "lat": 61.0035,
+          "lon": 24.4598,
+          "q": "Q1012561"
+        },
+        {
+          "name": {
+            "en": "Lake Vanajavesi",
+            "uk": "Озеро Ванаявесі"
+          },
+          "lat": 61.1667,
+          "lon": 24.25,
+          "q": "Q2298076"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Vesijärvi, Hämeenlinna and on to Tampere.** The route runs west along Lake Vesijärvi into the Häme region, the lake district of southern Finland. Hämeenlinna lies on a lake shore with the medieval Häme Castle beside it. Jean Sibelius was born in the town on 8 December 1865 and went to school there. North-west of the town the long arms of Lake Vanajavesi lead on towards Tampere, which stands on the isthmus between lakes Näsijärvi and Pyhäjärvi. The leg ends at Tampere-Pirkkala, an airport with controlled airspace.\n\n*Navigation:* follow the lake chain west, passing the Häme Castle on its shore and Hämeenlinna on your left. Keep the lake Vanajavesi on your track, then turn west-north-west for Tampere. Cruise 2,000–2,500 ft. Tampere-Pirkkala has a 2,691 m paved runway and a control zone: obtain a clearance before entering.",
+        "uk": "**Етап 3 — Весіярві, Гяменлінна і далі до Тампере.** Маршрут іде на захід уздовж озера Весіярві в край Гяме — озерний район півдня Фінляндії. Гяменлінна лежить на березі озера, поруч із середньовічним замком Гяме. Ян Сібеліус народився в цьому місті 8 грудня 1865 року й там ходив до школи. На північний захід від міста довгі рукави озера Ванаявесі ведуть до Тампере, що стоїть на перешийку між озерами Нясіярві та Пюхяярві. Етап закінчується в Тампере-Пірккала — аеропорту з контрольованим простором.\n\n*Навігація:* тримайтеся ланцюга озер на захід, замок Гяме на березі й Гяменлінну лишайте ліворуч. Озеро Ванаявесі — на трасі, далі поверніть на захід-північний захід до Тампере. Висота 2000–2500 футів. У Тампере-Пірккала смуга 2691 м із твердим покриттям і контрольована зона: перед входом отримайте дозвіл."
+      }
+    },
+    {
+      "from": "EFTP",
+      "to": "EFRY",
+      "via": [
+        {
+          "name": {
+            "en": "Lake Roine",
+            "uk": "Озеро Роїне"
+          },
+          "lat": 61.405,
+          "lon": 24.0576,
+          "q": "Q887894"
+        },
+        {
+          "name": {
+            "en": "Lake Mallasvesi",
+            "uk": "Озеро Маллясвесі"
+          },
+          "lat": 61.3023,
+          "lon": 24.1513,
+          "q": "Q1800494"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the lakes of Pirkanmaa and Häme.** A quiet leg from Tampere back to the south-east. The route passes lakes Roine and Mallasvesi, part of the same water system as Vanajavesi that you crossed on the previous leg, and then runs over forest and farmland to Räyskälä near Loppi. Räyskälä is an airfield used for gliding and parachuting, and traffic can be busy in good weather.\n\n*Navigation:* leave the Tampere control zone to the east as cleared, pass Roine on your left and Mallasvesi on your track, then continue south-east over forest on a heading to Räyskälä. Cruise 2,000 ft. Räyskälä has a 1,266 m paved runway; listen out for gliders and parachute drops and join as published.",
+        "uk": "**Етап 4 — озера Пірканмаа й Гяме.** Спокійний етап із Тампере назад на південний схід. Маршрут проходить повз озера Роїне та Маллясвесі, частину тієї самої водної системи, що й Ванаявесі, яке ви перетинали на попередньому етапі, а далі йде над лісами й полями до Рюйскяля біля Лоппі. Рюйскяля — аеродром, який використовують для планеризму та парашутного спорту; за гарної погоди рух там буває жвавим.\n\n*Навігація:* вилетіть із зони Тампере на схід за дозволом диспетчера, озеро Роїне лишайте ліворуч, Маллясвесі — на трасі, далі на південний схід над лісом курсом на Рюйскяля. Висота 2000 футів. У Рюйскяля смуга 1266 м із твердим покриттям; слухайте ефір щодо планерів і десантування парашутистів і заходьте за опублікованою схемою."
+      }
+    },
+    {
+      "from": "EFRY",
+      "to": "EFHF",
+      "via": [
+        {
+          "name": {
+            "en": "Ainola, Järvenpää",
+            "uk": "Айнола, Ярвенпяя"
+          },
+          "lat": 60.4536,
+          "lon": 25.0872
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Ainola and back to Malmi.** The last leg heads south-east to Järvenpää, on Lake Tuusula, where the architect Lars Sonck designed Ainola for Jean Sibelius and his wife Aino. The family moved in in September 1904, and Sibelius died there on 20 September 1957. His wife lived in the house until 1969, and it is now a museum. Lake Tuusula lies just west of the house. From there it is a short run south to Helsinki-Malmi.\n\n*Navigation:* fly south-east over forest and farmland to Järvenpää and the lake shore, passing Ainola on your track at 1,500 ft or higher. Then continue south. Stay clear of Helsinki-Vantaa's control zone and call Malmi before entering its control zone. Malmi has a 1,338 m paved runway.",
+        "uk": "**Етап 5 — Айнола і назад до Мальмі.** Останній етап іде на південний схід до Ярвенпяя на озері Туусула, де архітектор Ларс Сонк спроєктував Айнолу для Яна Сібеліуса та його дружини Айно. Родина оселилася тут у вересні 1904 року, а Сібеліус помер у цьому домі 20 вересня 1957 року. Його дружина жила в будинку до 1969 року, нині там музей. Озеро Туусула лежить одразу на захід від садиби. Звідти — короткий перельот на південь до Гельсінкі-Мальмі.\n\n*Навігація:* летіть на південний схід над лісами й полями до Ярвенпяя й берега озера, проходячи Айнолу на трасі не нижче 1500 футів. Далі прямуйте на південь. Не заходьте в контрольовану зону Гельсінкі-Вантаа й викличте Мальмі перед входом у його зону. У Мальмі смуга 1338 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Sibelius",
+    "https://en.wikipedia.org/wiki/Ainola",
+    "https://en.wikipedia.org/wiki/Sibelius_Hall",
+    "https://en.wikipedia.org/wiki/Porvoo_Cathedral",
+    "https://en.wikipedia.org/wiki/H%C3%A4me_Castle"
+  ]
+}

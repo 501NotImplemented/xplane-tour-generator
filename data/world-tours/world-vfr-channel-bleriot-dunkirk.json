@@ -1,0 +1,252 @@
+{
+  "id": "world-vfr-channel-bleriot-dunkirk",
+  "countries": ["FR", "GB"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Channel: Blériot 1909 and Dunkirk 1940",
+    "uk": "Ла-Манш: Блеріо 1909 і Дюнкерк 1940"
+  },
+  "summary": {
+    "en": "Five legs in a loop over the Strait of Dover: from Calais across the water Blériot crossed in 1909 to Dover and Lydd, back to the Dunkirk beaches of Operation Dynamo, down the Côte d'Opale past Cap Blanc-Nez and Cap Gris-Nez to Le Touquet, around the Bay of the Somme to Abbeville and home over Montreuil.",
+    "uk": "П'ять етапів колом над Дуврською протокою: від Кале через воду, яку 1909 року перетнув Блеріо, до Дувра й Лідда, назад до дюнкеркських пляжів операції «Динамо», вздовж Опалового узбережжя повз мис Бланне та мис Гріне до Ле-Туке, навколо затоки Сомма до Абвіля і додому над Монтреєм."
+  },
+  "story": {
+    "en": "The Strait of Dover is the narrowest part of the English Channel: from Cap Gris-Nez to the cliffs near Dover it is about 20 nautical miles. This tour flies the strait and the coasts on both sides, and follows two episodes of its aviation and wartime history. It is a sightseeing route and is not connected with any museum or event.\n\nOn 25 July 1909 Louis Blériot took off from the fields at Les Baraques near Sangatte, west of Calais, in his Blériot XI monoplane with a 25 hp Anzani engine. He crossed the Channel in about 37 minutes and landed in the Northfall Meadow beside Dover Castle, winning the prize offered by the Daily Mail for the first flight across the water. The route starts at Calais, takes this line to Dover, passes the cliff-top memorial of the Battle of Britain at Capel-le-Ferne and ends at Lydd, near the shingle headland of Dungeness.\n\nThe second leg returns across the strait in the opposite direction to the beaches of Dunkirk. Between 26 May and 4 June 1940 Operation Dynamo brought more than 330,000 Allied soldiers off the harbour mole and the beaches between Dunkirk and Bray-Dunes, in warships and in hundreds of small civilian boats. The operation was directed from the tunnels beneath Dover Castle.\n\nFrom Dunkirk the route follows the sandy coast west past the Gravelines power station and Calais lighthouse to the chalk headlands of Cap Blanc-Nez and Cap Gris-Nez, and on to Boulogne and Le Touquet. The next leg turns around the bay of the Somme, one of the largest estuaries on the coast of northern France, past Le Crotoy and Saint-Valery-sur-Somme to Abbeville. The last leg climbs inland over the hills of the Artois to the ramparts of Montreuil-sur-Mer and returns to Calais.\n\nIn real flying a Channel crossing needs a flight plan and customs and immigration notification, and it passes between the French and British flight information regions. Keep to the coastal strip, check the charts for the controlled airspace around Lille and London inland, and watch the status of the military ranges at Lydd and Hythe.",
+    "uk": "Дуврська протока — найвужча частина Ла-Маншу: від мису Гріне до круч біля Дувра близько 20 морських миль. Цей тур перелітає протоку та береги по обидва боки і стежить за двома епізодами її авіаційної й воєнної історії. Це оглядовий маршрут, не пов'язаний із жодним музеєм чи подією.\n\n25 липня 1909 року Луї Блеріо злетів з полів Ле-Барак поблизу Сангатта, на захід від Кале, на моноплані Blériot XI з мотором Anzani потужністю 25 к. с. Він перетнув Ла-Манш приблизно за 37 хвилин і приземлився на лузі Нортфол біля Дуврського замку, вигравши приз газети Daily Mail за перший переліт через протоку. Маршрут починається в Кале, повторює цю лінію до Дувра, минає меморіал Битви за Британію на кручах Капел-ле-Ферн і закінчується в Лідді біля галькового мису Данджнесс.\n\nДругий етап повертається через протоку в зворотному напрямку до пляжів Дюнкерка. З 26 травня по 4 червня 1940 року операція «Динамо» вивезла понад 330 тисяч солдатів союзних армій із портового мола й пляжів між Дюнкерком і Бре-Дюн — на військових кораблях і сотнях малих цивільних суден. Операцією керували з тунелів під Дуврським замком.\n\nВід Дюнкерка маршрут іде піщаним узбережжям на захід повз атомну станцію Гравлін і маяк Кале до крейдяних мисів Бланне та Гріне, а далі до Булоні й Ле-Туке. Наступний етап огинає затоку Сомма — одне з найбільших гирл на узбережжі півночі Франції — повз Ле-Кротуа і Сен-Валері-сюр-Сомм до Абвіля. Останній етап піднімається вглиб суходолу над пагорбами Артуа до мурів Монтрея-сюр-Мер і повертається до Кале.\n\nУ реальних польотах для перетину Ла-Маншу потрібні план польоту та повідомлення митниці й імміграційної служби, а маршрут проходить між французьким і британським районами польотної інформації. Тримайтеся прибережної смуги, дивіться на картах контрольований простір довкола Ліля й Лондона вглибині суходолу та стежте за статусом військових полігонів у Лідді й Гайті."
+  },
+  "legs": [
+    {
+      "from": "LFAC",
+      "to": "EGMD",
+      "via": [
+        {
+          "name": {
+            "en": "Les Baraques, Sangatte (Blériot's take-off site)",
+            "uk": "Ле-Барак, Сангатт (місце зльоту Блеріо)"
+          },
+          "lat": 50.946,
+          "lon": 1.753
+        },
+        {
+          "name": {
+            "en": "Northfall Meadow, Dover (Blériot memorial)",
+            "uk": "Луг Нортфол, Дувр (меморіал Блеріо)"
+          },
+          "lat": 51.1315,
+          "lon": 1.33
+        },
+        {
+          "name": {
+            "en": "Dover Castle",
+            "uk": "Дуврський замок"
+          },
+          "lat": 51.1279,
+          "lon": 1.3134
+        },
+        {
+          "name": {
+            "en": "Battle of Britain Memorial, Capel-le-Ferne",
+            "uk": "Меморіал Битви за Британію, Капел-ле-Ферн"
+          },
+          "lat": 51.1025,
+          "lon": 1.242
+        },
+        {
+          "name": {
+            "en": "Lympne Castle",
+            "uk": "Замок Лімпн"
+          },
+          "lat": 51.0722,
+          "lon": 1.0236,
+          "q": "Q421395"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Calais, the strait and Dover.** From Calais Marck the route heads west to Les Baraques near Sangatte, the fields from which Louis Blériot took off on 25 July 1909 at about dawn. It then follows his line over the narrowest part of the strait, some 20 NM of water, to the white cliffs of Dover. Blériot came down in the Northfall Meadow beside Dover Castle, where a stone outline of his monoplane marks the spot. The castle stands on the hill above the town and its harbour. West of Dover the cliff path leads to Capel-le-Ferne and the memorial to the pilots of the Battle of Britain in 1940, with a statue of a seated airman on the cliff top. The route then follows the coast to Lympne Castle above Romney Marsh and goes on to Lydd, with the shingle point of Dungeness just to the south.\n\n*Navigation:* climb out west along the coast to Les Baraques, then take a heading of about 330° across the strait to Dover Castle. Cruise 3,000 ft over the water and keep the cliffs on your left to Capel-le-Ferne, then turn south-west over Lympne and the marsh to Lydd. Carry life jackets. Lydd has a 1,502 m paved runway; the military ranges of Lydd and Hythe lie along this coast, so check their status before flying.",
+        "uk": "**Етап 1 — Кале, протока і Дувр.** З Кале-Марк маршрут іде на захід до Ле-Барак біля Сангатта — полів, з яких Луї Блеріо злетів 25 липня 1909 року на світанку. Далі він повторює його лінію над найвужчою частиною протоки, десь 20 морських миль води, до білих круч Дувра. Блеріо приземлився на лузі Нортфол біля Дуврського замку, де кам'яний контур його моноплана позначає це місце. Замок стоїть на пагорбі над містом і гаванню. На захід від Дувра стежка над кручами веде до Капел-ле-Ферн і меморіалу льотчикам Битви за Британію 1940 року — зі статуєю льотчика, що сидить на краю кручі. Далі маршрут іде вздовж узбережжя до замку Лімпн над болотистою рівниною Ромні-Марш і до Лідда, а галькова коса Данджнесс лежить трохи на південь.\n\n*Навігація:* набирайте висоту вздовж узбережжя на захід до Ле-Барак, тоді візьміть курс близько 330° через протоку до Дуврського замку. Над водою 3000 футів; тримайте кручі ліворуч до Капел-ле-Ферн, а тоді поверніть на південний захід над Лімпном і болотами до Лідда. Майте рятувальні жилети. У Лідді смуга 1502 м із твердим покриттям; уздовж цього узбережжя лежать військові полігони Лідд і Гайт, тож перед польотом перевірте їхній статус."
+      }
+    },
+    {
+      "from": "EGMD",
+      "to": "LFAK",
+      "via": [
+        {
+          "name": {
+            "en": "Folkestone harbour",
+            "uk": "Гавань Фолкстона"
+          },
+          "lat": 51.0786,
+          "lon": 1.1853
+        },
+        {
+          "name": {
+            "en": "Dover harbour",
+            "uk": "Гавань Дувра"
+          },
+          "lat": 51.1215,
+          "lon": 1.314
+        },
+        {
+          "name": {
+            "en": "Dunkirk, harbour and East Mole",
+            "uk": "Дюнкерк, гавань і Східний мол"
+          },
+          "lat": 51.0537,
+          "lon": 2.3606
+        },
+        {
+          "name": {
+            "en": "Malo-les-Bains beach",
+            "uk": "Пляж Мало-ле-Бен"
+          },
+          "lat": 51.0572,
+          "lon": 2.4033
+        },
+        {
+          "name": {
+            "en": "Bray-Dunes",
+            "uk": "Бре-Дюн"
+          },
+          "lat": 51.0775,
+          "lon": 2.5177
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Dover to the Dunkirk beaches.** From Lydd the route follows the coast north-east past Folkestone, where the harbour arm still reaches out from the foot of the cliffs, to the harbour of Dover. In May 1940 the ships of Operation Dynamo sailed from here and from Ramsgate and Margate towards France; the operation was planned in the tunnels under Dover Castle. From Dover the route crosses the eastern end of the strait to Dunkirk, about 40 NM of open water. Between 26 May and 4 June more than 330,000 men were taken off the East Mole and the wide sandy beaches of Malo-les-Bains, Zuydcoote and Bray-Dunes by warships and hundreds of small civilian boats. Today these beaches are a seaside resort with a long sea wall, a harbour and a line of dunes behind.\n\n*Navigation:* from Lydd climb north-east along the coast to Folkestone and Dover, then take a heading of about 070° across the water to the harbour of Dunkirk. Cruise 3,000 ft over the strait with life jackets. Follow the beach east past Malo-les-Bains to Bray-Dunes. Dunkerque Les Moëres has a 638 m unpaved runway surrounded by flat farmland; keep the Belgian border to the east, a few miles away, and avoid the harbour area at low level.",
+        "uk": "**Етап 2 — Від Дувра до дюнкеркських пляжів.** З Лідда маршрут іде вздовж узбережжя на північний схід повз Фолкстон, де від підніжжя круч і досі виступає рука гавані, до гавані Дувра. У травні 1940 року кораблі операції «Динамо» виходили звідси, з Рамсгейта й Марґейта до Франції; операцію планували в тунелях під Дуврським замком. З Дувра маршрут перетинає східну частину протоки до Дюнкерка — близько 40 морських миль відкритої води. З 26 травня по 4 червня понад 330 тисяч людей забрали зі Східного мола та широких піщаних пляжів Мало-ле-Бен, Зюйдкот і Бре-Дюн військовими кораблями та сотнями малих цивільних суден. Сьогодні це пляжі курорту з довгою набережною, гаванню й смугою дюн позаду.\n\n*Навігація:* з Лідда набирайте висоту вздовж узбережжя на північний схід до Фолкстона й Дувра, тоді візьміть курс близько 070° через воду до гавані Дюнкерка. Над протокою 3000 футів, з рятувальними жилетами. Далі вздовж пляжу на схід повз Мало-ле-Бен до Бре-Дюн. У Дюнкерк-Ле-Муер смуга 638 м без твердого покриття на пласкій фермерській рівнині; бельгійський кордон за кілька миль на сході, а над гаванню на малій висоті не літайте."
+      }
+    },
+    {
+      "from": "LFAK",
+      "to": "LFAT",
+      "via": [
+        {
+          "name": {
+            "en": "Gravelines Nuclear Power Station",
+            "uk": "АЕС Гравлін"
+          },
+          "lat": 51.0136,
+          "lon": 2.1361,
+          "q": "Q1739407"
+        },
+        {
+          "name": {
+            "en": "Calais Lighthouse",
+            "uk": "Маяк Кале"
+          },
+          "lat": 50.9613,
+          "lon": 1.8537,
+          "q": "Q2839983"
+        },
+        {
+          "name": {
+            "en": "Cap Blanc-Nez",
+            "uk": "Мис Бланне"
+          },
+          "lat": 50.9264,
+          "lon": 1.7144
+        },
+        {
+          "name": {
+            "en": "Cap Gris-Nez",
+            "uk": "Мис Гріне"
+          },
+          "lat": 50.8686,
+          "lon": 1.5842
+        },
+        {
+          "name": {
+            "en": "Boulogne-sur-Mer",
+            "uk": "Булонь-сюр-Мер"
+          },
+          "lat": 50.7264,
+          "lon": 1.6147
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Côte d'Opale.** From the dunes of Dunkirk the route follows the coast west and south-west. The reactor buildings of the Gravelines power station stand on the flat shore, a landmark for the whole of this stretch, and Calais lies beyond with its lighthouse and ferry port. Beyond Calais the coast rises into the chalk headland of Cap Blanc-Nez, with a monument to the Dover Patrol of the First World War on its top, and to the rounded Cap Gris-Nez, the point of France nearest to England. Concrete gun emplacements from 1940–44 still stand along the cliff tops. The route then runs down past Wimereux to Boulogne-sur-Mer, where the old walled town rises above the harbour, and across the sandy bay of the Canche to Le Touquet.\n\n*Navigation:* keep the beach on your right and follow the coast all the way. Cruise 2,000 ft; stay over the water or the beach at Calais and Boulogne and keep at least 1,500 ft over the towns. Cap Gris-Nez is a good point to see the English coast on a clear day. Le Touquet Côte d'Opale has a 1,846 m paved runway and the resort's pine woods south of the field; expect sea breeze in the afternoon.",
+        "uk": "**Етап 3 — Опалове узбережжя.** Від дюн Дюнкерка маршрут іде на захід і південний захід уздовж узбережжя. На пласкому березі стоять реакторні будівлі станції Гравлін — орієнтир на всій цій ділянці, а за ним лежить Кале з маяком і поромним портом. За Кале берег здіймається крейдяним мисом Бланне з пам'ятником Дуврському патрулю часів Першої світової війни на вершині, а далі — заокругленим мисом Гріне, точкою Франції, найближчою до Англії. Бетонні гарматні позиції 1940–1944 років і досі стоять на верхівках круч. Далі маршрут спускається повз Вімеро до Булоні-сюр-Мер, де старе місто за мурами здіймається над гаванню, і над піщаною затокою Кансь до Ле-Туке.\n\n*Навігація:* тримайте пляж праворуч і йдіть уздовж узбережжя до кінця. Крейсерська висота 2000 футів; над Кале й Булонню тримайтеся над водою чи пляжем, над містами — не нижче 1500 футів. Мис Гріне — зручне місце, щоб за ясної погоди побачити англійський берег. У Ле-Туке Кот-д'Опаль смуга 1846 м із твердим покриттям, на південь від поля сосновий ліс курорту; по обіді чекайте бризу."
+      }
+    },
+    {
+      "from": "LFAT",
+      "to": "LFOI",
+      "via": [
+        {
+          "name": {
+            "en": "Berck-sur-Mer beach",
+            "uk": "Пляж Берк-сюр-Мер"
+          },
+          "lat": 50.4,
+          "lon": 1.56
+        },
+        {
+          "name": {
+            "en": "Pointe du Hourdel",
+            "uk": "Мис Урдель"
+          },
+          "lat": 50.2146,
+          "lon": 1.5694
+        },
+        {
+          "name": {
+            "en": "Le Crotoy",
+            "uk": "Ле-Кротуа"
+          },
+          "lat": 50.2167,
+          "lon": 1.6217
+        },
+        {
+          "name": {
+            "en": "Saint-Valery-sur-Somme",
+            "uk": "Сен-Валері-сюр-Сомм"
+          },
+          "lat": 50.1833,
+          "lon": 1.6333
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Bay of the Somme.** South of Le Touquet the coast is a long, straight beach past Berck-sur-Mer, with the shallow estuary of the Authie behind it. Then it opens into the Bay of the Somme, one of the largest estuaries on the French Channel coast, a wide expanse of sand, salt marsh and channels that is almost dry at low tide and is a haunt of seals and birds. The route goes round the bay from the sandy spit of Pointe du Hourdel at its northern mouth to Le Crotoy on the north shore and Saint-Valery-sur-Somme, a small port on the hill above the river, from which William of Normandy's fleet sailed for England in 1066. The Somme then leads inland to Abbeville.\n\n*Navigation:* follow the beach south to Berck, then fly out over the sand banks of the bay to Hourdel and turn east along the north shore to Le Crotoy and Saint-Valery. Cruise 1,500 ft; watch for birds and for bright, low sun on the water. From Saint-Valery follow the river south-east to Abbeville. The field has a 1,251 m paved runway on the plain north of the town.",
+        "uk": "**Етап 4 — Затока Сомма.** На південь від Ле-Туке узбережжя — довгий прямий пляж повз Берк-сюр-Мер, а за ним мілке гирло Отрі. Тоді воно відкривається в затоку Сомма — одне з найбільших гирл на французькому узбережжі Ла-Маншу: широкий простір піску, солончаків і проток, що за відпливу майже висихає і де живуть тюлені й птахи. Маршрут огинає затоку від піщаної коси Пуент-дю-Урдель на північному гирлі до Ле-Кротуа на північному березі та Сен-Валері-сюр-Сомм, невеликого порту на пагорбі над річкою, звідки 1066 року вирушив до Англії флот Вільгельма Нормандського. Далі Сомма веде вглиб суходолу до Абвіля.\n\n*Навігація:* летіть уздовж пляжу на південь до Берка, тоді над піщаними мілинами затоки до Урделя й поверніть на схід уздовж північного берега до Ле-Кротуа та Сен-Валері. Крейсерська висота 1500 футів; стережіться птахів і яскравого низького сонця на воді. Від Сен-Валері вздовж річки на південний схід до Абвіля. На аеродромі смуга 1251 м із твердим покриттям на рівнині на північ від міста."
+      }
+    },
+    {
+      "from": "LFOI",
+      "to": "LFAC",
+      "via": [
+        {
+          "name": {
+            "en": "Montreuil-sur-Mer",
+            "uk": "Монтрей-сюр-Мер"
+          },
+          "lat": 50.4635,
+          "lon": 1.7625
+        },
+        {
+          "name": {
+            "en": "Desvres",
+            "uk": "Девр"
+          },
+          "lat": 50.668,
+          "lon": 1.832
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Montreuil and the hills of the Boulonnais.** The last leg climbs from the Somme valley north over the rolling farmland of the Artois to Montreuil-sur-Mer, a small walled town on a hill above the Canche. Its ramparts and citadel overlook the valley, and in the First World War it was the seat of the British Expeditionary Force's headquarters. The route then crosses the wooded hills of the Boulonnais past Desvres, a town known for its pottery, and drops to the flat coastal plain around Calais. The tour ends where it began, at Calais Marck.\n\n*Navigation:* leave Abbeville to the north and follow the Canche valley to Montreuil, then fly north past Desvres, keeping the high ground of the Boulonnais to the west. Cruise 2,500 ft and keep at least 1,500 ft over Montreuil. Descend on the Calais plain, where the sea wind can be strong. Calais Marck has a 1,531 m paved runway; stay clear of the ferry port and the lighthouse area to the north-west.",
+        "uk": "**Етап 5 — Монтрей і пагорби Булоне.** Останній етап піднімається з долини Сомми на північ над хвилястими полями Артуа до Монтрея-сюр-Мер, невеликого міста за мурами на пагорбі над Кансем. Його вали та цитадель панують над долиною, а за Першої світової війни тут розміщувався штаб Британського експедиційного корпусу. Далі маршрут перетинає лісисті пагорби Булоне повз Девр, відомий гончарним промислом, і знижується на пласку прибережну рівнину довкола Кале. Тур завершується там, де почався, — у Кале-Марк.\n\n*Навігація:* вилітайте з Абвіля на північ, йдіть уздовж долини Кансь до Монтрея, а тоді на північ повз Девр, тримаючи високу місцевість Булоне на заході. Крейсерська висота 2500 футів; над Монтреєм не нижче 1500 футів. Знижуйтеся на рівнині біля Кале, де морський вітер буває сильним. У Кале-Марк смуга 1531 м із твердим покриттям; тримайтеся осторонь поромного порту й району маяка на північному заході."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+    "https://en.wikipedia.org/wiki/Bl%C3%A9riot_XI",
+    "https://en.wikipedia.org/wiki/Operation_Dynamo",
+    "https://en.wikipedia.org/wiki/Dover_Castle",
+    "https://en.wikipedia.org/wiki/Battle_of_Britain_Memorial",
+    "https://en.wikipedia.org/wiki/Cap_Blanc-Nez",
+    "https://en.wikipedia.org/wiki/Baie_de_Somme",
+    "https://en.wikipedia.org/wiki/Montreuil-sur-Mer"
+  ]
+}

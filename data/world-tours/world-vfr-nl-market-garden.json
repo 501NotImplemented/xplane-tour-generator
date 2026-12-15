@@ -1,0 +1,219 @@
+{
+  "id": "world-vfr-nl-market-garden",
+  "countries": ["BE", "NL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Market Garden 1944: From Joe's Bridge to Arnhem",
+    "uk": "«Маркет Гарден» 1944: від мосту Джо до Арнема"
+  },
+  "summary": {
+    "en": "Five legs along the corridor of Operation Market Garden: from Balen in Belgium over Joe's Bridge, Eindhoven, Son and Veghel, across the Maas at Grave, the Waal at Nijmegen and the Rhine at Arnhem to Oosterbeek, then back past Ginkel Heath, Driel and Overloon to Best and Breda.",
+    "uk": "П'ять етапів коридором операції «Маркет Гарден»: від Балена в Бельгії через міст Джо, Ейндговен, Сон і Вегел, через Маас біля Граве, Ваал у Неймегені й Рейн в Арнемі до Остербека, а тоді назад повз пустище Гінкел, Дріл і Оверлон до Беста й Бреди."
+  },
+  "story": {
+    "en": "Operation Market Garden began on 17 September 1944. Airborne troops were to seize the bridges over the canals and rivers of the southern Netherlands: the US 101st Airborne Division between Eindhoven and Veghel, the US 82nd at Grave and Nijmegen, and the British 1st Airborne Division, later joined by the Polish 1st Independent Parachute Brigade, at Arnhem. The tanks of the British XXX Corps were to link them up along a single road. This tour flies that corridor from the Belgian start line to the Rhine and back south. It is not connected with any museum or commemoration.\n\nThe first leg starts at Balen in Belgium and crosses Joe's Bridge at Lommel, taken by the Irish Guards on 10 September, from where XXX Corps attacked on the afternoon of the 17th. It follows the road north through Valkenswaard and Eindhoven to Son, where the canal bridge was blown as the paratroopers reached it, and Veghel. The second leg crosses the Maas at Grave and the Waal at Nijmegen, where men of the 82nd crossed the river in boats on 20 September and the bridge fell the same evening. It reaches the Rhine bridge at Arnhem, held at its northern end by Lieutenant-Colonel John Frost's force for some four days, and Oosterbeek, where the division made its last stand.\n\nThe third leg passes the heath at Ginkel, where the 4th Parachute Brigade dropped on 18 September, and the Polish drop zone at Driel. The fourth runs south to Overloon, fought over in October 1944, and the last passes Best and ends at Breda, liberated by the Polish 1st Armoured Division on 29 October 1944.\n\nIn the night of 25 to 26 September about 2,400 men, most of them from the 1st Airborne Division, were brought back across the Rhine; most of the rest of the division had been killed, wounded or taken prisoner.\n\nThe military control zones of Kleine Brogel, Eindhoven, Volkel, Deelen and Gilze-Rijen lie on or beside the route: ask for transits early and check NOTAMs, above all during the September commemorations.",
+    "uk": "Операція «Маркет Гарден» почалася 17 вересня 1944 року. Союзні повітрянодесантні війська мали захопити ланцюжок мостів через канали й річки півдня Нідерландів: американська 101-ша повітрянодесантна дивізія — між Ейндговеном і Вегелом, американська 82-га — біля Граве й Неймегена, а британська 1-ша повітрянодесантна дивізія, до якої згодом приєдналася польська 1-ша окрема парашутна бригада, — в Арнемі на Нижньому Рейні. Танки британського 30-го корпусу мали прорватися на північ єдиною дорогою й з'єднатися з ними. Цей тур проходить тим коридором на легкомоторному літаку — від вихідного рубежу в Бельгії до Рейну й назад на південь. Це оглядовий маршрут, не пов'язаний із жодним музеєм чи вшануванням.\n\nПерший етап починається в Балені в Бельгії й перетинає міст Джо в Ломмелі, який ірландські гвардійці захопили 10 вересня і звідки 30-й корпус пішов у наступ пополудні 17-го. Далі він іде дорогою на північ через Валкенсвард та Ейндговен до Сона, де міст через канал висадили в повітря, щойно до нього підійшли десантники, і до Вегела. Другий етап перетинає Маас біля Граве та Ваал у Неймегені, де 20 вересня бійці 82-ї дивізії переправилися через річку на човнах, а міст узяли того ж вечора. Він доходить до мосту через Рейн в Арнемі, північний край якого загін підполковника Джона Фроста утримував близько чотирьох днів, і до Остербека, де дивізія тримала останню оборону.\n\nТретій етап минає пустище Гінкел, куди 18 вересня висадилася 4-та парашутна бригада, і польську зону висадки біля Дріла. Четвертий іде на південь до Оверлона, за який у жовтні 1944 року точилися запеклі бої, а останній минає Бест і закінчується в Бреді, яку 29 жовтня 1944 року звільнила польська 1-ша бронетанкова дивізія.\n\nУ ніч з 25 на 26 вересня через Рейн назад переправили близько 2400 вояків, здебільшого з 1-ї повітрянодесантної дивізії; більшість решти дивізії загинули, були поранені або потрапили в полон.\n\nВійськові диспетчерські зони Клейне-Брогел, Ейндговена, Фолкела, Делена й Гілзе-Рейена лежать на маршруті або поруч: просіть дозвіл на транзит заздалегідь і перевіряйте NOTAM, особливо під час вересневих вшанувань."
+  },
+  "legs": [
+    {
+      "from": "EBKH",
+      "to": "EHNR",
+      "via": [
+        {
+          "name": {
+            "en": "Joe's Bridge, Lommel",
+            "uk": "Міст Джо, Ломмел"
+          },
+          "lat": 51.2391,
+          "lon": 5.3787
+        },
+        {
+          "name": {
+            "en": "Valkenswaard",
+            "uk": "Валкенсвард"
+          },
+          "lat": 51.351,
+          "lon": 5.461
+        },
+        {
+          "name": {
+            "en": "Eindhoven",
+            "uk": "Ейндговен"
+          },
+          "lat": 51.4385,
+          "lon": 5.4787
+        },
+        {
+          "name": {
+            "en": "Wilhelmina Canal bridge, Son",
+            "uk": "Міст через канал Вільгельміни, Сон"
+          },
+          "lat": 51.506,
+          "lon": 5.494
+        },
+        {
+          "name": {
+            "en": "Veghel",
+            "uk": "Вегел"
+          },
+          "lat": 51.6176,
+          "lon": 5.544
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Joe's Bridge, Eindhoven, Son and Veghel.** From the grass field at Balen the route runs east over heath and pine woods to the Bocholt–Herentals Canal at Lommel. The bridge there, captured by the Irish Guards on 10 September 1944 and named Joe's Bridge after their commander, Lieutenant-Colonel J.O.E. Vandeleur, was the start line of XXX Corps on 17 September. The route then follows the road north across the border to Valkenswaard, where the leading tanks stopped for the first night, and over Eindhoven, liberated the next day. North of the city it crosses the Wilhelmina Canal at Son, whose bridge was blown as the 101st Airborne reached it; British engineers put a Bailey bridge across overnight from 18 to 19 September. The leg ends past the canal and river bridges of Veghel, taken by the 501st Parachute Infantry on the first day.\n\n*Navigation:* follow the canal east to Joe's Bridge, then the N69 north over Valkenswaard and Eindhoven, and the road on to Son and Veghel. Cruise 1,500 ft below the overlying airspace. Kleine Brogel lies just east of Lommel, Eindhoven's control zone covers the city and Volkel's lies east of Veghel: ask for transits. Nistelrode has an 895 m grass runway.",
+        "uk": "**Етап 1 — Міст Джо, Ейндговен, Сон і Вегел.** Від трав'яного аеродрому Бален маршрут іде на схід над вересовищами й сосновими лісами до каналу Бохолт — Гербенталс у Ломмелі. Тамтешній міст, який ірландські гвардійці захопили 10 вересня 1944 року й назвали мостом Джо на честь свого командира, підполковника Дж. О. Е. Вандельора, 17 вересня став вихідним рубежем 30-го корпусу. Далі маршрут іде дорогою на північ через кордон до Валкенсварда, де передові танки зупинилися на першу ніч, і над Ейндговеном, звільненим наступного дня. На північ від міста він перетинає канал Вільгельміни в Соні: міст там висадили в повітря, щойно до нього підійшла 101-ша повітрянодесантна дивізія, і британські сапери за ніч з 18 на 19 вересня навели понтонний міст Бейлі. Етап закінчується за мостами через канал і річку у Вегелі, які 501-й парашутний полк узяв першого ж дня.\n\n*Навігація:* летіть уздовж каналу на схід до мосту Джо, тоді вздовж дороги N69 на північ над Валкенсвардом і Ейндговеном, а далі дорогою до Сона й Вегела. Крейсерська висота 1500 футів, нижче від вищого простору. Клейне-Брогел лежить одразу на схід від Ломмела, диспетчерська зона Ейндговена охоплює місто, а зона Фолкела — на схід від Вегела: просіть транзит. У Ністелроде трав'яна смуга 895 м."
+      }
+    },
+    {
+      "from": "EHNR",
+      "to": "EHTE",
+      "via": [
+        {
+          "name": {
+            "en": "John S. Thompson Bridge over the Maas, Grave",
+            "uk": "Міст Джона С. Томпсона через Маас, Граве"
+          },
+          "lat": 51.769,
+          "lon": 5.7363
+        },
+        {
+          "name": {
+            "en": "Groesbeek Canadian War Cemetery",
+            "uk": "Канадське військове кладовище Гросбек"
+          },
+          "lat": 51.798,
+          "lon": 5.931
+        },
+        {
+          "name": {
+            "en": "Waal Bridge, Nijmegen",
+            "uk": "Міст через Ваал, Неймеген"
+          },
+          "lat": 51.8511,
+          "lon": 5.8717
+        },
+        {
+          "name": {
+            "en": "John Frost Bridge, Arnhem",
+            "uk": "Міст Джона Фроста, Арнем"
+          },
+          "lat": 51.9747,
+          "lon": 5.9119
+        },
+        {
+          "name": {
+            "en": "Arnhem Oosterbeek War Cemetery",
+            "uk": "Військове кладовище Арнем-Остербек"
+          },
+          "lat": 51.9931,
+          "lon": 5.8483
+        },
+        {
+          "name": {
+            "en": "Airborne Museum Hartenstein, Oosterbeek",
+            "uk": "Музей повітряних десантників «Гартенштейн», Остербек"
+          },
+          "lat": 51.9894,
+          "lon": 5.8361
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Grave, Nijmegen, Arnhem and Oosterbeek.** North-east of Nistelrode the long steel bridge over the Maas at Grave comes into view. A platoon of the 82nd Airborne under Lieutenant John S. Thompson took it on 17 September 1944, and it now carries his name. East of it lie the wooded Groesbeek heights, where the division landed, and the Canadian war cemetery at Groesbeek. The route turns north over Nijmegen and the arched road bridge over the Waal, captured on 20 September after paratroopers of the 504th crossed the river in boats downstream. Beyond the flat land between the rivers it reaches the John Frost Bridge at Arnhem, rebuilt in 1948 and renamed in 1977 after the officer whose force held its northern end. West of the city lie Oosterbeek, its war cemetery with some 1,750 graves, and the former Hotel Hartenstein, the divisional headquarters and now the Airborne Museum.\n\n*Navigation:* fly north-east to Grave, east to Groesbeek, then north over Nijmegen and the A325 to Arnhem; turn west along the Rhine to Oosterbeek and then north-east over the Veluwe woods to Teuge. Cruise 1,500 ft and higher over the towns. Deelen's military zone lies north of Arnhem; Teuge has parachuting and a 1,196 m paved runway.",
+        "uk": "**Етап 2 — Граве, Неймеген, Арнем і Остербек.** На північний схід від Ністелроде з'являється довгий сталевий міст через Маас біля Граве. Взвод 82-ї повітрянодесантної дивізії під командуванням лейтенанта Джона С. Томпсона захопив його 17 вересня 1944 року, і тепер міст носить його ім'я. На схід лежать лісисті пагорби Гросбека, де висадилася дивізія, і канадське військове кладовище Гросбек. Маршрут повертає на північ над Неймегеном і арковим автомобільним мостом через Ваал, захопленим 20 вересня після того, як десантники 504-го полку переправилися через річку на човнах нижче за течією. За пласкою землею між річками він доходить до мосту Джона Фроста в Арнемі, відбудованого 1948 року й перейменованого 1977-го на честь офіцера, чий загін утримував його північний край. На захід від міста лежать Остербек, військове кладовище з близько 1750 могилами і колишній готель «Гартенштейн» — штаб дивізії, а тепер Музей повітряних десантників.\n\n*Навігація:* летіть на північний схід до Граве, на схід до Гросбека, тоді на північ над Неймегеном і вздовж траси A325 до Арнема; поверніть на захід уздовж Рейну до Остербека, а тоді на північний схід над лісами Велюве до Теуге. Крейсерська висота 1500 футів, над містами вище. На північ від Арнема — військова зона Делена; у Теуге стрибають парашутисти, смуга 1196 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EHTE",
+      "to": "EHMD",
+      "via": [
+        {
+          "name": {
+            "en": "Ginkel Heath, Ede",
+            "uk": "Пустище Гінкел, Еде"
+          },
+          "lat": 52.03,
+          "lon": 5.725
+        },
+        {
+          "name": {
+            "en": "Driel, Polish drop zone",
+            "uk": "Дріл, зона висадки поляків"
+          },
+          "lat": 51.967,
+          "lon": 5.817
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Ginkel Heath, the Rhine and Driel.** From Teuge the route crosses the Veluwe, a broad ridge of pine forest and purple heath, south-west to Ginkel Heath on the edge of Ede. The 4th Parachute Brigade dropped here on 18 September 1944, the second day of the battle, while the King's Own Scottish Borderers held the drop zone against German attacks. The route then turns south-east to the Rhine near Oosterbeek and crosses it to Driel on the flat southern bank. The Polish 1st Independent Parachute Brigade of Major-General Sosabowski landed on the polder here on 21 September; a monument on the Polenplein remembers its dead. Across the orchards and the Waal the leg ends near the Groesbeek heights at Malden.\n\n*Navigation:* fly south-west over the Veluwe to Ginkel Heath, then south-east to the Rhine and Driel, and south over the Betuwe and the Waal west of Nijmegen to Malden. Cruise 1,500 ft and keep clear of Deelen to the east. Malden is a gliding site with a 928 m grass runway: arrange it beforehand and watch for winch launches.",
+        "uk": "**Етап 3 — Пустище Гінкел, Рейн і Дріл.** Від Теуге маршрут перетинає на південний захід Велюве — широке пасмо соснових лісів і бузкових вересовищ — до пустища Гінкел на краю Еде. Сюди 18 вересня 1944 року, на другий день битви, висадилася 4-та парашутна бригада, а батальйон шотландських прикордонників короля утримував зону висадки від німецьких атак. Тоді маршрут повертає на південний схід до Рейну біля Остербека й перетинає його до Дріла на пласкому південному березі. Польська 1-ша окрема парашутна бригада генерал-майора Сосабовського висадилася тут на польдер 21 вересня; пам'ятник на площі Поленплейн вшановує її загиблих. Над садами й Ваалом етап закінчується біля пагорбів Гросбека, у Малдені.\n\n*Навігація:* летіть на південний захід над Велюве до пустища Гінкел, тоді на південний схід до Рейну й Дріла і на південь над Бетюве та Ваалом на захід від Неймегена до Малдена. Крейсерська висота 1500 футів; тримайтеся осторонь від Делена на сході. Малден — планерний аеродром із трав'яною смугою 928 м: домовтеся заздалегідь і зважайте на лебідкові запуски."
+      }
+    },
+    {
+      "from": "EHMD",
+      "to": "EHBD",
+      "via": [
+        {
+          "name": {
+            "en": "Overloon War Museum",
+            "uk": "Військовий музей Оверлона"
+          },
+          "lat": 51.5706,
+          "lon": 5.9569
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Maas valley to Overloon and the Peel.** South of Malden the route follows the Maas upstream past Cuijk and Boxmeer, with the river winding between willows and gravel lakes. Overloon lies a little west of it, among woods. After Market Garden, in October 1944, British infantry and armour fought a hard battle here to clear the Germans from the land west of the Maas. The village was liberated that month, and on 25 May 1946 a war museum opened in the woods where the fighting took place; it is reckoned among the oldest of its kind in Western Europe and shows tanks, aircraft and a Horsa glider. South of Overloon the route crosses the Peel, a flat country of reclaimed bog, farms and woods, to Budel on the Belgian border.\n\n*Navigation:* follow the Maas south from Malden past Cuijk and Boxmeer to Overloon, then fly south-west over the Peel to Budel. Cruise 1,500 ft. Keep well east of Volkel's control zone, pass the former De Peel air base, and keep north of Kleine Brogel's zone in Belgium. Budel has a 1,192 m paved runway.",
+        "uk": "**Етап 4 — Долиною Маасу до Оверлона й Пела.** На південь від Малдена маршрут іде вгору Маасом повз Кейк і Боксмер, де річка звивається між вербами й кар'єрними озерами. Оверлон лежить трохи на захід від неї, серед лісів. Після «Маркет Гардену», у жовтні 1944 року, британська піхота й танки вели тут важкий бій, щоб вибити німців із земель на захід від Маасу. Село звільнили того ж місяця, а 25 травня 1946 року в лісі, де точилися бої, відкрили військовий музей; його вважають одним із найстаріших такого роду в Західній Європі, і там показують танки, літаки й десантний планер «Горса». На південь від Оверлона маршрут перетинає Пел — пласкі осушені болота з фермами й лісами — до Бюдела на бельгійському кордоні.\n\n*Навігація:* летіть уздовж Маасу на південь від Малдена повз Кейк і Боксмер до Оверлона, тоді на південний захід над Пелом до Бюдела. Крейсерська висота 1500 футів. Тримайтеся далеко на схід від диспетчерської зони Фолкела, минайте колишню авіабазу Де-Пел і тримайтеся на північ від зони Клейне-Брогел у Бельгії. У Бюделі смуга 1192 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EHBD",
+      "to": "EHSE",
+      "via": [
+        {
+          "name": {
+            "en": "Best",
+            "uk": "Бест"
+          },
+          "lat": 51.5075,
+          "lon": 5.39
+        },
+        {
+          "name": {
+            "en": "Baarle-Nassau and Baarle-Hertog",
+            "uk": "Барле-Нассау і Барле-Гертог"
+          },
+          "lat": 51.445,
+          "lon": 4.93
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Best, the Brabant heaths and Breda.** North-west of Budel the route passes west of Eindhoven to Best, beside the Wilhelmina Canal. Paratroopers of the 101st Airborne fought for the canal bridge and the woods here from 17 September 1944; on 19 September Private Joe Mann, already wounded, threw himself on a German grenade to save the men around him, and was awarded the Medal of Honor after his death. A memorial stone stands near the place. The route then turns west across the heaths and woods of North Brabant to Baarle, a town on the border where Dutch and Belgian enclaves lie side by side. The leg ends at Breda, which the Polish 1st Armoured Division of General Maczek liberated on 29 October 1944.\n\n*Navigation:* fly north-west to Best with Eindhoven's control zone close to the south, then west to Baarle, keeping south of the Gilze-Rijen military zone, and north-west to Breda. Cruise 1,500 ft. Breda-Seppe has an 829 m paved runway; ask Gilze-Rijen for a transit if your course comes near it.",
+        "uk": "**Етап 5 — Бест, брабантські вересовища й Бреда.** На північний захід від Бюдела маршрут минає Ейндговен із заходу й доходить до Беста над каналом Вільгельміни. Десантники 101-ї повітрянодесантної дивізії билися тут за міст через канал і ліси з 17 вересня 1944 року; 19 вересня рядовий Джо Манн, уже поранений, накрив собою німецьку гранату, рятуючи товаришів, і посмертно отримав Медаль Пошани. Неподалік того місця стоїть пам'ятний камінь. Далі маршрут повертає на захід над вересовищами й лісами Північного Брабанту до Барле — містечка на кордоні, де нідерландські й бельгійські анклави лежать упереміш. Етап закінчується в Бреді, яку польська 1-ша бронетанкова дивізія генерала Мачека звільнила 29 жовтня 1944 року.\n\n*Навігація:* летіть на північний захід до Беста, маючи диспетчерську зону Ейндговена близько на півдні, тоді на захід до Барле, тримаючись на південь від військової зони Гілзе-Рейен, і на північний захід до Бреди. Крейсерська висота 1500 футів. У Бреда-Сеппе смуга 829 м із твердим покриттям; якщо курс підходить близько до Гілзе-Рейена, просіть транзит."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Operation_Market_Garden",
+    "https://en.wikipedia.org/wiki/Battle_of_Arnhem",
+    "https://en.wikipedia.org/wiki/Joe%27s_Bridge",
+    "https://www.europeremembers.com/pois/531/joe-s-bridge",
+    "https://www.europeremembers.com/pois/545/the-bridge-or-your-life",
+    "https://www.warhistoryonline.com/featured/operation-market-garden-situation-report-september-17th-1944.html",
+    "https://annefrank.org/en/timeline/168/eindhoven-is-liberated",
+    "https://en.wikipedia.org/wiki/John_S._Thompson_Bridge",
+    "https://en.wikipedia.org/wiki/Waalbrug",
+    "https://en.wikipedia.org/wiki/John_Frost_Bridge",
+    "https://en.wikipedia.org/wiki/Arnhem_Oosterbeek_War_Cemetery",
+    "https://en.wikipedia.org/wiki/Airborne_Museum_Hartenstein",
+    "https://en.wikipedia.org/wiki/Groesbeek_Canadian_War_Cemetery",
+    "https://www.tracesofwar.com/sights/256/Airborne-Monument-Ginkelse-Heide.htm",
+    "https://en.wikipedia.org/wiki/Driel",
+    "https://en.wikipedia.org/wiki/Overloon_War_Museum",
+    "https://en.wikipedia.org/wiki/Joe_E._Mann",
+    "https://www.gov.pl/web/netherlands/80th-anniversary-of-bredas-liberation-by-gen-maczeks-polish-1st-armoured-division---film-by-polish-embassy-in-the-hague"
+  ]
+}

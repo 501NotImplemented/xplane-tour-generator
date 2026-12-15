@@ -33,8 +33,20 @@ const Rules = {
   excludedCountries: ['RU', 'BY'],
   minLegs: 5,
   maxLegs: 60,
-  minRunwayM: 500,
-  legNm: { min: 30, max: 130, hardMin: 12, hardMax: 180 },
+  // Shortest runway at a stop, m, by class: a STOL aircraft lands on short
+  // strips, a helicopter on pads.
+  minRunwayM: { helicopter: 0, stol: 150, 'light-piston': 500, turboprop: 500 },
+  // Leg lengths along the points on the way, NM, by the tour's aircraft class:
+  // outside min-max a warning, outside hardMin-hardMax an error. A helicopter
+  // hops between pads under 30 NM; a turboprop flies legs up to 200 NM.
+  legNm: {
+    helicopter: { min: 5, max: 80, hardMin: 2, hardMax: 100 },
+    stol: { min: 15, max: 130, hardMin: 8, hardMax: 180 },
+    'light-piston': { min: 30, max: 130, hardMin: 12, hardMax: 180 },
+    turboprop: { min: 30, max: 200, hardMin: 12, hardMax: 250 },
+  },
+  /** Island hops: sea legs longer than any class's land legs. */
+  oceanicLegNm: { max: 250, hardMax: 1300 },
   detour: { warn: 1.4, max: 1.7 },
   viaPerLeg: { min: 1, max: 60 }, // the app's TourLimit.maxWaypoints
   sightMatchKm: 3,
@@ -77,8 +89,11 @@ for (const file of files) {
     if (Rules.excludedCountries.includes(cc)) err(`country ${cc} is excluded`);
   }
   const oceanic = tour.oceanic === true;
-  if (!['light-piston', 'stol', 'turboprop'].includes(tour.aircraftClass))
-    err(`aircraftClass ${tour.aircraftClass} (light-piston, stol or turboprop)`);
+  const classes = Object.keys(Rules.legNm);
+  if (!classes.includes(tour.aircraftClass))
+    err(`aircraftClass ${tour.aircraftClass} (${classes.join(', ')})`);
+  const helicopter = tour.aircraftClass === 'helicopter';
+  const minRunwayM = Rules.minRunwayM[tour.aircraftClass] ?? 500;
   for (const lang of Rules.languages) {
     const title = tour.title?.[lang];
     if (!title) err(`title.${lang} missing`);
@@ -110,10 +125,10 @@ for (const file of files) {
         return undefined;
       }
       if (a.closed) err(`${tag}: ${id} is closed`);
-      if (a.kind === 'heli') err(`${tag}: ${id} is a heliport`);
-      else if (a.kind === 'sea') warn(`${tag}: ${id} is a seaplane base`);
-      else if (a.rwyM < Rules.minRunwayM)
-        err(`${tag}: ${id} runway ${a.rwyM} m < ${Rules.minRunwayM} m`);
+      if (a.kind === 'heli') {
+        if (!helicopter) err(`${tag}: ${id} is a heliport (aircraftClass helicopter only)`);
+      } else if (a.kind === 'sea') warn(`${tag}: ${id} is a seaplane base`);
+      else if (a.rwyM < minRunwayM) err(`${tag}: ${id} runway ${a.rwyM} m < ${minRunwayM} m`);
       if (Rules.excludedCountries.includes(a.cc)) err(`${tag}: ${id} is in excluded ${a.cc}`);
       if (a.cc) homeCountries.add(a.cc);
       return a;
@@ -134,7 +149,7 @@ for (const file of files) {
             err(`${tag}: via airport ${point.airport} needs action touch-and-go or low-pass`);
           if (
             point.action === 'touch-and-go' &&
-            (a.closed || a.kind !== 'land' || a.rwyM < Rules.minRunwayM)
+            (a.closed || (helicopter ? a.kind === 'sea' : a.kind !== 'land' || a.rwyM < minRunwayM))
           )
             err(`${tag}: touch-and-go at ${point.airport} not possible`);
           points.push(a);
@@ -162,12 +177,8 @@ for (const file of files) {
       for (let k = 1; k < path.length; k++) length += nm(path[k - 1], path[k]);
       const direct = nm(ends[0], ends[1]);
       total += length;
-      // A turboprop land tour may cross a gap with no airfield (a desert).
-      const r = oceanic
-        ? { ...Rules.legNm, max: 250, hardMax: 1300 }
-        : tour.aircraftClass === 'turboprop'
-          ? { ...Rules.legNm, hardMax: 250 }
-          : Rules.legNm;
+      const byClass = Rules.legNm[tour.aircraftClass] ?? Rules.legNm['light-piston'];
+      const r = oceanic ? { ...byClass, ...Rules.oceanicLegNm } : byClass;
       if (length < r.hardMin || length > r.hardMax) err(`${tag}: ${length.toFixed(0)} NM`);
       else if (length < r.min || length > r.max) warn(`${tag}: ${length.toFixed(0)} NM`);
       if (direct > 5) {
