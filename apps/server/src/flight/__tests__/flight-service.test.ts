@@ -108,14 +108,21 @@ function flyNorth(
   target: FlightService,
   from: { latitude: number; longitude: number },
   nm: number,
+  part: { readonly begins?: 'in the air'; readonly ends?: 'in the air' } = {},
 ) {
   let latitude = from.latitude;
-  const phases: [seconds: number, knots: number, onGround: boolean][] = [
+  const ground: [number, number, boolean][] = [
     [20, 10, true],
     [10, 60, true],
-    [(nm * 3600) / 120, 120, false],
+  ];
+  const landing: [number, number, boolean][] = [
     [10, 30, true],
     [10, 0, true],
+  ];
+  const phases: [seconds: number, knots: number, onGround: boolean][] = [
+    ...(part.begins === undefined ? ground : []),
+    [(nm * 3600) / 120, 120, false],
+    ...(part.ends === undefined ? landing : []),
   ];
   for (const [seconds, knots, onGround] of phases) {
     for (let step = 0; step < (seconds * 1000) / SampleMs; step += 1) {
@@ -138,6 +145,7 @@ function flyNorth(
       target.telemetry(sample);
     }
   }
+  return { latitude, longitude: from.longitude };
 }
 
 describe('FlightService', () => {
@@ -203,6 +211,73 @@ describe('FlightService', () => {
       outcome: LegOutcome.completed,
     });
     expect(await new FlightLibrary(directory).pending()).toEqual([]);
+  });
+
+  it('credits a leg saved as a situation, closed and continued later', async () => {
+    const before = service();
+    await before.load();
+    await before.setActiveTour(TourId);
+    const start = { latitude: A.latitude - 0.005, longitude: A.longitude };
+    const saved = flyNorth(before, start, 6, { ends: 'in the air' });
+    // Flown on for a while after saving, then X-Plane and the app are closed.
+    flyNorth(before, saved, 2, { begins: 'in the air', ends: 'in the air' });
+    before.connectionLost();
+    await before.settled();
+    expect(tours.get(TourId)?.progress.legs[0]).toMatchObject({ outcome: LegOutcome.failed });
+    const [interrupted] = await before.listFlights();
+
+    clock += 3 * 24 * 60 * 60 * 1000;
+    const after = service();
+    await after.load();
+    const halfway = flyNorth(after, saved, 2, { begins: 'in the air', ends: 'in the air' });
+    await after.settled();
+    // While it is flown, it already is the flight from the departure.
+    expect(after.status().current).toMatchObject({ departure: 'AAAA', startedAirborne: false });
+    expect(after.snapshot()?.startedAt).toBe(interrupted?.startedAt);
+    flyNorth(after, halfway, 3, { begins: 'in the air' });
+    await after.settled();
+
+    expect(tours.get(TourId)?.progress.completedLegs).toEqual([0]);
+    const flights = await after.listFlights();
+    expect(flights).toHaveLength(1);
+    expect(flights[0]).toMatchObject({
+      id: interrupted?.id,
+      departure: 'AAAA',
+      arrival: 'BBBB',
+      validation: { legIndex: 0, outcome: LegOutcome.completed },
+    });
+    const rules = (await after.flight(flights[0]?.id ?? '')).validation?.rules;
+    expect(rules).toContainEqual({ rule: 'resumed', outcome: 'noted', detail: null });
+    expect(after.status().current).toBeNull();
+  });
+
+  it('credits a leg whose situation is loaded again without leaving X-Plane', async () => {
+    const target = service();
+    await target.load();
+    await target.setActiveTour(TourId);
+    const start = { latitude: A.latitude - 0.005, longitude: A.longitude };
+    const saved = flyNorth(target, start, 6, { ends: 'in the air' });
+    target.simEvent(SimEventKind.planeLoaded, 0);
+    target.simEvent(SimEventKind.airportLoaded, undefined);
+    flyNorth(target, saved, 5, { begins: 'in the air' });
+    await target.settled();
+    expect(tours.get(TourId)?.progress.completedLegs).toEqual([0]);
+  });
+
+  it('does not credit a flight that began in the air elsewhere', async () => {
+    const target = service();
+    await target.load();
+    await target.setActiveTour(TourId);
+    const start = { latitude: A.latitude - 0.005, longitude: A.longitude };
+    flyNorth(target, start, 2, { ends: 'in the air' });
+    target.connectionLost();
+    // An approach set up from X-Plane's menu, far ahead of the interrupted flight.
+    flyNorth(target, { latitude: B.latitude - 0.08, longitude: B.longitude }, 5, {
+      begins: 'in the air',
+    });
+    await target.settled();
+    expect(tours.get(TourId)?.progress.completedLegs).toEqual([]);
+    expect(await target.listFlights()).toHaveLength(2);
   });
 
   it('keeps a test flight apart from the progress, in any leg order', async () => {

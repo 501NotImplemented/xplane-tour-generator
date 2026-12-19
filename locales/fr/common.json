@@ -583,6 +583,7 @@
     "rulePause": "Pause",
     "ruleTimeAcceleration": "Accélération du temps",
     "ruleReplay": "Relecture",
+    "ruleResumed": "Repris d’une situation enregistrée",
     "ruleDiversion": "Déroutement",
     "ruleAltitudeBand": "Plage d'altitude",
     "ruleSpeedLimit": "Limitation de vitesse",
