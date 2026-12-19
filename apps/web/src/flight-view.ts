@@ -129,6 +129,7 @@ const RuleKeys: Readonly<Record<ValidationRule, CommonKey>> = {
   [ValidationRule.pause]: CommonKey.flightsRulePause,
   [ValidationRule.timeAcceleration]: CommonKey.flightsRuleTimeAcceleration,
   [ValidationRule.replay]: CommonKey.flightsRuleReplay,
+  [ValidationRule.resumed]: CommonKey.flightsRuleResumed,
   [ValidationRule.diversion]: CommonKey.flightsRuleDiversion,
   [ValidationRule.altitudeBand]: CommonKey.flightsRuleAltitudeBand,
   [ValidationRule.speedLimit]: CommonKey.flightsRuleSpeedLimit,

@@ -8,6 +8,10 @@
  * being recorded. Flights end early when X-Plane crashes the aircraft,
  * loads another aircraft or airport, or goes away.
  *
+ * A flight that begins in the air where an interrupted flight of the active
+ * tour was goes on from a saved situation: the two are joined and judged as
+ * one (resumed-flight.ts in core).
+ *
  * Finished flights are handled one after another (a queue), so two quick
  * endings cannot update the same tour at once.
  */
@@ -15,9 +19,13 @@ import {
   AirportMatchRadiusNm,
   FlightEndReason,
   RecorderLimit,
+  ResumeLimit,
   RecorderState,
   FlightRecorder,
+  type CurrentFlight,
   greatCircleDistanceNm,
+  isInterrupted,
+  joinResumedFlight,
   lastLanding,
   legProgressOf,
   matchLeg,
@@ -35,6 +43,7 @@ import {
   type FlightRecord,
   type FlightSampleWithFailures,
   type FlightSummary,
+  LegOutcome,
   type LogbookEntry,
   type PilotHistory,
   type PilotStatistics,
@@ -142,6 +151,8 @@ export class FlightService {
   /** The active tour is flown as the author's test (plan, section 13). */
   private activeTestFly = false;
   private lastFlight: FlightSummary | null = null;
+  /** The interrupted flight that the one under way continues. */
+  private continued: FlightRecord | undefined;
   private queue: Promise<void> = Promise.resolve();
   /** When the UI last heard about the flight under way. */
   private lastProgressMs = 0;
@@ -164,7 +175,6 @@ export class FlightService {
     this.queue = this.queue.then(() => this.applyPending());
   }
 
-  /** The flight so far, for the companion's live rule check; null when none. */
   /** Where the aircraft is now; undefined when X-Plane has not said lately. */
   position(): AircraftPosition | undefined {
     const last = this.lastPosition;
@@ -173,12 +183,15 @@ export class FlightService {
     return last.position;
   }
 
+  /** The flight so far, for the companion's live rule check; null when none. */
   snapshot(): FlightRecord | null {
-    return this.recorder.snapshot(Date.now());
+    const flight = this.recorder.snapshot(this.options.now().getTime());
+    if (flight === null || this.continued === undefined) return flight;
+    return joinResumedFlight(this.continued, flight) ?? flight;
   }
 
   status(): RecorderStatus {
-    const current = this.recorder.current();
+    const current = this.currentFlight();
     const departure =
       current?.departure === null || current === null
         ? null
@@ -202,6 +215,18 @@ export class FlightService {
     };
   }
 
+  /** The flight under way, with the part flown before a saved situation. */
+  private currentFlight(): CurrentFlight | null {
+    const joined = this.continued === undefined ? null : this.snapshot();
+    if (joined === null || joined.startedAirborne) return this.recorder.current();
+    return {
+      startedAt: joined.startedAt,
+      airborneSeconds: joined.airborneSeconds,
+      distanceNm: joined.distanceNm,
+      departure: joined.departure,
+    };
+  }
+
   telemetry(sample: FlightSampleWithFailures): void {
     const atMs = this.options.now().getTime();
     this.lastPosition = {
@@ -217,6 +242,9 @@ export class FlightService {
     if (!this.enabled) return;
     const before = this.recorder.state;
     const finished = this.recorder.feed(sample, atMs);
+    if (before === RecorderState.idle && this.recorder.state === RecorderState.airborne) {
+      this.findContinued();
+    }
     if (finished !== undefined) this.enqueue(finished);
     else if (
       this.recorder.state !== before ||
@@ -397,7 +425,45 @@ export class FlightService {
     else this.changed();
   }
 
+  /** A flight began in the air: looks whether it continues an interrupted one. */
+  private findContinued(): void {
+    const begun = this.recorder.snapshot(this.options.now().getTime());
+    const tourId = this.activeTourId;
+    if (begun === null || tourId === null) return;
+    // After the flights that just ended: the interrupted one may be among them.
+    this.queue = this.queue
+      .then(async () => {
+        const found = await this.interruptedFlight(begun, tourId);
+        // The flight may have ended while the stored ones were read.
+        if (found === undefined || this.recorder.current()?.startedAt !== begun.startedAt) return;
+        this.continued = found.earlier;
+        this.options.logger.info({ flight: found.earlier.id }, 'a saved flight goes on');
+        this.changed();
+      })
+      .catch((error: unknown) =>
+        this.options.logger.warn({ err: error }, 'could not look for an interrupted flight'),
+      );
+  }
+
+  /** The stored flight of a leg of the tour that `flight` continues, and the two joined. */
+  private async interruptedFlight(
+    flight: FlightRecord,
+    tourId: string,
+  ): Promise<{ earlier: FlightRecord; joined: FlightRecord } | undefined> {
+    if (!flight.startedAirborne) return undefined;
+    for (const summary of await this.options.flights.list(ResumeLimit.searchFlights)) {
+      const { validation } = summary;
+      if (validation?.tourId !== tourId || validation.outcome !== LegOutcome.failed) continue;
+      if (!isInterrupted({ endReason: summary.endReason, startedAirborne: false })) continue;
+      const earlier = await this.options.flights.get(summary.id);
+      const joined = earlier === undefined ? undefined : joinResumedFlight(earlier, flight);
+      if (earlier !== undefined && joined !== undefined) return { earlier, joined };
+    }
+    return undefined;
+  }
+
   private enqueue(flight: FlightRecord): void {
+    this.continued = undefined;
     // The tour flown when the flight ended, not when it is stored: Fly
     // this leg may choose another tour while the queue is busy.
     const flown = { tourId: this.activeTourId, test: this.activeTestFly };
@@ -410,10 +476,13 @@ export class FlightService {
   }
 
   private async complete(
-    recorded: FlightRecord,
+    ended: FlightRecord,
     flown: { readonly tourId: string | null; readonly test: boolean },
   ): Promise<void> {
     const tour = flown.tourId === null ? undefined : await this.options.tours.get(flown.tourId);
+    const joined =
+      tour === undefined ? undefined : (await this.interruptedFlight(ended, tour.id))?.joined;
+    const recorded = joined ?? ended;
     // The tour's own stops name places too: a strip may be missing from the database.
     const airports = [...(tour?.stops ?? []), ...this.options.airports()];
     const name = (place: FlightPlace): FlightPlace => {
@@ -436,7 +505,8 @@ export class FlightService {
     // The flight is stored first: a tour that cannot be written (locked by
     // a sync tool, trashed meanwhile) must not cost the flight. Its result
     // waits in the pending list until the tour takes it.
-    await this.options.flights.save(flight);
+    if (joined === undefined) await this.options.flights.save(flight);
+    else await this.options.flights.replace(flight);
     this.lastFlight = summarizeFlight(flight);
     if (tour !== undefined && flight.validation !== null) {
       await this.options.flights.addPending({ flightId: flight.id, tourId: tour.id, test });
@@ -445,6 +515,7 @@ export class FlightService {
     this.options.logger.info(
       {
         flight: flight.id,
+        continued: joined !== undefined,
         endReason: flight.endReason,
         departure: flight.departure.ident,
         arrival: flight.arrival?.ident,

@@ -12,6 +12,7 @@
  * - leg order: in-order tours fly the next open leg;
  * - teleport: no position jump (fails the leg when the tour detects them);
  * - pause, time acceleration, replay: noted, never failing (MVP);
+ * - continued from a saved situation (resumed-flight.ts): noted, when it was;
  * - the extended rules the tour or the leg sets (Phase 3, leg-rules.ts).
  *
  * Every rule is listed with its outcome, so a result explains itself.
@@ -169,6 +170,9 @@ export function validateLeg(flight: FlightRecord, tour: Tour, legIndex: number):
     const seconds = totalSeconds(kind);
     const any = events(kind).length > 0;
     rule(name, any ? RuleOutcome.noted : RuleOutcome.pass, any ? `${Math.round(seconds)} s` : null);
+  }
+  if (events(FlightEventKind.resumed).length > 0) {
+    rule(ValidationRule.resumed, RuleOutcome.noted);
   }
   rules.push(...checkExtendedRules(flight, tour, legIndex));
 

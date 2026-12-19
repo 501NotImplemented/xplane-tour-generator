@@ -552,6 +552,7 @@ export const CommonKey = {
   flightsRulePause: 'flights.rulePause',
   flightsRuleTimeAcceleration: 'flights.ruleTimeAcceleration',
   flightsRuleReplay: 'flights.ruleReplay',
+  flightsRuleResumed: 'flights.ruleResumed',
   flightsRuleDiversion: 'flights.ruleDiversion',
   flightsRuleAltitudeBand: 'flights.ruleAltitudeBand',
   flightsRuleSpeedLimit: 'flights.ruleSpeedLimit',

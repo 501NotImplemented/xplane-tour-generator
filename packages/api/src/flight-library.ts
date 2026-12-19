@@ -4,8 +4,9 @@
  * without opening the old ones. Every file read passes the flight schema.
  * The tour being flown is remembered in `active-tour.json`.
  *
- * Flights are never rewritten or deleted here: they are the evidence that
- * tour progress rests on.
+ * Flights are never deleted here: they are the evidence that tour progress
+ * rests on. One is rewritten only when it was continued from a saved
+ * situation: the joined flight holds its track up to that point (`replace`).
  */
 import { randomUUID } from 'node:crypto';
 import { mkdir, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
@@ -206,12 +207,21 @@ export class FlightLibrary {
    * id, so it never takes another flight's file.
    */
   async save(flight: FlightRecord): Promise<void> {
+    await this.write(flight, false);
+  }
+
+  /** Stores an interrupted flight again, now with the part flown later. */
+  async replace(flight: FlightRecord): Promise<void> {
+    await this.write(flight, true);
+  }
+
+  private async write(flight: FlightRecord, overwrite: boolean): Promise<void> {
     const checked = FlightSchema.parse(flight);
     await mkdir(this.directory, { recursive: true });
     const file = path.join(this.directory, this.fileName(checked));
     const temporary = `${file}.${randomUUID()}.tmp`;
     await writeFile(temporary, json(checked), 'utf8');
-    if (await exists(file)) {
+    if (!overwrite && (await exists(file))) {
       await rm(temporary, { force: true });
       throw Object.assign(new Error(`flight ${checked.id} is already stored`), { code: 'EEXIST' });
     }

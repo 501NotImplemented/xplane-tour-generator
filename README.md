@@ -125,7 +125,8 @@ and planning, the ferry planner and the tour list all use it.
 The app quietly records your flights from taxi to full stop, so a
 finished leg is ticked off without any paperwork. Pauses, time
 acceleration and replays are fine. Landing at an alternate counts as a
-diversion. A leg you flew without recording can simply be marked as
+diversion. A leg saved as a situation in X-Plane and continued another day
+counts as one flight. A leg you flew without recording can simply be marked as
 flown. Recording can be switched off in one click.
 
 - **X-Plane's own logbook** is read too, from the installation or from

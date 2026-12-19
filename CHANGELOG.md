@@ -37,6 +37,13 @@ section becomes the notes of the GitHub release.
   XPA000B" for Akutan, Alaska). The FMS plans now name such an airport
   by its ICAO code (PAUT), as X-Plane's FMS knows it, in the plan loaded
   into X-Plane, the exported FMS files and tour packages.
+- A leg saved as a situation in X-Plane, closed and continued later now
+  counts. The app recorded two halves, one without a landing and one
+  without a departure, and failed both; now it joins them when the
+  situation is loaded again, and checks the leg as one flight. What you
+  flew after saving is dropped, the time in between is not flight time,
+  and the result says the flight was continued. The tour must still be
+  the one being flown, with the same aircraft; a crash is not undone.
 - A recorded flight is no longer lost when its tour cannot be written at
   that moment (a sync tool or antivirus holding the file, the tour moved
   to the trash): the flight is stored first, and the tour takes the leg's

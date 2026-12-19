@@ -34,6 +34,22 @@ The flight is stored even when the tour cannot be changed at that moment
 (another program holds the file): the tour takes the leg's result at the
 next flight or the next start of the app.
 
+### A leg in more than one sitting
+
+Save the flight in X-Plane as a situation while you are in the air, and
+close X-Plane. The leg shows as failed for now: it has no landing. Later
+start the app, keep the same tour as the one being flown, and load the
+situation in X-Plane: the app sees that the flight goes on where it
+stopped, joins the two parts into one flight and checks the leg when you
+land. You can do this more than once in a leg.
+
+- What you flew after saving the situation is dropped, as in X-Plane.
+- The time between the two parts does not count as flight time.
+- Use the same aircraft, and have the app running both when you save and
+  when you go on: it can only join what it recorded.
+- A flight that ended in a crash is not continued by loading a situation
+  from before it.
+
 ## On a tablet, a phone or inside X-Plane
 
 The **companion** shows the current and next leg, the destination's

@@ -571,6 +571,7 @@
     "rulePause": "Pause",
     "ruleTimeAcceleration": "Time acceleration",
     "ruleReplay": "Replay",
+    "ruleResumed": "Continued from a saved situation",
     "ruleDiversion": "Diversion",
     "ruleAltitudeBand": "Altitude band",
     "ruleSpeedLimit": "Speed limit",
