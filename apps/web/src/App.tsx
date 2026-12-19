@@ -517,6 +517,7 @@ export function App() {
                   airports={airportDatabase}
                   onXPlane={setXPlane}
                   revision={section}
+                  settingsBackup={health?.settingsBackup ?? null}
                   onGo={(place) => {
                     if (place === ReadyPlace.catalog) {
                       setToursView(ToursView.catalog);

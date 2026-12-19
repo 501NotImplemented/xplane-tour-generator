@@ -44,6 +44,7 @@ export function ReadinessCard({
   onXPlane,
   onGo,
   revision,
+  settingsBackup = null,
 }: {
   readonly xplane: XPlaneLinkStatus | undefined;
   readonly airports: AirportDatabaseStatus | undefined;
@@ -51,6 +52,8 @@ export function ReadinessCard({
   readonly onGo: (place: ReadyPlace) => void;
   /** Changes when settings may have changed elsewhere: they are read again. */
   readonly revision?: unknown;
+  /** The copy of a settings file that could not be read: the settings started over. */
+  readonly settingsBackup?: string | null;
 }) {
   const { t, i18n } = useTranslation();
   const confirm = useConfirm();
@@ -79,7 +82,7 @@ export function ReadinessCard({
   const database = airports.state === AirportDatabaseState.ready;
   const optionalDone = openAip === true && (catalogs ?? 0) > 0;
   const needed = folder && plugin && database;
-  if (needed && (optionalDone || hidden)) return null;
+  if (needed && (optionalDone || hidden) && settingsBackup === null) return null;
 
   const install = async (): Promise<void> => {
     if (xplane.installationPath === null) return;
@@ -115,6 +118,11 @@ export function ReadinessCard({
   return (
     <section className="card readiness" aria-labelledby="readiness-title">
       <h2 id="readiness-title">{t(CommonKey.readyTitle)}</h2>
+      {settingsBackup !== null && (
+        <p className="error" role="alert">
+          {t(CommonKey.readySettingsReset, { file: settingsBackup })}
+        </p>
+      )}
       {!needed && <p className="muted">{t(CommonKey.readyIntro)}</p>}
       <ol className="ready-steps">
         <li>

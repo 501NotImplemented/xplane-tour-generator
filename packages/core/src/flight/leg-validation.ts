@@ -12,6 +12,7 @@
  * - leg order: in-order tours fly the next open leg;
  * - teleport: no position jump (fails the leg when the tour detects them);
  * - pause, time acceleration, replay: noted, never failing (MVP);
+ * - continued from a saved situation (resumed-flight.ts): noted, when it was;
  * - the extended rules the tour or the leg sets (Phase 3, leg-rules.ts).
  *
  * Every rule is listed with its outcome, so a result explains itself.
@@ -170,6 +171,9 @@ export function validateLeg(flight: FlightRecord, tour: Tour, legIndex: number):
     const any = events(kind).length > 0;
     rule(name, any ? RuleOutcome.noted : RuleOutcome.pass, any ? `${Math.round(seconds)} s` : null);
   }
+  if (events(FlightEventKind.resumed).length > 0) {
+    rule(ValidationRule.resumed, RuleOutcome.noted);
+  }
   rules.push(...checkExtendedRules(flight, tour, legIndex));
 
   const failed = rules.some((result) => result.outcome === RuleOutcome.fail);
@@ -246,8 +250,40 @@ export function keepProgress(
   progress: TourProgress,
   legs: readonly TourLeg[],
   now: Date,
+  origins?: readonly (number | undefined)[],
 ): TourProgress {
-  return recount(progress, legs, now);
+  const moved =
+    origins === undefined
+      ? progress
+      : { ...progress, legs: reindexResults(progress.legs, origins, legs) };
+  return recount(moved, legs, now);
+}
+
+/**
+ * Leg results moved to the new positions of their legs: `origins` gives,
+ * for each new leg, the old leg it still is (legOrigins). A result of a
+ * leg that is gone, or that an edit split or joined, is dropped.
+ */
+export function reindexResults(
+  entries: readonly LegProgress[],
+  origins: readonly (number | undefined)[],
+  legs: readonly TourLeg[],
+): LegProgress[] {
+  const newIndex = new Map<number, number>();
+  origins.forEach((old, index) => {
+    if (old !== undefined) newIndex.set(old, index);
+  });
+  return entries.flatMap((entry) => {
+    const index = newIndex.get(entry.index);
+    if (index === undefined) return [];
+    const moved = { ...entry, index };
+    return fits(moved, legs) ? [moved] : [];
+  });
+}
+
+/** How many completed or diverted legs the new progress lost. */
+export function droppedResults(before: TourProgress, after: TourProgress): number {
+  return Math.max(0, before.completedLegs.length - after.completedLegs.length);
 }
 
 /** A leg result from a validation. */

@@ -1,0 +1,272 @@
+{
+  "id": "world-vfr-pl-eagles-nests",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Trail of the Eagles' Nests and the Castles of Silesia",
+    "uk": "Шлях орлиних гнізд і замки Сілезії"
+  },
+  "summary": {
+    "en": "Seven legs in a loop from Kraków along the limestone Jura with its castle ruins to Częstochowa, then west across Opole Silesia to Opole, Brzeg and Wrocław, and back through Nysa, Moszna, St Anne's Mountain, Racibórz and Pszczyna.",
+    "uk": "Сім етапів колом від Кракова вздовж вапнякової Юри з руїнами замків до Ченстохови, далі на захід через Опольську Сілезію до Ополя, Бжега й Вроцлава і назад через Нису, Мошну, Гору Святої Анни, Рацибуж і Пщину."
+  },
+  "story": {
+    "en": "Between Kraków and Częstochowa runs the Polish Jura, a long upland of white limestone cut by dry valleys and crowned with rocks. In the fourteenth century this was the border between the Kingdom of Poland and Silesia, which then belonged to the Bohemian crown, and a chain of castles and watchtowers was built on the rocks, most of them probably in the reign of Casimir the Great. Perched on crags, they gave the region its name: the Trail of the Eagles' Nests, today a marked hiking trail of about 163 km linking some 25 castles and towers.\n\nThe tour first flies the Jura. It passes Ojców National Park and the Renaissance castle of Pieskowa Skała, Rabsztyn and Będzin, the great ruin of Ogrodzieniec, the twin castles of Mirów and Bobolice and the towers of Olsztyn, and lands at Częstochowa beside the Jasna Góra monastery.\n\nFrom there the route turns west into Opole Silesia, the land of the Silesian Piast dukes. It crosses Turawa Lake to Opole and its Piast Tower, follows the Oder to the Renaissance castle of Brzeg and lands at Wrocław. The way back runs south to Nysa, once the seat of the bishops of Wrocław, past the fairy-tale castle of Moszna and over St Anne's Mountain, a basalt hill with a Franciscan sanctuary. The last legs cross Upper Silesia: Racibórz with its Gothic castle chapel, the Rybnik lakes, the palace of Pszczyna and Tyniec Abbey on the Vistula before Kraków.\n\nThe Sudetes are left for a tour of their own. Here the land is gentle: the Jura rises to only about 500 m, and Silesia is a plain of fields, forests and fishponds. The busiest airspace is around the big airports of Katowice and Kraków, whose controlled zones lie close to the route, and around Wrocław.",
+    "uk": "Між Краковом і Ченстоховою тягнеться Польська Юра — довга височина з білого вапняку, порізана сухими долинами й увінчана скелями. У XIV столітті тут проходив кордон між Польським королівством і Сілезією, яка тоді належала чеській короні, і на скелях постав ланцюг замків і сторожових веж, більшість — імовірно, за короля Казимира Великого. Вони сидять на скелях, мов гнізда, звідси й назва краю — Шлях орлиних гнізд. Сьогодні це позначений туристичний маршрут завдовжки близько 163 км, що поєднує приблизно 25 замків і веж.\n\nСпершу тур летить над Юрою. Він минає Ойцівський національний парк і ренесансний замок Пєскова Скала, Рабштин і Бендзин, великі руїни Огродзенця, замки-близнюки Міров і Боболіце та вежі Ольштина, а сідає в Ченстохові біля монастиря Ясна Гура.\n\nЗвідти маршрут повертає на захід, в Опольську Сілезію — край сілезьких князів із династії П'ястів. Він перетинає Туравське озеро до Ополя з його П'ястівською вежею, іде вздовж Одри до ренесансного замку в Бжегу й сідає у Вроцлаві. Дорога назад веде на південь до Ниси, колишньої резиденції вроцлавських єпископів, повз казковий замок Мошна й через Гору Святої Анни — базальтовий пагорб із францисканським санктуарієм. Останні етапи перетинають Верхню Сілезію: Рацибуж із готичною замковою каплицею, рибницькі озера, палац у Пщині й Тинецьке абатство над Віслою перед Краковом.\n\nСудети лишено для окремого туру. Тут земля лагідна: Юра піднімається лише приблизно до 500 м, а Сілезія — рівнина полів, лісів і ставків. Найзавантаженіший простір — довкола великих аеропортів Катовиць і Кракова, чиї контрольовані зони лежать поруч із маршрутом, а також довкола Вроцлава."
+  },
+  "legs": [
+    {
+      "from": "EPKP",
+      "to": "EPKM",
+      "via": [
+        {
+          "name": {
+            "en": "Ojców Castle",
+            "uk": "Замок Ойцув"
+          },
+          "lat": 50.2108,
+          "lon": 19.8289
+        },
+        {
+          "name": {
+            "en": "Pieskowa Skała Castle",
+            "uk": "Замок Пєскова Скала"
+          },
+          "lat": 50.2442,
+          "lon": 19.78,
+          "q": "Q1780430"
+        },
+        {
+          "name": {
+            "en": "Rabsztyn Castle",
+            "uk": "Замок Рабштин"
+          },
+          "lat": 50.3008,
+          "lon": 19.5942
+        },
+        {
+          "name": {
+            "en": "Będzin Castle",
+            "uk": "Бендзинський замок"
+          },
+          "lat": 50.3272,
+          "lon": 19.1291,
+          "q": "Q2193788"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Ojców, Pieskowa Skała, Rabsztyn and Będzin.** From Pobiednik east of Kraków the route turns north-west into the Jura. The narrow valley of the Prądnik is Ojców National Park, the smallest national park in Poland, with limestone rocks, caves and the ruin of Ojców castle. At its northern end stands Pieskowa Skała, a Renaissance castle on a crag, with the rock pillar called Hercules' Club below it. Further west the rebuilt Gothic castle of Rabsztyn sits on a rock near Olkusz, and the leg ends past the stone castle of Będzin on its hill above the Czarna Przemsza.\n\n*Navigation:* pass north of Kraków, outside the Kraków-Balice control zone, then follow the Prądnik valley north past Ojców to Pieskowa Skała and turn west to Rabsztyn and Będzin. Cruise 2,500 ft. Katowice-Muchowiec has a 1,081 m paved runway in the city; Katowice's controlled airspace lies around it, so call early.",
+        "uk": "**Етап 1 — Ойцув, Пєскова Скала, Рабштин і Бендзин.** Із Побєдника на схід від Кракова маршрут повертає на північний захід, на Юру. Вузька долина річки Пронднік — це Ойцівський національний парк, найменший національний парк Польщі, з вапняковими скелями, печерами й руїною Ойцівського замку. На його північному краю стоїть Пєскова Скала — ренесансний замок на скелі, під яким здіймається скельний стовп, прозваний Палицею Геракла. Далі на захід на скелі біля Олькуша сидить відбудований готичний замок Рабштин, а завершується етап біля кам'яного замку в Бендзині на пагорбі над річкою Чорна Пшемша.\n\n*Навігація:* обійдіть Краків із півночі, поза контрольованою зоною Кракова-Балиць, далі долиною Проднік на північ повз Ойцув до Пєскової Скали й поверніть на захід до Рабштина й Бендзина. Висота 2500 футів. Катовиці-Муховець має бетонну смугу 1081 м у межах міста; довкола лежить контрольований простір Катовиць, тож виходьте на зв'язок заздалегідь."
+      }
+    },
+    {
+      "from": "EPKM",
+      "to": "EPRU",
+      "via": [
+        {
+          "name": {
+            "en": "Ogrodzieniec Castle",
+            "uk": "Замок Огродзенець"
+          },
+          "lat": 50.4533,
+          "lon": 19.5521,
+          "q": "Q21155924"
+        },
+        {
+          "name": {
+            "en": "Bobolice Castle",
+            "uk": "Боболицький замок"
+          },
+          "lat": 50.6133,
+          "lon": 19.4931,
+          "q": "Q3509540"
+        },
+        {
+          "name": {
+            "en": "Mirów Castle",
+            "uk": "Замок Мирув"
+          },
+          "lat": 50.6147,
+          "lon": 19.475,
+          "q": "Q3493915"
+        },
+        {
+          "name": {
+            "en": "Olsztyn Castle",
+            "uk": "Замок в Ольштині"
+          },
+          "lat": 50.7497,
+          "lon": 19.2741
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Ogrodzieniec, Mirów, Bobolice and Olsztyn.** This is the heart of the Trail of the Eagles' Nests. The ruin of Ogrodzieniec, one of the largest castles of the Jura, stands on a limestone hill near Podzamcze; rebuilt as a Renaissance residence in the sixteenth century, it was ruined in the Swedish wars of the 1650s. To the north the ruin of Mirów and the rebuilt castle of Bobolice face each other across a few kilometres of meadow. The last castle is Olsztyn, with a round tower and a square tower over the village; first mentioned around 1300 and strengthened by Casimir the Great, it was wrecked in 1587 and 1655.\n\n*Navigation:* fly north-east to Ogrodzieniec, then follow the line of rocks north-west over Bobolice and Mirów to Olsztyn. Cruise 2,500 ft. Częstochowa-Rudniki has a 1,801 m paved runway north-east of the city; the Jasna Góra monastery tower is a good landmark on the approach.",
+        "uk": "**Етап 2 — Огродзенець, Міров, Боболіце й Ольштин.** Це серце Шляху орлиних гнізд. Руїни Огродзенця, одного з найбільших замків Юри, стоять на вапняковому пагорбі біля Подзамча; у XVI столітті його перебудували на ренесансну резиденцію, а у шведських війнах 1650-х років зруйнували. На північ від нього руїна Мірова й відбудований замок Боболіце дивляться одне на одного через кілька кілометрів луків. Останній замок — Ольштин із круглою та чотирикутною вежами над селом; уперше згаданий близько 1300 року й укріплений Казимиром Великим, він був зруйнований у 1587 і 1655 роках.\n\n*Навігація:* летіть на північний схід до Огродзенця, далі вздовж пасма скель на північний захід над Боболіце й Мирувом до Ольштина. Висота 2500 футів. Ченстохова-Рудники має бетонну смугу 1801 м на північний схід від міста; вежа монастиря Ясна Гура — добрий орієнтир на заході на посадку."
+      }
+    },
+    {
+      "from": "EPRU",
+      "to": "EPOP",
+      "via": [
+        {
+          "name": {
+            "en": "Jasna Góra Monastery",
+            "uk": "Монастир Ясна Гура"
+          },
+          "lat": 50.8125,
+          "lon": 19.0972,
+          "q": "Q573920"
+        },
+        {
+          "name": {
+            "en": "Turawa Lake",
+            "uk": "Туравське озеро"
+          },
+          "lat": 50.7219,
+          "lon": 18.1283
+        },
+        {
+          "name": {
+            "en": "Piast Tower, Opole",
+            "uk": "П'ястівська вежа, Ополе"
+          },
+          "lat": 50.6672,
+          "lon": 17.9192
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Jasna Góra, Turawa Lake and Opole.** The leg starts over Częstochowa, where the Pauline monastery of Jasna Góra keeps the icon of the Black Madonna, the best-known shrine in Poland. West of the city the Jura ends and the forests of the Opole region begin. Turawa Lake, a reservoir of about 21 km² on the Mała Panew built in the 1930s, is easy to see from far away. Opole, the old capital of the Piast duchy of Opole, lies on the Oder; on Pasieka island the round Piast Tower, about 42 m high, is all that remains of the dukes' castle.\n\n*Navigation:* pass over Jasna Góra at 1,500 ft above the city at least, then fly west over the forests to Turawa Lake, then south-west to the Oder at Opole. Cruise 2,500 ft, 1,500 ft above the city at least. Opole-Polska Nowa Wieś has a 738 m grass runway west of the city.",
+        "uk": "**Етап 3 — Ясна Гура, Туравське озеро й Ополе.** Етап починається над Ченстоховою, де монастир паулінів Ясна Гура береже ікону Чорної Мадонни — найвідомішу святиню Польщі. На захід від міста Юра закінчується й починаються ліси Опольщини. Туравське озеро — водосховище площею близько 21 км² на річці Мала Панев, збудоване в 1930-х роках, — видно здалеку. Ополе, давня столиця П'ястівського князівства Опольського, лежить над Одрою; на острові Пасєка кругла П'ястівська вежа заввишки близько 42 м — усе, що лишилося від князівського замку.\n\n*Навігація:* пройдіть над Ясною Гурою щонайменше на 1500 футах над містом, далі летіть на захід над лісами до Туравського озера, далі на південний захід до Одри в Ополі. Висота 2500 футів, над містом щонайменше 1500 футів. Ополе-Польська Нова Весь має ґрунтову смугу 738 м на захід від міста."
+      }
+    },
+    {
+      "from": "EPOP",
+      "to": "EPWS",
+      "via": [
+        {
+          "name": {
+            "en": "Brzeg Castle",
+            "uk": "Бжезький замок"
+          },
+          "lat": 50.8638,
+          "lon": 17.4669,
+          "q": "Q9386548"
+        },
+        {
+          "name": {
+            "en": "Oława",
+            "uk": "Олава"
+          },
+          "lat": 50.9497,
+          "lon": 17.2903
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Along the Oder to Brzeg and Wrocław.** The leg follows the Oder downstream. Brzeg was the seat of the Piast dukes of Legnica and Brzeg, and its castle, rebuilt in the sixteenth century, is often called the Silesian Wawel; the Renaissance gatehouse carries a gallery of stone figures of the dukes and their ancestors. Beyond Oława with its town hall tower the river meanders between oxbow lakes and water meadows towards Wrocław, the capital of Silesia, whose cathedral towers on Ostrów Tumski rise to the south of the landing field.\n\n*Navigation:* follow the Oder north-west past Brzeg and Oława. Cruise 2,000 ft. Stay north and east of the Wrocław-Strachowice control zone and pass the city on its north-eastern side. Wrocław-Szymanów has a 769 m grass runway north of the city; watch for gliders and parachuting.",
+        "uk": "**Етап 4 — Уздовж Одри до Бжега й Вроцлава.** Етап іде за течією Одри. Бжег був резиденцією П'ястівських князів Легницьких і Бжезьких, а його замок, перебудований у XVI столітті, часто називають Сілезьким Вавелем; ренесансна надбрамна будівля несе галерею кам'яних постатей князів та їхніх предків. За Олавою з вежею ратуші річка петляє між старицями й заплавними луками до Вроцлава, столиці Сілезії, чиї соборні вежі на Тумському острові видніють на південь від аеродрому.\n\n*Навігація:* ідіть уздовж Одри на північний захід повз Бжег і Олаву. Висота 2000 футів. Тримайтеся на північ і схід від контрольованої зони Вроцлава-Страховиць і обходьте місто з північного сходу. Вроцлав-Шиманув має ґрунтову смугу 769 м на північ від міста; зважайте на планери й парашутистів."
+      }
+    },
+    {
+      "from": "EPWS",
+      "to": "EPKN",
+      "via": [
+        {
+          "name": {
+            "en": "Nysa",
+            "uk": "Ниса"
+          },
+          "lat": 50.4736,
+          "lon": 17.3339
+        },
+        {
+          "name": {
+            "en": "Moszna Castle",
+            "uk": "Замок у Мошні"
+          },
+          "lat": 50.4414,
+          "lon": 17.7694,
+          "q": "Q1133188"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Nysa and Moszna.** South of Wrocław the route crosses open farmland to Nysa on the Nysa Kłodzka. For centuries the town belonged to the bishops of Wrocław, and its churches earned it the name of the Silesian Rome; the tall roof of St James's church stands over the centre. To the west lie the reservoirs of Otmuchów and Nysa, and on the horizon the first ridges of the Sudetes. Moszna, east of Nysa, is a palace of many towers and turrets, rebuilt around 1900 for the Tiele-Winckler family, set in a park with old avenues.\n\n*Navigation:* fly south past the east side of Wrocław to Nysa, then east to Moszna. Cruise 2,500 ft. Kamień Śląski has a 1,201 m paved runway beside the palace where St Hyacinth is held to have been born; Góra Świętej Anny lies just south-east.",
+        "uk": "**Етап 5 — Ниса й Мошна.** На південь від Вроцлава маршрут перетинає відкриті поля до Ниси над Ниською Кладзькою. Століттями місто належало вроцлавським єпископам, а його храми принесли йому назву Сілезького Риму; високий дах костелу Святого Якова здіймається над центром. На захід лежать водосховища Отмухув і Ниса, а на обрії — перші хребти Судетів. Мошна, на схід від Ниси, — палац із безліччю веж і башточок, перебудований близько 1900 року для родини Тіле-Вінклерів, серед парку зі старими алеями.\n\n*Навігація:* летіть на південь, обминаючи Вроцлав зі сходу, до Ниси, далі на схід до Мошни. Висота 2500 футів. Камінь-Шльонський має бетонну смугу 1201 м поруч із палацом, де, за переказом, народився святий Яцек; Гора Святої Анни лежить одразу на південний схід."
+      }
+    },
+    {
+      "from": "EPKN",
+      "to": "EPRG",
+      "via": [
+        {
+          "name": {
+            "en": "St Anne's Mountain",
+            "uk": "Гора Святої Анни"
+          },
+          "lat": 50.45,
+          "lon": 18.1667,
+          "q": "Q521341"
+        },
+        {
+          "name": {
+            "en": "Racibórz Castle",
+            "uk": "Рацибузький замок"
+          },
+          "lat": 50.0961,
+          "lon": 18.2206
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — St Anne's Mountain and Racibórz.** St Anne's Mountain, about 400 m high, is a basalt hill left by an ancient volcano, the highest point of the plain around it. A Franciscan monastery and a Calvary of chapels cover its slopes, and below them lie a large amphitheatre and a monument recalling the fighting of the Silesian Uprising of 1921. The route then turns south down the Oder to Racibórz. Its castle, mentioned as early as 1108, keeps the chapel of St Thomas Becket built around 1290, called the pearl of Silesian Gothic.\n\n*Navigation:* climb past the east side of St Anne's Mountain, then follow the Oder south to Racibórz and turn east to Rybnik. Cruise 2,500 ft. Rybnik-Gotartowice has a 600 m grass runway; the Rybnik reservoir with the power station chimneys beside it lies about 10 km north-west.",
+        "uk": "**Етап 6 — Гора Святої Анни й Рацибуж.** Гора Святої Анни, заввишки близько 400 м, — базальтовий пагорб, залишок давнього вулкана й найвища точка навколишньої рівнини. Схили вкривають францисканський монастир і Кальварія з каплицями, а під ними лежать великий амфітеатр і пам'ятник, що нагадує про бої Сілезького повстання 1921 року. Далі маршрут повертає на південь уздовж Одри до Рацибужа. Його замок, згаданий ще 1108 року, зберігає каплицю Святого Томаса Бекета, збудовану близько 1290 року, — її називають перлиною сілезької готики.\n\n*Навігація:* наберіть висоту, минаючи Гору Святої Анни зі сходу, далі вздовж Одри на південь до Рацибужа й на схід до Рибника. Висота 2500 футів. Рибник-Ґотартовіце має ґрунтову смугу 600 м; приблизно за 10 км на північний захід — Рибницьке водосховище з трубами електростанції поруч."
+      }
+    },
+    {
+      "from": "EPRG",
+      "to": "EPKP",
+      "via": [
+        {
+          "name": {
+            "en": "Pszczyna Castle",
+            "uk": "Замок у Пщині"
+          },
+          "lat": 49.9782,
+          "lon": 18.9405,
+          "q": "Q7221849"
+        },
+        {
+          "name": {
+            "en": "Tyniec Abbey",
+            "uk": "Тинецьке абатство"
+          },
+          "lat": 50.0194,
+          "lon": 19.8019,
+          "q": "Q334336"
+        },
+        {
+          "name": {
+            "en": "Wawel Castle",
+            "uk": "Вавельський замок"
+          },
+          "lat": 50.0544,
+          "lon": 19.9366,
+          "q": "Q18820"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Pszczyna, the Vistula and Tyniec.** East of Rybnik the route crosses the southern edge of the Upper Silesian coal basin to Pszczyna, whose palace, the residence of the princes of Pless, stands in a large landscape park; nearby is a show reserve of European bison. Further east the land drops to the Vistula and its fishponds. Tyniec Abbey stands on a white limestone cliff above the river; the Benedictines are traditionally said to have been brought here in 1044. Beyond it lies Kraków, with Wawel Hill in the centre.\n\n*Navigation:* fly east over Pszczyna, then follow the Vistula to Tyniec. Cruise 2,500 ft. Tyniec and Wawel lie close to or inside the Kraków-Balice control zone: ask for a crossing over Wawel or pass south of the city back to Pobiednik. Pobiednik has a 1,100 m grass runway east of Kraków.",
+        "uk": "**Етап 7 — Пщина, Вісла й Тинець.** На схід від Рибника маршрут перетинає південний край Верхньосілезького вугільного басейну до Пщини, чий палац, резиденція князів Плеських, стоїть серед великого пейзажного парку; поруч — показовий заповідник європейських зубрів. Далі на схід земля спускається до Вісли та її ставків. Тинецьке абатство стоїть на білій вапняковій скелі над річкою; за переказом, бенедиктинців привели сюди 1044 року. За ним лежить Краків із Вавельським пагорбом у центрі.\n\n*Навігація:* летіть на схід над Пщиною, далі вздовж Вісли до Тинця. Висота 2500 футів. Тинець і Вавель лежать біля контрольованої зони Кракова-Балиць або в ній: попросіть дозвіл на перетин над Вавелем або обійдіть місто з півдня назад до Побєдника. Побєднік має ґрунтову смугу 1100 м на схід від Кракова."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Trail_of_the_Eagles%27_Nests",
+    "https://en.wikipedia.org/wiki/Rabsztyn_Castle",
+    "https://pl.wikipedia.org/wiki/Zamek_w_Olsztynie_(wojew%C3%B3dztwo_%C5%9Bl%C4%85skie)",
+    "https://pl.wikipedia.org/wiki/Jezioro_Turawskie",
+    "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Piastowska_w_Opolu",
+    "https://en.wikipedia.org/wiki/Racib%C3%B3rz_Castle",
+    "https://en.wikipedia.org/wiki/Brzeg_Castle"
+  ]
+}

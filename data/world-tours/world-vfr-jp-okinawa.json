@@ -1,0 +1,202 @@
+{
+  "id": "world-vfr-jp-okinawa",
+  "countries": ["JP"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": false,
+  "title": {
+    "en": "Okinawa and the Ryukyus: Gusuku Castles, 1945 and Coral Islands",
+    "uk": "Окінава й острови Рюкю: замки гусуку, 1945 рік і коралові острови"
+  },
+  "summary": {
+    "en": "Six legs in a turboprop down the Ryukyu chain: from Ie Jima along Okinawa's landing beaches of 1945 to Naha, over Shuri Castle and Mabuni Hill to the Kerama Islands and Kume, across the sea to Miyako, and on through Tarama, Ishigaki, Taketomi and Hateruma to Yonaguni, the westernmost island of Japan.",
+    "uk": "Шість етапів на турбогвинтовому літаку вздовж ланцюга Рюкю: від Іедзіми повз пляжі висадки 1945 року на Окінаві до Нахи, над замком Сюрі й пагорбом Мабуні до островів Керама й Кумедзіми, через море до Міяко і далі через Тараму, Ісігакі, Такетомі й Хатеруму до Йонагуні, найзахіднішого острова Японії."
+  },
+  "story": {
+    "en": "The Ryukyu Islands run south-west from Kyushu towards Taiwan, a chain of coral and volcanic islands between the East China Sea and the Pacific. From the 15th century they formed the Ryukyu Kingdom, whose kings ruled from Shuri. Its stone castles, the gusuku, and related sites were listed by UNESCO in 2000. Nakijin, the castle of the northern kingdom of Hokuzan, which fell to the king of Chūzan in 1416, and Zakimi, built by the general Gosamaru between 1416 and 1422, still stand on their limestone ridges.\n\nIn 1945 the islands became the scene of the battle of Okinawa. US troops landed in the Kerama Islands on 26 March, and on 1 April the main landing came ashore on the Hagushi beaches and took the Kadena and Yomitan airfields within hours. Ie Shima was taken between 16 and 21 April; the war correspondent Ernie Pyle was killed there on 18 April. Kamikaze aircraft from Kyushu and Taiwan attacked the fleet offshore, while carriers of the British Pacific Fleet struck the airfields of the Sakishima islands. Shuri Castle fell on 29 May, and organised resistance ended in the south in late June. On Mabuni Hill the Cornerstone of Peace, unveiled in 1995, carries the names of more than 240,000 people of every nationality who died in the battle. On 19 August 1945 two white Japanese aircraft marked with green crosses landed on Ie Shima with the first surrender delegation, which flew on to Manila in an American transport.\n\nThe tour starts at Ie Jima and follows Okinawa's west coast past the landing beaches to Naha. It then turns over Shuri and the southern battlefields to the Kerama Islands and Kume. A long sea leg leads to Miyako, and the route hops on through Tarama and Ishigaki, past the old village on Taketomi, to Hateruma, the southernmost inhabited island of Japan. It ends at Yonaguni, the westernmost, about 107 km from Taiwan.\n\nThe US bases on Okinawa have their own control zones. Typhoons are common from summer into autumn.",
+    "uk": "Острови Рюкю тягнуться на південний захід від Кюсю до Тайваню — ланцюг коралових і вулканічних островів між Східнокитайським морем і Тихим океаном. Від XV століття тут існувало королівство Рюкю, правителі якого жили в Сюрі. Його кам'яні замки гусуку та пов'язані з ними пам'ятки 2000 року внесено до списку ЮНЕСКО. Накідзін, замок північного королівства Хокудзан, яке 1416 року підкорив правитель Тюдзану, і Дзакімі, збудований полководцем Госамару між 1416 і 1422 роками, досі стоять на своїх вапнякових грядах.\n\n1945 року острови стали ареною битви за Окінаву. Американські війська висадилися на островах Керама 26 березня, а 1 квітня головний десант вийшов на пляжі Хагусі й за кілька годин захопив аеродроми Кадена та Йомітан. Іедзіму взяли між 16 і 21 квітня; 18 квітня там загинув військовий кореспондент Ерні Пайл. Літаки камікадзе з Кюсю й Тайваню атакували флот біля берегів, а авіаносці Британського тихоокеанського флоту завдавали ударів по аеродромах островів Сакісіма. Замок Сюрі впав 29 травня, а організований опір на півдні припинився наприкінці червня. На пагорбі Мабуні стоїть Наріжний камінь миру, відкритий 1995 року, з іменами понад 240 000 людей усіх національностей, що загинули в битві. 19 серпня 1945 року два білі японські літаки з зеленими хрестами сіли на Іедзімі з першою делегацією для переговорів про капітуляцію, яка далі полетіла до Маніли американським транспортним літаком.\n\nТур починається на Іедзімі й іде західним узбережжям Окінави повз пляжі висадки до Нахи. Тоді він повертає над Сюрі та південними полями битви до островів Керама й Кумедзіми. Довгий морський етап веде до Міяко, а далі маршрут переходить через Тараму й Ісігакі, повз старе селище на Такетомі, до Хатеруми — найпівденнішого заселеного острова Японії. Закінчується він на Йонагуні, найзахіднішому, приблизно за 107 км від Тайваню.\n\nАмериканські бази на Окінаві мають власні контрольовані зони. Тайфуни тут часті від літа до осені."
+  },
+  "legs": [
+    {
+      "from": "RORE",
+      "to": "ROAH",
+      "via": [
+        {
+          "name": { "en": "Nakijin Castle", "uk": "Замок Накідзін" },
+          "lat": 26.6908,
+          "lon": 127.9303
+        },
+        {
+          "name": { "en": "Cape Zanpa lighthouse", "uk": "Маяк мису Дзампа" },
+          "lat": 26.4411,
+          "lon": 127.7136
+        },
+        {
+          "name": {
+            "en": "Hagushi beaches, mouth of the Hija River",
+            "uk": "Пляжі Хагусі, гирло річки Хідза"
+          },
+          "lat": 26.374,
+          "lon": 127.731
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Nakijin, Cape Zanpa and the Hagushi beaches.** Ie Jima is a flat island with a single peak; a memorial marks the spot where Ernie Pyle was killed, and in August 1945 the aircraft of the Japanese surrender delegation landed here. The route crosses the channel east to the Motobu peninsula and Nakijin Castle, whose winding limestone walls, about 1.5 km of them, follow the ridge above the sea. It then turns south-west along the coast to Cape Zanpa, a cliff headland with a white lighthouse. Just south of it the coast curves into the Hagushi beaches on either side of the mouth of the Hija River, where the main US landing came ashore on 1 April 1945. The leg follows the coast south to Naha.\n\n*Navigation:* fly 2,500 ft over the Motobu peninsula, then follow the west coast offshore. South of Cape Zanpa the coast runs past the control zones of Kadena Air Base and Futenma: get a clearance from Naha Approach and stay over the sea. Naha has a 3,009 m paved runway shared with the Japan Air Self-Defense Force; expect heavy traffic.",
+        "uk": "**Етап 1 — Накідзін, мис Дзампа і пляжі Хагусі.** Іедзіма — плаский острів з однією вершиною; пам'ятний знак позначає місце, де загинув Ерні Пайл, а в серпні 1945 року тут сіли літаки японської делегації для переговорів про капітуляцію. Маршрут перетинає протоку на схід до півострова Мотобу й замку Накідзін, чиї звивисті вапнякові мури — близько 1,5 км — ідуть грядою над морем. Тоді він повертає на південний захід уздовж узбережжя до мису Дзампа, скелястого виступу з білим маяком. Одразу на південь від нього берег вигинається пляжами Хагусі обабіч гирла річки Хідза, куди 1 квітня 1945 року вийшов головний американський десант. Етап іде вздовж берега на південь до Нахи.\n\n*Навігація:* над півостровом Мотобу 2500 футів, далі вздовж західного узбережжя над морем. На південь від мису Дзампа берег минає контрольовані зони авіабази Кадена й Футемми: отримайте дозвіл у диспетчера підходу Нахи й тримайтеся над морем. В аеропорту Наха смуга 3009 м із твердим покриттям, спільна з Повітряними силами самооборони Японії; чекайте щільного руху."
+      }
+    },
+    {
+      "from": "ROAH",
+      "to": "ROKJ",
+      "via": [
+        {
+          "name": { "en": "Shuri Castle", "uk": "Замок Сюрі" },
+          "lat": 26.217,
+          "lon": 127.7195
+        },
+        {
+          "name": {
+            "en": "Peace Memorial Park, Mabuni Hill",
+            "uk": "Парк пам'яті миру, пагорб Мабуні"
+          },
+          "lat": 26.0919,
+          "lon": 127.7211
+        },
+        {
+          "name": { "en": "Himeyuri monument", "uk": "Пам'ятник Хімеюрі" },
+          "lat": 26.0965,
+          "lon": 127.6907
+        },
+        {
+          "name": {
+            "en": "Kerama Islands, eastern point of Zamami",
+            "uk": "Острови Керама, східний край Дзамамі"
+          },
+          "lat": 26.2265,
+          "lon": 127.3349
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Shuri, Mabuni Hill and the Kerama Islands.** From Naha the route turns east over the city to Shuri Castle on its hill, the seat of the Ryukyu kings, destroyed in 1945, rebuilt from 1992 and being rebuilt again after a fire in 2019. It then runs south over the farmland where the battle ended in June 1945, to the Peace Memorial Park on Mabuni Hill, above cliffs on the Pacific, where the Cornerstone of Peace lists the dead. A little west stands the Himeyuri monument, in memory of the schoolgirls and teachers sent to work as nurses in the army's cave hospitals. The route then crosses west to the Kerama Islands, a national park since 2014, where US troops first landed on 26 March 1945, and on to Kume.\n\n*Navigation:* stay inside Naha's control zone as cleared, 2,000 ft over the city, then 1,500 ft along the south coast. Over the water cruise 4,500 ft. Kumejima has a 2,001 m paved runway at the western end of the island.",
+        "uk": "**Етап 2 — Сюрі, пагорб Мабуні й острови Керама.** Від Нахи маршрут повертає на схід над містом до замку Сюрі на пагорбі — осідку королів Рюкю, зруйнованого 1945 року, відбудованого з 1992-го й знову відбудовуваного після пожежі 2019 року. Далі він іде на південь над сільськими угіддями, де в червні 1945 року закінчилася битва, до Парку пам'яті миру на пагорбі Мабуні над кручами Тихого океану, де Наріжний камінь миру зберігає імена загиблих. Трохи західніше стоїть пам'ятник Хімеюрі на згадку про школярок і вчителів, яких відправили працювати санітарками в армійські печерні шпиталі. Тоді маршрут перетинає море на захід до островів Керама — національного парку з 2014 року, де 26 березня 1945 року вперше висадилися американські війська, — і далі до Кумедзіми.\n\n*Навігація:* у контрольованій зоні Нахи летіть, як дозволить диспетчер, над містом на 2000 футах, далі вздовж південного узбережжя на 1500 футах. Над морем крейсерська висота 4500 футів. На Кумедзімі смуга 2001 м із твердим покриттям на західному краю острова."
+      }
+    },
+    {
+      "from": "ROKJ",
+      "to": "ROMY",
+      "via": [
+        {
+          "name": { "en": "Ikema Island and its bridge", "uk": "Острів Ікема та його міст" },
+          "lat": 24.917,
+          "lon": 125.25
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Across the Miyako Strait to Ikema and Miyako.** This is the long sea leg of the tour: about 120 NM south-west from Kume across the open water between the Okinawa group and the Sakishima islands, with no land in between. Miyako appears as a low, flat limestone island fringed with coral reef. The route makes landfall over Ikema, a small island off its northern tip, joined to Miyako by the 1,425 m Ikema Bridge, completed in 1992. The turquoise shallows around the bridge are clear from far off. From there the leg runs south over the sugar-cane fields of Miyako to the airport, just south-east of the town of Hirara.\n\n*Navigation:* climb to 6,500 ft and hold about 220°; carry life jackets and file a flight plan, as there is no land for an hour or so. Descend over Ikema and cross Miyako at 1,500 ft. Miyako has a 2,004 m paved runway; check the weather on the route before leaving Kume, as showers can build over the sea.",
+        "uk": "**Етап 3 — Через протоку Міяко до Ікеми й Міяко.** Це довгий морський етап туру: близько 120 морських миль на південний захід від Кумедзіми через відкриту воду між групою Окінави й островами Сакісіма, без жодної землі між ними. Міяко з'являється як низький плаский вапняковий острів в облямівці коралового рифу. До берега маршрут виходить над Ікемою, маленьким островом біля північного краю Міяко, з'єднаним із ним мостом Ікема завдовжки 1425 м, добудованим 1992 року. Бірюзове мілководдя довкола мосту видно здалеку. Звідти етап іде на південь над полями цукрової тростини до аеропорту трохи на південний схід від міста Хірара.\n\n*Навігація:* наберіть 6500 футів і тримайте курс близько 220°; майте рятувальні жилети й подайте план польоту, бо приблизно годину під вами не буде землі. Знижуйтеся над Ікемою й перетинайте Міяко на 1500 футах. У Міяко смуга 2004 м із твердим покриттям; перед вильотом із Кумедзіми перевірте погоду на маршруті, бо над морем можуть розвиватися зливи."
+      }
+    },
+    {
+      "from": "ROMY",
+      "to": "ROIG",
+      "via": [
+        {
+          "name": { "en": "Irabu Bridge", "uk": "Міст Ірабу" },
+          "lat": 24.812,
+          "lon": 125.24
+        },
+        {
+          "name": { "en": "Shimoji-shima Airport", "uk": "Аеропорт Сімодзісіма" },
+          "lat": 24.8267,
+          "lon": 125.1447
+        },
+        {
+          "name": { "en": "Tarama Island", "uk": "Острів Тарама" },
+          "lat": 24.6694,
+          "lon": 124.7017
+        },
+        {
+          "name": {
+            "en": "Hirakubo Point, northern Ishigaki",
+            "uk": "Мис Хіракубо, північ Ісігакі"
+          },
+          "lat": 24.6103,
+          "lon": 124.3159
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Irabu Bridge, Shimoji and Tarama.** From Miyako the route heads west over the Irabu Bridge, 3.54 km long and opened in 2015, which links Hirara to Irabu across a strait of coral shallows. Beyond it lies Shimoji-shima and its 3,000 m runway, built in the early 1970s and used for many years by Japan Airlines and All Nippon Airways to train their pilots; scheduled flights began there in 2019. The route then crosses the sea to Tarama, a small round island midway between Miyako and Ishigaki, and on to Hirakubo Point, the northern tip of Ishigaki. The leg follows Ishigaki's east coast south to the airport.\n\n*Navigation:* cruise 3,500 ft; stay clear of the Shimoji-shima traffic pattern and pass along its runway only with clearance. Over the sea carry life jackets. Down Ishigaki's east coast keep the higher ground, with Mount Omoto at 526 m, to the west. New Ishigaki has a 2,010 m paved runway near the coast.",
+        "uk": "**Етап 4 — Міст Ірабу, Сімодзі й Тарама.** Від Міяко маршрут іде на захід над мостом Ірабу завдовжки 3,54 км, відкритим 2015 року, що з'єднує Хірару з островом Ірабу через протоку з кораловим мілководдям. За ним лежить Сімодзісіма зі смугою завдовжки 3000 м, збудованою на початку 1970-х років; багато років на ній тренували своїх пілотів Japan Airlines і All Nippon Airways, а 2019 року почалися регулярні рейси. Тоді маршрут перетинає море до Тарами, невеликого круглого острова посередині між Міяко й Ісігакі, і далі до мису Хіракубо, північного краю Ісігакі. Етап іде вздовж східного берега Ісігакі на південь до аеропорту.\n\n*Навігація:* крейсерська висота 3500 футів; не заходьте в коло польотів Сімодзісіми й пролітайте вздовж смуги лише з дозволу диспетчера. Над морем майте рятувальні жилети. Уздовж східного берега Ісігакі тримайте вищі гори з вершиною Омото (526 м) на заході. У Новому Ісігакі смуга 2010 м із твердим покриттям біля узбережжя."
+      }
+    },
+    {
+      "from": "ROIG",
+      "to": "RORH",
+      "via": [
+        {
+          "name": { "en": "Taketomi Island", "uk": "Острів Такетомі" },
+          "lat": 24.3247,
+          "lon": 124.0878,
+          "q": "Q474560"
+        },
+        {
+          "name": { "en": "Hateruma Island", "uk": "Острів Хатерума" },
+          "lat": 24.0592,
+          "lon": 123.7825,
+          "q": "Q697600"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Taketomi and Hateruma.** South-west of Ishigaki the route passes over Taketomi, a small flat island 4 km off the coast, whose village keeps its traditional houses with red-tiled roofs, stone walls and sandy streets. To the west lies the dark green bulk of Iriomote, about 90 percent covered in jungle and mangrove and part of a UNESCO natural World Heritage site since 2021. The route then crosses open sea to Hateruma, the southernmost inhabited island of Japan, and one of the few places in the country where the Southern Cross can be seen. Its lighthouse stands on the highest point of the island.\n\n*Navigation:* cruise 2,500 ft over Taketomi, keep Iriomote well to the west, and cross to Hateruma at 3,500 ft with life jackets aboard. Hateruma has an 801 m paved runway with no scheduled service; do not count on fuel there and fill up at Ishigaki for both this leg and the next.",
+        "uk": "**Етап 5 — Такетомі й Хатерума.** На південний захід від Ісігакі маршрут проходить над Такетомі — невеликим пласким островом за 4 км від берега, чиє селище зберігає традиційні будинки з червоною черепицею, кам'яні мури й піщані вулиці. На заході лежить темно-зелена громада Іріомоте, приблизно на 90 відсотків укрита джунглями й манграми, з 2021 року — частина природної пам'ятки Світової спадщини ЮНЕСКО. Далі маршрут перетинає відкрите море до Хатеруми — найпівденнішого заселеного острова Японії й одного з небагатьох місць у країні, звідки видно Південний Хрест. Його маяк стоїть на найвищій точці острова.\n\n*Навігація:* над Такетомі 2500 футів, Іріомоте тримайте далеко на заході, а до Хатеруми летіть на 3500 футах із рятувальними жилетами на борту. На Хатерумі смуга 801 м із твердим покриттям без регулярних рейсів; не розраховуйте там на пальне й заправтеся на Ісігакі на обидва етапи."
+      }
+    },
+    {
+      "from": "RORH",
+      "to": "ROYN",
+      "via": [
+        {
+          "name": { "en": "Cape Agarizaki lighthouse", "uk": "Маяк мису Агарідзакі" },
+          "lat": 24.4623,
+          "lon": 123.043
+        },
+        {
+          "name": {
+            "en": "Cape Irizaki, westernmost point of Japan",
+            "uk": "Мис Ірідзакі, найзахідніша точка Японії"
+          },
+          "lat": 24.45,
+          "lon": 122.9342
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Cape Agarizaki and Cape Irizaki on Yonaguni.** The last leg crosses about 45 NM of open sea north-west to Yonaguni, a hilly island of cliffs and pasture. Landfall is at Cape Agarizaki, its eastern cape, about 100 m high, with a lighthouse and the small native Yonaguni horses grazing on the grass above the cliffs. The route then follows the island west to Cape Irizaki. The rock of Tuishi just off the cape is the westernmost point of Japan, and Taiwan lies about 107 km beyond it, past the horizon to the west. The airport lies on the north coast between the two capes.\n\n*Navigation:* hold about 300° at 3,500 ft with life jackets aboard, make landfall at Agarizaki and follow the coast west at 1,500 ft. Do not continue west past Cape Irizaki towards Taiwan. Yonaguni has a 1,997 m paved runway; expect strong winds and turbulence off the hills.",
+        "uk": "**Етап 6 — Мис Агарідзакі й мис Ірідзакі на Йонагуні.** Останній етап перетинає близько 45 морських миль відкритого моря на північний захід до Йонагуні — горбистого острова круч і пасовищ. До берега маршрут виходить біля мису Агарідзакі, східного мису острова заввишки близько 100 м, з маяком і маленькими місцевими конями йонагуні, що пасуться на траві над кручами. Тоді маршрут іде вздовж острова на захід до мису Ірідзакі. Скеля Туїсі біля самого мису — найзахідніша точка Японії, а приблизно за 107 км за нею, за обрієм на заході, лежить Тайвань. Аеропорт лежить на північному березі між двома мисами.\n\n*Навігація:* тримайте курс близько 300° на 3500 футах із рятувальними жилетами на борту, вийдіть до берега біля Агарідзакі й летіть уздовж узбережжя на захід на 1500 футах. Не продовжуйте політ на захід за мис Ірідзакі, у бік Тайваню. На Йонагуні смуга 1997 м із твердим покриттям; чекайте сильного вітру й турбулентності від пагорбів."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+    "https://en.wikipedia.org/wiki/Gusuku_Sites_and_Related_Properties_of_the_Kingdom_of_Ryukyu",
+    "https://en.wikipedia.org/wiki/Shuri_Castle",
+    "https://en.wikipedia.org/wiki/Nakijin_Castle",
+    "https://en.wikipedia.org/wiki/Zakimi_Castle",
+    "https://en.wikipedia.org/wiki/Ernie_Pyle",
+    "https://en.wikipedia.org/wiki/Bataan_1_and_Bataan_2",
+    "https://en.wikipedia.org/wiki/British_Pacific_Fleet",
+    "https://en.wikipedia.org/wiki/Cornerstone_of_Peace",
+    "https://en.wikipedia.org/wiki/Himeyuri_students",
+    "https://atlasobscura.com/places/okinawa-prefectural-peace-memorial-park",
+    "https://en.wikipedia.org/wiki/Kerama_Islands",
+    "https://en.wikipedia.org/wiki/Miyako-jima",
+    "https://www.kanpai-japan.com/okinawa/miyako-jima/irabu-ohashi-bridge",
+    "https://en.wikipedia.org/wiki/Shimojishima_Airport",
+    "https://en.wikipedia.org/wiki/Tarama,_Okinawa",
+    "https://en.wikipedia.org/wiki/Taketomi_Island",
+    "https://en.wikipedia.org/wiki/Iriomote_Island",
+    "https://en.wikipedia.org/wiki/Hateruma",
+    "https://en.wikipedia.org/wiki/Yonaguni",
+    "https://ibiblio.org/lighthouse/jpsk.htm",
+    "https://www.ibiblio.org/lighthouse/jpns.htm"
+  ]
+}

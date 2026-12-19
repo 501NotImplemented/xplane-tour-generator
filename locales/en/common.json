@@ -395,6 +395,8 @@
     "addBefore": "before {{ident}}",
     "addAtEnd": "at the end",
     "returnStop": "back to {{ident}}",
+    "resultsDropped_one": "The edit dropped the result of {{count}} flown leg: that leg is no longer in the route.",
+    "resultsDropped_other": "The edit dropped the results of {{count}} flown legs: those legs are no longer in the route.",
     "legs": "Legs",
     "version": "Version {{version}}",
     "edited": "changed after it was generated",
@@ -495,6 +497,9 @@
     "editParts": "Parts of the tour to edit",
     "saving": "Saving…",
     "autosaved": "Saved",
+    "notSaved": "Not saved.",
+    "retrySave": "Try again",
+    "nameRequired": "A tour needs a name: the details are saved once it has one.",
     "forMyAircraft": "For my aircraft ({{name}})",
     "forMyAircraftHint": "Tours planned for the class of the aircraft picked as My aircraft",
     "inViewOnly": "Only on the map",
@@ -566,6 +571,7 @@
     "rulePause": "Pause",
     "ruleTimeAcceleration": "Time acceleration",
     "ruleReplay": "Replay",
+    "ruleResumed": "Continued from a saved situation",
     "ruleDiversion": "Diversion",
     "ruleAltitudeBand": "Altitude band",
     "ruleSpeedLimit": "Speed limit",
@@ -799,6 +805,12 @@
     "fly": "Start the flight",
     "loading": "Reading the airport…",
     "waiting": "X-Plane is loading the flight…",
+    "active": {
+      "taxi-out": "The aircraft is taxiing: a flight is under way. Starting the leg ends it, and it is recorded as broken off.",
+      "airborne": "The aircraft is in the air: a flight is under way. Starting the leg ends it, and it is recorded as broken off, not as flown.",
+      "landing-roll": "The aircraft has just landed and is still rolling. Let it stop first, so the flight is recorded as flown; starting the leg now ends it as broken off."
+    },
+    "activeConfirm": "End the flight under way and start the leg",
     "started": "New flight at {{from}}, {{start}}. {{from}} → {{to}} is in the FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane did not accept the flight. Its Log.txt says why, in the lines that start with “XTourGenerator”.",
@@ -836,7 +848,8 @@
     "bad-series": "The series cannot be made: it needs a country, a base with a radius, or departure airports.",
     "no-navdata": "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder in Settings.",
     "no-airline-routes": "The open data has no routes for this airline: none of its flights has been recorded yet. Choose another airline, or give its routes yourself under “Your own routes” below the list.",
-    "no-schedules": "These files hold no schedules: choose the Random Flight Database archive (Random Flight Database.zip) or its Database.db, or a folder of OpenSky flight lists (flightlist_….csv.gz)."
+    "no-schedules": "These files hold no schedules: choose the Random Flight Database archive (Random Flight Database.zip) or its Database.db, or a folder of OpenSky flight lists (flightlist_….csv.gz).",
+    "active-flight": "A flight is under way in X-Plane. Finish it first, or confirm that it should end."
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
@@ -1797,6 +1810,7 @@
   },
   "ready": {
     "title": "Getting ready",
+    "settingsReset": "The settings file could not be read, so the settings started over from the defaults. Your old file is kept as {{file}}: set the X-Plane folder and your other choices again, or copy them from it.",
     "intro": "A few things the app needs before your first tour. This card goes away when they are done.",
     "xplane": "X-Plane folder found",
     "xplaneMissing": "X-Plane folder not found",
@@ -2264,7 +2278,8 @@
     "title": "Ground along the leg",
     "highest": "Highest ground: {{feet, number}} ft, {{distance}} NM from {{from}}.",
     "planned": "Planned altitude: {{feet, number}} ft.",
-    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way.",
+    "low": "The planned altitude is less than 1,000 ft above the highest ground on the way: fly at least {{feet, number}} ft.",
+    "below": "The planned altitude is below the highest ground on the way: climb to at least {{feet, number}} ft, or fly round the high ground.",
     "source": "Heights:",
     "failed": "The ground along the leg could not be loaded."
   },

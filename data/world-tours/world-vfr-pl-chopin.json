@@ -1,0 +1,204 @@
+{
+  "id": "world-vfr-pl-chopin",
+  "countries": ["PL", "CZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "In the Footsteps of Chopin: from Warsaw to Duszniki",
+    "uk": "Слідами Шопена: від Варшави до Душників"
+  },
+  "summary": {
+    "en": "Five legs through the Poland of Fryderyk Chopin's youth: Warsaw and the Holy Cross Church, his birthplace at Żelazowa Wola and Brochów, the summer holidays at Szafarnia, Toruń and Kuyavia, the Radziwiłł lodge at Antonin, Wrocław and the spa of Duszniki-Zdrój, ending in Bohemia at Nové Město nad Metují.",
+    "uk": "П'ять етапів Польщею юного Фридерика Шопена: Варшава й костел Святого Хреста, місце народження в Желязовій Волі й Брохув, літні канікули в Шафарні, Торунь і Куявія, мисливський палац Радзивіллів в Антоніні, Вроцлав і курорт Душники-Здруй, із завершенням у Чехії, в Нове-Месті-над-Метуєю."
+  },
+  "story": {
+    "en": "Fryderyk Chopin was born on 1 March 1810 at Żelazowa Wola, a manor west of Warsaw where his father taught the children of the Skarbek family. He grew up in Warsaw, studied at its conservatory and gave his first public concerts there. On 2 November 1830 he left for Vienna and never returned to Poland; he settled in Paris and died there in 1849. In those twenty years in Poland he travelled a good deal: to summer holidays in the countryside, to spas and to the estates of patrons. This tour links those places, all within a short flight of each other.\n\nThe first leg starts over Warsaw, where Chopin's heart was sealed in a pillar of the Holy Cross Church in 1879, and where the main airport has borne his name since 2001. It passes the manor of Żelazowa Wola, now a museum in a park on the Utrata, and the fortified Renaissance church of Brochów, where he was baptised and his parents had married. The second leg flies north to Szafarnia, where the teenage Chopin spent the summers of 1824 and 1825 and wrote home a humorous handwritten newsletter, the \"Kurier Szafarski\". The third crosses Toruń and the Kuyavian plain, whose kujawiak dance, with the mazur and the oberek, lives on in his mazurkas.\n\nThe fourth leg passes Antonin, the wooden hunting lodge Karl Friedrich Schinkel designed for Prince Antoni Radziwiłł, where Chopin stayed in 1829 and wrote his Polonaise for cello and piano, Op. 3. It continues to Wrocław, where he played at a concert on 8 November 1830 on his way west. The last leg crosses the Kłodzko basin to Duszniki-Zdrój, where in 1826 the sixteen-year-old took the cure and gave charity concerts; an international Chopin festival has been held there every summer since 1946.\n\nThe route is flat until the last leg, which climbs into the Sudetes towards the Czech border.",
+    "uk": "Фридерик Шопен народився 1 березня 1810 року в Желязовій Волі — садибі на захід від Варшави, де його батько навчав дітей родини Скарбків. Він виріс у Варшаві, навчався в її консерваторії й там дав свої перші публічні концерти. 2 листопада 1830 року він виїхав до Відня й більше ніколи не повернувся до Польщі; оселився в Парижі й помер там 1849 року. За ці двадцять років у Польщі він чимало подорожував — на літні канікули в село, на курорти й до маєтків меценатів. Цей тур поєднує ці місця, що лежать за короткий переліт одне від одного.\n\nПерший етап починається над Варшавою, де 1879 року серце Шопена замурували в колону костелу Святого Хреста і де головний аеропорт із 2001 року носить його ім'я. Він минає садибу в Желязовій Волі, нині музей у парку над Утратою, і оборонний ренесансний костел у Брохуві, де Шопена охрестили й де вінчалися його батьки. Другий етап летить на північ до Шафарні, де підліток Шопен провів літо 1824 і 1825 років і писав додому жартівливу рукописну газетку «Kurier Szafarski». Третій перетинає Торунь і куявську рівнину, чий танець куявяк разом із мазуром і обереком живе в його мазурках.\n\nЧетвертий етап минає Антонін — дерев'яний мисливський палац, який Карл Фрідріх Шинкель спроєктував для князя Антонія Радзивілла; Шопен гостював тут 1829 року й написав Полонез для віолончелі й фортепіано, op. 3. Далі — Вроцлав, де він 8 листопада 1830 року виступив на концерті дорогою на захід. Останній етап перетинає Клодзьку улоговину до Душників-Здруя, де 1826 року шістнадцятирічний Шопен лікувався й дав благодійні концерти; з 1946 року там щоліта відбувається міжнародний шопенівський фестиваль.\n\nМаршрут пролягає рівниною аж до останнього етапу, який піднімається в Судети до чеського кордону."
+  },
+  "legs": [
+    {
+      "from": "EPBC",
+      "to": "EPLY",
+      "via": [
+        {
+          "name": {
+            "en": "Holy Cross Church, Warsaw",
+            "uk": "Костел Святого Хреста, Варшава"
+          },
+          "lat": 52.2389,
+          "lon": 21.0172
+        },
+        {
+          "name": {
+            "en": "Żelazowa Wola",
+            "uk": "Желязова Воля"
+          },
+          "lat": 52.2583,
+          "lon": 20.3108,
+          "q": "Q1471421"
+        },
+        {
+          "name": {
+            "en": "Brochów church",
+            "uk": "Костел у Брохуві"
+          },
+          "lat": 52.3228,
+          "lon": 20.2661
+        },
+        {
+          "name": {
+            "en": "Sochaczew",
+            "uk": "Сохачев"
+          },
+          "lat": 52.2294,
+          "lon": 20.2383
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Warsaw, Żelazowa Wola and Brochów.** The leg begins over the centre of Warsaw. On Krakowskie Przedmieście, the street of Chopin's youth, stands the Baroque Holy Cross Church, where his heart rests in a pillar; the university and the palaces where he lived and studied are nearby. West of the city the route follows the valley of the Utrata to Żelazowa Wola, a small manor in a park where he was born in 1810. Just north, on the edge of the Kampinos forest, the Renaissance church of Brochów, with its round towers and defensive walls, is where he was baptised on 23 April 1810.\n\n*Navigation:* the city centre lies inside the Warsaw-Chopin control zone; ask for a crossing over Krakowskie Przedmieście at 1,500 ft or more, or skip it and fly straight west. Then fly west along the Utrata to Żelazowa Wola, north to Brochów and south-west to Sochaczew. Cruise 2,000 ft. Łęczyca has a long former military runway of about 2,480 m.",
+        "uk": "**Етап 1 — Варшава, Желязова Воля й Брохув.** Етап починається над центром Варшави. На Краківському передмісті, вулиці юності Шопена, стоїть бароковий костел Святого Хреста, де в колоні спочиває його серце; поруч — університет і палаци, де він жив і навчався. На захід від міста маршрут іде долиною Утрати до Желязової Волі — невеликої садиби в парку, де він народився 1810 року. Трохи на північ, на краю Кампіноської пущі, стоїть ренесансний костел у Брохуві з круглими вежами й оборонними мурами, де Шопена охрестили 23 квітня 1810 року.\n\n*Навігація:* центр міста лежить у контрольованій зоні Варшави-Шопена; попросіть дозвіл пролетіти над Краківським передмістям на 1500 футах або вище, або пропустіть його й летіть просто на захід. Далі летіть на захід уздовж Утрати до Желязової Волі, на північ до Брохова й на південний захід до Сохачева. Висота 2000 футів. Ленчиця має довгу колишню військову смугу близько 2480 м."
+      }
+    },
+    {
+      "from": "EPLY",
+      "to": "EPTO",
+      "via": [
+        {
+          "name": {
+            "en": "Szafarnia manor",
+            "uk": "Садиба в Шафарні"
+          },
+          "lat": 53.1108,
+          "lon": 19.1456
+        },
+        {
+          "name": {
+            "en": "Golub Castle",
+            "uk": "Замок у Голубі"
+          },
+          "lat": 53.1103,
+          "lon": 19.0517
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — North to Szafarnia.** From Łęczyca the route flies north over the plain past Kutno and Gostynin; to the east lies Sanniki, whose palace Chopin visited in the summer of 1828. It crosses the Vistula near the Włocławek reservoir and reaches the Dobrzyń Land. At Szafarnia, a manor of the Dziewanowski family, the schoolboy Chopin spent the holidays of 1824 and 1825; the manor is now a Chopin centre that holds a piano competition for young pianists. Just west, the brick castle of the Teutonic Knights at Golub stands above the Drwęca.\n\n*Navigation:* fly north, leaving Kutno to the east, cross the Vistula east of Włocławek and continue north to Szafarnia, then west along the Drwęca to Golub and Toruń. Cruise 2,000 ft. Toruń has a 1,177 m paved runway north-east of the city.",
+        "uk": "**Етап 2 — На північ до Шафарні.** Від Ленчиці маршрут летить на північ над рівниною повз Кутно й Гостинін; на схід лежать Санники, чий палац Шопен відвідав улітку 1828 року. Він перетинає Віслу біля Влоцлавського водосховища й сягає Добжинської землі. У Шафарні, садибі родини Дзевановських, школяр Шопен провів канікули 1824 і 1825 років; нині в садибі шопенівський осередок, що проводить конкурс для юних піаністів. Трохи на захід над Дрвенцею стоїть цегляний замок тевтонських лицарів у Голубі.\n\n*Навігація:* летіть на північ, лишаючи Кутно на схід, перетніть Віслу на схід від Влоцлавка й ідіть далі на північ до Шафарні, потім на захід уздовж Дрвенци до Голуба й Торуня. Висота 2000 футів. Торунь має бетонну смугу 1177 м на північний схід від міста."
+      }
+    },
+    {
+      "from": "EPTO",
+      "to": "EPOM",
+      "via": [
+        {
+          "name": {
+            "en": "Leaning Tower of Toruń",
+            "uk": "Крива вежа в Торуні"
+          },
+          "lat": 53.0083,
+          "lon": 18.6022,
+          "q": "Q2234463"
+        },
+        {
+          "name": {
+            "en": "Inowrocław",
+            "uk": "Іновроцлав"
+          },
+          "lat": 52.7978,
+          "lon": 18.2608
+        },
+        {
+          "name": {
+            "en": "Lake Gopło",
+            "uk": "Озеро Гопло"
+          },
+          "lat": 52.5856,
+          "lon": 18.3542,
+          "q": "Q1012060"
+        },
+        {
+          "name": {
+            "en": "Konin",
+            "uk": "Конін"
+          },
+          "lat": 52.2231,
+          "lon": 18.2511
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Toruń and the Kuyavian plain.** Toruń, the Gothic town of Copernicus on the Vistula, was a stop on Chopin's holiday travels in 1825; its brick churches, the town hall and the leaning tower in the old walls are clear from the air. South of the river lies Kuyavia, a fertile plain of wheat fields and villages whose slow, swaying dance, the kujawiak, is one of the three dances Chopin drew on in his mazurkas. The route passes the long Lake Gopło and crosses the Warta valley into southern Greater Poland.\n\n*Navigation:* pass the old town of Toruń at 1,500 ft at least, then fly south-west over Inowrocław — mind the military airfield east of the town — to Lake Gopło and on over Konin to Ostrów Wielkopolski. Cruise 2,500 ft. Michałków has a 951 m grass runway.",
+        "uk": "**Етап 3 — Торунь і куявська рівнина.** Торунь, готичне місто Коперника над Віслою, був зупинкою в канікулярних мандрах Шопена 1825 року; його цегляні храми, ратушу й криву вежу в старих мурах добре видно з повітря. На південь від річки лежить Куявія — родюча рівнина пшеничних полів і сіл, чий повільний, похитливий танець куявяк — один із трьох танців, до яких звертався Шопен у мазурках. Маршрут минає довге озеро Гопло й перетинає долину Варти в південну Великопольщу.\n\n*Навігація:* минайте старе місто Торуня щонайменше на 1500 футах, далі летіть на південний захід над Іновроцлавом — зважайте на військовий аеродром на схід від міста — до озера Гопло й далі над Коніном до Острува-Великопольського. Висота 2500 футів. Міхалкув має ґрунтову смугу 951 м."
+      }
+    },
+    {
+      "from": "EPOM",
+      "to": "EPMR",
+      "via": [
+        {
+          "name": {
+            "en": "Antonin hunting lodge",
+            "uk": "Мисливський палац в Антоніні"
+          },
+          "lat": 51.5178,
+          "lon": 17.8547
+        },
+        {
+          "name": {
+            "en": "Wrocław Old Town",
+            "uk": "Старе місто Вроцлава"
+          },
+          "lat": 51.1099,
+          "lon": 17.0322
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Antonin and Wrocław.** South of Ostrów Wielkopolski, in the forest by a pond, stands Antonin, a wooden hunting lodge with a tall central hall, designed by Karl Friedrich Schinkel and built in 1822–1824 for Prince Antoni Radziwiłł, a cellist and composer. Chopin stayed here in 1829, gave lessons to the prince's daughter Wanda and wrote his Polonaise for cello and piano, Op. 3; he dedicated his Piano Trio, Op. 8, to the prince. The route then crosses the forests of the Barycz valley to Wrocław, where on 8 November 1830, six days after leaving Warsaw, Chopin played at a concert.\n\n*Navigation:* fly south to Antonin, then south-west to Wrocław. The city lies under the Wrocław-Strachowice control zone: ask for a crossing over the old town or pass east of it. Cruise 2,000 ft. Mirosławice has an 843 m grass runway south-west of the city.",
+        "uk": "**Етап 4 — Антонін і Вроцлав.** На південь від Острува-Великопольського, у лісі біля ставка, стоїть Антонін — дерев'яний мисливський палац із високою центральною залою, спроєктований Карлом Фрідріхом Шинкелем і збудований у 1822–1824 роках для князя Антонія Радзивілла, віолончеліста й композитора. Шопен гостював тут 1829 року, давав уроки княжій доньці Ванді й написав Полонез для віолончелі й фортепіано, op. 3; князеві він присвятив Фортепіанне тріо, op. 8. Далі маршрут перетинає ліси долини Барича до Вроцлава, де 8 листопада 1830 року, через шість днів після виїзду з Варшави, Шопен виступив на концерті.\n\n*Навігація:* летіть на південь до Антоніна, далі на південний захід до Вроцлава. Місто лежить під контрольованою зоною Вроцлава-Страховиць: попросіть дозвіл пролетіти над старим містом або обійдіть його зі сходу. Висота 2000 футів. Мирославіце має ґрунтову смугу 843 м на південний захід від міста."
+      }
+    },
+    {
+      "from": "EPMR",
+      "to": "LKNM",
+      "via": [
+        {
+          "name": {
+            "en": "Ślęża",
+            "uk": "Сленжа"
+          },
+          "lat": 50.865,
+          "lon": 16.735,
+          "q": "Q387148"
+        },
+        {
+          "name": {
+            "en": "Kłodzko",
+            "uk": "Клодзько"
+          },
+          "lat": 50.4361,
+          "lon": 16.6503
+        },
+        {
+          "name": {
+            "en": "Duszniki-Zdrój",
+            "uk": "Душники-Здруй"
+          },
+          "lat": 50.4031,
+          "lon": 16.3908
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Kłodzko and Duszniki-Zdrój.** South of Mirosławice the route passes Ślęża and climbs over the hills into the Kłodzko basin, with the fortress of Kłodzko on its rock over the Nysa Kłodzka. West of it, in the narrow valley of the Bystrzyca Dusznicka between the Stołowe and Bystrzyckie Mountains, lies the spa of Duszniki-Zdrój. In August 1826 the sixteen-year-old Chopin came here for treatment with his mother and sisters and gave charity concerts; the Chopin theatre in the spa park stands on the site of the hall where he played, and the festival is held there every August. Over the pass lies Bohemia.\n\n*Navigation:* fly south past the east side of Ślęża, then over the Sudetes foothills at 4,000 ft to Kłodzko, then west up the valley to Duszniki and across the border to Nové Město nad Metují. The mountains on both sides rise to about 1,000 m. Nové Město has a 930 m grass runway.",
+        "uk": "**Етап 5 — Клодзько й Душники-Здруй.** На південь від Мирославіце маршрут минає Сленжу й підіймається через пагорби в Клодзьку улоговину з фортецею Клодзька на скелі над Ниською Кладзькою. На захід від неї, у вузькій долині Бистшиці Душницької між Столовими й Бистшицькими горами, лежить курорт Душники-Здруй. У серпні 1826 року шістнадцятирічний Шопен приїхав сюди на лікування з матір'ю й сестрами й дав благодійні концерти; шопенівський театр у курортному парку стоїть на місці зали, де він грав, і щосерпня там відбувається фестиваль. За перевалом лежить Чехія.\n\n*Навігація:* летіть на південь повз східний бік Сленжі, далі над передгір'ям Судетів на 4000 футах до Клодзька, далі на захід долиною до Душників і через кордон до Нове-Места-над-Метуєю. Гори обабіч піднімаються приблизно до 1000 м. Нове-Место має ґрунтову смугу 930 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+    "https://en.wikipedia.org/wiki/Broch%C3%B3w,_Masovian_Voivodeship",
+    "https://pl.wikipedia.org/wiki/Szafarnia_(wojew%C3%B3dztwo_kujawsko-pomorskie)",
+    "https://en.wikipedia.org/wiki/Antonin,_Ostr%C3%B3w_Wielkopolski_County",
+    "https://en.wikipedia.org/wiki/Duszniki-Zdr%C3%B3j",
+    "https://porta-polonica.de/en/atlas-miejsc-pami%C4%99ci/fryderyk-chopin-we-wroclawiu",
+    "https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport"
+  ]
+}

@@ -405,6 +405,8 @@
     "addBefore": "antes de {{ident}}",
     "addAtEnd": "no final",
     "returnStop": "de volta a {{ident}}",
+    "resultsDropped_one": "A edição descartou o resultado de {{count}} trecho voado: esse trecho não está mais na rota.",
+    "resultsDropped_other": "A edição descartou os resultados de {{count}} trechos voados: esses trechos não estão mais na rota.",
     "legs": "Trechos",
     "version": "Versão {{version}}",
     "edited": "alterado depois de gerado",
@@ -506,6 +508,9 @@
     "editParts": "Partes do tour a editar",
     "saving": "Salvando…",
     "autosaved": "Salvo",
+    "notSaved": "Não salvo.",
+    "retrySave": "Tentar de novo",
+    "nameRequired": "Um tour precisa de um nome: os detalhes são salvos assim que ele tiver um.",
     "forMyAircraft": "Para minha aeronave ({{name}})",
     "forMyAircraftHint": "Tours planejados para a classe da aeronave escolhida como Minha aeronave",
     "inViewOnly": "Somente no mapa",
@@ -578,6 +583,7 @@
     "rulePause": "Pausa",
     "ruleTimeAcceleration": "Aceleração do tempo",
     "ruleReplay": "Replay",
+    "ruleResumed": "Continuado de uma situação salva",
     "ruleDiversion": "Desvio",
     "ruleAltitudeBand": "Faixa de altitude",
     "ruleSpeedLimit": "Limite de velocidade",
@@ -813,6 +819,12 @@
     "fly": "Iniciar o voo",
     "loading": "Lendo o aeroporto…",
     "waiting": "O X-Plane está carregando o voo…",
+    "active": {
+      "taxi-out": "O avião está taxiando: há um voo em andamento. Começar a etapa o encerra, e ele é registrado como interrompido.",
+      "airborne": "O avião está no ar: há um voo em andamento. Começar a etapa o encerra, e ele é registrado como interrompido, não como voado.",
+      "landing-roll": "O avião acabou de pousar e ainda está rolando. Deixe-o parar primeiro, para o voo ser registrado como voado; começar a etapa agora o encerra como interrompido."
+    },
+    "activeConfirm": "Encerrar o voo em andamento e começar a etapa",
     "started": "Novo voo em {{from}}, {{start}}. {{from}} → {{to}} está no FMS/GPS.",
     "outcome": {
       "invalid": "O X-Plane não aceitou o voo. O Log.txt dele explica o motivo, nas linhas que começam com “XTourGenerator”.",
@@ -850,7 +862,8 @@
     "bad-series": "Não é possível criar a série: ela precisa de um país, de uma base com raio ou de aeroportos de partida.",
     "no-navdata": "Os dados de navegação do X-Plane (earth_awy.dat, CIFP) não foram encontrados: defina a pasta do X-Plane em Configurações.",
     "no-airline-routes": "Os dados abertos não têm rotas desta companhia: nenhum de seus voos foi registrado ainda. Escolha outra companhia ou informe você mesmo as rotas em “Suas próprias rotas”, abaixo da lista.",
-    "no-schedules": "Estes arquivos não têm horários: escolha o pacote do Random Flight Database (Random Flight Database.zip) ou o Database.db dele, ou uma pasta de listas de voos da OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Estes arquivos não têm horários: escolha o pacote do Random Flight Database (Random Flight Database.zip) ou o Database.db dele, ou uma pasta de listas de voos da OpenSky (flightlist_….csv.gz).",
+    "active-flight": "Há um voo em andamento no X-Plane. Termine-o primeiro ou confirme que ele deve acabar."
   },
   "testTours": {
     "alaska": "Um circuito de trechos curtos a partir de Merrill Field, Anchorage, em um monomotor a pistão em meados de janeiro. Os aeródromos ficam distantes entre si, muitos têm pistas de cascalho e alguns trechos não têm aeródromo de alternativa ao alcance: verifique o combustível antes de cada trecho. A luz do dia dura apenas cerca de seis horas, então comece cada trecho cedo.",
@@ -1831,6 +1844,7 @@
   },
   "ready": {
     "title": "Preparando tudo",
+    "settingsReset": "Não foi possível ler o arquivo de configurações, então as configurações recomeçaram dos valores padrão. Seu arquivo antigo foi mantido como {{file}}: defina de novo a pasta do X-Plane e suas outras escolhas, ou copie-as dele.",
     "intro": "Algumas coisas de que o aplicativo precisa antes do seu primeiro tour. Este cartão some quando estiverem prontas.",
     "xplane": "Pasta do X-Plane encontrada",
     "xplaneMissing": "Pasta do X-Plane não encontrada",
@@ -2315,7 +2329,8 @@
     "title": "Terreno ao longo do trecho",
     "highest": "Terreno mais alto: {{feet, number}} ft, a {{distance}} NM de {{from}}.",
     "planned": "Altitude planejada: {{feet, number}} ft.",
-    "low": "A altitude planejada fica menos de 1.000 ft acima do terreno mais alto no caminho.",
+    "low": "A altitude planejada fica menos de 1.000 ft acima do terreno mais alto no caminho: voe a pelo menos {{feet, number}} ft.",
+    "below": "A altitude planejada fica abaixo do terreno mais alto no caminho: suba a pelo menos {{feet, number}} ft ou contorne o terreno elevado.",
     "source": "Altitudes:",
     "failed": "Não foi possível carregar o terreno ao longo do trecho."
   },

@@ -20,11 +20,16 @@ tours** and **Catalog**.
   the list down.
 - **All**, **Mine**, **Community**, **Examples** and **World VFR** say
   whose tours to show. Examples are the test tours the app adds by itself
-  once the airports are read. World VFR are the 238 VFR tours that come
+  once the airports are read. World VFR are the 289 VFR tours that come
   with the app: at least one for every country X-Plane has an airfield
   in, and themed tours along a route or of a subject (Route 66, coast to
   coast, the Aéropostale line, the Danube, castles of the Loire or of
-  Podillia), some of them 20 to 50 legs long. Most are loops that come
+  Podillia, the Western Front, the Berlin Airlift, Market Garden, the
+  music of Bach, Mozart and Chopin, the Azores, Okinawa, the Klondike, the
+  Grand Canyon), some of them 20 to 50 legs long. Each is planned for an
+  aircraft class: most for a light piston aircraft, a few for a STOL
+  aircraft with short hops between bush strips or battlefields, and a few
+  for a turboprop with legs up to 200 NM over sea or high mountains. Most are loops that come
   back to the airfield they start from by another way. Each has a briefing
   for every leg in English and Ukrainian: the sights below, the real
   aviation history of the places, and where to fly. A newer version of the
@@ -61,8 +66,18 @@ list.
 - **Overview** has the route, the aircraft class, the legs with distance,
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.
+  An opened leg draws the ground along it against the planned altitude
+  and warns when that altitude clears the highest ground by less than
+  1,000 ft, or lies below it, with the lowest altitude that clears it.
+  The suggested VFR altitude knows only the two airports: in the hills,
+  check it here and on the chart.
 - **Edit** changes stops, legs, the aircraft and the tour's rules, and
-  adds a briefing, a cover photo and recommended scenery for others.
+  adds a briefing, a cover photo and recommended scenery for others. The
+  details save by themselves a moment after you stop typing; **Saved**
+  shows by the tabs, or **Not saved** with **Try again**. A
+  leg you have flown keeps its result when you add, remove or move other
+  stops; only a leg the change removes, splits or joins loses it, and
+  the app tells you how many did.
 - Each leg has an **IVAO flight plan** link: it opens IVAO's flight plan
   form filled in with the leg (departure, destination, route through the
   leg's waypoints, altitude, two alternates). A VFR leg's waypoints are

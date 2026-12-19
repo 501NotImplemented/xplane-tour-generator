@@ -1,0 +1,202 @@
+{
+  "id": "world-vfr-pl-wings",
+  "countries": ["PL"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Wings of Poland: from Warsaw to the Gliders of Żar",
+    "uk": "Крила Польщі: від Варшави до планерів Жару"
+  },
+  "summary": {
+    "en": "Five legs from Warsaw-Babice through the places of Polish aviation: the air force school at Dęblin, the aircraft and helicopter works of Lublin and Świdnik, the Mielec factory, the Polish Aviation Museum in Kraków, and the gliding mountain of Żar above Bielsko-Biała.",
+    "uk": "П'ять етапів від Варшави-Бабіце місцями польської авіації: авіаційна школа в Дембліні, літакові й гелікоптерні заводи Любліна та Свідника, завод у Мельці, Польський музей авіації в Кракові й планерна гора Жар над Бельсько-Бялою."
+  },
+  "story": {
+    "en": "Polish aviation grew up in the years between the two world wars. Warsaw had the state works PZL, which built the gull-winged P.11 fighter and the P.37 Łoś bomber, and the small RWD workshop of three young engineers; in an RWD-6 Franciszek Żwirko and Stanisław Wigura won the international touring aircraft contest Challenge in 1932. Lublin had its own aircraft factory, Dęblin trained the pilots, and in the late 1930s new plants rose in the Central Industrial Region in the south-east, among them Mielec. After 1945 Świdnik began to build helicopters, Mielec built jets, trainers and agricultural aircraft by the thousand, and the gliders of Bielsko-Biała flew in championships around the world.\n\nThe tour starts at Babice, the airfield on the western edge of Warsaw, home of the Warsaw Aero Club and the Polish medical air rescue. It follows the Vistula south past the castle of Czersk to Dęblin, the \"School of Eaglets\", where the Polish Air Force has trained its officers since 1927. A short hop past Kazimierz Dolny and Lublin leads to Świdnik, whose airport shares its runway with the helicopter works. The next leg crosses the Roztocze edge and the forests of the San to Stalowa Wola and Mielec, both built for the Central Industrial Region.\n\nFrom Mielec the route follows the foothills west past Dębica and Tarnów to Kraków, where the old Rakowice-Czyżyny airfield, opened in 1912, now houses the Polish Aviation Museum. The last leg leaves the Vistula for the Beskids and ends at Bielsko-Biała, beneath Mount Żar, where gliding has been taught since the 1930s.\n\nThe land is open and easy until the last leg, where the Beskids rise to over 1,000 m. Several airfields on the route are large and controlled: Dęblin is military, and Lublin, Kraków-Balice and Katowice have control zones close to the track.",
+    "uk": "Польська авіація виросла між двома світовими війнами. У Варшаві були державний завод PZL, що будував винищувач P.11 із крилом «чайка» й бомбардувальник P.37 «Лось», і невелика майстерня RWD трьох молодих інженерів; на RWD-6 Францішек Жвірко й Станіслав Віґура 1932 року виграли міжнародні змагання туристичних літаків Challenge. Люблін мав власний літаковий завод, Демблін готував пілотів, а наприкінці 1930-х років у Центральному промисловому районі на південному сході постали нові заводи, серед них Мелець. Після 1945 року Свідник почав будувати гелікоптери, Мелець — реактивні й навчальні літаки та тисячі сільськогосподарських машин, а планери з Бельсько-Бялої літали на чемпіонатах по всьому світу.\n\nТур починається в Бабіце — аеродромі на західному краю Варшави, домі Варшавського аероклубу й польської санітарної авіації. Він іде вздовж Вісли на південь повз замок у Черську до Дембліна — «Школи орлят», де польські Повітряні сили з 1927 року готують своїх офіцерів. Короткий переліт повз Казімєж-Дольний і Люблін веде до Свідника, чий аеропорт ділить смугу з гелікоптерним заводом. Наступний етап перетинає край Розточчя й ліси над Сяном до Сталевої Волі й Мельця, збудованих для Центрального промислового району.\n\nВід Мельця маршрут іде передгір'ям на захід повз Дембицю й Тарнів до Кракова, де старий аеродром Раковіце-Чижини, відкритий 1912 року, нині приймає Польський музей авіації. Останній етап залишає Віслу заради Бескидів і завершується в Бельсько-Бялій під горою Жар, де планеризму навчають із 1930-х років.\n\nЗемля відкрита й проста аж до останнього етапу, де Бескиди здіймаються понад 1000 м. Кілька аеродромів на маршруті великі й контрольовані: Демблін військовий, а Люблін, Краків-Балиці й Катовиці мають контрольовані зони поблизу траси."
+  },
+  "legs": [
+    {
+      "from": "EPBC",
+      "to": "EPDE",
+      "via": [
+        {
+          "name": {
+            "en": "Czersk Castle",
+            "uk": "Замок у Черську"
+          },
+          "lat": 51.9583,
+          "lon": 21.2342
+        },
+        {
+          "name": {
+            "en": "Kozienice",
+            "uk": "Козениці"
+          },
+          "lat": 51.5833,
+          "lon": 21.55
+        },
+        {
+          "name": {
+            "en": "Dęblin Fortress",
+            "uk": "Фортеця Демблін"
+          },
+          "lat": 51.564,
+          "lon": 21.842
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Warsaw and the Vistula to Dęblin.** Babice lies on the western edge of Warsaw; to the south-east the towers of the city centre and the Palace of Culture stand beyond the Chopin airport. The route swings south around the city and follows the Vistula upstream. At Czersk the brick ruin of a castle of the dukes of Masovia stands on the old river bank above orchards; the Vistula once flowed beneath it and has since moved east. Further south the river widens between sandbanks, and at the mouth of the Wieprz lies Dęblin with its nineteenth-century fortress and the air force academy.\n\n*Navigation:* leave Babice to the south-west, keeping clear of the Warsaw-Chopin control zone, then follow the west bank of the Vistula south past Czersk and Kozienice. Cruise 2,000 ft. Dęblin is a military airfield with a 2,497 m paved runway; contact the tower well before the zone.",
+        "uk": "**Етап 1 — Варшава й Вісла до Дембліна.** Бабіце лежить на західному краю Варшави; на південний схід за аеропортом імені Шопена видніють вежі центру міста й Палац культури. Маршрут огинає місто з півдня й іде проти течії Вісли. У Черську на старому березі річки над садами стоїть цегляна руїна замку мазовецьких князів; колись Вісла текла під ним, а відтоді змістилася на схід. Далі на південь річка розширюється між мілинами, а в гирлі Вепра лежить Демблін із фортецею XIX століття й авіаційною академією.\n\n*Навігація:* вилітайте з Бабіце на південний захід, оминаючи контрольовану зону Варшави-Шопена, далі вздовж західного берега Вісли на південь повз Черськ і Козєніце. Висота 2000 футів. Демблін — військовий аеродром із бетонною смугою 2497 м; виходьте на зв'язок із вежею задовго до зони."
+      }
+    },
+    {
+      "from": "EPDE",
+      "to": "EPLB",
+      "via": [
+        {
+          "name": {
+            "en": "Kazimierz Dolny",
+            "uk": "Казімєж-Дольний"
+          },
+          "lat": 51.3222,
+          "lon": 21.9475
+        },
+        {
+          "name": {
+            "en": "Lublin Castle",
+            "uk": "Люблінський замок"
+          },
+          "lat": 51.2506,
+          "lon": 22.5722
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Kazimierz Dolny, Lublin and Świdnik.** Dęblin is the home of the Polish Air Force Academy, the \"School of Eaglets\", with an air force museum beside the airfield. South along the Vistula lies Kazimierz Dolny, a Renaissance town of granaries and burgher houses in a loess gorge, with a castle ruin and tower above it. The route then turns east to Lublin. Here the Plage i Laśkiewicz works built aircraft from the 1920s, followed by the state LWS factory until 1939. East of the city lies Świdnik, where the PZL-Świdnik works have built helicopters since the 1950s, from the licence-built Mi-1 and Mi-2 to the W-3 Sokół.\n\n*Navigation:* follow the Vistula south to Kazimierz Dolny at 2,000 ft, then fly east to Lublin. Call Lublin before the control zone. Lublin airport at Świdnik has a 2,511 m paved runway; the helicopter works lie on the north side of the field.",
+        "uk": "**Етап 2 — Казімєж-Дольний, Люблін і Свідник.** Демблін — дім Військової авіаційної академії, «Школи орлят», із музеєм Повітряних сил біля аеродрому. На південь уздовж Вісли лежить Казімєж-Дольний — ренесансне містечко зерносховищ і міщанських будинків у лесовому яру, з руїною замку й вежею над ним. Далі маршрут повертає на схід до Любліна. Тут завод «Plage i Laśkiewicz» будував літаки з 1920-х років, а після нього до 1939 року — державний завод LWS. На схід від міста лежить Свідник, де завод PZL-Świdnik від 1950-х років будує гелікоптери — від ліцензійних Мі-1 і Мі-2 до W-3 «Сокіл».\n\n*Навігація:* ідіть уздовж Вісли на південь до Казімєжа-Дольного на 2000 футах, далі на схід до Любліна. Виходьте на зв'язок із Любліном до контрольованої зони. Аеропорт Люблін у Свіднику має бетонну смугу 2511 м; гелікоптерний завод лежить на північному боці аеродрому."
+      }
+    },
+    {
+      "from": "EPLB",
+      "to": "EPML",
+      "via": [
+        {
+          "name": {
+            "en": "Kraśnik",
+            "uk": "Красник"
+          },
+          "lat": 50.924,
+          "lon": 22.22
+        },
+        {
+          "name": {
+            "en": "Janów Forests",
+            "uk": "Янівські ліси"
+          },
+          "lat": 50.65,
+          "lon": 22.25
+        },
+        {
+          "name": {
+            "en": "Stalowa Wola",
+            "uk": "Сталева Воля"
+          },
+          "lat": 50.5825,
+          "lon": 22.0533
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Across the San to Stalowa Wola and Mielec.** South-west of Lublin the route crosses the farmland of the Lublin Upland, then the edge of the Roztocze hills and the great Janów forests. On the San stands Stalowa Wola, a steel town founded from 1937 as part of the Central Industrial Region, the state's plan to build industry far from the borders. Beyond the Vistula valley lies Mielec, whose aircraft factory, opened in 1938, built licensed jet fighters and the TS-11 Iskra trainer, thousands of An-2 biplanes and the M-18 Dromader crop-sprayer, and since 2007 has belonged to Sikorsky.\n\n*Navigation:* fly south-west over Kraśnik and the Janów forests to Stalowa Wola, then west across the Vistula valley to Mielec. Cruise 2,500 ft. Mielec has a 2,304 m paved runway beside the factory; there are no hills, but watch for factory test flights.",
+        "uk": "**Етап 3 — Через Сян до Сталевої Волі й Мельця.** На південний захід від Любліна маршрут перетинає поля Люблінської височини, далі край пагорбів Розточчя й великі Янівські ліси. Над Сяном стоїть Сталева Воля — місто металургів, засноване з 1937 року в межах Центрального промислового району, державного плану будувати промисловість далеко від кордонів. За долиною Вісли лежить Мелець, чий авіазавод, відкритий 1938 року, будував ліцензійні реактивні винищувачі й навчальний TS-11 «Іскра», тисячі бипланів Ан-2 і сільськогосподарський M-18 «Дромадер», а з 2007 року належить Sikorsky.\n\n*Навігація:* летіть на південний захід над Красником і Янівськими лісами до Сталевої Волі, далі на захід через долину Вісли до Мельця. Висота 2500 футів. Мелець має бетонну смугу 2304 м поруч із заводом; пагорбів немає, але зважайте на випробувальні польоти заводу."
+      }
+    },
+    {
+      "from": "EPML",
+      "to": "EPKP",
+      "via": [
+        {
+          "name": {
+            "en": "Dębica",
+            "uk": "Дембиця"
+          },
+          "lat": 50.0517,
+          "lon": 21.4111
+        },
+        {
+          "name": {
+            "en": "Tarnów",
+            "uk": "Тарнів"
+          },
+          "lat": 50.0125,
+          "lon": 20.9883
+        },
+        {
+          "name": {
+            "en": "Bochnia",
+            "uk": "Бохня"
+          },
+          "lat": 49.969,
+          "lon": 20.414
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Along the foothills to Kraków.** South of Mielec the land rises from the Vistula plain to the first hills of the Carpathian foothills. Dębica lies on the Wisłoka, and further west Tarnów, a city with a Renaissance town hall in its market square and the birthplace of General Józef Bem, stands on a hill above the Dunajec valley. The route then follows the main road and railway west past Bochnia, the town of an old salt mine, to Pobiednik on the eastern edge of Kraków.\n\n*Navigation:* fly south to Dębica, then west along the railway past Tarnów and Bochnia. Cruise 2,500 ft, at least 1,500 ft above the towns. Pobiednik has a 1,100 m grass runway east of Kraków, outside the Kraków-Balice control zone; stay east of the city.",
+        "uk": "**Етап 4 — Передгір'ям до Кракова.** На південь від Мельця земля піднімається від віслянської рівнини до перших пагорбів Карпатського передгір'я. Дембиця лежить над Віслокою, а далі на захід на пагорбі над долиною Дунайця стоїть Тарнів — місто з ренесансною ратушею на ринковій площі й батьківщина генерала Юзефа Бема. Далі маршрут іде вздовж головної дороги й залізниці на захід повз Бохню, місто давньої соляної копальні, до Побєдника на східному краю Кракова.\n\n*Навігація:* летіть на південь до Дембиці, далі на захід уздовж залізниці повз Тарнів і Бохню. Висота 2500 футів, щонайменше 1500 футів над містами. Побєднік має ґрунтову смугу 1100 м на схід від Кракова, поза контрольованою зоною Кракова-Балиць; тримайтеся на схід від міста."
+      }
+    },
+    {
+      "from": "EPKP",
+      "to": "EPBA",
+      "via": [
+        {
+          "name": {
+            "en": "Polish Aviation Museum, Kraków",
+            "uk": "Польський музей авіації, Краків"
+          },
+          "lat": 50.0777,
+          "lon": 19.9924
+        },
+        {
+          "name": {
+            "en": "Wadowice",
+            "uk": "Вадовиці"
+          },
+          "lat": 49.8833,
+          "lon": 19.4931
+        },
+        {
+          "name": {
+            "en": "Mount Żar",
+            "uk": "Гора Жар"
+          },
+          "lat": 49.785,
+          "lon": 19.245
+        },
+        {
+          "name": {
+            "en": "Żywiec Lake",
+            "uk": "Живецьке озеро"
+          },
+          "lat": 49.7213,
+          "lon": 19.2044,
+          "q": "Q393265"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — The Aviation Museum and Mount Żar.** West of Pobiednik lies the old airfield of Rakowice-Czyżyny, opened in 1912 and one of the oldest in Poland; its hangars and part of the runway now belong to the Polish Aviation Museum, with a large collection of aircraft and engines. The route then leaves Kraków to the south-west over the Vistula and the hills of the Beskid Makowski to Żywiec Lake. On its northern shore rises Mount Żar, with the reservoir of a pumped-storage plant on its summit and a gliding school that has flown from its slopes since the 1930s. Bielsko-Biała, home of the SZD glider works, lies just west.\n\n*Navigation:* ask Kraków for a crossing over Czyżyny or pass south of the city, then fly south-west over Wadowice to Żywiec Lake at 3,500 ft, keeping Mount Żar to the side. Bielsko-Biała has a 560 m grass runway at Aleksandrowice; the Beskids rise steeply to the south.",
+        "uk": "**Етап 5 — Музей авіації й гора Жар.** На захід від Побєдника лежить старий аеродром Раковіце-Чижини, відкритий 1912 року, один із найстаріших у Польщі; його ангари й частина смуги нині належать Польському музею авіації з великою колекцією літаків і двигунів. Далі маршрут залишає Краків на південний захід через Віслу й пагорби Маковського Бескиду до Живецького озера. На його північному березі здіймається гора Жар із водоймою гідроакумулювальної електростанції на вершині й планерною школою, що літає з її схилів із 1930-х років. Бельсько-Бяла, дім планерного заводу SZD, лежить одразу на захід.\n\n*Навігація:* попросіть Краків про перетин над Чижинами або обійдіть місто з півдня, далі летіть на південний захід над Вадовицями до Живецького озера на 3500 футах, лишаючи гору Жар збоку. Бельсько-Бяла має ґрунтову смугу 560 м в Александровіцах; на південь круто здіймаються Бескиди."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Polish_Aviation_Museum",
+    "https://en.wikipedia.org/wiki/Polish_Air_Force_University",
+    "https://en.wikipedia.org/wiki/Plage_i_La%C5%9Bkiewicz",
+    "https://en.wikipedia.org/wiki/PZL-%C5%9Awidnik",
+    "https://en.wikipedia.org/wiki/PZL_Mielec",
+    "https://en.wikipedia.org/wiki/Central_Industrial_Region",
+    "https://en.wikipedia.org/wiki/Challenge_1932",
+    "https://en.wikipedia.org/wiki/SZD"
+  ]
+}

@@ -19,6 +19,8 @@ types) and every flight, newest first, from three sources:
   rules. Open one to **Replay** it on the map at the speed you choose and
   see how closely it followed the planned leg, and the landing rating
   (sink rate, G, bounces).
+  A flight [continued from a saved situation](fly.md#a-leg-in-more-than-one-sitting)
+  is one flight here.
 - **X-Plane**: lines of X-Plane's own logbook. Where it is read from is
   set under [Settings → Files](settings.md#files).
 - **Little Navmap**: X-Plane flights in Little Navmap's logbook that

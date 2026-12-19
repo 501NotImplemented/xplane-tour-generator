@@ -41,6 +41,8 @@ const FileExistsCode = 'EEXIST';
 const NotFoundCode = 'ENOENT';
 const Uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const DraftsFolder = 'drafts';
+/** Times a change runs again when another process keeps writing the tour; the last write wins. */
+const MaxModifyAttempts = 5;
 
 /** "2026-12-04T21:12:22.123Z" → "20261204-211222123" */
 const stamp = (iso: string): string => iso.replace(/[-:.]/g, '').replace('T', '-').replace('Z', '');
@@ -122,6 +124,8 @@ function readEntry(text: string, mtimeMs: number, size: number): ListEntry {
 export class TourLibrary {
   private migrated = false;
   private readonly entries = new Map<string, ListEntry>();
+  /** The write of each tour under way, so the next one waits for it. */
+  private readonly writing = new Map<string, Promise<void>>();
 
   constructor(
     readonly directory: string,
@@ -176,11 +180,67 @@ export class TourLibrary {
     this.entries.delete(path.basename(this.file(tour.id)));
   }
 
-  /** Replaces a tour, keeping the version it replaces in the history. */
+  /**
+   * Replaces a tour, keeping the version it replaces in the history. The
+   * caller's copy wins over whatever is on disk: for a change worked out
+   * from the tour as it is, use `modify`, which cannot lose another
+   * writer's change.
+   */
   async update(tour: Tour): Promise<void> {
+    await this.serialized(tour.id, async () => {
+      const previous = await readFile(this.file(tour.id), 'utf8');
+      await this.replace(tour, previous);
+    });
+  }
+
+  /**
+   * Changes a tour as it is on disk now (section 23.1, nothing lost
+   * silently). Writes of one tour in this process wait for each other;
+   * another process (the MCP server shares the folder) that writes the
+   * tour between this read and this write makes the change run again on
+   * its version, so neither change is lost. `change` returns the new tour,
+   * or undefined to leave it as it is; it may run more than once and must
+   * not wait on the network. Undefined when there is no such tour.
+   */
+  async modify(
+    id: string,
+    change: (current: Tour) => Tour | undefined | Promise<Tour | undefined>,
+  ): Promise<Tour | undefined> {
+    if (!isTourId(id)) return undefined;
+    await this.migrateDrafts();
+    return this.serialized(id, async () => {
+      for (let attempt = 1; ; attempt += 1) {
+        let previous: string;
+        try {
+          previous = await readFile(this.file(id), 'utf8');
+        } catch (error) {
+          if ((error as NodeJS.ErrnoException).code === NotFoundCode) return undefined;
+          throw error;
+        }
+        const current = TourSchema.parse(JSON.parse(previous));
+        const changed = await change(current);
+        if (changed === undefined) return current;
+        if (changed.id !== current.id) throw new Error('a change may not give a tour a new id');
+        const written = await this.replace(changed, previous, attempt < MaxModifyAttempts);
+        if (written) return changed;
+      }
+    });
+  }
+
+  /**
+   * Writes the tour over `previous` (the text read before the change).
+   * With `onlyIfUnchanged`, gives up (false) when the file no longer holds
+   * that text: another process wrote it meanwhile.
+   */
+  private async replace(tour: Tour, previous: string, onlyIfUnchanged = false): Promise<boolean> {
     const file = this.file(tour.id);
     const checked = TourSchema.parse(tour);
-    const previous = await readFile(file, 'utf8');
+    const temporary = `${file}.${randomUUID()}.tmp`;
+    await writeFile(temporary, json(checked), 'utf8');
+    if (onlyIfUnchanged && (await readFile(file, 'utf8')) !== previous) {
+      await rm(temporary, { force: true });
+      return false;
+    }
     const history = path.join(this.directory, TourFormat.historyFolder, tour.id.toLowerCase());
     await mkdir(history, { recursive: true });
     const old = TourSchema.safeParse(JSON.parse(previous));
@@ -190,10 +250,26 @@ export class TourLibrary {
       `${oldStamp}-v${old.success ? old.data.version : 'unknown'}`,
       previous,
     );
-    const temporary = `${file}.${randomUUID()}.tmp`;
-    await writeFile(temporary, json(checked), 'utf8');
     await rename(temporary, file);
     this.entries.delete(path.basename(file));
+    return true;
+  }
+
+  /** Runs the writes of one tour one after another. */
+  private async serialized<T>(id: string, work: () => Promise<T>): Promise<T> {
+    const key = id.toLowerCase();
+    const before = this.writing.get(key) ?? Promise.resolve();
+    const run = before.then(work, work);
+    const settled = run.then(
+      () => undefined,
+      () => undefined,
+    );
+    this.writing.set(key, settled);
+    try {
+      return await run;
+    } finally {
+      if (this.writing.get(key) === settled) this.writing.delete(key);
+    }
   }
 
   /** Moves the tour to the trash folder. */

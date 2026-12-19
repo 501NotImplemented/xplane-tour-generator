@@ -1,0 +1,192 @@
+{
+  "id": "world-vfr-es-canarias",
+  "countries": ["ES"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Canary Islands: Volcano Hopping from Lanzarote to Tenerife",
+    "uk": "Канарські острови: від вулкана до вулкана, з Лансароте на Тенерифе"
+  },
+  "summary": {
+    "en": "Seven island-hopping legs across all seven main Canary Islands, from the fire mountains of Timanfaya on Lanzarote past the dunes of Maspalomas, Roque Nublo, the cliffs of Los Gigantes, El Hierro, the 2021 lava of La Palma and La Gomera to Tenerife North under Mount Teide.",
+    "uk": "Сім етапів з острова на острів над усіма сімома головними Канарськими островами: від вогняних гір Тіманфаї на Лансароте повз дюни Маспаломаса, Роке-Нубло, скелі Лос-Хігантес, Ель-Єрро, лаву 2021 року на Ла-Пальмі й Ла-Гомеру до Тенерифе-Північ під вулканом Тейде."
+  },
+  "story": {
+    "en": "The Canary Islands are a chain of volcanic islands in the Atlantic off the coast of north-west Africa, a part of Spain. Each of the seven main islands is the top of a volcano or a cluster of volcanoes rising from the deep ocean floor, and several are still active. This tour visits all seven, flying from east to west and back, with sea crossings of up to about sixty nautical miles between them.\n\nIt starts on Lanzarote, where the eruptions of 1730–1736 buried a large part of the island under lava and cinder cones; the area is now Timanfaya National Park. The first hop crosses the strait past the islet of Lobos to Fuerteventura, the oldest and driest of the islands. From the tip of the Jandía peninsula the route crosses open water to Gran Canaria and the dunes of Maspalomas, then climbs past Roque Nublo, the basalt monolith in the middle of the island.\n\nTenerife is dominated by Teide, 3,718 m, the highest mountain in Spain; its national park is a UNESCO World Heritage Site. From Tenerife South the route runs under the cliffs of Los Gigantes, crosses La Gomera, whose laurel forest of Garajonay is also on the UNESCO list, and continues to El Hierro, the smallest and westernmost of the main islands. On La Palma the volcano now called Tajogaite erupted from September to December 2021, and its lava flows built new land into the sea on the west coast. Back east, the route passes the basalt columns of Los Órganos on La Gomera and the old port of Garachico, which an eruption of 1706 buried, before landing at Tenerife North.\n\nTenerife North, the old Los Rodeos airport, stands at about 630 m on a saddle where trade-wind cloud often settles. In March 1977 two Boeing 747s collided there on the runway in fog, the deadliest accident in the history of aviation. Tenerife South opened the following year.\n\nThe north-east trade wind blows most of the year; expect cloud on the windward slopes, turbulence and strong wind in the lee of the high islands, and acceleration zones between them. Almost every airport on the route has its own control zone.",
+    "uk": "Канарські острови — ланцюг вулканічних островів в Атлантиці біля північно-західного узбережжя Африки, частина Іспанії. Кожен із семи головних островів — це верхівка вулкана або групи вулканів, що піднімаються з океанського дна, і кілька з них досі активні. Тур облітає всі сім, рухаючись зі сходу на захід і назад, з переходами над морем до шістдесяти морських миль.\n\nПочаток — на Лансароте, де виверження 1730–1736 років поховали велику частину острова під лавою та шлаковими конусами; тепер це Національний парк Тіманфая. Перший перехід перетинає протоку повз острівець Лобос до Фуертевентури — найстарішого й найсухішого з островів. Від краю півострова Хандія маршрут іде над відкритим морем до Гран-Канарії й дюн Маспаломаса, а тоді набирає висоту повз Роке-Нубло — базальтову скелю посеред острова.\n\nНад Тенерифе панує Тейде заввишки 3718 м — найвища гора Іспанії; її національний парк внесено до Світової спадщини ЮНЕСКО. Від Тенерифе-Південь маршрут іде під скелями Лос-Хігантес, перетинає Ла-Гомеру, чий лавровий ліс Гарахонай теж у списку ЮНЕСКО, і продовжується до Ель-Єрро — найменшого й найзахіднішого з головних островів. На Ла-Пальмі вулкан, який тепер називають Тахогайте, вивергався з вересня по грудень 2021 року, і його лава наростила в морі нову сушу на західному узбережжі. Повертаючись на схід, маршрут минає базальтові стовпи Лос-Органос на Ла-Гомері й старий порт Гарачіко, який засипало виверження 1706 року, і закінчується на Тенерифе-Північ.\n\nТенерифе-Північ, колишній аеропорт Лос-Родеос, лежить на висоті близько 630 м на сідловині, де часто осідають хмари пасату. У березні 1977 року там у тумані зіткнулися на смузі два Boeing 747 — найбільша за кількістю жертв катастрофа в історії авіації. Наступного року відкрили аеропорт Тенерифе-Південь.\n\nПівнічно-східний пасат дме більшу частину року: чекайте хмар на навітряних схилах, турбулентності й сильного вітру за високими островами та зон посилення вітру між ними. Майже кожен аеропорт маршруту має власну контрольовану зону."
+  },
+  "legs": [
+    {
+      "from": "GCRR",
+      "to": "GCFV",
+      "via": [
+        {
+          "name": { "en": "Timanfaya National Park", "uk": "Національний парк Тіманфая" },
+          "lat": 29.0114,
+          "lon": -13.7797,
+          "q": "Q1480521"
+        },
+        {
+          "name": { "en": "Lobos Island", "uk": "Острів Лобос" },
+          "lat": 28.7483,
+          "lon": -13.8194
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Timanfaya and the islet of Lobos.** From Lanzarote airport the route heads north-west to the edge of Timanfaya National Park, a landscape of black and rust-red cinder cones and lava fields left by the eruptions of 1730–1736 and 1824. It then turns south along the coast, crosses the narrow Bocaina strait and passes the small islet of Lobos, a natural park with a lighthouse at its northern tip. Beyond it lie the white dunes of Corralejo on Fuerteventura and the flat brown interior of the island.\n\n*Navigation:* fly along the edge of the park rather than over the cones and keep the Lanzarote control zone in mind on departure; check the AIP for any overflight restrictions over national parks. Cruise 2,500 ft over the strait, then follow the east coast of Fuerteventura south to the airport. Fuerteventura has a 3,419 m paved runway in its own control zone; expect a strong north-easterly wind.",
+        "uk": "**Етап 1 — Тіманфая й острівець Лобос.** Від аеропорту Лансароте маршрут іде на північний захід до краю Національного парку Тіманфая — краю чорних і рудих шлакових конусів та лавових полів, що лишилися після вивержень 1730–1736 і 1824 років. Тоді він повертає на південь уздовж узбережжя, перетинає вузьку протоку Бокаїна й минає острівець Лобос — природний парк із маяком на північному краю. За ним видно білі дюни Корралехо на Фуертевентурі й пласку буру глибину острова.\n\n*Навігація:* летіть уздовж краю парку, а не над конусами, і після зльоту зважайте на контрольовану зону Лансароте; перевірте в AIP обмеження на політи над національними парками. Над протокою 2500 футів, далі вздовж східного берега Фуертевентури на південь до аеропорту. У Фуертевентурі асфальтова смуга 3419 м у власній контрольованій зоні; чекайте сильного північно-східного вітру."
+      }
+    },
+    {
+      "from": "GCFV",
+      "to": "GCLB",
+      "via": [
+        {
+          "name": { "en": "Punta de Jandía lighthouse", "uk": "Маяк Пунта-де-Хандія" },
+          "lat": 28.0656,
+          "lon": -14.5072
+        },
+        {
+          "name": { "en": "Maspalomas dunes and lighthouse", "uk": "Дюни й маяк Маспаломаса" },
+          "lat": 27.7358,
+          "lon": -15.5986
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — the Jandía peninsula and the dunes of Maspalomas.** The route follows the east coast of Fuerteventura south-west past long beaches to the Jandía peninsula, a mountain ridge falling steeply to the sea on its northern side, and its lighthouse at the western tip. From there it is about fifty-five nautical miles of open water to Gran Canaria. The first landmark ahead is the dune field of Maspalomas, a protected area of moving sand beside the lagoon and the old lighthouse at the southern tip of the island. El Berriel lies a few miles to the north-east along the coast.\n\n*Navigation:* follow the coast of Fuerteventura at 2,500 ft, keeping the Jandía ridge on your right, then climb to 4,500 ft for the sea crossing and carry a life jacket. The Gran Canaria control zone and Gando air base lie north-east of the destination. El Berriel is a small field with an 820 m paved runway right on the coast; expect gusts off the hills.",
+        "uk": "**Етап 2 — півострів Хандія й дюни Маспаломаса.** Маршрут іде вздовж східного берега Фуертевентури на південний захід повз довгі пляжі до півострова Хандія — гірського хребта, що круто обривається до моря на північному боці, — і маяка на його західному краю. Звідти до Гран-Канарії близько п'ятдесяти п'яти морських миль відкритого моря. Перший орієнтир попереду — дюни Маспаломаса, заповідне поле рухомого піску біля лагуни й старого маяка на південному краю острова. Ель-Берр'єль лежить за кілька миль на північний схід уздовж берега.\n\n*Навігація:* ідіть уздовж берега Фуертевентури на 2500 футах, лишаючи хребет Хандія праворуч, тоді наберіть 4500 футів для переходу над морем; майте рятувальний жилет. Контрольована зона Гран-Канарії й авіабаза Гандо лежать на північний схід від пункту призначення. Ель-Берр'єль — невеликий аеродром з асфальтовою смугою 820 м просто на березі; чекайте поривів із пагорбів."
+      }
+    },
+    {
+      "from": "GCLB",
+      "to": "GCTS",
+      "via": [
+        {
+          "name": { "en": "Roque Nublo", "uk": "Роке-Нубло" },
+          "lat": 27.9708,
+          "lon": -15.6125,
+          "q": "Q1424835"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Roque Nublo and the crossing to Tenerife.** From El Berriel the route climbs north-west into the deep ravines of southern Gran Canaria towards the centre of the island. Roque Nublo, a basalt monolith about 80 m tall standing on a ridge at roughly 1,800 m, is the symbol of the island; Pico de las Nieves, the highest point, rises just to the east. Beyond the central massif the land falls away westwards to the sea, and on a clear day the cone of Teide stands above the clouds on Tenerife, some sixty nautical miles ahead.\n\n*Navigation:* climb early and pass Roque Nublo abeam at 7,500 ft, not over the summit ridge; expect turbulence in the ravines. Descend over the sea for the crossing and contact Tenerife South early, as the airport is busy with airline traffic. Tenerife South has a 3,196 m paved runway; strong crosswinds are common.",
+        "uk": "**Етап 3 — Роке-Нубло й перехід на Тенерифе.** Від Ель-Берр'єля маршрут набирає висоту на північний захід, над глибокими ущелинами півдня Гран-Канарії, до центру острова. Роке-Нубло — базальтова скеля заввишки близько 80 м на хребті на висоті приблизно 1800 м — символ острова; поруч на схід здіймається Піко-де-лас-Ньєвес, найвища точка. За центральним масивом земля спадає на захід до моря, і в ясну погоду над хмарами на Тенерифе за шістдесят миль попереду видно конус Тейде.\n\n*Навігація:* наберіть висоту заздалегідь і пройдіть Роке-Нубло збоку на 7500 футах, не над хребтом; в ущелинах чекайте турбулентності. Над морем знижуйтеся й заздалегідь виходьте на зв'язок із Тенерифе-Південь — там багато рейсових літаків. У Тенерифе-Південь асфальтова смуга 3196 м; часто сильний боковий вітер."
+      }
+    },
+    {
+      "from": "GCTS",
+      "to": "GCHI",
+      "via": [
+        {
+          "name": { "en": "Cliffs of Los Gigantes", "uk": "Скелі Лос-Хігантес" },
+          "lat": 28.2475,
+          "lon": -16.8417
+        },
+        {
+          "name": { "en": "Valle Gran Rey, La Gomera", "uk": "Валье-Гран-Рей, Ла-Гомера" },
+          "lat": 28.08,
+          "lon": -17.33
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Los Gigantes, La Gomera and El Hierro.** The route follows the west coast of Tenerife north to Los Gigantes, sheer cliffs several hundred metres high where the Teno massif drops into the sea; the slopes of Teide rise to the right. It then crosses fifteen nautical miles of water to La Gomera and passes over Valle Gran Rey, a deep terraced valley on the west side of the island. The forested ridge to the east is Garajonay National Park, one of the best-preserved laurel forests of the Atlantic islands. Ahead lies El Hierro, a steep island shaped by huge landslides.\n\n*Navigation:* follow the Tenerife coast at 2,500 ft, then climb to 4,500 ft for the crossings and stay clear of the cloud that often caps La Gomera's ridge. El Hierro airport sits on the north-east coast with a 1,252 m paved runway; expect gusty wind and turbulence off the cliffs behind it.",
+        "uk": "**Етап 4 — Лос-Хігантес, Ла-Гомера й Ель-Єрро.** Маршрут іде вздовж західного берега Тенерифе на північ до Лос-Хігантес — прямовисних скель заввишки кілька сотень метрів, якими масив Тено обривається в море; праворуч здіймаються схили Тейде. Тоді він перетинає п'ятнадцять морських миль води до Ла-Гомери й проходить над Валье-Гран-Рей — глибокою терасованою долиною на західному боці острова. Укритий лісом хребет на схід — Національний парк Гарахонай, один із найкраще збережених лаврових лісів атлантичних островів. Попереду Ель-Єрро — крутий острів, сформований величезними зсувами.\n\n*Навігація:* уздовж берега Тенерифе на 2500 футах, тоді 4500 футів для переходів над морем; тримайтеся осторонь хмар, що часто накривають хребет Ла-Гомери. Аеропорт Ель-Єрро на північно-східному березі має асфальтову смугу 1252 м; чекайте поривчастого вітру й турбулентності від скель за ним."
+      }
+    },
+    {
+      "from": "GCHI",
+      "to": "GCLA",
+      "via": [
+        {
+          "name": { "en": "Fuencaliente lighthouse", "uk": "Маяк Фуенкальєнте" },
+          "lat": 28.4553,
+          "lon": -17.8419
+        },
+        {
+          "name": {
+            "en": "Lava deltas of the 2021 Tajogaite eruption",
+            "uk": "Лавові дельти виверження Тахогайте 2021 року"
+          },
+          "lat": 28.615,
+          "lon": -17.93
+        },
+        {
+          "name": {
+            "en": "Tazacorte and the Barranco de las Angustias",
+            "uk": "Тасакорте й ущелина Барранко-де-лас-Ангустіас"
+          },
+          "lat": 28.657,
+          "lon": -17.933
+        },
+        {
+          "name": { "en": "Cumbre Nueva ridge", "uk": "Хребет Кумбре-Нуева" },
+          "lat": 28.65,
+          "lon": -17.83
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Fuencaliente, the 2021 lava and the Caldera de Taburiente.** From El Hierro the route crosses north to the southern tip of La Palma, with its lighthouse, salt pans and the young cones of San Antonio and Teneguía, which erupted in 1971. It then follows the west coast north. Here the lava of the Tajogaite eruption of September–December 2021 ran down to the sea and built new deltas of black rock off the coast. At Tazacorte the Barranco de las Angustias opens a view up into the Caldera de Taburiente, a huge erosion crater under the rim of Roque de los Muchachos and its observatories. The route then crosses the Cumbre Nueva ridge to the airport on the east coast.\n\n*Navigation:* cruise 3,500 ft along the west coast, offshore from the 2021 flows, then climb to 6,500 ft for the ridge. If cloud covers Cumbre Nueva, turn back around the south tip instead. La Palma has a 2,255 m paved runway on the coast in a control zone; expect turbulence and wind shear.",
+        "uk": "**Етап 5 — Фуенкальєнте, лава 2021 року й Кальдера-де-Табурьєнте.** Від Ель-Єрро маршрут перетинає море на північ до південного краю Ла-Пальми з маяком, соляними ставками й молодими конусами Сан-Антоніо й Тенегія, що вивергався 1971 року. Далі він іде вздовж західного берега на північ. Тут лава виверження Тахогайте у вересні–грудні 2021 року стекла в море й наростила біля берега нові дельти з чорного каменю. Біля Тасакорте ущелина Барранко-де-лас-Ангустіас відкриває вид углиб Кальдери-де-Табурьєнте — величезного ерозійного кратера під краєм Роке-де-лос-Мучачос з його обсерваторіями. Тоді маршрут перетинає хребет Кумбре-Нуева до аеропорту на східному березі.\n\n*Навігація:* 3500 футів уздовж західного берега, над морем, осторонь потоків 2021 року, тоді 6500 футів для хребта. Якщо Кумбре-Нуева в хмарах, повертайте назад і обходьте острів з півдня. У Ла-Пальмі асфальтова смуга 2255 м на березі в контрольованій зоні; чекайте турбулентності й зсуву вітру."
+      }
+    },
+    {
+      "from": "GCLA",
+      "to": "GCGM",
+      "via": [
+        {
+          "name": { "en": "Los Órganos cliffs", "uk": "Скелі Лос-Органос" },
+          "lat": 28.215,
+          "lon": -17.27
+        },
+        {
+          "name": { "en": "San Sebastián de La Gomera", "uk": "Сан-Себастьян-де-ла-Гомера" },
+          "lat": 28.0917,
+          "lon": -17.11
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Los Órganos and San Sebastián de La Gomera.** From La Palma the route crosses about thirty nautical miles of open sea south-east to the north coast of La Gomera. Below the cliffs west of Vallehermoso stand Los Órganos, a wall of tall basalt columns that looks like the pipes of an organ and is best seen from the sea side. The route then follows the steep north-east coast, cut by green ravines, to San Sebastián, the island's capital and harbour, where Columbus called in 1492 before crossing the Atlantic. From there it runs down the south-east coast to the airport near Playa de Santiago.\n\n*Navigation:* cruise 3,500 ft over the sea and stay offshore along the cliffs; cloud often hangs on the north side of the island. La Gomera airport sits on a plateau above the sea with a 1,497 m paved runway; expect turbulence and gusts on short final over the cliff edge.",
+        "uk": "**Етап 6 — Лос-Органос і Сан-Себастьян-де-ла-Гомера.** Від Ла-Пальми маршрут перетинає близько тридцяти морських миль відкритого моря на південний схід до північного берега Ла-Гомери. Під скелями на захід від Вальєермосо стоять Лос-Органос — стіна високих базальтових стовпів, схожих на труби органа; найкраще їх видно з боку моря. Далі маршрут іде вздовж крутого північно-східного берега, порізаного зеленими ущелинами, до Сан-Себастьяна — столиці й гавані острова, куди 1492 року заходив Колумб перед переходом через Атлантику. Звідти він спускається вздовж південно-східного берега до аеропорту біля Плайя-де-Сантьяго.\n\n*Навігація:* 3500 футів над морем; уздовж скель тримайтеся над водою; на північному боці острова часто висять хмари. Аеропорт Ла-Гомера лежить на плато над морем, асфальтова смуга 1497 м; на короткій прямій над краєм урвища чекайте турбулентності й поривів."
+      }
+    },
+    {
+      "from": "GCGM",
+      "to": "GCXO",
+      "via": [
+        {
+          "name": { "en": "Punta de Teno lighthouse", "uk": "Маяк Пунта-де-Тено" },
+          "lat": 28.3417,
+          "lon": -16.9208
+        },
+        {
+          "name": { "en": "Garachico", "uk": "Гарачіко" },
+          "lat": 28.3736,
+          "lon": -16.7644
+        },
+        {
+          "name": { "en": "Puerto de la Cruz", "uk": "Пуерто-де-ла-Крус" },
+          "lat": 28.4136,
+          "lon": -16.5486
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Teno, Garachico and Teide.** The last leg crosses back to Tenerife and rounds Punta de Teno, the north-western cape of the island under the cliffs of the Teno massif. It then follows the north coast east to Garachico, a small town whose harbour was buried by lava in the eruption of 1706, and on along the green Orotava valley to the resort of Puerto de la Cruz. Teide, 3,718 m, the highest mountain in Spain, rises to the south above the clouds. The route then climbs to the airport on the saddle above La Laguna.\n\n*Navigation:* cruise 2,500 ft over the sea along the north coast and leave Teide well to the right; contact Tenerife North before Puerto de la Cruz. Tenerife North lies at about 2,070 ft with a 3,168 m paved runway and is often covered by low cloud or fog; check the weather and be ready to divert to Tenerife South.",
+        "uk": "**Етап 7 — Тено, Гарачіко й Тейде.** Останній етап повертається на Тенерифе й огинає Пунта-де-Тено — північно-західний мис острова під скелями масиву Тено. Тоді він іде вздовж північного берега на схід до Гарачіко — містечка, чию гавань засипала лава під час виверження 1706 року, — і далі вздовж зеленої долини Оротава до курорту Пуерто-де-ла-Крус. На півдні над хмарами здіймається Тейде заввишки 3718 м — найвища гора Іспанії. Наостанок маршрут набирає висоту до аеропорту на сідловині над Ла-Лагуною.\n\n*Навігація:* 2500 футів над морем уздовж північного берега, Тейде лишайте далеко праворуч; виходьте на зв'язок із Тенерифе-Північ до Пуерто-де-ла-Крус. Тенерифе-Північ лежить на висоті близько 2070 футів, асфальтова смуга 3168 м; її часто закривають низькі хмари чи туман, тож перевірте погоду й будьте готові піти на Тенерифе-Південь."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Timanfaya_National_Park",
+    "https://en.wikipedia.org/wiki/Maspalomas_Dunes",
+    "https://en.wikipedia.org/wiki/Roque_Nublo",
+    "https://whc.unesco.org/en/list/1258",
+    "https://whc.unesco.org/en/list/380",
+    "https://en.wikipedia.org/wiki/2021_Cumbre_Vieja_volcanic_eruption",
+    "https://en.wikipedia.org/wiki/Caldera_de_Taburiente_National_Park",
+    "https://en.wikipedia.org/wiki/Los_%C3%93rganos_(La_Gomera)",
+    "https://en.wikipedia.org/wiki/Garachico",
+    "https://en.wikipedia.org/wiki/Tenerife_airport_disaster",
+    "https://en.wikipedia.org/wiki/Tenerife_South_Airport"
+  ]
+}

@@ -415,6 +415,10 @@
     "addBefore": "před {{ident}}",
     "addAtEnd": "na konec",
     "returnStop": "zpět na {{ident}}",
+    "resultsDropped_one": "Úprava zrušila výsledek {{count}} odlétaného úseku: ten už v trase není.",
+    "resultsDropped_few": "Úprava zrušila výsledky {{count}} odlétaných úseků: ty už v trase nejsou.",
+    "resultsDropped_many": "Úprava zrušila výsledky {{count}} odlétaného úseku: ty už v trase nejsou.",
+    "resultsDropped_other": "Úprava zrušila výsledky {{count}} odlétaných úseků: ty už v trase nejsou.",
     "legs": "Etapy",
     "version": "Verze {{version}}",
     "edited": "změněno po vytvoření",
@@ -517,6 +521,9 @@
     "editParts": "Části okruhu k úpravě",
     "saving": "Ukládá se…",
     "autosaved": "Uloženo",
+    "notSaved": "Neuloženo.",
+    "retrySave": "Zkusit znovu",
+    "nameRequired": "Okruh potřebuje název: údaje se uloží, jakmile ho bude mít.",
     "forMyAircraft": "Pro moje letadlo ({{name}})",
     "forMyAircraftHint": "Okruhy plánované pro třídu letadla vybraného jako Moje letadlo",
     "inViewOnly": "Jen na mapě",
@@ -590,6 +597,7 @@
     "rulePause": "Pauza",
     "ruleTimeAcceleration": "Zrychlení času",
     "ruleReplay": "Přehrávání",
+    "ruleResumed": "Pokračování z uložené situace",
     "ruleDiversion": "Přistání na náhradním",
     "ruleAltitudeBand": "Výškové pásmo",
     "ruleSpeedLimit": "Rychlostní omezení",
@@ -827,6 +835,12 @@
     "fly": "Zahájit let",
     "loading": "Načítá se letiště…",
     "waiting": "X-Plane načítá let…",
+    "active": {
+      "taxi-out": "Letadlo pojíždí: let právě probíhá. Zahájením úseku skončí a zaznamená se jako přerušený.",
+      "airborne": "Letadlo je ve vzduchu: let právě probíhá. Zahájením úseku skončí a zaznamená se jako přerušený, ne jako odlétaný.",
+      "landing-roll": "Letadlo právě přistálo a ještě dojíždí. Nechte ho nejdřív zastavit, aby se let zaznamenal jako odlétaný; zahájením úseku teď skončí jako přerušený."
+    },
+    "activeConfirm": "Ukončit probíhající let a zahájit úsek",
     "started": "Nový let na {{from}}, {{start}}. {{from}} → {{to}} je v FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane let nepřijal. Proč, uvádí jeho Log.txt na řádcích začínajících „XTourGenerator“.",
@@ -864,7 +878,8 @@
     "bad-series": "Sérii nelze vytvořit: potřebuje zemi, základnu s poloměrem, nebo letiště odletu.",
     "no-navdata": "Navigační data X-Plane (earth_awy.dat, CIFP) nebyla nalezena: nastavte složku X-Plane v Nastavení.",
     "no-airline-routes": "Otevřená data nemají žádné trasy této aerolinky: žádný její let zatím nebyl zaznamenán. Vyberte jinou aerolinku, nebo zadejte její trasy sami ve „Vlastních trasách“ pod seznamem.",
-    "no-schedules": "Tyto soubory neobsahují letové řády: vyberte archiv Random Flight Database (Random Flight Database.zip) nebo jeho Database.db, nebo složku se seznamy letů OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Tyto soubory neobsahují letové řády: vyberte archiv Random Flight Database (Random Flight Database.zip) nebo jeho Database.db, nebo složku se seznamy letů OpenSky (flightlist_….csv.gz).",
+    "active-flight": "V X-Plane probíhá let. Nejdřív ho dokončete, nebo potvrďte, že má skončit."
   },
   "testTours": {
     "alaska": "Okruh krátkých etap z Merrill Field v Anchorage v lehkém pístovém letadle v polovině ledna. Letiště jsou daleko od sebe, mnohá mají štěrkové dráhy a některé etapy nemají v dosahu žádné náhradní letiště: před každou etapou zkontrolujte palivo. Denní světlo trvá jen asi šest hodin, proto každou etapu začněte brzy.",
@@ -1865,6 +1880,7 @@
   },
   "ready": {
     "title": "Příprava",
+    "settingsReset": "Soubor nastavení se nepodařilo přečíst, proto nastavení začala znovu od výchozích hodnot. Váš starý soubor je uložen jako {{file}}: nastavte znovu složku X-Plane a další volby, nebo je z něj převezměte.",
     "intro": "Několik věcí, které aplikace potřebuje před vaším prvním okruhem. Jakmile budou hotové, tato karta zmizí.",
     "xplane": "Složka X-Plane nalezena",
     "xplaneMissing": "Složka X-Plane nenalezena",
@@ -2366,7 +2382,8 @@
     "title": "Terén podél etapy",
     "highest": "Nejvyšší terén: {{feet, number}} ft, {{distance}} NM od {{from}}.",
     "planned": "Plánovaná výška: {{feet, number}} ft.",
-    "low": "Plánovaná výška je méně než 1 000 ft nad nejvyšším terénem po cestě.",
+    "low": "Plánovaná výška je méně než 1 000 ft nad nejvyšším terénem po cestě: leťte alespoň ve {{feet, number}} ft.",
+    "below": "Plánovaná výška je pod nejvyšším terénem po cestě: stoupejte alespoň do {{feet, number}} ft, nebo vysoký terén obleťte.",
     "source": "Výšky:",
     "failed": "Terén podél etapy se nepodařilo načíst."
   },

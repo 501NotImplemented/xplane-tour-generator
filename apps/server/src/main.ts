@@ -196,10 +196,15 @@ async function main(): Promise<void> {
   const loadedSettings = await settingsStore.load();
   if (loadedSettings.kind === 'invalid') {
     logger.warn(
-      { file: settingsStore.filePath, problem: loadedSettings.problem },
-      'settings file is invalid; using defaults and leaving the file unchanged',
+      {
+        file: settingsStore.filePath,
+        backup: loadedSettings.backup,
+        problem: loadedSettings.problem,
+      },
+      'settings file is invalid; kept a copy and using defaults',
     );
   }
+  const settingsBackup = loadedSettings.kind === 'invalid' ? loadedSettings.backup : null;
   let settings: Settings = loadedSettings.settings;
 
   const assets = await resolveAssetPaths(directories.data);
@@ -297,6 +302,8 @@ async function main(): Promise<void> {
     link: pluginLink,
     tours,
     airportStarts: (ident) => airports.airportStarts(ident),
+    recorder: () => flightService.status(),
+    icaoOf: (ident) => airports.airport(ident)?.icaoCode,
     lastAircraft: () => flightService.lastAircraft(),
     writeConnectionFile,
     onChanged: broadcastXPlane,
@@ -666,6 +673,7 @@ async function main(): Promise<void> {
     areaOutline: (code) => areaOutlines.outline(code),
     regionName: (code) => airports.regionName(code),
     uiLanguage: () => settings.ui.language,
+    settingsBackup: () => settingsBackup,
     setUiLanguage: async (language) => {
       settings = { ...settings, ui: { ...settings.ui, language } };
       await settingsStore.save(settings);

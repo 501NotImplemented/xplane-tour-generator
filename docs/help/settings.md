@@ -17,6 +17,12 @@ goes away once everything is done. While a needed step is left, a dot
 marks the Settings tab. **Choose the folder** opens the folder dialog
 right away.
 
+If the settings file could not be read at start (cut short by a crash,
+say), the settings start over from the defaults and the card says so.
+The old file is kept beside the new one as `settings.json.bad-<date>`
+in `%APPDATA%\XTourGenerator\`: set the X-Plane folder and your other
+choices again, or copy them from it.
+
 ## General
 
 ![Settings → General](images/tabs/settings-general.jpg)

@@ -67,6 +67,23 @@ export function airacCycle(at: Date): string {
 /** FMS idents have no spaces; X-Plane matches airports by ident and position. */
 const fmsIdent = (ident: string): string => ident.replace(/\s+/g, '');
 
+/** An airport's ICAO code from apt.dat (`icao_code`), when it has one. */
+export type IcaoCodeOf = (ident: string) => string | null | undefined;
+
+const IcaoShape = /^[A-Z]{4}$/;
+
+/**
+ * The ident X-Plane's FMS knows an airport by. A Gateway airport without
+ * an ICAO-shaped ident of its own (XPA000B, Akutan) is known to the FMS by
+ * its ICAO code (PAUT): with the apt.dat ident X-Plane refuses the plan as
+ * having "an invalid destination airport".
+ */
+export function fmsAirportIdent(ident: string, icaoOf?: IcaoCodeOf): string {
+  if (IcaoShape.test(ident)) return ident;
+  const icao = icaoOf?.(ident)?.trim().toUpperCase();
+  return icao !== undefined && IcaoShape.test(icao) ? icao : ident;
+}
+
 function entry(
   type: number,
   ident: string,
@@ -118,8 +135,16 @@ function ifrArrival(route: IfrRoute): string[] {
 }
 
 /** The FMS file of one leg. */
-export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date): string {
+export function legFms(
+  from: TourStop,
+  to: TourStop,
+  leg: TourLeg,
+  cycleAt: Date,
+  icaoOf?: IcaoCodeOf,
+): string {
   const route = leg.ifr;
+  const departure = fmsAirportIdent(from.ident, icaoOf);
+  const destination = fmsAirportIdent(to.ident, icaoOf);
   const middle =
     route !== undefined
       ? ifrEntries(route)
@@ -128,7 +153,11 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
             point.action !== undefined && point.ident !== null
               ? EntryType.airport
               : EntryType.latLon,
-            point.ident ?? `WP${index + 1}`,
+            point.ident === null
+              ? `WP${index + 1}`
+              : point.action === undefined
+                ? point.ident
+                : fmsAirportIdent(point.ident, icaoOf),
             Via.direct,
             0,
             point.latitude,
@@ -138,7 +167,7 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
   const entries = [
     entry(
       EntryType.airport,
-      from.ident,
+      departure,
       Via.departure,
       from.elevationFeet ?? 0,
       from.latitude,
@@ -147,7 +176,7 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
     ...middle,
     entry(
       EntryType.airport,
-      to.ident,
+      destination,
       Via.destination,
       to.elevationFeet ?? 0,
       to.latitude,
@@ -158,9 +187,9 @@ export function legFms(from: TourStop, to: TourStop, leg: TourLeg, cycleAt: Date
     'I',
     `${FmsFormat.version} Version`,
     `CYCLE ${route?.cycle ?? airacCycle(cycleAt)}`,
-    `ADEP ${fmsIdent(from.ident)}`,
+    `ADEP ${fmsIdent(departure)}`,
     ...(route === undefined ? [] : ifrDeparture(route)),
-    `ADES ${fmsIdent(to.ident)}`,
+    `ADES ${fmsIdent(destination)}`,
     ...(route === undefined ? [] : ifrArrival(route)),
     `NUMENR ${entries.length}`,
     ...entries,
@@ -175,14 +204,14 @@ export interface FmsFile {
 }
 
 /** One FMS file per leg; `slug` starts every file name. */
-export function tourFms(tour: Tour, slug: string, cycleAt: Date): FmsFile[] {
+export function tourFms(tour: Tour, slug: string, cycleAt: Date, icaoOf?: IcaoCodeOf): FmsFile[] {
   return tour.legs.map((leg, index) => {
     const from = tour.stops[index] as TourStop;
     const to = tour.stops[index + 1] as TourStop;
     const number = String(index + 1).padStart(LegNumberDigits, '0');
     return {
       name: `${slug}-${number}-${fmsIdent(from.ident)}-${fmsIdent(to.ident)}${FmsFormat.extension}`,
-      content: legFms(from, to, leg, cycleAt),
+      content: legFms(from, to, leg, cycleAt, icaoOf),
     };
   });
 }

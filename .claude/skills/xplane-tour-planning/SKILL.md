@@ -37,8 +37,11 @@ user wants an example.
 For a ready VFR tour of a country, look in the library first: the app ships
 the World VFR tours: at least one VFR tour for every country X-Plane has an
 airfield in, and themed tours along a route or of a subject (Route 66, the
-Danube, castles of the Loire, up to 60 legs), all tagged `world-vfr` and
-`country-<iso code>` (`list_tours` with `tag`).
+Danube, castles of the Loire, the Western Front, the music of Bach or
+Chopin, the Carpathians, the Cape Epic trails; up to 60 legs), all tagged
+`world-vfr` and `country-<iso code>` (`list_tours` with `tag`). When you
+write such a tour, every sight a leg passes goes into its points on the
+way, as many as there are (the app takes up to 60 a leg).
 
 ## 2. Generate and compare
 
@@ -79,7 +82,9 @@ Danube, castles of the Loire, up to 60 legs), all tagged `world-vfr` and
   - `save_tour` saves a candidate (by rank);
   - `save_hybrid_tour` saves a hybrid. Both always create a new tour.
 - **Edit:** `edit_tour` adds, removes, moves or replaces stops; `update_tour`
-  changes the name, date, rules, briefings and scenery.
+  changes the name, date, rules, briefings and scenery. A flown leg keeps
+  its result when an edit only moves it; when `edit_tour` reports
+  `droppedResults` above 0, tell the pilot which flown legs lost theirs.
 - **Review:** `get_route_warnings` and `check_tour` show what to look at.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
   (`lnmpln`) or a `.xtour` package (`xtour`).

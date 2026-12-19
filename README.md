@@ -63,9 +63,10 @@ and planning, the ferry planner and the tour list all use it.
 
 - **World VFR tours, ready to fly:** at least one VFR tour for every
   country X-Plane has an airfield in, plus themed routes such as Route 66,
-  coast to coast or the Aéropostale line, 238 in all and most of them loops, leg by leg past
-  castles, volcanoes and the places of aviation history, with briefings in
-  English and Ukrainian.
+  coast to coast, the Aéropostale line, the music of Bach and Chopin, the
+  Azores clippers, the Klondike or the Colorado Plateau, 289 in all and most of them loops, leg by leg past castles, volcanoes
+  and the places of aviation history, with briefings in English and
+  Ukrainian.
 - **Kinds of trips:** loops from a home base, point to point, hub and
   spoke, or your own route built from the best pieces of several
   suggestions.
@@ -103,7 +104,8 @@ and planning, the ferry planner and the tour list all use it.
 
 - **Fly this leg:** one click puts your aircraft at the departure, at a
   parking spot that suits it, at the planned time, with real weather and
-  the flight plan loaded in the FMS/GPS.
+  the flight plan loaded in the FMS/GPS. It does not end a flight under
+  way unless you say so.
 - **Works with your tools:** FMS plans for X-Plane, Little Navmap plans
   (export, open a leg, import), SimBrief links.
 - **Tour from a folder:** put a tour's flight plans in a folder, one per
@@ -123,7 +125,8 @@ and planning, the ferry planner and the tour list all use it.
 The app quietly records your flights from taxi to full stop, so a
 finished leg is ticked off without any paperwork. Pauses, time
 acceleration and replays are fine. Landing at an alternate counts as a
-diversion. A leg you flew without recording can simply be marked as
+diversion. A leg saved as a situation in X-Plane and continued another day
+counts as one flight. A leg you flew without recording can simply be marked as
 flown. Recording can be switched off in one click.
 
 - **X-Plane's own logbook** is read too, from the installation or from

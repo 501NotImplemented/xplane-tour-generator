@@ -1,0 +1,216 @@
+{
+  "id": "world-vfr-it-dolomites-front",
+  "countries": ["SI", "IT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Dolomites and the Italian Front 1915–1918",
+    "uk": "Доломіти й Італійський фронт 1915–1918 років"
+  },
+  "summary": {
+    "en": "Five legs from Portorož to the Montello along the Italian front of the First World War: the Karst and Redipuglia, the Isonzo and Caporetto, the Tagliamento, Cadore and the Dolomites with the Tre Cime, Lagazuoi and the Marmolada, Trento, Rovereto, Pasubio, Asiago and Monte Grappa.",
+    "uk": "П'ять етапів від Порторожа до Монтелло вздовж Італійського фронту Першої світової війни: Карст і Редіпулья, Ізонцо й Капоретто, Тальяменто, Кадоре й Доломіти з Тре-Чіме, Лагацуоєм і Мармоладою, Тренто, Роверето, Пасубіо, Азіаго й Монте-Граппа."
+  },
+  "story": {
+    "en": "When Italy entered the First World War in May 1915, its front against Austria-Hungary ran for some 600 km, from the Adriatic near Trieste up the Isonzo valley, along the Carnic Alps and the Dolomites, and round the Trentino to Lake Garda. This tour follows that line, in five legs, from the sea to the mountains and back down to the plain where the war ended.\n\nIt starts at Portorož in Slovenia and passes Trieste, then an Austrian port, and the castles of Miramare and Duino, to the Karst plateau. There, in eleven battles of the Isonzo, the Italian army fought for a few kilometres of stony ground; the memorial of Redipuglia holds the remains of about 100,000 soldiers, and on Monte San Michele the Austro-Hungarian army used poison gas in June 1916. North of Gorizia the Isonzo leads to Kobarid, the Caporetto of 1917, where an Austro-German offensive in October broke the line and forced the Italian army back across the Tagliamento to the Piave.\n\nThe route then climbs into the Dolomites, a UNESCO site since 2009, where the war was fought on peaks and glaciers: past the Vajont dam and Cortina d'Ampezzo to the Tre Cime di Lavaredo, over the Falzarego Pass under the mine tunnels of the Lagazuoi, and past the Marmolada, where Austro-Hungarian troops dug a \"city of ice\" inside the glacier. It descends to Trento, where the castle of Buonconsiglio saw the execution of Cesare Battisti in 1916, and turns east past Rovereto, Pasubio and the Asiago plateau to Monte Grappa, the mountain the Italian army held after Caporetto.\n\nIt ends on the Montello above the Piave, at the airfield named after Francesco Baracca, Italy's leading fighter ace with 34 victories, who was killed over this hill on 19 June 1918; his prancing-horse emblem was later taken up by Enzo Ferrari. In August 1918 Gabriele D'Annunzio led a flight of Italian aircraft over Vienna from San Pelagio near Padua, south of the route. In the mountains expect afternoon thunderstorms in summer and high density altitude on the valley airfields.",
+    "uk": "Коли у травні 1915 року Італія вступила в Першу світову війну, її фронт проти Австро-Угорщини простягся приблизно на 600 км: від Адріатики біля Трієста вгору долиною Ізонцо, уздовж Карнійських Альп і Доломітів і довкола Трентіно до озера Гарда. Цей тур іде вздовж тієї лінії п'ятьма етапами — від моря до гір і назад на рівнину, де війна закінчилася.\n\nВін починається в Порторожі у Словенії й минає Трієст, тоді австрійський порт, та замки Мірамаре й Дуїно, до плато Карст. Там в одинадцяти битвах на Ізонцо італійська армія воювала за кілька кілометрів кам'янистої землі; меморіал Редіпулья зберігає останки близько 100 000 солдатів, а на Монте-Сан-Мікеле австро-угорська армія в червні 1916 року застосувала отруйний газ. На північ від Гориції Ізонцо веде до Кобарида — Капоретто 1917 року, де в жовтні австро-німецький наступ прорвав фронт і змусив італійську армію відступити за Тальяменто до П'яве.\n\nДалі маршрут підіймається в Доломіти, з 2009 року внесені до списку ЮНЕСКО, де війна точилася на вершинах і льодовиках: повз греблю Вайонт і Кортіну-д'Ампеццо до Тре-Чіме-ді-Лаваредо, через перевал Фальцареґо під мінними тунелями Лагацуоя й повз Мармоладу, де австро-угорські війська прорили в льодовику «крижане місто». Він спускається до Тренто, де в замку Буонконсільйо 1916 року стратили Чезаре Баттісті, і повертає на схід повз Роверето, Пасубіо й плато Азіаго до Монте-Граппи — гори, яку італійська армія втримала після Капоретто.\n\nЗакінчується тур на Монтелло над П'яве, на аеродромі імені Франческо Баракки — найкращого італійського аса-винищувача з 34 перемогами, який загинув над цим пагорбом 19 червня 1918 року; його емблему зі здибленим конем згодом узяв Енцо Феррарі. У серпні 1918 року Габріеле Д'Аннунціо повів групу італійських літаків над Віднем з аеродрому Сан-Пеладжо біля Падуї, на південь від маршруту. У горах улітку зважайте на пообідні грози й велику висоту за щільністю на долинних аеродромах."
+  },
+  "legs": [
+    {
+      "from": "LJPZ",
+      "to": "LIPG",
+      "via": [
+        {
+          "name": { "en": "Trieste, Piazza Unità d'Italia", "uk": "Трієст, площа Єдності Італії" },
+          "lat": 45.6505,
+          "lon": 13.7678
+        },
+        {
+          "name": { "en": "Miramare Castle", "uk": "Замок Мірамаре" },
+          "lat": 45.7025,
+          "lon": 13.7125
+        },
+        {
+          "name": { "en": "Duino Castle", "uk": "Замок Дуїно" },
+          "lat": 45.7736,
+          "lon": 13.605
+        },
+        {
+          "name": { "en": "Redipuglia War Memorial", "uk": "Військовий меморіал Редіпулья" },
+          "lat": 45.85,
+          "lon": 13.4889
+        },
+        {
+          "name": { "en": "Monte San Michele", "uk": "Монте-Сан-Мікеле" },
+          "lat": 45.8939,
+          "lon": 13.5308
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Trieste, Miramare, Duino and the Karst.** From Portorož the route crosses the Bay of Muggia to Trieste, where the great square of Piazza Unità opens onto the sea. North of the city the white castle of Miramare, built for Archduke Maximilian in the 1850s, stands on its promontory, and Duino Castle rises on the cliffs further along. Inland lies the Karst, a stony limestone plateau. At Redipuglia the memorial climbs the hillside in 22 giant steps, and Monte San Michele, a low hill fought over in the battles of the Isonzo, overlooks Gorizia.\n\n*Navigation:* fly north along the coast at 2,000 ft. Trieste airport (Ronchi dei Legionari) lies 2 NM west of Redipuglia: call its controllers before Duino. Gorizia has a 942 m grass runway on the Slovenian border; do not cross into Slovenia on the approach.",
+        "uk": "**Етап 1 — Трієст, Мірамаре, Дуїно й Карст.** Від Порторожа маршрут перетинає затоку Муджа до Трієста, де велика площа Єдності Італії відкривається до моря. На північ від міста на своєму мисі стоїть білий замок Мірамаре, збудований для ерцгерцога Максиміліана в 1850-х роках, а далі на скелях підіймається замок Дуїно. Углиб суходолу лежить Карст — кам'янисте вапнякове плато. У Редіпульї меморіал підіймається схилом 22 велетенськими сходинками, а Монте-Сан-Мікеле — невисокий пагорб, за який билися в битвах на Ізонцо, — височіє над Горицією.\n\n*Навігація:* летіть на північ уздовж берега на 2000 футах. Аеропорт Трієста (Ронкі-дей-Леджонарі) лежить за 2 NM на захід від Редіпульї: виходьте на зв'язок із його диспетчерами ще до Дуїно. У Гориції трав'яна смуга 942 м біля словенського кордону; на заході на посадку не перетинайте кордон."
+      }
+    },
+    {
+      "from": "LIPG",
+      "to": "LIDB",
+      "via": [
+        {
+          "name": { "en": "Soča (Isonzo) at Kanal", "uk": "Соча (Ізонцо) біля Канала" },
+          "lat": 46.087,
+          "lon": 13.638
+        },
+        {
+          "name": { "en": "Italian Charnel House, Kobarid", "uk": "Італійська костниця, Кобарид" },
+          "lat": 46.2497,
+          "lon": 13.5839
+        },
+        {
+          "name": { "en": "Venzone", "uk": "Вендзоне" },
+          "lat": 46.3317,
+          "lon": 13.1383
+        },
+        {
+          "name": { "en": "Tagliamento at Pinzano", "uk": "Тальяменто біля Пінцано" },
+          "lat": 46.18,
+          "lon": 12.944
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Isonzo, Caporetto and the Tagliamento.** North of Gorizia the emerald Soča, the Isonzo of the war, winds through a narrow valley past Kanal and Tolmin in Slovenia. At Kobarid, the Caporetto of October 1917, the octagonal Italian charnel house crowns a hill above the town. The route turns west over the Julian Prealps to Venzone, a walled town destroyed by the Friuli earthquake of 1976 and rebuilt stone by stone, then follows the wide gravel bed of the Tagliamento down to Pinzano, where the retreating army tried to hold the river in November 1917.\n\n*Navigation:* follow the Soča valley north at 4,500 ft, then climb to 7,500 ft to cross the ridges west of Kobarid (up to about 1,900 m). Rivolto, home of the Frecce Tricolori, and Aviano air base lie south of the route: stay clear. Belluno has an 897 m grass runway in the Piave valley at 380 m elevation.",
+        "uk": "**Етап 2 — Ізонцо, Капоретто й Тальяменто.** На північ від Гориції смарагдова Соча — Ізонцо часів війни — в'ється вузькою долиною повз Канал і Толмін у Словенії. У Кобариді, що 1917 року звався Капоретто, пагорб над містом вінчає восьмикутна італійська костниця. Маршрут повертає на захід над Юлійськими Передальпами до Вендзоне — обнесеного мурами містечка, зруйнованого землетрусом у Фріулі 1976 року й відбудованого камінь за каменем, а далі широким гравійним руслом Тальяменто спускається до Пінцано, де у листопаді 1917 року відступна армія намагалася втримати річку.\n\n*Навігація:* ідіть долиною Сочі на північ на 4500 футах, далі наберіть 7500 футів, щоб перетнути хребти на захід від Кобарида (до 1900 м). На південь від маршруту — Ріволто, база пілотажної групи «Фречче Трікольорі», і авіабаза Авіано: тримайтеся подалі. У Беллуно трав'яна смуга 897 м у долині П'яве на висоті 380 м."
+      }
+    },
+    {
+      "from": "LIDB",
+      "to": "LIVD",
+      "via": [
+        {
+          "name": { "en": "Vajont Dam", "uk": "Гребля Вайонт" },
+          "lat": 46.2672,
+          "lon": 12.3292
+        },
+        {
+          "name": { "en": "Pieve di Cadore", "uk": "П'єве-ді-Кадоре" },
+          "lat": 46.4275,
+          "lon": 12.3747
+        },
+        {
+          "name": { "en": "Cortina d'Ampezzo", "uk": "Кортіна-д'Ампеццо" },
+          "lat": 46.5405,
+          "lon": 12.1357
+        },
+        {
+          "name": { "en": "Lake Misurina", "uk": "Озеро Мізуріна" },
+          "lat": 46.5819,
+          "lon": 12.2539,
+          "q": "Q1177961"
+        },
+        {
+          "name": { "en": "Lago di Landro and the Tre Cime", "uk": "Озеро Ландро й Тре-Чіме" },
+          "lat": 46.633,
+          "lon": 12.229
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Vajont, Cadore, Cortina and the Tre Cime.** Up the Piave from Belluno, the narrow concrete arch of the Vajont dam closes a gorge above Longarone; in October 1963 a landslide into its reservoir sent a wave over the dam that destroyed the town below. Further up lies Pieve di Cadore, birthplace of Titian. The route follows the Boite valley past the Antelao, on the left, to Cortina d'Ampezzo, host of the Winter Olympics of 1956 and 2026. Over the Tre Croci pass lies Lake Misurina, and beyond it, from above Lago di Landro, the three rock towers of the Tre Cime di Lavaredo, crossed by the front line in 1915.\n\n*Navigation:* follow the Piave and Boite valleys at 8,500 ft, keeping clear of the peaks (the Antelao is 3,264 m). Pass the Tre Cime to the west, then descend north down the Landro valley. Dobbiaco has a 987 m grass runway at about 1,220 m elevation: expect long take-off runs on warm days.",
+        "uk": "**Етап 3 — Вайонт, Кадоре, Кортіна й Тре-Чіме.** Угору по П'яве від Беллуно вузька бетонна арка греблі Вайонт перекриває ущелину над Лонгароне; у жовтні 1963 року зсув у її водосховище здійняв хвилю, що перехлюпнула через греблю й знищила місто внизу. Вище лежить П'єве-ді-Кадоре, батьківщина Тиціана. Маршрут іде долиною Бойте повз Антелао ліворуч до Кортіни-д'Ампеццо, що приймала зимові Олімпійські ігри 1956 і 2026 років. За перевалом Тре-Кроче лежить озеро Мізуріна, а за ним, над озером Ландро, — три скельні вежі Тре-Чіме-ді-Лаваредо, через які 1915 року пройшла лінія фронту.\n\n*Навігація:* ідіть долинами П'яве й Бойте на 8500 футах, тримаючись подалі від вершин (Антелао — 3264 м). Тре-Чіме минайте із заходу, далі знижуйтеся на північ долиною Ландро. У Доббіако трав'яна смуга 987 м на висоті близько 1220 м: у теплі дні розбіг буде довгим."
+      }
+    },
+    {
+      "from": "LIVD",
+      "to": "LIDT",
+      "via": [
+        {
+          "name": { "en": "Lago di Braies", "uk": "Озеро Браєс" },
+          "lat": 46.6945,
+          "lon": 12.0853
+        },
+        {
+          "name": {
+            "en": "Falzarego Pass and the Lagazuoi",
+            "uk": "Перевал Фальцареґо й Лагацуой"
+          },
+          "lat": 46.519,
+          "lon": 12.009
+        },
+        {
+          "name": { "en": "Lago di Fedaia and the Marmolada", "uk": "Озеро Федая й Мармолада" },
+          "lat": 46.46,
+          "lon": 11.87
+        },
+        {
+          "name": { "en": "Pordoi Pass", "uk": "Перевал Пордоі" },
+          "lat": 46.4877,
+          "lon": 11.8122
+        },
+        {
+          "name": { "en": "Cavalese, Val di Fiemme", "uk": "Кавалезе, долина Фьємме" },
+          "lat": 46.2911,
+          "lon": 11.4597
+        },
+        {
+          "name": { "en": "Buonconsiglio Castle, Trento", "uk": "Замок Буонконсільйо, Тренто" },
+          "lat": 46.0716,
+          "lon": 11.127,
+          "q": "Q247451"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Braies, Lagazuoi, the Marmolada and Trento.** West of Dobbiaco the green lake of Braies lies under the cliffs of the Seekofel. The route crosses the high Fanes plateau to the Falzarego Pass, where the galleries and mine craters of the Lagazuoi, now an open-air museum, scar the rock above the road. To the south-west the Marmolada, at 3,343 m the highest peak of the Dolomites, carries its glacier above Lake Fedaia; inside that ice Austro-Hungarian troops cut their \"city of ice\". Over the Pordoi Pass, with its war ossuary, the route descends the Val di Fassa and the Val di Fiemme to the Adige at Trento.\n\n*Navigation:* this is the highest leg: cruise at 10,500 ft and follow the passes, never the ridges; turn back if cloud covers them. Descend over Cavalese and keep to the Adige valley at Trento. Trento-Mattarello has a 1,259 m paved runway south of the city; Bolzano's control zone lies to the north.",
+        "uk": "**Етап 4 — Браєс, Лагацуой, Мармолада й Тренто.** На захід від Доббіако під скелями Зеекофеля лежить зелене озеро Браєс. Маршрут перетинає високе плато Фанес до перевалу Фальцареґо, де галереї й мінні вирви Лагацуоя, тепер музей просто неба, поорали скелю над дорогою. На південному заході Мармолада — найвища вершина Доломітів (3343 м) — несе свій льодовик над озером Федая; у тій кризі австро-угорські війська прорубали своє «крижане місто». Через перевал Пордоі з військовим оссуарієм маршрут спускається долинами Фасса й Фьємме до Адідже біля Тренто.\n\n*Навігація:* це найвищий етап: летіть на 10 500 футах і тримайтеся перевалів, а не хребтів; якщо їх закрила хмарність, повертайтеся. Знижуйтеся над Кавалезе й тримайтеся долини Адідже біля Тренто. У Тренто-Маттарелло бетонна смуга 1259 м на південь від міста; на півночі — контрольована зона Больцано."
+      }
+    },
+    {
+      "from": "LIDT",
+      "to": "XLI000O",
+      "via": [
+        {
+          "name": {
+            "en": "Castel Dante Ossuary, Rovereto",
+            "uk": "Оссуарій Кастель-Данте, Роверето"
+          },
+          "lat": 45.8828,
+          "lon": 11.0497
+        },
+        {
+          "name": { "en": "Pasubio Ossuary", "uk": "Оссуарій Пасубіо" },
+          "lat": 45.7969,
+          "lon": 11.2394
+        },
+        {
+          "name": { "en": "Leiten Ossuary, Asiago", "uk": "Оссуарій Лейтен, Азіаго" },
+          "lat": 45.8794,
+          "lon": 11.5122
+        },
+        {
+          "name": { "en": "Monte Grappa, south face", "uk": "Монте-Граппа, південний схил" },
+          "lat": 45.845,
+          "lon": 11.8
+        },
+        {
+          "name": { "en": "The Montello above the Piave", "uk": "Монтелло над П'яве" },
+          "lat": 45.825,
+          "lon": 12.17
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Rovereto, Pasubio, Asiago, Grappa and the Montello.** Down the Adige, the ossuary of Castel Dante stands on a hill above Rovereto, and on the opposite slope the great Bell of the Fallen, cast from the bronze of cannon, rings every evening. The route climbs east to Pasubio, a mountain mined and fought over to its summit, with its ossuary on the Colle Bellavista, and crosses the Asiago plateau, where the Leiten memorial holds tens of thousands of fallen. Monte Grappa, with the terraced ossuary on its top, rises next, and beyond the Piave lies the long wooded hill of the Montello, scene of the battle of June 1918 in which Francesco Baracca was killed.\n\n*Navigation:* cruise at 7,500 ft over the Pasubio and Asiago (peaks to 2,236 m), passing Monte Grappa (1,775 m) on its south side. Istrana air base and Treviso lie just south of the Montello: call them. The Francesco Baracca airfield has an 883 m grass runway at the foot of the hill.",
+        "uk": "**Етап 5 — Роверето, Пасубіо, Азіаго, Граппа й Монтелло.** Униз по Адідже на пагорбі над Роверето стоїть оссуарій Кастель-Данте, а на протилежному схилі щовечора б'є великий Дзвін полеглих, відлитий із бронзи гармат. Маршрут підіймається на схід до Пасубіо — гори, підірваної мінами й захопленої боями аж до вершини, з оссуарієм на пагорбі Белла-Віста, і перетинає плато Азіаго, де меморіал Лейтен зберігає останки десятків тисяч полеглих. Далі здіймається Монте-Граппа з терасованим оссуарієм на вершині, а за П'яве лежить довгий лісистий пагорб Монтелло — місце битви червня 1918 року, у якій загинув Франческо Баракка.\n\n*Навігація:* летіть на 7500 футах над Пасубіо й Азіаго (вершини до 2236 м), минаючи Монте-Граппу (1775 м) з південного боку. Одразу на південь від Монтелло — авіабаза Істрана й Тревізо: виходьте з ними на зв'язок. На аеродромі імені Франческо Баракки трав'яна смуга 883 м біля підніжжя пагорба."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Italian_front_(World_War_I)",
+    "https://en.wikipedia.org/wiki/Redipuglia_War_Memorial",
+    "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+    "https://en.wikipedia.org/wiki/1976_Friuli_earthquake",
+    "https://en.wikipedia.org/wiki/Vajont_Dam",
+    "https://en.wikipedia.org/wiki/Mine_warfare_on_the_Italian_front",
+    "https://en.wikipedia.org/wiki/Cesare_Battisti_(politician)",
+    "https://en.wikipedia.org/wiki/Monte_Grappa",
+    "https://en.wikipedia.org/wiki/Francesco_Baracca",
+    "https://en.wikipedia.org/wiki/Flight_over_Vienna"
+  ]
+}

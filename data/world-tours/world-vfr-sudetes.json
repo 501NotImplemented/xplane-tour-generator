@@ -1,0 +1,386 @@
+{
+  "id": "world-vfr-sudetes",
+  "countries": ["PL", "CZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Sudetes: Castles, Rock Cities and Mountain Ridges",
+    "uk": "Судети: замки, скельні міста й гірські хребти"
+  },
+  "summary": {
+    "en": "Seven legs in a loop around the Sudetes from Jelenia Góra across the Polish–Czech border and back: Chojnik and Czocha, the Jizera Mountains, the Krkonoše beside Sněžka, Krzeszów and the Adršpach rocks, the Stołowe Mountains and Kłodzko, the Jeseníky beside Praděd, Śnieżnik, the Owl Mountains of Project Riese, and Książ and Bolków.",
+    "uk": "Сім етапів колом довкола Судетів від Єленьої Гури через польсько-чеський кордон і назад: Хойнік і Чоха, Їзерські гори, Крконоше повз Снєжку, Кшешув і скелі Адршпаху, Столові гори й Клодзько, Єсеники повз Прадід, Снєжник, Совині гори з комплексом «Різе», Ксьонж і Болькув."
+  },
+  "story": {
+    "en": "The Sudetes are the long chain of old mountains along the border of Poland and the Czech Republic, from the Jizera Mountains in the west to the Jeseníky in the east. They are not high — Sněžka, the highest summit, reaches 1,603 m — but they are varied: granite ridges with glacial cirques, sandstone plateaus weathered into rock cities, wooded uplands, spa valleys and wide basins full of castles. For centuries the lands on both sides belonged to the Bohemian crown, and later the northern side to Prussia; the churches, castles and fortresses reflect that shared history.\n\nThe loop starts at Jelenia Góra, from the field at Jeżów Sudecki. In the 1920s and 1930s this hill, then called Grunau, was one of the best-known gliding schools in Europe, and in 1933 glider pilots studied the standing waves that form over the Krkonoše in a south wind, with their lens-shaped clouds known locally as the Moazagotl.\n\nThe first legs head west past Chojnik and Czocha castles and Frýdlant to Česká Lípa, then back east over Liberec, the peat bogs of the Jizera Mountains and the southern slopes of the Krkonoše, with Sněžka passed to the side. From Vrchlabí the route crosses into Poland to the Baroque abbey of Krzeszów and back to the sandstone towers of Adršpach and Teplice. The Stołowe Mountains follow, with Błędne Skały and Szczeliniec, then the fortress of Kłodzko and the spa towns of Kłodzko Land. In the east the route crosses the Jeseníky by the Červenohorské pass under Praděd, swings past Śnieżnik and turns north over the Owl Mountains, where the tunnels of Project Riese were dug in 1943–1945. The last leg passes Książ, Bolków and the ruins of the Rudawy Janowickie.\n\nThe mountains make their own weather. Föhn, turbulence and waves are common in a southerly wind, cloud often caps the ridges, and the valleys fog up on autumn mornings. Over the national parks of the Krkonoše, Karkonosze and Stołowe Mountains keep well above the terrain.",
+    "uk": "Судети — довгий ланцюг старих гір уздовж кордону Польщі й Чехії, від Їзерських гір на заході до Єсеників на сході. Вони невисокі — Снєжка, найвища вершина, сягає 1603 м, — зате різноманітні: гранітні хребти з льодовиковими карами, пісковикові плато, вивітрені на скельні міста, лісисті височини, курортні долини й широкі улоговини, повні замків. Століттями землі по обидва боки належали чеській короні, пізніше північний бік — Пруссії; храми, замки й фортеці віддзеркалюють цю спільну історію.\n\nКоло починається в Єленій Гурі, з аеродрому в Єжуві-Судецькому. У 1920–1930-х роках цей пагорб, тоді названий Грунау, був однією з найвідоміших планерних шкіл Європи, а 1933 року планеристи досліджували стоячі хвилі, що утворюються над Крконоше за південного вітру, з їхніми лінзоподібними хмарами, які місцеві звали Моацаготль.\n\nПерші етапи ведуть на захід повз замки Хойнік і Чоха та Фрідлант до Чеської Ліпи, а тоді назад на схід над Лібереце, торфовищами Їзерських гір і південними схилами Крконоше, лишаючи Снєжку збоку. Від Врхлабі маршрут перетинає кордон до барокового абатства в Кшешуві й повертається до пісковикових веж Адршпаху й Тепліце. Далі — Столові гори з Блендними Скалами й Щелінцем, фортеця Клодзько й курортні містечка Клодзької землі. На сході маршрут перетинає Єсеники Червеногорським перевалом під Прадідом, огинає Снєжник і повертає на північ над Совиними горами, де в 1943–1945 роках прокладали тунелі комплексу «Різе». Останній етап минає Ксьонж, Болькув і руїни Рудав Яновицьких.\n\nГори творять власну погоду. За південного вітру часті фен, турбулентність і хвилі, хмари нерідко накривають хребти, а восени вранці долини затягує туманом. Над національними парками Крконоше, Карконошів і Столових гір тримайтеся значно вище рельєфу."
+  },
+  "legs": [
+    {
+      "from": "EPJG",
+      "to": "LKCE",
+      "via": [
+        {
+          "name": {
+            "en": "Chojnik Castle",
+            "uk": "Замок Хойнік"
+          },
+          "lat": 50.8336,
+          "lon": 15.6436,
+          "q": "Q511254"
+        },
+        {
+          "name": {
+            "en": "Czocha Castle",
+            "uk": "Замок Чоха"
+          },
+          "lat": 51.0306,
+          "lon": 15.3036,
+          "q": "Q1014312"
+        },
+        {
+          "name": {
+            "en": "Frýdlant Castle",
+            "uk": "Замок Фрідлант"
+          },
+          "lat": 50.9214,
+          "lon": 15.0797
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Chojnik, Czocha and Frýdlant.** South-west of Jelenia Góra the ruin of Chojnik stands on a wooded granite hill above Sobieszów, at the edge of the Karkonosze National Park; the castle burned out after a lightning strike in 1675. The route then turns north-west over the foothills to Czocha, a castle on a rock above the Leśnia reservoir, rebuilt in the early twentieth century in a romantic style. Across the border Frýdlant combines a medieval castle and a Renaissance château on a basalt rock; it was opened to visitors as a museum in 1801, one of the first in Central Europe. The Jizera Mountains rise to the south.\n\n*Navigation:* pass Chojnik on its north side, fly north-west to Czocha, then south-west to Frýdlant and on past the north side of the Lusatian Mountains. Cruise 3,500 ft. Česká Lípa has a 699 m grass runway; the former military area of Ralsko lies to the south-east.",
+        "uk": "**Етап 1 — Хойнік, Чоха й Фрідлант.** На південний захід від Єленьої Гури на лісистому гранітному пагорбі над Собєшувом, на краю Карконоського національного парку, стоїть руїна Хойніка; замок вигорів після удару блискавки 1675 року. Далі маршрут повертає на північний захід над передгір'ям до Чохи — замку на скелі над Лесьнянським водосховищем, перебудованого на початку XX століття в романтичному стилі. По той бік кордону Фрідлант поєднує середньовічний замок і ренесансний палац на базальтовій скелі; 1801 року його відкрили для відвідувачів як музей, одним із перших у Центральній Європі. На південь здіймаються Їзерські гори.\n\n*Навігація:* обійдіть Хойнік із півночі, летіть на північний захід до Чохи, далі на південний захід до Фрідланта й далі повз північний бік Лужицьких гір. Висота 3500 футів. Чеська Ліпа має ґрунтову смугу 699 м; на південний схід лежить колишній військовий район Ралсько."
+      }
+    },
+    {
+      "from": "LKCE",
+      "to": "LKVR",
+      "via": [
+        {
+          "name": {
+            "en": "Ještěd",
+            "uk": "Єштед"
+          },
+          "lat": 50.7465,
+          "lon": 14.9905,
+          "q": "Q148998"
+        },
+        {
+          "name": {
+            "en": "Liberec",
+            "uk": "Ліберець"
+          },
+          "lat": 50.767,
+          "lon": 15.056
+        },
+        {
+          "name": {
+            "en": "Jizerka, Jizera Mountains",
+            "uk": "Їзерка, Їзерські гори"
+          },
+          "lat": 50.8186,
+          "lon": 15.3456
+        },
+        {
+          "name": {
+            "en": "Jakuszyce",
+            "uk": "Якушиці"
+          },
+          "lat": 50.8167,
+          "lon": 15.43
+        },
+        {
+          "name": {
+            "en": "Szklarska Poręba",
+            "uk": "Шклярська Поремба"
+          },
+          "lat": 50.828,
+          "lon": 15.522
+        },
+        {
+          "name": {
+            "en": "Kamieńczyk Waterfall",
+            "uk": "Водоспад Камєньчик"
+          },
+          "lat": 50.8197,
+          "lon": 15.5194
+        },
+        {
+          "name": {
+            "en": "Szrenica",
+            "uk": "Шрениця"
+          },
+          "lat": 50.797,
+          "lon": 15.49,
+          "q": "Q1424223"
+        },
+        {
+          "name": {
+            "en": "Harrachov",
+            "uk": "Гарахов"
+          },
+          "lat": 50.7722,
+          "lon": 15.4286
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Ještěd, the Jizera Mountains and Szklarska Poręba.** The leg crosses the Ještěd ridge north of its summit, where the hyperboloid tower of the Ještěd hotel and transmitter, completed in 1973, stands at about 1,012 m above Liberec. East of the city lie the Jizera Mountains, a high plateau of spruce forest, peat bogs and reservoirs; the tiny settlement of Jizerka sits in a clearing on the Jizerka stream. Across the border, Szklarska Poręba lies in the valley of the Kamienna between the Jizera Mountains and the Karkonosze, under the summit of Szrenica. Its name recalls the glassworks that stood here; later it became a resort, and the writer Carl Hauptmann lived here, in a house that is now a museum. Nearby are the Kamieńczyk waterfall and the cross-country ski centre of Jakuszyce. Just south-west, across the pass, Harrachov on the Czech side is known for its glassworks and ski-jumping hills. From there the route follows the southern slopes to Vrchlabí on the Elbe.\n\n*Navigation:* cross the Ještěd ridge north of the tower at 4,500 ft, pass north of Liberec, then fly east over the Jizera plateau and Jakuszyce to Szklarska Poręba. Turn south past the Kamieńczyk waterfall, cross the main ridge west of Szrenica to Harrachov and descend south-east to Vrchlabí; keep 6,000 ft until clear of the ridge. Vrchlabí has an 838 m grass runway in the valley; the Krkonoše ridge rises steeply to the north.",
+        "uk": "**Етап 2 — Єштед, Їзерські гори й Шклярська Поремба.** Етап перетинає Єштедський хребет на північ від вершини, де на висоті близько 1012 м над Лібереце стоїть гіперболоїдна вежа готелю й телепередавача Єштед, завершена 1973 року. На схід від міста лежать Їзерські гори — високе плато ялинових лісів, торфовищ і водосховищ; крихітне поселення Їзерка тулиться на галявині над потоком Їзерка. По той бік кордону, у долині річки Каменна між Їзерськими горами й Карконошами, під вершиною Шрениця лежить Шклярська Поремба. Її назва нагадує про склярні, що колись тут стояли; згодом містечко стало курортом, а тут жив письменник Карл Гауптман, у будинку якого тепер музей. Поблизу — водоспад Камєньчик і центр бігових лиж Якушиці. Трохи на південний захід, за перевалом, на чеському боці лежить Гарахов, відомий склярнею й трамплінами. Звідти маршрут іде південними схилами до Врхлабі над Лабою.\n\n*Навігація:* перетніть Єштедський хребет на північ від вежі на 4500 футах, обійдіть Ліберець із півночі, далі на схід над Їзерським плато й Якушицями до Шклярської Поремби. Поверніть на південь повз водоспад Камєньчик, перетніть головний хребет на захід від Шрениці до Гарахова й знижуйтеся на південний схід до Врхлабі; до хребта тримайте 6000 футів. Врхлабі має ґрунтову смугу 838 м у долині; на північ круто здіймається гребінь Крконоше."
+      }
+    },
+    {
+      "from": "LKVR",
+      "to": "LKBR",
+      "via": [
+        {
+          "name": {
+            "en": "Pec pod Sněžkou",
+            "uk": "Пец-під-Снєжкою"
+          },
+          "lat": 50.6936,
+          "lon": 15.7333
+        },
+        {
+          "name": {
+            "en": "Sněžka",
+            "uk": "Снєжка"
+          },
+          "lat": 50.716,
+          "lon": 15.745,
+          "q": "Q617511"
+        },
+        {
+          "name": {
+            "en": "Krzeszów Abbey",
+            "uk": "Кшешувське абатство"
+          },
+          "lat": 50.7323,
+          "lon": 16.0692,
+          "q": "Q1457087"
+        },
+        {
+          "name": {
+            "en": "Adršpach-Teplice Rocks",
+            "uk": "Адршпасько-Теплицькі скелі"
+          },
+          "lat": 50.6114,
+          "lon": 16.115
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Sněžka, Krzeszów and the Adršpach rocks.** From Vrchlabí the route runs east along the southern foot of the Krkonoše to Pec pod Sněžkou. Sněžka, 1,603 m, the highest peak of the Czech Republic, stands on the border just north, with the observatory and chapel on its bare summit; pass it to the side. The route crosses into Poland to Krzeszów, a Cistercian abbey whose Baroque basilica and the mausoleum of the Piast dukes of Świdnica are among the finest Baroque buildings in Silesia. It then turns back south to the Adršpach-Teplice Rocks, a maze of sandstone towers protected as a nature reserve since 1933 and a nesting place of peregrine falcons.\n\n*Navigation:* keep south of the Krkonoše ridge at 5,000 ft, at least 2 km from Sněžka, then fly north-east to Krzeszów and south over the Adršpach rocks without circling low. Broumov has a 912 m grass runway in the Broumov basin; the Broumov Walls ridge lies to the south-east.",
+        "uk": "**Етап 3 — Снєжка, Кшешув і скелі Адршпаху.** Від Врхлабі маршрут іде на схід уздовж південного підніжжя Крконоше до Пеца-під-Снєжкою. Снєжка, 1603 м, найвища вершина Чехії, стоїть на кордоні трохи на північ, з обсерваторією й каплицею на голій вершині; минайте її збоку. Далі маршрут перетинає кордон до Кшешува — цистерціанського абатства, чия барокова базиліка й мавзолей П'ястівських князів Свідницьких належать до найкращих барокових споруд Сілезії. Потім він повертає на південь до Адршпасько-Теплицьких скель — лабіринту пісковикових веж, що з 1933 року охороняється як заповідник і де гніздяться сапсани.\n\n*Навігація:* тримайтеся на південь від гребеня Крконоше на 5000 футах, щонайменше за 2 км від Снєжки, далі на північний схід до Кшешува й на південь над скелями Адршпаху, не кружляючи низько. Броумов має ґрунтову смугу 912 м у Броумовській улоговині; на південний схід лежить хребет Броумовські стіни."
+      }
+    },
+    {
+      "from": "LKBR",
+      "to": "LKMI",
+      "via": [
+        {
+          "name": {
+            "en": "Kudowa-Zdrój",
+            "uk": "Кудова-Здруй"
+          },
+          "lat": 50.4436,
+          "lon": 16.2436
+        },
+        {
+          "name": {
+            "en": "Błędne Skały",
+            "uk": "Блендні Скали"
+          },
+          "lat": 50.4784,
+          "lon": 16.2903
+        },
+        {
+          "name": {
+            "en": "Szczeliniec Wielki",
+            "uk": "Щелінєць Великий"
+          },
+          "lat": 50.4843,
+          "lon": 16.3414,
+          "q": "Q478005"
+        },
+        {
+          "name": {
+            "en": "Polanica-Zdrój",
+            "uk": "Поляниця-Здруй"
+          },
+          "lat": 50.4075,
+          "lon": 16.5122
+        },
+        {
+          "name": {
+            "en": "Kłodzko Fortress",
+            "uk": "Клодзька фортеця"
+          },
+          "lat": 50.4414,
+          "lon": 16.6531
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Stołowe Mountains and Kłodzko.** South of Broumov the route crosses back into Poland over the Stołowe Mountains, a flat-topped sandstone plateau protected as a national park. Błędne Skały, at about 853 m, is a labyrinth of rock corridors, some only a few tens of centimetres wide; Szczeliniec Wielki, 919 m, the highest point of the range, rises as a cliff-ringed table above Karłów. Below lie the spa towns of Kudowa-Zdrój and Polanica-Zdrój. Kłodzko, the centre of Kłodzko Land, is crowned by a fortress of about 17 hectares, built up by the Prussians after 1742 over an older castle.\n\n*Navigation:* fly south-west to Kudowa-Zdrój, then north-east over the Stołowe plateau at 4,500 ft past Błędne Skały and Szczeliniec, south-east over Polanica-Zdrój to Kłodzko and south-east across the Złote Mountains into the Czech Republic. Mikulovice has a 986 m grass runway near Jeseník; the Jeseníky rise to the south.",
+        "uk": "**Етап 4 — Столові гори й Клодзько.** На південь від Броумова маршрут повертається до Польщі над Столовими горами — пласковерхим пісковиковим плато, що охороняється як національний парк. Блендні Скали на висоті близько 853 м — лабіринт скельних коридорів, деякі завширшки лише кілька десятків сантиметрів; Щелінєць Великий, 919 м, найвища точка пасма, здіймається обрамленим скелями столом над Карлувом. Унизу лежать курорти Кудова-Здруй і Поляниця-Здруй. Клодзько, центр Клодзької землі, вінчає фортеця площею близько 17 гектарів, яку пруссаки розбудували після 1742 року на місці давнішого замку.\n\n*Навігація:* летіть на південний захід до Кудови-Здруй, далі на північний схід над Столовим плато на 4500 футах повз Блендні Скали й Щелінєць, на південний схід над Поляницею-Здруй до Клодзька й на південний схід через Золоті гори до Чехії. Мікуловіце має ґрунтову смугу 986 м біля Єсеника; на південь здіймаються Єсеники."
+      }
+    },
+    {
+      "from": "LKMI",
+      "to": "LKZM",
+      "via": [
+        {
+          "name": {
+            "en": "Priessnitz Spa, Lázně Jeseník",
+            "uk": "Курорт Прісніца, Ґрефенберг"
+          },
+          "lat": 50.2367,
+          "lon": 17.1931
+        },
+        {
+          "name": {
+            "en": "Jeseník",
+            "uk": "Єсеник"
+          },
+          "lat": 50.229,
+          "lon": 17.205
+        },
+        {
+          "name": {
+            "en": "Červenohorské sedlo pass",
+            "uk": "Червеногорський перевал"
+          },
+          "lat": 50.1308,
+          "lon": 17.1517
+        },
+        {
+          "name": {
+            "en": "Hora Matky Boží monastery",
+            "uk": "Монастир Гора Матері Божої"
+          },
+          "lat": 50.0925,
+          "lon": 16.7808
+        },
+        {
+          "name": {
+            "en": "Králíky",
+            "uk": "Кралики"
+          },
+          "lat": 50.0839,
+          "lon": 16.7606
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Jeseník and the pass under Praděd.** Jeseník is a spa town; on the hill above it Vincenz Priessnitz founded his water-cure spa at Gräfenberg in the early nineteenth century. South of the town the road climbs to the Červenohorské sedlo, a pass at about 1,013 m. To the east rises Praděd, 1,491 m, the highest peak of the Jeseníky, with its tall television tower; keep it to the side. West of the pass the route descends past the Králický Sněžník massif to Králíky, a small town under the pilgrimage monastery of Hora Matky Boží, surrounded by bunkers of the Czechoslovak border fortifications of the 1930s.\n\n*Navigation:* follow the valley south from Jeseník and cross the pass at 5,500 ft, then fly west over the Branná valley to the Hora Matky Boží monastery and Králíky and south-west to Žamberk. Expect turbulence over the ridge in any strong wind. Žamberk has a 737 m grass runway.",
+        "uk": "**Етап 5 — Єсеник і перевал під Прадідом.** Єсеник — курортне місто; на пагорбі над ним на початку XIX століття Вінценц Прісніц заснував у Ґрефенберзі свій водолікувальний курорт. На південь від міста дорога піднімається на Червеногорський перевал на висоті близько 1013 м. На схід здіймається Прадід, 1491 м, найвища вершина Єсеників, з високою телевежею; лишайте його збоку. На захід від перевалу маршрут спускається повз масив Кралицького Снєжника до Кралик — містечка під прочанським монастирем Гора Матері Божої, оточеного бункерами чехословацьких прикордонних укріплень 1930-х років.\n\n*Навігація:* ідіть долиною на південь від Єсеника й перетніть перевал на 5500 футах, далі на захід над долиною Бранни до монастиря Гора Матері Божої й Кралик і на південний захід до Жамберка. За сильного вітру над хребтом чекайте турбулентності. Жамберк має ґрунтову смугу 737 м."
+      }
+    },
+    {
+      "from": "LKZM",
+      "to": "EPMR",
+      "via": [
+        {
+          "name": {
+            "en": "Śnieżnik",
+            "uk": "Снєжник"
+          },
+          "lat": 50.205,
+          "lon": 16.818,
+          "q": "Q1397501"
+        },
+        {
+          "name": {
+            "en": "Międzygórze",
+            "uk": "Мєнджигуже"
+          },
+          "lat": 50.2236,
+          "lon": 16.7733
+        },
+        {
+          "name": {
+            "en": "Srebrna Góra Fortress",
+            "uk": "Фортеця Сребрна Гура"
+          },
+          "lat": 50.5653,
+          "lon": 16.6464
+        },
+        {
+          "name": {
+            "en": "Wielka Sowa",
+            "uk": "Велика Сова"
+          },
+          "lat": 50.68,
+          "lon": 16.458,
+          "q": "Q989527"
+        },
+        {
+          "name": {
+            "en": "Osówka, Project Riese",
+            "uk": "Осувка, комплекс «Різе»"
+          },
+          "lat": 50.6728,
+          "lon": 16.4206
+        },
+        {
+          "name": {
+            "en": "Grodno Castle",
+            "uk": "Замок Гродно"
+          },
+          "lat": 50.7497,
+          "lon": 16.4108,
+          "q": "Q951156"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Śnieżnik, the Owl Mountains and Grodno.** The leg turns north into Poland past Międzygórze, a village of wooden villas under Śnieżnik, 1,425 m, with the Wilczka waterfall in its gorge. It crosses the Kłodzko basin to the pass between the Bardo and Owl Mountains, where the Prussian mountain fortress of Srebrna Góra stands. The Owl Mountains hide the tunnels of Project Riese, dug in 1943–1945 by concentration camp prisoners and forced labourers, many of whom died; none of the complexes was finished, and Osówka is one of those open to visitors. Wielka Sowa, 1,015 m, the highest summit, stands to the east. Grodno Castle rises over the Bystrzyca reservoir.\n\n*Navigation:* pass west of Śnieżnik at 5,000 ft, cross the Kłodzko basin north to Srebrna Góra, then fly north-west over the Owl Mountains, west of Wielka Sowa, to Osówka and north to Grodno. Mirosławice has an 843 m grass runway on the plain; Ślęża, 718 m, stands just south-west.",
+        "uk": "**Етап 6 — Снєжник, Совині гори й Гродно.** Етап повертає на північ, до Польщі, повз Мєнджигуже — село дерев'яних вілл під Снєжником, 1425 м, з водоспадом Вільчки в ущелині. Він перетинає Клодзьку улоговину до перевалу між Бардськими й Совиними горами, де стоїть прусська гірська фортеця Сребрна Гура. Совині гори ховають тунелі комплексу «Різе», які в 1943–1945 роках прокладали в'язні концтаборів і примусові робітники, багато з яких загинули; жоден із комплексів не був завершений, а Осувка — один із тих, що відкриті для відвідувачів. На схід стоїть Велика Сова, 1015 м, найвища вершина. Замок Гродно височіє над Бистшицьким водосховищем.\n\n*Навігація:* обійдіть Снєжник із заходу на 5000 футах, перетніть Клодзьку улоговину на північ до Сребрної Гури, далі на північний захід над Совиними горами, на захід від Великої Сови, до Осувки й на північ до Гродна. Мирославіце має ґрунтову смугу 843 м на рівнині; одразу на південний захід стоїть Сленжа, 718 м."
+      }
+    },
+    {
+      "from": "EPMR",
+      "to": "EPJG",
+      "via": [
+        {
+          "name": {
+            "en": "Książ Castle",
+            "uk": "Замок Ксьонж"
+          },
+          "lat": 50.8422,
+          "lon": 16.2917,
+          "q": "Q738109"
+        },
+        {
+          "name": {
+            "en": "Bolków Castle",
+            "uk": "Замок у Болькові"
+          },
+          "lat": 50.9216,
+          "lon": 16.0978,
+          "q": "Q891409"
+        },
+        {
+          "name": {
+            "en": "Bolczów Castle, Rudawy Janowickie",
+            "uk": "Замок Больчув, Рудави Яновицькі"
+          },
+          "lat": 50.8611,
+          "lon": 15.9119,
+          "q": "Q9386509"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Książ, Bolków and the Rudawy Janowickie.** Książ, one of the largest castles in Poland, stands on a rock above the gorge of the Pełcznica near Wałbrzych; it was long the seat of the Hochberg family, and in 1944 tunnels were dug beneath it as part of Project Riese. West of it Bolków Castle, with its tall wedge-shaped tower, guards the road over the hills. The last mountains are the Rudawy Janowickie, a small granite range of rocks and forests; the ruin of Bolczów sits among the rocks on its eastern slope. Beyond them lies the Jelenia Góra basin with the Krkonoše behind it.\n\n*Navigation:* fly west past Świebodzice to Książ, then follow the road west to Bolków and cross the Rudawy Janowickie at 4,000 ft. Jelenia Góra has a 759 m grass runway on the Jeżów hill north-west of the city; expect gliders and winch launches.",
+        "uk": "**Етап 7 — Ксьонж, Болькув і Рудави Яновицькі.** Ксьонж, один із найбільших замків Польщі, стоїть на скелі над ущелиною Пелчниці біля Валбжиха; він довго був резиденцією родини Гохбергів, а 1944 року під ним прокладали тунелі в межах комплексу «Різе». На захід від нього замок у Болькові з високою клиноподібною вежею стереже дорогу через пагорби. Останні гори — Рудави Яновицькі, невелике гранітне пасмо скель і лісів; руїна Больчува сидить серед скель на його східному схилі. За ними лежить Єленьогурська улоговина, а позаду неї — Крконоше.\n\n*Навігація:* летіть на захід повз Свебодзіце до Ксьонжа, далі вздовж дороги на захід до Болькова й перетніть Рудави Яновицькі на 4000 футах. Єленя Гура має ґрунтову смугу 759 м на пагорбі Єжув на північний захід від міста; зважайте на планери й лебідкові старти."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sudetes",
+    "https://en.wikipedia.org/wiki/Project_Riese",
+    "https://en.wikipedia.org/wiki/K%C5%82odzko_Fortress",
+    "https://en.wikipedia.org/wiki/Adr%C5%A1pach-Teplice_Rocks",
+    "https://en.wikipedia.org/wiki/B%C5%82%C4%99dne_Ska%C5%82y",
+    "https://en.wikipedia.org/wiki/Sn%C4%9B%C5%BEka",
+    "https://en.wikipedia.org/wiki/Moazagotl",
+    "https://en.wikipedia.org/wiki/Krzesz%C3%B3w_Abbey"
+  ]
+}

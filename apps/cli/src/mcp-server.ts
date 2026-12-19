@@ -404,12 +404,18 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         'Adds, removes, moves or replaces stops of a tour; legs, times, alternates, ' +
         'warnings and score are worked out again. The version replaced is kept in the ' +
-        "library's history." +
+        "library's history. A flown leg keeps its result when the edit only moves it; " +
+        'droppedResults counts the flown legs whose results the edit dropped (legs it removed, ' +
+        'split or joined).' +
         ' Example, add UKLI before the third airport: {"id":"<tour id>","edits":[{"kind":"add","index":2,"ident":"UKLI"}]}.',
       inputSchema: EditTourInput,
       annotations: writing,
     },
-    (input) => answerLater(async () => brief((await api.editTour(input)).tour)),
+    (input) =>
+      answerLater(async () => {
+        const { tour, droppedResults } = await api.editTour(input);
+        return { ...brief(tour), droppedResults };
+      }),
   );
 
   server.registerTool(

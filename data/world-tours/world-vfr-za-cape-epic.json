@@ -1,0 +1,268 @@
+{
+  "id": "world-vfr-za-cape-epic",
+  "countries": ["ZA"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Western Cape: Along the Cape Epic Trails",
+    "uk": "Західний Кейп маршрутами Cape Epic"
+  },
+  "summary": {
+    "en": "Seven legs in a loop from Stellenbosch through the valleys the Cape Epic mountain-bike race keeps returning to: Franschhoek and its pass, Bain's Kloof and Wellington, the Swartland and Tulbagh, the Hex River valley, Montagu and Swellendam, with a detour to Cape Agulhas, the southern tip of Africa, and home past Hermanus and Elgin.",
+    "uk": "Сім етапів колом від Стелленбоса долинами, до яких раз у раз повертається велогонка Cape Epic: Франсгук і його перевал, Бейнсклоф і Веллінгтон, Свартленд і Тулбах, долина Гекс-Рівер, Монтегю й Свеллендам, з відгалуженням до мису Агульяс — південного краю Африки — і назад повз Германус та Елгін."
+  },
+  "story": {
+    "en": "The Cape Epic is a multi-day mountain-bike stage race for teams of two, first held in 2004 and run every year in March or April across the Western Cape. Its course changes from year to year, but the race keeps coming back to the same country: the wine valleys around Stellenbosch, Franschhoek and Wellington, the wheat hills of the Swartland, the fruit valleys of Tulbagh and Ceres, the Breede River towns and the apple orchards of Elgin. This tour does not follow the trail of any one year. It links the valleys and passes the race has used most, seen from a light aircraft. It is not connected with the race or its organisers.\n\nThe loop starts at Stellenbosch, among vineyards under the Jonkershoek peaks, and passes Lourensford near Somerset West, for many years the finish of the race. It crosses into the Franschhoek valley, settled by Huguenot refugees in the 1680s, and climbs over the Franschhoek Pass to Worcester in the Breede River valley.\n\nFrom Worcester the route turns back west over Bain's Kloof, the pass Andrew Geddes Bain built in the 1850s, to Wellington and Paarl, and swings north across the Swartland to Riebeek-Kasteel and Tulbagh, a town of thatched Cape Dutch houses rebuilt after the earthquake of 1969. Ceres lies in a high fruit-growing basin. The next leg follows the Hex River valley, a long avenue of table-grape vineyards under the Hex River Mountains, to Robertson, then runs through the gorge of Cogmanskloof to Montagu and on to Swellendam, one of the oldest towns in South Africa.\n\nFrom Swellendam the tour leaves the race country for one detour: south across the wheat plains of the Overberg past Bredasdorp to Cape Agulhas, the southernmost point of Africa, where the International Hydrographic Organization draws the line between the Atlantic and Indian Oceans. The last leg follows the coast west to the whale-watching town of Hermanus on Walker Bay and crosses the orchards of Elgin back to Stellenbosch.\n\nThe Western Cape is a land of mountain walls between flat valleys. In summer the south-easter blows hard over the ranges and brings turbulence and cloud on the peaks; in winter cold fronts arrive from the Atlantic with rain and low cloud. Cape Town's controlled airspace lies just west of the route.",
+    "uk": "Cape Epic — багатоденна етапна гонка на гірських велосипедах для команд із двох гонщиків. Уперше її провели 2004 року, і відтоді щороку в березні чи квітні вона проходить Західним Кейпом. Траса щороку інша, але гонка повертається в ті самі краї: до виноробних долин довкола Стелленбоса, Франсгука й Веллінгтона, на пшеничні пагорби Свартленду, у фруктові долини Тулбаха й Сіреса, до містечок над річкою Брееде та в яблуневі сади Елгіна. Цей тур не повторює трасу якогось одного року. Він поєднує долини й перевали, якими гонка проходила найчастіше, і показує їх із легкомоторного літака. З гонкою та її організаторами тур не пов'язаний.\n\nКоло починається в Стелленбосі, серед виноградників під вершинами Йонкерсгук, і минає Лоуренсфорд біля Сомерсет-Весту, де багато років був фініш гонки. Далі маршрут переходить у долину Франсгука, яку в 1680-х роках заселили біженці-гугеноти, і через перевал Франсгук піднімається до Вустера в долині річки Брееде.\n\nВід Вустера маршрут повертає на захід через перевал Бейнсклоф, прокладений Ендрю Геддесом Бейном у 1850-х роках, до Веллінгтона й Паарла, а тоді завертає на північ через Свартленд до Рібек-Кастела й Тулбаха — містечка з критими очеретом будинками в капському голландському стилі, відбудованого після землетрусу 1969 року. Сірес лежить у високій котловині фруктових садів. Наступний етап іде долиною Гекс-Рівер, довгою алеєю столових сортів винограду під горами Гекс-Рівер, до Робертсона, а тоді ущелиною Когмансклоф до Монтегю й далі до Свеллендама, одного з найстаріших міст Південної Африки.\n\nВід Свеллендама тур один раз виходить за межі краю гонки: на південь через пшеничні рівнини Оверберґу повз Бредасдорп до мису Агульяс — найпівденнішої точки Африки, де Міжнародна гідрографічна організація проводить межу між Атлантичним та Індійським океанами. Останній етап іде вздовж узбережжя на захід до Германуса на затоці Вокер, де з берега спостерігають китів, і над садами Елгіна повертається до Стелленбоса.\n\nЗахідний Кейп — край гірських стін між пласкими долинами. Улітку південно-східний вітер сильно дме над хребтами, приносячи турбулентність і хмари на вершинах; узимку з Атлантики приходять холодні фронти з дощем і низькою хмарністю. Контрольований простір Кейптауна лежить одразу на захід від маршруту."
+  },
+  "legs": [
+    {
+      "from": "FASH",
+      "to": "FAWC",
+      "via": [
+        {
+          "name": {
+            "en": "Lourensford Wine Estate",
+            "uk": "Винний маєток Лоуренсфорд"
+          },
+          "lat": -34.0705,
+          "lon": 18.8925
+        },
+        {
+          "name": {
+            "en": "Huguenot Monument, Franschhoek",
+            "uk": "Пам'ятник гугенотам, Франсгук"
+          },
+          "lat": -33.9136,
+          "lon": 19.1265
+        },
+        {
+          "name": {
+            "en": "Franschhoek Pass",
+            "uk": "Перевал Франсгук"
+          },
+          "lat": -33.95,
+          "lon": 19.17
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lourensford, Franschhoek and the pass to Worcester.** Out of Stellenbosch the route first runs south-east over the vineyards to Lourensford, a wine estate under the Helderberg near Somerset West where the race finished for many years. It then turns north-east into the Franschhoek valley. The Huguenot Monument stands at the head of the town, a reminder of the French Protestant refugees who settled the valley in the 1680s. Beyond it the road climbs in hairpins over the Franschhoek Pass, and on the far side the land drops away to the Breede River valley and the town of Worcester.\n\n*Navigation:* fly south-east to Lourensford, then follow the R45 north-east to Franschhoek and the pass road over the mountains; leave the higher peaks on either side. Cruise 6,500 ft over the pass and descend over the Breede valley. Worcester has a 1,521 m unpaved runway; watch for gliders.",
+        "uk": "**Етап 1 — Лоуренсфорд, Франсгук і перевал до Вустера.** Після зльоту зі Стелленбоса маршрут спершу йде на південний схід над виноградниками до Лоуренсфорда — винного маєтку під горою Гелдерберг біля Сомерсет-Весту, де багато років фінішувала гонка. Тоді він повертає на північний схід у долину Франсгука. Пам'ятник гугенотам стоїть на краю містечка й нагадує про французьких протестантів-біженців, які заселили долину в 1680-х роках. За ним дорога серпантином піднімається на перевал Франсгук, а з іншого боку земля спадає до долини річки Брееде й міста Вустер.\n\n*Навігація:* летіть на південний схід до Лоуренсфорда, далі вздовж дороги R45 на північний схід до Франсгука й перевальною дорогою через гори, лишаючи вищі вершини обабіч. Над перевалом 6500 футів, знижуйтеся над долиною Брееде. У Вустері смуга 1521 м без твердого покриття; зважайте на планери."
+      }
+    },
+    {
+      "from": "FAWC",
+      "to": "FAFK",
+      "via": [
+        {
+          "name": {
+            "en": "Bain's Kloof Pass",
+            "uk": "Перевал Бейнсклоф"
+          },
+          "lat": -33.6,
+          "lon": 19.13
+        },
+        {
+          "name": {
+            "en": "Wellington",
+            "uk": "Веллінгтон"
+          },
+          "lat": -33.64,
+          "lon": 19.01
+        },
+        {
+          "name": {
+            "en": "Paarl, below Paarl Mountain",
+            "uk": "Паарл під горою Паарл"
+          },
+          "lat": -33.729,
+          "lon": 18.961
+        },
+        {
+          "name": {
+            "en": "Afrikaans Language Monument",
+            "uk": "Пам'ятник мові африкаанс"
+          },
+          "lat": -33.7656,
+          "lon": 18.9425,
+          "q": "Q385577"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Bain's Kloof, Wellington and Paarl.** From Worcester the route heads west across the Breede valley to Bain's Kloof, the pass Andrew Geddes Bain cut through the mountains in the 1850s to link the interior with Wellington. The road clings to the side of a deep gorge before it drops to Wellington, a town of vineyards and old mission churches at the foot of the range. South of it the granite domes of Paarl Mountain rise above the town of Paarl, and on their slope stand the tall concrete spires of the Afrikaans Language Monument. The leg ends on the plain at Fisantekraal near Durbanville.\n\n*Navigation:* climb out west and cross the mountains at the gap of Bain's Kloof, then descend over Wellington and pass Paarl Mountain on its east side, over the town of Paarl. Cruise 6,000 ft over the pass, then 2,500 ft over the plain. Cape Town's controlled airspace is close to the west; Fisantekraal has a 901 m paved runway.",
+        "uk": "**Етап 2 — Бейнсклоф, Веллінгтон і Паарл.** Від Вустера маршрут іде на захід через долину Брееде до Бейнсклофа — перевалу, який Ендрю Геддес Бейн проклав крізь гори в 1850-х роках, щоб з'єднати внутрішні райони з Веллінгтоном. Дорога чіпляється за схил глибокої ущелини, а тоді спускається до Веллінгтона, містечка виноградників і старих місіонерських церков біля підніжжя хребта. На південь від нього над містом Паарл здіймаються гранітні куполи гори Паарл, а на їхньому схилі стоять високі бетонні шпилі Пам'ятника мові африкаанс. Етап закінчується на рівнині у Фісантекралі біля Дурбанвіля.\n\n*Навігація:* набирайте висоту на захід і перетинайте гори в проході Бейнсклоф, тоді знижуйтеся над Веллінгтоном і обходьте гору Паарл зі сходу, над містом Паарл. Над перевалом 6000 футів, над рівниною 2500 футів. Близько на заході — контрольований простір Кейптауна; у Фісантекралі смуга 901 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "FAFK",
+      "to": "FACE",
+      "via": [
+        {
+          "name": {
+            "en": "Riebeek-Kasteel",
+            "uk": "Рібек-Кастел"
+          },
+          "lat": -33.383,
+          "lon": 18.897
+        },
+        {
+          "name": {
+            "en": "Riebeek West",
+            "uk": "Рібек-Вест"
+          },
+          "lat": -33.3505,
+          "lon": 18.8674
+        },
+        {
+          "name": {
+            "en": "Tulbagh",
+            "uk": "Тулбах"
+          },
+          "lat": -33.287,
+          "lon": 19.138
+        },
+        {
+          "name": {
+            "en": "Michell's Pass",
+            "uk": "Перевал Мічелла"
+          },
+          "lat": -33.3788,
+          "lon": 19.2965
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — The Swartland, Riebeek-Kasteel and Tulbagh.** North of Durbanville the land opens into the Swartland, rolling wheat fields that turn green in winter and gold in early summer. The Kasteelberg rises alone out of the plain, and at its foot lie the twin villages of Riebeek-Kasteel and Riebeek West among vineyards and olive groves. The route then turns north-east to Tulbagh, closed in on three sides by mountains. Its Church Street of whitewashed, thatched Cape Dutch houses was restored after the earthquake of September 1969. Beyond the Witzenberg range lies the high basin of Ceres, known for its orchards and its winter snow on the peaks.\n\n*Navigation:* fly north over the Swartland to the Kasteelberg, pass Riebeek-Kasteel and Riebeek West and turn north-east to Tulbagh, then south-east into the Ceres basin through the gap of Michell's Pass. Cruise 5,500 ft. Ceres has a 1,499 m unpaved runway at about 1,600 ft, with high ground close around.",
+        "uk": "**Етап 3 — Свартленд, Рібек-Кастел і Тулбах.** На північ від Дурбанвіля відкривається Свартленд — хвилясті пшеничні поля, зелені взимку й золоті на початку літа. Гора Кастелберг самотньо здіймається з рівнини, а біля її підніжжя серед виноградників і оливкових гаїв лежать сусідні селища Рібек-Кастел і Рібек-Вест. Далі маршрут повертає на північний схід до Тулбаха, з трьох боків замкненого горами. Його вулицю Черч-стріт із біленими, критими очеретом будинками в капському голландському стилі відновили після землетрусу у вересні 1969 року. За хребтом Вітценберг лежить висока котловина Сіреса, відома садами й зимовим снігом на вершинах.\n\n*Навігація:* летіть на північ над Свартлендом до гори Кастелберг, обминіть Рібек-Кастел і Рібек-Вест і поверніть на північний схід до Тулбаха, тоді на південний схід у котловину Сіреса через перевал Мічелла. Крейсерська висота 5500 футів. У Сіресі смуга 1499 м без твердого покриття на висоті близько 1600 футів, довкола близько високі гори."
+      }
+    },
+    {
+      "from": "FACE",
+      "to": "FARS",
+      "via": [
+        {
+          "name": {
+            "en": "Hex River valley, De Doorns",
+            "uk": "Долина Гекс-Рівер, Де-Дорнс"
+          },
+          "lat": -33.476,
+          "lon": 19.668
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — The Hex River valley to Robertson.** From Ceres the route crosses south-east into the Hex River valley, a long, narrow trough of table-grape vineyards around the village of De Doorns. The Hex River Mountains rise steeply to the north, with the Matroosberg, the highest summit of the area at more than 2,200 m, often white with snow in winter. The valley opens south-west onto the broad Breede River valley, and the route runs down it to Robertson, a wine town among irrigated vineyards and horse farms on the river, with the Langeberg range on the far side.\n\n*Navigation:* leave Ceres to the south-east, keep the Matroosberg well to the north and descend into the Hex River valley at De Doorns, then follow the N1 and the Breede River down to Robertson. Cruise 6,500 ft until clear of the mountains. Robertson has a 1,501 m paved runway in the valley floor.",
+        "uk": "**Етап 4 — Долиною Гекс-Рівер до Робертсона.** Від Сіреса маршрут перетинає на південний схід у долину Гекс-Рівер — довге вузьке корито з виноградниками столових сортів довкола селища Де-Дорнс. На півночі круто здіймаються гори Гекс-Рівер із Матрусбергом, найвищою вершиною краю заввишки понад 2200 м, узимку часто вкритою снігом. Долина відкривається на південний захід у широку долину річки Брееде, і маршрут іде нею вниз до Робертсона — винного містечка серед зрошуваних виноградників і кінських ферм над річкою, з хребтом Лангеберг на протилежному березі.\n\n*Навігація:* вилітайте з Сіреса на південний схід, тримайте Матрусберг далеко на півночі й знижуйтеся в долину Гекс-Рівер біля Де-Дорнса, тоді вздовж траси N1 і річки Брееде вниз до Робертсона. Крейсерська висота 6500 футів, доки не минете гори. У Робертсоні смуга 1501 м із твердим покриттям на дні долини."
+      }
+    },
+    {
+      "from": "FARS",
+      "to": "FASX",
+      "via": [
+        {
+          "name": {
+            "en": "Cogmanskloof",
+            "uk": "Ущелина Когмансклоф"
+          },
+          "lat": -33.808,
+          "lon": 20.094
+        },
+        {
+          "name": {
+            "en": "Montagu",
+            "uk": "Монтегю"
+          },
+          "lat": -33.787,
+          "lon": 20.1178
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Cogmanskloof, Montagu and Swellendam.** East of Robertson the road to Montagu threads the narrow gorge of Cogmanskloof through the Langeberg, passing through a short tunnel cut in the rock in the 1870s. Montagu lies beyond, a town of Victorian houses and hot springs at the entrance to the Little Karoo, its slopes dark with folded red and grey sandstone. The route then turns south across the Langeberg to the Breede River again and to Swellendam, founded in 1745 by the Dutch East India Company and one of the oldest towns in the country, under the long wall of the Langeberg.\n\n*Navigation:* follow the R62 east from Robertson through Cogmanskloof to Montagu, then turn south across the lowest part of the Langeberg toward Swellendam. Cruise 6,500 ft over the range, which rises to about 1,600 m. Swellendam has a 1,004 m paved runway at the foot of the mountains; expect turbulence in a north-westerly wind.",
+        "uk": "**Етап 5 — Когмансклоф, Монтегю і Свеллендам.** На схід від Робертсона дорога до Монтегю пробирається вузькою ущелиною Когмансклоф крізь хребет Лангеберг і минає короткий тунель, прорубаний у скелі в 1870-х роках. За нею лежить Монтегю — містечко вікторіанських будинків і гарячих джерел на вході до Малого Кару, з темними схилами зі зім'ятих червоних і сірих пісковиків. Тоді маршрут повертає на південь через Лангеберг знову до річки Брееде й до Свеллендама, заснованого 1745 року Голландською Ост-Індською компанією, одного з найстаріших міст країни, біля підніжжя довгої стіни Лангебергу.\n\n*Навігація:* летіть уздовж траси R62 на схід від Робертсона через Когмансклоф до Монтегю, тоді поверніть на південь через найнижчу частину Лангебергу до Свеллендама. Над хребтом, що сягає близько 1600 м, 6500 футів. У Свеллендамі смуга 1004 м із твердим покриттям біля підніжжя гір; за північно-західного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "FASX",
+      "to": "FAAF",
+      "via": [
+        {
+          "name": {
+            "en": "Bredasdorp",
+            "uk": "Бредасдорп"
+          },
+          "lat": -34.533,
+          "lon": 20.04
+        },
+        {
+          "name": {
+            "en": "Cape Agulhas lighthouse",
+            "uk": "Маяк мису Агульяс"
+          },
+          "lat": -34.8294,
+          "lon": 20.009,
+          "q": "Q3642596"
+        },
+        {
+          "name": {
+            "en": "Southern tip of Africa, Cape Agulhas",
+            "uk": "Найпівденніша точка Африки, мис Агульяс"
+          },
+          "lat": -34.8329,
+          "lon": 20.0033
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Overberg to Cape Agulhas.** South of Swellendam the mountains fall behind and the Overberg opens out: a rolling plain of wheat and canola fields and sheep pasture, patched with strips of fynbos in the valleys. Bredasdorp is the market town of the plain. Beyond it the land runs flat and low to the sea at Cape Agulhas, the southernmost point of the African continent. A stone lighthouse built in 1849 stands near the point, and a monument on the rocky shore marks where the International Hydrographic Organization draws the boundary between the Atlantic and Indian Oceans. The airfield lies just east, at the fishing village of Struisbaai.\n\n*Navigation:* fly south over the Overberg to Bredasdorp, then on to the coast at the Agulhas lighthouse and the southern tip, and turn east along the shore to Struisbaai. Cruise 3,500 ft. Keep well west of the Overberg test range and its restricted airspace around De Hoop. Andrew's Field has a 1,110 m paved runway close to the sea; expect strong crosswinds.",
+        "uk": "**Етап 6 — Через Оверберґ до мису Агульяс.** На південь від Свеллендама гори лишаються позаду й відкривається Оверберґ — хвиляста рівнина пшеничних і ріпакових полів та пасовищ для овець, поцяткована смугами фінбошу в долинах. Бредасдорп — торгове містечко цієї рівнини. За ним земля, пласка й низька, тягнеться до моря біля мису Агульяс — найпівденнішої точки Африканського континенту. Біля мису стоїть кам'яний маяк, збудований 1849 року, а пам'ятний знак на скелястому березі позначає місце, де Міжнародна гідрографічна організація проводить межу між Атлантичним та Індійським океанами. Аеродром лежить трохи східніше, біля рибальського селища Струйсбаї.\n\n*Навігація:* летіть на південь над Оверберґом до Бредасдорпа, далі до узбережжя біля маяка Агульяс і найпівденнішої точки, і поверніть на схід уздовж берега до Струйсбаї. Крейсерська висота 3500 футів. Тримайтеся далеко на захід від полігона Оверберґ і його зони обмежень біля Де-Гуп. На аеродромі Ендрюс-Філд смуга 1110 м із твердим покриттям біля самого моря; чекайте сильного бокового вітру."
+      }
+    },
+    {
+      "from": "FAAF",
+      "to": "FASH",
+      "via": [
+        {
+          "name": {
+            "en": "Gansbaai",
+            "uk": "Гансбаї"
+          },
+          "lat": -34.5828,
+          "lon": 19.3522
+        },
+        {
+          "name": {
+            "en": "Hermanus, Walker Bay",
+            "uk": "Германус, затока Вокер"
+          },
+          "lat": -34.418,
+          "lon": 19.245
+        },
+        {
+          "name": {
+            "en": "Elgin valley, Grabouw",
+            "uk": "Долина Елгін, Ґрабоу"
+          },
+          "lat": -34.15,
+          "lon": 19.02
+        },
+        {
+          "name": {
+            "en": "Sir Lowry's Pass",
+            "uk": "Перевал Сер-Лоуріс"
+          },
+          "lat": -34.1497,
+          "lon": 18.9283
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Walker Bay, Hermanus and Elgin.** The last leg runs north-west along the coast past the lagoon at Gansbaai and the cliffs of Walker Bay. From June to November southern right whales come close inshore here to calve, and Hermanus is known for watching them from its cliff paths. Inland, the Riviersonderend Mountains form a straight wall to the north, with the village of Greyton, a regular stop of the race, at their foot. From the coast the route turns north-west over the Elgin valley, a basin of apple and pear orchards around Grabouw, and crosses Sir Lowry's Pass back to the vineyards of Stellenbosch.\n\n*Navigation:* follow the coast north-west from Struisbaai past Gansbaai to Hermanus, then turn north-west over Grabouw and cross the Hottentots-Holland range by Sir Lowry's Pass. Cruise 5,500 ft over the range. Cape Town's controlled airspace begins just west of Stellenbosch; Stellenbosch has an 853 m paved runway.",
+        "uk": "**Етап 7 — Затока Вокер, Германус і Елгін.** Останній етап іде на північний захід уздовж узбережжя повз лагуну біля Гансбаї та кручі затоки Вокер. З червня по листопад південні кити підходять тут близько до берега, щоб народити китенят, і Германус відомий спостереженням за ними зі стежок на кручах. Углибині суходолу гори Ривʼєрзондерент стоять рівною стіною на півночі, а біля їхнього підніжжя — селище Ґрейтон, частий пункт гонки. Від узбережжя маршрут повертає на північний захід над долиною Елгін — котловиною яблуневих і грушевих садів довкола Ґрабоу — і через перевал Сер-Лоуріс повертається до виноградників Стелленбоса.\n\n*Навігація:* летіть уздовж узбережжя на північний захід від Струйсбаї повз Гансбаї до Германуса, тоді поверніть на північний захід над Ґрабоу й перетніть хребет Готтентотс-Голланд перевалом Сер-Лоуріс. Над хребтом 5500 футів. Контрольований простір Кейптауна починається одразу на захід від Стелленбоса; у Стелленбосі смуга 853 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Epic",
+    "https://en.wikipedia.org/wiki/Bain%27s_Kloof_Pass",
+    "https://en.wikipedia.org/wiki/1969_Ceres-Tulbagh_earthquake",
+    "https://en.wikipedia.org/wiki/Swellendam",
+    "https://en.wikipedia.org/wiki/Cape_Agulhas"
+  ]
+}

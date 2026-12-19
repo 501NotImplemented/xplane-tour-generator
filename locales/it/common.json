@@ -405,6 +405,8 @@
     "addBefore": "prima di {{ident}}",
     "addAtEnd": "alla fine",
     "returnStop": "ritorno a {{ident}}",
+    "resultsDropped_one": "La modifica ha scartato il risultato di {{count}} tratta volata: quella tratta non è più nella rotta.",
+    "resultsDropped_other": "La modifica ha scartato i risultati di {{count}} tratte volate: quelle tratte non sono più nella rotta.",
     "legs": "Tratte",
     "version": "Versione {{version}}",
     "edited": "modificato dopo la generazione",
@@ -506,6 +508,9 @@
     "editParts": "Parti del tour da modificare",
     "saving": "Salvataggio…",
     "autosaved": "Salvato",
+    "notSaved": "Non salvato.",
+    "retrySave": "Riprova",
+    "nameRequired": "Un tour ha bisogno di un nome: i dettagli vengono salvati appena ne ha uno.",
     "forMyAircraft": "Per il mio aeromobile ({{name}})",
     "forMyAircraftHint": "Tour pianificati per la classe dell'aeromobile scelto come Il mio aeromobile",
     "inViewOnly": "Solo sulla mappa",
@@ -578,6 +583,7 @@
     "rulePause": "Pausa",
     "ruleTimeAcceleration": "Accelerazione del tempo",
     "ruleReplay": "Replay",
+    "ruleResumed": "Ripreso da una situazione salvata",
     "ruleDiversion": "Dirottamento",
     "ruleAltitudeBand": "Fascia di quota",
     "ruleSpeedLimit": "Limite di velocità",
@@ -813,6 +819,12 @@
     "fly": "Avvia il volo",
     "loading": "Lettura dell'aeroporto…",
     "waiting": "X-Plane sta caricando il volo…",
+    "active": {
+      "taxi-out": "L'aereo sta rullando: un volo è in corso. Iniziare la tappa lo chiude, e viene registrato come interrotto.",
+      "airborne": "L'aereo è in volo: un volo è in corso. Iniziare la tappa lo chiude, e viene registrato come interrotto, non come volato.",
+      "landing-roll": "L'aereo è appena atterrato e sta ancora rullando. Lascialo fermare prima, così il volo viene registrato come volato; iniziare la tappa ora lo chiude come interrotto."
+    },
+    "activeConfirm": "Chiudere il volo in corso e iniziare la tappa",
     "started": "Nuovo volo a {{from}}, {{start}}. {{from}} → {{to}} è nell'FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane non ha accettato il volo. Il suo Log.txt spiega il motivo, nelle righe che iniziano con «XTourGenerator».",
@@ -850,7 +862,8 @@
     "bad-series": "Impossibile creare la serie: servono un paese, una base con un raggio o degli aeroporti di partenza.",
     "no-navdata": "I dati di navigazione di X-Plane (earth_awy.dat, CIFP) non sono stati trovati: impostare la cartella di X-Plane nelle Impostazioni.",
     "no-airline-routes": "I dati aperti non hanno rotte per questa compagnia: nessuno dei suoi voli è stato ancora registrato. Scegliere un'altra compagnia, oppure indicarne le rotte in «Rotte personali» sotto l'elenco.",
-    "no-schedules": "Questi file non contengono orari: scegli l'archivio di Random Flight Database (Random Flight Database.zip) o il suo Database.db, oppure una cartella di elenchi dei voli OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Questi file non contengono orari: scegli l'archivio di Random Flight Database (Random Flight Database.zip) o il suo Database.db, oppure una cartella di elenchi dei voli OpenSky (flightlist_….csv.gz).",
+    "active-flight": "In X-Plane è in corso un volo. Terminalo prima, o conferma che deve finire."
   },
   "testTours": {
     "alaska": "Un anello di tratte brevi da Merrill Field, Anchorage, con un monomotore a pistoni a metà gennaio. Gli aerodromi sono molto distanti tra loro, molti hanno piste in ghiaia e alcune tratte non hanno un aeroporto alternato raggiungibile: controllare il carburante prima di ogni tratta. La luce del giorno dura solo circa sei ore, quindi partire presto per ogni tratta.",
@@ -1831,6 +1844,7 @@
   },
   "ready": {
     "title": "Preparazione",
+    "settingsReset": "Non è stato possibile leggere il file delle impostazioni, quindi le impostazioni ripartono dai valori predefiniti. Il vecchio file è conservato come {{file}}: imposta di nuovo la cartella di X-Plane e le altre scelte, o copiale da lì.",
     "intro": "Alcune cose che servono all'app prima del primo tour. Questa scheda scompare quando sono fatte.",
     "xplane": "Cartella di X-Plane trovata",
     "xplaneMissing": "Cartella di X-Plane non trovata",
@@ -2315,7 +2329,8 @@
     "title": "Terreno lungo la tratta",
     "highest": "Terreno più alto: {{feet, number}} ft, a {{distance}} NM da {{from}}.",
     "planned": "Quota pianificata: {{feet, number}} ft.",
-    "low": "La quota pianificata è a meno di 1.000 ft sopra il terreno più alto lungo il percorso.",
+    "low": "La quota pianificata è a meno di 1.000 ft sopra il terreno più alto lungo il percorso: volate ad almeno {{feet, number}} ft.",
+    "below": "La quota pianificata è sotto il terreno più alto lungo il percorso: salite ad almeno {{feet, number}} ft o aggirate i rilievi.",
     "source": "Altezze:",
     "failed": "Impossibile caricare il terreno lungo la tratta."
   },

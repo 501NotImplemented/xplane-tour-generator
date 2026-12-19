@@ -20,6 +20,8 @@ import {
   type AirportSummary,
   type GeneratorAirport,
   CyclingRace,
+  recordLegResult,
+  selfReportedLeg,
   type CyclingEdition,
   SightIndex,
   SightKind,
@@ -460,6 +462,38 @@ describe('tour API', () => {
     await expect(
       api.editTour({ id: tour.id, edits: [{ kind: 'remove', index: 9 }] }),
     ).rejects.toMatchObject({ code: ApiErrorCode.badEdit });
+  });
+
+  it('keeps the results of flown legs that an edit only moves, and counts those it drops', async () => {
+    const { api, library } = await withLibrary();
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Flown', request: generated.request, rank: 1 }),
+    );
+    const last = tour.legs.length - 1;
+    await library.modify(tour.id, (current) =>
+      recordLegResult(current, selfReportedLeg(current, last, now), now),
+    );
+    // A stop put in after the base moves every leg but the first one place on.
+    const added = await api.editTour({
+      id: tour.id,
+      edits: [{ kind: 'add', index: 1, ident: 'G44' }],
+    });
+    expect(added.droppedResults).toBe(0);
+    expect(added.tour.progress.completedLegs).toEqual([last + 1]);
+    expect(added.tour.progress.legs[0]).toMatchObject({
+      index: last + 1,
+      from: tour.legs[last]?.from,
+      to: tour.legs[last]?.to,
+    });
+    // Removing the last stop before the return joins the flown leg with another: dropped.
+    const editable = added.tour.stops.length - 1;
+    const removed = await api.editTour({
+      id: tour.id,
+      edits: [{ kind: 'remove', index: editable - 1 }],
+    });
+    expect(removed.droppedResults).toBe(1);
+    expect(removed.tour.progress.completedLegs).toEqual([]);
   });
 
   it('copies, updates, lists and deletes tours', async () => {
@@ -1272,6 +1306,29 @@ describe('tour API', () => {
     const again = await api.findTourPicture({ id: tour.id, again: true });
     expect(asked[1]).toEqual(['a.jpg']);
     expect(again.tour.picture?.title).toBe('b.jpg');
+  });
+
+  it('writes only the picture: an edit made while Wikimedia answered is kept', async () => {
+    const { library } = await withLibrary();
+    let id = '';
+    const api: TourApi = new TourApi({
+      airports: source,
+      tours: library,
+      findPicture: async () => {
+        // The pilot renames the tour while the lookup waits on the network.
+        await api.updateTour({ id, name: 'Renamed meanwhile' });
+        return null;
+      },
+    });
+    const generated = api.generateCandidates(loopRequest);
+    const { tour } = await api.saveTour(
+      SaveTourInput.parse({ name: 'Before', request: generated.request, rank: 1 }),
+    );
+    id = tour.id;
+    const found = await api.findTourPicture({ id });
+    expect(found.tour.name).toBe('Renamed meanwhile');
+    expect(found.tour.picture).toBeNull();
+    expect((await api.getTour({ id })).tour.name).toBe('Renamed meanwhile');
   });
 
   it('leaves the picture to a later look when Wikimedia does not answer', async () => {

@@ -61,7 +61,9 @@ import {
   TourEditError,
   TourEditKind,
   alternatesNear,
-  applyEdits,
+  applyEditsWithOrigins,
+  droppedResults as countDroppedResults,
+  legOrigins,
   buildRoute,
   type GeoPoint,
   type FieldFood,
@@ -91,6 +93,7 @@ import {
   TourFormat,
   routeContext,
   tourFms,
+  type IcaoCodeOf,
   tourFromCandidate,
   tourLnmpln,
   parsePlanFile,
@@ -702,6 +705,11 @@ export interface FlyInResult {
 
 export interface TourResult {
   readonly tour: Tour;
+}
+
+export interface EditTourResult extends TourResult {
+  /** Flown legs whose results the edit dropped: legs it removed, split or joined. */
+  readonly droppedResults: number;
 }
 
 export interface CheckTourResult {
@@ -1508,28 +1516,32 @@ export class TourApi {
         .filter((airport) => airport !== undefined);
       metars = await this.options.metars(airports);
     }
-    const routed =
-      this.options.navdata === undefined
-        ? undefined
-        : await withIfrRoutes(original, this.options.navdata, input.legs, metars);
-    if (routed === undefined) {
-      throw new ApiError(
+    const navdata = this.options.navdata;
+    const noNavdata = () =>
+      new ApiError(
         ApiErrorCode.noNavdata,
         "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder.",
       );
-    }
-    const tour = { ...routed, updatedAt: this.now().toISOString() };
-    await this.library().update(tour);
+    if (navdata === undefined) throw noNavdata();
+    // Routed on the tour as it is when written: a leg flown or an edit
+    // made while the METARs were read is kept. The navdata is local.
+    const tour = await this.change(input.id, async (current) => {
+      if ((input.legs ?? []).some((index) => index >= current.legs.length)) {
+        throw new ApiError(ApiErrorCode.badEdit, 'the tour changed: it has fewer legs now');
+      }
+      const routed = await withIfrRoutes(current, navdata, input.legs, metars);
+      if (routed === undefined) throw noNavdata();
+      return { ...routed, updatedAt: this.now().toISOString() };
+    });
     return { tour };
   }
 
   /** The legs flown direct again. */
   async clearIfrRoutes(input: TourIdInput): Promise<TourResult> {
-    const tour = {
-      ...withoutIfrRoutes(await this.tour(input.id)),
+    const tour = await this.change(input.id, (current) => ({
+      ...withoutIfrRoutes(current),
       updatedAt: this.now().toISOString(),
-    };
-    await this.library().update(tour);
+    }));
     return { tour };
   }
 
@@ -1645,7 +1657,12 @@ export class TourApi {
   async reverseTour(input: ReverseTourInput): Promise<TourResult> {
     const original = await this.tour(input.id);
     const at = this.now().toISOString();
-    const rerouted = this.reroute(withoutTestFlight(original), reversedRoute(original), {});
+    // Each leg flown the other way keeps its waypoints, reversed: its
+    // distance and time follow them (reversedLegExtras keeps the rest).
+    const paths = [...original.legs].reverse().map((leg) => [...leg.waypoints].reverse());
+    const rerouted = this.reroute(withoutTestFlight(original), reversedRoute(original), {
+      paths,
+    });
     const tour: Tour = {
       ...rerouted,
       id: this.newId(),
@@ -1673,7 +1690,25 @@ export class TourApi {
   }
 
   async updateTour(input: UpdateTourInput): Promise<TourResult> {
-    const original = await this.tour(input.id);
+    // Read before the change, which runs on the tour as it is on disk and must not wait.
+    const performance =
+      input.aircraftPerformance === undefined || input.aircraftPerformance === null
+        ? input.aircraftPerformance
+        : input.aircraftPerformance === 'littleNavmap'
+          ? await this.littleNavmapAircraft()
+          : await this.profileAircraft(input.aircraftPerformance.profileId);
+    const tour = await this.change(input.id, (original) =>
+      this.updatedTour(original, input, performance),
+    );
+    return { tour };
+  }
+
+  /** The tour with the fields of the input changed; untouched fields stay as they are. */
+  private updatedTour(
+    original: Tour,
+    input: UpdateTourInput,
+    performance: TourAircraftPerformance | null | undefined,
+  ): Tour {
     const legChanges = new Map((input.legs ?? []).map((change) => [change.index, change]));
     const missing = [...legChanges.keys()].find((index) => index >= original.legs.length);
     if (missing !== undefined) {
@@ -1735,20 +1770,11 @@ export class TourApi {
         },
       };
     }
-    if (input.aircraftPerformance !== undefined) {
+    if (performance !== undefined) {
       const aircraft = { classId: tour.aircraft.classId, profile: tour.aircraft.profile };
       tour = {
         ...tour,
-        aircraft:
-          input.aircraftPerformance === null
-            ? aircraft
-            : {
-                ...aircraft,
-                performance:
-                  input.aircraftPerformance === 'littleNavmap'
-                    ? await this.littleNavmapAircraft()
-                    : await this.profileAircraft(input.aircraftPerformance.profileId),
-              },
+        aircraft: performance === null ? aircraft : { ...aircraft, performance },
       };
     }
     const aircraftChanged =
@@ -1770,8 +1796,7 @@ export class TourApi {
         newTime ? { plannedAt } : {},
       );
     }
-    await this.library().update(tour);
-    return { tour };
+    return tour;
   }
 
   /**
@@ -1829,23 +1854,33 @@ export class TourApi {
   }
 
   /** Adds, removes, moves or replaces stops; every figure is worked out again. */
-  async editTour(input: EditTourInput): Promise<TourResult> {
-    const original = await this.tour(input.id);
-    let route: string[];
-    try {
-      route = applyEdits(editableIdents(original), isLoopType(original.type), input.edits);
-    } catch (error) {
-      if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
-      throw error;
-    }
+  async editTour(input: EditTourInput): Promise<EditTourResult> {
     const added = input.edits.flatMap((edit) =>
       edit.kind === TourEditKind.add || edit.kind === TourEditKind.replace
         ? [edit.ident.toUpperCase()]
         : [],
     );
-    const tour = this.reroute(original, route, { added });
-    await this.library().update(tour);
-    return { tour };
+    let droppedResults = 0;
+    const tour = await this.change(input.id, (original) => {
+      let edited: ReturnType<typeof applyEditsWithOrigins>;
+      try {
+        edited = applyEditsWithOrigins(
+          editableIdents(original),
+          isLoopType(original.type),
+          input.edits,
+        );
+      } catch (error) {
+        if (error instanceof TourEditError) throw new ApiError(ApiErrorCode.badEdit, error.message);
+        throw error;
+      }
+      const rerouted = this.reroute(original, edited.route, {
+        added,
+        stopOrigins: edited.origins,
+      });
+      droppedResults = countDroppedResults(original.progress, rerouted.progress);
+      return rerouted;
+    });
+    return { tour, droppedResults };
   }
 
   async removeTour(input: TourIdInput): Promise<RemoveTourResult> {
@@ -1870,7 +1905,7 @@ export class TourApi {
     await mkdir(folder, { recursive: true });
     const files: string[] = [];
     // FMS files are made from the tour each time: writing one again is safe.
-    for (const plan of tourFms(tour, fileSlug(tour.name), this.now())) {
+    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), this.icaoOf)) {
       const file = path.join(folder, plan.name);
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
@@ -4764,10 +4799,10 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     const at = this.now().toISOString();
     for (const ref of series.tours) {
       if (ref.tourId === input.tourId && legRules === undefined) continue;
-      const tour = await this.library().get(ref.tourId);
-      if (tour === undefined) continue;
-      const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
-      await this.library().update({ ...ruled, rules, updatedAt: at });
+      await this.library().modify(ref.tourId, (tour) => {
+        const ruled = legRules === undefined ? tour : withSharedLegRules(tour, legRules);
+        return { ...ruled, rules, updatedAt: at };
+      });
     }
     const template: SeriesTemplate = { ...series.template, rules };
     if (legRules === null) delete (template as { legRules?: LegRules }).legRules;
@@ -4980,9 +5015,12 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       // saved and the next look asks again.
       return { tour };
     }
-    const picture = found ?? tour.picture ?? null;
-    const updated: Tour = { ...tour, picture };
-    await this.library().update(updated);
+    // Only the picture is written, on the tour as it is now: the look
+    // took seconds, and the tour may have been edited meanwhile.
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      picture: found ?? current.picture ?? null,
+    }));
     return { tour: updated };
   }
 
@@ -4997,12 +5035,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       throw new ApiError(ApiErrorCode.badCover, 'The image is not a JPEG, PNG or WebP file.');
     }
     await this.library().writeCover(tour.id, mediaType, input.bytes);
-    const updated: Tour = {
-      ...tour,
-      cover: { mediaType, version: coverVersion(input.bytes), credit: tour.cover?.credit ?? '' },
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      cover: { mediaType, version: coverVersion(input.bytes), credit: current.cover?.credit ?? '' },
       updatedAt: this.now().toISOString(),
-    };
-    await this.library().update(updated);
+    }));
     return { tour: updated };
   }
 
@@ -5010,8 +5047,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   async removeCover(input: TourIdInput): Promise<TourResult> {
     const tour = await this.tour(input.id);
     await this.library().removeCover(tour.id);
-    const updated: Tour = { ...tour, cover: null, updatedAt: this.now().toISOString() };
-    await this.library().update(updated);
+    const updated = await this.change(tour.id, (current) => ({
+      ...current,
+      cover: null,
+      updatedAt: this.now().toISOString(),
+    }));
     return { tour: updated };
   }
 
@@ -5050,6 +5090,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       bytes: writePackage(tour, {
         now,
         cycleAt: now,
+        icaoOf: this.icaoOf,
         ...(tour.cover
           ? await this.library()
               .readCover(tour.id, tour.cover.mediaType)
@@ -5258,6 +5299,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       readonly paths?: readonly (readonly GeoPoint[] | undefined)[];
       /** Fields X-Plane does not have, by the ident the route names them. */
       readonly notInXPlane?: ReadonlyMap<string, GeneratorAirport>;
+      /** Where each stop of the route was in the tour (applyEditsWithOrigins). */
+      readonly stopOrigins?: readonly (number | undefined)[];
     },
   ): Tour {
     const pool = this.options.airports.generatorPool();
@@ -5303,15 +5346,26 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       customs: tour.rules.customs === true,
       runwayNeed: performance,
     });
-    const paths = options.paths ?? keptPaths(tour.legs, route);
+    // The waypoints of the same old leg rerouteTour keeps the words of:
+    // both follow legOrigins, so a leg's path and its words stay together.
+    const pairs = route.slice(1).map((to, index) => ({ from: route[index] ?? '', to }));
+    const paths =
+      options.paths ??
+      legOrigins(tour.legs, pairs, options.stopOrigins).map((at) =>
+        at === undefined ? undefined : tour.legs[at]?.waypoints,
+      );
     const rerouted = rerouteTour(tour, airports, (list) => buildRoute(list, context, paths), {
       now: this.now(),
       provenance: options.provenance ?? this.tourProvenance(),
       ...(options.plannedAt === undefined ? {} : { plannedAt: options.plannedAt }),
       ...(options.added === undefined ? {} : { added: options.added }),
+      ...(options.stopOrigins === undefined ? {} : { stopOrigins: options.stopOrigins }),
     });
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
   }
+
+  /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
+  private readonly icaoOf: IcaoCodeOf = (ident) => this.options.airports.airport(ident)?.icaoCode;
 
   /** Where a tour's Little Navmap plans go: a folder per tour. */
   private async plansFolder(tour: Tour, folder?: string): Promise<string> {
@@ -5335,6 +5389,13 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
 
   private async tour(id: string): Promise<Tour> {
     const tour = await this.library().get(id);
+    if (tour === undefined) throw this.noSuchTour(id);
+    return tour;
+  }
+
+  /** Changes the tour as it is on disk now (`TourLibrary.modify`); the new tour. */
+  private async change(id: string, change: (current: Tour) => Tour | Promise<Tour>): Promise<Tour> {
+    const tour = await this.library().modify(id, change);
     if (tour === undefined) throw this.noSuchTour(id);
     return tour;
   }
@@ -5546,27 +5607,6 @@ function timetableOrigin(lines: readonly TimetableLine[]): string | null {
   const origins = new Set(lines.map((line) => line.fromIdent));
   const [only] = origins;
   return origins.size === 1 && only !== undefined ? only : null;
-}
-
-/**
- * The waypoints of the legs of a new route: those of the tour's leg between
- * the same two airports, each old leg used once (a loop flown twice keeps
- * both its ways).
- */
-function keptPaths(
-  legs: readonly {
-    readonly from: string;
-    readonly to: string;
-    readonly waypoints: readonly GeoPoint[];
-  }[],
-  route: readonly string[],
-): (readonly GeoPoint[] | undefined)[] {
-  const byPair = new Map<string, (readonly GeoPoint[])[]>();
-  for (const leg of legs) {
-    const key = `${leg.from}>${leg.to}`;
-    byPair.set(key, [...(byPair.get(key) ?? []), leg.waypoints]);
-  }
-  return route.slice(1).map((to, index) => byPair.get(`${route[index] ?? ''}>${to}`)?.shift());
 }
 
 /**

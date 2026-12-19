@@ -4,11 +4,12 @@
  * without opening the old ones. Every file read passes the flight schema.
  * The tour being flown is remembered in `active-tour.json`.
  *
- * Flights are never rewritten or deleted here: they are the evidence that
- * tour progress rests on.
+ * Flights are never deleted here: they are the evidence that tour progress
+ * rests on. One is rewritten only when it was continued from a saved
+ * situation: the joined flight holds its track up to that point (`replace`).
  */
 import { randomUUID } from 'node:crypto';
-import { mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import {
@@ -40,6 +41,26 @@ const MaxLongitude = 180;
 const values = <T extends Record<string, string>>(object: T) =>
   Object.values(object) as [T[keyof T], ...T[keyof T][]];
 const Text = z.string().max(MaxText);
+
+async function exists(file: string): Promise<boolean> {
+  try {
+    await stat(file);
+    return true;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === NotFoundCode) return false;
+    throw error;
+  }
+}
+
+const PendingResults = z.array(
+  z.object({
+    flightId: z.string().max(MaxText),
+    tourId: z.string().max(MaxText),
+    test: z.boolean(),
+  }),
+);
+/** A stored flight's result that its tour has not taken yet. */
+export type PendingResult = z.output<typeof PendingResults>[number];
 const Place = z.object({
   latitude: z.number().min(-MaxLatitude).max(MaxLatitude),
   longitude: z.number().min(-MaxLongitude).max(MaxLongitude),
@@ -180,14 +201,69 @@ export class FlightLibrary {
     return `${stamp(flight.startedAt)}-${flight.id.toLowerCase()}${FlightFormat.fileExtension}`;
   }
 
-  /** Stores a new flight; never replaces one. */
+  /**
+   * Stores a new flight. Written to a temporary file first, so a crash
+   * mid-write leaves no half flight behind; the name holds the flight's
+   * id, so it never takes another flight's file.
+   */
   async save(flight: FlightRecord): Promise<void> {
+    await this.write(flight, false);
+  }
+
+  /** Stores an interrupted flight again, now with the part flown later. */
+  async replace(flight: FlightRecord): Promise<void> {
+    await this.write(flight, true);
+  }
+
+  private async write(flight: FlightRecord, overwrite: boolean): Promise<void> {
     const checked = FlightSchema.parse(flight);
     await mkdir(this.directory, { recursive: true });
-    await writeFile(path.join(this.directory, this.fileName(checked)), json(checked), {
-      encoding: 'utf8',
-      flag: 'wx',
-    });
+    const file = path.join(this.directory, this.fileName(checked));
+    const temporary = `${file}.${randomUUID()}.tmp`;
+    await writeFile(temporary, json(checked), 'utf8');
+    if (!overwrite && (await exists(file))) {
+      await rm(temporary, { force: true });
+      throw Object.assign(new Error(`flight ${checked.id} is already stored`), { code: 'EEXIST' });
+    }
+    await rename(temporary, file);
+  }
+
+  /** Results of stored flights that their tours have not taken yet, oldest first. */
+  async pending(): Promise<PendingResult[]> {
+    try {
+      const parsed = PendingResults.safeParse(JSON.parse(await readFile(this.pendingFile, 'utf8')));
+      return parsed.success ? parsed.data : [];
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === NotFoundCode) return [];
+      if (error instanceof SyntaxError) return [];
+      throw error;
+    }
+  }
+
+  async addPending(result: PendingResult): Promise<void> {
+    const kept = (await this.pending()).filter((entry) => entry.flightId !== result.flightId);
+    await this.writePending([...kept, result]);
+  }
+
+  async removePending(flightId: string): Promise<void> {
+    const all = await this.pending();
+    const kept = all.filter((entry) => entry.flightId !== flightId);
+    if (kept.length !== all.length) await this.writePending(kept);
+  }
+
+  private async writePending(results: readonly PendingResult[]): Promise<void> {
+    await mkdir(this.directory, { recursive: true });
+    if (results.length === 0) {
+      await rm(this.pendingFile, { force: true });
+      return;
+    }
+    const temporary = `${this.pendingFile}.${randomUUID()}.tmp`;
+    await writeFile(temporary, json(results), 'utf8');
+    await rename(temporary, this.pendingFile);
+  }
+
+  private get pendingFile(): string {
+    return path.join(this.directory, FlightFormat.pendingFile);
   }
 
   /** Newest first. */
@@ -261,7 +337,8 @@ export class FlightLibrary {
           (entry) =>
             entry.isFile() &&
             entry.name.endsWith(FlightFormat.fileExtension) &&
-            entry.name !== FlightFormat.activeTourFile,
+            entry.name !== FlightFormat.activeTourFile &&
+            entry.name !== FlightFormat.pendingFile,
         )
         .map((entry) => entry.name);
     } catch (error) {

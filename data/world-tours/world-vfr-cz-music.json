@@ -1,0 +1,231 @@
+{
+  "id": "world-vfr-cz-music",
+  "countries": ["CZ"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Czech Composers: Dvořák, Mahler, Smetana, Martinů and Janáček",
+    "uk": "Чеські композитори: Дворжак, Малер, Сметана, Мартіну, Яначек"
+  },
+  "summary": {
+    "en": "Five legs across Bohemia and Moravia to the birthplaces and homes of Czech composers: Dvořák's Nelahozeves and Vysoká, Suk's Křečovice, Mahler's Kaliště and Jihlava, Martinů's Polička, Smetana's Litomyšl, Janáček's Brno and his birthplace Hukvaldy under the Beskids.",
+    "uk": "П'ять етапів Чехією та Моравією до місць народження й життя чеських композиторів: Нелагозевес і Висока Дворжака, Кршечовіце Сука, Калиште й Їглава Малера, Полічка Мартіну, Літомишль Сметани, Брно Яначека й рідні Гуквальди під Бескидами."
+  },
+  "story": {
+    "en": "Czech music of the 19th and 20th centuries grew in small towns and villages: its composers were the sons of innkeepers, brewers, teachers and bell-ringers, and their music kept the sound of the countryside where they were born. This tour visits those places in five legs from the Elbe near Prague to the foot of the Beskids.\n\nIt starts at Roudnice under the hill of Říp and passes Nelahozeves on the Vltava, where Antonín Dvořák was born in 1841, the son of a butcher and innkeeper. Prague lies just to the south-east: Mozart's Don Giovanni had its first performance at the Estates Theatre in 1787, and Dvořák and Bedřich Smetana are buried in the Vyšehrad cemetery. Skirting the city on the west, the route reaches Vysoká near Příbram, where Dvořák spent his summers and wrote Rusalka. It then crosses central Bohemia past Křečovice, birthplace of his pupil and son-in-law Josef Suk, to Kaliště, where Gustav Mahler was born in 1860, and Jihlava, where he grew up.\n\nOn the Bohemian-Moravian Highlands it passes the pilgrimage church of Zelená Hora and Polička, where Bohuslav Martinů was born in 1890 in a room in the church tower, and Litomyšl, where Smetana was born in the castle brewery in 1824. From there it crosses into Moravia, over the Moravian Karst to Brno, the city where Leoš Janáček taught, founded an organ school and wrote his operas. The last leg passes the gardens of Kroměříž and reaches Hukvaldy, the village under a castle ruin where Janáček was born in 1854.\n\nThe country has its own place in aviation history: on 13 May 1911 Jan Kašpar flew from Pardubice, a few miles from the third leg, to Prague, the first long cross-country flight by a Czech pilot. Aircraft are still built at Vodochody and Kunovice.",
+    "uk": "Чеська музика XIX і XX століть виросла в містечках і селах: її композитори були синами шинкарів, броварів, учителів і дзвонарів, і їхня музика зберегла звучання краю, де вони народилися. Цей тур відвідує ці місця п'ятьма етапами від Ельби біля Праги до підніжжя Бескидів.\n\nВін починається в Роуднице під горою Ржіп і минає Нелагозевес на Влтаві, де 1841 року в родині різника й шинкаря народився Антонін Дворжак. Трохи на південний схід лежить Прага: 1787 року в Становському театрі відбулася прем'єра Моцартового «Дон Жуана», а Дворжак і Бедржих Сметана поховані на Вишеградському кладовищі. Обминаючи місто із заходу, маршрут виходить до Високої біля Пржибрама, де Дворжак проводив літо й написав «Русалку». Далі він перетинає Середню Чехію повз Кршечовіце, батьківщину його учня й зятя Йозефа Сука, до Калиште, де 1860 року народився Густав Малер, і Їглави, де той виріс.\n\nНа Чесько-Моравській височині маршрут минає паломницький храм на Зеленій Горі й Полічку, де 1890 року в кімнаті на церковній вежі народився Богуслав Мартіну, і Літомишль, де 1824 року в замковій броварні народився Сметана. Звідти він переходить до Моравії, над Моравським карстом до Брно — міста, де Леош Яначек викладав, заснував органну школу й писав свої опери. Останній етап минає сади Кромержижа й виходить до Гуквальдів — села під руїною замку, де 1854 року народився Яначек.\n\nКрай має своє місце і в історії авіації: 13 травня 1911 року Ян Каспар перелетів із Пардубиць, за кілька миль від третього етапу, до Праги — це був перший далекий переліт чеського пілота. Літаки й досі будують у Водоходах і Куновіцах."
+  },
+  "legs": [
+    {
+      "from": "LKRO",
+      "to": "LKPM",
+      "via": [
+        {
+          "name": {
+            "en": "Říp, west side",
+            "uk": "Ржіп, західний бік"
+          },
+          "lat": 50.386,
+          "lon": 14.262,
+          "q": "Q102079702"
+        },
+        {
+          "name": {
+            "en": "Nelahozeves, Dvořák's birthplace",
+            "uk": "Нелагозевес, батьківщина Дворжака"
+          },
+          "lat": 50.2617,
+          "lon": 14.3017
+        },
+        {
+          "name": {
+            "en": "Kladno, west of the Prague control zone",
+            "uk": "Кладно, на захід від контрольованої зони Праги"
+          },
+          "lat": 50.14,
+          "lon": 14.08
+        },
+        {
+          "name": {
+            "en": "Vysoká, Dvořák's summer home",
+            "uk": "Висока, літня садиба Дворжака"
+          },
+          "lat": 49.6781,
+          "lon": 13.9444
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Nelahozeves and Vysoká.** East of Roudnice rises the lone hill of Říp, where legend says the forefather Čech first looked over the land; pass it on the side. The route follows the Vltava upstream to Nelahozeves, where Antonín Dvořák was born in 1841 in a house below the Renaissance castle; the house is a museum. Prague lies a few miles to the south-east, with the Estates Theatre where Mozart's Don Giovanni was first performed in 1787 and the Vyšehrad cemetery where Dvořák and Smetana lie. The route passes west of the city by Kladno and crosses the wooded Brdy foothills to Vysoká near Příbram, where Dvořák spent his summers from the 1880s and composed Rusalka in 1900.\n\n*Navigation:* fly south past Říp on its west side and along the Vltava to Nelahozeves, then south-west to Kladno, keeping west of the Prague-Ruzyně control zone, and south over the hills to Vysoká and east to Příbram. Cruise 3,000 ft. Příbram has a 1,441 m paved runway.",
+        "uk": "**Етап 1 — Нелагозевес і Висока.** На схід від Роуднице здіймається самотня гора Ржіп, з якої, за легендою, праотець Чех уперше оглянув край; минайте її збоку. Маршрут іде Влтавою вгору до Нелагозевеса, де 1841 року в будинку під ренесансним замком народився Антонін Дворжак; тепер там музей. За кілька миль на південний схід лежить Прага зі Становським театром, де 1787 року вперше поставили Моцартового «Дон Жуана», і Вишеградським кладовищем, де спочивають Дворжак і Сметана. Маршрут обминає місто із заходу біля Кладна й перетинає лісисті передгір'я Брд до Високої біля Пржибрама, де Дворжак від 1880-х років проводив літо і 1900 року написав «Русалку».\n\n*Навігація:* летіть на південь, минаючи Ржіп із заходу, і вздовж Влтави до Нелагозевеса, потім на південний захід до Кладна, тримаючись на захід від контрольованої зони Прага-Рузине, і на південь над пагорбами до Високої й на схід до Пржибрама. Висота 3000 футів. У Пржибрамі смуга 1441 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "LKPM",
+      "to": "LKJI",
+      "via": [
+        {
+          "name": {
+            "en": "Křečovice, Josef Suk's birthplace",
+            "uk": "Кршечовіце, батьківщина Йозефа Сука"
+          },
+          "lat": 49.72,
+          "lon": 14.475
+        },
+        {
+          "name": {
+            "en": "Kaliště, Mahler's birthplace",
+            "uk": "Калиште, батьківщина Малера"
+          },
+          "lat": 49.5958,
+          "lon": 15.3033
+        },
+        {
+          "name": {
+            "en": "Gustav Mahler House, Jihlava",
+            "uk": "Дім Густава Малера, Їглава"
+          },
+          "lat": 49.3964,
+          "lon": 15.5903
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Suk's Křečovice and Mahler's Kaliště and Jihlava.** East of Příbram the route crosses the Vltava above its reservoirs to Křečovice, the village where Josef Suk was born in 1874, the son of the schoolteacher; he became Dvořák's pupil and married his daughter Otilie. Beyond the Sázava the land rises to the Bohemian-Moravian Highlands. In the village of Kaliště Gustav Mahler was born in 1860; a few months later his family moved to Jihlava, where he grew up and first played in public. The family house in the town is a museum, and the town park bears his name. The leg ends on the plateau north of Jihlava.\n\n*Navigation:* fly east over the Vltava to Křečovice, then east-south-east over the Sázava and the highlands to Kaliště and south-east to Jihlava, passing the town before turning north to the airfield. Cruise 3,500 ft. Jihlava has a 924 m unpaved runway on high ground.",
+        "uk": "**Етап 2 — Кршечовіце Сука, Калиште й Їглава Малера.** На схід від Пржибрама маршрут перетинає Влтаву над її водосховищами до Кршечовіце — села, де 1874 року в родині вчителя народився Йозеф Сук; він став учнем Дворжака й одружився з його донькою Отилією. За Сазавою земля піднімається до Чесько-Моравської височини. У селі Калиште 1860 року народився Густав Малер; за кілька місяців родина переїхала до Їглави, де він виріс і вперше виступив перед публікою. Родинний будинок у місті — музей, а міський парк носить його ім'я. Етап закінчується на плато на північ від Їглави.\n\n*Навігація:* летіть на схід через Влтаву до Кршечовіце, потім на схід-південний схід над Сазавою й височиною до Калиште й на південний схід до Їглави, обминаючи місто, перш ніж повернути на північ до аеродрому. Висота 3500 футів. У Їглаві ґрунтова смуга 924 м на висоті."
+      }
+    },
+    {
+      "from": "LKJI",
+      "to": "LKVM",
+      "via": [
+        {
+          "name": {
+            "en": "Pilgrimage Church of St John of Nepomuk, Zelená Hora",
+            "uk": "Паломницький храм Яна Непомуцького на Зеленій Горі"
+          },
+          "lat": 49.5803,
+          "lon": 15.9392
+        },
+        {
+          "name": {
+            "en": "St James's Church, Polička",
+            "uk": "Костел Святого Якуба, Полічка"
+          },
+          "lat": 49.7144,
+          "lon": 16.2656
+        },
+        {
+          "name": {
+            "en": "Litomyšl Castle",
+            "uk": "Літомишльський замок"
+          },
+          "lat": 49.8681,
+          "lon": 16.3131
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Zelená Hora, Martinů's Polička and Smetana's Litomyšl.** North-east of Jihlava, above the town of Žďár nad Sázavou, stands the star-shaped pilgrimage church of Zelená Hora, built by Jan Blažej Santini in the 1720s and a World Heritage site. The route crosses the forests and ponds of the highlands to Polička. Bohuslav Martinů was born there in 1890 in the tower room of St James's Church, where his father was the tower keeper, and spent his childhood high above the town. A few miles north lies Litomyšl, with its Renaissance castle, a World Heritage site; Bedřich Smetana was born in the castle brewery in 1824, and the town holds an opera festival in his name. Vysoké Mýto is just to the west.\n\n*Navigation:* fly north-east to Zelená Hora, then east to Polička and north to Litomyšl, and west to Vysoké Mýto. Cruise 3,500 ft over the highlands. Pardubice airport and its control zone lie north-west of the destination. Vysoké Mýto has a 1,198 m unpaved runway.",
+        "uk": "**Етап 3 — Зелена Гора, Полічка Мартіну й Літомишль Сметани.** На північний схід від Їглави, над містом Ждяр-над-Сазавою, стоїть зіркоподібний паломницький храм на Зеленій Горі, збудований Яном Блажеєм Сантіні в 1720-х роках, — пам'ятка Світової спадщини. Маршрут перетинає ліси й ставки височини до Полічки. Тут 1890 року в кімнаті на вежі костелу Святого Якуба, де батько був вежовим доглядачем, народився Богуслав Мартіну, і дитинство його минуло високо над містом. За кілька миль на північ лежить Літомишль із ренесансним замком — пам'яткою Світової спадщини; 1824 року в замковій броварні народився Бедржих Сметана, і місто проводить оперний фестиваль його імені. Високе Мито — трохи на захід.\n\n*Навігація:* летіть на північний схід до Зеленої Гори, потім на схід до Полічки, на північ до Літомишля й на захід до Високого Мита. Над височиною 3500 футів. Аеропорт Пардубиць і його контрольована зона лежать на північний захід від пункту призначення. У Високому Миті ґрунтова смуга 1198 м."
+      }
+    },
+    {
+      "from": "LKVM",
+      "to": "LKCM",
+      "via": [
+        {
+          "name": {
+            "en": "Svitavy",
+            "uk": "Світави"
+          },
+          "lat": 49.7558,
+          "lon": 16.4683
+        },
+        {
+          "name": {
+            "en": "Letovice",
+            "uk": "Летовиці"
+          },
+          "lat": 49.5472,
+          "lon": 16.5736
+        },
+        {
+          "name": {
+            "en": "Boskovice",
+            "uk": "Босковиці"
+          },
+          "lat": 49.4875,
+          "lon": 16.66
+        },
+        {
+          "name": {
+            "en": "Macocha Abyss, Moravian Karst",
+            "uk": "Безодня Мацоха, Моравський карст"
+          },
+          "lat": 49.3733,
+          "lon": 16.7297
+        },
+        {
+          "name": {
+            "en": "Leoš Janáček Memorial, Brno",
+            "uk": "Меморіал Леоша Яначека, Брно"
+          },
+          "lat": 49.2016,
+          "lon": 16.6023
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the Moravian Karst and Janáček's Brno.** South-east of Vysoké Mýto the route crosses the old border between Bohemia and Moravia near Svitavy and follows the hills south past Letovice and Boskovice. North of Brno lies the Moravian Karst, a wooded limestone plateau full of caves; the Macocha Abyss, a collapsed cave about 138 m deep, opens in the forest. Brno lies just beyond. Leoš Janáček came to the city as a boy chorister, founded its organ school in 1881 and lived there for the rest of his life; his house beside the school is a memorial, and the city's opera house bears his name. The leg ends at Medlánky, the gliding field on the northern edge of Brno.\n\n*Navigation:* fly south-east past Svitavy, Letovice and Boskovice to the Macocha, then south-west over Janáček's house in Brno and north-west to Medlánky. Cruise 3,000 ft. Brno-Tuřany control zone lies south-east of the city: call Brno Tower if your track over the centre enters it. Medlánky has a 919 m unpaved runway with intense glider and winch-launch traffic.",
+        "uk": "**Етап 4 — Моравський карст і Брно Яначека.** На південний схід від Високого Мита маршрут перетинає давню межу між Чехією та Моравією біля Світав і йде пагорбами на південь повз Летовіце й Босковіце. На північ від Брно лежить Моравський карст — лісисте вапнякове плато, повне печер; у лісі відкривається безодня Мацоха — обвалена печера завглибшки близько 138 м. Брно лежить одразу за нею. Леош Яначек приїхав сюди хлопчиком-хористом, 1881 року заснував органну школу й прожив у місті решту життя; його будинок біля школи — меморіал, а міський оперний театр носить його ім'я. Етап закінчується в Медлянках — планерному аеродромі на північному краю Брно.\n\n*Навігація:* летіть на південний схід повз Світави, Летовиці й Босковиці до Мацохи, потім на південний захід над будинком Яначека в Брні й на північний захід до Медлянок. Висота 3000 футів. Контрольована зона Брно-Тужани лежить на південний схід від міста: якщо ваш курс над центром заходить у неї, викликайте Brno Tower. У Медлянках ґрунтова смуга 919 м і жвавий рух планерів, зокрема зльоти з лебідки."
+      }
+    },
+    {
+      "from": "LKCM",
+      "to": "LKFR",
+      "via": [
+        {
+          "name": {
+            "en": "Kroměříž Archbishop's Palace",
+            "uk": "Архієпископський замок у Кромержижі"
+          },
+          "lat": 49.3003,
+          "lon": 17.3931,
+          "q": "Q200693"
+        },
+        {
+          "name": {
+            "en": "Hranice",
+            "uk": "Границе"
+          },
+          "lat": 49.5481,
+          "lon": 17.7347
+        },
+        {
+          "name": {
+            "en": "Hukvaldy, Janáček's birthplace",
+            "uk": "Гуквальди, батьківщина Яначека"
+          },
+          "lat": 49.6239,
+          "lon": 18.2222
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Kroměříž and Janáček's Hukvaldy.** East of Brno the route crosses the fertile Haná plain to Kroměříž, where the palace of the archbishops of Olomouc and its formal gardens are a World Heritage site; the palace keeps a large historic music archive. The route then follows the Moravian Gate north-east past Hranice towards the Beskids. Hukvaldy is a village under one of the largest castle ruins in Moravia. Leoš Janáček was born in its school in 1854, the son of the teacher, and in later life he bought a house in the village and returned there every summer; it is now a memorial. Frýdlant nad Ostravicí lies at the foot of the mountains, with Lysá hora, the highest summit of the Moravian-Silesian Beskids, to the south-east.\n\n*Navigation:* fly east to Kroměříž, then north-east through the Moravian Gate past Hranice to Hukvaldy and east to Frýdlant. Ostrava airport lies just north of Hukvaldy: contact Ostrava and keep out of its control zone. Cruise 3,000 ft. Frýdlant has a 768 m unpaved runway close to the hills.",
+        "uk": "**Етап 5 — Кромержиж і Гуквальди Яначека.** На схід від Брно маршрут перетинає родючу рівнину Гана до Кромержижа, де палац оломоуцьких архієпископів і його регулярні сади — пам'ятка Світової спадщини; у палаці зберігається великий історичний музичний архів. Далі маршрут іде Моравськими воротами на північний схід повз Границе до Бескидів. Гуквальди — село під однією з найбільших замкових руїн Моравії. Тут 1854 року в шкільному будинку, у родині вчителя, народився Леош Яначек, а згодом він купив у селі будинок і щоліта повертався сюди; тепер там меморіал. Фрідлант-над-Остравіцею лежить біля підніжжя гір, а на південному сході височить Лиса гора — найвища вершина Моравсько-Сілезьких Бескидів.\n\n*Навігація:* летіть на схід до Кромержижа, потім на північний схід Моравськими воротами повз Границе до Гуквальдів і на схід до Фрідланта. Трохи на північ від Гуквальдів — аеропорт Острави: зв'яжіться з Остравою й не заходьте в його контрольовану зону. Висота 3000 футів. У Фрідланті ґрунтова смуга 768 м біля самих гір."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+    "https://en.wikipedia.org/wiki/Rusalka_(opera)",
+    "https://en.wikipedia.org/wiki/Don_Giovanni",
+    "https://en.wikipedia.org/wiki/Josef_Suk_(composer)",
+    "https://en.wikipedia.org/wiki/Gustav_Mahler",
+    "https://en.wikipedia.org/wiki/Pilgrimage_Church_of_Saint_John_of_Nepomuk",
+    "https://en.wikipedia.org/wiki/Bohuslav_Martin%C5%AF",
+    "https://en.wikipedia.org/wiki/Bed%C5%99ich_Smetana",
+    "https://en.wikipedia.org/wiki/Mac%C3%B3cha_Gorge",
+    "https://en.wikipedia.org/wiki/Le%C5%A1_Jan%C3%A1%C4%8Dek",
+    "https://en.wikipedia.org/wiki/Krom%C4%9B%C5%99%C3%AD%C5%BE_Castle",
+    "https://en.wikipedia.org/wiki/Jan_Ka%C5%A1par"
+  ]
+}

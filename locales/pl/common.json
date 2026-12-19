@@ -415,6 +415,10 @@
     "addBefore": "przed {{ident}}",
     "addAtEnd": "na końcu",
     "returnStop": "z powrotem do {{ident}}",
+    "resultsDropped_one": "Zmiana usunęła wynik {{count}} przelecianego odcinka: tego odcinka nie ma już w trasie.",
+    "resultsDropped_few": "Zmiana usunęła wyniki {{count}} przelecianych odcinków: tych odcinków nie ma już w trasie.",
+    "resultsDropped_many": "Zmiana usunęła wyniki {{count}} przelecianych odcinków: tych odcinków nie ma już w trasie.",
+    "resultsDropped_other": "Zmiana usunęła wyniki {{count}} przelecianego odcinka: tych odcinków nie ma już w trasie.",
     "legs": "Etapy",
     "version": "Wersja {{version}}",
     "edited": "zmieniona po wygenerowaniu",
@@ -517,6 +521,9 @@
     "editParts": "Części trasy do edycji",
     "saving": "Zapisywanie…",
     "autosaved": "Zapisano",
+    "notSaved": "Nie zapisano.",
+    "retrySave": "Spróbuj ponownie",
+    "nameRequired": "Wycieczka potrzebuje nazwy: szczegóły zostaną zapisane, gdy ją dostanie.",
     "forMyAircraft": "Dla mojego statku powietrznego ({{name}})",
     "forMyAircraftHint": "Trasy zaplanowane dla klasy statku powietrznego wybranego jako Mój statek powietrzny",
     "inViewOnly": "Tylko na mapie",
@@ -590,6 +597,7 @@
     "rulePause": "Pauza",
     "ruleTimeAcceleration": "Przyspieszenie czasu",
     "ruleReplay": "Powtórka",
+    "ruleResumed": "Kontynuowano z zapisanej sytuacji",
     "ruleDiversion": "Lądowanie na zapasowym",
     "ruleAltitudeBand": "Zakres wysokości",
     "ruleSpeedLimit": "Ograniczenie prędkości",
@@ -827,6 +835,12 @@
     "fly": "Rozpocznij lot",
     "loading": "Odczytywanie lotniska…",
     "waiting": "X-Plane wczytuje lot…",
+    "active": {
+      "taxi-out": "Samolot kołuje: lot jest w toku. Rozpoczęcie etapu go zakończy i zostanie zapisany jako przerwany.",
+      "airborne": "Samolot jest w powietrzu: lot jest w toku. Rozpoczęcie etapu go zakończy i zostanie zapisany jako przerwany, a nie wykonany.",
+      "landing-roll": "Samolot właśnie wylądował i jeszcze się toczy. Najpierw pozwól mu się zatrzymać, by lot zapisał się jako wykonany; rozpoczęcie etapu teraz zakończy go jako przerwany."
+    },
+    "activeConfirm": "Zakończ trwający lot i rozpocznij etap",
     "started": "Nowy lot w {{from}}, {{start}}. {{from}} → {{to}} jest w FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane nie przyjął lotu. Przyczyna jest w jego Log.txt, w wierszach zaczynających się od „XTourGenerator”.",
@@ -864,7 +878,8 @@
     "bad-series": "Nie można utworzyć serii: potrzebny jest kraj, baza z promieniem lub lotniska odlotu.",
     "no-navdata": "Nie znaleziono danych nawigacyjnych X-Plane (earth_awy.dat, CIFP): ustaw folder X-Plane w Ustawieniach.",
     "no-airline-routes": "Otwarte dane nie mają połączeń tej linii: żaden jej lot nie został jeszcze zapisany. Wybierz inną linię albo podaj jej połączenia sam w „Własnych połączeniach” pod listą.",
-    "no-schedules": "Te pliki nie zawierają rozkładów: wybierz archiwum Random Flight Database (Random Flight Database.zip) lub jego Database.db albo folder z listami lotów OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Te pliki nie zawierają rozkładów: wybierz archiwum Random Flight Database (Random Flight Database.zip) lub jego Database.db albo folder z listami lotów OpenSky (flightlist_….csv.gz).",
+    "active-flight": "W X-Plane trwa lot. Najpierw go zakończ albo potwierdź, że ma się skończyć."
   },
   "testTours": {
     "alaska": "Pętla krótkich etapów z Merrill Field w Anchorage, lekkim samolotem tłokowym w połowie stycznia. Lotniska są daleko od siebie, wiele ma pasy żwirowe, a niektóre etapy nie mają lotniska zapasowego w zasięgu: sprawdzaj paliwo przed każdym etapem. Światło dzienne trwa tylko około sześciu godzin, więc zaczynaj każdy etap wcześnie.",
@@ -1865,6 +1880,7 @@
   },
   "ready": {
     "title": "Przygotowanie",
+    "settingsReset": "Nie udało się odczytać pliku ustawień, więc ustawienia zaczęły się od nowa od wartości domyślnych. Stary plik zachowano jako {{file}}: ustaw ponownie folder X-Plane i pozostałe opcje albo przepisz je z niego.",
     "intro": "Kilka rzeczy, których aplikacja potrzebuje przed pierwszą trasą. Ta karta zniknie, gdy wszystko będzie gotowe.",
     "xplane": "Znaleziono folder X-Plane",
     "xplaneMissing": "Nie znaleziono folderu X-Plane",
@@ -2366,7 +2382,8 @@
     "title": "Teren wzdłuż etapu",
     "highest": "Najwyższy teren: {{feet, number}} ft, {{distance}} NM od {{from}}.",
     "planned": "Planowana wysokość: {{feet, number}} ft.",
-    "low": "Planowana wysokość jest mniej niż 1000 ft nad najwyższym terenem na trasie.",
+    "low": "Planowana wysokość jest mniej niż 1000 ft nad najwyższym terenem na trasie: leć co najmniej na {{feet, number}} ft.",
+    "below": "Planowana wysokość jest poniżej najwyższego terenu na trasie: wznieś się co najmniej na {{feet, number}} ft albo omiń wysoki teren.",
     "source": "Wysokości:",
     "failed": "Nie udało się wczytać terenu wzdłuż etapu."
   },

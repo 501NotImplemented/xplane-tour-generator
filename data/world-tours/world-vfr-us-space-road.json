@@ -1,0 +1,302 @@
+{
+  "id": "world-vfr-us-space-road",
+  "countries": ["US"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": false,
+  "title": {
+    "en": "US Space Road: Huntsville, Stennis, Houston and the Cape",
+    "uk": "Космічна дорога США: Гантсвілл, Стенніс, Г'юстон і мис Канаверал"
+  },
+  "summary": {
+    "en": "Ten turboprop legs from Huntsville to Titusville on the trail of the Apollo moon rocket: the Saturn V in Huntsville, Key Field, the Stennis test site, the Johnson Space Center and Ellington Field, then the Gulf coast past Michoud, Mobile and Pensacola and the Big Bend of Florida to Cape Canaveral.",
+    "uk": "Десять етапів для турбогвинтового літака від Гантсвілла до Тайтусвілла слідами місячної ракети «Аполлона»: «Сатурн V» у Гантсвіллі, Кі-Філд, випробувальний центр Стенніс, Космічний центр імені Джонсона й Еллінгтон-Філд, а тоді узбережжя Мексиканської затоки повз Мішу, Мобіл і Пенсаколу та Велику Затоку Флориди до мису Канаверал."
+  },
+  "story": {
+    "en": "The Saturn V that carried Apollo crews to the Moon came together across the American South. Its design was led at the Marshall Space Flight Center in Huntsville, Alabama, formed in 1960 out of Redstone Arsenal with Wernher von Braun as its first director. Its first stages were built at the Michoud Assembly Facility in New Orleans and went by water to the Mississippi Test Facility, today's Stennis Space Center, to be fired on the test stands. The flights were controlled from the Manned Spacecraft Center in Houston, renamed the Lyndon B. Johnson Space Center in February 1973, and the rockets were stacked and launched at Cape Canaveral in Florida.\n\nThis tour links those places in ten turboprop legs of up to 190 NM. It starts at Huntsville, where a Saturn V test vehicle hangs in the Davidson Center of the U.S. Space & Rocket Center, and runs south-west to Meridian, then to Stennis by the Pearl River. It crosses Louisiana by Lake Pontchartrain, Baton Rouge and the Atchafalaya swamp to Lafayette and Houston, where it lands at Ellington Field beside the Johnson Space Center. The way back east follows the Gulf of Mexico: the marsh coast of Louisiana, Houma, Michoud, the Mississippi coast, Mobile, Pensacola, the beaches of the Florida Panhandle and the quiet Big Bend. Last it crosses the peninsula to Titusville, across the Indian River from the Vehicle Assembly Building and Launch Complex 39A, where Apollo 11 lifted off on 16 July 1969.\n\nAviation history lies along the way: Key Field at Meridian, named after two brothers who stayed aloft over the town for more than 27 days in 1935; Ellington Field, an Army flying field since 1917; the former Navy airship base at Houma; Brookley Field at Mobile; and the National Naval Aviation Museum at Pensacola.\n\nThe route keeps out of the Class B cores of New Orleans, Houston and Orlando and out of the restricted areas over Redstone Arsenal, Stennis, Eglin, Tyndall and Cape Canaveral. Summer brings afternoon thunderstorms, and June to November is the hurricane season.",
+    "uk": "«Сатурн V», що ніс екіпажі «Аполлонів» до Місяця, складали по всьому півдню США. Його розробку очолював Центр космічних польотів імені Маршалла в Гантсвіллі, штат Алабама, створений 1960 року на базі арсеналу Редстоун; першим директором центру був Вернер фон Браун. Перші ступені ракети будували на заводі Мішу в Новому Орлеані й доставляли водою до Міссісіпського випробувального полігону — нинішнього Космічного центру імені Стенніса, — де їх випробовували вогнем на стендах. Польотами керували з Центру пілотованих космічних кораблів у Г'юстоні, у лютому 1973 року перейменованого на Космічний центр імені Ліндона Джонсона, а збирали й запускали ракети на мисі Канаверал у Флориді.\n\nЦей тур поєднує ці місця десятьма етапами для турбогвинтового літака, кожен до 190 морських миль. Він починається в Гантсвіллі, де в Центрі Девідсона Космічно-ракетного центру США висить випробувальний «Сатурн V», і йде на південний захід до Меридіана, а тоді до Стенніса над річкою Перл. Далі маршрут перетинає Луїзіану повз озеро Пончартрейн, Батон-Руж і болота Атчафалаї до Лафаєтта й Г'юстона, де сідає на Еллінгтон-Філд поруч із Космічним центром імені Джонсона. Зворотний шлях на схід іде вздовж Мексиканської затоки: болотисте узбережжя Луїзіани, Гоума, Мішу, узбережжя Міссісіпі, Мобіл, Пенсакола, пляжі Флоридського виступу й тиха Велика Затока. Наостанок маршрут перетинає півострів до Тайтусвілла, навпроти якого за річкою Індіан-Ривер стоять Будівля вертикального складання й стартовий комплекс 39A, звідки 16 липня 1969 року злетів «Аполлон-11».\n\nДорогою трапляється й історія авіації: Кі-Філд у Меридіані, названий на честь двох братів, які 1935 року понад 27 діб не приземлялися над містом; Еллінгтон-Філд, армійський льотний аеродром із 1917 року; колишня база дирижаблів флоту в Гоумі; Бруклі-Філд у Мобілі й Національний музей морської авіації в Пенсаколі.\n\nМаршрут оминає ядра просторів класу B Нового Орлеана, Г'юстона й Орландо та зони обмежень над арсеналом Редстоун, Стеннісом, Еглином, Тіндаллом і мисом Канаверал. Улітку по обіді бувають грози, а з червня по листопад триває сезон ураганів."
+  },
+  "legs": [
+    {
+      "from": "KMDQ",
+      "to": "KMEI",
+      "via": [
+        {
+          "name": { "en": "U.S. Space & Rocket Center", "uk": "Космічно-ракетний центр США" },
+          "lat": 34.71139,
+          "lon": -86.65417
+        },
+        {
+          "name": { "en": "Decatur and the Tennessee River", "uk": "Декейтер і річка Теннессі" },
+          "lat": 34.6059,
+          "lon": -86.9833
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Huntsville, the Saturn V and Key Field.** Huntsville Executive lies north of the city. Head south to the U.S. Space & Rocket Center on the northern edge of Redstone Arsenal: its full-scale upright Saturn V replica, put up in 1999, can be seen from far around, and the Saturn V Dynamic Test Vehicle hangs inside the Davidson Center. South of it, inside the arsenal, lie the Marshall Space Flight Center and its old test stands, where Wernher von Braun's team designed the rocket and fired its first stage. The route turns west along the arsenal's northern edge to Decatur on the Tennessee River, then runs south-west over the farmland and pine woods of western Alabama and eastern Mississippi to Meridian. Key Field is named after Al and Fred Key, who flew over Meridian from 4 June to 1 July 1935 and stayed in the air for more than 27 days.\n\n*Navigation:* call Huntsville Approach: the Class C airspace of Huntsville International covers the city. Stay north and west of restricted area R-2104 over Redstone Arsenal and pass the Space & Rocket Center at 3,000 ft or as cleared, then climb to 6,500 ft for the long leg; Birmingham stays well east of the line. Naval Air Station Meridian, with busy jet training, lies 14 NM north-east of Key Field. Key Field has a tower and a 3,056 m paved runway.",
+        "uk": "**Етап 1 — Гантсвілл, «Сатурн V» і Кі-Філд.** Аеропорт Huntsville Executive лежить на північ від міста. Ідіть на південь до Космічно-ракетного центру США на північному краю арсеналу Редстоун: повнорозмірну вертикальну копію «Сатурна V», поставлену 1999 року, видно здалеку, а в Центрі Девідсона висить випробувальний «Сатурн V» для динамічних тестів. Південніше, усередині арсеналу, лежать Центр космічних польотів імені Маршалла та його старі стенди, де команда Вернера фон Брауна проєктувала ракету й випробовувала її перший ступінь. Маршрут повертає на захід уздовж північного краю арсеналу до Декейтера на річці Теннессі, а тоді йде на південний захід над полями й сосновими лісами західної Алабами та східного Міссісіпі до Меридіана. Кі-Філд названо на честь Ела й Фреда Кі, які з 4 червня по 1 липня 1935 року літали над Меридіаном і пробули в повітрі понад 27 діб.\n\n*Навігація:* викличте Huntsville Approach: простір класу C міжнародного аеропорту Гантсвілл накриває місто. Тримайтеся на північ і захід від зони обмежень R-2104 над арсеналом Редстоун і пройдіть Космічно-ракетний центр на 3000 футах або як дозволять, тоді наберіть 6500 футів для довгого етапу; Бірмінгем лишається далеко на схід від лінії. Військово-морська авіабаза Меридіан з інтенсивним навчанням на реактивних літаках лежить за 14 миль на північний схід від Кі-Філд. На Кі-Філд є вежа й асфальтова смуга 3056 м."
+      }
+    },
+    {
+      "from": "KMEI",
+      "to": "KHSA",
+      "via": [
+        {
+          "name": { "en": "Hattiesburg", "uk": "Гаттісберг" },
+          "lat": 31.3271,
+          "lon": -89.2903
+        },
+        {
+          "name": {
+            "en": "De Soto National Forest near Wiggins",
+            "uk": "Національний ліс Де-Сото біля Віґгінса"
+          },
+          "lat": 30.858,
+          "lon": -89.135
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Piney Woods to Stennis.** South of Meridian the route crosses the Piney Woods of southern Mississippi to Hattiesburg, a railroad and university town, then the long pine forests of the De Soto National Forest around Wiggins. Ahead the land flattens towards the Gulf coast. Stennis International lies north of Bay St. Louis; about 8 NM to the west, beyond the woods, rise the tall test stands of NASA's Stennis Space Center. NASA announced the site in 1961 as the Mississippi Test Facility and fired Saturn V first and second stages here; later the Space Shuttle main engines and, since 2015, RS-25 engines for the Space Launch System were tested on the same stands. A large acoustic buffer zone of forest surrounds them. The INFINITY Science Center, NASA's visitor centre near the Pearl River, shows a Saturn V first stage built for Apollo that never flew.\n\n*Navigation:* 5,500 ft over level, wooded land. Restricted area R-4403 covers the Stennis test complex and the land around it: approach Stennis International from the north-east and do not drift west of the field. Gulfport and Keesler AFB lie about 20 NM east along the coast. Stennis International has a 2,598 m paved runway.",
+        "uk": "**Етап 2 — Соснові ліси до Стенніса.** На південь від Меридіана маршрут перетинає соснові ліси південного Міссісіпі до Гаттісберга, залізничного й університетського міста, а тоді довгі соснові масиви Національного лісу Де-Сото довкола Віґгінса. Попереду земля вирівнюється до узбережжя Мексиканської затоки. Аеропорт Stennis International лежить на північ від Бей-Сент-Луїса; приблизно за 8 миль на захід, за лісом, здіймаються високі стенди Космічного центру NASA імені Стенніса. NASA оголосило про цей полігон 1961 року як про Міссісіпський випробувальний полігон і випробовувало тут вогнем перший і другий ступені «Сатурна V»; пізніше на тих самих стендах випробовували головні двигуни «Спейс Шаттла», а з 2015 року — двигуни RS-25 для ракети SLS. Стенди оточує велика лісова акустична буферна зона. Науковий центр INFINITY, візит-центр NASA біля річки Перл, показує перший ступінь «Сатурна V», збудований для «Аполлона», який так і не полетів.\n\n*Навігація:* 5500 футів над рівною лісистою місцевістю. Зона обмежень R-4403 накриває випробувальний комплекс Стенніса й землі довкола нього: заходьте на Stennis International з північного сходу й не зносьтеся на захід від аеродрому. Галфпорт і авіабаза Кіслер лежать приблизно за 20 миль на схід уздовж узбережжя. На Stennis International асфальтова смуга 2598 м."
+      }
+    },
+    {
+      "from": "KHSA",
+      "to": "KLFT",
+      "via": [
+        {
+          "name": { "en": "Mandeville, Lake Pontchartrain", "uk": "Мандевіль, озеро Пончартрейн" },
+          "lat": 30.355,
+          "lon": -90.09
+        },
+        {
+          "name": {
+            "en": "Louisiana State Capitol, Baton Rouge",
+            "uk": "Капітолій штату Луїзіана, Батон-Руж"
+          },
+          "lat": 30.4571,
+          "lon": -91.1874
+        },
+        {
+          "name": { "en": "Atchafalaya Basin", "uk": "Басейн Атчафалаї" },
+          "lat": 30.33,
+          "lon": -91.65
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Lake Pontchartrain, Baton Rouge and the Atchafalaya.** From the Pearl River the route follows the north shore of Lake Pontchartrain past Slidell to Mandeville, where the long Causeway bridge sets off south across the lake towards New Orleans. It continues west over farmland and woods to Baton Rouge on the Mississippi, the state capital, where the tall tower of the Louisiana State Capitol stands near the river among the docks and refineries of a busy river port. West of the river the land drops into the Atchafalaya Basin, a wide river swamp of cypress, bayous and lakes crossed by the long viaduct of Interstate 10, and beyond it the prairie of Acadiana leads to Lafayette, the centre of Cajun Louisiana.\n\n*Navigation:* 4,500 ft. Keep over the north shore of the lake: the Class B airspace of New Orleans covers the south shore and the city. Call Baton Rouge Approach before the river for its Class C airspace. Over the Atchafalaya there are few places to land. Lafayette Regional has a tower, Class C airspace and a 2,440 m paved runway.",
+        "uk": "**Етап 3 — Озеро Пончартрейн, Батон-Руж і Атчафалая.** Від річки Перл маршрут іде північним берегом озера Пончартрейн повз Слайделл до Мандевіля, звідки довгий міст Козвей тягнеться на південь через озеро до Нового Орлеана. Далі маршрут іде на захід над полями й лісами до Батон-Ружа на Міссісіпі — столиці штату, де висока вежа Капітолію штату Луїзіана стоїть біля річки серед причалів і нафтопереробних заводів жвавого річкового порту. На захід від річки земля спускається в басейн Атчафалаї — широке річкове болото з кипарисами, протоками й озерами, яке перетинає довгий віадук автостради I-10, а за ним прерії Акадіани ведуть до Лафаєтта, центру каджунської Луїзіани.\n\n*Навігація:* 4500 футів. Тримайтеся над північним берегом озера: простір класу B Нового Орлеана накриває південний берег і місто. Перед річкою викличте Baton Rouge Approach для проходу простору класу C. Над Атчафалаєю майже немає де сісти. Регіональний аеропорт Лафаєтта має вежу, простір класу C і асфальтову смугу 2440 м."
+      }
+    },
+    {
+      "from": "KLFT",
+      "to": "KEFD",
+      "via": [
+        {
+          "name": { "en": "Lake Charles", "uk": "Лейк-Чарлз" },
+          "lat": 30.226,
+          "lon": -93.217
+        },
+        {
+          "name": { "en": "Beaumont and the Neches River", "uk": "Бомонт і річка Нечес" },
+          "lat": 30.08,
+          "lon": -94.1
+        },
+        {
+          "name": { "en": "Baytown, Galveston Bay", "uk": "Бейтаун, затока Галвестон" },
+          "lat": 29.73,
+          "lon": -94.98
+        },
+        {
+          "name": { "en": "Johnson Space Center", "uk": "Космічний центр імені Джонсона" },
+          "lat": 29.55833,
+          "lon": -95.08889
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Lake Charles, Beaumont and the Johnson Space Center.** West of Lafayette the route crosses rice fields and prairie to Lake Charles, then the Sabine River into Texas and the port city of Beaumont on the Neches. It continues south-west over marsh, canals and refineries to Baytown on Galveston Bay and along the bay shore to Clear Lake, where the buildings of NASA's Johnson Space Center spread out beside the water. The centre opened here in 1963 as the Manned Spacecraft Center; Mission Control has worked in its Building 30 since Gemini 4 in 1965, and a Saturn V lies in Rocket Park. Ellington Field, a few miles north-west, was founded in 1917 as an Army flying field and is now home to NASA's T-38 jets, flown by astronauts to keep their skills, and to its WB-57 research aircraft.\n\n*Navigation:* 5,500 ft to Beaumont, then descend below the shelves of the Houston Class B airspace over Galveston Bay or ask Houston Approach for a clearance; the Class B cores around Bush Intercontinental and Hobby lie north and north-west, so do not enter them. Ellington has a tower and a 2,752 m paved runway; expect military and NASA jet traffic.",
+        "uk": "**Етап 4 — Лейк-Чарлз, Бомонт і Космічний центр імені Джонсона.** На захід від Лафаєтта маршрут перетинає рисові поля й прерії до Лейк-Чарлза, а тоді річку Сабін — уже в Техасі — і портове місто Бомонт на річці Нечес. Далі він іде на південний захід над болотами, каналами й нафтопереробними заводами до Бейтауна на затоці Галвестон і вздовж берега затоки до озера Клір-Лейк, де біля води розкинулися будівлі Космічного центру NASA імені Джонсона. Центр відкрився тут 1963 року як Центр пілотованих космічних кораблів; Центр управління польотами працює в його будівлі 30 від польоту «Джеміні-4» 1965 року, а в Ракетному парку лежить «Сатурн V». Еллінгтон-Філд за кілька миль на північний захід заснували 1917 року як армійський льотний аеродром; тепер тут базуються реактивні T-38 NASA, на яких астронавти підтримують льотні навички, і дослідницькі літаки WB-57.\n\n*Навігація:* до Бомонта 5500 футів, тоді знижуйтеся під полиці простору класу B Г'юстона над затокою Галвестон або попросіть дозвіл у Houston Approach; ядра класу B довкола аеропортів Буша й Гобі лежать на півночі й північному заході — не заходьте в них. На Еллінгтоні є вежа й асфальтова смуга 2752 м; чекайте військових і реактивних літаків NASA."
+      }
+    },
+    {
+      "from": "KEFD",
+      "to": "0R3",
+      "via": [
+        {
+          "name": { "en": "Galveston and its seawall", "uk": "Галвестон і його морська стіна" },
+          "lat": 29.3,
+          "lon": -94.79
+        },
+        {
+          "name": { "en": "Bolivar Peninsula", "uk": "Півострів Болівар" },
+          "lat": 29.4,
+          "lon": -94.73
+        },
+        {
+          "name": { "en": "Sabine Pass", "uk": "Протока Сабін-Пасс" },
+          "lat": 29.73,
+          "lon": -93.87
+        },
+        {
+          "name": { "en": "Cameron", "uk": "Камерон" },
+          "lat": 29.78,
+          "lon": -93.33
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Galveston and the Chenier coast.** The way back east begins over Galveston Bay to Galveston, an island city of old streets protected by a seawall about 10 miles long, begun in 1902 after the hurricane of 1900. Across the ship channel the Bolivar Peninsula carries a line of beach houses along the Gulf. Beyond it the coast runs almost straight to Sabine Pass at the mouth of the Sabine River, the border with Louisiana, and on along the Chenier Plain, a land of marsh and low ridges of old beach where live oaks grow, past the small port town of Cameron. The last part turns north-east over marsh and rice fields to Abbeville on the Vermilion River.\n\n*Navigation:* stay below the Houston Class B shelves until past Galveston (Scholes International, Class D), then cruise 2,500–4,500 ft along the beach. There are few airports and few roads for 100 NM; carry life jackets on this low coast. Watch for helicopter traffic to the offshore oil platforms. Abbeville has a 1,530 m paved runway and no tower.",
+        "uk": "**Етап 5 — Галвестон і узбережжя Шеньєр.** Зворотний шлях на схід починається над затокою Галвестон до Галвестона — острівного міста зі старими вулицями, яке захищає морська стіна завдовжки близько 16 км, зведена від 1902 року після урагану 1900 року. За судноплавним каналом півострів Болівар тягнеться вздовж затоки низкою пляжних будинків. Далі узбережжя йде майже прямо до протоки Сабін-Пасс у гирлі річки Сабін, на кордоні з Луїзіаною, і далі рівниною Шеньєр — краєм боліт і низьких пасом давніх пляжів, на яких ростуть віргінські дуби, — повз невелике портове містечко Камерон. Останній відрізок повертає на північний схід над болотами й рисовими полями до Еббівілла на річці Вермільйон.\n\n*Навігація:* до Галвестона (аеропорт Scholes, клас D) тримайтеся під полицями простору класу B Г'юстона, далі 2500–4500 футів уздовж пляжу. На 100 миль тут мало аеродромів і доріг; на цьому низькому узбережжі майте рятувальні жилети. Пильнуйте гелікоптери, що літають до морських нафтових платформ. В Еббівіллі асфальтова смуга 1530 м, вежі немає."
+      }
+    },
+    {
+      "from": "0R3",
+      "to": "KHUM",
+      "via": [
+        {
+          "name": {
+            "en": "Morgan City and the Atchafalaya River",
+            "uk": "Морган-Сіті й річка Атчафалая"
+          },
+          "lat": 29.69,
+          "lon": -91.2
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Morgan City and the bayous to Houma.** East of Abbeville the route passes south of New Iberia over sugarcane fields and the edge of the marsh to Morgan City, where the Atchafalaya River reaches the coast. The town is a base of the offshore oil and gas industry, and its shipyards and supply boats line the river. Beyond it bayous, canals and small towns strung along the waterways lead to Houma. Houma–Terrebonne Airport opened on 1 May 1943 as Naval Air Station Houma, a base for the Navy's airships during the Second World War, and closed as a naval station in 1947.\n\n*Navigation:* 3,500 ft; from Morgan City follow US Highway 90 east to Houma. Expect many helicopters on low-level routes to the platforms around both towns, and few fields to land on over the marsh south of the line. Houma–Terrebonne has a tower and a 1,985 m paved runway.",
+        "uk": "**Етап 6 — Морган-Сіті й протоки до Гоуми.** На схід від Еббівілла маршрут минає Нью-Айберію з півдня, над полями цукрової тростини й краєм боліт, до Морган-Сіті, де річка Атчафалая виходить до моря. Містечко — база морської нафтогазової галузі, і його верфі та судна постачання тягнуться вздовж річки. Далі протоки, канали й невеликі містечка, нанизані на водні шляхи, ведуть до Гоуми. Аеропорт Гоума-Терребонн відкрився 1 травня 1943 року як військово-морська авіабаза Гоума — база дирижаблів флоту під час Другої світової війни — і як військова база закрився 1947 року.\n\n*Навігація:* 3500 футів; від Морган-Сіті йдіть уздовж шосе US 90 на схід до Гоуми. Чекайте багатьох гелікоптерів на низьких маршрутах до платформ довкола обох містечок; над болотами на південь від лінії сісти майже ніде. В аеропорту Гоума-Терребонн є вежа й асфальтова смуга 1985 м."
+      }
+    },
+    {
+      "from": "KHUM",
+      "to": "KBFM",
+      "via": [
+        {
+          "name": { "en": "Michoud Assembly Facility", "uk": "Складальний завод Мішу" },
+          "lat": 30.025,
+          "lon": -89.915
+        },
+        {
+          "name": { "en": "Biloxi Lighthouse", "uk": "Маяк Білоксі" },
+          "lat": 30.3947,
+          "lon": -88.9017
+        },
+        {
+          "name": {
+            "en": "USS Alabama, Battleship Memorial Park",
+            "uk": "Лінкор «Алабама», Меморіальний парк"
+          },
+          "lat": 30.6817,
+          "lon": -88.0144
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Michoud, the Mississippi coast and Mobile Bay.** North-east of Houma the route crosses the Mississippi below New Orleans and the eastern edge of the city to the Michoud Assembly Facility, whose main building covers about 43 acres under one roof. Chrysler and then Boeing built the first stages of the Saturn IB and Saturn V here, Martin Marietta built 136 Space Shuttle external tanks, and Boeing builds the core stage of the Space Launch System, which leaves by barge from the factory's own dock. The route then follows the coast east, as the barges did, along the Mississippi Sound to Biloxi, whose white cast-iron lighthouse stands in the middle of the beach road. At Mobile Bay the battleship USS Alabama, a museum ship since 1965, lies beside the causeway. Mobile Downtown Airport is the former Brookley Air Force Base, closed in 1969; Airbus now builds A320-family airliners there.\n\n*Navigation:* Michoud and eastern New Orleans lie under the Class B airspace of New Orleans: stay below its floor or ask New Orleans Approach. Lakefront Airport (Class D) is just to the west. Then 3,500 ft along the coast past Gulfport and Keesler AFB. Mobile has Class C airspace; Mobile Downtown has a tower and a 2,934 m paved runway.",
+        "uk": "**Етап 7 — Мішу, узбережжя Міссісіпі й затока Мобіл.** На північний схід від Гоуми маршрут перетинає Міссісіпі нижче Нового Орлеана й східний край міста до складального заводу Мішу, головний корпус якого займає під одним дахом близько 17 гектарів. Chrysler, а згодом Boeing будували тут перші ступені «Сатурна IB» і «Сатурна V», Martin Marietta — 136 зовнішніх паливних баків «Спейс Шаттла», а Boeing будує центральний ступінь ракети SLS, який вирушає баржею від власного причалу заводу. Далі маршрут іде на схід уздовж узбережжя, як колись баржі, протокою Міссісіпі-Саунд до Білоксі, де посеред набережної стоїть білий чавунний маяк. У затоці Мобіл біля дамби стоїть лінкор «Алабама», музейний корабель із 1965 року. Аеропорт Mobile Downtown — колишня авіабаза Бруклі, закрита 1969 року; тепер Airbus збирає тут літаки родини A320.\n\n*Навігація:* Мішу й східний Новий Орлеан лежать під простором класу B Нового Орлеана: тримайтеся нижче його нижньої межі або викличте New Orleans Approach. Аеропорт Лейкфронт (клас D) — одразу на захід. Далі 3500 футів уздовж узбережжя повз Галфпорт і авіабазу Кіслер. Мобіл має простір класу C; в аеропорту Mobile Downtown є вежа й асфальтова смуга 2934 м."
+      }
+    },
+    {
+      "from": "KBFM",
+      "to": "KAAF",
+      "via": [
+        {
+          "name": {
+            "en": "National Naval Aviation Museum, NAS Pensacola",
+            "uk": "Національний музей морської авіації, авіабаза Пенсакола"
+          },
+          "lat": 30.34958,
+          "lon": -87.30358
+        },
+        {
+          "name": { "en": "Destin", "uk": "Дестін" },
+          "lat": 30.393,
+          "lon": -86.495
+        },
+        {
+          "name": { "en": "St. Andrew Bay, Panama City", "uk": "Затока Сент-Ендрю, Панама-Сіті" },
+          "lat": 30.17,
+          "lon": -85.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 8 — Pensacola and the Emerald Coast.** From Mobile the route crosses the head of Perdido Bay to Naval Air Station Pensacola, home of the National Naval Aviation Museum, founded in 1962, with its collection of Navy, Marine Corps and Coast Guard aircraft; on many mornings the Blue Angels practise over the station and can be watched from the museum. East of Pensacola the barrier islands run along the coast with white sand beaches past Fort Walton Beach to Destin. Inland lies Eglin Air Force Base, whose auxiliary fields the Doolittle Raiders used to train for their raid on Japan in 1942. The coast continues past Panama City and St. Andrew Bay, with Tyndall Air Force Base on its peninsula, to Apalachicola, an old port town at the mouth of the Apalachicola River.\n\n*Navigation:* call Pensacola Approach for its Class C airspace and expect heavy Navy training traffic around Pensacola and Whiting Field. Restricted areas of Eglin and Tyndall cover large parts of the land and the water along this coast: check their status and talk to Eglin and Tyndall Approach before flying the beach at 3,500 ft. Apalachicola Regional has a 1,655 m paved runway and no tower.",
+        "uk": "**Етап 8 — Пенсакола й Смарагдове узбережжя.** Від Мобіла маршрут перетинає верхів'я затоки Пердідо до військово-морської авіабази Пенсакола, де розташований Національний музей морської авіації, заснований 1962 року, з колекцією літаків флоту, морської піхоти й берегової охорони; багатьма ранками над базою тренуються «Блакитні ангели», і за ними можна спостерігати з музею. На схід від Пенсаколи вздовж узбережжя тягнуться бар'єрні острови з білими піщаними пляжами повз Форт-Волтон-Біч до Дестіна. У глибині суходолу лежить авіабаза Еглин, на допоміжних аеродромах якої 1942 року готувалися до нальоту на Японію «рейдери Дуліттла». Далі узбережжя йде повз Панама-Сіті й затоку Сент-Ендрю з авіабазою Тіндалл на її півострові до Апалачиколи — старого портового містечка в гирлі однойменної річки.\n\n*Навігація:* викличте Pensacola Approach для проходу простору класу C і чекайте інтенсивного навчального руху флоту довкола Пенсаколи та Вайтинг-Філд. Зони обмежень Еглина й Тіндалла накривають значну частину суходолу й моря вздовж цього узбережжя: перевірте їхній статус і зв'яжіться з Eglin та Tyndall Approach, перш ніж летіти над пляжем на 3500 футах. Регіональний аеропорт Апалачиколи має асфальтову смугу 1655 м і не має вежі."
+      }
+    },
+    {
+      "from": "KAAF",
+      "to": "KCGC",
+      "via": [
+        {
+          "name": { "en": "St. Marks Lighthouse", "uk": "Маяк Сент-Маркс" },
+          "lat": 30.07194,
+          "lon": -84.18
+        },
+        {
+          "name": { "en": "Steinhatchee", "uk": "Стейнгатчі" },
+          "lat": 29.67,
+          "lon": -83.39
+        },
+        {
+          "name": { "en": "Cedar Key", "uk": "Сідар-Кі" },
+          "lat": 29.135,
+          "lon": -83.035
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 9 — The Big Bend: St. Marks and Cedar Key.** East of Apalachicola the route follows the coast past Carrabelle and over the edge of Apalachee Bay to the St. Marks Lighthouse, whose present tower was built in 1842 and stands in the St. Marks National Wildlife Refuge. From here the coast bends south. The Big Bend has no resort towns, only salt marsh, pine flatwoods and tidal creeks, with small fishing villages such as Steinhatchee at the river mouths. Cedar Key, an island town at the end of a long causeway, lies among many small islands in the shallow Gulf; from there the route follows the coast south-east to Crystal River.\n\n*Navigation:* 3,500 ft along the coast; keep south of the Class C airspace of Tallahassee. Part of the leg is over the water of Apalachee Bay, so wear life jackets. There are few airports between Apalachicola and Cedar Key; plan your fuel before you leave. Crystal River has a 1,390 m paved runway and no tower.",
+        "uk": "**Етап 9 — Велика Затока: Сент-Маркс і Сідар-Кі.** На схід від Апалачиколи маршрут іде вздовж узбережжя повз Карабелл і над краєм затоки Апалачі до маяка Сент-Маркс, нинішню вежу якого збудували 1842 року; він стоїть у національному заповіднику дикої природи Сент-Маркс. Звідси узбережжя повертає на південь. У Великій Затоці немає курортів — лише солоні марші, соснові рівнини й припливні протоки з невеликими рибальськими селищами в гирлах річок, як-от Стейнгатчі. Сідар-Кі — острівне містечко в кінці довгої дамби серед багатьох острівців на мілководді затоки; звідти маршрут іде вздовж узбережжя на південний схід до Кристал-Ривер.\n\n*Навігація:* 3500 футів уздовж узбережжя; тримайтеся на південь від простору класу C Таллахассі. Частина етапу проходить над водою затоки Апалачі, тож майте рятувальні жилети. Між Апалачиколою й Сідар-Кі мало аеродромів — сплануйте пальне ще до вильоту. У Кристал-Ривер асфальтова смуга 1390 м, вежі немає."
+      }
+    },
+    {
+      "from": "KCGC",
+      "to": "KTIX",
+      "via": [
+        {
+          "name": { "en": "Ocala", "uk": "Окала" },
+          "lat": 29.187,
+          "lon": -82.14
+        },
+        {
+          "name": { "en": "DeLand and the St. Johns River", "uk": "Деленд і річка Сент-Джонс" },
+          "lat": 29.028,
+          "lon": -81.303
+        },
+        {
+          "name": {
+            "en": "Indian River at Titusville",
+            "uk": "Річка Індіан-Ривер біля Тайтусвілла"
+          },
+          "lat": 28.62,
+          "lon": -80.8
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 10 — Across Florida to Cape Canaveral.** From Crystal River the route crosses the centre of the peninsula: the horse farms around Ocala, then woods, lakes and springs to the St. Johns River at DeLand. At Titusville the Indian River opens ahead, and across it on Merritt Island stands the Vehicle Assembly Building of the Kennedy Space Center, completed in 1966 and 160 m tall, with the launch pads on the coast beyond. From Launch Complex 39A the first Saturn V, Apollo 4, lifted off on 9 November 1967 and Apollo 11 on 16 July 1969, and 82 Space Shuttle missions flew from it between 1981 and 2011; since 2014 SpaceX has launched from it. Space Coast Regional lies just south of Titusville, beside the river.\n\n*Navigation:* 4,500 ft. The Class B airspace of Orlando lies south of the line and the Class C airspace of Sanford just south of DeLand: stay north of them or call Orlando Approach. Restricted areas R-2932, R-2933 and R-2934 cover the Kennedy Space Center and Cape Canaveral east of the river, and launches close a much wider area by NOTAM, so check before you go and do not cross the river. Space Coast Regional has a tower and a 2,239 m paved runway.",
+        "uk": "**Етап 10 — Через Флориду до мису Канаверал.** Від Кристал-Ривер маршрут перетинає середину півострова: кінні ферми довкола Окали, далі ліси, озера й джерела до річки Сент-Джонс біля Деленда. У Тайтусвіллі попереду відкривається річка Індіан-Ривер, а за нею на острові Мерріт стоїть Будівля вертикального складання Космічного центру імені Кеннеді, завершена 1966 року, заввишки 160 м, а далі на узбережжі — стартові майданчики. Зі стартового комплексу 39A 9 листопада 1967 року злетів перший «Сатурн V» — «Аполлон-4», 16 липня 1969 року — «Аполлон-11», а з 1981 по 2011 рік звідти стартували 82 місії «Спейс Шаттла»; з 2014 року з нього запускає ракети SpaceX. Регіональний аеропорт Space Coast лежить одразу на південь від Тайтусвілла, біля річки.\n\n*Навігація:* 4500 футів. Простір класу B Орландо лежить на південь від лінії, а простір класу C Санфорда — одразу на південь від Деленда: тримайтеся на північ від них або викличте Orlando Approach. Зони обмежень R-2932, R-2933 і R-2934 накривають Космічний центр імені Кеннеді й мис Канаверал на схід від річки, а під час запусків NOTAM закриває значно ширшу зону — перевірте перед вильотом і не перетинайте річку. Регіональний аеропорт Space Coast має вежу й асфальтову смугу 2239 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Space_%26_Rocket_Center",
+    "https://en.wikipedia.org/wiki/Marshall_Space_Flight_Center",
+    "https://regulations.justia.com/regulations/fedreg/2011/11/08/2011-28613.html",
+    "https://en.wikipedia.org/wiki/Meridian_Regional_Airport",
+    "https://en.wikipedia.org/wiki/Stennis_Space_Center",
+    "https://regulations.justia.com/regulations/fedreg/2016/03/29/2016-07055.html",
+    "https://www.nasa.gov/news-release/transport-of-saturn-v-rocket-stage-to-stennis-space-center-a-matter-of-real-history/",
+    "https://en.wikipedia.org/wiki/Johnson_Space_Center",
+    "https://www.nasa.gov/history/50-years-ago-the-manned-spacecraft-center-renamed-nasas-johnson-space-center",
+    "https://en.wikipedia.org/wiki/Ellington_Airport_(Texas)",
+    "https://en.wikipedia.org/wiki/Galveston_Seawall",
+    "https://en.wikipedia.org/wiki/Houma%E2%80%93Terrebonne_Airport",
+    "https://en.wikipedia.org/wiki/Michoud_Assembly_Facility",
+    "https://en.wikipedia.org/wiki/USS_Alabama_(BB-60)",
+    "https://en.wikipedia.org/wiki/Brookley_Air_Force_Base",
+    "https://en.wikipedia.org/wiki/National_Naval_Aviation_Museum",
+    "https://en.wikipedia.org/wiki/Eglin_Air_Force_Base",
+    "https://en.wikipedia.org/wiki/St._Marks_Light",
+    "https://en.wikipedia.org/wiki/Vehicle_Assembly_Building",
+    "https://en.wikipedia.org/wiki/Kennedy_Space_Center_Launch_Complex_39A",
+    "https://faa.gov/air_traffic/publications/atpubs/aip_html/part2_enr_section_5.1.html"
+  ]
+}

@@ -39,6 +39,39 @@ describe('tour library', () => {
     expect(await tours.remove(sampleTour().id, new Date())).toBe(false);
   });
 
+  it('changes a tour as it is now: writes in this process and in another are both kept', async () => {
+    const tours = await library();
+    await tours.create(sampleTour());
+    const id = sampleTour().id;
+    // Two changes at once in this process: the second waits for the first.
+    await Promise.all([
+      tours.modify(id, (tour) => ({ ...tour, name: 'Renamed' })),
+      tours.modify(id, (tour) => ({ ...tour, description: 'Described' })),
+    ]);
+    expect(await tours.get(id)).toMatchObject({ name: 'Renamed', description: 'Described' });
+
+    // Another process (the MCP server) writes the tour between the read and the write.
+    const file = path.join(directory, 'tours', `${id}.json`);
+    let runs = 0;
+    const changed = await tours.modify(id, async (tour) => {
+      runs += 1;
+      if (runs === 1) {
+        const saved = JSON.parse(await readFile(file, 'utf8')) as Record<string, unknown>;
+        await writeFile(file, JSON.stringify({ ...saved, favorite: true }));
+      }
+      return { ...tour, tags: ['kept'] };
+    });
+    expect(runs).toBe(2);
+    expect(changed).toMatchObject({ favorite: true, tags: ['kept'], name: 'Renamed' });
+    expect(await tours.get(id)).toMatchObject({ favorite: true, tags: ['kept'] });
+
+    // No change, and no such tour.
+    expect(await tours.modify(id, () => undefined)).toMatchObject({ tags: ['kept'] });
+    expect(await tours.modify('00000000-0000-4000-8000-000000000000', (tour) => tour)).toBe(
+      undefined,
+    );
+  });
+
   it('keeps the listing in step with changes made by itself and by others', async () => {
     const tours = await library();
     await tours.create(sampleTour());

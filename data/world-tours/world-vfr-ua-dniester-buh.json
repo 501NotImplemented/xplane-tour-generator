@@ -1,0 +1,194 @@
+{
+  "id": "world-vfr-ua-dniester-buh",
+  "countries": ["UA", "MD"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "The Dniester Canyon and the Granite Southern Buh",
+    "uk": "Дністровський каньйон і гранітне Побужжя"
+  },
+  "summary": {
+    "en": "Six legs from Ivano-Frankivsk to Voznesensk: down the Dniester canyon past Nyzhniv, the Rusyliv waterfalls and the Zalishchyky meander, over the Optymistychna cave to Kamianets-Podilskyi, past Bakota, Mohyliv-Podilskyi and the fortress of Soroca, then east to the granite canyons of the Hirskyi Tikych at Buky and the Southern Buh at Myhiia and Aktove.",
+    "uk": "Шість етапів від Івано-Франківська до Вознесенська: униз Дністровським каньйоном повз Нижнів, Русилівські водоспади й заліщицький меандр, над Оптимістичною печерою до Кам'янця-Подільського, повз Бакоту, Могилів-Подільський і Сороцьку фортецю, а далі на схід до гранітних каньйонів Гірського Тікичу в Буках і Південного Бугу біля Мигії та Актового."
+  },
+  "story": {
+    "en": "Between the Carpathians and the Black Sea two rivers have cut deep into the old rock of Ukraine. The Dniester winds across the Podolian plateau in a canyon of limestone and red sandstone, loop after loop, with orchards and villages on its terraces. Further east the Southern Buh and its tributaries cross the Ukrainian Crystalline Shield, where the water has worn granite more than a billion years old into rapids and narrow gorges. This tour follows both, from the edge of the mountains to the steppe.\n\nThe first leg leaves Ivano-Frankivsk, with old Halych a few miles to the north, and meets the Dniester at Nyzhniv, where the canyon begins. It passes the Rusyliv waterfalls, a stair of tufa cascades in a side ravine, and the great horseshoe meander around Zalishchyky. Under the fields of Korolivka lies the Optymistychna cave, more than 260 km of passages in gypsum, the longest known gypsum cave in the world. Kamianets-Podilskyi stands on its rock in a loop of the Smotrych.\n\nBelow Kamianets the Dniester widens into a reservoir that covered the village of Bakota in 1981; the cliffs of the Podilski Tovtry National Nature Park rise above the water. The route follows the river past Mohyliv-Podilskyi and the Moldovan bank to Mărculești, then returns to the river at Soroca, where a round stone fortress of the 1540s guards an old crossing opposite Yampil.\n\nThe last legs turn east across the farmland of Podillia. The Sofiyivka park in Uman, laid out in the 1790s among granite boulders, comes before the canyon of the Hirskyi Tikych at Buky. Then the Southern Buh breaks over the Myhiia rapids, and its tributary the Mertvovod runs through the granite walls of the Aktove canyon before the flight ends at Voznesensk. The tour stays well north of Mykolaiv.\n\nApril and May bring flowering steppe on the Tovtry; in autumn morning fog often fills the Dniester canyon.",
+    "uk": "Між Карпатами й Чорним морем дві річки глибоко врізалися в давні породи України. Дністер звивається Подільським плато в каньйоні з вапняку й червоного пісковику, петля за петлею, із садами й селами на терасах. Далі на схід Південний Буг і його притоки перетинають Український кристалічний щит, де вода перетворила граніт, старший за мільярд років, на пороги й вузькі ущелини. Цей тур іде вздовж обох, від краю гір до степу.\n\nПерший етап вилітає з Івано-Франківська, за кілька миль на північ лишається давній Галич, і виходить до Дністра біля Нижнева, де починається каньйон. Він минає Русилівські водоспади — сходи туфових каскадів у бічному яру — і велику підковоподібну петлю річки довкола Заліщиків. Під полями Королівки лежить Оптимістична печера: понад 260 км ходів у гіпсі, найдовша відома гіпсова печера у світі. Кам'янець-Подільський стоїть на скелі в петлі Смотрича.\n\nНижче Кам'янця Дністер розливається водосховищем, яке 1981 року затопило село Бакота; над водою здіймаються кручі Національного природного парку «Подільські Товтри». Маршрут іде вздовж річки повз Могилів-Подільський і молдовський берег до Маркулешт, а тоді повертається до Дністра в Сороках, де кругла кам'яна фортеця 1540-х років стереже давню переправу навпроти Ямполя.\n\nОстанні етапи повертають на схід над полями Поділля. Перед каньйоном Гірського Тікичу в Буках — парк «Софіївка» в Умані, закладений у 1790-х роках серед гранітних брил. Далі Південний Буг перекочується Мигійськими порогами, а його притока Мертвовод тече між гранітними стінами Актовського каньйону, перш ніж політ закінчується у Вознесенську. Тур тримається далеко на північ від Миколаєва.\n\nУ квітні й травні на Товтрах квітне степ; восени зранку Дністровський каньйон часто заповнює туман."
+  },
+  "legs": [
+    {
+      "from": "UKLI",
+      "to": "XUK001M",
+      "via": [
+        {
+          "name": {
+            "en": "Dniester canyon at Nyzhniv",
+            "uk": "Дністровський каньйон біля Нижнева"
+          },
+          "lat": 48.95,
+          "lon": 25.1
+        },
+        {
+          "name": { "en": "Rusyliv waterfalls", "uk": "Русилівські водоспади" },
+          "lat": 48.9522,
+          "lon": 25.3978
+        },
+        {
+          "name": {
+            "en": "Dniester meander at Zalishchyky",
+            "uk": "Меандр Дністра біля Заліщиків"
+          },
+          "lat": 48.645,
+          "lon": 25.735
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Nyzhniv, the Rusyliv waterfalls and Zalishchyky.** Out of Ivano-Frankivsk the route heads east over farmland, with old Halych, capital of the medieval Galician principality, a few miles to the north. At Nyzhniv the Dniester enters its canyon, cut deep into the Podolian plateau, and the valley protected as the Dniester Canyon National Nature Park since 2010 winds east in tight loops. In a side ravine near the village of Rusyliv a small stream falls over some fifteen tufa cascades, the highest about 12 m, before joining the Strypa near its mouth. Further downstream the Dniester swings around Zalishchyky in a horseshoe meander; the town, sheltered by the cliffs, was a popular resort between the wars.\n\n*Navigation:* fly east from Ivano-Frankivsk at 2,500 ft to the Dniester at Nyzhniv, then follow the canyon downstream, keeping above its rim and 1,500 ft above the villages. Pass the Rusyliv ravine and circle the Zalishchyky meander, then turn south-east to Shypyntsi. Shypyntsi has a 550 m grass runway; check the wind, the strip is short.",
+        "uk": "**Етап 1 — Нижнів, Русилівські водоспади й Заліщики.** Після вильоту з Івано-Франківська маршрут іде на схід над полями, за кілька миль на північ лишається давній Галич, столиця середньовічного Галицького князівства. Біля Нижнева Дністер входить у каньйон, глибоко врізаний у Подільське плато, і долина, яку з 2010 року охороняє Національний природний парк «Дністровський каньйон», тугими петлями звивається на схід. У бічному яру біля села Русилів невеликий потік спадає приблизно п'ятнадцятьма туфовими каскадами, найвищий близько 12 м, і впадає у Стрипу біля її гирла. Нижче за течією Дністер підковою огинає Заліщики; захищене кручами місто між війнами було популярним курортом.\n\n*Навігація:* від Івано-Франківська на схід на 2500 футах до Дністра біля Нижнева, далі вниз каньйоном, тримаючись над його краєм і не нижче 1500 футів над селами. Минайте Русилівський яр і зробіть коло над заліщицьким меандром, тоді на південний схід до Шипинців. У Шипинцях ґрунтова смуга 550 м; зважайте на вітер, смуга коротка."
+      }
+    },
+    {
+      "from": "XUK001M",
+      "to": "XUK001Q",
+      "via": [
+        {
+          "name": { "en": "Optymistychna Cave, Korolivka", "uk": "Печера Оптимістична, Королівка" },
+          "lat": 48.7353,
+          "lon": 25.9764
+        },
+        {
+          "name": { "en": "Kamianets-Podilskyi Fortress", "uk": "Кам'янець-Подільська фортеця" },
+          "lat": 48.6733,
+          "lon": 26.5625,
+          "q": "Q2375603"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — The Optymistychna cave and Kamianets-Podilskyi.** North-east of Shypyntsi the route crosses the Dniester onto the plateau of Ternopil oblast. South-west of the village of Korolivka a small entrance among the fields leads into the Optymistychna cave, a labyrinth in a layer of gypsum some 60 to 80 m underground. More than 260 km of its passages have been mapped, and it is the longest gypsum cave known in the world. Nothing of it shows from the air but the village and the farmland above. The route then turns east over the Zbruch to Kamianets-Podilskyi, where the old town stands on a rocky island in a deep loop of the Smotrych, joined to the fortress by a bridge over the canyon.\n\n*Navigation:* fly north-east from Shypyntsi at 2,500 ft to Korolivka, then east across the Zbruch valley to Kamianets-Podilskyi; keep 1,500 ft above the old town and fortress. Kamianets-Podilskyi airfield, north-east of the city, has a 672 m grass runway.",
+        "uk": "**Етап 2 — Печера Оптимістична й Кам'янець-Подільський.** На північний схід від Шипинців маршрут перетинає Дністер і виходить на плато Тернопільщини. На південний захід від села Королівка невеликий вхід серед полів веде до Оптимістичної печери — лабіринту в шарі гіпсу на глибині приблизно 60–80 м. Нанесено на карту понад 260 км її ходів, і це найдовша відома гіпсова печера у світі. З повітря від неї видно лише село й поля над нею. Далі маршрут повертає на схід через Збруч до Кам'янця-Подільського, де старе місто стоїть на скелястому острові в глибокій петлі Смотрича, з'єднаному з фортецею мостом через каньйон.\n\n*Навігація:* від Шипинців на північний схід на 2500 футах до Королівки, далі на схід через долину Збруча до Кам'янця-Подільського; тримайтеся не нижче 1500 футів над старим містом і фортецею. Аеродром Кам'янця-Подільського на північний схід від міста має ґрунтову смугу 672 м."
+      }
+    },
+    {
+      "from": "XUK001Q",
+      "to": "LUBM",
+      "via": [
+        {
+          "name": {
+            "en": "Bakota, Podilski Tovtry National Nature Park",
+            "uk": "Бакота, НПП «Подільські Товтри»"
+          },
+          "lat": 48.591,
+          "lon": 26.996
+        },
+        {
+          "name": {
+            "en": "Dniester dam at Novodnistrovsk",
+            "uk": "Дністровська гребля біля Новодністровська"
+          },
+          "lat": 48.59,
+          "lon": 27.45
+        },
+        {
+          "name": { "en": "Mohyliv-Podilskyi", "uk": "Могилів-Подільський" },
+          "lat": 48.445,
+          "lon": 27.795
+        },
+        {
+          "name": { "en": "Rudi Monastery", "uk": "Рудський монастир" },
+          "lat": 48.3456,
+          "lon": 27.8908,
+          "q": "Q7376959"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Bakota, Mohyliv-Podilskyi and the Moldovan bank.** South-east of Kamianets the Dniester widens into the long reservoir of the Dniester hydroelectric station. In 1981 the rising water covered the old village of Bakota; above the bay remain the cliffs with the cells of a medieval cave monastery, part of the Podilski Tovtry National Nature Park. The reservoir ends at the dam near Novodnistrovsk, and below it the river winds on between wooded slopes to Mohyliv-Podilskyi, a border town facing Otaci on the Moldovan bank. The route crosses into Moldova over Rudi, where a monastery founded in 1777 hides in a wooded gorge, and continues south over the plateau to Mărculești.\n\n*Navigation:* follow the Dniester and its reservoir downstream at 2,500 ft to the dam, keeping clear of the power station, then along the river to Mohyliv-Podilskyi. Cross the river to Rudi and fly south-south-east to Mărculești, a former military air base with a 2,511 m paved runway.",
+        "uk": "**Етап 3 — Бакота, Могилів-Подільський і молдовський берег.** На південний схід від Кам'янця Дністер розливається довгим водосховищем Дністровської ГЕС. 1981 року вода затопила старе село Бакота; над затокою лишилися кручі з келіями середньовічного печерного монастиря, частина Національного природного парку «Подільські Товтри». Водосховище закінчується греблею біля Новодністровська, а нижче річка звивається між лісистими схилами до Могилева-Подільського — прикордонного міста навпроти Атак на молдовському березі. Маршрут переходить у Молдову над Руді, де в лісистій ущелині ховається монастир, заснований 1777 року, і йде далі на південь над плато до Маркулешт.\n\n*Навігація:* ідіть уздовж Дністра й водосховища за течією на 2500 футах до греблі, оминаючи електростанцію, далі вздовж річки до Могилева-Подільського. Перетніть річку до Руді й летіть на південь-південний схід до Маркулешт — колишньої військової авіабази зі смугою з твердим покриттям 2511 м."
+      }
+    },
+    {
+      "from": "LUBM",
+      "to": "XUK002F",
+      "via": [
+        {
+          "name": { "en": "Soroca Fortress", "uk": "Сороцька фортеця" },
+          "lat": 48.1612,
+          "lon": 28.3055
+        },
+        { "name": { "en": "Yampil", "uk": "Ямпіль" }, "lat": 48.25, "lon": 28.283 }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Soroca and Yampil.** North-east of Mărculești the route returns to the Dniester at Soroca. On the right bank stands the Soroca fortress, a perfect circle of stone walls with five evenly spaced bastions, about 30 m across; Stephen the Great founded a wooden fort here in 1499 to guard a ford, and Petru Rareș rebuilt it in stone in 1543–1546. Across the river, on the Ukrainian bank, lies Yampil. Beyond it the route crosses the rolling farmland of southern Podillia, cut by small river valleys, to Bershad on the Dokhna.\n\n*Navigation:* fly north-north-east from Mărculești at 2,500 ft to the Dniester at Soroca and circle the fortress at 1,500 ft above the town, then cross the river over Yampil. Continue east over open farmland to Bershad. Bershad has an 876 m grass runway.",
+        "uk": "**Етап 4 — Сороки й Ямпіль.** На північний схід від Маркулешт маршрут повертається до Дністра в Сороках. На правому березі стоїть Сороцька фортеця — досконале коло кам'яних стін із п'ятьма рівновіддаленими бастіонами, близько 30 м у поперечнику; 1499 року Штефан Великий заснував тут дерев'яну фортецю, щоб стерегти брід, а Петру Рареш 1543–1546 року перебудував її в камені. За річкою, на українському березі, лежить Ямпіль. Далі маршрут перетинає горбисті поля південного Поділля, порізані долинами невеликих річок, до Бершаді на Дохні.\n\n*Навігація:* від Маркулешт на північ-північний схід на 2500 футах до Дністра в Сороках і коло над фортецею на 1500 футах над містом, далі перетніть річку над Ямполем. Летіть на схід над відкритими полями до Бершаді. У Бершаді ґрунтова смуга 876 м."
+      }
+    },
+    {
+      "from": "XUK002F",
+      "to": "XUK002E",
+      "via": [
+        {
+          "name": { "en": "Sofiyivka Park, Uman", "uk": "Парк «Софіївка», Умань" },
+          "lat": 48.7625,
+          "lon": 30.2228
+        },
+        {
+          "name": {
+            "en": "Buky Canyon on the Hirskyi Tikych",
+            "uk": "Буцький каньйон на Гірському Тікичі"
+          },
+          "lat": 49.0928,
+          "lon": 30.4031
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Sofiyivka and the Buky canyon.** North-east of Bershad the route crosses the black-earth fields of Podillia to Uman. On the northern edge of the town lies Sofiyivka, a landscape park laid out from 1796 by Count Stanisław Szczęsny Potocki and named after his wife Zofia, with ponds, grottoes and waterfalls among granite boulders in the valley of the Kamianka. Further north-east, at the village of Buky, the Hirskyi Tikych has cut a canyon about 2.5 km long through granite some two billion years old, with rock walls up to 30 m high and the Vyr waterfall below the dam of a former hydroelectric station. Talne lies a few minutes to the south-east.\n\n*Navigation:* fly north-east from Bershad at 2,500 ft to Uman, keeping 1,500 ft above the town, then north-north-east to the Hirskyi Tikych at Buky; follow the canyon downstream and turn south-east to Talne. Talne has a 500 m paved runway, the minimum length for this tour: approach at the right speed.",
+        "uk": "**Етап 5 — Софіївка й Буцький каньйон.** На північний схід від Бершаді маршрут перетинає чорноземні поля Поділля до Умані. На північному краю міста лежить «Софіївка» — пейзажний парк, який від 1796 року закладав граф Станіслав Щенсний Потоцький і назвав на честь дружини Софії, зі ставами, гротами й водоспадами серед гранітних брил у долині Кам'янки. Далі на північний схід, біля селища Буки, Гірський Тікич прорізав каньйон завдовжки близько 2,5 км у граніті віком близько двох мільярдів років, зі скельними стінами до 30 м і водоспадом Вир нижче греблі колишньої гідроелектростанції. Тальне — за кілька хвилин на південний схід.\n\n*Навігація:* від Бершаді на північний схід на 2500 футах до Умані, не нижче 1500 футів над містом, далі на північ-північний схід до Гірського Тікичу в Буках; пройдіть уздовж каньйону за течією й поверніть на південний схід до Тального. У Тальному смуга з твердим покриттям 500 м — найкоротша в турі: заходьте на правильній швидкості."
+      }
+    },
+    {
+      "from": "XUK002E",
+      "to": "XUK000I",
+      "via": [
+        { "name": { "en": "Pervomaisk", "uk": "Первомайськ" }, "lat": 48.045, "lon": 30.85 },
+        {
+          "name": {
+            "en": "Myhiia rapids on the Southern Buh",
+            "uk": "Мигійські пороги на Південному Бузі"
+          },
+          "lat": 48.0233,
+          "lon": 30.9617
+        },
+        {
+          "name": {
+            "en": "Arbuzynka (east of the nuclear plant)",
+            "uk": "Арбузинка (на схід від АЕС)"
+          },
+          "lat": 47.9083,
+          "lon": 31.3194
+        },
+        {
+          "name": { "en": "Aktove Canyon", "uk": "Актовський каньйон" },
+          "lat": 47.7133,
+          "lon": 31.45
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Myhiia rapids and the Aktove canyon.** South of Talne the route crosses the steppe to Pervomaisk, where the Syniukha joins the Southern Buh. Just downstream, at the village of Myhiia, the Buh breaks over a chain of granite rapids with names like Hart, Integral and Red Gates, used in summer for canoe slalom, within the Granite-Steppe Pobuzhzhia regional landscape park. Further south-east the route passes Arbuzynka and comes to the Mertvovod, a small tributary of the Buh that has cut the Aktove canyon 40 to 50 m deep into weathered granite, a part of the Buzkyi Gard National Nature Park. Voznesensk lies a few minutes to the south-west, where the Mertvovod meets the Buh.\n\n*Navigation:* fly south from Talne at 2,500 ft to Pervomaisk and follow the Buh to the Myhiia rapids, then turn south-east to Arbuzynka. The South Ukraine nuclear power plant at Yuzhnoukrainsk lies on the Buh west of this line: stay well east of it and never overfly it. Circle the Aktove canyon at 1,500 ft above the ground and continue to Voznesensk, a former air base with a 2,497 m paved runway. Do not continue south towards Mykolaiv.",
+        "uk": "**Етап 6 — Мигійські пороги й Актовський каньйон.** На південь від Тального маршрут перетинає степ до Первомайська, де Синюха впадає в Південний Буг. Трохи нижче за течією, біля села Мигія, Буг перекочується ланцюгом гранітних порогів із назвами на кшталт Гарт, Інтеграл і Червоні ворота, де влітку тренуються веслярі-слаломісти; це регіональний ландшафтний парк «Гранітно-степове Побужжя». Далі на південний схід маршрут минає Арбузинку й виходить до Мертвовода — невеликої притоки Бугу, що прорізала Актовський каньйон завглибшки 40–50 м у вивітреному граніті, частину Національного природного парку «Бузький Гард». Вознесенськ — за кілька хвилин на південний захід, де Мертвовод впадає в Буг.\n\n*Навігація:* від Тального на південь на 2500 футах до Первомайська й уздовж Бугу до Мигійських порогів, далі на південний схід до Арбузинки. Південноукраїнська АЕС у Южноукраїнську стоїть на Бузі на захід від цієї лінії: тримайтеся далеко на схід від неї й ніколи не пролітайте над нею. Зробіть коло над Актовським каньйоном на 1500 футах над землею й летіть до Вознесенська — колишньої авіабази зі смугою з твердим покриттям 2497 м. Далі на південь до Миколаєва не летіть."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dniester_Canyon_National_Nature_Park",
+    "https://uk.wikipedia.org/wiki/Русилівські_водоспади",
+    "https://en.wikipedia.org/wiki/Zalishchyky",
+    "https://uk.wikipedia.org/wiki/Оптимістична_печера",
+    "https://en.wikipedia.org/wiki/Podilski_Tovtry_National_Nature_Park",
+    "https://en.wikipedia.org/wiki/Rudi_Monastery",
+    "https://en.wikipedia.org/wiki/Soroca_Fortress",
+    "https://en.wikipedia.org/wiki/Sofiyivka_Park",
+    "https://uk.wikipedia.org/wiki/Буцький_каньйон",
+    "https://uk.wikipedia.org/wiki/Мигійські_пороги",
+    "https://uk.wikipedia.org/wiki/Актовський_каньйон"
+  ]
+}

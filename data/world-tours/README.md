@@ -23,7 +23,7 @@ can tell a tour the pilot has not edited and give it the new texts.
   "id": "world-vfr-ua",
   "countries": ["UA"], // every country the tour stops in (ISO 3166-1 alpha-2)
   "coversWithoutStop": [], // countries only overflown/visited by a sight (no airport there)
-  "aircraftClass": "light-piston", // or "stol"; "turboprop" for oceanic hops or a land gap over 180 NM
+  "aircraftClass": "light-piston", // or "stol", "helicopter", "turboprop" (see Legs below)
   "oceanic": false, // island hops with legs over open sea longer than 130 NM
   "title": { "en": "…", "uk": "…" }, // at most 100 characters
   "summary": { "en": "…", "uk": "…" }, // 1–2 sentences: legs, from where to where, main sights
@@ -33,7 +33,7 @@ can tell a tour the pilot has not edited and give it the new texts.
       "from": "UKKJ",
       "to": "UKKV", // idents exactly as X-Plane 12's apt.dat has them
       "via": [
-        // 1–3 points on the way, in the order flown
+        // at least one point on the way, in the order flown: as many sights as the leg passes (the app allows up to 60)
         {
           "name": { "en": "Kyiv Pechersk Lavra", "uk": "Києво-Печерська лавра" },
           "lat": 50.4344,
@@ -52,15 +52,31 @@ can tell a tour the pilot has not edited and give it the new texts.
 ## Rules
 
 - Airports: open, on land, longest runway at least 500 m, present in X-Plane
-  12's global `apt.dat`. No heliports; a seaplane base only where nothing
-  else works. Legs join up: each starts where the one before ended.
-- Legs: 5–60 (aim for 10–16; a themed route as many as it needs); 30–130 NM each, measured along the points on
-  the way; the detour through them at most 1.4 × the direct line.
-  `"oceanic": true` allows longer sea legs for island countries.
+  12's global `apt.dat`. A STOL tour may use strips from 150 m. No
+  heliports, except in a helicopter tour, which may use pads and fields of
+  any runway length; a seaplane base only where nothing else works. Legs
+  join up: each starts where the one before ended.
+- Legs: 5–60 (aim for 10–16; a themed route as many as it needs), measured
+  along the points on the way; the detour through them at most 1.4 × the
+  direct line. The length suits the aircraft class:
+
+  | `aircraftClass` | Legs, NM | Use it for                                         |
+  | --------------- | -------- | -------------------------------------------------- |
+  | `helicopter`    | 5–80     | short hops between pads, a city, a coast, a valley |
+  | `stol`          | 15–130   | bush strips, short and unpaved fields (from 150 m) |
+  | `light-piston`  | 30–130   | the usual tour (aim for most tours)                |
+  | `turboprop`     | 30–200   | long distances, sparse fields, high terrain        |
+
+  `validate.mjs` warns outside these and fails a leg far outside them.
+  `"oceanic": true` allows sea legs up to 250 NM for island countries.
+
 - Stay in the country; use neighbours only where the country has too few
   airports. A tour of micro-states lists every country it stops in.
 - Points on the way: real sights and landmarks seen from the air, with
   correct coordinates (prefer the shipped Wikidata sights and their Q-id).
+  Put every sight the leg passes and the briefing names into `via`, in the
+  order flown, however many there are; leave a sight to the text only when
+  it lies off the line (the detour rule still holds).
   Mountains and volcanoes are passed beside, not over.
 - Texts in English and Ukrainian, factual, as a tour briefing: no invented
   pilot, crew, plot, letters or quotes (the pilot found such stories

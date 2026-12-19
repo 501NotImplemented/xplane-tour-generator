@@ -4,6 +4,93 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.9
+
+- 51 more themed World VFR tours, 289 in all. History: the Hetmanate, the
+  old capitals of Rus, the Piast route, the Roman Limes, the Western
+  Front, the Berlin Airlift, the Dolomites front, the Saxon churches of
+  Transylvania. Aviation: the wings of Ukraine and of Poland. Music: Bach,
+  a grand tour from Bonn to Budapest, Chopin, Czech and Italian composers,
+  Ukrainian music. Nature: the Carpathians, the Dniester, Polissia,
+  Bessarabia, the Sudetes, the Black Forest, the Eifel, Corsica,
+  Sardinia, the Canaries, Wessex, the Cape Epic trails and more. Around
+  the world: the Channel of Blériot and Dunkirk, Newfoundland and the
+  first Atlantic flights, the Azores clippers, Market Garden, Lincolnshire's
+  bomber county, the Viking road, Lapland of three countries, Sibelius,
+  the US space road, the Civil War, the Colorado Plateau, the Klondike,
+  Okinawa, the Kimberley, Ladakh. Every sight a leg of these tours passes
+  is one of its points on the way.
+- A World VFR tour's legs now suit its aircraft class: a helicopter tour
+  (new) hops 5–80 NM and may use helipads, a STOL tour 15–130 NM and
+  strips from 150 m, a
+  turboprop tour up to 200 NM. Light piston tours keep 30–130 NM.
+- The ground along a leg now tells a planned altitude **below** the
+  highest ground from one only close above it, and names the lowest
+  altitude that clears it by 1,000 ft. A leg planned at 6,500 ft over
+  8,600 ft of Alps said only "less than 1,000 ft above".
+- **Fly this leg** no longer ends a flight under way without asking:
+  while the aircraft taxies, flies or rolls out after landing, the dialog
+  says so and starts the leg only when you tick that the flight should
+  end (it is then recorded as broken off).
+- X-Plane refused the flight plan of a leg to or from an airport whose
+  X-Plane ident is not an ICAO code ("invalid destination airport:
+  XPA000B" for Akutan, Alaska). The FMS plans now name such an airport
+  by its ICAO code (PAUT), as X-Plane's FMS knows it, in the plan loaded
+  into X-Plane, the exported FMS files and tour packages.
+- A leg saved as a situation in X-Plane, closed and continued later now
+  counts. The app recorded two halves, one without a landing and one
+  without a departure, and failed both; now it joins them when the
+  situation is loaded again, and checks the leg as one flight. What you
+  flew after saving is dropped, the time in between is not flight time,
+  and the result says the flight was continued. The tour must still be
+  the one being flown, with the same aircraft; a crash is not undone.
+- A recorded flight is no longer lost when its tour cannot be written at
+  that moment (a sync tool or antivirus holding the file, the tour moved
+  to the trash): the flight is stored first, and the tour takes the leg's
+  result at the next flight or the next start.
+- Changes to one tour from different places no longer undo each other.
+  A leg flown while the IFR routes were planned, a rename made while the
+  tour's photo was looked up, or an edit made through the MCP server while
+  the app wrote the tour: each change is now made on the tour as it is at
+  that moment, and both are kept.
+- Adding, removing or moving a stop no longer throws away the results of
+  legs already flown: a leg that is still the same two stops keeps its
+  result, even when it moves to another place in the route. Only a leg
+  the edit removes, splits or joins loses its result, and the app says
+  how many did.
+- In a route that flies the same two airports more than once, an edit
+  or **Fly it in reverse** no longer gives one leg the briefing, rules,
+  IFR route or waypoints of the other. A reversed tour's distances and
+  times now follow its waypoints, not the straight line.
+- Opening a tour no longer saves it: the departure time's seconds made
+  the page think it had changed, so the tour got a new version, a history
+  entry and new leg times, and a tour with a water field or heliport
+  showed an error every time it was opened.
+- The tour's details (name, description, author, tags, departure) now
+  save only what you changed. Newer texts of a World VFR tour, or an edit
+  made through the MCP server, are no longer written back over with the
+  old words. While the details save, the page's buttons stay usable and
+  messages stay; a save that fails says **Not saved** with **Try again**
+  instead of **Saving…** for ever, and an empty name says that a tour
+  needs one.
+- A settings file the app cannot read (cut short by a crash, or changed
+  by hand) no longer loses your settings for good: it is kept as
+  `settings.json.bad-<date>` before the defaults are saved, and the
+  card at the top of Settings says so. The settings file is now written
+  through a temporary file, so a crash while saving leaves the old one
+  whole.
+- While X-Plane's airports were read again (after an X-Plane update or
+  **Refresh airport database**), search, the map and planning found few
+  or no airports for minutes. They now keep the airports as they were
+  until each scenery pack is read.
+- The MCP server no longer fails to start while the app reads the
+  airports, and an airport database left by a newer version of the app
+  is set aside and built again instead of failing later.
+- **Fly this leg** could not start a leg when the app had no start to
+  suggest: the list showed the first parking spot, but nothing was
+  chosen and **Start the flight** stayed off. The first parking spot (or
+  the first runway, at a field without parking) is now chosen.
+
 ## 0.9.8
 
 - The tour list opens faster in a large library: the app remembers what it

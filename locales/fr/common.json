@@ -405,6 +405,8 @@
     "addBefore": "avant {{ident}}",
     "addAtEnd": "à la fin",
     "returnStop": "retour à {{ident}}",
+    "resultsDropped_one": "La modification a supprimé le résultat de {{count}} étape volée : cette étape ne fait plus partie de l’itinéraire.",
+    "resultsDropped_other": "La modification a supprimé les résultats de {{count}} étapes volées : ces étapes ne font plus partie de l’itinéraire.",
     "legs": "Étapes",
     "version": "Version {{version}}",
     "edited": "modifié après sa génération",
@@ -506,6 +508,9 @@
     "editParts": "Parties du circuit à modifier",
     "saving": "Enregistrement…",
     "autosaved": "Enregistré",
+    "notSaved": "Non enregistré.",
+    "retrySave": "Réessayer",
+    "nameRequired": "Un circuit a besoin d’un nom : les détails sont enregistrés dès qu’il en a un.",
     "forMyAircraft": "Pour mon aéronef ({{name}})",
     "forMyAircraftHint": "Circuits prévus pour la classe de l'aéronef choisi comme Mon aéronef",
     "inViewOnly": "Seulement sur la carte",
@@ -578,6 +583,7 @@
     "rulePause": "Pause",
     "ruleTimeAcceleration": "Accélération du temps",
     "ruleReplay": "Relecture",
+    "ruleResumed": "Repris d’une situation enregistrée",
     "ruleDiversion": "Déroutement",
     "ruleAltitudeBand": "Plage d'altitude",
     "ruleSpeedLimit": "Limitation de vitesse",
@@ -813,6 +819,12 @@
     "fly": "Démarrer le vol",
     "loading": "Lecture de l'aéroport…",
     "waiting": "X-Plane charge le vol…",
+    "active": {
+      "taxi-out": "L'avion roule : un vol est en cours. Commencer l'étape y met fin, et il est enregistré comme interrompu.",
+      "airborne": "L'avion est en l'air : un vol est en cours. Commencer l'étape y met fin, et il est enregistré comme interrompu, non comme effectué.",
+      "landing-roll": "L'avion vient d'atterrir et roule encore. Laissez-le s'arrêter d'abord pour que le vol soit enregistré comme effectué ; commencer l'étape maintenant le termine comme interrompu."
+    },
+    "activeConfirm": "Mettre fin au vol en cours et commencer l'étape",
     "started": "Nouveau vol à {{from}}, {{start}}. {{from}} → {{to}} est dans le FMS/GPS.",
     "outcome": {
       "invalid": "X-Plane n'a pas accepté le vol. Son Log.txt en donne la raison, dans les lignes commençant par « XTourGenerator ».",
@@ -850,7 +862,8 @@
     "bad-series": "Impossible de créer la série : il faut un pays, une base avec un rayon, ou des aéroports de départ.",
     "no-navdata": "Les données de navigation d'X-Plane (earth_awy.dat, CIFP) sont introuvables : indiquez le dossier d'X-Plane dans Paramètres.",
     "no-airline-routes": "Les données ouvertes n’ont aucune route pour cette compagnie : aucun de ses vols n’a encore été enregistré. Choisissez une autre compagnie, ou indiquez vous-même ses routes dans « Vos propres routes » sous la liste.",
-    "no-schedules": "Ces fichiers ne contiennent pas d'horaires : choisissez l'archive de Random Flight Database (Random Flight Database.zip) ou sa Database.db, ou un dossier de listes de vols OpenSky (flightlist_….csv.gz)."
+    "no-schedules": "Ces fichiers ne contiennent pas d'horaires : choisissez l'archive de Random Flight Database (Random Flight Database.zip) ou sa Database.db, ou un dossier de listes de vols OpenSky (flightlist_….csv.gz).",
+    "active-flight": "Un vol est en cours dans X-Plane. Terminez-le d'abord, ou confirmez qu'il doit prendre fin."
   },
   "testTours": {
     "alaska": "Une boucle d'étapes courtes depuis Merrill Field, Anchorage, en monomoteur à pistons à la mi-janvier. Les aérodromes sont très éloignés, beaucoup ont des pistes en gravier, et certaines étapes n'ont aucun aérodrome de dégagement à portée : vérifiez le carburant avant chaque étape. Le jour ne dure qu'environ six heures, alors partez tôt à chaque étape.",
@@ -1831,6 +1844,7 @@
   },
   "ready": {
     "title": "Préparatifs",
+    "settingsReset": "Le fichier des réglages n’a pas pu être lu : les réglages repartent des valeurs par défaut. Votre ancien fichier est conservé sous {{file}} : indiquez à nouveau le dossier de X-Plane et vos autres choix, ou reprenez-les de ce fichier.",
     "intro": "Quelques éléments dont l’application a besoin avant votre premier circuit. Cette carte disparaît une fois tout prêt.",
     "xplane": "Dossier X-Plane trouvé",
     "xplaneMissing": "Dossier X-Plane introuvable",
@@ -2315,7 +2329,8 @@
     "title": "Relief le long de l’étape",
     "highest": "Point le plus haut : {{feet, number}} ft, à {{distance}} NM de {{from}}.",
     "planned": "Altitude prévue : {{feet, number}} ft.",
-    "low": "L’altitude prévue est inférieure à 1 000 ft au-dessus du point le plus haut du trajet.",
+    "low": "L’altitude prévue est inférieure à 1 000 ft au-dessus du point le plus haut du trajet : volez à au moins {{feet, number}} ft.",
+    "below": "L’altitude prévue est sous le point le plus haut du trajet : montez à au moins {{feet, number}} ft ou contournez le relief.",
     "source": "Altitudes :",
     "failed": "Impossible de charger le relief le long de l’étape."
   },

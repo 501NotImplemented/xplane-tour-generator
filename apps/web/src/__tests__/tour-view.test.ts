@@ -7,7 +7,10 @@ import {
   addOnMapEdit,
   removeOnMapEdit,
   bookletFileName,
+  changedDetails,
   fromDateTimeLocal,
+  syncedDetails,
+  tourDetails,
   importText,
   importWarningText,
   parseTags,
@@ -116,5 +119,55 @@ describe('map editing', () => {
     expect(removeOnMapEdit(loop, 'BASE')).toBeUndefined();
     expect(removeOnMapEdit(loop, 'NONE')).toBeUndefined();
     expect(removeOnMapEdit(line, 'ZZAA')).toEqual({ kind: 'remove', index: 2 });
+  });
+});
+
+describe('the tour details form', () => {
+  const tour = {
+    name: 'Alpine loop',
+    description: 'Lakes and passes.',
+    author: { name: null },
+    tags: ['alps', 'vfr'],
+    // Generated tours keep seconds; the form keeps minutes.
+    plannedAt: '2026-12-13T14:29:25.123Z',
+  } as unknown as Tour;
+
+  it('sends nothing for a tour just opened, though the form drops the seconds', () => {
+    const details = tourDetails(tour);
+    expect(details.plannedAt).toBe('2026-12-13T14:29');
+    expect(changedDetails(details, details)).toBeUndefined();
+    // Spaces around the name and a tag spelling are no change either.
+    expect(changedDetails({ ...details, name: ' Alpine loop ', tags: 'alps,vfr' }, details)).toBe(
+      undefined,
+    );
+  });
+
+  it('sends only the fields the pilot changed', () => {
+    const base = tourDetails(tour);
+    expect(changedDetails({ ...base, name: 'Alpine grand loop ' }, base)).toEqual({
+      name: 'Alpine grand loop',
+    });
+    expect(
+      changedDetails({ ...base, plannedAt: '2026-12-14T08:00', authorName: ' ' }, base),
+    ).toEqual({ plannedAt: '2026-12-14T08:00:00.000Z' });
+    expect(changedDetails({ ...base, authorName: 'Ann' }, base)).toEqual({ authorName: 'Ann' });
+  });
+
+  it('takes the new values of fields the pilot has not touched when the tour changes elsewhere', () => {
+    const base = tourDetails(tour);
+    const typed = { ...base, description: 'Lakes, passes and a glacier.' };
+    const next = tourDetails({
+      ...tour,
+      name: 'Alpine loop (2027 texts)',
+      description: 'New text.',
+    });
+    // The name follows the tour; the description the pilot is writing stays theirs.
+    expect(syncedDetails(typed, base, next)).toEqual({
+      ...next,
+      description: 'Lakes, passes and a glacier.',
+    });
+    expect(changedDetails(syncedDetails(typed, base, next), next)).toEqual({
+      description: 'Lakes, passes and a glacier.',
+    });
   });
 });

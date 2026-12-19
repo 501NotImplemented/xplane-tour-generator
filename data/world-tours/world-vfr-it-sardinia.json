@@ -1,0 +1,211 @@
+{
+  "id": "world-vfr-it-sardinia",
+  "countries": ["IT", "FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Sardinia: Nuraghi, Granite Capes and the Gulf of Orosei",
+    "uk": "Сардинія: нураги, гранітні миси й затока Орозеї"
+  },
+  "summary": {
+    "en": "Six legs round Sardinia from Olbia, with a hop over the Strait of Bonifacio to Corsica: the Costa Smeralda and La Maddalena, Castelsardo and Asinara, Capo Caccia and Tharros, the nuraghe of Barumini, Cagliari, the Gulf of Orosei and Tavolara.",
+    "uk": "Шість етапів довкола Сардинії від Ольбії з перельотом через протоку Боніфачо на Корсику: Коста-Смеральда й Ла-Маддалена, Кастельсардо й Азінара, Капо-Каччя й Таррос, нураг у Баруміні, Кальярі, затока Орозеї й Таволара."
+  },
+  "story": {
+    "en": "Sardinia is the second largest island in the Mediterranean, a land of granite and limestone where the stone towers of the Bronze Age, the nuraghi, still stand by the thousand. This tour flies round its coasts and once across its middle, in six legs from Olbia.\n\nThe first leg follows the Costa Smeralda, a coast of granite coves turned into a resort from the 1960s, to the archipelago of La Maddalena, a national park; on its island of Caprera Giuseppe Garibaldi spent his last years and is buried. Across the Strait of Bonifacio, about 11 km wide, the white limestone cliffs of Bonifacio carry an old town on their edge, and the route lands at Figari in Corsica. It comes back past the granite of Capo Testa, the medieval hill town of Castelsardo and the beach of La Pelosa, facing the former prison island of Asinara, to Alghero, a town where a Catalan dialect is still spoken.\n\nDown the west coast lie the cliffs of Capo Caccia with Neptune's Grotto at their foot, Bosa under its castle on the river Temo, and Tharros, the Phoenician, Punic and Roman town on the Sinis peninsula. Inland, Su Nuraxi at Barumini, a fortress of the Bronze Age, has been a UNESCO site since 1997. Cagliari, the capital, rises above salt pans where flamingos nest. The east coast leads past Costa Rei and the red porphyry rocks of Arbatax to the Gulf of Orosei, where limestone cliffs drop into clear water and the gorge of Gorropu cuts deep into the Supramonte; the nuragic village of Tiscali hides in a collapsed cave nearby. The last leg passes the limestone island of Tavolara back to Olbia.\n\nSince the 1950s NATO air forces have trained at Decimomannu near Cagliari, and military ranges cover parts of the coast at Capo Frasca, Capo Teulada and Salto di Quirra. In summer the mistral can blow hard from the north-west.",
+    "uk": "Сардинія — другий за величиною острів Середземномор'я, край граніту й вапняку, де тисячами досі стоять кам'яні вежі бронзової доби — нураги. Цей тур облітає її узбережжя й один раз перетинає середину острова, шістьма етапами від Ольбії.\n\nПерший етап іде вздовж Коста-Смеральди — берега гранітних бухт, з 1960-х років перетвореного на курорт, — до архіпелагу Ла-Маддалена, національного парку; на його острові Капрера останні роки провів і похований Джузеппе Гарібальді. За протокою Боніфачо, завширшки близько 11 км, білі вапнякові скелі Боніфачо тримають на краю старе місто, а маршрут сідає у Фігарі на Корсиці. Назад він іде повз граніти Капо-Тести, середньовічне місто на пагорбі Кастельсардо й пляж Ла-Пелоза навпроти колишнього острова-в'язниці Азінара до Альгеро — міста, де досі говорять каталанським діалектом.\n\nУздовж західного берега лежать скелі Капо-Каччі з Гротом Нептуна біля підніжжя, Боза під замком над річкою Темо й Таррос — фінікійське, пунічне й римське місто на півострові Сініс. Углиб острова Су-Нураксі в Баруміні, фортеця бронзової доби, від 1997 року внесений до списку ЮНЕСКО. Столиця Кальярі височіє над солончаками, де гніздяться фламінго. Східний берег веде повз Коста-Реї й червоні порфірові скелі Арбатакса до затоки Орозеї, де вапнякові урвища спадають у прозору воду, а ущелина Горропу глибоко врізається в Супрамонте; неподалік у провалі печери ховається нурагічне селище Тіскалі. Останній етап проходить повз вапняковий острів Таволара назад до Ольбії.\n\nВід 1950-х років у Децимоманну біля Кальярі тренуються повітряні сили НАТО, а військові полігони займають частину узбережжя біля Капо-Фраска, Капо-Теулада й Сальто-ді-Кірра. Улітку з північного заходу може сильно дути містраль."
+  },
+  "legs": [
+    {
+      "from": "LIEO",
+      "to": "LFKF",
+      "via": [
+        {
+          "name": { "en": "Porto Cervo, Costa Smeralda", "uk": "Порто-Черво, Коста-Смеральда" },
+          "lat": 41.1356,
+          "lon": 9.5367
+        },
+        {
+          "name": { "en": "La Maddalena", "uk": "Ла-Маддалена" },
+          "lat": 41.2136,
+          "lon": 9.4078
+        },
+        {
+          "name": { "en": "Lavezzi Islands", "uk": "Острови Лавецці" },
+          "lat": 41.335,
+          "lon": 9.255
+        },
+        {
+          "name": { "en": "Bonifacio", "uk": "Боніфачо" },
+          "lat": 41.3875,
+          "lon": 9.1597
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Costa Smeralda, La Maddalena and Bonifacio.** North of Olbia the coast breaks into granite headlands and coves with turquoise water; Porto Cervo is the harbour at the heart of the Costa Smeralda. Ahead lie the islands of the La Maddalena archipelago, the town of La Maddalena on the main island and, to its east, Caprera, joined to it by a causeway. Across the Strait of Bonifacio the granite reefs of the Lavezzi Islands lead to Corsica, where the old town of Bonifacio stands on white cliffs above its fjord-like harbour.\n\n*Navigation:* leave the Olbia control zone to the north and follow the coast at 2,000 ft, then cross the strait at 2,500 ft (about 7 NM of open water). Turn north to Figari, a 2,481 m paved runway 10 NM north of Bonifacio; this is France, so expect French ATC.",
+        "uk": "**Етап 1 — Коста-Смеральда, Ла-Маддалена й Боніфачо.** На північ від Ольбії узбережжя розпадається на гранітні миси й бухти з бірюзовою водою; Порто-Черво — гавань у серці Коста-Смеральди. Попереду острови архіпелагу Ла-Маддалена: містечко Ла-Маддалена на головному острові, а на схід від нього Капрера, з'єднана з ним дамбою. За протокою Боніфачо гранітні рифи островів Лавецці ведуть до Корсики, де старе місто Боніфачо стоїть на білих скелях над гаванню, схожою на фіорд.\n\n*Навігація:* вийдіть із контрольованої зони Ольбії на північ і йдіть уздовж берега на 2000 футах, протоку перетинайте на 2500 футах (близько 7 NM над відкритою водою). Далі на північ до Фігарі — бетонної смуги 2481 м за 10 NM на північ від Боніфачо; це Франція, тож на зв'язку французькі диспетчери."
+      }
+    },
+    {
+      "from": "LFKF",
+      "to": "LIEA",
+      "via": [
+        {
+          "name": { "en": "Capo Testa", "uk": "Капо-Теста" },
+          "lat": 41.244,
+          "lon": 9.143
+        },
+        {
+          "name": { "en": "Castelsardo", "uk": "Кастельсардо" },
+          "lat": 40.9136,
+          "lon": 8.7122
+        },
+        {
+          "name": { "en": "La Pelosa beach and Asinara", "uk": "Пляж Ла-Пелоза й Азінара" },
+          "lat": 40.965,
+          "lon": 8.21
+        },
+        {
+          "name": { "en": "Lago di Baratz", "uk": "Озеро Баратц" },
+          "lat": 40.6806,
+          "lon": 8.2256,
+          "q": "Q946242"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Capo Testa, Castelsardo and Asinara.** Back across the strait, Capo Testa is a headland of wind-carved granite with a lighthouse near Santa Teresa Gallura. The route follows the Gulf of Asinara south-west to Castelsardo, a medieval town of the Genoese Doria family piled on a rock above the sea. At the western tip of the gulf the shallow water of La Pelosa beach, guarded by an old tower, faces the long island of Asinara, a former prison and now a national park. South of the cape lies Lago di Baratz, the only natural lake of Sardinia, among dunes and pines.\n\n*Navigation:* cross the strait at 2,500 ft, then follow the coast at 2,000 ft past Castelsardo and Stintino; Asinara park restricts low flight, so keep to the Stintino side. Turn south past Lake Baratz to Alghero, a 3,008 m runway shared with the military: call the tower before the coast.",
+        "uk": "**Етап 2 — Капо-Теста, Кастельсардо й Азінара.** Знову за протокою Капо-Теста — мис зі збитого вітром граніту з маяком біля Санта-Тереза-Галлури. Маршрут іде на південний захід уздовж затоки Азінара до Кастельсардо — середньовічного міста генуезького роду Доріа, що громадиться на скелі над морем. На західному краю затоки мілка вода пляжу Ла-Пелоза зі старою вежею дивиться на довгий острів Азінара — колишню в'язницю, а тепер національний парк. На південь від мису серед дюн і сосон лежить озеро Баратц — єдине природне озеро Сардинії.\n\n*Навігація:* протоку перетинайте на 2500 футах, далі вздовж берега на 2000 футах повз Кастельсардо й Стінтіно; над парком Азінара низькі польоти обмежено, тож тримайтеся боку Стінтіно. Повертайте на південь повз озеро Баратц до Альгеро — смуги 3008 м, спільної з військовими: виходьте на зв'язок із вежею ще до берега."
+      }
+    },
+    {
+      "from": "LIEA",
+      "to": "LIER",
+      "via": [
+        {
+          "name": { "en": "Capo Caccia", "uk": "Капо-Каччя" },
+          "lat": 40.56,
+          "lon": 8.1617
+        },
+        {
+          "name": { "en": "Bosa, Malaspina Castle", "uk": "Боза, замок Маласпіна" },
+          "lat": 40.2989,
+          "lon": 8.4986
+        },
+        {
+          "name": { "en": "Tharros", "uk": "Таррос" },
+          "lat": 39.8733,
+          "lon": 8.44
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Capo Caccia, Bosa and Tharros.** West of Alghero the limestone cliffs of Capo Caccia fall sheer into the sea; Neptune's Grotto opens at their foot, reached from above by a stairway of more than 600 steps. The route follows the high, empty coast south to Bosa, a town of coloured houses on the river Temo below the Malaspina castle. Beyond the volcanic hills of Montiferru the Sinis peninsula ends at Capo San Marco, where the columns and streets of Tharros, a town founded by the Phoenicians, line the shore.\n\n*Navigation:* follow the coast at 2,000 ft, keeping offshore of the cliffs. The Capo Frasca military range lies south of the Gulf of Oristano: do not continue south past Tharros. Turn east across the gulf to Oristano-Fenosu, a 1,200 m paved runway in flat country.",
+        "uk": "**Етап 3 — Капо-Каччя, Боза й Таррос.** На захід від Альгеро вапнякові скелі Капо-Каччі прямовисно спадають у море; біля їхнього підніжжя відкривається Грот Нептуна, до якого згори веде сходами понад 600 щаблів. Маршрут іде високим безлюдним берегом на південь до Бози — містечка з кольоровими будинками над річкою Темо під замком Маласпіна. За вулканічними пагорбами Монтіферру півострів Сініс закінчується мисом Капо-Сан-Марко, де вздовж берега тягнуться колони й вулиці Тарроса — міста, заснованого фінікійцями.\n\n*Навігація:* ідіть уздовж берега на 2000 футах, тримаючись над морем, подалі від скель. На південь від затоки Орістано — військовий полігон Капо-Фраска: не продовжуйте на південь за Таррос. Повертайте на схід через затоку до Орістано-Феносу — бетонної смуги 1200 м на рівнині."
+      }
+    },
+    {
+      "from": "LIER",
+      "to": "LIEE",
+      "via": [
+        {
+          "name": { "en": "Ales Cathedral", "uk": "Собор в Алесі" },
+          "lat": 39.7686,
+          "lon": 8.8161,
+          "q": "Q2942541"
+        },
+        {
+          "name": { "en": "Su Nuraxi, Barumini", "uk": "Су-Нураксі, Баруміні" },
+          "lat": 39.7058,
+          "lon": 8.9903
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Ales and the nuraghe of Barumini.** Inland from Oristano the flat-topped volcanic massif of Monte Arci, once a source of obsidian, rises on the left, and the small cathedral town of Ales lies at its eastern foot. Beyond it, beside the basalt plateau of the Giara di Gesturi with its wild horses, stands Su Nuraxi at Barumini: a central tower of the Bronze Age ringed by bastions and the stone huts of a village, a UNESCO site since 1997. The route then follows the wide Campidano plain south to Cagliari.\n\n*Navigation:* fly south-east at 3,000 ft, keeping Monte Arci (812 m) on your right. After Barumini turn south down the Campidano. Decimomannu military airfield lies 6 NM north-west of Cagliari inside the same control zone: call Cagliari well before. Cagliari-Elmas has a 2,805 m runway beside a lagoon.",
+        "uk": "**Етап 4 — Алес і нураг у Баруміні.** Углиб суходолу від Орістано ліворуч підіймається пласковерхий вулканічний масив Монте-Арчі, колись джерело обсидіану, а біля його східного підніжжя лежить невелике соборне містечко Алес. За ним, біля базальтового плато Джара-ді-Джестурі з дикими кіньми, стоїть Су-Нураксі в Баруміні: центральна вежа бронзової доби, оточена бастіонами й кам'яними хатами селища, з 1997 року в списку ЮНЕСКО. Далі маршрут іде широкою рівниною Кампідано на південь до Кальярі.\n\n*Навігація:* летіть на південний схід на 3000 футах, лишаючи Монте-Арчі (812 м) праворуч. Після Баруміні повертайте на південь над Кампідано. Військовий аеродром Децимоманну лежить за 6 NM на північний захід від Кальярі в тій самій контрольованій зоні: виходьте на зв'язок із «Кальярі» заздалегідь. У Кальярі-Ельмасі смуга 2805 м біля лагуни."
+      }
+    },
+    {
+      "from": "LIEE",
+      "to": "LIET",
+      "via": [
+        {
+          "name": { "en": "Cagliari Cathedral", "uk": "Собор Кальярі" },
+          "lat": 39.2188,
+          "lon": 9.117,
+          "q": "Q1073495"
+        },
+        {
+          "name": { "en": "Molentargius salt pans", "uk": "Солончаки Молентаргіус" },
+          "lat": 39.23,
+          "lon": 9.15
+        },
+        {
+          "name": { "en": "Costa Rei", "uk": "Коста-Реї" },
+          "lat": 39.25,
+          "lon": 9.57
+        },
+        {
+          "name": { "en": "Mouth of the Flumendosa", "uk": "Гирло Флумендози" },
+          "lat": 39.4,
+          "lon": 9.62
+        },
+        {
+          "name": { "en": "Red Rocks of Arbatax", "uk": "Червоні скелі Арбатакса" },
+          "lat": 39.9378,
+          "lon": 9.7083
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Cagliari, Costa Rei and Arbatax.** The old Castello quarter of Cagliari crowns its hill with the cathedral, and east of the city the pink-white pools of the Molentargius salt pans, where greater flamingos nest, lie behind the long beach of Poetto. The route crosses the Sette Fratelli mountains to the long white beach of Costa Rei; Capo Carbonara and Villasimius lie off to the right. It follows the coast north past the mouth of the Flumendosa to Arbatax, where red porphyry rocks rise from the water beside the harbour.\n\n*Navigation:* leave Cagliari to the east at 4,500 ft over the Sette Fratelli (about 1,000 m), then follow the coast at 2,000 ft. The Salto di Quirra range covers the coast and sea between Muravera and Tertenia: check its activity, and when it is active ask Cagliari for routing round it. Tortolì-Arbatax has a 1,386 m paved runway by the sea.",
+        "uk": "**Етап 5 — Кальярі, Коста-Реї й Арбатакс.** Старий квартал Кастелло в Кальярі вінчає пагорб разом із собором, а на схід від міста за довгим пляжем Поетто лежать рожево-білі басейни солончаків Молентаргіус, де гніздяться великі фламінго. Маршрут перетинає гори Сетте-Фрателлі до довгого білого пляжу Коста-Реї; Капо-Карбонара й Віллазімій лишаються праворуч. Далі він іде вздовж берега на північ повз гирло Флумендози до Арбатакса, де біля гавані з води здіймаються червоні порфірові скелі.\n\n*Навігація:* вийдіть із Кальярі на схід на 4500 футах над Сетте-Фрателлі (близько 1000 м), далі вздовж берега на 2000 футах. Полігон Сальто-ді-Кірра займає берег і море між Муравері й Тертенією: перевірте, чи він діє, і якщо так — попросіть у «Кальярі» маршрут в обхід. У Тортолі-Арбатаксі бетонна смуга 1386 м біля моря."
+      }
+    },
+    {
+      "from": "LIET",
+      "to": "LIEO",
+      "via": [
+        {
+          "name": { "en": "Cala Goloritzé", "uk": "Кала-Голорітце" },
+          "lat": 40.1097,
+          "lon": 9.6914
+        },
+        {
+          "name": { "en": "Gorropu Gorge", "uk": "Ущелина Горропу" },
+          "lat": 40.1914,
+          "lon": 9.5
+        },
+        {
+          "name": { "en": "Tiscali", "uk": "Тіскалі" },
+          "lat": 40.2417,
+          "lon": 9.4792
+        },
+        {
+          "name": { "en": "Cala Gonone", "uk": "Кала-Гононе" },
+          "lat": 40.2833,
+          "lon": 9.6333
+        },
+        {
+          "name": { "en": "Tavolara", "uk": "Таволара" },
+          "lat": 40.9,
+          "lon": 9.7167
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — The Gulf of Orosei, Gorropu and Tavolara.** North of Arbatax limestone cliffs hundreds of metres high line the Gulf of Orosei. At Cala Goloritzé a slender limestone pinnacle rises above a white pebble beach. The route turns inland over the Supramonte to the gorge of Gorropu, among the deepest in Europe, and Mount Tiscali, where a nuragic village lies hidden in a collapsed cave. It returns to the coast at Cala Gonone and follows the shore north past Orosei and Posada to Tavolara, a limestone block rising sheer from the sea in front of Olbia.\n\n*Navigation:* follow the cliffs at 2,500 ft, then cross the Supramonte at 5,500 ft (the karst plateau reaches about 1,400 m, the Gennargentu 1,834 m to the west). Descend to the coast at Cala Gonone and fly north at 2,000 ft. Join the Olbia control zone south of Tavolara; Olbia has a 2,740 m runway.",
+        "uk": "**Етап 6 — Затока Орозеї, Горропу й Таволара.** На північ від Арбатакса затоку Орозеї облямовують вапнякові скелі заввишки сотні метрів. У Кала-Голорітце над білим гальковим пляжем здіймається тонкий вапняковий шпиль. Маршрут повертає вглиб суходолу над Супрамонте до ущелини Горропу, однієї з найглибших у Європі, і гори Тіскалі, де в провалі печери сховане нурагічне селище. Він повертається до моря біля Кала-Гононе й іде берегом на північ повз містечка Орозеї й Позада до Таволари — вапнякової брили, що прямовисно підіймається з моря перед Ольбією.\n\n*Навігація:* ідіть уздовж скель на 2500 футах, далі перетинайте Супрамонте на 5500 футах (карстове плато сягає близько 1400 м, а Дженнардженту на заході — 1834 м). Знижуйтеся до берега біля Кала-Гононе й летіть на північ на 2000 футах. Входьте в контрольовану зону Ольбії на південь від Таволари; в Ольбії смуга 2740 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/La_Maddalena_archipelago",
+    "https://en.wikipedia.org/wiki/Caprera",
+    "https://en.wikipedia.org/wiki/Strait_of_Bonifacio",
+    "https://en.wikipedia.org/wiki/Asinara",
+    "https://en.wikipedia.org/wiki/Neptune%27s_Grotto",
+    "https://en.wikipedia.org/wiki/Tharros",
+    "https://en.wikipedia.org/wiki/Su_Nuraxi_di_Barumini",
+    "https://en.wikipedia.org/wiki/Gorropu",
+    "https://en.wikipedia.org/wiki/Tiscali_(archaeological_site)",
+    "https://en.wikipedia.org/wiki/Decimomannu_Air_Base"
+  ]
+}

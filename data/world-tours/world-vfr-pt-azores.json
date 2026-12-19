@@ -1,0 +1,204 @@
+{
+  "id": "world-vfr-pt-azores",
+  "countries": ["PT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "turboprop",
+  "oceanic": true,
+  "title": {
+    "en": "The Azores: Clippers at Horta, Lajes and Santa Maria",
+    "uk": "Азорські острови: кліпери в Орті, Лажеш і Санта-Марія"
+  },
+  "summary": {
+    "en": "Six legs across the Azores from east to west in a turboprop: from Santa Maria to São Miguel, over the sea to Terceira and Lajes, through Graciosa, São Jorge and past Mount Pico to Horta, where the NC-4 landed in 1919 and Pan Am's clippers called from 1939, and on past Corvo to Flores.",
+    "uk": "Шість етапів через Азорські острови зі сходу на захід на турбогвинтовому літаку: від Санта-Марії до Сан-Мігела, над морем до Терсейри й Лажеша, через Грасіозу, Сан-Жорже й повз гору Піку до Орти, де 1919 року сів NC-4, а з 1939-го зупинялися кліпери Pan Am, і далі повз Корву до Флореша."
+  },
+  "story": {
+    "en": "The Azores lie in the North Atlantic, far west of Portugal, and for a quarter of a century they were a stepping stone for aircraft crossing the ocean. In May 1919 the US Navy flying boat NC-4, commanded by Albert C. Read, came down in the bay of Horta on Faial after the long leg from Newfoundland. It flew on to Ponta Delgada and, after a week of repairs, left on 27 May for Lisbon, completing the first flight across the Atlantic. Twenty years later Pan American's Boeing 314 flying boats made Horta a scheduled stop: the Yankee Clipper brought the first scheduled transatlantic airmail through the harbour on 20 May 1939, and the Dixie Clipper carried the first paying passengers along the same southern route on 28 June.\n\nIn October 1943 the Royal Air Force arrived at Lajes on Terceira and lengthened its runway with steel planking; American transports began landing there in December. In 1944 American forces, with Pan Am technicians, built the airfield on Santa Maria. After the war it became a refuelling stop for airliners crossing to New York, and the island was chosen as the seat of the North Atlantic air traffic control centre.\n\nThe tour follows that history from east to west. It starts on Santa Maria, the first island to be settled, where Columbus came ashore in the Baía dos Anjos in 1493, and crosses to São Miguel past the islet of Vila Franca do Campo. From Ponta Delgada it passes the Sete Cidades caldera and crosses to Terceira and the old town of Angra do Heroísmo, listed by UNESCO in 1983. It then hops through the central group: Graciosa, the cliffs of São Jorge, and the walled vineyards of Pico under Mount Pico, at 2,351 m the highest mountain in Portugal. It reaches Horta through the channel the clippers used and ends with the longest sea leg, past the Capelinhos volcano of 1957–58 and the small island of Corvo, to Flores.\n\nThe weather changes fast: expect strong winds, cloud on the ridges and long stretches of open water between the islands.",
+    "uk": "Азорські острови лежать далеко в Північній Атлантиці, на захід від материкової Португалії, і чверть століття вони були сходинкою для літаків, що перетинали океан. У травні 1919 року летючий човен ВМС США NC-4 під командуванням Альберта К. Ріда сів у затоці Орти на острові Фаял після довгого перельоту з Ньюфаундленду. Далі він перелетів до Понта-Делгади і після тижня ремонту 27 травня вирушив до Лісабона, завершивши перший переліт через Атлантику. Через двадцять років летючі човни Boeing 314 компанії Pan American зробили Орту регулярною зупинкою: Yankee Clipper 20 травня 1939 року провіз через гавань першу регулярну трансатлантичну авіапошту, а Dixie Clipper 28 червня тим самим південним маршрутом доставив перших пасажирів із квитками.\n\nУ жовтні 1943 року на Терсейру, до Лажеша, прибули Королівські повітряні сили Великої Британії й подовжили смугу сталевими плитами; у грудні там почали сідати американські транспортні літаки. 1944 року американські військові разом із техніками Pan Am збудували аеродром на Санта-Марії. Після війни він став місцем дозаправки для авіалайнерів на шляху до Нью-Йорка, а острів обрали осідком центру управління повітряним рухом над Північною Атлантикою.\n\nТур іде слідами цієї історії зі сходу на захід. Він починається на Санта-Марії — першому заселеному острові, де 1493 року в затоці Анжуш висадився Колумб, — і перелітає до Сан-Мігела повз острівець Віла-Франка-ду-Кампу. Від Понта-Делгади маршрут минає кальдеру Сете-Сідадеш і перетинає море до Терсейри та старого міста Ангра-ду-Ероїшму, внесеного до списку ЮНЕСКО 1983 року. Далі він переходить з острова на острів центральної групи: Грасіоза, кручі Сан-Жорже й обнесені мурами виноградники Піку під горою Піку — найвищою горою Португалії заввишки 2351 м. До Орти тур приходить протокою, якою літали кліпери, а закінчується найдовшим морським етапом — повз вулкан Капелінюш, що вивергався 1957–1958 років, і маленький острів Корву — до Флореша.\n\nПогода тут мінлива: чекайте сильного вітру, хмар на хребтах і довгих відтинків відкритої води між островами."
+  },
+  "legs": [
+    {
+      "from": "LPAZ",
+      "to": "LPPD",
+      "via": [
+        {
+          "name": { "en": "Baía dos Anjos, Santa Maria", "uk": "Затока Анжуш, Санта-Марія" },
+          "lat": 37.003,
+          "lon": -25.158
+        },
+        {
+          "name": { "en": "Islet of Vila Franca do Campo", "uk": "Острівець Віла-Франка-ду-Кампу" },
+          "lat": 37.7056,
+          "lon": -25.4444,
+          "q": "Q2655194"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Santa Maria, the Baía dos Anjos and São Miguel.** The big wartime runway of Santa Maria lies on the flat western end of the island. Just north of it is the Baía dos Anjos, the bay where Columbus came ashore in February 1493 on his way back from his first voyage. From there the route heads north-north-west across about 40 NM of open sea to the south coast of São Miguel. The first landmark is the round islet off Vila Franca do Campo, a flooded volcanic crater with a small lagoon inside. The leg then follows the green coast west to Ponta Delgada, the largest town of the Azores.\n\n*Navigation:* climb out north to the bay, then hold about 340° over the water to the islet; cruise 4,500 ft and carry life jackets. Follow the coast west at 2,500 ft, staying offshore of the town. Ponta Delgada has a 2,320 m paved runway close to the city; expect gusty winds off the hills.",
+        "uk": "**Етап 1 — Санта-Марія, затока Анжуш і Сан-Мігел.** Велика смуга воєнних часів на Санта-Марії лежить на пласкому західному краю острова. Одразу на північ від неї — затока Анжуш, де в лютому 1493 року, повертаючись із першої подорожі, висадився Колумб. Звідти маршрут іде на північний північний захід через приблизно 40 морських миль відкритого моря до південного узбережжя Сан-Мігела. Перший орієнтир — круглий острівець біля Віла-Франка-ду-Кампу, затоплений вулканічний кратер із маленькою лагуною всередині. Далі етап іде вздовж зеленого узбережжя на захід до Понта-Делгади, найбільшого міста Азорських островів.\n\n*Навігація:* набирайте висоту на північ до затоки, тоді тримайте курс близько 340° над водою до острівця; крейсерська висота 4500 футів, майте рятувальні жилети. Уздовж узбережжя на захід летіть на 2500 футах, тримаючись над морем біля міста. У Понта-Делгаді смуга 2320 м із твердим покриттям біля самого міста; чекайте поривчастого вітру з пагорбів."
+      }
+    },
+    {
+      "from": "LPPD",
+      "to": "LPLA",
+      "via": [
+        {
+          "name": {
+            "en": "Mosteiros, below the Sete Cidades caldera",
+            "uk": "Моштейруш під кальдерою Сете-Сідадеш"
+          },
+          "lat": 37.893,
+          "lon": -25.82
+        },
+        {
+          "name": {
+            "en": "Angra do Heroísmo Cathedral",
+            "uk": "Кафедральний собор Ангра-ду-Ероїшму"
+          },
+          "lat": 38.6553,
+          "lon": -27.221,
+          "q": "Q7665836"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Sete Cidades and the crossing to Terceira.** From Ponta Delgada the route runs north-west along the coast to the western end of São Miguel. On the left rises the rim of the Sete Cidades caldera, about 6 by 5 km across, with lakes on its floor; the village of Mosteiros lies below it on the north-west shore. From there it is some 80 NM of open Atlantic to Terceira. The route makes landfall at Angra do Heroísmo, whose grid of old streets, listed by UNESCO in 1983, was repaired after the earthquake of 1 January 1980. The volcanic cone of Monte Brasil, with its fortress, closes the harbour on the west. The leg ends across the island at Lajes.\n\n*Navigation:* follow the coast to Mosteiros, keeping the caldera rim to your left rather than crossing it, then hold about 300° over the sea to Angra at 5,500 ft. Carry life jackets. Lajes is an air base shared by the Portuguese Air Force and a civil terminal: contact Lajes approach early. Its runway is 3,310 m and paved.",
+        "uk": "**Етап 2 — Сете-Сідадеш і переліт до Терсейри.** Від Понта-Делгади маршрут іде на північний захід уздовж узбережжя до західного краю Сан-Мігела. Ліворуч здіймається край кальдери Сете-Сідадеш розміром близько 6 на 5 км з озерами на дні; під нею на північно-західному березі лежить селище Моштейруш. Звідти до Терсейри приблизно 80 морських миль відкритої Атлантики. Маршрут виходить до берега біля Ангра-ду-Ероїшму, чию сітку старих вулиць ЮНЕСКО внесла до свого списку 1983 року; місто відбудували після землетрусу 1 січня 1980 року. Вулканічний конус Монте-Бразіл із фортецею закриває гавань із заходу. Етап закінчується по той бік острова, у Лажеші.\n\n*Навігація:* летіть уздовж узбережжя до Моштейруша, лишаючи край кальдери ліворуч і не перетинаючи його, далі тримайте курс близько 300° над морем до Ангри на висоті 5500 футів. Майте рятувальні жилети. Лажеш — авіабаза, яку Повітряні сили Португалії ділять із цивільним терміналом: зв'яжіться з диспетчером підходу Лажеша заздалегідь. Смуга 3310 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "LPLA",
+      "to": "LPGR",
+      "via": [
+        {
+          "name": {
+            "en": "Biscoitos, north coast of Terceira",
+            "uk": "Бішкойтуш, північне узбережжя Терсейри"
+          },
+          "lat": 38.8,
+          "lon": -27.26
+        },
+        {
+          "name": {
+            "en": "Carapacho, below the Caldeira of Graciosa",
+            "uk": "Карапашу під кальдерою Грасіози"
+          },
+          "lat": 39.012,
+          "lon": -27.96
+        },
+        {
+          "name": { "en": "Santa Cruz da Graciosa", "uk": "Санта-Круш-да-Грасіоза" },
+          "lat": 39.086,
+          "lon": -27.995
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Biscoitos and Graciosa.** From Lajes the route follows the north coast of Terceira west to Biscoitos, a village of black lava rock pools and small vineyards walled with stone. It then crosses about 35 NM of sea to Graciosa, the lowest of the central islands. Landfall is at its south-eastern end, where the Caldeira, a crater about 1.6 km wide, rises above the spa village of Carapacho. Inside the crater lies the Furna do Enxofre, a large volcanic cave that Prince Albert I of Monaco visited in 1879. The route then follows the east coast north to Santa Cruz da Graciosa, the island's main town, and the airfield just beyond it.\n\n*Navigation:* follow the coast west from Lajes to Biscoitos at 3,000 ft, then hold about 290° over the sea at 4,500 ft to Carapacho. Pass the Caldeira on its seaward side and follow the coast north at 2,000 ft. Graciosa has a 1,262 m paved runway near the sea; expect crosswinds.",
+        "uk": "**Етап 3 — Бішкойтуш і Грасіоза.** Від Лажеша маршрут іде північним узбережжям Терсейри на захід до Бішкойтуша — селища з природними басейнами в чорній лаві й невеликими виноградниками за кам'яними мурами. Далі він перетинає приблизно 35 морських миль моря до Грасіози, найнижчого з островів центральної групи. До берега маршрут виходить на південно-східному краю острова, де над курортним селищем Карапашу здіймається Кальдейра — кратер завширшки близько 1,6 км. Усередині кратера лежить Фурна-ду-Еншофре, велика вулканічна печера, яку 1879 року відвідав князь Монако Альбер I. Тоді маршрут іде східним узбережжям на північ до Санта-Круш-да-Грасіоза, головного містечка острова, і до аеродрому одразу за ним.\n\n*Навігація:* летіть уздовж узбережжя на захід від Лажеша до Бішкойтуша на 3000 футах, тоді тримайте курс близько 290° над морем на 4500 футах до Карапашу. Обминайте Кальдейру з боку моря й летіть уздовж берега на північ на 2000 футах. На Грасіозі смуга 1262 м із твердим покриттям біля моря; чекайте бокового вітру."
+      }
+    },
+    {
+      "from": "LPGR",
+      "to": "LPSJ",
+      "via": [
+        {
+          "name": { "en": "Ponta dos Rosais, São Jorge", "uk": "Мис Розайш, Сан-Жорже" },
+          "lat": 38.752,
+          "lon": -28.311
+        },
+        {
+          "name": { "en": "Velas", "uk": "Велаш" },
+          "lat": 38.681,
+          "lon": -28.208
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Ponta dos Rosais and Velas.** South-west of Graciosa the long, narrow ridge of São Jorge lies across the sea, about 55 km from end to end, with cliffs falling to the water along most of its length. Here and there landslides and lava flows have built small flat platforms at the foot of the cliffs, the fajãs, with fields and houses on them. The route aims at Ponta dos Rosais, the western point of the island, then follows the south shore to Velas, the main town of western São Jorge, with its harbour below the cliffs. The airfield lies a little farther east on a coastal shelf.\n\n*Navigation:* hold about 225° over the sea from Graciosa to Ponta dos Rosais at 3,500 ft, then turn south-east along the south coast at 2,500 ft to Velas. The ridge rises to 1,053 m at Pico da Esperança, so stay over the coast when cloud is low. São Jorge has a 1,558 m paved runway; expect turbulence in northerly winds.",
+        "uk": "**Етап 4 — Мис Розайш і Велаш.** На південний захід від Грасіози через море лежить довгий вузький хребет Сан-Жорже — близько 55 км від краю до краю, з кручами, що майже всюди обриваються у воду. Подекуди зсуви й лавові потоки утворили біля підніжжя круч невеликі пласкі майданчики — фажани, з полями й будинками. Маршрут іде на мис Розайш, західний край острова, а тоді вздовж південного берега до Велаша, головного містечка західної частини Сан-Жорже, з гаванню під кручами. Аеродром лежить трохи далі на схід на прибережній терасі.\n\n*Навігація:* тримайте курс близько 225° над морем від Грасіози до мису Розайш на 3500 футах, тоді поверніть на південний схід уздовж південного берега на 2500 футах до Велаша. Хребет сягає 1053 м на вершині Піку-да-Есперанса, тож за низької хмарності тримайтеся над узбережжям. На Сан-Жорже смуга 1558 м із твердим покриттям; за північного вітру чекайте турбулентності."
+      }
+    },
+    {
+      "from": "LPSJ",
+      "to": "LPHR",
+      "via": [
+        {
+          "name": { "en": "São Roque do Pico", "uk": "Сан-Роке-ду-Піку" },
+          "lat": 38.523,
+          "lon": -28.318
+        },
+        {
+          "name": {
+            "en": "Pico vineyards, Lajido de Santa Luzia",
+            "uk": "Виноградники Піку, Лажіду-ді-Санта-Лузія"
+          },
+          "lat": 38.5516,
+          "lon": -28.468
+        },
+        {
+          "name": { "en": "Madalena", "uk": "Мадалена" },
+          "lat": 38.536,
+          "lon": -28.528
+        },
+        {
+          "name": { "en": "Horta harbour", "uk": "Гавань Орти" },
+          "lat": 38.5375,
+          "lon": -28.625
+        },
+        {
+          "name": { "en": "Porto Pim bay, Horta", "uk": "Затока Порту-Пін, Орта" },
+          "lat": 38.5225,
+          "lon": -28.63
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Pico's north coast and the clipper harbour at Horta.** The route crosses the channel south from São Jorge to São Roque do Pico and follows Pico's north coast west. Mount Pico rises on the left to 2,351 m, the highest summit in Portugal, often with a cap of cloud. Along the shore near Lajido de Santa Luzia lie the vineyards listed by UNESCO in 2004: thousands of small plots enclosed by black basalt walls that shelter the vines from wind and salt spray. From Madalena the route crosses the narrow channel to Horta. Its harbour is where the NC-4 landed in May 1919 and where Pan Am's Boeing 314 clippers moored from 1939. South of the town lies the bay of Porto Pim under Monte da Guia.\n\n*Navigation:* fly the north coast of Pico at 2,500 ft and pass the mountain beside, never over; strong downdrafts form on its lee side. Cross to Horta harbour and Porto Pim, then turn west along the coast to the airfield. Horta has a 1,592 m paved runway by the sea.",
+        "uk": "**Етап 5 — Північне узбережжя Піку й гавань кліперів в Орті.** Маршрут перетинає протоку на південь від Сан-Жорже до Сан-Роке-ду-Піку й іде північним узбережжям Піку на захід. Ліворуч здіймається гора Піку заввишки 2351 м, найвища вершина Португалії, часто з шапкою хмар. Уздовж берега біля Лажіду-ді-Санта-Лузія лежать виноградники, внесені до списку ЮНЕСКО 2004 року: тисячі маленьких ділянок за мурами з чорного базальту, які захищають лозу від вітру й солоних бризок. Від Мадалени маршрут перетинає вузьку протоку до Орти. У її гавані в травні 1919 року сів NC-4, а з 1939 року швартувалися кліпери Boeing 314 компанії Pan Am. На південь від міста лежить затока Порту-Пін під горою Монте-да-Гія.\n\n*Навігація:* летіть уздовж північного берега Піку на 2500 футах і минайте гору збоку, ніколи не над нею; з підвітряного боку утворюються сильні низхідні потоки. Перетніть протоку до гавані Орти й Порту-Піна, тоді поверніть на захід уздовж узбережжя до аеродрому. В Орті смуга 1592 м із твердим покриттям біля моря."
+      }
+    },
+    {
+      "from": "LPHR",
+      "to": "LPFL",
+      "via": [
+        {
+          "name": { "en": "Capelinhos volcano", "uk": "Вулкан Капелінюш" },
+          "lat": 38.596,
+          "lon": -28.845,
+          "q": "Q1034530"
+        },
+        {
+          "name": { "en": "Vila do Corvo", "uk": "Віла-ду-Корву" },
+          "lat": 39.673,
+          "lon": -31.11
+        },
+        {
+          "name": {
+            "en": "Ponta Delgada, northern Flores",
+            "uk": "Понта-Делгада на півночі Флореша"
+          },
+          "lat": 39.515,
+          "lon": -31.205
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Capelinhos, Corvo and Flores.** The last leg starts with a short run along the west coast of Faial to Capelinhos. Here an eruption in the sea between September 1957 and October 1958 added a new headland of grey ash to the island and half buried the old lighthouse. Beyond it lies the longest crossing of the tour, some 120 NM of open ocean to the western group. The route makes landfall at Corvo, the smallest and northernmost island of the Azores, home to a few hundred people in the village of Vila do Corvo, with the Caldeirão crater rising behind it. It then turns south across the strait to the north coast of Flores and follows the east coast down to Santa Cruz.\n\n*Navigation:* pass Capelinhos on its seaward side at 2,000 ft, then climb to 6,500 ft and hold about 295° for Corvo. Carry life jackets, file a flight plan with Santa Maria Oceanic and keep a fuel reserve for a return to Horta. Flores has a 1,389 m paved runway by the sea; expect gusts off the cliffs.",
+        "uk": "**Етап 6 — Капелінюш, Корву і Флореш.** Останній етап починається коротким відтинком уздовж західного узбережжя Фаялу до Капелінюша. Тут виверження в морі з вересня 1957 по жовтень 1958 року додало до острова новий мис із сірого попелу й наполовину засипало старий маяк. За ним — найдовший переліт туру, приблизно 120 морських миль відкритого океану до західної групи. До берега маршрут виходить біля Корву — найменшого й найпівнічнішого з Азорських островів, де в селищі Віла-ду-Корву живе кілька сотень людей, а за ним здіймається кратер Калдейран. Тоді маршрут повертає на південь через протоку до північного узбережжя Флореша й іде вздовж східного берега до Санта-Круша.\n\n*Навігація:* минайте Капелінюш з боку моря на 2000 футах, тоді наберіть 6500 футів і тримайте курс близько 295° на Корву. Майте рятувальні жилети, подайте план польоту до океанічного центру Санта-Марія й тримайте запас пального на повернення до Орти. На Флореші смуга 1389 м із твердим покриттям біля моря; чекайте поривів вітру від круч."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/NC-4",
+    "https://en.wikipedia.org/wiki/Horta,_Azores",
+    "https://en.wikipedia.org/wiki/Yankee_Clipper_(flying_boat)",
+    "https://panam.org/explorations/1st-transatlantic-passenger-flight",
+    "https://en.wikipedia.org/wiki/Lajes_Field",
+    "https://en.wikipedia.org/wiki/Santa_Maria_Airport_(Azores)",
+    "https://en.wikipedia.org/wiki/Santa_Maria_Island",
+    "https://en.wikipedia.org/wiki/Sete_Cidades_Massif",
+    "https://en.wikipedia.org/wiki/Angra_do_Heroísmo",
+    "https://en.wikipedia.org/wiki/Graciosa",
+    "https://en.wikipedia.org/wiki/São_Jorge_Island",
+    "https://en.wikipedia.org/wiki/Mount_Pico",
+    "https://en.wikipedia.org/wiki/Landscape_of_the_Pico_Island_Vineyard_Culture",
+    "https://en.wikipedia.org/wiki/Capelinhos",
+    "https://en.wikipedia.org/wiki/Corvo_Island"
+  ]
+}

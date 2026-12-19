@@ -1,0 +1,251 @@
+{
+  "id": "world-vfr-de-eifel",
+  "countries": ["DE", "BE"],
+  "coversWithoutStop": ["LU"],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Volcanic Eifel, the High Fens and the Moselle",
+    "uk": "Вулканічний Айфель, Високі Болота й Мозель"
+  },
+  "summary": {
+    "en": "Five legs in a loop from Aachen: Monschau and the High Fens to Spa in Belgium, Vianden in Luxembourg and Roman Trier, down the Moselle past Bernkastel, Cochem and Eltz Castle, then over Maria Laach, the Nürburgring and the maars of Daun, and home past the Eifel National Park.",
+    "uk": "П'ять етапів колом від Аахена: Моншау й Високі Болота до бельгійського Спа, люксембурзький Віанден і римський Трір, униз Мозелем повз Бернкастель, Кохем і замок Ельц, далі над Марія-Лахом, Нюрбургрингом і маарами Дауна і додому повз Національний парк Айфель."
+  },
+  "story": {
+    "en": "The Eifel is a high, wooded plateau between Aachen, the Rhine and the Moselle, and much of it was shaped by volcanoes. Its round crater lakes, the maars, were blown out by steam explosions where rising magma met groundwater; the largest of them, the Laacher See, erupted about 13,000 years ago and threw ash as far as Scandinavia. Scoria cones, basalt quarries and mineral springs are found all over the Volcanic Eifel, and the region is now a UNESCO Global Geopark.\n\nThis loop starts at Aachen, the city of Charlemagne, whose palace chapel became one of the first World Heritage sites in Germany. It crosses Monschau in the Rur valley and the High Fens, a raised bog on the Belgian border with Signal de Botrange, the highest point of Belgium, to Spa, the town that gave its name to spas everywhere. From there it runs south through the Ardennes to Vianden in Luxembourg and on to Trier, founded by the Romans, with the Porta Nigra gate.\n\nThe third leg follows the Moselle downstream between steep vineyards, past Bernkastel and the Reichsburg of Cochem to Eltz Castle, hidden in a side valley and owned by the same family for more than 800 years. The fourth crosses the heart of the volcanic country: the abbey of Maria Laach on its crater lake, the Hohe Acht, the highest summit of the Eifel, the castle and racing circuit of Nürburg and the three maars of Daun. The last leg passes Steinfeld Abbey and the Rursee in the Eifel National Park back to Aachen.\n\nAachen also has a place in aviation history: Hugo Junkers taught there from 1897 to 1912, and Theodore von Kármán led its aerodynamics institute from 1913 until he moved to the United States in the 1930s.",
+    "uk": "Айфель — високе лісисте плато між Аахеном, Рейном і Мозелем, і чималу його частину сформували вулкани. Його круглі кратерні озера, маари, утворилися від парових вибухів там, де магма, що піднімалася, зустрічала ґрунтові води; найбільше з них, Лахер-Зе, вибухнуло близько 13 000 років тому й закинуло попіл аж до Скандинавії. Шлакові конуси, базальтові кар'єри й мінеральні джерела трапляються по всьому Вулканічному Айфелю, і нині край — Глобальний геопарк ЮНЕСКО.\n\nЦя петля починається в Аахені, місті Карла Великого, чия палатинська капела стала однією з перших пам'яток Світової спадщини в Німеччині. Вона перетинає Моншау в долині Рура й Високі Болота — верхове болото на бельгійському кордоні з Сіньяль-де-Ботранж, найвищою точкою Бельгії, — до Спа, міста, що дало назву курортам по всьому світу. Звідти вона йде на південь через Арденни до люксембурзького Віандена й далі до Тріра, заснованого римлянами, з брамою Порта Нігра.\n\nТретій етап іде вниз Мозелем між крутими виноградниками, повз Бернкастель і Райхсбург у Кохемі до замку Ельц, захованого в бічній долині, яким понад 800 років володіє одна родина. Четвертий перетинає серце вулканічного краю: абатство Марія-Лах над кратерним озером, Гое-Ахт — найвищу вершину Айфеля, замок і гоночну трасу Нюрбурга та три маари Дауна. Останній етап минає абатство Штайнфельд і озеро Рурзе в Національному парку Айфель і повертається до Аахена.\n\nАахен має місце і в історії авіації: Гуго Юнкерс викладав тут із 1897 до 1912 року, а Теодор фон Карман очолював тутешній аеродинамічний інститут від 1913 року, доки в 1930-х не переїхав до США."
+  },
+  "legs": [
+    {
+      "from": "EDKA",
+      "to": "EBSP",
+      "via": [
+        {
+          "name": {
+            "en": "Monschau",
+            "uk": "Моншау"
+          },
+          "lat": 50.5547,
+          "lon": 6.24
+        },
+        {
+          "name": {
+            "en": "Signal de Botrange, High Fens",
+            "uk": "Сіньяль-де-Ботранж, Високі Болота"
+          },
+          "lat": 50.5014,
+          "lon": 6.0928,
+          "q": "Q322824"
+        },
+        {
+          "name": {
+            "en": "Mont Rigi, High Fens",
+            "uk": "Мон-Рігі, Високі Болота"
+          },
+          "lat": 50.5106,
+          "lon": 6.0733
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Monschau and the High Fens.** After take-off the towers of Aachen are visible to the south-west, with the octagon of Charlemagne's palace chapel at the heart of the cathedral. The route heads south over the Eifel forest to Monschau, a town of slate-roofed half-timbered houses packed into the narrow Rur valley. West of it lies the High Fens, a plateau of raised bog, heather and spruce on the Belgian border. Signal de Botrange, 694 m, is the highest point of Belgium, marked by a tower, and the research station of Mont Rigi stands nearby on the edge of the bog. The plateau then falls away to Spa in its wooded valley.\n\n*Navigation:* fly south to Monschau, then west across the High Fens to Botrange and Mont Rigi and south-west to Spa. Cruise 3,500 ft; the fens are often in cloud and fog when the valleys are clear. Keep at least 2,000 ft above the nature reserves. Spa-La Sauvenière has a 799 m paved runway on the plateau above the town.",
+        "uk": "**Етап 1 — Моншау й Високі Болота.** Після зльоту на південному заході видно вежі Аахена з восьмикутником палатинської капели Карла Великого в серці собору. Маршрут іде на південь над айфельськими лісами до Моншау — містечка фахверкових будинків під шиферними дахами, затиснутого у вузькій долині Рура. На захід від нього лежать Високі Болота — плато верхових боліт, вересу й ялин на бельгійському кордоні. Сіньяль-де-Ботранж, 694 м, — найвища точка Бельгії, позначена вежею, а поруч на краю болота стоїть наукова станція Мон-Рігі. Далі плато спадає до Спа в лісистій долині.\n\n*Навігація:* летіть на південь до Моншау, потім на захід через Високі Болота до Ботранжа й Мон-Рігі, а тоді на південний захід до Спа. Висота 3500 футів; плато часто в хмарах і тумані, коли в долинах ясно. Над заповідниками тримайтеся щонайменше 2000 футів над рельєфом. У Спа-ла-Совньєр смуга 799 м із твердим покриттям на плато над містом."
+      }
+    },
+    {
+      "from": "EBSP",
+      "to": "EDRT",
+      "via": [
+        {
+          "name": {
+            "en": "Spa-Francorchamps circuit",
+            "uk": "Траса Спа-Франкоршам"
+          },
+          "lat": 50.4372,
+          "lon": 5.9714
+        },
+        {
+          "name": {
+            "en": "St. Vith",
+            "uk": "Санкт-Фіт"
+          },
+          "lat": 50.2817,
+          "lon": 6.1269
+        },
+        {
+          "name": {
+            "en": "Vianden Castle",
+            "uk": "Замок Віанден"
+          },
+          "lat": 49.935,
+          "lon": 6.2028,
+          "q": "Q1014402"
+        },
+        {
+          "name": {
+            "en": "Porta Nigra, Trier",
+            "uk": "Порта Нігра, Трір"
+          },
+          "lat": 49.7597,
+          "lon": 6.6439
+        },
+        {
+          "name": {
+            "en": "Roman basilica, Trier",
+            "uk": "Римська базиліка, Трір"
+          },
+          "lat": 49.7531,
+          "lon": 6.6433,
+          "q": "Q316766"
+        },
+        {
+          "name": {
+            "en": "Amphitheatre, Trier",
+            "uk": "Амфітеатр, Трір"
+          },
+          "lat": 49.7478,
+          "lon": 6.6492
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — the Ardennes, Vianden and Trier.** South of Spa the route passes the racing circuit of Spa-Francorchamps in its forest and crosses the high Ardennes past St. Vith into Luxembourg. Vianden Castle stands on a rock above the Our, which forms the border with Germany; Victor Hugo stayed in the town in 1871. The route then crosses the Bitburg plateau to the Moselle at Trier, founded by the Romans as Augusta Treverorum. The Porta Nigra, a city gate of dark sandstone from the late 2nd century, stands at the edge of the old town, and the Roman basilica and the amphitheatre lie nearby. Föhren is a few miles downstream, north of the river.\n\n*Navigation:* fly south over the Ardennes past Francorchamps and St. Vith to Vianden, then south-east to Trier, over the Porta Nigra, the basilica and the amphitheatre, and north-east to Föhren. Cruise 3,500 ft. Spangdahlem air base lies just north of Föhren: keep out of its control zone. Trier-Föhren has a 1,198 m paved runway.",
+        "uk": "**Етап 2 — Арденни, Віанден і Трір.** На південь від Спа маршрут минає гоночну трасу Спа-Франкоршам у лісі й перетинає високі Арденни повз Санкт-Віт до Люксембургу. Замок Віанден стоїть на скелі над Уром, що є кордоном із Німеччиною; 1871 року в містечку жив Віктор Гюго. Далі маршрут перетинає Бітбурзьке плато до Мозеля біля Тріра, який римляни заснували як Августа Треверорум. Порта Нігра — міська брама з темного пісковику кінця II століття — стоїть на краю старого міста, а неподалік римська базиліка й амфітеатр. Фьорен лежить за кілька миль нижче за течією, на північ від річки.\n\n*Навігація:* летіть на південь над Арденнами повз Франкоршам і Санкт-Фіт до Віандена, потім на південний схід до Тріра, над Порта Нігра, базилікою й амфітеатром, і на північний схід до Фьорена. Висота 3500 футів. Трохи на північ від Фьорена — авіабаза Шпангдалем: не заходьте в її контрольовану зону. У Трір-Фьорені смуга 1198 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "EDRT",
+      "to": "EDRK",
+      "via": [
+        {
+          "name": {
+            "en": "Bernkastel-Kues",
+            "uk": "Бернкастель-Кус"
+          },
+          "lat": 49.9161,
+          "lon": 7.0697
+        },
+        {
+          "name": {
+            "en": "Reichsburg, Cochem",
+            "uk": "Райхсбург, Кохем"
+          },
+          "lat": 50.1453,
+          "lon": 7.1667
+        },
+        {
+          "name": {
+            "en": "Eltz Castle",
+            "uk": "Замок Ельц"
+          },
+          "lat": 50.205,
+          "lon": 7.3367,
+          "q": "Q153426"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — down the Moselle.** Below Trier the Moselle winds in tight loops between slate slopes covered with vines, the Eifel to the north and the Hunsrück to the south. Bernkastel-Kues has a market square of half-timbered houses and the ruin of Landshut castle above it. Farther downstream the Reichsburg of Cochem, rebuilt in neo-Gothic style in the 19th century, crowns a hill above the town. In a wooded side valley north of the river stands Eltz Castle, a cluster of towers on a rock that has never been destroyed and has belonged to the same family for more than 800 years. The leg ends above the Moselle at Winningen near Koblenz.\n\n*Navigation:* follow the Moselle downstream past Bernkastel and Cochem, then turn north to Eltz and east to Winningen. Büchel air base lies just west of Cochem: stay over the valley and east of it. Frankfurt-Hahn lies south of the river. Cruise 2,500–3,000 ft. Koblenz-Winningen has a 1,168 m paved runway on the plateau.",
+        "uk": "**Етап 3 — униз Мозелем.** Нижче Тріра Мозель в'ється тісними петлями між шиферними схилами, вкритими виноградом, — Айфель на півночі, Гунсрюк на півдні. Бернкастель-Кус має ринкову площу з фахверковими будинками й руїну замку Ландсгут над нею. Нижче за течією Райхсбург у Кохемі, відбудований у неоготичному стилі в XIX столітті, вінчає пагорб над містом. У лісистій бічній долині на північ від річки стоїть замок Ельц — гроно веж на скелі, яке ніколи не було зруйноване і яке понад 800 років належить одній родині. Етап закінчується над Мозелем у Віннінгені біля Кобленца.\n\n*Навігація:* ідіть Мозелем униз повз Бернкастель і Кохем, потім поверніть на північ до Ельца й на схід до Віннінгена. Трохи на захід від Кохема — авіабаза Бюхель: тримайтеся над долиною й на схід від неї. Франкфурт-Ган лежить на південь від річки. Висота 2500–3000 футів. У Кобленц-Віннінгені смуга 1168 м із твердим покриттям на плато."
+      }
+    },
+    {
+      "from": "EDRK",
+      "to": "EDKV",
+      "via": [
+        {
+          "name": {
+            "en": "Mendig",
+            "uk": "Мендіг"
+          },
+          "lat": 50.3747,
+          "lon": 7.2797
+        },
+        {
+          "name": {
+            "en": "Maria Laach Abbey",
+            "uk": "Абатство Марія-Лах"
+          },
+          "lat": 50.4023,
+          "lon": 7.2521,
+          "q": "Q334032"
+        },
+        {
+          "name": {
+            "en": "Hohe Acht, south side",
+            "uk": "Гое-Ахт, південний бік"
+          },
+          "lat": 50.366,
+          "lon": 7.0119,
+          "q": "Q315110"
+        },
+        {
+          "name": {
+            "en": "Nürburg and the Nürburgring",
+            "uk": "Нюрбург і Нюрбургринг"
+          },
+          "lat": 50.3431,
+          "lon": 6.9531
+        },
+        {
+          "name": {
+            "en": "Gemündener Maar, Daun",
+            "uk": "Гемюндер-Маар, Даун"
+          },
+          "lat": 50.1775,
+          "lon": 6.8364
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the volcanic heart of the Eifel.** North-west of Koblenz lies the Laacher See, a crater lake about 2 km across left by an eruption some 13,000 years ago. The Romanesque abbey of Maria Laach stands on its shore. The route passes Mendig and its pumice country and then the Hohe Acht, 747 m, the highest summit of the Eifel, a volcanic cone left on the side. Beside it the castle ruin of Nürburg rises above the Nordschleife, the 20 km racing circuit opened in 1927. Farther south-west lie the three maars of Daun, round dark lakes in wooded craters, with the small Gemündener Maar closest to the town. The leg ends at Dahlemer Binz on the open plateau.\n\n*Navigation:* fly west past Mendig to Maria Laach, pass the Hohe Acht to the south and fly over Nürburg to Daun, then north-west to Dahlemer Binz. Cruise 3,500 ft. Dahlemer Binz has a 1,220 m unpaved runway on a high plateau, often windy.",
+        "uk": "**Етап 4 — вулканічне серце Айфеля.** На північний захід від Кобленца лежить Лахер-Зе — кратерне озеро завширшки близько 2 км, що лишилося від виверження приблизно 13 000 років тому. На його березі стоїть романське абатство Марія-Лах. Маршрут минає Меніг із його пемзовим краєм, а тоді Гое-Ахт, 747 м, — найвищу вершину Айфеля, вулканічний конус, який лишають збоку. Поруч над Нордшляйфе, 20-кілометровою гоночною трасою, відкритою 1927 року, здіймаються руїни замку Нюрбург. Далі на південний захід лежать три маари Дауна — круглі темні озера в лісистих кратерах; найближчий до міста — невеликий Гемюндер-Маар. Етап закінчується в Далемер-Бінці на відкритому плато.\n\n*Навігація:* летіть на захід повз Меніг до Марія-Лаха, обминіть Гое-Ахт із півдня, пройдіть над Нюрбургом до Дауна, потім на північний захід до Далемер-Бінца. Висота 3500 футів. У Далемер-Бінці ґрунтова смуга 1220 м на високому плато, часто вітряно."
+      }
+    },
+    {
+      "from": "EDKV",
+      "to": "EDKA",
+      "via": [
+        {
+          "name": {
+            "en": "Steinfeld Abbey",
+            "uk": "Абатство Штайнфельд"
+          },
+          "lat": 50.5025,
+          "lon": 6.5639,
+          "q": "Q883617"
+        },
+        {
+          "name": {
+            "en": "Rursee and the Schwammenauel Dam",
+            "uk": "Рурзе й гребля Швамменауель"
+          },
+          "lat": 50.6375,
+          "lon": 6.4472
+        },
+        {
+          "name": {
+            "en": "Aachen Cathedral and palace chapel",
+            "uk": "Ахенський собор і палацова капела"
+          },
+          "lat": 50.7756,
+          "lon": 6.0839,
+          "q": "Q300739"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Steinfeld, the Rursee and back to Aachen.** North of the airfield lies Steinfeld Abbey, a Romanesque basilica with a large monastery that the Premonstratensian canons ran for centuries. The route then enters the Eifel National Park, founded in 2004, a landscape of beech and oak woods over deep valleys. The Rursee, a long reservoir held back by the Schwammenauel dam, winds through it. Beyond the dam the hills drop to the plain around Düren and Aachen, and the loop closes at Merzbrück.\n\n*Navigation:* fly north to Steinfeld, then north-west along the Rursee to the dam and north-west over the edge of the hills to Aachen, circle the cathedral and turn east to Merzbrück. Keep at least 2,000 ft above the national park; cruise 3,000 ft, descending over the plain. Aachen-Merzbrück has a 1,160 m paved runway.",
+        "uk": "**Етап 5 — Штайнфельд, Рурзе й назад до Аахена.** На північ від аеродрому лежить абатство Штайнфельд — романська базиліка з великим монастирем, яким століттями опікувалися каноніки-премонстранти. Далі маршрут заходить у Національний парк Айфель, заснований 2004 року, — край букових і дубових лісів над глибокими долинами. Крізь нього в'ється Рурзе — довге водосховище за греблею Швамменауель. За греблею пагорби спадають до рівнини довкола Дюрена й Аахена, і петля замикається в Мерцбрюку.\n\n*Навігація:* летіть на північ до Штайнфельда, потім на північний захід уздовж Рурзе до греблі й на північний захід над краєм пагорбів до Аахена, обійдіть собор колом і поверніть на схід до Мерцбрюка. Над національним парком тримайтеся щонайменше 2000 футів над рельєфом; висота 3000 футів, над рівниною знижуйтеся. В Аахен-Мерцбрюку смуга 1160 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Volcanic_Eifel",
+    "https://en.wikipedia.org/wiki/Laacher_See",
+    "https://en.wikipedia.org/wiki/Aachen_Cathedral",
+    "https://en.wikipedia.org/wiki/Signal_de_Botrange",
+    "https://en.wikipedia.org/wiki/Vianden_Castle",
+    "https://en.wikipedia.org/wiki/Porta_Nigra",
+    "https://en.wikipedia.org/wiki/Eltz_Castle",
+    "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+    "https://en.wikipedia.org/wiki/Eifel_National_Park",
+    "https://en.wikipedia.org/wiki/Theodore_von_K%C3%A1rm%C3%A1n"
+  ]
+}

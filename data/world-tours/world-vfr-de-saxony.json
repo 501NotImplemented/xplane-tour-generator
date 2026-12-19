@@ -1,0 +1,260 @@
+{
+  "id": "world-vfr-de-saxony",
+  "countries": ["DE"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Saxony: the Elbe, Palaces and Saxon Switzerland",
+    "uk": "Саксонія: Ельба, палаци й Саксонська Швейцарія"
+  },
+  "summary": {
+    "en": "Seven legs in a loop from Riesa: Meissen and Moritzburg, the sandstone rocks of Saxon Switzerland, Bautzen and Görlitz, Muskau Park and the Spreewald, Torgau and Leipzig, Colditz, Augustusburg and Freiberg.",
+    "uk": "Сім етапів колом від Різи: Мейсен і Моріцбург, пісковикові скелі Саксонської Швейцарії, Бауцен і Герліц, парк Мускау й Шпревальд, Торгау й Лейпциг, Кольдіц, Аугустусбург і Фрайберг."
+  },
+  "story": {
+    "en": "Saxony grew rich on silver from the Ore Mountains and spent the money on castles, palaces and churches along the Elbe. This loop of seven short legs shows that country from a light aircraft, starting and ending at Riesa on the Elbe.\n\nThe first leg follows the river upstream to Meissen, where the Albrechtsburg and the cathedral stand on one rock; in 1710 the castle became the home of the first porcelain manufactory in Europe. Beyond lie the hunting lodge of Moritzburg on its ponds, the baroque city of Dresden and the summer palace of Pillnitz on the riverbank. Above Pirna the Elbe cuts through the sandstone of Saxon Switzerland: the Bastei rocks, the table mountains of Lilienstein and Königstein with its fortress, and the castle of Stolpen.\n\nThe route then turns east to Bautzen, the centre of the Sorbian people, and to Görlitz on the Neisse, Germany's easternmost town, whose old centre came through the Second World War almost undamaged. North of it Prince Pückler laid out Muskau Park across the river, now a World Heritage site shared with Poland. The Spreewald, a maze of channels and alder woods, leads west to Torgau, where American and Soviet troops met on the Elbe in April 1945, and on to Leipzig and the Monument to the Battle of the Nations. The last legs cross the Mulde valley past Colditz and Rochlitz and climb into the foothills of the Ore Mountains to Augustusburg and the old mining town of Freiberg.\n\nSaxony also has a page in aviation history: in Dresden the first German jet airliner, the Baade 152, was built and flew in December 1958. Its works became the aircraft plant that still converts airliners at Dresden airport today.",
+    "uk": "Саксонія розбагатіла на сріблі з Рудних гір і вклала ці гроші в замки, палаци й храми вздовж Ельби. Ця петля із семи коротких етапів показує край із легкомоторного літака; вона починається й закінчується в Різі на Ельбі.\n\nПерший етап іде вгору річкою до Мейсена, де замок Альбрехтсбург і собор стоять на одній скелі; 1710 року в замку відкрили першу в Європі порцелянову мануфактуру. Далі — мисливський замок Моріцбург серед ставків, бароковий Дрезден і літній палац Пільніц на березі. Вище Пірни Ельба прорізає пісковики Саксонської Швейцарії: скелі Бастай, столові гори Ліліенштайн і Кенігштайн із фортецею, замок Штольпен.\n\nДалі маршрут повертає на схід — до Бауцена, осередку лужицьких сербів, і до Герліца на Нисі, найсхіднішого міста Німеччини, чий старий центр пережив Другу світову війну майже неушкодженим. На північ від нього князь Пюклер розбив обабіч річки парк Мускау — тепер це пам'ятка Світової спадщини, спільна з Польщею. Шпревальд, лабіринт проток і вільхових лісів, веде на захід до Торгау, де у квітні 1945 року на Ельбі зустрілися американські й радянські війська, і далі до Лейпцига та Пам'ятника Битві народів. Останні етапи перетинають долину Мульде повз Кольдіц і Рохліц і піднімаються в передгір'я Рудних гір до Аугустусбурга й старого гірничого міста Фрайберг.\n\nСаксонія має свою сторінку і в історії авіації: у Дрездені збудували перший німецький реактивний лайнер Baade 152, який полетів у грудні 1958 року. З його заводу виріс авіаційний завод, що й нині переобладнує лайнери в аеропорту Дрездена."
+  },
+  "legs": [
+    {
+      "from": "EDAU",
+      "to": "EDAR",
+      "via": [
+        {
+          "name": {
+            "en": "Albrechtsburg, Meissen",
+            "uk": "Альбрехтсбург, Мейсен"
+          },
+          "lat": 51.1666,
+          "lon": 13.4714,
+          "q": "Q679009"
+        },
+        {
+          "name": {
+            "en": "Moritzburg Castle",
+            "uk": "Замок Моріцбург"
+          },
+          "lat": 51.1676,
+          "lon": 13.6796,
+          "q": "Q156803"
+        },
+        {
+          "name": {
+            "en": "Zwinger, Dresden",
+            "uk": "Цвінгер, Дрезден"
+          },
+          "lat": 51.0531,
+          "lon": 13.7339,
+          "q": "Q155107"
+        },
+        {
+          "name": {
+            "en": "Frauenkirche, Dresden",
+            "uk": "Фрауенкірхе, Дрезден"
+          },
+          "lat": 51.0517,
+          "lon": 13.7417
+        },
+        {
+          "name": {
+            "en": "Pillnitz Palace",
+            "uk": "Палац Пільніц"
+          },
+          "lat": 51.0089,
+          "lon": 13.8697
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Meissen, Moritzburg and Pillnitz.** From Riesa the route follows the Elbe south-east between vineyard slopes to Meissen. The late-Gothic Albrechtsburg and the cathedral share the rock above the old town; the castle housed the first European porcelain manufactory from 1710. East of the river the baroque hunting lodge of Moritzburg rises from its lake, and beyond the wooded hills lies Dresden with the dome of the Frauenkirche and the Zwinger. Past the city the Elbe swings by Pillnitz, a summer palace with Chinese-style roofs right on the bank, and leads to Pirna.\n\n*Navigation:* follow the Elbe to Meissen, then fly to Moritzburg and south over the Zwinger and the Frauenkirche, and follow the Elbe past Pillnitz to Pirna. Moritzburg and the old town of Dresden lie in the Dresden control zone: call Dresden Tower for the crossing. Cruise 2,500 ft. Pirna has a 1,032 m unpaved runway beside the Elbe.",
+        "uk": "**Етап 1 — Мейсен, Моріцбург і Пільніц.** Від Різи маршрут іде Ельбою на південний схід між схилами виноградників до Мейсена. Пізньоготичний замок Альбрехтсбург і собор ділять скелю над старим містом; від 1710 року в замку працювала перша в Європі порцелянова мануфактура. На схід від річки з озера постає бароковий мисливський замок Моріцбург, а за лісистими пагорбами лежить Дрезден із банею Фрауенкірхе та Цвінгером. За містом Ельба огинає Пільніц — літній палац із дахами в китайському стилі просто на березі — і веде до Пірни.\n\n*Навігація:* летіть уздовж Ельби до Мейсена, потім до Моріцбурга й на південь над Цвінгером і Фрауенкірхе, а далі Ельбою повз Пільніц до Пірни. Моріцбург і старе місто Дрездена лежать у контрольованій зоні Дрездена: попросіть у Dresden Tower дозвіл на перетин. Висота 2500 футів. У Пірні ґрунтова смуга 1032 м біля Ельби."
+      }
+    },
+    {
+      "from": "EDAR",
+      "to": "EDBX",
+      "via": [
+        {
+          "name": {
+            "en": "Königstein Fortress",
+            "uk": "Фортеця Кенігштайн"
+          },
+          "lat": 50.9192,
+          "lon": 14.057
+        },
+        {
+          "name": {
+            "en": "Lilienstein",
+            "uk": "Ліліенштайн"
+          },
+          "lat": 50.9347,
+          "lon": 14.0853
+        },
+        {
+          "name": {
+            "en": "Bastei rocks",
+            "uk": "Скелі Бастай"
+          },
+          "lat": 50.9619,
+          "lon": 14.0736
+        },
+        {
+          "name": {
+            "en": "Stolpen Castle",
+            "uk": "Замок Штольпен"
+          },
+          "lat": 51.0486,
+          "lon": 14.0839
+        },
+        {
+          "name": {
+            "en": "St Peter's Cathedral, Bautzen",
+            "uk": "Собор Святого Петра, Бауцен"
+          },
+          "lat": 51.1824,
+          "lon": 14.4237,
+          "q": "Q317346"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Saxon Switzerland and Bautzen.** Upstream of Pirna the Elbe winds through a canyon of sandstone towers. The fortress of Königstein covers a whole table mountain above the river, with the bare top of Lilienstein facing it. A few miles downstream the Bastei rocks stand some 190 m above the water, crossed by a stone bridge of 1851. The route then turns north-east over the castle hill of Stolpen, where Countess Cosel was held for nearly fifty years, to Bautzen, the centre of the Sorbs, with its towers above the Spree. Its cathedral has been shared by Catholics and Protestants since the Reformation. Farther east lies Görlitz.\n\n*Navigation:* follow the Elbe to Königstein and Lilienstein and back past the Bastei, then head north-east over Stolpen to Bautzen and east along the motorway to Görlitz. Keep at least 2,000 ft above the national park; cruise 3,000 ft. Görlitz has a 751 m unpaved runway close to the Polish border.",
+        "uk": "**Етап 2 — Саксонська Швейцарія й Бауцен.** Вище Пірни Ельба в'ється каньйоном між пісковиковими вежами. Фортеця Кенігштайн займає цілу столову гору над річкою, а навпроти здіймається гола вершина Ліліенштайну. Кількома милями нижче за течією скелі Бастай височать приблизно на 190 м над водою; їх з'єднує кам'яний міст 1851 року. Далі маршрут повертає на північний схід над замковою горою Штольпен, де майже п'ятдесят років тримали графиню Козель, до Бауцена — осередку лужицьких сербів із вежами над Шпрее. Його собор від часів Реформації спільно використовують католики й протестанти. Далі на схід лежить Герліц.\n\n*Навігація:* летіть Ельбою до Кенігштайна й Ліліенштайна й назад повз Бастай, потім на північний схід над Штольпеном до Бауцена і на схід уздовж автобана до Герліца. Над національним парком тримайтеся щонайменше 2000 футів над рельєфом; висота 3000 футів. У Герліці ґрунтова смуга 751 м біля польського кордону."
+      }
+    },
+    {
+      "from": "EDBX",
+      "to": "EDAP",
+      "via": [
+        {
+          "name": {
+            "en": "Görlitz Old Town",
+            "uk": "Старе місто Герліца"
+          },
+          "lat": 51.1556,
+          "lon": 14.9886
+        },
+        {
+          "name": {
+            "en": "Muskau Park",
+            "uk": "Парк Мускау"
+          },
+          "lat": 51.5469,
+          "lon": 14.7256
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Görlitz and Muskau Park.** Görlitz lies on the Neisse, which has formed the border with Poland since 1945; the Polish town of Zgorzelec is its other half. Its old town of Renaissance and baroque houses came through the war almost intact and is often used as a film set. North of the town the route follows the river across the heath and pine woods of Upper Lusatia to Bad Muskau, where Prince Hermann von Pückler-Muskau laid out a landscape park on both banks in the 19th century. The park is a World Heritage site shared by Germany and Poland. The leg ends at Neuhausen near Cottbus, among the lakes of former lignite pits.\n\n*Navigation:* circle the old town on the German bank, then follow the Neisse north to Bad Muskau and turn north-west to Neuhausen; stay west of the river, which is the border. Cruise 2,500 ft. Neuhausen has a 1,112 m unpaved runway.",
+        "uk": "**Етап 3 — Герліц і парк Мускау.** Герліц стоїть на Нисі, яка від 1945 року є кордоном із Польщею; польський Згожелець — друга половина міста. Його старе місто з ренесансними й бароковими будинками пережило війну майже неушкодженим, і його часто знімають у кіно. На північ від міста маршрут іде річкою над вересовищами й сосновими лісами Верхньої Лужиці до Бад-Мускау, де князь Герман фон Пюклер-Мускау в XIX столітті розбив пейзажний парк на обох берегах. Парк — пам'ятка Світової спадщини, спільна для Німеччини й Польщі. Етап закінчується в Нойгаузені біля Котбуса, серед озер колишніх буровугільних кар'єрів.\n\n*Навігація:* облетіть старе місто над німецьким берегом, потім ідіть Нисою на північ до Бад-Мускау й поверніть на північний захід до Нойгаузена; тримайтеся на захід від річки, бо вона — кордон. Висота 2500 футів. У Нойгаузені ґрунтова смуга 1112 м."
+      }
+    },
+    {
+      "from": "EDAP",
+      "to": "EDOG",
+      "via": [
+        {
+          "name": {
+            "en": "Lübbenau, Spreewald",
+            "uk": "Люббенау, Шпревальд"
+          },
+          "lat": 51.8667,
+          "lon": 13.9667
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — the Spreewald.** North-west of Cottbus the Spree splits into hundreds of channels that wind through alder woods, meadows and small villages. The Spreewald is a UNESCO biosphere reserve, and many farms there could long be reached only by punt; the Sorbian and Wendish traditions of Lower Lusatia are still alive in its villages. Lübbenau, with its palace and harbour of flat boats, is the usual gateway. From there the route turns south-west across the flat sandy country of the Elbe-Elster region, with its forests and old lignite lakes, to Torgau on the Elbe.\n\n*Navigation:* fly north-west to Lübbenau and follow the channels a little, then head south-west to Torgau. Keep at least 2,000 ft above the biosphere reserve; cruise 2,500 ft. Torgau-Beilrode, east of the Elbe, has an 800 m unpaved runway.",
+        "uk": "**Етап 4 — Шпревальд.** На північний захід від Котбуса Шпрее розпадається на сотні проток, що в'ються між вільховими лісами, луками й невеликими селами. Шпревальд — біосферний заповідник ЮНЕСКО; до багатьох хуторів тут довго можна було дістатися лише плоскодонкою, а в селах досі живуть традиції лужичан Нижньої Лужиці. Звичайні ворота краю — Люббенау з палацом і пристанню плоских човнів. Звідти маршрут повертає на південний захід над рівним піщаним краєм Ельба-Ельстер, з лісами й озерами старих кар'єрів, до Торгау на Ельбі.\n\n*Навігація:* летіть на північний захід до Люббенау, трохи пройдіть над протоками, потім беріть курс на південний захід до Торгау. Над біосферним заповідником тримайтеся щонайменше 2000 футів над рельєфом; висота 2500 футів. У Торгау-Бейльроде, на схід від Ельби, ґрунтова смуга 800 м."
+      }
+    },
+    {
+      "from": "EDOG",
+      "to": "EDOE",
+      "via": [
+        {
+          "name": {
+            "en": "Hartenfels Castle, Torgau",
+            "uk": "Замок Гартенфельс, Торгау"
+          },
+          "lat": 51.5603,
+          "lon": 13.0094
+        },
+        {
+          "name": {
+            "en": "Monument to the Battle of the Nations",
+            "uk": "Пам'ятник Битві народів"
+          },
+          "lat": 51.3123,
+          "lon": 12.4132
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Torgau and Leipzig.** Across the Elbe from the airfield stands Hartenfels Castle, a Renaissance palace of the Saxon electors with a famous open spiral staircase. On 25 April 1945 American and Soviet troops met on the Elbe here and at Strehla upstream. The route then crosses the farmland south-west to Leipzig. On its south-eastern edge rises the Monument to the Battle of the Nations, a stone mass about 91 m high, completed in 1913 for the centenary of the battle of 1813 against Napoleon. The leg ends at Böhlen, south of the city among lakes left by opencast mines.\n\n*Navigation:* cross the Elbe to Torgau, then fly south-west to the monument and south to Böhlen; Leipzig/Halle airport and its control zone lie north-west of the city, so stay south-east of it. Cruise 2,500 ft, at least 2,000 ft above the city. Böhlen has a 950 m unpaved runway.",
+        "uk": "**Етап 5 — Торгау й Лейпциг.** За Ельбою від аеродрому стоїть замок Гартенфельс — ренесансний палац саксонських курфюрстів зі славетними відкритими гвинтовими сходами. 25 квітня 1945 року тут і вище за течією біля Штрели на Ельбі зустрілися американські й радянські війська. Далі маршрут іде над полями на південний захід до Лейпцига. На його південно-східній околиці здіймається Пам'ятник Битві народів — кам'яна громада заввишки близько 91 м, завершена 1913 року до сторіччя битви 1813 року проти Наполеона. Етап закінчується в Белені на південь від міста, серед озер, що лишилися від кар'єрів.\n\n*Навігація:* перетніть Ельбу до Торгау, потім летіть на південний захід до пам'ятника й на південь до Белена; аеропорт Лейпциг/Галле та його контрольована зона лежать на північний захід від міста, тож тримайтеся південно-східніше. Висота 2500 футів, над містом щонайменше 2000 футів. У Белені ґрунтова смуга 950 м."
+      }
+    },
+    {
+      "from": "EDOE",
+      "to": "EDCJ",
+      "via": [
+        {
+          "name": {
+            "en": "Colditz Castle",
+            "uk": "Замок Кольдіц"
+          },
+          "lat": 51.1306,
+          "lon": 12.8072
+        },
+        {
+          "name": {
+            "en": "Rochlitz Castle",
+            "uk": "Замок Рохліц"
+          },
+          "lat": 51.045,
+          "lon": 12.7983
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 6 — Colditz and Rochlitz.** East of Böhlen the route reaches the valley of the Zwickau Mulde. Colditz Castle stands on a rock above the river; in the Second World War it was a camp for Allied officers, famous for its many escape attempts, and today it houses a museum. A few miles upstream, Rochlitz Castle with its two pointed towers guards the next bend, below the Rochlitzer Berg, whose red porphyry was quarried for buildings across Saxony. The land then rises gently towards Chemnitz and the foothills of the Ore Mountains.\n\n*Navigation:* fly east to the Mulde at Colditz and follow the valley south to Rochlitz, then turn south-east to Jahnsdorf south of Chemnitz. Cruise 3,000 ft. Chemnitz-Jahnsdorf has an 898 m paved runway on rising ground.",
+        "uk": "**Етап 6 — Кольдіц і Рохліц.** На схід від Белена маршрут виходить до долини Цвікауської Мульде. Замок Кольдіц стоїть на скелі над річкою; у Другу світову війну тут був табір для офіцерів союзників, відомий численними спробами втечі, а нині в замку музей. Кількома милями вище за течією наступний закрут стереже замок Рохліц із двома гострими вежами, під горою Рохліцер-Берг, червоний порфір якої йшов на будівлі по всій Саксонії. Далі земля поволі піднімається до Хемніца й передгір'я Рудних гір.\n\n*Навігація:* летіть на схід до Мульде біля Кольдіца, ідіть долиною на південь до Рохліца, потім поверніть на південний схід до Яндорфа на південь від Хемніца. Висота 3000 футів. У Хемніц-Яндорфі смуга 898 м із твердим покриттям на підвищенні."
+      }
+    },
+    {
+      "from": "EDCJ",
+      "to": "EDAU",
+      "via": [
+        {
+          "name": {
+            "en": "Augustusburg Palace",
+            "uk": "Палац Аугустусбург"
+          },
+          "lat": 50.8131,
+          "lon": 13.1006
+        },
+        {
+          "name": {
+            "en": "Freiberg Cathedral",
+            "uk": "Фрайберзький собор"
+          },
+          "lat": 50.9178,
+          "lon": 13.3417
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 7 — Augustusburg, Freiberg and back to the Elbe.** East of Chemnitz the white palace of Augustusburg crowns a hill above the Zschopau valley; Elector Augustus built it as a hunting seat in the 1570s, and it now houses a large motorcycle museum. Freiberg, the next town, was founded on silver: mining began there in the 12th century, and its mining academy of 1765 is the oldest in the world. The cathedral holds two organs by Gottfried Silbermann. From Freiberg the route crosses the farmland north to the Elbe and Riesa.\n\n*Navigation:* fly east to Augustusburg, then north-east to Freiberg and north to Riesa, keeping well west of the Dresden control zone. Cruise 3,500 ft over the hills, descending over the Elbe plain. Riesa has a 1,001 m paved runway.",
+        "uk": "**Етап 7 — Аугустусбург, Фрайберг і назад до Ельби.** На схід від Хемніца білий палац Аугустусбург вінчає пагорб над долиною Чопау; курфюрст Август збудував його як мисливську резиденцію в 1570-х роках, а нині тут великий музей мотоциклів. Наступне місто, Фрайберг, виросло на сріблі: копальні тут почали працювати в XII столітті, а його гірнича академія 1765 року — найстаріша у світі. У соборі стоять два органи Готфріда Зільбермана. Від Фрайберга маршрут іде над полями на північ до Ельби й Різи.\n\n*Навігація:* летіть на схід до Аугустусбурга, потім на північний схід до Фрайберга й на північ до Різи, тримаючись далеко на захід від контрольованої зони Дрездена. Над пагорбами 3500 футів, над рівниною Ельби знижуйтеся. У Різі смуга 1001 м із твердим покриттям."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Albrechtsburg",
+    "https://en.wikipedia.org/wiki/Meissen_porcelain",
+    "https://en.wikipedia.org/wiki/Bastei",
+    "https://en.wikipedia.org/wiki/K%C3%B6nigstein_Fortress",
+    "https://en.wikipedia.org/wiki/Muskau_Park",
+    "https://en.wikipedia.org/wiki/Spreewald",
+    "https://en.wikipedia.org/wiki/Elbe_Day",
+    "https://en.wikipedia.org/wiki/Monument_to_the_Battle_of_the_Nations",
+    "https://en.wikipedia.org/wiki/Colditz_Castle",
+    "https://en.wikipedia.org/wiki/TU_Bergakademie_Freiberg",
+    "https://en.wikipedia.org/wiki/Baade_152"
+  ]
+}

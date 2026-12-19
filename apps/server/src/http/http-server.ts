@@ -103,6 +103,8 @@ export interface HttpServerServices {
   /** How far adding the World VFR tours got, for a page that opens meanwhile. */
   readonly worldTours?: () => WorldToursProgress | undefined;
   readonly uiLanguage: () => string;
+  /** Where an unreadable settings file was copied at this start; null: it was read. */
+  readonly settingsBackup?: () => string | null;
   readonly setUiLanguage: (language: string) => Promise<void>;
   /** How many sights a leg shows; absent: always normal. */
   readonly sightDensity?: {
@@ -377,6 +379,7 @@ export async function createHttpServer(services: HttpServerServices) {
     version: Application.version,
     uptimeSeconds: Math.floor((Date.now() - services.startedAt) / MillisecondsPerSecond),
     uiLanguage: services.uiLanguage(),
+    settingsBackup: services.settingsBackup?.() ?? null,
   }));
 
   app.get(ApiPath.events, (request, reply) => {

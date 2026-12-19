@@ -1,0 +1,203 @@
+{
+  "id": "world-vfr-it-opera",
+  "countries": ["IT"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Italian Opera: From Venice to Pesaro",
+    "uk": "Італійська опера: від Венеції до Пезаро"
+  },
+  "summary": {
+    "en": "Five legs from the Lido of Venice to Fano through the homes of Italian opera: La Fenice, the Teatro Olimpico and the Arena of Verona, Donizetti's Bergamo, Monteverdi's and Stradivari's Cremona, Verdi's Busseto and Parma, Puccini's Torre del Lago and Lucca, Florence and Rossini's Pesaro.",
+    "uk": "П'ять етапів від венеційського Лідо до Фано батьківщинами італійської опери: Ла-Феніче, Олімпійський театр і Арена Верони, Бергамо Доніцетті, Кремона Монтеверді й Страдіварі, Буссето й Парма Верді, Торре-дель-Лаго й Лукка Пуччіні, Флоренція та Пезаро Россіні."
+  },
+  "story": {
+    "en": "Opera was born in Italy around 1600, and for the next three centuries most of its great composers came from a small part of the country north of Rome. This tour links their towns and theatres in five legs, from the Venetian lagoon across the Po plain and the Apennines to the Adriatic.\n\nIt starts at the Lido of Venice, at an airfield opened in the 1920s and named after Giovanni Nicelli, a fighter pilot of the First World War. Venice opened the first public opera house, the Teatro San Cassiano, in 1637; Claudio Monteverdi wrote his last operas here, Antonio Vivaldi was born here, and La Fenice, opened in 1792 and twice rebuilt after fires, saw the first nights of Verdi's Rigoletto and La traviata. The route passes Palladio's Teatro Olimpico in Vicenza and the Roman Arena of Verona, home of an opera festival since 1913, then follows Lake Garda and Brescia, where Puccini's revised Madama Butterfly succeeded in 1904, to Bergamo, the city of Gaetano Donizetti.\n\nCremona gave the world Monteverdi and the violin makers Amati, Stradivari and Guarneri. South of the Po lie Le Roncole, where Giuseppe Verdi was born in 1813, Busseto, where he grew up, and his villa at Sant'Agata. Parma, with its Teatro Regio, holds a Verdi festival every autumn. Over the Cisa Pass the route reaches the Tuscan coast at Torre del Lago, where Giacomo Puccini lived and is buried beside Lake Massaciuccoli, and Lucca, where he was born in 1858.\n\nThe last leg crosses Florence, where a circle of poets and musicians, the Camerata, set out to revive ancient drama in music; Jacopo Peri's Euridice, performed at the Palazzo Pitti in 1600, is the oldest opera whose music survives. Past Urbino the route ends near Pesaro, where Gioachino Rossini was born in 1792 and where a festival of his operas has been held since 1980. Milan's La Scala lies off the route, behind the city's controlled airspace.",
+    "uk": "Опера народилася в Італії близько 1600 року, і впродовж наступних трьох століть більшість її великих композиторів походила з невеликої частини країни на північ від Рима. Цей тур поєднує їхні міста й театри п'ятьма етапами — від Венеційської лагуни через Паданську рівнину й Апенніни до Адріатики.\n\nВін починається на Лідо у Венеції, на аеродромі, відкритому в 1920-х роках і названому на честь Джованні Нічеллі, льотчика-винищувача Першої світової війни. Венеція відкрила перший публічний оперний театр — Сан-Кассіано — 1637 року; тут писав свої останні опери Клаудіо Монтеверді, тут народився Антоніо Вівальді, а театр Ла-Феніче, відкритий 1792 року й двічі відбудований після пожеж, бачив прем'єри «Ріголетто» й «Травіати» Верді. Маршрут минає Олімпійський театр Палладіо у Віченці й римську Арену Верони, де з 1913 року проходить оперний фестиваль, а тоді озеро Гарда й Брешу, де 1904 року з успіхом пройшла перероблена «Мадам Баттерфляй» Пуччіні, — до Бергамо, міста Гаетано Доніцетті.\n\nКремона дала світові Монтеверді та скрипкових майстрів Аматі, Страдіварі й Гварнері. На південь від По лежать Ле-Ронколе, де 1813 року народився Джузеппе Верді, Буссето, де він виріс, і його вілла в Сант'Агаті. Парма з театром Реджо щоосені проводить фестиваль Верді. Через перевал Чиза маршрут виходить до тосканського узбережжя в Торре-дель-Лаго, де біля озера Массачуколі жив і похований Джакомо Пуччіні, і до Лукки, де він народився 1858 року.\n\nОстанній етап перетинає Флоренцію, де гурток поетів і музикантів — Камерата — прагнув відродити античну драму в музиці; «Еврідіка» Якопо Пері, виконана в палаці Пітті 1600 року, — найдавніша опера, музика якої збереглася. Повз Урбіно маршрут закінчується біля Пезаро, де 1792 року народився Джоаккіно Россіні і де з 1980 року проходить фестиваль його опер. Міланська Ла Скала лишається осторонь маршруту, за контрольованим простором міста."
+  },
+  "legs": [
+    {
+      "from": "LIPV",
+      "to": "LIPN",
+      "via": [
+        {
+          "name": { "en": "Teatro La Fenice, Venice", "uk": "Театр Ла-Феніче, Венеція" },
+          "lat": 45.4337,
+          "lon": 12.3336
+        },
+        {
+          "name": { "en": "Teatro Olimpico, Vicenza", "uk": "Олімпійський театр, Віченца" },
+          "lat": 45.5494,
+          "lon": 11.5497
+        },
+        {
+          "name": { "en": "Arena of Verona", "uk": "Арена Верони" },
+          "lat": 45.439,
+          "lon": 10.9944
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Venice, Vicenza and Verona.** From the Lido the route crosses the lagoon over Venice, where La Fenice stands among the roofs near St Mark's Square. On the mainland it runs west across the Veneto plain to Vicenza, the city of Andrea Palladio, whose Teatro Olimpico, opened in 1585, keeps its original wooden stage set of painted streets. The Monti Berici rise south of the city. Beyond lies Verona, in a loop of the Adige, and the oval of its Roman Arena, where an opera festival has been held every summer since 1913.\n\n*Navigation:* the leg begins inside the Venezia control zone: follow the routing Venezia gives and do not fly low over the historic city. Cruise west at 2,500 ft, staying north of Padua and clear of the Vicenza and Verona Villafranca zones as instructed. Verona-Boscomantico has a 1,015 m paved runway on the north-west edge of the city.",
+        "uk": "**Етап 1 — Венеція, Віченца й Верона.** Від Лідо маршрут перетинає лагуну над Венецією, де серед дахів біля площі Сан-Марко стоїть Ла-Феніче. На суходолі він іде на захід через рівнину Венето до Віченци — міста Андреа Палладіо, чий Олімпійський театр, відкритий 1585 року, зберігає первісну дерев'яну декорацію з розписаними вулицями. На південь від міста підіймаються пагорби Монті-Берічі. Далі лежить Верона в петлі Адідже й овал її римської Арени, де щоліта з 1913 року проходить оперний фестиваль.\n\n*Навігація:* етап починається в контрольованій зоні Венеції: летіть маршрутом, який дасть «Венеція», і не знижуйтеся над історичним містом. Ідіть на захід на 2500 футах, на північ від Падуї й за вказівками диспетчерів в обхід зон Віченци й Верони-Віллафранки. У Вероні-Боскомантіко бетонна смуга 1015 м на північно-західному краю міста."
+      }
+    },
+    {
+      "from": "LIPN",
+      "to": "LILV",
+      "via": [
+        {
+          "name": { "en": "Sirmione, Lake Garda", "uk": "Сірміоне, озеро Гарда" },
+          "lat": 45.4925,
+          "lon": 10.6075
+        },
+        {
+          "name": { "en": "Teatro Grande, Brescia", "uk": "Театр Гранде, Бреша" },
+          "lat": 45.5394,
+          "lon": 10.2211
+        },
+        {
+          "name": { "en": "Bergamo Cathedral, Città Alta", "uk": "Собор Бергамо, Верхнє місто" },
+          "lat": 45.7033,
+          "lon": 9.6629,
+          "q": "Q1081902"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Lake Garda, Brescia and Bergamo.** West of Verona the route reaches the southern shore of Lake Garda, where the narrow Sirmione peninsula ends in a moated Scaliger castle and Roman ruins. It follows the foot of the Alps to Brescia, whose Teatro Grande saw the successful revival of Puccini's Madama Butterfly in May 1904, three months after its failure in Milan. Ahead the walled Città Alta of Bergamo crowns its hill; Gaetano Donizetti was born in the lower town in 1797 and lies in the basilica of Santa Maria Maggiore beside the cathedral.\n\n*Navigation:* cruise at 3,000 ft along the edge of the hills. Ghedi and Montichiari airfields lie south of Brescia, and Bergamo Orio al Serio's control zone surrounds the city: call Brescia and Bergamo. Valbrembo has a 901 m paved runway just west of Bergamo, with hills to the north.",
+        "uk": "**Етап 2 — Озеро Гарда, Бреша й Бергамо.** На захід від Верони маршрут виходить до південного берега озера Гарда, де вузький півострів Сірміоне закінчується оточеним ровом замком Скалігерів і римськими руїнами. Він іде вздовж підніжжя Альп до Бреші, чий театр Гранде у травні 1904 року побачив успішне відродження «Мадам Баттерфляй» Пуччіні — через три місяці після її провалу в Мілані. Попереду пагорб вінчає обнесене мурами Верхнє місто Бергамо; Гаетано Доніцетті народився в Нижньому місті 1797 року й похований у базиліці Санта-Марія-Маджоре поруч із собором.\n\n*Навігація:* летіть на 3000 футах уздовж краю пагорбів. На південь від Бреші — аеродроми Гедді й Монтік'ярі, а довкола Бергамо — контрольована зона Оріо-аль-Серіо: виходьте на зв'язок із Брешею й Бергамо. У Вальбрембо бетонна смуга 901 м одразу на захід від Бергамо, з пагорбами на півночі."
+      }
+    },
+    {
+      "from": "LILV",
+      "to": "LILR",
+      "via": [
+        {
+          "name": { "en": "Rocca of Soncino", "uk": "Фортеця Сончино" },
+          "lat": 45.3994,
+          "lon": 9.8725
+        },
+        {
+          "name": { "en": "Cremona Cathedral and the Torrazzo", "uk": "Собор Кремони й Торрацо" },
+          "lat": 45.1335,
+          "lon": 10.0255,
+          "q": "Q913182"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — Soncino and Cremona.** South of Bergamo the route crosses the flat, irrigated Lombard plain of canals, poplar rows and farmsteads. On the Oglio stands the square brick Rocca of Soncino, a Sforza castle with corner towers and a moat. Cremona appears ahead on the Po, its cathedral square dominated by the Torrazzo, one of the tallest medieval brick bell towers in Europe. Claudio Monteverdi was born here in 1567, and the workshops of the Amati, Stradivari and Guarneri made the city the home of the violin; its craft of violin making is on UNESCO's list.\n\n*Navigation:* fly south-east at 2,000 ft across the plain; Milan's controlled airspace lies to the west, so stay east of the Adda. Pass Cremona and turn back to the airfield. Cremona-Migliaro has a short 647 m paved runway on the north side of the city: plan a careful approach.",
+        "uk": "**Етап 3 — Сончино й Кремона.** На південь від Бергамо маршрут перетинає пласку зрошувану Ломбардську рівнину каналів, рядів тополь і хуторів. Над річкою Ольйо стоїть квадратна цегляна фортеця Сончино — замок Сфорца з кутовими вежами й ровом. Попереду над По з'являється Кремона, над соборною площею якої височіє Торрацо — одна з найвищих середньовічних цегляних дзвіниць Європи. Тут 1567 року народився Клаудіо Монтеверді, а майстерні Аматі, Страдіварі й Гварнері зробили місто батьківщиною скрипки; ремесло скрипкових майстрів Кремони внесено до списку ЮНЕСКО.\n\n*Навігація:* летіть на південний схід на 2000 футах над рівниною; контрольований простір Мілана лежить на заході, тож тримайтеся на схід від Адди. Пройдіть над Кремоною й поверніть назад до аеродрому. У Кремоні-Мільяро коротка бетонна смуга 647 м на північному боці міста: заходьте на посадку уважно."
+      }
+    },
+    {
+      "from": "LILR",
+      "to": "LIQL",
+      "via": [
+        {
+          "name": { "en": "Villa Verdi, Sant'Agata", "uk": "Вілла Верді, Сант'Агата" },
+          "lat": 45.011,
+          "lon": 9.959
+        },
+        {
+          "name": { "en": "Busseto, Teatro Verdi", "uk": "Буссето, театр Верді" },
+          "lat": 44.98,
+          "lon": 10.043
+        },
+        {
+          "name": {
+            "en": "Le Roncole, Verdi's birthplace",
+            "uk": "Ле-Ронколе, родинний дім Верді"
+          },
+          "lat": 44.9967,
+          "lon": 10.0617
+        },
+        {
+          "name": {
+            "en": "Teatro Regio and the Pilotta, Parma",
+            "uk": "Театр Реджо й Пілотта, Парма"
+          },
+          "lat": 44.805,
+          "lon": 10.3261,
+          "q": "Q822085"
+        },
+        {
+          "name": { "en": "Cisa Pass", "uk": "Перевал Чиза" },
+          "lat": 44.47,
+          "lon": 9.93
+        },
+        {
+          "name": { "en": "Aulla", "uk": "Аулла" },
+          "lat": 44.2142,
+          "lon": 9.9706
+        },
+        {
+          "name": { "en": "Villa Puccini, Torre del Lago", "uk": "Вілла Пуччіні, Торре-дель-Лаго" },
+          "lat": 43.8297,
+          "lon": 10.285
+        },
+        {
+          "name": { "en": "Lake Massaciuccoli", "uk": "Озеро Массачуколі" },
+          "lat": 43.8333,
+          "lon": 10.3333,
+          "q": "Q1236114"
+        },
+        {
+          "name": { "en": "Lucca Cathedral", "uk": "Собор Лукки" },
+          "lat": 43.8407,
+          "lon": 10.5059,
+          "q": "Q1282278"
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Verdi's country, Parma, the Cisa and Puccini's lake.** Across the Po lies Verdi's country: the villa at Sant'Agata where he lived from 1851, the small town of Busseto with its theatre named after him, and the hamlet of Le Roncole, where he was born in an inn in 1813. Parma follows, with the Teatro Regio beside the great Pilotta palace. The route climbs the Apennines to the Cisa Pass and descends the Magra valley past Aulla to the coast, where the marble quarries of the Apuan Alps whiten the slopes. At Torre del Lago Puccini's villa stands on the shore of Lake Massaciuccoli, and across the plain the walls of Lucca, his birthplace, enclose the old town.\n\n*Navigation:* cross the plain at 2,500 ft, keeping clear of Parma's zone and the military field of Piacenza to the west, then climb to 5,500 ft for the Cisa (1,041 m; ridges higher on both sides). Follow the coast at 2,000 ft; Pisa's control zone lies just south of the lake: call Pisa. Lucca-Tassignano has a 966 m paved runway.",
+        "uk": "**Етап 4 — Край Верді, Парма, Чиза й озеро Пуччіні.** За По лежить край Верді: вілла в Сант'Агаті, де він жив від 1851 року, містечко Буссето з театром його імені й селище Ле-Ронколе, де він 1813 року народився в заїжджому дворі. Далі Парма з театром Реджо поруч із великим палацом Пілотта. Маршрут підіймається в Апенніни до перевалу Чиза й спускається долиною Магри повз містечко Аулла до моря, де мармурові кар'єри Апуанських Альп вибілюють схили. У Торре-дель-Лаго на березі озера Массачуколі стоїть вілла Пуччіні, а за рівниною мури Лукки, його рідного міста, оточують старе місто.\n\n*Навігація:* перетинайте рівнину на 2500 футах, оминаючи зону Парми й військовий аеродром П'яченци на заході, далі наберіть 5500 футів для перевалу Чиза (1041 м; хребти обабіч вищі). Уздовж берега летіть на 2000 футах; одразу на південь від озера — контрольована зона Пізи: виходьте на зв'язок із «Пізою». У Лукці-Тассіньяно бетонна смуга 966 м."
+      }
+    },
+    {
+      "from": "LIQL",
+      "to": "LIDF",
+      "via": [
+        {
+          "name": { "en": "Palazzo Pitti, Florence", "uk": "Палац Пітті, Флоренція" },
+          "lat": 43.7651,
+          "lon": 11.25
+        },
+        {
+          "name": { "en": "Florence Cathedral", "uk": "Флорентійський собор" },
+          "lat": 43.7731,
+          "lon": 11.2569,
+          "q": "Q191739"
+        },
+        {
+          "name": { "en": "Ducal Palace, Urbino", "uk": "Палац герцогів, Урбіно" },
+          "lat": 43.7242,
+          "lon": 12.636,
+          "q": "Q1267721"
+        },
+        {
+          "name": { "en": "Casa Rossini, Pesaro", "uk": "Будинок Россіні, Пезаро" },
+          "lat": 43.9101,
+          "lon": 12.9133
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Florence, Urbino and Rossini's Pesaro.** East of Lucca the route crosses the Arno valley to Florence. On the far bank of the river stands the Palazzo Pitti, where Peri's Euridice was performed in 1600, and across the Ponte Vecchio rises Brunelleschi's dome of the cathedral. The route then crosses the Casentino and the main ridge of the Apennines to Urbino, whose Ducal Palace with its twin towers looks out over the hills of the Marche. It descends to the Adriatic at Pesaro, where the house in which Rossini was born stands in the old town, and turns south along the coast to Fano.\n\n*Navigation:* Florence lies inside the Firenze control zone: ask for a crossing and keep the altitude given. Cruise at 6,500 ft over the Apennines (up to about 1,450 m). Rimini's zone lies north of Pesaro. Fano has a 1,349 m grass runway near the shore.",
+        "uk": "**Етап 5 — Флоренція, Урбіно й Пезаро Россіні.** На схід від Лукки маршрут перетинає долину Арно до Флоренції. На лівому березі річки стоїть палац Пітті, де 1600 року виконали «Еврідіку» Пері, а за мостом Понте-Веккьо здіймається купол собору роботи Брунеллескі. Далі маршрут перетинає Казентіно й головний хребет Апеннін до Урбіно, чий палац герцогів зі своїми вежами-близнюками дивиться на пагорби Марке. Він спускається до Адріатики в Пезаро, де в старому місті стоїть будинок, у якому народився Россіні, і повертає на південь уздовж берега до Фано.\n\n*Навігація:* Флоренція лежить у контрольованій зоні «Фіренце»: попросіть дозвіл на проліт і тримайте задану висоту. Над Апеннінами летіть на 6500 футах (вершини до 1450 м). На північ від Пезаро — зона Ріміні. У Фано трав'яна смуга 1349 м біля берега."
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Teatro_San_Cassiano",
+    "https://en.wikipedia.org/wiki/La_Fenice",
+    "https://en.wikipedia.org/wiki/Teatro_Olimpico",
+    "https://en.wikipedia.org/wiki/Arena_di_Verona_Festival",
+    "https://en.wikipedia.org/wiki/Madama_Butterfly",
+    "https://en.wikipedia.org/wiki/Gaetano_Donizetti",
+    "https://en.wikipedia.org/wiki/Traditional_violin_craftsmanship_in_Cremona",
+    "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+    "https://en.wikipedia.org/wiki/Villa_Puccini",
+    "https://en.wikipedia.org/wiki/Euridice_(Peri)",
+    "https://en.wikipedia.org/wiki/Rossini_Opera_Festival",
+    "https://en.wikipedia.org/wiki/Venice-Lido_Airport"
+  ]
+}

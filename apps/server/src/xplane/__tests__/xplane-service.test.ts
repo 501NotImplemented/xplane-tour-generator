@@ -1,6 +1,6 @@
 // The service over a fake plugin link, installer and tour library.
 import { describe, expect, it } from 'vitest';
-import type { PluginInstallState, Tour } from '@xtour/core';
+import type { PluginInstallState, RecorderStatus, Tour } from '@xtour/core';
 import { PluginCommandKind, type PluginCommand } from '@xtour/xplane';
 import { XPlaneStatusTracker } from '../xplane-integration';
 import { XPlaneService, XPlaneServiceErrorCode } from '../xplane-service';
@@ -29,6 +29,7 @@ const cessna = {
 function setup(
   answer: (command: PluginCommand) => unknown = () => ({ found: [] }),
   aircraft: typeof cessna | null = cessna,
+  recorder: Pick<RecorderStatus, 'state' | 'current'> = { state: 'idle', current: null },
 ) {
   const sent: PluginCommand[] = [];
   let changed = 0;
@@ -73,6 +74,7 @@ function setup(
           }
         : undefined,
     lastAircraft: async () => aircraft,
+    recorder: () => recorder,
     writeConnectionFile: async () => true,
     onChanged: () => {
       changed += 1;
@@ -81,6 +83,7 @@ function setup(
   });
   return {
     service,
+    tracker,
     sent,
     changed: () => changed,
     connect: () => {
@@ -196,5 +199,47 @@ describe('XPlaneService', () => {
     await expect(
       none.service.flyLeg({ tourId: TourId, leg: 0, time: 'now' }),
     ).rejects.toMatchObject({ code: XPlaneServiceErrorCode.noAircraft });
+  });
+
+  it('warns of a flight under way and starts a leg only when the pilot ends it', async () => {
+    const airborne = {
+      state: 'airborne',
+      current: {
+        startedAt: '2026-12-04T11:00:00Z',
+        airborneSeconds: 1800,
+        distanceNm: 60,
+        departure: 'UKKJ',
+        startedAirborne: false,
+      },
+    } as const;
+    const { service, sent, connect } = setup(() => ({ code: 0 }), cessna, airborne);
+    // Not connected: X-Plane has no flight to end.
+    expect((await service.legStarts(TourId, 0)).activeFlight).toBeNull();
+    connect();
+    expect((await service.legStarts(TourId, 0)).activeFlight).toEqual({
+      state: 'airborne',
+      departure: 'UKKJ',
+      airborneSeconds: 1800,
+    });
+    await expect(service.flyLeg({ tourId: TourId, leg: 0, time: 'now' })).rejects.toMatchObject({
+      code: XPlaneServiceErrorCode.activeFlight,
+    });
+    expect(sent).toEqual([]);
+    expect(
+      (await service.flyLeg({ tourId: TourId, leg: 0, time: 'now', replaceFlight: true })).outcome,
+    ).toBe('success');
+  });
+
+  it('sees a flight from the telemetry when the recorder is off', async () => {
+    const { service, tracker, connect } = setup();
+    connect();
+    const telemetry = (values: Record<string, number>) =>
+      tracker.recordTelemetry({ type: 'telemetry', simTimeSeconds: 1, ...values } as never);
+    telemetry({ onGroundAny: 1, groundSpeedMetersPerSecond: 0.2 });
+    expect(service.activeFlight()).toBeNull();
+    telemetry({ onGroundAny: 1, groundSpeedMetersPerSecond: 6 });
+    expect(service.activeFlight()?.state).toBe('taxi-out');
+    telemetry({ onGroundAny: 0, groundSpeedMetersPerSecond: 50 });
+    expect(service.activeFlight()?.state).toBe('airborne');
   });
 });

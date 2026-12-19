@@ -1,0 +1,283 @@
+{
+  "id": "world-vfr-fr-dordogne",
+  "countries": ["FR"],
+  "coversWithoutStop": [],
+  "aircraftClass": "light-piston",
+  "oceanic": false,
+  "title": {
+    "en": "Dordogne and Lot: Caves, Castles and Bastides",
+    "uk": "Дордонь і Ло: печери, замки й бастиди"
+  },
+  "summary": {
+    "en": "Five short legs from Périgueux to Bergerac through the valleys of the Vézère, the Dordogne and the Lot: Lascaux and Turenne, Rocamadour, Saint-Cirq-Lapopie and the Valentré bridge in Cahors, Bonaguil and the bastides of Monflanquin and Monpazier, the castles of Beynac and Castelnaud, Sarlat and the prehistoric shelters of Les Eyzies.",
+    "uk": "П'ять коротких етапів від Періге до Бержерака долинами Везера, Дордоні й Ло: Ласко й Тюренн, Рокамадур, Сен-Сір-Лапопі та міст Валантре в Каорі, Бонагіль і бастиди Монфланкен та Монпазьє, замки Бейнак і Кастельно, Сарла й доісторичні сховища Лез-Езі."
+  },
+  "story": {
+    "en": "The south-west of France between the Massif Central and Bordeaux is a land of limestone plateaus cut by deep green rivers. The Vézère, the Dordogne and the Lot wind through it in tight meanders under ochre cliffs, and nearly every bend carries a castle, a village or a cave. This tour links the best known of them.\n\nThe Vézère valley holds one of the richest concentrations of prehistoric sites in Europe and has been on the UNESCO World Heritage list since 1979. The painted cave of Lascaux near Montignac was found by four teenagers in 1940 and closed to the public in 1963 to protect its paintings; visitors now see faithful replicas nearby. Downstream, Les Eyzies, where the Cro-Magnon rock shelter was excavated in 1868, keeps the National Museum of Prehistory under its cliff, and La Roque Saint-Christophe is a long terrace of shelters and medieval dwellings cut into the rock.\n\nThe castles tell of a frontier. In the Hundred Years' War the Dordogne often separated English and French holdings, and the fortresses of Beynac and Castelnaud face each other across the river. On the Lot stands Bonaguil, a late castle built when artillery was changing warfare. The bastides are planned towns of the 13th century with a square market place and a regular grid of streets: Monpazier was founded in 1284 in the name of Edward I of England, Domme in 1281 by Philip III of France, Monflanquin in 1256 by Alphonse de Poitiers.\n\nOn the Lot, the pilgrimage town of Rocamadour clings to the wall of a canyon, the village of Saint-Cirq-Lapopie looks down on the river from a cliff, and Cahors guards its loop of the Lot with the fortified Valentré bridge of the 14th century.\n\nThe legs are short and the landmarks close together, so this is a tour for a slow aircraft and a clear day; in summer a thick haze often lies over the valleys. Brive's airport, opened in 2010 on a plateau near Souillac, and Bergerac have airline traffic; the other fields are quiet.",
+    "uk": "Південний захід Франції між Центральним масивом і Бордо — край вапнякових плато, порізаних глибокими зеленими річками. Везер, Дордонь і Ло в'ються тут тісними меандрами під вохристими кручами, і майже на кожному закруті стоїть замок, село чи печера. Цей тур поєднує найвідоміші з них.\n\nДолина Везера — одне з найбагатіших скупчень доісторичних пам'яток у Європі, з 1979 року вона в списку Світової спадщини ЮНЕСКО. Розписну печеру Ласко біля Монтіньяка 1940 року знайшли четверо підлітків, а 1963-го її закрили для відвідувачів, щоб зберегти малюнки; тепер поруч показують точні копії. Нижче за течією, у Лез-Езі, де 1868 року розкопали сховище Кро-Маньйон, під кручею стоїть Національний музей доісторії, а Ла-Рок-Сен-Крістоф — довга тераса сховищ і середньовічних жител, вирубаних у скелі.\n\nЗамки розповідають про прикордоння. У Столітню війну Дордонь часто розділяла англійські й французькі володіння, і фортеці Бейнак і Кастельно дивляться одна на одну через річку. На Ло стоїть Бонагіль — пізній замок, збудований тоді, коли артилерія змінювала війну. Бастиди — плановані міста XIII століття з квадратною ринковою площею й рівною сіткою вулиць: Монпазьє заснували 1284 року від імені англійського короля Едуарда I, Домм — 1281 року французький король Філіпп III, Монфланкен — 1256 року Альфонс де Пуатьє.\n\nНа Ло паломницьке містечко Рокамадур чіпляється за стіну каньйону, село Сен-Сір-Лапопі дивиться на річку з кручі, а Каор стереже свою петлю Ло укріпленим мостом Валантре XIV століття.\n\nЕтапи короткі, а пам'ятки близько одна до одної, тож це тур для повільного літака й ясного дня; улітку над долинами часто лежить густий серпанок. Аеропорт Брива, відкритий 2010 року на плато біля Суйяка, і Бержерак приймають рейсові літаки; інші летовища тихі."
+  },
+  "legs": [
+    {
+      "from": "LFBX",
+      "to": "LFSL",
+      "via": [
+        {
+          "name": {
+            "en": "Lascaux cave, Montignac",
+            "uk": "Печера Ласко, Монтіньяк"
+          },
+          "lat": 45.0538,
+          "lon": 1.171
+        },
+        {
+          "name": {
+            "en": "Turenne castle",
+            "uk": "Замок Тюренн"
+          },
+          "lat": 45.0556,
+          "lon": 1.5836
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 1 — Lascaux and Turenne.** From Périgueux the route heads south-east over the wooded hills of the Périgord to the Vézère at Montignac. On the wooded hill just south-east of the town is the cave of Lascaux, found in 1940, with its paintings of horses, bulls and deer some 17,000 years old; the cave itself is closed, and the replica centre Lascaux IV stands at the foot of the hill. The château of Hautefort sits on its ridge about 12 miles to the north, off the route. The leg then crosses the limestone Causse de Martel country east to Turenne, a village climbing a steep hill under the round Tour de César, the keep of the viscounts who ruled here until 1738. Collonges-la-Rouge, a village of red sandstone, lies 3 miles further east.\n\n*Navigation:* fly south-east to the Vézère at Montignac, then east over the hills to the hill of Turenne, and turn south to the airport. Cruise 2,500 ft. Brive-Vallée de la Dordogne has airline traffic: call early. It has a 2,096 m paved runway on a plateau south of Brive.",
+        "uk": "**Етап 1 — Ласко й Тюренн.** Від Періге маршрут іде на південний схід над лісистими пагорбами Перигору до Везера біля Монтіньяка. На лісистому пагорбі одразу на південний схід від містечка — печера Ласко, знайдена 1940 року, з малюнками коней, биків і оленів віком близько 17 000 років; сама печера закрита, а центр-копія Ласко IV стоїть біля підніжжя пагорба. Замок Отфор стоїть на своєму пасмі приблизно за 12 миль на північ, осторонь маршруту. Далі етап перетинає вапняковий край Кос-де-Мартель на схід до Тюренна — села, що дереться крутим пагорбом під круглою вежею Цезаря, донжоном віконтів, які правили тут до 1738 року. Коллонж-ла-Руж, село з червоного пісковику, лежить за 3 милі далі на схід.\n\n*Навігація:* летіть на південний схід до Везера біля Монтіньяка, далі на схід над пагорбами до пагорба Тюренна й поверніть на південь до аеропорту. Висота 2500 футів. Брив — Валле-де-ла-Дордонь приймає рейсові літаки: викликайте заздалегідь. Тут смуга 2096 м із твердим покриттям на плато на південь від Брива."
+      }
+    },
+    {
+      "from": "LFSL",
+      "to": "LFCC",
+      "via": [
+        {
+          "name": {
+            "en": "Souillac Abbey",
+            "uk": "Абатство Суйяк"
+          },
+          "lat": 44.8939,
+          "lon": 1.4772
+        },
+        {
+          "name": {
+            "en": "Rocamadour",
+            "uk": "Рокамадур"
+          },
+          "lat": 44.7994,
+          "lon": 1.6178
+        },
+        {
+          "name": {
+            "en": "Saint-Cirq-Lapopie",
+            "uk": "Сен-Сір-Лапопі"
+          },
+          "lat": 44.4644,
+          "lon": 1.6697
+        },
+        {
+          "name": {
+            "en": "Cahors Cathedral",
+            "uk": "Каорський собор"
+          },
+          "lat": 44.4472,
+          "lon": 1.4431
+        },
+        {
+          "name": {
+            "en": "Pont Valentré, Cahors",
+            "uk": "Міст Валантре, Каор"
+          },
+          "lat": 44.4451,
+          "lon": 1.4318
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 2 — Rocamadour, Saint-Cirq-Lapopie and Cahors.** The route descends to the Dordogne at Souillac, whose Romanesque abbey church is crowned by domes, and turns south-east over the dry Causse de Gramat to the canyon of the Alzou. There Rocamadour is stacked up the cliff: the town at the bottom, the sanctuaries halfway and the castle on top. The leg crosses the causse south to the Lot, where Saint-Cirq-Lapopie stands on a cliff above a bend of the river, its church at the highest point. It then follows the winding Lot west to Cahors, a town almost enclosed by a loop of the river, with its domed cathedral and, on the west side, the Valentré bridge of the 14th century with its three tall towers.\n\n*Navigation:* fly south from the airport to Souillac, then south-east to Rocamadour, south over the causse to the Lot and down the valley to Cahors. Cruise 2,500 ft, at least 1,500 ft above Cahors. Cahors-Lalbenque has a 1,500 m paved runway on the plateau south of the town.",
+        "uk": "**Етап 2 — Рокамадур, Сен-Сір-Лапопі й Каор.** Маршрут знижується до Дордоні біля Суйяка, романську абатську церкву якого вінчають куполи, і повертає на південний схід над сухим плато Кос-де-Грама до каньйону Альзу. Там Рокамадур піднімається кручею ярусами: містечко внизу, святилища посередині й замок угорі. Етап перетинає плато на південь до Ло, де Сен-Сір-Лапопі стоїть на кручі над закрутом річки, а церква — у найвищій точці. Далі маршрут іде звивистою долиною Ло на захід до Каора — міста, майже оточеного петлею річки, з куполами собору, а на західному боці — мостом Валантре XIV століття з трьома високими вежами.\n\n*Навігація:* летіть від аеропорту на південь до Суйяка, далі на південний схід до Рокамадура, на південь над плато до Ло і вниз долиною до Каора. Висота 2500 футів, над Каором щонайменше 1500 футів. У Каор-Лальбенку смуга 1500 м із твердим покриттям на плато на південь від міста."
+      }
+    },
+    {
+      "from": "LFCC",
+      "to": "LFCW",
+      "via": [
+        {
+          "name": {
+            "en": "Luzech and its meander",
+            "uk": "Люзеш і його меандр"
+          },
+          "lat": 44.4783,
+          "lon": 1.2869
+        },
+        {
+          "name": {
+            "en": "Puy-l'Évêque",
+            "uk": "Пюї-л'Евек"
+          },
+          "lat": 44.5044,
+          "lon": 1.1383
+        },
+        {
+          "name": {
+            "en": "Château de Bonaguil",
+            "uk": "Замок Бонагіль"
+          },
+          "lat": 44.5381,
+          "lon": 1.0143,
+          "q": "Q2206135"
+        },
+        {
+          "name": {
+            "en": "Monflanquin bastide",
+            "uk": "Бастида Монфланкен"
+          },
+          "lat": 44.5319,
+          "lon": 0.7678
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 3 — the lower Lot and Bonaguil.** Downstream of Cahors the Lot winds through vineyards of the Cahors wine. At Luzech the river almost closes a loop around the town, leaving only a narrow neck of land, and further on Puy-l'Évêque rises in tiers above the water under its church tower. North of the valley, in a wooded combe, stands Bonaguil, a castle rebuilt from the late 15th century with gun ports and thick towers, when artillery was changing warfare. The route leaves the Lot for the hills of the Haut-Agenais and the bastide of Monflanquin, a hilltop town founded in 1256 around a square arcaded market place, and descends to the Lot again at Villeneuve.\n\n*Navigation:* follow the Lot west from Cahors past Luzech and Puy-l'Évêque, turn north-west to Bonaguil, then west over the hills to Monflanquin and south-west to the field. Cruise 2,000 ft. The prohibited area around the Golfech nuclear power plant on the Garonne lies about 17 NM south of Villeneuve; do not stray south. Villeneuve-sur-Lot has a 1,031 m paved runway.",
+        "uk": "**Етап 3 — нижнє Ло й Бонагіль.** Нижче від Каора Ло в'ється між виноградниками каорського вина. Біля Люзеша річка майже замикає петлю довкола містечка, лишаючи тільки вузький перешийок, а далі Пюї-л'Евек ярусами піднімається над водою під церковною вежею. На північ від долини, у лісистій улоговині, стоїть Бонагіль — замок, перебудований з кінця XV століття з бійницями для гармат і товстими вежами, коли артилерія змінювала війну. Маршрут лишає Ло заради пагорбів Верхнього Аженуа й бастиди Монфланкен — міста на вершині пагорба, заснованого 1256 року довкола квадратної ринкової площі з аркадами, — і знову знижується до Ло біля Вільнева.\n\n*Навігація:* летіть уздовж Ло на захід від Каора повз Люзеш і Пюї-л'Евек, поверніть на північний захід до Бонагіля, далі на захід над пагорбами до Монфланкена й на південний захід до летовища. Висота 2000 футів. Заборонена зона довкола АЕС Гольфеш на Гаронні лежить приблизно за 17 NM на південь від Вільнева; не відхиляйтеся на південь. У Вільнев-сюр-Ло смуга 1031 м із твердим покриттям."
+      }
+    },
+    {
+      "from": "LFCW",
+      "to": "LFDS",
+      "via": [
+        {
+          "name": {
+            "en": "Château de Biron",
+            "uk": "Замок Бірон"
+          },
+          "lat": 44.6322,
+          "lon": 0.8725,
+          "q": "Q1815574"
+        },
+        {
+          "name": {
+            "en": "Monpazier bastide",
+            "uk": "Бастида Монпазьє"
+          },
+          "lat": 44.6808,
+          "lon": 0.8942
+        },
+        {
+          "name": {
+            "en": "Château des Milandes",
+            "uk": "Замок Міланд"
+          },
+          "lat": 44.8236,
+          "lon": 1.1133,
+          "q": "Q2007231"
+        },
+        {
+          "name": {
+            "en": "Château de Castelnaud",
+            "uk": "Замок Кастельно"
+          },
+          "lat": 44.8158,
+          "lon": 1.1489,
+          "q": "Q1011357"
+        },
+        {
+          "name": {
+            "en": "Château de Beynac",
+            "uk": "Замок Бейнак"
+          },
+          "lat": 44.8403,
+          "lon": 1.1453,
+          "q": "Q1011026"
+        },
+        {
+          "name": {
+            "en": "La Roque-Gageac",
+            "uk": "Ла-Рок-Гажак"
+          },
+          "lat": 44.8264,
+          "lon": 1.1825
+        },
+        {
+          "name": {
+            "en": "Domme bastide",
+            "uk": "Бастида Домм"
+          },
+          "lat": 44.8022,
+          "lon": 1.2144
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 4 — Biron, Monpazier and the castles of the Dordogne.** North of Villeneuve the castle of Biron spreads over its hilltop, a mix of buildings from the 12th to the 18th century. A few miles on lies Monpazier, a bastide founded in 1284 whose grid of streets and arcaded square are among the best preserved of their kind. The route crosses the forest of the Bessède to the Dordogne at Les Milandes, the château where the singer Josephine Baker lived from the late 1930s, and reaches the most famous stretch of the river: Castelnaud on the south bank and Beynac on its cliff on the north bank, rivals across the water in the Hundred Years' War, then La Roque-Gageac, its houses pressed under an overhanging cliff, and Domme, a bastide of 1281 on the rock above the river.\n\n*Navigation:* fly north-east to Biron and Monpazier, then over the forest to the Dordogne at Les Milandes and follow the river upstream past Castelnaud, Beynac and La Roque-Gageac to Domme. Cruise 2,000 ft; watch for hot-air balloons over the valley in summer. Sarlat-Domme has a 748 m paved runway on the plateau just south-east of Domme.",
+        "uk": "**Етап 4 — Бірон, Монпазьє й замки Дордоні.** На північ від Вільнева на вершині пагорба розкинувся замок Бірон — суміш будівель від XII до XVIII століття. За кілька миль лежить Монпазьє, бастида, заснована 1284 року, сітка вулиць і площа з аркадами якої належать до найкраще збережених у своєму роді. Маршрут перетинає ліс Бессед до Дордоні біля Міланда — замку, де з кінця 1930-х років жила співачка Жозефіна Бейкер, — і виходить на найвідоміший відтинок річки: Кастельно на південному березі й Бейнак на кручі на північному, суперники через воду в Столітню війну, далі Ла-Рок-Гажак, будинки якого тиснуться під навислою кручею, і Домм — бастида 1281 року на скелі над річкою.\n\n*Навігація:* летіть на північний схід до Бірона й Монпазьє, далі над лісом до Дордоні біля Міланда й угору річкою повз Кастельно, Бейнак і Ла-Рок-Гажак до Домма. Висота 2000 футів; улітку над долиною зважайте на повітряні кулі. У Сарла-Домм смуга 748 м із твердим покриттям на плато одразу на південний схід від Домма."
+      }
+    },
+    {
+      "from": "LFDS",
+      "to": "LFBE",
+      "via": [
+        {
+          "name": {
+            "en": "Sarlat Cathedral and old town",
+            "uk": "Собор і старе місто Сарла"
+          },
+          "lat": 44.8889,
+          "lon": 1.2169,
+          "q": "Q2942447"
+        },
+        {
+          "name": {
+            "en": "Château de Commarque",
+            "uk": "Замок Коммарк"
+          },
+          "lat": 44.9417,
+          "lon": 1.1019,
+          "q": "Q1516747"
+        },
+        {
+          "name": {
+            "en": "La Roque Saint-Christophe",
+            "uk": "Ла-Рок-Сен-Крістоф"
+          },
+          "lat": 44.989,
+          "lon": 1.0688
+        },
+        {
+          "name": {
+            "en": "Les Eyzies, National Museum of Prehistory",
+            "uk": "Лез-Езі, Національний музей доісторії"
+          },
+          "lat": 44.9367,
+          "lon": 1.0181
+        },
+        {
+          "name": {
+            "en": "Limeuil, confluence of the Vézère and the Dordogne",
+            "uk": "Лімей, злиття Везера й Дордоні"
+          },
+          "lat": 44.8853,
+          "lon": 0.8889
+        },
+        {
+          "name": {
+            "en": "Trémolat meander",
+            "uk": "Меандр Тремола"
+          },
+          "lat": 44.8758,
+          "lon": 0.8306
+        }
+      ],
+      "briefing": {
+        "en": "**Leg 5 — Sarlat and the Vézère valley.** The leg starts over Sarlat, a medieval and Renaissance town of golden stone around its cathedral, restored under the law of 1962 that protected France's historic town centres. North-west in the woods rise the towers of Commarque, a ruined castle above a decorated prehistoric cave. The route reaches the Vézère at La Roque Saint-Christophe, a cliff about a kilometre long with terraces of shelters used from prehistory to the Middle Ages, and follows the river down to Les Eyzies, where the National Museum of Prehistory is built into the cliff above the village. At Limeuil the Vézère joins the Dordogne, and just beyond, the Dordogne swings round the wide loop of Trémolat before the last stretch over vineyards to Bergerac.\n\n*Navigation:* fly north over Sarlat, then west to the Vézère and down the valley to Limeuil, then follow the Dordogne west past Trémolat to Bergerac. Cruise 2,000 ft, at least 1,500 ft above Sarlat. Bergerac has a control zone and airline traffic: call before Trémolat. Its paved runway is 2,198 m long.",
+        "uk": "**Етап 5 — Сарла й долина Везера.** Етап починається над Сарла — середньовічним і ренесансним містом із золотавого каменю довкола собору, відновленим за законом 1962 року про охорону історичних центрів міст Франції. На північному заході серед лісу здіймаються вежі Коммарка — руїн замку над розписаною доісторичною печерою. Маршрут виходить до Везера біля Ла-Рок-Сен-Крістофа — кручі завдовжки близько кілометра з терасами сховищ, якими користувалися від доісторії до середньовіччя, — і йде вниз річкою до Лез-Езі, де Національний музей доісторії вбудовано в кручу над селом. Біля Лімея Везер упадає в Дордонь, а одразу далі Дордонь робить широку петлю Тремола перед останнім відтинком над виноградниками до Бержерака.\n\n*Навігація:* летіть на північ над Сарла, далі на захід до Везера й униз долиною до Лімея, тоді вздовж Дордоні на захід повз Тремола до Бержерака. Висота 2000 футів, над Сарла щонайменше 1500 футів. Бержерак має контрольовану зону й рейсові літаки: викликайте до Тремола. Смуга з твердим покриттям завдовжки 2198 м."
+      }
+    }
+  ],
+  "sources": [
+    "https://whc.unesco.org/en/list/85",
+    "https://en.wikipedia.org/wiki/Lascaux",
+    "https://en.wikipedia.org/wiki/Turenne,_Corr%C3%A8ze",
+    "https://en.wikipedia.org/wiki/Rocamadour",
+    "https://en.wikipedia.org/wiki/Pont_Valentr%C3%A9",
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Bonaguil",
+    "https://en.wikipedia.org/wiki/Monpazier",
+    "https://en.wikipedia.org/wiki/Domme",
+    "https://en.wikipedia.org/wiki/Monflanquin",
+    "https://en.wikipedia.org/wiki/La_Roque_Saint-Christophe",
+    "https://en.wikipedia.org/wiki/Brive%E2%80%93Vall%C3%A9e_de_la_Dordogne_Airport"
+  ]
+}

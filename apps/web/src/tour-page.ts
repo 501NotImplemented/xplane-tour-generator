@@ -39,5 +39,5 @@ export const EditPart = {
 export type EditPart = (typeof EditPart)[keyof typeof EditPart];
 
 /** Whether the details typed are being saved or were saved. */
-export const SaveState = { saving: 'saving', saved: 'saved' } as const;
+export const SaveState = { saving: 'saving', saved: 'saved', failed: 'failed' } as const;
 export type SaveState = (typeof SaveState)[keyof typeof SaveState];

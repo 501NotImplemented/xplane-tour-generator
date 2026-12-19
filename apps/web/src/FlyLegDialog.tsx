@@ -15,7 +15,7 @@ import {
   type LegStartsResponse,
   type TourLeg,
 } from '@xtour/core';
-import { api } from './api-client';
+import { ApiRequestError, api } from './api-client';
 import { errorText } from './error-text';
 
 export interface FlyLegTarget {
@@ -23,6 +23,16 @@ export interface FlyLegTarget {
   readonly index: number;
   readonly leg: TourLeg;
 }
+
+/** What the dialog says about a flight under way, by the recorder's state. */
+const ActiveKey: Readonly<Record<string, string>> = {
+  'taxi-out': CommonKey.flyLegActiveTaxiOut,
+  airborne: CommonKey.flyLegActiveAirborne,
+  'landing-roll': CommonKey.flyLegActiveLandingRoll,
+};
+
+/** The server's refusal to end a flight the pilot has not agreed to end. */
+const ActiveFlightCode = 'active-flight';
 
 const OutcomeKey: Readonly<Record<string, string>> = {
   [InitFlightOutcome.invalid]: CommonKey.flyLegOutcomeInvalid,
@@ -45,6 +55,21 @@ export function startFromValue(value: string): FlightStart | undefined {
   if (colon < 0 || name === '') return undefined;
   if (kind !== FlightStartKind.ramp && kind !== FlightStartKind.runway) return undefined;
   return { kind, name };
+}
+
+/**
+ * The start chosen when the dialog opens: the server's suggestion, else
+ * the first parking spot, else the first runway. A select always shows an
+ * option as chosen; an empty choice would show the first one while the
+ * button stayed off, and picking the option already shown changes nothing.
+ */
+export function initialStart(answer: Pick<LegStartsResponse, 'starts' | 'suggested'>): string {
+  if (answer.suggested !== null) return startValue(answer.suggested);
+  const ramp = answer.starts.ramps[0];
+  if (ramp !== undefined) return startValue({ kind: FlightStartKind.ramp, name: ramp.name });
+  const runway = answer.starts.runways[0];
+  if (runway !== undefined) return startValue({ kind: FlightStartKind.runway, name: runway });
+  return '';
 }
 
 function aircraftFile(path: string): string {
@@ -70,6 +95,8 @@ export function FlyLegDialog({
   const [time, setTime] = useState<FlightTimeKind>(FlightTimeKind.planned);
   const [problem, setProblem] = useState<string>();
   const [waiting, setWaiting] = useState(false);
+  /** The pilot agreed to end the flight under way. */
+  const [replace, setReplace] = useState(false);
   const { leg } = target;
 
   useEffect(() => {
@@ -79,7 +106,7 @@ export function FlyLegDialog({
       (answer) => {
         if (!current) return;
         setOptions(answer);
-        setStart(answer.suggested === null ? '' : startValue(answer.suggested));
+        setStart(initialStart(answer));
       },
       (error: unknown) => {
         if (current) setProblem(errorText(error, t));
@@ -113,6 +140,7 @@ export function FlyLegDialog({
         leg: target.index,
         start: chosen,
         time,
+        replaceFlight: replace,
       });
       const values = {
         from: answer.from,
@@ -128,6 +156,11 @@ export function FlyLegDialog({
       }
     } catch (error) {
       setProblem(errorText(error, t));
+      // A flight began since the dialog opened: show it, so the pilot can
+      // choose to end it.
+      if (error instanceof ApiRequestError && error.code === ActiveFlightCode) {
+        api.legStarts(target.tourId, target.index).then(setOptions, () => undefined);
+      }
     } finally {
       setWaiting(false);
     }
@@ -137,6 +170,7 @@ export function FlyLegDialog({
     leg.departAt.indexOf('T') + 1,
     leg.departAt.indexOf('T') + 1 + TimeOfDayLength,
   );
+  const active = options?.activeFlight ?? null;
   const ramps = options?.starts.ramps ?? [];
   const runways = options?.starts.runways ?? [];
 
@@ -212,6 +246,19 @@ export function FlyLegDialog({
             </fieldset>
           </>
         )}
+        {active !== null && (
+          <div className="fly-leg-active" role="alert">
+            <p>{t(ActiveKey[active.state] ?? CommonKey.flyLegActiveAirborne)}</p>
+            <label className="choice">
+              <input
+                type="checkbox"
+                checked={replace}
+                onChange={(event) => setReplace(event.target.checked)}
+              />{' '}
+              {t(CommonKey.flyLegActiveConfirm)}
+            </label>
+          </div>
+        )}
         {waiting && <p role="status">{t(CommonKey.flyLegWaiting)}</p>}
         {problem !== undefined && (
           <p className="error" role="alert">
@@ -226,7 +273,11 @@ export function FlyLegDialog({
             type="submit"
             className="primary"
             disabled={
-              waiting || options === undefined || options.aircraftPath === null || start === ''
+              waiting ||
+              options === undefined ||
+              options.aircraftPath === null ||
+              start === '' ||
+              (active !== null && !replace)
             }
           >
             {t(CommonKey.flyLegFly)}

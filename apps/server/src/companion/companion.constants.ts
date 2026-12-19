@@ -64,6 +64,7 @@ export const CompanionKeys = [
   'flights.rulePause',
   'flights.ruleTimeAcceleration',
   'flights.ruleReplay',
+  'flights.ruleResumed',
   'flights.ruleDiversion',
   'flights.ruleAltitudeBand',
   'flights.ruleSpeedLimit',

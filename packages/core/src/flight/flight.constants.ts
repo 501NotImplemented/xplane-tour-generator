@@ -41,6 +41,8 @@ export const FlightEventKind = {
   teleport: 'teleport',
   /** One of X-Plane's own failures began (an add-on's own systems are not seen). */
   failure: 'failure',
+  /** The flight went on from a saved situation (resumed-flight.ts). */
+  resumed: 'resumed',
 } as const;
 export type FlightEventKind = (typeof FlightEventKind)[keyof typeof FlightEventKind];
 
@@ -160,6 +162,19 @@ export const RecorderLimit = {
   touchdownGSeconds: 2,
 } as const;
 
+/**
+ * How close to the track of an interrupted flight a flight begins that
+ * continues it from a saved situation. The first sample may come some
+ * seconds after the situation's moment.
+ */
+export const ResumeLimit = {
+  distanceNm: 2,
+  altitudeFeet: 1000,
+  headingDegrees: 60,
+  /** Interrupted flights are looked for among this many of the latest. */
+  searchFlights: 50,
+} as const;
+
 /** The flight file (`flights/<id>.json`). */
 export const FlightFormat = {
   name: 'xtour-flight',
@@ -168,6 +183,8 @@ export const FlightFormat = {
   fileExtension: '.json',
   /** Remembers the tour being flown. */
   activeTourFile: 'active-tour.json',
+  /** Results of stored flights that their tours have not taken yet. */
+  pendingFile: 'pending-results.json',
 } as const;
 
 /** Fields of one track point, in the order of the stored tuple. */
@@ -201,6 +218,8 @@ export const ValidationRule = {
   pause: 'pause',
   timeAcceleration: 'time-acceleration',
   replay: 'replay',
+  /** Continued from a saved situation; listed only when it was. */
+  resumed: 'resumed',
   // Phase 3: checked only when the tour or the leg sets them.
   diversion: 'diversion',
   altitudeBand: 'altitude-band',
