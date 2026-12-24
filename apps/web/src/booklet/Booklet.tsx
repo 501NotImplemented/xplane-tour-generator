@@ -25,6 +25,7 @@ import {
   classFits,
   legDifficulty,
   legFactors,
+  legVia,
   type AirportAbout,
   type AirportDatabaseStatus,
   type AirportDetail,
@@ -141,7 +142,9 @@ async function loadBooklet(id: string, language: string): Promise<Loaded> {
         tour.legs.map((leg) => settled(inTime(api.legReportingPoints(leg.from, leg.to)))),
       ),
       Promise.all(tour.legs.map((leg) => settled(inTime(api.legAirspaces(leg.from, leg.to))))),
-      Promise.all(tour.legs.map((leg) => settled(inTime(api.legTerrain(leg.from, leg.to))))),
+      Promise.all(
+        tour.legs.map((leg) => settled(inTime(api.legTerrain(leg.from, leg.to, legVia(leg))))),
+      ),
     ]);
   return {
     tour,
@@ -391,7 +394,12 @@ function BookletPages({ loaded, onMapReady }: { loaded: Loaded; onMapReady: () =
           </thead>
           <tbody>
             {tour.legs.map((leg, index) => {
-              const altitude = legAltitude(leg, tour.stops, profile.visualRules);
+              const altitude = legAltitude(
+                leg,
+                tour.stops,
+                profile.visualRules,
+                loaded.terrain[index]?.highest.elevationFeet,
+              );
               return (
                 <tr key={index}>
                   <td>{index + 1}</td>
@@ -572,7 +580,12 @@ function LegCard({
   const { t: tc } = useTranslation();
   const language = i18n.language;
   const profile = loaded.tour.aircraft.profile;
-  const altitude = legAltitude(leg, loaded.tour.stops, profile.visualRules);
+  const altitude = legAltitude(
+    leg,
+    loaded.tour.stops,
+    profile.visualRules,
+    loaded.terrain[index]?.highest.elevationFeet,
+  );
   const airportsShown = index === 0 ? [leg.from, leg.to] : [leg.to];
 
   return (

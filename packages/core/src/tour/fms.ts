@@ -73,6 +73,19 @@ export type IcaoCodeOf = (ident: string) => string | null | undefined;
 const IcaoShape = /^[A-Z]{4}$/;
 
 /**
+ * An airport's ICAO code from its apt.dat codes. A scenery pack may leave
+ * `icao_code` empty and carry the code as `faa_code` (Alaska by Air's
+ * Akutan, XPA000B: PAUT); an FAA code of another shape (CDB) is not one.
+ */
+export function airportIcaoCode(
+  airport: { readonly icaoCode: string | null; readonly faaCode: string | null } | undefined,
+): string | undefined {
+  return [airport?.icaoCode, airport?.faaCode]
+    .map((code) => code?.trim().toUpperCase())
+    .find((code) => code !== undefined && IcaoShape.test(code));
+}
+
+/**
  * The ident X-Plane's FMS knows an airport by. A Gateway airport without
  * an ICAO-shaped ident of its own (XPA000B, Akutan) is known to the FMS by
  * its ICAO code (PAUT): with the apt.dat ident X-Plane refuses the plan as

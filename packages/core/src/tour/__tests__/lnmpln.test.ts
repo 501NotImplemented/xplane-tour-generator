@@ -55,6 +55,21 @@ describe('Little Navmap plans', () => {
     expect(legCruiseFeet(from, to, banded, FlightRules.vfr)).toBe(3000);
   });
 
+  it('clears the highest ground on the way by 1,000 ft', () => {
+    expect(legCruiseFeet(from, to, leg, FlightRules.vfr, 4229)).toBe(6500);
+    expect(legCruiseFeet(from, to, leg, FlightRules.ifr, 4229)).toBe(6000);
+    // 500 ft below the VFR level would be too low: the next one the same way.
+    expect(legCruiseFeet(from, to, leg, FlightRules.ifr, 5300)).toBe(8000);
+    // Above every VFR level: still not into the ground.
+    expect(legCruiseFeet(from, to, leg, FlightRules.vfr, 14_000)).toBe(15_000);
+    expect(legLnmpln(from, to, leg, { ...options, groundUnknown: true })).toContain(
+      'EDFE to EDFM. Cruise altitude not checked against the terrain</Comment>',
+    );
+    expect(legLnmpln(from, to, leg, { ...options, highestGroundFeet: 4229 })).toContain(
+      '<CruisingAlt>6500</CruisingAlt>',
+    );
+  });
+
   it('writes a plan Little Navmap reads', () => {
     const xml = legLnmpln(from, to, leg, options);
     expect(xml).toContain('<FlightplanType>VFR</FlightplanType>');

@@ -1,6 +1,11 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { RouteStrip } from '@xtour/core';
-import { elevationUrl, routeTerrainLookup, type TerrainStore } from '../route-terrain';
+import {
+  elevationUrl,
+  pacedElevation,
+  routeTerrainLookup,
+  type TerrainStore,
+} from '../route-terrain';
 
 const leg = {
   from: { ident: 'UKKK', latitude: 50.4, longitude: 30.45 },
@@ -26,6 +31,28 @@ describe('elevationUrl', () => {
   });
 });
 
+describe('pacedElevation', () => {
+  it('waits for room in the minute instead of being refused', async () => {
+    let now = 0;
+    const sentAt: number[] = [];
+    const fetchJson = pacedElevation(
+      async () => {
+        sentAt.push(now);
+        return {};
+      },
+      {
+        now: () => now,
+        sleep: async (ms) => {
+          now += ms;
+        },
+      },
+    );
+    const url = elevationUrl(Array.from({ length: 100 }, () => leg.from));
+    for (let index = 0; index < 11; index += 1) await fetchJson(url);
+    expect(sentAt).toEqual([0, 0, 0, 0, 0, 60_000, 60_000, 60_000, 60_000, 60_000, 120_000]);
+  });
+});
+
 describe('routeTerrainLookup', () => {
   it('asks once per leg and keeps the strip', async () => {
     const fetchJson = vi.fn(async (url: string) => {
@@ -44,6 +71,30 @@ describe('routeTerrainLookup', () => {
     const again = routeTerrainLookup({ fetchJson, store });
     expect(await again(leg)).toEqual(strip);
     expect(fetchJson).toHaveBeenCalledTimes(1);
+  });
+
+  it('looks along the waypoints and keeps that way apart from the straight one', async () => {
+    const urls: URL[] = [];
+    const fetchJson = vi.fn(async (url: string) => {
+      urls.push(new URL(url));
+      const count = new URL(url).searchParams.get('latitude')?.split(',').length ?? 0;
+      return { elevation: Array.from({ length: count }, () => 100) };
+    });
+    const store = memoryStore();
+    const lookup = routeTerrainLookup({ fetchJson, store });
+    const straight = await lookup(leg);
+    const via = [{ latitude: 51, longitude: 30.3 }];
+    const around = await lookup({ ...leg, via });
+    expect(fetchJson).toHaveBeenCalledTimes(2);
+    expect(around?.distanceNm).toBeGreaterThan((straight?.distanceNm ?? 0) * 2);
+    expect(straight?.path).toBeUndefined();
+    expect(around?.path).toHaveLength(3);
+    const latitudes = urls[1]?.searchParams.get('latitude')?.split(',').map(Number) ?? [];
+    expect(Math.max(...latitudes)).toBeGreaterThan(50.95);
+    expect([...store.kept.keys()]).toEqual([
+      'UKKK_UKKM',
+      expect.stringMatching(/^UKKK_UKKM_[0-9a-f]{16}$/),
+    ]);
   });
 
   it('fails on an answer without heights and tries again next time', async () => {

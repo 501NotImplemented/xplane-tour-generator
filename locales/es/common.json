@@ -878,7 +878,7 @@
     "courseHint": "Rumbo magnético en la salida",
     "time": "Tiempo",
     "altitude": "Alt., ft",
-    "altitudeHint": "Altitud: un nivel de crucero VFR sugerido según la regla semicircular, solo por encima de ambos aeropuertos; para un tramo con ruta IFR, su nivel. Compruebe el terreno en la carta.",
+    "altitudeHint": "Altitud: un nivel de crucero VFR sugerido según la regla semicircular, por encima de ambos aeropuertos y al menos 1000 ft sobre el terreno más alto del recorrido, si se conoce; para un tramo con ruta IFR, su nivel. * – terreno aún desconocido: abra el tramo. Compruebe el terreno en la carta.",
     "details": "Detalles",
     "detailsOf": "Detalles del tramo {{number}}",
     "simBrief": "Planificar {{from}} → {{to}} en SimBrief",

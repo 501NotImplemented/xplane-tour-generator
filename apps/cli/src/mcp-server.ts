@@ -1224,7 +1224,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       description:
         "Writes the tour's X-Plane FMS plans or Little Navmap plans (one per leg), or its " +
         '.xtour package, and ' +
-        'returns the file paths.',
+        'returns the file paths. Little Navmap plans clear the ground along the leg by ' +
+        '1,000 ft; one made without it says so in its comment.',
       inputSchema: ExportTourInput,
       annotations: { ...writing, idempotentHint: true },
     },

@@ -25,7 +25,12 @@ import {
   sightsAround,
   companionStrip,
   sightLookText,
+  airportIcaoCode,
   coursePosition,
+  legVia,
+  pathPosition,
+  RouteStripLimit,
+  type GeoPoint,
   type RouteStrip,
   type Sight,
   type RecorderStatus,
@@ -81,6 +86,7 @@ import {
   folderFoodStore,
   OverpassTimeoutMs,
   routeTerrainLookup,
+  pacedElevation,
   folderTerrainStore,
   reportingPointsLookup,
   WikimediaUserAgent,
@@ -303,7 +309,7 @@ async function main(): Promise<void> {
     tours,
     airportStarts: (ident) => airports.airportStarts(ident),
     recorder: () => flightService.status(),
-    icaoOf: (ident) => airports.airport(ident)?.icaoCode,
+    icaoOf: (ident) => airportIcaoCode(airports.airport(ident)),
     lastAircraft: () => flightService.lastAircraft(),
     writeConnectionFile,
     onChanged: broadcastXPlane,
@@ -530,7 +536,7 @@ async function main(): Promise<void> {
     store: folderSightStore(path.join(directories.data, FileName.sights)),
   });
   const legTerrain = routeTerrainLookup({
-    fetchJson: oneAtATime(httpFetchJson(WikimediaUserAgent)),
+    fetchJson: oneAtATime(pacedElevation(httpFetchJson(WikimediaUserAgent))),
     store: folderTerrainStore(path.join(directories.data, FileName.terrain)),
   });
   // The current leg's sights and ground for the companion: looked up once per leg, never waited for.
@@ -538,6 +544,7 @@ async function main(): Promise<void> {
   const companionTerrain = latestLookup<RouteStrip | null>(null);
   const companionLegExtras = (
     leg: CompanionState['current'],
+    via: readonly GeoPoint[],
   ): Pick<CompanionState, 'sights' | 'strip'> => {
     const position = flightService.position();
     if (leg === null || position === undefined) return {};
@@ -550,17 +557,21 @@ async function main(): Promise<void> {
     const sights = companionSights(`${ends}:${language}:${density}`, () =>
       legSights({ from, to }, language, density),
     );
-    const strip = companionTerrain(ends, () =>
+    const way = via.map((point) => `${point.latitude},${point.longitude}`).join(';');
+    const strip = companionTerrain(`${ends}:${way}`, () =>
       legTerrain({
         from: { ident: from.ident, latitude: from.latitude, longitude: from.longitude },
         to: { ident: to.ident, latitude: to.latitude, longitude: to.longitude },
+        via,
       }),
     );
+    const onWay = strip?.path === undefined ? undefined : pathPosition(strip.path, position);
     const aircraft =
-      position.altitudeFeet === undefined
+      position.altitudeFeet === undefined ||
+      (onWay !== undefined && onWay.offNm > RouteStripLimit.maxOffNm)
         ? null
         : {
-            alongNm: coursePosition(from, to, position).alongNm,
+            alongNm: onWay?.alongNm ?? coursePosition(from, to, position).alongNm,
             altitudeFeet: position.altitudeFeet,
           };
     return {
@@ -617,8 +628,11 @@ async function main(): Promise<void> {
   const companionNow = async (): Promise<CompanionState> => {
     const status = flightService.status();
     const newBadges = await lastFlightBadges(status.lastFlight);
-    const extrasOf = (view: CompanionState) => companionLegExtras(view.current);
     const tour = status.activeTourId === null ? undefined : await tours.get(status.activeTourId);
+    const extrasOf = (view: CompanionState) => {
+      const leg = view.current === null ? undefined : tour?.legs[view.current.index];
+      return companionLegExtras(view.current, leg === undefined ? [] : legVia(leg));
+    };
     const airport = (ident: string) => airports.airport(ident);
     const view = companionState({
       tour,

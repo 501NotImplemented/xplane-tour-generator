@@ -524,6 +524,30 @@ describe('HTTP server', () => {
     await server.close();
   });
 
+  it('looks up the ground along the points a leg passes', async () => {
+    const asked: unknown[] = [];
+    const { server } = await createServer({
+      legTerrain: async (leg) => {
+        asked.push(leg.via);
+        return null;
+      },
+    });
+    const get = (query: string) =>
+      server.inject({ url: `${ApiPath.legTerrain}?from=UKKK&to=UKKK${query}`, headers });
+    expect((await get('')).statusCode).toBe(200);
+    expect((await get('&via=55.1,-162.35;55.2,-162')).statusCode).toBe(200);
+    expect(asked).toEqual([
+      [],
+      [
+        { latitude: 55.1, longitude: -162.35 },
+        { latitude: 55.2, longitude: -162 },
+      ],
+    ]);
+    for (const bad of ['91,0', '55', 'a,b', '55,', '55,1,2'])
+      expect((await get(`&via=${bad}`)).statusCode).toBe(400);
+    await server.close();
+  });
+
   it('looks up the sights and reporting points of a leg between known airports', async () => {
     const asked: string[] = [];
     const { server } = await createServer({

@@ -29,18 +29,26 @@ export interface LegAirport {
   readonly elevationFeet?: number | null | undefined;
 }
 
-/** The suggested VFR altitude of a leg, for VFR aircraft classes only. */
+/**
+ * The suggested VFR altitude of a leg, for VFR aircraft classes only, over
+ * the highest ground on its way when that is known.
+ */
 export function legAltitude(
   leg: RouteLeg & { readonly ifr?: { readonly cruiseFeet: number } },
   airports: readonly LegAirport[],
   visualRules: boolean,
+  highestGroundFeet?: number,
 ): number | undefined {
   // A leg with an IFR route flies its planned level (section 22).
   if (leg.ifr !== undefined) return leg.ifr.cruiseFeet;
   if (!visualRules) return undefined;
   const elevation = (ident: string) =>
     airports.find((airport) => airport.ident === ident)?.elevationFeet;
-  return suggestedVfrAltitude(leg.courseMagnetic, [elevation(leg.from), elevation(leg.to)]);
+  return suggestedVfrAltitude(
+    leg.courseMagnetic,
+    [elevation(leg.from), elevation(leg.to)],
+    highestGroundFeet,
+  );
 }
 
 const SurfaceKeys: Readonly<Record<string, string>> = {

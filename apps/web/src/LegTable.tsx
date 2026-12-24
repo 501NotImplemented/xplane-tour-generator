@@ -10,6 +10,7 @@ import { useTranslation } from 'react-i18next';
 import { CommonKey, timetableFlightSummary, type RouteLeg, type TourLeg } from '@xtour/core';
 import { LegBriefing } from './LegBriefing';
 import { LegSights, type SightWaypointAction } from './LegSights';
+import { highestGroundFeet, useLegGround } from './use-leg-ground';
 import { compactDuration, legAltitude, simBriefUrl, type LegAirport } from './leg-view';
 import { alternatesText, formatCourse, formatDuration, formatUtc } from './route-description';
 
@@ -24,6 +25,7 @@ export function LegTable<Leg extends RouteLeg>({
   spokes,
   notes,
   sightWaypoint,
+  saved = false,
 }: {
   legs: readonly Leg[];
   airports: readonly LegAirport[];
@@ -39,9 +41,12 @@ export function LegTable<Leg extends RouteLeg>({
   notes?: ReadonlyMap<number, readonly { readonly text: string; readonly problem: boolean }[]>;
   /** Sights of a leg can be made its mandatory waypoints (a saved tour). */
   sightWaypoint?: (index: number) => SightWaypointAction | undefined;
+  /** A saved tour: the ground under its closed legs is looked up too. */
+  saved?: boolean;
 }) {
   const { t, i18n } = useTranslation();
   const [open, setOpen] = useState<ReadonlySet<number>>(new Set());
+  const ground = useLegGround(legs, open, saved && visualRules);
   const name = (ident: string) => airports.find((airport) => airport.ident === ident)?.name ?? '';
   const toggle = (index: number) =>
     setOpen((current) => {
@@ -80,7 +85,10 @@ export function LegTable<Leg extends RouteLeg>({
         </thead>
         <tbody>
           {legs.map((leg, index) => {
-            const altitude = legAltitude(leg, airports, visualRules);
+            const strip = ground(index);
+            const altitude = legAltitude(leg, airports, visualRules, highestGroundFeet(strip));
+            const groundKnown =
+              highestGroundFeet(strip) !== undefined || ('ifr' in leg && leg.ifr !== undefined);
             const simBrief = simBriefUrl(leg.from, leg.to);
             const opened = open.has(index);
             const extra = rowClass?.(index);
@@ -123,7 +131,9 @@ export function LegTable<Leg extends RouteLeg>({
                     {compactDuration(leg.minutes)}
                   </td>
                   <td className="number">
-                    {altitude === undefined ? '—' : altitude.toLocaleString(i18n.language)}
+                    {altitude === undefined
+                      ? '—'
+                      : `${altitude.toLocaleString(i18n.language)}${groundKnown ? '' : ' *'}`}
                   </td>
                   <td>
                     <button
@@ -165,6 +175,7 @@ export function LegTable<Leg extends RouteLeg>({
                           to={leg.to}
                           distanceNm={leg.distanceNm}
                           plannedFeet={altitude}
+                          strip={strip ?? 'loading'}
                           waypoint={sightWaypoint?.(index)}
                         />
                       </LegBriefing>

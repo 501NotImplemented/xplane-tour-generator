@@ -864,7 +864,7 @@
     "courseHint": "Magnetic course at the departure",
     "time": "Time",
     "altitude": "Alt, ft",
-    "altitudeHint": "Altitude: a suggested VFR cruising level by the semicircular rule, above both airports only; for a leg with an IFR route, its level. Check the terrain on the chart.",
+    "altitudeHint": "Altitude: a suggested VFR cruising level by the semicircular rule, above both airports and at least 1,000 ft above the highest ground on the way, where it is known; for a leg with an IFR route, its level. * – ground not known yet: open the leg. Check the terrain on the chart.",
     "details": "Details",
     "detailsOf": "Details of leg {{number}}",
     "simBrief": "Plan {{from}} → {{to}} in SimBrief",

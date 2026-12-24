@@ -864,7 +864,7 @@
     "courseHint": "Missweisender Kurs am Abflugort",
     "time": "Zeit",
     "altitude": "Höhe, ft",
-    "altitudeHint": "Höhe: eine empfohlene VFR-Reiseflughöhe nach der Halbkreisregel, nur über beiden Flugplätzen; bei einer Etappe mit IFR-Route deren Flughöhe. Prüfen Sie das Gelände auf der Karte.",
+    "altitudeHint": "Höhe: eine empfohlene VFR-Reiseflughöhe nach der Halbkreisregel, über beiden Flugplätzen und mindestens 1.000 ft über dem höchsten Gelände auf der Strecke, soweit bekannt; bei einer Etappe mit IFR-Route deren Flughöhe. * – Gelände noch nicht bekannt: Öffnen Sie die Etappe. Prüfen Sie das Gelände auf der Karte.",
     "details": "Details",
     "detailsOf": "Details zu Etappe {{number}}",
     "simBrief": "{{from}} → {{to}} in SimBrief planen",

@@ -266,10 +266,33 @@ const TafQuery = z.object({
     .transform((value) => [...new Set(value.split(',').filter((ident) => ident !== ''))])
     .pipe(z.array(z.string()).min(1).max(MaxTafAirports)),
 });
+const MaxViaPoints = 500;
+/** Longest "-12.34567,-123.45678;". */
+const MaxViaPointLength = 24;
+const MaxLatitude = 90;
+const MaxLongitude = 180;
+const Decimal = /^-?\d+(\.\d+)?$/;
+const Degrees = (max: number) =>
+  z.string().regex(Decimal).transform(Number).pipe(z.number().min(-max).max(max));
+/** A leg's points on the way: "55.1,-162.3;55.2,-162.1". */
+const LegVia = z
+  .string()
+  .max(MaxViaPoints * MaxViaPointLength)
+  .transform((text) => (text === '' ? [] : text.split(';').map((point) => point.split(','))))
+  .pipe(
+    z
+      .array(
+        z
+          .tuple([Degrees(MaxLatitude), Degrees(MaxLongitude)])
+          .transform(([latitude, longitude]) => ({ latitude, longitude })),
+      )
+      .max(MaxViaPoints),
+  );
 const LegQuery = z.object({
   from: z.string().min(1).max(MaxQueryLength),
   to: z.string().min(1).max(MaxQueryLength),
   language: z.string().min(1).max(MaxQueryLength).optional(),
+  via: LegVia.optional(),
 });
 const MaxKeyLength = 200;
 /** {} (every part balanced) or weights that leave at least one part on. */
@@ -321,6 +344,7 @@ export async function createHttpServer(services: HttpServerServices) {
       ? {}
       : { littleNavmapPerformance: services.littleNavmapPerformance }),
     ...(services.openPlan === undefined ? {} : { openPlan: services.openPlan }),
+    ...(services.legTerrain === undefined ? {} : { legTerrain: services.legTerrain }),
     ...(services.grandTours === undefined ? {} : { grandTours: services.grandTours }),
     ...(services.series === undefined ? {} : { series: services.series }),
     ...(services.ownEvents === undefined ? {} : { ownEvents: services.ownEvents }),
@@ -479,7 +503,12 @@ export async function createHttpServer(services: HttpServerServices) {
       longitude: airport.longitude,
       country: airport.isoCountry,
     });
-    return { from: end(from), to: end(to), language: parsed.data.language } as const;
+    return {
+      from: end(from),
+      to: end(to),
+      via: parsed.data.via ?? [],
+      language: parsed.data.language,
+    } as const;
   };
 
   app.get(ApiPath.legSights, async (request, reply) => {

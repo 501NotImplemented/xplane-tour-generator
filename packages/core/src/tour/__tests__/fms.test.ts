@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { airacCycle, legFms, tourFms } from '../fms';
+import { airacCycle, airportIcaoCode, legFms, tourFms } from '../fms';
 import type { Tour, TourLeg, TourStop } from '../tour-types';
 import { IfrRouteFixture } from './ifr-route.fixture';
 
@@ -87,6 +87,14 @@ describe('FMS plans', () => {
         (ident) => icao.get(ident),
       ),
     ).toContain('ADES XUK0012');
+  });
+
+  it('takes the ICAO code a scenery pack wrote as the FAA code', () => {
+    // Alaska by Air leaves icao_code empty: Akutan has faa_code PAUT, Cold Bay CDB.
+    expect(airportIcaoCode({ icaoCode: null, faaCode: 'PAUT' })).toBe('PAUT');
+    expect(airportIcaoCode({ icaoCode: '', faaCode: 'CDB' })).toBeUndefined();
+    expect(airportIcaoCode({ icaoCode: 'PACD', faaCode: 'CDB' })).toBe('PACD');
+    expect(airportIcaoCode(undefined)).toBeUndefined();
   });
 
   it('names the AIRAC cycle in effect', () => {

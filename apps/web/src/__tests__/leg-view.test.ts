@@ -39,6 +39,7 @@ describe('leg table', () => {
   it('suggests a VFR altitude for VFR classes only', () => {
     expect(legAltitude(leg(160), airports, true)).toBe(3500);
     expect(legAltitude(leg(200), airports, true)).toBe(4500);
+    expect(legAltitude(leg(160), airports, true, 4229)).toBe(5500);
     expect(legAltitude(leg(160), airports, false)).toBeUndefined();
     expect(legAltitude(leg(160), [], true)).toBeUndefined();
   });

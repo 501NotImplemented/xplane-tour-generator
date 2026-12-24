@@ -878,7 +878,7 @@
     "courseHint": "Route magnétique au départ",
     "time": "Durée",
     "altitude": "Alt., ft",
-    "altitudeHint": "Altitude : niveau de croisière VFR suggéré selon la règle semi-circulaire, au-dessus des deux aéroports seulement ; pour une étape avec une route IFR, son niveau. Vérifiez le relief sur la carte.",
+    "altitudeHint": "Altitude : niveau de croisière VFR suggéré selon la règle semi-circulaire, au-dessus des deux aéroports et à au moins 1 000 ft au-dessus du point le plus haut du trajet, s’il est connu ; pour une étape avec une route IFR, son niveau. * – relief pas encore connu : ouvrez l’étape. Vérifiez le relief sur la carte.",
     "details": "Détails",
     "detailsOf": "Détails de l'étape {{number}}",
     "simBrief": "Planifier {{from}} → {{to}} dans SimBrief",
