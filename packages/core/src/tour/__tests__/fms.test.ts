@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { airacCycle, airportIcaoCode, legFms, tourFms } from '../fms';
+import { airacCycle, airportFmsCode, legFms, tourFms } from '../fms';
 import type { Tour, TourLeg, TourStop } from '../tour-types';
 import { IfrRouteFixture } from './ifr-route.fixture';
 
@@ -89,12 +89,30 @@ describe('FMS plans', () => {
     ).toContain('ADES XUK0012');
   });
 
-  it('takes the ICAO code a scenery pack wrote as the FAA code', () => {
+  it('takes the ICAO code, else the FAA code', () => {
     // Alaska by Air leaves icao_code empty: Akutan has faa_code PAUT, Cold Bay CDB.
-    expect(airportIcaoCode({ icaoCode: null, faaCode: 'PAUT' })).toBe('PAUT');
-    expect(airportIcaoCode({ icaoCode: '', faaCode: 'CDB' })).toBeUndefined();
-    expect(airportIcaoCode({ icaoCode: 'PACD', faaCode: 'CDB' })).toBe('PACD');
-    expect(airportIcaoCode(undefined)).toBeUndefined();
+    expect(airportFmsCode({ icaoCode: null, faaCode: 'PAUT' })).toBe('PAUT');
+    expect(airportFmsCode({ icaoCode: '', faaCode: 'A79' })).toBe('A79');
+    expect(airportFmsCode({ icaoCode: null, faaCode: null })).toBeUndefined();
+    expect(airportFmsCode({ icaoCode: 'PACD', faaCode: 'CDB' })).toBe('PACD');
+    expect(airportFmsCode(undefined)).toBeUndefined();
+  });
+
+  it('names a US field by its FAA code, and one with an ICAO ident by that', () => {
+    const codes = new Map([
+      ['AK79', 'A79'],
+      ['PACD', 'CDB'],
+    ]);
+    const text = legFms(
+      stop('PACD', 55.2, -162.72, 75),
+      stop('AK79', 56.2554, -158.7779, 49),
+      leg,
+      new Date('2026-12-04T00:00:00Z'),
+      (ident) => codes.get(ident),
+    );
+    expect(text).toContain('ADEP PACD');
+    expect(text).toContain('ADES A79');
+    expect(text).toContain('1 A79 ADES 49.000000');
   });
 
   it('names the AIRAC cycle in effect', () => {

@@ -67,34 +67,41 @@ export function airacCycle(at: Date): string {
 /** FMS idents have no spaces; X-Plane matches airports by ident and position. */
 const fmsIdent = (ident: string): string => ident.replace(/\s+/g, '');
 
-/** An airport's ICAO code from apt.dat (`icao_code`), when it has one. */
+/** The code X-Plane's navdata has for an airport without an ICAO ident, when it has one. */
 export type IcaoCodeOf = (ident: string) => string | null | undefined;
 
 const IcaoShape = /^[A-Z]{4}$/;
+const CodeShape = /^[A-Z0-9]{2,7}$/;
 
 /**
- * An airport's ICAO code from its apt.dat codes. A scenery pack may leave
- * `icao_code` empty and carry the code as `faa_code` (Alaska by Air's
- * Akutan, XPA000B: PAUT); an FAA code of another shape (CDB) is not one.
+ * An airport's code for the FMS from its apt.dat codes: the ICAO code,
+ * else the FAA code. A scenery pack may leave `icao_code` empty and carry
+ * the code as `faa_code` (Alaska by Air's Akutan, XPA000B: PAUT), and US
+ * fields are in X-Plane's navdata by their FAA code (Chignik Lake, AK79:
+ * A79). Checked against X-Plane 12's earth_aptmeta.dat: of the fields
+ * whose ident and FAA code differ, 716 are known by the FAA code alone
+ * and 6 by the ident alone.
  */
-export function airportIcaoCode(
+export function airportFmsCode(
   airport: { readonly icaoCode: string | null; readonly faaCode: string | null } | undefined,
 ): string | undefined {
-  return [airport?.icaoCode, airport?.faaCode]
-    .map((code) => code?.trim().toUpperCase())
-    .find((code) => code !== undefined && IcaoShape.test(code));
+  const codes = [airport?.icaoCode, airport?.faaCode].map((code) => code?.trim().toUpperCase());
+  return (
+    codes.find((code) => code !== undefined && IcaoShape.test(code)) ??
+    codes.slice(1).find((code) => code !== undefined && CodeShape.test(code))
+  );
 }
 
 /**
- * The ident X-Plane's FMS knows an airport by. A Gateway airport without
- * an ICAO-shaped ident of its own (XPA000B, Akutan) is known to the FMS by
- * its ICAO code (PAUT): with the apt.dat ident X-Plane refuses the plan as
- * having "an invalid destination airport".
+ * The ident X-Plane's FMS knows an airport by. An airport without an
+ * ICAO-shaped ident of its own (XPA000B, AK79) is known to the FMS by its
+ * ICAO or FAA code (PAUT, A79): with the apt.dat ident X-Plane refuses the
+ * plan as having "an invalid destination airport".
  */
 export function fmsAirportIdent(ident: string, icaoOf?: IcaoCodeOf): string {
   if (IcaoShape.test(ident)) return ident;
-  const icao = icaoOf?.(ident)?.trim().toUpperCase();
-  return icao !== undefined && IcaoShape.test(icao) ? icao : ident;
+  const code = icaoOf?.(ident)?.trim().toUpperCase();
+  return code !== undefined && CodeShape.test(code) ? code : ident;
 }
 
 function entry(

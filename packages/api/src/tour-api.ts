@@ -96,7 +96,7 @@ import {
   type IcaoCodeOf,
   tourFromCandidate,
   tourLnmpln,
-  airportIcaoCode,
+  airportFmsCode,
   legVia,
   type RouteStrip,
   parsePlanFile,
@@ -5384,7 +5384,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
 
   /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
   private readonly icaoOf: IcaoCodeOf = (ident) =>
-    airportIcaoCode(this.options.airports.airport(ident));
+    airportFmsCode(this.options.airports.airport(ident));
 
   /**
    * The highest ground under each leg, feet; undefined where it is not
@@ -5425,9 +5425,23 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return found;
   }
 
+  /**
+   * Little Navmap remembers the folder of the plan opened last, which is a
+   * tour's own folder once one of its plans was: the folder above it then,
+   * not a tour's folder inside a tour's.
+   */
+  private async littleNavmapBase(): Promise<string | undefined> {
+    let base = await this.options.littleNavmapFolder?.();
+    if (base === undefined) return undefined;
+    const { tours } = await this.library().list();
+    const slugs = new Set(tours.map((entry) => fileSlug(entry.name)));
+    while (slugs.has(path.basename(base)) && path.dirname(base) !== base) base = path.dirname(base);
+    return base;
+  }
+
   /** Where a tour's Little Navmap plans go: a folder per tour. */
   private async plansFolder(tour: Tour, folder?: string): Promise<string> {
-    const base = folder ?? (await this.options.littleNavmapFolder?.());
+    const base = folder ?? (await this.littleNavmapBase());
     if (base === undefined) {
       throw new ApiError(
         ApiErrorCode.noLittleNavmap,

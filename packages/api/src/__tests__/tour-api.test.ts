@@ -950,6 +950,17 @@ describe('tour API', () => {
     const plan = parseLnmpln(await readFile(present(result.files[0]), 'utf8'));
     expect(plan.departure.ident).toBe('G55');
 
+    // Little Navmap remembers the tour's own folder: no folder of the same name inside it.
+    const remembered = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      littleNavmapFolder: async () => path.join(base, 'grid-loop', 'grid-loop'),
+    });
+    expect((await remembered.exportLnmpln({ id: tour.id })).folder).toBe(
+      path.join(base, 'grid-loop'),
+    );
+
     // The ground under a leg raises its cruising altitude; without an answer the plan is still made.
     const asked: string[] = [];
     const overHills = new TourApi({
