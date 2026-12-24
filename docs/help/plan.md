@@ -40,7 +40,8 @@ Plans one tour of several legs.
 **Generate** makes several candidate routes and shows the best first.
 Under it are the score and its parts (leg lengths, variety, scenery,
 small fields, alternates, spread, daylight, sights), and a table of the
-legs with distance, course, time and a suggested altitude.
+legs with distance, course, time and a suggested altitude (with **\*** until the
+ground under the leg is known: open the leg to look it up).
 
 - **Surprise me** picks the pattern, the stops and the area for you.
 - **$100 Hamburger** plans short out-and-back flights from the departure

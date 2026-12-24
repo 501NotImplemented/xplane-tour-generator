@@ -15,12 +15,13 @@ import {
   SightLimit,
   type LegAirspaces,
   type LegReportingPoints,
+  type RouteStrip as Strip,
   type Sight,
   sightLookText,
   sightStars,
 } from '@xtour/core';
 import { api } from './api-client';
-import { RouteStrip } from './RouteStrip';
+import { RouteStripView } from './RouteStrip';
 import { chooseSightDensity, useSightDensity } from './sight-density';
 import {
   airspaceAlong,
@@ -206,6 +207,7 @@ export function LegSights({
   to,
   distanceNm,
   plannedFeet,
+  strip,
   waypoint,
 }: {
   from: string;
@@ -213,6 +215,8 @@ export function LegSights({
   distanceNm: number;
   /** The leg's planned altitude for the route strip, ft; undefined: none. */
   plannedFeet?: number | undefined;
+  /** The ground along the leg. */
+  strip: Loading<Strip | null>;
   /** Sights can be made mandatory waypoints of the leg. */
   waypoint?: SightWaypointAction | undefined;
 }) {
@@ -258,10 +262,11 @@ export function LegSights({
 
   return (
     <div className="leg-on-the-way">
-      <RouteStrip
+      <RouteStripView
+        strip={strip}
         from={from}
         to={to}
-        distanceNm={distanceNm}
+        heading={<h4>{t(CommonKey.terrainTitle)}</h4>}
         plannedFeet={plannedFeet}
         sights={loaded(sights) ?? []}
       />

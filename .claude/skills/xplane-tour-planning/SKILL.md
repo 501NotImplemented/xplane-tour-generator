@@ -87,7 +87,10 @@ way, as many as there are (the app takes up to 60 a leg).
   `droppedResults` above 0, tell the pilot which flown legs lost theirs.
 - **Review:** `get_route_warnings` and `check_tour` show what to look at.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
-  (`lnmpln`) or a `.xtour` package (`xtour`).
+  (`lnmpln`) or a `.xtour` package (`xtour`). Little Navmap plans cruise at
+  least 1,000 ft above the ground along the leg's waypoints; a plan whose
+  comment says "not checked against the terrain" does not: tell the pilot, or
+  export again a minute later.
 - **Grand tours and series:**
   - grand tours: `preview_grand_tour`, then `create_grand_tour`; `export_grand_tour`
     writes the whole grand tour as one `.xtour`; parts every

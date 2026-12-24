@@ -894,7 +894,7 @@
     "courseHint": "Kurs magnetyczny na lotnisku odlotu",
     "time": "Czas",
     "altitude": "Wys., ft",
-    "altitudeHint": "Wysokość: sugerowany poziom przelotowy VFR według reguły półkolowej, tylko powyżej obu lotnisk; dla etapu z trasą IFR — jej poziom. Sprawdź teren na mapie.",
+    "altitudeHint": "Wysokość: sugerowany poziom przelotowy VFR według reguły półkolowej, powyżej obu lotnisk i co najmniej 1000 ft nad najwyższym terenem na trasie, jeśli jest znany; dla etapu z trasą IFR — jej poziom. * – teren jeszcze nieznany: otwórz etap. Sprawdź teren na mapie.",
     "details": "Szczegóły",
     "detailsOf": "Szczegóły etapu {{number}}",
     "simBrief": "Zaplanuj {{from}} → {{to}} w SimBrief",

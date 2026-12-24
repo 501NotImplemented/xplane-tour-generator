@@ -28,6 +28,7 @@ import {
   type CatalogSettings,
   type CatalogView,
   type Sight,
+  type GeoPoint,
   type RouteStrip,
   type SightDensity,
   type SourceSettings,
@@ -97,6 +98,7 @@ import {
 } from '@xtour/core';
 import { markSessionExpired } from './session';
 
+const ViaDecimals = 5;
 const TokenStorageKey = 'xtour.sessionToken';
 /** The server's answer to a missing or wrong session token. */
 const HttpForbidden = 403;
@@ -671,8 +673,19 @@ export const api = {
     ).density,
 
   /** The ground under a leg (Open-Meteo); null: an airport is unknown or the leg too long. */
-  legTerrain: async (from: string, to: string): Promise<RouteStrip | null> => {
-    const response = await fetch(`${ApiPath.legTerrain}?${new URLSearchParams({ from, to })}`);
+  legTerrain: async (
+    from: string,
+    to: string,
+    via: readonly GeoPoint[] = [],
+  ): Promise<RouteStrip | null> => {
+    const way = via
+      .map(
+        ({ latitude, longitude }) =>
+          `${latitude.toFixed(ViaDecimals)},${longitude.toFixed(ViaDecimals)}`,
+      )
+      .join(';');
+    const query = new URLSearchParams({ from, to, ...(way === '' ? {} : { via: way }) });
+    const response = await fetch(`${ApiPath.legTerrain}?${query}`);
     if (response.status === HttpNotFound) return null;
     return (await expectOk(response)).json() as Promise<RouteStrip | null>;
   },

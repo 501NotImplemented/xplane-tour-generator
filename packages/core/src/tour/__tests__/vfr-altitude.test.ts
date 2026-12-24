@@ -21,10 +21,16 @@ describe('suggested VFR altitude', () => {
     expect(suggestedVfrAltitude(200, [137, 2450])).toBe(4500);
     // 3,600 ft + 2,000 = 5,600: west 6,500.
     expect(suggestedVfrAltitude(300, [3600, null])).toBe(6500);
+    // PACD to PAOU by Pavlof Volcano: both airports near the sea, 4,229 ft on the way.
+    expect(suggestedVfrAltitude(38, [75, 14])).toBe(3500);
+    expect(suggestedVfrAltitude(38, [75, 14], 4229)).toBe(5500);
+    expect(suggestedVfrAltitude(38, [75, 14], 1647)).toBe(3500);
   });
 
   it('gives nothing without elevations or above the VFR ceiling', () => {
     expect(suggestedVfrAltitude(90, [null, undefined])).toBeUndefined();
+    // Ground above every VFR level.
+    expect(suggestedVfrAltitude(90, [100, 100], 12_000)).toBeUndefined();
     expect(suggestedVfrAltitude(90, [VfrAltitude.maximumFeet])).toBeUndefined();
   });
 });

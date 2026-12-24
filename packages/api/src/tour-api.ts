@@ -96,6 +96,9 @@ import {
   type IcaoCodeOf,
   tourFromCandidate,
   tourLnmpln,
+  airportFmsCode,
+  legVia,
+  type RouteStrip,
   parsePlanFile,
   splitAtAirports,
   AirportMatchRadiusNm,
@@ -252,6 +255,7 @@ import type {
   MarkBadgesSeenInput,
 } from './api-inputs';
 import type { MetarAirport } from './metar';
+import type { TerrainLeg } from './route-terrain';
 import type { CyclingTourInput, ImportPlanFolderInput, PreviewPlanFolderInput } from './api-inputs';
 import {
   flownPlans,
@@ -333,6 +337,8 @@ import type { PicturePlace } from './wikimedia-picture';
 /** An IVAO plan has room for two alternates. */
 const IvaoAlternates = 2;
 const PositionDecimals = 4;
+/** An export waits this long at most for the ground under its legs. */
+const GroundLookupMs = 20_000;
 /** A race week's part starts a week after the one before. */
 const WeekMs = 604_800_000;
 
@@ -412,6 +418,8 @@ export interface TourApiOptions {
   readonly littleNavmapFolder?: () => Promise<string | undefined>;
   /** The aircraft performance Little Navmap has open; undefined when it has none. */
   readonly littleNavmapPerformance?: () => Promise<AircraftPerformance | undefined>;
+  /** The ground under a leg; absent: plans are made from the airports' elevations alone. */
+  readonly legTerrain?: (leg: TerrainLeg) => Promise<RouteStrip | null>;
   /** Opens a plan file in Little Navmap (the `.lnmpln` handler). */
   readonly openPlan?: (file: string) => void;
   /** Grand tours; absent: they are not offered. */
@@ -1922,7 +1930,8 @@ export class TourApi {
     const folder = await this.plansFolder(tour, input.folder);
     await mkdir(folder, { recursive: true });
     const files: string[] = [];
-    for (const plan of tourLnmpln(tour, fileSlug(tour.name), this.now())) {
+    const ground = await this.highestGround(tour);
+    for (const plan of tourLnmpln(tour, fileSlug(tour.name), this.now(), ground)) {
       const file = path.join(folder, plan.name);
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
@@ -1933,7 +1942,8 @@ export class TourApi {
   /** Writes one leg's Little Navmap plan and opens it in Little Navmap. */
   async openLegInLittleNavmap(input: LegInput): Promise<{ readonly file: string }> {
     const tour = await this.tour(input.id);
-    const plan = tourLnmpln(tour, fileSlug(tour.name), this.now())[input.leg];
+    const ground = await this.highestGround(tour, { only: input.leg });
+    const plan = tourLnmpln(tour, fileSlug(tour.name), this.now(), ground)[input.leg];
     if (plan === undefined) {
       throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
     }
@@ -2669,9 +2679,10 @@ export class TourApi {
   ): Promise<{ name: string; bytes: Uint8Array }> {
     const grandTour = await this.grandTour(input.id);
     const stages = new Map<number, Uint8Array>();
+    const until = Date.now() + GroundLookupMs;
     for (const stage of grandTour.stages) {
       try {
-        stages.set(stage.number, (await this.exportPackage({ id: stage.tourId })).bytes);
+        stages.set(stage.number, (await this.exportPackage({ id: stage.tourId }, until)).bytes);
       } catch (error) {
         if (error instanceof ApiError && error.code === ApiErrorCode.noSuchTour) {
           throw new ApiError(
@@ -4824,10 +4835,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     const series = await this.series(input.id);
     const files: Record<string, Uint8Array> = {};
     const checked: { tour: Tour; findings: readonly CheckFinding[] }[] = [];
+    const until = Date.now() + GroundLookupMs;
     for (const ref of series.tours) {
       const tour = await this.library().get(ref.tourId);
       if (tour === undefined) continue;
-      files[catalogPackagePath(tour)] = (await this.exportPackage({ id: tour.id })).bytes;
+      files[catalogPackagePath(tour)] = (await this.exportPackage({ id: tour.id }, until)).bytes;
       checked.push({ tour, findings: (await this.checkTour({ id: tour.id })).findings });
     }
     if (checked.length === 0) {
@@ -5082,8 +5094,13 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     };
   }
 
-  async exportPackage(input: TourIdInput): Promise<{ name: string; bytes: Uint8Array }> {
+  /** `until`: when several are exported, the time by which the ground is looked up for all. */
+  async exportPackage(
+    input: TourIdInput,
+    until?: number,
+  ): Promise<{ name: string; bytes: Uint8Array }> {
     const tour = await this.tour(input.id);
+    const highestGround = await this.highestGround(tour, until === undefined ? {} : { until });
     const now = this.now();
     return {
       name: `${fileSlug(tour.name)}.xtour`,
@@ -5091,6 +5108,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
         now,
         cycleAt: now,
         icaoOf: this.icaoOf,
+        highestGround,
         ...(tour.cover
           ? await this.library()
               .readCover(tour.id, tour.cover.mediaType)
@@ -5365,11 +5383,65 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   }
 
   /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
-  private readonly icaoOf: IcaoCodeOf = (ident) => this.options.airports.airport(ident)?.icaoCode;
+  private readonly icaoOf: IcaoCodeOf = (ident) =>
+    airportFmsCode(this.options.airports.airport(ident));
+
+  /**
+   * The highest ground under each leg, feet; undefined where it is not
+   * known: no lookup, a leg too long, the service down or the time up. An
+   * export never fails or waits long for it.
+   */
+  private async highestGround(
+    tour: Tour,
+    options: { readonly only?: number; readonly until?: number } = {},
+  ): Promise<(number | undefined)[]> {
+    const lookup = this.options.legTerrain;
+    const found: (number | undefined)[] = tour.legs.map(() => undefined);
+    if (lookup === undefined) return found;
+    const until = options.until ?? Date.now() + GroundLookupMs;
+    for (const [index, leg] of tour.legs.entries()) {
+      const from = tour.stops[index];
+      const to = tour.stops[index + 1];
+      if (options.only !== undefined && options.only !== index) continue;
+      // A leg with an IFR route flies its planned level.
+      if (from === undefined || to === undefined || leg.ifr !== undefined) continue;
+      const left = until - Date.now();
+      if (left <= 0) break;
+      let timer: NodeJS.Timeout | undefined;
+      try {
+        const strip = await Promise.race([
+          lookup({ from, to, via: legVia(leg) }),
+          new Promise<never>((_, reject) => {
+            timer = setTimeout(() => reject(new Error('The ground took too long')), left);
+          }),
+        ]);
+        found[index] = strip?.highest.elevationFeet;
+      } catch {
+        break;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    return found;
+  }
+
+  /**
+   * Little Navmap remembers the folder of the plan opened last, which is a
+   * tour's own folder once one of its plans was: the folder above it then,
+   * not a tour's folder inside a tour's.
+   */
+  private async littleNavmapBase(): Promise<string | undefined> {
+    let base = await this.options.littleNavmapFolder?.();
+    if (base === undefined) return undefined;
+    const { tours } = await this.library().list();
+    const slugs = new Set(tours.map((entry) => fileSlug(entry.name)));
+    while (slugs.has(path.basename(base)) && path.dirname(base) !== base) base = path.dirname(base);
+    return base;
+  }
 
   /** Where a tour's Little Navmap plans go: a folder per tour. */
   private async plansFolder(tour: Tour, folder?: string): Promise<string> {
-    const base = folder ?? (await this.options.littleNavmapFolder?.());
+    const base = folder ?? (await this.littleNavmapBase());
     if (base === undefined) {
       throw new ApiError(
         ApiErrorCode.noLittleNavmap,

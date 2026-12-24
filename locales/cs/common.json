@@ -894,7 +894,7 @@
     "courseHint": "Magnetický kurz při odletu",
     "time": "Čas",
     "altitude": "Výška, ft",
-    "altitudeHint": "Výška: doporučená cestovní hladina VFR podle pravidla polokruhů, jen nad oběma letišti; u etapy s trasou IFR její hladina. Terén ověřte na mapě.",
+    "altitudeHint": "Výška: doporučená cestovní hladina VFR podle pravidla polokruhů, nad oběma letišti a alespoň 1 000 ft nad nejvyšším terénem po cestě, pokud je znám; u etapy s trasou IFR její hladina. * – terén zatím není znám: otevřete etapu. Terén ověřte na mapě.",
     "details": "Podrobnosti",
     "detailsOf": "Podrobnosti etapy {{number}}",
     "simBrief": "Naplánovat {{from}} → {{to}} v SimBrief",

@@ -4,6 +4,20 @@ What changed for the user in each release. A fix or feature branch adds
 its lines under the version of the release branch it is merged into; the
 section becomes the notes of the GitHub release.
 
+## 0.9.10
+
+- The ground along a leg follows the leg's waypoints, not the straight
+  line between its airports, and the suggested VFR altitude, the booklet
+  and the Little Navmap plans clear it by at least 1,000 ft. Cold Bay to
+  Nelson Lagoon past Pavlof Volcano said 3,500 ft over 4,140 ft of ground;
+  now 5,500 ft. An altitude whose ground is not known yet has a \*.
+- FMS plans name an airport without an ICAO ident by the code X-Plane's
+  FMS knows: its ICAO code, also where a scenery pack has it only as the
+  FAA code (Akutan in Alaska by Air: PAUT, not XPA000B), else its FAA code
+  (Chignik Lake: A79, not AK79).
+- Little Navmap plans no longer go into a second folder of the same name
+  inside the tour's own once Little Navmap has opened a plan from it.
+
 ## 0.9.9
 
 - 51 more themed World VFR tours, 289 in all. History: the Hetmanate, the

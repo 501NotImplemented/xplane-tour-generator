@@ -37,6 +37,10 @@ import {
   nearestSettlementLookup,
   shippedSights,
   folderFoodStore,
+  folderTerrainStore,
+  routeTerrainLookup,
+  pacedElevation,
+  oneAtATime,
   OverpassTimeoutMs,
   WikimediaUserAgent,
   TourApi,
@@ -274,6 +278,11 @@ async function main(): Promise<number> {
     fieldFood: fieldFoodLookup({
       fetchJson: httpFetchJson(WikimediaUserAgent, OverpassTimeoutMs),
       store: folderFoodStore(path.join(directories.data, 'food')),
+    }),
+    // The application's own folder: ground it has looked up is not asked for again.
+    legTerrain: routeTerrainLookup({
+      fetchJson: oneAtATime(pacedElevation(httpFetchJson(WikimediaUserAgent))),
+      store: folderTerrainStore(path.join(directories.data, 'terrain')),
     }),
     pilotStatistics: async () =>
       pilotStatistics((await logbook.read()).entries, await flights.list(HistoryFlights), (ident) =>

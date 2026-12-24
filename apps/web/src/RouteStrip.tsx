@@ -5,18 +5,22 @@
  * with the highest ground named and a warning when the planned altitude
  * clears it by less than 1,000 ft, or does not clear it at all.
  */
-import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, TerrainSource, type RouteStrip as Strip, type Sight } from '@xtour/core';
-import { api } from './api-client';
+import {
+  CommonKey,
+  SightLimit,
+  TerrainSource,
+  groundClearingFeet,
+  pathPosition,
+  type RouteStrip as Strip,
+  type Sight,
+} from '@xtour/core';
 import { StripSize } from './route-strip.constants';
 import type { Loading } from './LegSights';
 
-const RoundUpFeet = 100;
-
 /**
  * How the planned altitude stands against the highest ground: below it (a
- * leg into the hills), less than `StripSize.clearanceFeet` over it, or
+ * leg into the hills), less than 1,000 ft over it, or
  * clear. `minimumFeet` is the lowest altitude that clears it, rounded up to
  * a hundred feet.
  */
@@ -24,8 +28,7 @@ export function terrainClearance(
   plannedFeet: number | undefined,
   highestFeet: number,
 ): { kind: 'below' | 'low'; minimumFeet: number } | { kind: 'clear' } {
-  const minimumFeet =
-    Math.ceil((highestFeet + StripSize.clearanceFeet) / RoundUpFeet) * RoundUpFeet;
+  const minimumFeet = groundClearingFeet(highestFeet);
   if (plannedFeet === undefined || plannedFeet >= minimumFeet) return { kind: 'clear' };
   return { kind: plannedFeet <= highestFeet ? 'below' : 'low', minimumFeet };
 }
@@ -44,43 +47,19 @@ export function stripShape(strip: Strip, plannedFeet: number | undefined) {
   return { path: `M0 ${StripSize.height}${outline}L${StripSize.width} ${StripSize.height}Z`, x, y };
 }
 
-export function RouteStrip({
-  from,
-  to,
-  distanceNm,
-  plannedFeet,
-  sights,
-}: {
-  readonly from: string;
-  readonly to: string;
-  readonly distanceNm: number;
-  readonly plannedFeet: number | undefined;
-  readonly sights: readonly Sight[];
-}) {
-  const { t } = useTranslation();
-  const [strip, setStrip] = useState<Loading<Strip | null>>('loading');
-  useEffect(() => {
-    let live = true;
-    setStrip('loading');
-    api.legTerrain(from, to).then(
-      (found) => live && setStrip(found),
-      () => live && setStrip('failed'),
-    );
-    return () => {
-      live = false;
-    };
-  }, [from, to, distanceNm]);
-
-  return (
-    <RouteStripView
-      strip={strip}
-      from={from}
-      to={to}
-      plannedFeet={plannedFeet}
-      sights={sights}
-      heading={<h4>{t(CommonKey.terrainTitle)}</h4>}
-    />
-  );
+/**
+ * How far along the strip a sight is passed; undefined when it is not. A
+ * sight is told by the straight line from → to, a strip with waypoints
+ * follows its own way.
+ */
+export function sightAlongNm(strip: Strip, sight: Sight): number | undefined {
+  if (strip.path !== undefined) {
+    const position = pathPosition(strip.path, sight);
+    return position === undefined || position.offNm > SightLimit.corridorNm
+      ? undefined
+      : position.alongNm;
+  }
+  return sight.alongNm >= 0 && sight.alongNm <= strip.distanceNm ? sight.alongNm : undefined;
 }
 
 /** The strip once loaded; nothing while loading or for a leg without one. */
@@ -126,13 +105,16 @@ export function RouteStripView({
           />
         )}
         {sights
-          .filter((sight) => sight.alongNm >= 0 && sight.alongNm <= strip.distanceNm)
-          .map((sight) => (
+          .flatMap((sight) => {
+            const alongNm = sightAlongNm(strip, sight);
+            return alongNm === undefined ? [] : [{ sight, alongNm }];
+          })
+          .map(({ sight, alongNm }) => (
             <line
               key={sight.id}
               className="route-strip-sight"
-              x1={x(sight.alongNm)}
-              x2={x(sight.alongNm)}
+              x1={x(alongNm)}
+              x2={x(alongNm)}
               y1={0}
               y2={StripSize.tickHeight}
               vectorEffect="non-scaling-stroke"

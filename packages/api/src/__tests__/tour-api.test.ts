@@ -950,6 +950,39 @@ describe('tour API', () => {
     const plan = parseLnmpln(await readFile(present(result.files[0]), 'utf8'));
     expect(plan.departure.ident).toBe('G55');
 
+    // Little Navmap remembers the tour's own folder: no folder of the same name inside it.
+    const remembered = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      littleNavmapFolder: async () => path.join(base, 'grid-loop', 'grid-loop'),
+    });
+    expect((await remembered.exportLnmpln({ id: tour.id })).folder).toBe(
+      path.join(base, 'grid-loop'),
+    );
+
+    // The ground under a leg raises its cruising altitude; without an answer the plan is still made.
+    const asked: string[] = [];
+    const overHills = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      littleNavmapFolder: async () => base,
+      legTerrain: async (leg) => {
+        asked.push(`${leg.from.ident}-${leg.to.ident}`);
+        if (asked.length > 1) throw new Error('offline');
+        const highest = { alongNm: 1, elevationFeet: 9000 };
+        return { distanceNm: 2, samples: [highest], highest };
+      },
+    });
+    const hills = await overHills.exportLnmpln({ id: tour.id });
+    const cruise = async (index: number, files: readonly string[]) =>
+      parseLnmpln(await readFile(present(files[index]), 'utf8')).cruiseFeet ?? 0;
+    expect(await cruise(0, hills.files)).toBeGreaterThanOrEqual(10_000);
+    expect(await cruise(1, hills.files)).toBeLessThan(10_000);
+    // The service is not asked again once it failed.
+    expect(asked).toHaveLength(2);
+
     const { file } = await withLnm.openLegInLittleNavmap({ id: tour.id, leg: 1 });
     expect(opened).toEqual([file]);
     expect(path.basename(file)).toMatch(/^grid-loop-02-/);

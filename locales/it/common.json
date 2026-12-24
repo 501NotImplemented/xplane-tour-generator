@@ -878,7 +878,7 @@
     "courseHint": "Rotta magnetica alla partenza",
     "time": "Tempo",
     "altitude": "Quota, ft",
-    "altitudeHint": "Quota: un livello di crociera VFR suggerito secondo la regola semicircolare, calcolato solo sopra i due aeroporti; per una tratta con rotta IFR, il suo livello. Verificare il terreno sulla carta.",
+    "altitudeHint": "Quota: un livello di crociera VFR suggerito secondo la regola semicircolare, sopra i due aeroporti e almeno 1.000 ft sopra il terreno più alto lungo il percorso, se noto; per una tratta con rotta IFR, il suo livello. * – terreno non ancora noto: aprite la tratta. Verificare il terreno sulla carta.",
     "details": "Dettagli",
     "detailsOf": "Dettagli della tratta {{number}}",
     "simBrief": "Pianifica {{from}} → {{to}} in SimBrief",

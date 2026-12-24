@@ -119,6 +119,8 @@ export interface PackageOptions {
   readonly cycleAt: Date;
   /** Airports' ICAO codes, for the FMS plans of fields without an ICAO ident. */
   readonly icaoOf?: IcaoCodeOf;
+  /** The highest ground under each leg, feet, where known: the Little Navmap plans clear it. */
+  readonly highestGround?: readonly (number | undefined)[];
   /** The author's cover image, packed as `media/cover.<extension>`. */
   readonly cover?: { readonly mediaType: CoverMediaType; readonly bytes: Uint8Array };
 }
@@ -140,7 +142,7 @@ export function writePackage(tour: Tour, options: PackageOptions): Uint8Array {
   for (const plan of tourFms(tour, slug, options.cycleAt, options.icaoOf)) {
     files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
   }
-  for (const plan of tourLnmpln(tour, slug, options.now)) {
+  for (const plan of tourLnmpln(tour, slug, options.now, options.highestGround)) {
     files[`${PackageFile.plansFolder}/${plan.name}`] = strToU8(plan.content);
   }
   const countries = [

@@ -31,6 +31,7 @@ import { approachRank } from '../navdata/cifp';
 import { ApproachTypes, NavPointKind, RunwayPrefix } from '../navdata/navdata.constants';
 import type { IfrRoute } from '../navdata/navdata-types';
 import type { Tour, TourLeg, TourStop, TourWaypoint } from './tour-types';
+import { groundClearingFeet } from '../terrain/route-strip';
 import { VfrAltitude, suggestedVfrAltitude } from './vfr-altitude';
 
 export const LnmplnFormat = {
@@ -60,6 +61,8 @@ export const LnmplnWaypointType = {
 const PlanType = { vfr: 'VFR', ifr: 'IFR' } as const;
 /** IFR levels sit 500 ft below the VFR ones in the same direction. */
 const IfrBelowVfrFeet = 500;
+/** From one level to the next in the same direction. */
+const LevelStepFeet = 2000;
 const LegNumberDigits = 2;
 const Indent = '  ';
 /** Nesting of the plan's sections and of their entries. */
@@ -111,19 +114,27 @@ function point(depth: number, tag: string, entry: PlanPoint): string[] {
 
 /**
  * The leg's cruising altitude, feet: the semicircular level above both
- * airports (vfr-altitude.ts; 500 ft lower for IFR), kept inside the leg's
- * altitude band when it has one.
+ * airports and the highest ground on the way when it is known
+ * (vfr-altitude.ts; 500 ft lower for IFR), kept inside the leg's altitude
+ * band when it has one.
  */
 export function legCruiseFeet(
   from: Pick<TourStop, 'elevationFeet'>,
   to: Pick<TourStop, 'elevationFeet'>,
   leg: Pick<TourLeg, 'courseMagnetic' | 'rules'>,
   rules: FlightRules,
+  highestGroundFeet?: number,
 ): number {
+  const clearing = highestGroundFeet === undefined ? 0 : groundClearingFeet(highestGroundFeet);
+  // Ground above every VFR level: the lowest altitude that clears it.
   const vfr =
-    suggestedVfrAltitude(leg.courseMagnetic, [from.elevationFeet, to.elevationFeet]) ??
-    VfrAltitude.minimumFeet;
-  const level = rules === FlightRules.ifr ? vfr - IfrBelowVfrFeet : vfr;
+    suggestedVfrAltitude(
+      leg.courseMagnetic,
+      [from.elevationFeet, to.elevationFeet],
+      highestGroundFeet,
+    ) ?? Math.max(VfrAltitude.minimumFeet, clearing);
+  let level = rules === FlightRules.ifr ? vfr - IfrBelowVfrFeet : vfr;
+  while (level < clearing) level += LevelStepFeet;
   const band = leg.rules?.altitudeBand;
   if (band?.maxFeet != null && level > band.maxFeet) return band.maxFeet;
   if (band?.minFeet != null && level < band.minFeet) return band.minFeet;
@@ -180,6 +191,10 @@ export interface LnmplnLegOptions {
   readonly legCount: number;
   readonly flightRules: FlightRules;
   readonly createdAt: Date;
+  /** The highest ground under the leg, feet; absent: not known. */
+  readonly highestGroundFeet?: number | undefined;
+  /** The ground was looked up and not found: the plan's comment says so. */
+  readonly groundUnknown?: boolean;
 }
 
 /** The `.lnmpln` file of one leg. */
@@ -190,7 +205,9 @@ export function legLnmpln(
   options: LnmplnLegOptions,
 ): string {
   const route = leg.ifr;
-  const cruise = route?.cruiseFeet ?? legCruiseFeet(from, to, leg, options.flightRules);
+  const cruise =
+    route?.cruiseFeet ??
+    legCruiseFeet(from, to, leg, options.flightRules, options.highestGroundFeet);
   const type =
     options.flightRules === FlightRules.ifr || route !== undefined ? PlanType.ifr : PlanType.vfr;
   const header = element(Depth.section, 'Header', [
@@ -200,7 +217,10 @@ export function legLnmpln(
     leaf(
       Depth.entry,
       'Comment',
-      `${options.tourName}, leg ${options.index + 1} of ${options.legCount}: ${from.ident} to ${to.ident}`,
+      `${options.tourName}, leg ${options.index + 1} of ${options.legCount}: ${from.ident} to ${to.ident}` +
+        (options.groundUnknown === true && route === undefined
+          ? '. Cruise altitude not checked against the terrain'
+          : ''),
     ),
     leaf(Depth.entry, 'CreationDate', options.createdAt.toISOString().replace(/\.\d{3}Z$/, 'Z')),
     leaf(Depth.entry, 'FileVersion', LnmplnFormat.fileVersion),
@@ -291,8 +311,17 @@ export interface LnmplnFile {
   readonly content: string;
 }
 
-/** One `.lnmpln` file per leg; `slug` starts every file name. */
-export function tourLnmpln(tour: Tour, slug: string, createdAt: Date): LnmplnFile[] {
+/**
+ * One `.lnmpln` file per leg; `slug` starts every file name.
+ * `highestGround`: the highest ground under each leg, feet; undefined
+ * where it is not known, which the plan's comment then says.
+ */
+export function tourLnmpln(
+  tour: Tour,
+  slug: string,
+  createdAt: Date,
+  highestGround?: readonly (number | undefined)[],
+): LnmplnFile[] {
   const flightRules =
     tour.rules.flightRules === FlightRules.ifr ? FlightRules.ifr : FlightRules.vfr;
   return tour.legs.map((leg, index) => {
@@ -307,6 +336,8 @@ export function tourLnmpln(tour: Tour, slug: string, createdAt: Date): LnmplnFil
         legCount: tour.legs.length,
         flightRules,
         createdAt,
+        highestGroundFeet: highestGround?.[index],
+        groundUnknown: highestGround !== undefined && highestGround[index] === undefined,
       }),
     };
   });

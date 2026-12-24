@@ -1143,6 +1143,7 @@ function TourEditor({
                 : {})}
               notes={legWarnings(tour.warnings, tour.legs, t)}
               sightWaypoint={sightWaypointFor}
+              saved
               rowClass={(index) => {
                 const outcome = results.get(index)?.outcome;
                 return outcome === undefined ? undefined : `leg-${outcome}`;
@@ -1462,6 +1463,7 @@ function TourEditor({
                       : {})}
                     notes={legWarnings(tour.warnings, tour.legs, t)}
                     sightWaypoint={sightWaypointFor}
+                    saved
                     rowClass={(index) => {
                       const outcome = results.get(index)?.outcome;
                       return outcome === undefined ? undefined : `leg-${outcome}`;

@@ -878,7 +878,7 @@
     "courseHint": "Curso magnético na partida",
     "time": "Tempo",
     "altitude": "Alt, ft",
-    "altitudeHint": "Altitude: um nível de cruzeiro VFR sugerido pela regra semicircular, considerando apenas os dois aeroportos; para um trecho com rota IFR, o nível dela. Verifique o relevo na carta.",
+    "altitudeHint": "Altitude: um nível de cruzeiro VFR sugerido pela regra semicircular, acima dos dois aeroportos e pelo menos 1.000 ft acima do terreno mais alto no caminho, quando conhecido; para um trecho com rota IFR, o nível dela. * – terreno ainda desconhecido: abra o trecho. Verifique o relevo na carta.",
     "details": "Detalhes",
     "detailsOf": "Detalhes do trecho {{number}}",
     "simBrief": "Planejar {{from}} → {{to}} no SimBrief",

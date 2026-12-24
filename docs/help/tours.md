@@ -63,14 +63,21 @@ list.
 - **Export** gives FMS plans for X-Plane, plans for Little Navmap, the
   `.xtour` package to share, and the **booklet** to open or save as PDF.
   **More** holds **Copy** and **Fly it in reverse**.
+  Load the FMS plans exported here in X-Plane rather than exporting them
+  again from Little Navmap: where a scenery pack leaves an airport's ICAO
+  code empty, Little Navmap writes its FAA code (CDB for Cold Bay, PACD),
+  and the aircraft's FMS refuses the plan.
 - **Overview** has the route, the aircraft class, the legs with distance,
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.
   An opened leg draws the ground along it against the planned altitude
   and warns when that altitude clears the highest ground by less than
   1,000 ft, or lies below it, with the lowest altitude that clears it.
-  The suggested VFR altitude knows only the two airports: in the hills,
-  check it here and on the chart.
+  The ground follows the leg's waypoints. The suggested VFR altitude
+  clears it by at least 1,000 ft; a **\*** beside an altitude means the
+  ground is not known yet, only the two airports: open the leg to look it
+  up. A new tour's legs fill in by themselves, about five a minute, up to
+  20 legs. The ground is sampled, so check the chart too.
 - **Edit** changes stops, legs, the aircraft and the tour's rules, and
   adds a briefing, a cover photo and recommended scenery for others. The
   details save by themselves a moment after you stop typing; **Saved**
