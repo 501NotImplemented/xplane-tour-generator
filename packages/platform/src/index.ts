@@ -11,3 +11,7 @@ export * from './little-navmap';
 export * from './xplane-logbook-reader';
 export * from './lnm-logbook-reader';
 export * from './path-picker';
+export * from './archive/archive.constants';
+export * from './archive/archive-error';
+export * from './archive/archive-tools';
+export * from './archive/archive';

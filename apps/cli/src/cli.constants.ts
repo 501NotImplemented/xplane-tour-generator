@@ -15,6 +15,7 @@ export const CliCommand = {
 export const ToolName = {
   searchAirports: 'search_airports',
   getAirport: 'get_airport',
+  listSceneryFolders: 'list_scenery_folders',
   generateCandidates: 'generate_candidates',
   surpriseMe: 'surprise_me',
   hundredDollarHamburger: 'hundred_dollar_hamburger',
@@ -156,6 +157,9 @@ export const Instructions =
   'compose_hybrid joins pieces of several candidates; save_hybrid_tour saves it. ' +
   'get_presets lists ready requests, get_logbook_stats the airports already visited ' +
   '(for avoided), authoring_guide how to make a tour ready to share. ' +
+  'list_scenery_folders shows the airports of scenery the pilot has downloaded but not ' +
+  'installed; routes prefer them (folderScenery). Whatever sceneryToInstall lists must be ' +
+  'installed before the flight: say which pack, and never call it installed. ' +
   'Report every leg with its alternates and warnings. Never invent airports, ' +
   'frequencies, procedures or NOTAMs: only what the tools return. Tours in closed ' +
   'airspace (for example Ukraine) are for the simulator only; say so.';

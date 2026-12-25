@@ -8,6 +8,8 @@ import type {
   AirportSearchFilters,
   AirportSummary,
   GeneratorAirport,
+  SceneryFolderReport,
+  SceneryToInstall,
 } from '@xtour/core';
 import type { AirportDatabase } from '@xtour/data';
 
@@ -18,6 +20,10 @@ export interface AirportSource {
   generatorPool(): readonly GeneratorAirport[];
   /** Date of the OurAirports snapshot the data was matched with. */
   ourAirportsSnapshot(): string | null;
+  /** The pilot's folders of scenery not installed yet, as last read. */
+  sceneryFolders?(): readonly SceneryFolderReport[];
+  /** Of these airports, the ones whose scenery waits in such a folder. */
+  sceneryToInstall?(idents: readonly string[]): SceneryToInstall[];
 }
 
 /** An open database file as a source; the generator pool is read once. */
@@ -41,5 +47,16 @@ export class DatabaseAirportSource implements AirportSource {
 
   ourAirportsSnapshot(): string | null {
     return this.database.ourAirportsSnapshot();
+  }
+
+  sceneryFolders(): readonly SceneryFolderReport[] {
+    return this.database
+      .sceneryFolderPaths()
+      .map((folder) => this.database.sceneryFolder(folder))
+      .filter((report) => report !== undefined);
+  }
+
+  sceneryToInstall(idents: readonly string[]): SceneryToInstall[] {
+    return this.database.sceneryToInstall(idents);
   }
 }

@@ -85,6 +85,8 @@ export const SettingsSchema = z.object({
       aircraftProfiles: z.string().nullable().default(null),
     })
     .prefault({}),
+  /** Folders of scenery packs downloaded but not installed (scenery-folders-service.ts). */
+  sceneryFolders: z.array(z.string()).default([]),
   /** Keys of outside data sources the user signed up for. */
   sources: z
     .object({

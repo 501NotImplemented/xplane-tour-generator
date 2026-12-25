@@ -4,6 +4,7 @@
  * Poland"). The template is kept with the series, so more tours can be made
  * later and each tour of it is the same again for the same index.
  */
+import type { FolderScenery } from '../airports/scenery-folder';
 import type { AircraftClassId, RouteTopology, StopSurface } from '../generator/generator.constants';
 import type {
   GeneratorProblem,
@@ -31,6 +32,8 @@ export interface SeriesTemplate {
   readonly stopSurface?: StopSurface;
   /** Stops (and drawn departures) only with installed custom scenery. */
   readonly sceneryOnly: boolean;
+  /** Airports whose scenery waits in a scenery folder; absent: ignored. */
+  readonly folderScenery?: FolderScenery | undefined;
   /** Clear customs at the border (customs.ts); absent in older templates: off. */
   readonly clearCustoms?: boolean | undefined;
   /** No airport is a stop in two tours of the series. */

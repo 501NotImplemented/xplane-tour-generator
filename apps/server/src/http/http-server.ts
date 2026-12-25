@@ -70,6 +70,8 @@ import {
   type TerrainLeg,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
+import type { SceneryFoldersService } from '../airports/scenery-folders-service';
+import { registerSceneryFolderRoutes } from './scenery-folder-routes';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
@@ -130,7 +132,10 @@ export interface HttpServerServices {
     | 'updateOurAirports'
     | 'generatorPool'
     | 'ourAirportsSnapshot'
+    | 'sceneryToInstall'
   >;
+  /** Folders of scenery not installed; absent: not offered. */
+  readonly sceneryFolders?: SceneryFoldersService;
   /** Region names (OurAirports) for grand tours; absent: regions show their codes. */
   readonly regionName?: (code: string) => string | undefined;
   /** The tour library (M5); absent: the tour endpoints answer 503. */
@@ -647,6 +652,10 @@ export async function createHttpServer(services: HttpServerServices) {
     });
     return { path };
   });
+
+  if (services.sceneryFolders !== undefined) {
+    registerSceneryFolderRoutes(app, services.sceneryFolders);
+  }
 
   app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {
     const body = OpenAipKeyBody.safeParse(request.body);

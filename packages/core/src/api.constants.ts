@@ -31,6 +31,14 @@ export const ApiPath = {
   settingsOpenAipKey: '/api/settings/sources/openaip-key',
   /** Where the logbook and the aircraft profiles are read from. */
   settingsPaths: '/api/settings/paths',
+  /** GET: the scenery folders (SceneryFoldersStatus); POST { path }: choose one. */
+  sceneryFolders: '/api/scenery-folders',
+  /** POST { path }: forget a folder; its files stay. */
+  sceneryFoldersRemove: '/api/scenery-folders/remove',
+  /** POST { path? }: read one folder again, or all; progress arrives as events. */
+  sceneryFoldersScan: '/api/scenery-folders/scan',
+  /** GET ?idents=: of these airports, the scenery to install first (SceneryToInstall[]). */
+  sceneryToInstall: '/api/scenery-folders/to-install',
   /** POST: the Windows dialog to pick a file or folder; answers the path picked. */
   settingsPickPath: '/api/settings/paths/pick',
   i18nLocales: '/api/i18n/locales',
@@ -324,6 +332,8 @@ export const ServerEvent = {
   uiLanguageChanged: 'ui-language-changed',
   xplaneStatus: 'xplane-status',
   airportDatabase: 'airport-database',
+  /** The scenery folders changed, or are being read ({ scanning }). */
+  sceneryFolders: 'scenery-folders',
   /** The recorder's status (RecorderStatus): state changes and finished flights. */
   recorder: 'recorder',
   /** Tours were added or changed outside the page (the test tours). */
@@ -410,6 +420,8 @@ export interface FindAirportsResponse {
 export interface LoadLegResponse {
   readonly from: string;
   readonly to: string;
+  /** The leg's airports X-Plane does not have until their scenery is installed. */
+  readonly notInXPlane?: readonly string[];
 }
 
 /** POST xplaneLegStarts: where a leg's flight can start, and what is chosen if the user does not choose. */
@@ -420,6 +432,8 @@ export interface LegStartsResponse {
   readonly aircraftPath: string | null;
   /** A flight under way, which the new one would end; null when none. */
   readonly activeFlight: ActiveFlight | null;
+  /** The destination, when X-Plane does not have it until its scenery is installed. */
+  readonly notInXPlane?: readonly string[];
 }
 
 /** POST xplaneFlyLeg: start a new flight at the leg's departure (M8). */

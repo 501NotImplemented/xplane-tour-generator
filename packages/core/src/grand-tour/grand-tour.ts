@@ -16,6 +16,8 @@ import { greatCircleDistanceNm } from '../geo/great-circle';
 import { fitsAircraft, isHub } from '../generator/airport-suitability';
 import { insidePolygon } from '../sights/leg-airspaces';
 import { AircraftClasses, type AircraftClass } from '../generator/generator.constants';
+import { FolderScenery } from '../airports/scenery-folder';
+import { airportsInXPlane, sceneryAllows } from '../generator/folder-scenery';
 import type { GeneratorAirport } from '../generator/generator-types';
 import { GrandStageBy, GrandTourLimit } from './grand-tour.constants';
 import type {
@@ -73,7 +75,9 @@ export function grandTourTargets(
         (airport.isoCountry !== null && countries.has(airport.isoCountry))) &&
       (polygon.length < GrandTourLimit.minPolygonPoints || insidePolygon(airport, polygon)) &&
       (regions.size === 0 || (airport.isoRegion !== undefined && regions.has(airport.isoRegion))) &&
-      (!request.onlyInstalledScenery || airport.installedScenery) &&
+      (airport.notInXPlane !== true ||
+        (request.folderScenery ?? FolderScenery.ignore) !== FolderScenery.ignore) &&
+      sceneryAllows(airport, request.onlyInstalledScenery, request.folderScenery) &&
       usable(airport, aircraft, request),
   );
 }
@@ -244,7 +248,7 @@ export function planGrandTour(
   const homeAirport = byIdent.get((home ?? start.ident).toUpperCase()) ?? start;
   const order = visitingOrder(points, request.returnHome && homeAirport.ident === start.ident);
   const ordered = order.map((index) => points[index]).filter((p) => p !== undefined);
-  const connectors = pool.filter((airport) => usable(airport, aircraft, request));
+  const connectors = airportsInXPlane(pool).filter((airport) => usable(airport, aircraft, request));
   const legMax = aircraft.legNm.max;
 
   const walked: GrandRouteStop[] = [{ ident: start.ident, connector: false }];

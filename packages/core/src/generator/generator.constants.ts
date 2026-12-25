@@ -266,6 +266,12 @@ export const ChoiceWeight = {
 } as const;
 
 /**
+ * The chance, together, of the airports in reach whose scenery waits in a
+ * scenery folder (folder-scenery.ts): three stops in four, where there are any.
+ */
+export const FolderSceneryShare = 0.75;
+
+/**
  * Steering the walk toward places to fly over (must-pass.ts): a stop whose
  * leg passes a place not yet passed weighs up to `weight` times more; a
  * place counts as passed when a leg bends at most `passedNm` for it.
@@ -278,6 +284,8 @@ export const MustPassSteer = {
 /** What an airport's scenery adds to the scenery part of the score, 0 to 1. */
 export const SceneryValue = {
   installed: 1,
+  /** A pack in a scenery folder: it is there once the pilot installs it. */
+  folder: 1,
   gateway3d: 0.6,
   none: 0,
 } as const;

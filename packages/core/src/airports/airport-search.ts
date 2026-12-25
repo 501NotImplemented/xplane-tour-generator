@@ -21,6 +21,8 @@ export interface AirportSearchFilters {
   readonly types?: readonly string[];
   readonly openOnly?: boolean;
   readonly installedOnly?: boolean;
+  /** Airports whose scenery waits in a scenery folder, not installed. */
+  readonly toInstallOnly?: boolean;
   readonly scheduledOnly?: boolean;
 }
 
@@ -35,6 +37,7 @@ export const AirportSearchParam = {
   types: 'type',
   openOnly: 'open',
   installedOnly: 'installed',
+  toInstallOnly: 'toInstall',
   scheduledOnly: 'scheduled',
 } as const;
 
@@ -56,6 +59,7 @@ export function hasActiveFilters(filters: AirportSearchFilters): boolean {
     (filters.minRunwayMeters ?? 0) > 0 ||
     filters.openOnly === true ||
     filters.installedOnly === true ||
+    filters.toInstallOnly === true ||
     filters.scheduledOnly === true
   );
 }
@@ -76,7 +80,16 @@ export type AirportMapPoint = readonly [
 ];
 
 /** Bits of AirportMapPoint's flags. */
-export const AirportMapFlag = { closed: 1, installed: 2, scheduled: 4, gateway3d: 8 } as const;
+export const AirportMapFlag = {
+  closed: 1,
+  installed: 2,
+  scheduled: 4,
+  gateway3d: 8,
+  /** Its scenery waits in a scenery folder, not installed. */
+  toInstall: 16,
+  /** X-Plane does not have it until that scenery is installed. */
+  notInXPlane: 32,
+} as const;
 
 /** The map endpoint's address for these filters. */
 export function airportMapUrl(filters: AirportSearchFilters = {}): string {
@@ -103,6 +116,7 @@ export function airportSearchUrl(
   }
   if (filters.openOnly) params.set(AirportSearchParam.openOnly, '1');
   if (filters.installedOnly) params.set(AirportSearchParam.installedOnly, '1');
+  if (filters.toInstallOnly) params.set(AirportSearchParam.toInstallOnly, '1');
   if (filters.scheduledOnly) params.set(AirportSearchParam.scheduledOnly, '1');
   if (limit !== undefined) params.set(AirportSearchParam.limit, String(limit));
   return `${ApiPath.airportSearch}?${params.toString()}`;

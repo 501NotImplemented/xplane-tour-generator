@@ -9,6 +9,7 @@ import { mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import {
+  FolderScenery,
   AircraftClassId,
   AirlineTourStyle,
   GrandStageBy,
@@ -61,6 +62,7 @@ export const GrandTourSchema = z.object({
       .exactOptional(),
     skipVisited: z.boolean(),
     onlyInstalledScenery: z.boolean(),
+    folderScenery: z.enum(FolderScenery).exactOptional(),
     avoidHubs: z.boolean(),
     allowClosed: z.boolean(),
     allowMilitary: z.boolean(),

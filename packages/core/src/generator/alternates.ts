@@ -25,6 +25,7 @@ export interface AlternateRules {
 export function canBeAlternate(airport: GeneratorAirport, rules: AlternateRules): boolean {
   const countries = rules.countries;
   return (
+    airport.notInXPlane !== true &&
     fitsAircraft(airport, rules.aircraft) &&
     (rules.allowClosed === true || !airport.closed) &&
     (rules.allowMilitary === true || !airport.military) &&

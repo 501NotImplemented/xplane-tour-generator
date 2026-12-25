@@ -22,7 +22,10 @@ import {
   type GeneratorRequest,
 } from '../generator/generator-types';
 import { generateRoutes } from '../generator/route-generator';
-import { seededRandom, weightedPick, type Random } from '../generator/seeded-random';
+import { seededRandom, type Random } from '../generator/seeded-random';
+import { FolderScenery } from '../airports/scenery-folder';
+import { folderSceneryPool, sceneryAllows } from '../generator/folder-scenery';
+import { pickEnd } from '../generator/surprise';
 import { SurpriseLimit } from '../generator/surprise.constants';
 import { SeriesLimit } from './series.constants';
 import type { LegRules, Tour } from '../tour/tour-types';
@@ -55,12 +58,12 @@ export function seriesTourSeed(seed: number, index: number): number {
   return (seed + Math.imul(index + 1, IndexStep)) >>> 0;
 }
 
-const sceneryWeight = (airport: GeneratorAirport): number =>
-  airport.installedScenery
-    ? SurpriseLimit.installedSceneryWeight
-    : airport.gateway3d === true
-      ? SurpriseLimit.gateway3dWeight
-      : 1;
+/**
+ * A series kept from before scenery folders knows nothing of them, so the
+ * tours it already has are planned the same when more are added.
+ */
+const folderChoice = (template: SeriesTemplate): FolderScenery =>
+  template.folderScenery ?? FolderScenery.ignore;
 
 interface Area {
   readonly aircraft: AircraftClass;
@@ -72,7 +75,8 @@ interface Area {
   readonly pool: readonly GeneratorAirport[];
 }
 
-function seriesArea(template: SeriesTemplate, pool: readonly GeneratorAirport[]): Area {
+function seriesArea(template: SeriesTemplate, allAirports: readonly GeneratorAirport[]): Area {
+  const pool = folderSceneryPool(allAirports, folderChoice(template));
   const aircraft = AircraftClasses[template.aircraftClass];
   const avoidHubs = template.avoidHubs ?? aircraft.avoidHubs;
   const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
@@ -112,7 +116,7 @@ function seriesArea(template: SeriesTemplate, pool: readonly GeneratorAirport[])
       within(airport, 0) &&
       (surfaces === undefined ||
         airport.runways.some((runway) => surfaces.includes(runway.surface))) &&
-      (!template.sceneryOnly || airport.installedScenery),
+      sceneryAllows(airport, template.sceneryOnly, folderChoice(template)),
   );
   // Alternates may lie a diversion beyond the area; the generator filters the rest.
   const margin = aircraft.diversionNm + (template.legMaxNm ?? aircraft.legNm.max);
@@ -139,7 +143,7 @@ function seriesRequest(
   const departure =
     area.departures.length > 0
       ? area.departures[index % area.departures.length]
-      : weightedPick(fresh.length > 0 ? fresh : area.ends, sceneryWeight, random);
+      : pickEnd(fresh.length > 0 ? fresh : area.ends, random);
   if (departure === undefined) return undefined;
 
   let destination: GeneratorAirport | undefined;
@@ -149,13 +153,12 @@ function seriesRequest(
     const nearest = legs * (template.legMinNm ?? area.aircraft.legNm.min);
     const farthest =
       legs * (template.legMaxNm ?? area.aircraft.legNm.max) * SurpriseLimit.reachShare;
-    destination = weightedPick(
+    destination = pickEnd(
       (fresh.length > 0 ? fresh : area.ends).filter((airport) => {
         if (airport.ident === departure.ident) return false;
         const distance = greatCircleDistanceNm(departure, airport);
         return distance >= nearest && distance <= farthest;
       }),
-      sceneryWeight,
       random,
     );
     if (destination === undefined) return undefined;
@@ -182,6 +185,7 @@ function seriesRequest(
       : {}),
     ...(template.stopSurface === undefined ? {} : { stopSurface: template.stopSurface }),
     ...(template.sceneryOnly ? { sceneryOnly: true } : {}),
+    folderScenery: folderChoice(template),
     ...(template.clearCustoms === true ? { clearCustoms: true } : {}),
     candidates: SeriesLimit.candidatesPerTour,
     seed: Math.floor(random() * Uint32),

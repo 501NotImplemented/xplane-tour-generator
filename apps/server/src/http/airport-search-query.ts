@@ -46,6 +46,7 @@ export const AirportSearchQuery = z.object({
   [Param.types]: commaList(z.enum(enumValues(OurAirportType))),
   [Param.openOnly]: flag,
   [Param.installedOnly]: flag,
+  [Param.toInstallOnly]: flag,
   [Param.scheduledOnly]: flag,
 });
 export type AirportSearchQuery = z.output<typeof AirportSearchQuery>;
@@ -62,6 +63,7 @@ export function searchFilters(query: AirportSearchQuery): AirportSearchFilters {
   if (query.type) filters.types = query.type;
   if (query.open !== undefined) filters.openOnly = query.open;
   if (query.installed !== undefined) filters.installedOnly = query.installed;
+  if (query.toInstall !== undefined) filters.toInstallOnly = query.toInstall;
   if (query.scheduled !== undefined) filters.scheduledOnly = query.scheduled;
   return filters;
 }

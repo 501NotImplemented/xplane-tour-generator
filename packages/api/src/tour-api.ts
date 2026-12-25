@@ -15,6 +15,11 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  airportsInXPlane,
+  FolderScenery,
+  needsInstall,
+  type SceneryFolderReport,
+  type SceneryToInstall,
   matchLogbook,
   planFolderGroups,
   type LogbookEntry,
@@ -533,7 +538,11 @@ export interface GetAirportResult extends WithProvenance {
   readonly airport: AirportDetail;
 }
 
-export type GenerateCandidatesResult = GeneratorResult & WithProvenance;
+export type GenerateCandidatesResult = GeneratorResult &
+  WithProvenance & {
+    /** Scenery of the routes' airports that waits in a scenery folder, not installed. */
+    readonly sceneryToInstall?: readonly SceneryToInstall[];
+  };
 
 export interface GetAlternatesResult extends WithProvenance {
   readonly ident: string;
@@ -718,6 +727,12 @@ export interface FlyInResult {
 
 export interface TourResult {
   readonly tour: Tour;
+  /** getTour: scenery in a scenery folder to install before flying the tour. */
+  readonly sceneryToInstall?: readonly SceneryToInstall[];
+}
+
+export interface SceneryFoldersResult {
+  readonly folders: readonly SceneryFolderReport[];
 }
 
 export interface EditTourResult extends TourResult {
@@ -866,6 +881,11 @@ function stageBriefing(
 export interface ExportFmsResult {
   readonly folder: string;
   readonly files: readonly string[];
+  /**
+   * Airports of the plans that X-Plane does not have: it cannot load such a
+   * leg's plan until their scenery is installed.
+   */
+  readonly notInXPlane?: readonly string[];
 }
 
 export const ImportWarningCode = {
@@ -1016,7 +1036,7 @@ export class TourApi {
       this.routePool(given.aircraftClass, [given.departure]),
       this.options.sights?.(),
     );
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   /**
@@ -1043,7 +1063,7 @@ export class TourApi {
       this.routePool(request.aircraftClass, [request.departure]),
       this.options.sights?.(),
     );
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
@@ -1074,7 +1094,7 @@ export class TourApi {
         result = generateRoutes(request, pool, this.options.sights?.());
       }
     }
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   /** The test presets: requests of the built-in test tours, to start from or adapt. */
@@ -1573,6 +1593,35 @@ export class TourApi {
     return { tour };
   }
 
+  /** The airports X-Plane has: not those that only a scenery folder has. */
+  private xplanePool(): readonly GeneratorAirport[] {
+    return airportsInXPlane(this.options.airports.generatorPool());
+  }
+
+  /** The pilot's scenery folders, as last read (docs/features/scenery-folders.md). */
+  sceneryFolders(): SceneryFoldersResult {
+    return { folders: this.options.airports.sceneryFolders?.() ?? [] };
+  }
+
+  /** What to install before flying to these airports. */
+  sceneryToInstall(idents: readonly string[]): SceneryToInstall[] {
+    return this.options.airports.sceneryToInstall?.(idents) ?? [];
+  }
+
+  /** The routes, with the scenery their airports wait for. */
+  private withSceneryToInstall(result: GeneratorResult): GenerateCandidatesResult {
+    const waiting = this.sceneryToInstall(
+      result.candidates.flatMap((candidate) =>
+        candidate.airports.filter(needsInstall).map((airport) => airport.ident),
+      ),
+    );
+    return {
+      ...result,
+      ...(waiting.length === 0 ? {} : { sceneryToInstall: waiting }),
+      provenance: this.calculated(),
+    };
+  }
+
   /** The airports a route may use: IFR classes need an instrument approach (section 22). */
   private routePool(
     classId: SurpriseRequest['aircraftClass'],
@@ -1605,7 +1654,9 @@ export class TourApi {
   }
 
   async getTour(input: TourIdInput): Promise<TourResult> {
-    return { tour: await this.tour(input.id) };
+    const tour = await this.tour(input.id);
+    const waiting = this.sceneryToInstall(tour.stops.map((stop) => stop.ident));
+    return { tour, ...(waiting.length === 0 ? {} : { sceneryToInstall: waiting }) };
   }
 
   /**
@@ -1938,7 +1989,8 @@ export class TourApi {
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
     }
-    return { folder, files };
+    const missing = this.missingInXPlane(tour);
+    return { folder, files, ...(missing.length === 0 ? {} : { notInXPlane: missing }) };
   }
 
   /**
@@ -1956,7 +2008,8 @@ export class TourApi {
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
     }
-    return { folder, files };
+    const missing = this.missingInXPlane(tour);
+    return { folder, files, ...(missing.length === 0 ? {} : { notInXPlane: missing }) };
   }
 
   /** Writes one leg's Little Navmap plan and opens it in Little Navmap. */
@@ -2511,7 +2564,7 @@ export class TourApi {
     }
     const plan = planCyclingEdition(
       edition,
-      this.options.airports.generatorPool(),
+      this.xplanePool(),
       AircraftClasses[input.aircraftClass],
       { stages: input.stages, landings: input.landings },
     );
@@ -3681,9 +3734,7 @@ export class TourApi {
   ): AirlineNetworkResult {
     const pairs = airlinePairs(kept.flights);
     const hubs = airlineHubs(pairs);
-    const pool = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const pool = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const routes = airlineRoutes(pairs, {
       airport: (ident) => pool.get(ident),
       aircraft:
@@ -3864,7 +3915,7 @@ export class TourApi {
   }): AirlineTourPlan {
     if (options.aircraftClass === undefined) return this.planAirlineFleet(options);
     const { routes, partLegs, start } = options;
-    const pool = this.options.airports.generatorPool();
+    const pool = this.xplanePool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
     const aircraft = AircraftClasses[options.aircraftClass];
     const airport = (ident: string) => byIdent.get(ident);
@@ -3910,9 +3961,7 @@ export class TourApi {
     readonly start: string | undefined;
     readonly style: AirlineTourStyle;
   }): AirlineTourPlan {
-    const byIdent = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const byIdent = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const groups = new Map<AircraftClassId, (readonly [string, string])[]>();
     for (const [index, route] of options.routes.entries()) {
       const [from, to] = route;
@@ -3983,9 +4032,7 @@ export class TourApi {
    */
   private async fleetClassesOf(input: AirlineTourInput): Promise<AircraftClassId[] | undefined> {
     if (input.aircraftClass !== undefined) return undefined;
-    const pool = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const pool = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const historicCode = tourSources(input).historic;
     const kept =
       historicCode === undefined ? undefined : await this.airlines().historicRoutes(historicCode);
@@ -4900,6 +4947,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return {
       ...given,
       name: cleanText(given.name),
+      folderScenery: given.folderScenery ?? FolderScenery.prefer,
       ...(given.base === undefined ? {} : { base: given.base.toUpperCase() }),
       departures: given.departures.map((ident) => ident.toUpperCase()),
       seed:
@@ -5112,7 +5160,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   /** What to fix or look at before the tour is shared (plan, section 13). */
   async checkTour(input: TourIdInput): Promise<CheckTourResult> {
     const tour = await this.tour(input.id);
-    const known = new Set(this.options.airports.generatorPool().map((airport) => airport.ident));
+    const known = new Set(this.xplanePool().map((airport) => airport.ident));
     return {
       id: tour.id,
       findings: checkTour(tour, {
@@ -5181,7 +5229,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       if (airport.name !== stop.name) {
         warnings.push({ code: ImportWarningCode.airportRenamed, ident: stop.ident });
       }
-      if (!airport.installedScenery && !airport.gateway3d) {
+      if (!airport.installedScenery && !airport.gateway3d && airport.sceneryFolder !== true) {
         warnings.push({ code: ImportWarningCode.noScenery, ident: stop.ident });
       }
     }
@@ -5356,6 +5404,9 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     // an airport elsewhere.
     const own = new Map(options.notInXPlane ?? []);
     for (const stop of tour.stops) {
+      const known = byIdent.get(stop.ident);
+      // Back in the database (its scenery is in a folder, or installed): that one.
+      if (known !== undefined && greatCircleDistanceNm(stop, known) <= SameIdentNm) continue;
       if (stop.notInXPlane === true && !own.has(stop.ident)) {
         own.set(stop.ident, airportNotInXPlane(stop));
       }
@@ -5491,7 +5542,52 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   private async tour(id: string): Promise<Tour> {
     const tour = await this.library().get(id);
     if (tour === undefined) throw this.noSuchTour(id);
-    return tour;
+    return this.withInstalledFields(tour);
+  }
+
+  /** The airport of that ident where the stop is, not a namesake elsewhere. */
+  private airportAt(stop: Pick<TourStop, 'ident' | 'latitude' | 'longitude'>) {
+    const airport = this.options.airports.airport(stop.ident);
+    return airport !== undefined && greatCircleDistanceNm(stop, airport) <= SameIdentNm
+      ? airport
+      : undefined;
+  }
+
+  /**
+   * A stop saved as "not in X-Plane" loses the mark, and its warning, once
+   * X-Plane has the airport: the pilot has installed the scenery since.
+   */
+  private withInstalledFields(tour: Tour): Tour {
+    const installed = new Set(
+      tour.stops
+        .filter((stop) => {
+          if (stop.notInXPlane !== true) return false;
+          const airport = this.airportAt(stop);
+          return airport !== undefined && airport.notInXPlane !== true;
+        })
+        .map((stop) => stop.ident),
+    );
+    if (installed.size === 0) return tour;
+    return {
+      ...tour,
+      stops: tour.stops.map((stop) => {
+        if (!installed.has(stop.ident)) return stop;
+        const { notInXPlane: _, ...found } = stop;
+        return found;
+      }),
+      warnings: tour.warnings.filter(
+        (warning) =>
+          warning.code !== WarningCode.notInXPlane || !installed.has(warning.ident ?? ''),
+      ),
+    };
+  }
+
+  /** The tour's airports that X-Plane does not have now, in the order flown. */
+  private missingInXPlane(tour: Tour): string[] {
+    const missing = tour.stops.filter(
+      (stop) => stop.notInXPlane === true || this.airportAt(stop)?.notInXPlane === true,
+    );
+    return [...new Set(missing.map((stop) => stop.ident))];
   }
 
   /** Changes the tour as it is on disk now (`TourLibrary.modify`); the new tour. */
@@ -5670,6 +5766,7 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     ...(input.stageHours === undefined ? {} : { stageHours: input.stageHours }),
     skipVisited: input.skipVisited,
     onlyInstalledScenery: input.onlyInstalledScenery,
+    folderScenery: input.folderScenery ?? FolderScenery.prefer,
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,

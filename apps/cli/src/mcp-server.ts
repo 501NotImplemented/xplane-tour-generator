@@ -64,6 +64,7 @@ import {
   SaveFerryInput,
   AircraftProfileIdInput,
   MaxLnmPerfLength,
+  type SceneryFoldersResult,
   type TourApi,
 } from '@xtour/api';
 import {
@@ -82,6 +83,13 @@ import { AuthoringGuide, Instructions, McpServerName, ToolName } from './cli.con
 
 const reading = { readOnlyHint: true, openWorldHint: false } as const;
 const writing = { readOnlyHint: false, destructiveHint: false, idempotentHint: false } as const;
+
+const SceneryFoldersInput = z.object({
+  countries: z
+    .array(z.string().regex(/^[A-Z]{2}$/))
+    .optional()
+    .describe('ISO alpha-2 codes; absent: every country'),
+});
 
 const ExportFormat = { fms: 'fms', lnmpln: 'lnmpln', xtour: 'xtour' } as const;
 const ExportTourInput = TourIdInput.extend({
@@ -123,7 +131,9 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'Search airports',
       description:
-        'Airports X-Plane uses, by words (ident, IATA, name, city) and filters. Up to 50 results.' +
+        'Airports X-Plane uses, by words (ident, IATA, name, city) and filters. Up to 50 results. ' +
+        'sceneryFolder: a pack for it waits in a scenery folder; notInXPlane: X-Plane does not ' +
+        'have it until that pack is installed.' +
         ' Example: {"query":"Lviv","countries":["UA"],"limit":5}.',
       inputSchema: SearchAirportsInput,
       annotations: reading,
@@ -135,11 +145,30 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     ToolName.getAirport,
     {
       title: 'Get airport',
-      description: 'Details of one airport: names, place, elevation, runways, frequencies, status.',
+      description:
+        'Details of one airport: names, place, elevation, runways, frequencies, status, and the ' +
+        'scenery packs that have it (kind custom: installed; available: in a scenery folder, ' +
+        'not installed).',
       inputSchema: GetAirportInput,
       annotations: reading,
     },
     (input) => answer(() => api.getAirport(input)),
+  );
+
+  server.registerTool(
+    ToolName.listSceneryFolders,
+    {
+      title: 'List scenery folders',
+      description:
+        'The folders of scenery the pilot has downloaded but not installed, as the application ' +
+        'last read them: each airport with its packs, whether its scenery is installed ' +
+        'already and whether X-Plane has the airport without it; and the files that could not ' +
+        'be read, with the reason. The pilot chooses and re-reads folders in the application ' +
+        '(Settings). Example: {"countries":["US"]}.',
+      inputSchema: SceneryFoldersInput,
+      annotations: reading,
+    },
+    ({ countries }) => answer(() => slimSceneryFolders(api.sceneryFolders(), countries)),
   );
 
   server.registerTool(
@@ -150,7 +179,9 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'Point-to-point, loop or hub-and-spoke routes for an aircraft class, best first, ' +
         'with legs (times ' +
         'in UTC, true and magnetic courses), alternates per leg, warnings and the score ' +
-        'with its parts. The returned request (seed, plannedAt) makes the same routes again.' +
+        'with its parts. The returned request (seed, plannedAt) makes the same routes again. ' +
+        'sceneryToInstall: packs waiting in a scenery folder that the pilot must install ' +
+        'before flying there.' +
         ' Example, a VFR loop from Lviv in a C172: {"topology":"radial-loop","departure":"UKLL","stops":4,"aircraftClass":"light-piston","countries":["UA"],"plannedAt":"2027-06-01T07:00:00Z"}; show the pilot the candidates, then save_tour with the returned request and the rank they pick.',
       inputSchema: GenerateCandidatesInput,
       annotations: reading,
@@ -390,11 +421,15 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'Get tour',
       description:
         'A whole tour: stops, legs (UTC times, courses, alternates), rules, warnings, ' +
-        'score and provenance.',
+        'score and provenance; sceneryToInstall: packs to install before the flight.',
       inputSchema: TourIdInput,
       annotations: reading,
     },
-    (input) => answerLater(async () => (await api.getTour(input)).tour),
+    (input) =>
+      answerLater(async () => {
+        const { tour, ...rest } = await api.getTour(input);
+        return { ...tour, ...rest };
+      }),
   );
 
   server.registerTool(
@@ -1230,7 +1265,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         "Writes the tour's X-Plane FMS plans or Little Navmap plans (one per leg), or its " +
         '.xtour package, and ' +
         'returns the file paths. Little Navmap plans clear the ground along the leg by ' +
-        '1,000 ft; one made without it says so in its comment.',
+        '1,000 ft; one made without it says so in its comment. notInXPlane: airports whose ' +
+        'scenery must be installed before X-Plane can load the plans.',
       inputSchema: ExportTourInput,
       annotations: { ...writing, idempotentHint: true },
     },
@@ -1311,6 +1347,35 @@ function failure(error: unknown): CallToolResult {
         ? error.message
         : String(error);
   return { isError: true, content: [{ type: 'text', text: message }] };
+}
+
+/** Scenery folders short enough for a model: pack names, not whole paths. */
+export function slimSceneryFolders(
+  { folders }: SceneryFoldersResult,
+  countries: readonly string[] | undefined,
+) {
+  return {
+    folders: folders.map((folder) => ({
+      path: folder.path,
+      scannedAt: folder.scannedAt,
+      airports: folder.airports
+        .filter(
+          (airport) =>
+            countries === undefined ||
+            countries.length === 0 ||
+            (airport.isoCountry !== null && countries.includes(airport.isoCountry)),
+        )
+        .map(({ packs, ...airport }) => ({
+          ...airport,
+          packs: packs.map((pack) => pack.packName),
+        })),
+      problems: folder.problems.map(({ file, problem }) => ({
+        file: path.relative(folder.path, file),
+        problem,
+      })),
+      withoutAirports: folder.withoutAirports.length,
+    })),
+  };
 }
 
 /** An airport of a route without its runway list; the longest runway instead. */

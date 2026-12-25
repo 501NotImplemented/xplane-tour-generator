@@ -256,6 +256,29 @@ export const Migrations: readonly Migration[] = [
         WHERE s.kind = 'custom');
     `,
   },
+  {
+    version: 6,
+    description: 'scenery folders: packs downloaded but not installed',
+    sql: `
+      -- A pack of a scenery folder: the archive or folder it is in.
+      ALTER TABLE data_sources ADD COLUMN container TEXT;
+      ALTER TABLE airports ADD COLUMN in_scenery_folder INTEGER NOT NULL DEFAULT 0;
+      -- Only a scenery folder has the airport: X-Plane does not, yet.
+      ALTER TABLE airports ADD COLUMN not_in_xplane INTEGER NOT NULL DEFAULT 0;
+      CREATE TABLE scenery_folders (
+        path       TEXT PRIMARY KEY,
+        scanned_at TEXT NOT NULL
+      );
+      CREATE TABLE scenery_files (
+        path        TEXT PRIMARY KEY,
+        folder      TEXT    NOT NULL REFERENCES scenery_folders(path) ON DELETE CASCADE,
+        size_bytes  INTEGER NOT NULL,
+        modified_ms INTEGER NOT NULL,
+        problem     TEXT
+      );
+      CREATE INDEX scenery_files_folder ON scenery_files(folder);
+    `,
+  },
 ];
 
 /** Brings the database up to the newest schema; returns the version reached. */

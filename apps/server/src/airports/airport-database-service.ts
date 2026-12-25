@@ -30,6 +30,7 @@ import {
   type AirportSummary,
   type CountrySummary,
   type GeneratorAirport,
+  type SceneryToInstall,
 } from '@xtour/core';
 import {
   AirportDatabase,
@@ -100,6 +101,11 @@ export class AirportDatabaseService {
 
   mapPoints(filters?: AirportSearchFilters): AirportMapPoint[] {
     return this.database.mapPoints(filters);
+  }
+
+  /** Of these airports, the ones whose scenery waits in a scenery folder. */
+  sceneryToInstall(idents: readonly string[]): SceneryToInstall[] {
+    return this.database.sceneryToInstall(idents);
   }
 
   countries(): CountrySummary[] {
@@ -180,6 +186,22 @@ export class AirportDatabaseService {
     this.update({ ourAirportsDownloading: false });
     await this.running; // a refresh already under way would not see the new files
     return this.refresh();
+  }
+
+  read<T>(work: (database: AirportDatabase) => T): T {
+    return work(this.database);
+  }
+
+  /**
+   * Changes the airports outside a refresh (the scenery folders). `work`
+   * runs at once and to its end, so it must not meet an import's open
+   * transaction: a refresh under way is waited for.
+   */
+  async write(work: (database: AirportDatabase) => void): Promise<void> {
+    while (this.running !== undefined) await this.running;
+    work(this.database);
+    this.pool = undefined;
+    this.update({ airportCount: this.database.airportCount() });
   }
 
   close(): void {

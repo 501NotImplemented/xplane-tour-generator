@@ -26,6 +26,8 @@ import {
   type GeneratorResult,
 } from './generator-types';
 import { generateRoutes } from './route-generator';
+import type { FolderScenery } from '../airports/scenery-folder';
+import { folderSceneryPool, folderWeights } from './folder-scenery';
 import type { SightIndex } from '../sights/sight-index';
 import { seededRandom, weightedPick, type Random } from './seeded-random';
 import { SurpriseLimit, SurpriseShapes } from './surprise.constants';
@@ -48,6 +50,8 @@ export interface SurpriseRequest {
   readonly preferSights?: boolean;
   readonly avoided?: readonly string[];
   readonly preferred?: readonly string[];
+  /** Airports whose scenery waits in a scenery folder; absent: preferred. */
+  readonly folderScenery?: FolderScenery;
   readonly candidates?: number;
   readonly scoreWeights?: ScoreWeights;
 }
@@ -64,12 +68,25 @@ const sceneryWeight = (airport: GeneratorAirport): number =>
       ? SurpriseLimit.gateway3dWeight
       : 1;
 
+/** A departure or a destination drawn from these: airports with scenery more often. */
+export function pickEnd(
+  airports: readonly GeneratorAirport[],
+  random: Random,
+): GeneratorAirport | undefined {
+  return weightedPick(
+    airports,
+    folderWeights(airports, (airport) => airport, sceneryWeight),
+    random,
+  );
+}
+
 /** The concrete generator request of one draw; undefined when nothing fits. */
 export function surpriseDraw(
   input: SurpriseRequest,
-  pool: readonly GeneratorAirport[],
+  allAirports: readonly GeneratorAirport[],
   random: Random,
 ): GeneratorRequest | undefined {
+  const pool = folderSceneryPool(allAirports, input.folderScenery);
   const aircraft = AircraftClasses[input.aircraftClass];
   const avoidHubs = input.avoidHubs ?? aircraft.avoidHubs;
   const countries = input.countries?.length ? new Set(input.countries) : undefined;
@@ -85,7 +102,7 @@ export function surpriseDraw(
   const given = input.departure?.trim().toUpperCase();
   const departure =
     given === undefined || given === ''
-      ? weightedPick(usable, sceneryWeight, random)
+      ? pickEnd(usable, random)
       : pool.find((airport) => airport.ident === given);
   if (departure === undefined) return undefined;
 
@@ -102,6 +119,7 @@ export function surpriseDraw(
     ...(input.countries?.length ? { countries: [...input.countries] } : {}),
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),
+    ...(input.folderScenery === undefined ? {} : { folderScenery: input.folderScenery }),
     ...(input.candidates === undefined ? {} : { candidates: input.candidates }),
     ...(input.scoreWeights === undefined ? {} : { scoreWeights: input.scoreWeights }),
     plannedAt: input.plannedAt,
@@ -123,13 +141,12 @@ export function surpriseDraw(
     const legs = stops + 1;
     const nearest = legs * aircraft.legNm.min;
     const farthest = legs * aircraft.legNm.max * SurpriseLimit.reachShare;
-    destination = weightedPick(
+    destination = pickEnd(
       usable.filter((airport) => {
         if (airport.ident === departure.ident) return false;
         const distance = greatCircleDistanceNm(departure, airport);
         return distance >= nearest && distance <= farthest;
       }),
-      sceneryWeight,
       random,
     );
     if (destination === undefined) topology = RouteTopology.radialLoop;

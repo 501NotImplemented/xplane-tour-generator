@@ -74,6 +74,7 @@ async function createServer(extra: Partial<Parameters<typeof createHttpServer>[0
       refusal: null,
     }),
     airports: {
+      sceneryToInstall: () => [],
       search: (query, filters = {}) => {
         searches.push({ query, filters });
         return query === 'zhul' ? [zhuliany] : [];

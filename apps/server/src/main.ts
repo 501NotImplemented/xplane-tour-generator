@@ -121,6 +121,7 @@ import { companionLines } from './companion/companion-lines';
 import path from 'node:path';
 import { NavdataService } from '@xtour/data';
 import { AirportDatabaseService } from './airports/airport-database-service';
+import { SceneryFoldersService } from './airports/scenery-folders-service';
 import { resolveAssetPaths } from './assets';
 import { FlightService } from './flight/flight-service';
 import { personalFeatures, personalRoutes } from './personal';
@@ -297,6 +298,20 @@ async function main(): Promise<void> {
     path.join(directories.data, TourFormat.folder),
     `${Application.displayName} ${Application.version}`,
   );
+  const sceneryFolders = new SceneryFoldersService({
+    folders: () => settings.sceneryFolders,
+    saveFolders: async (folders) => {
+      settings = { ...settings, sceneryFolders: [...folders] };
+      await settingsStore.save(settings);
+    },
+    database: {
+      read: (work) => airports.read(work),
+      write: (work) => airports.write(work),
+    },
+    onChanged: (scanning) => events.broadcast(ServerEvent.sceneryFolders, { scanning }),
+    now: () => new Date(),
+    logger,
+  });
   const xplaneService = new XPlaneService({
     tracker: xplane,
     installer: new PluginInstaller({
@@ -308,6 +323,7 @@ async function main(): Promise<void> {
     link: pluginLink,
     tours,
     airportStarts: (ident) => airports.airportStarts(ident),
+    airport: (ident) => airports.airport(ident),
     recorder: () => flightService.status(),
     icaoOf: (ident) => airportFmsCode(airports.airport(ident)),
     lastAircraft: () => flightService.lastAircraft(),
@@ -800,6 +816,7 @@ async function main(): Promise<void> {
         await settingsStore.save(settings);
       },
     },
+    sceneryFolders,
     paths: {
       settings: async () => {
         const logbookRead = logbookReader.where();
@@ -882,6 +899,7 @@ async function main(): Promise<void> {
     await pluginLink.close();
     await companionServer.stop().catch(() => undefined);
     await server.close();
+    sceneryFolders.close();
     airports.close();
     await instanceFile.removeIfOwnedBy(process.pid);
     logger.flush();
@@ -904,6 +922,9 @@ async function main(): Promise<void> {
   // After the window: the first import takes a few seconds, later starts
   // only check that X-Plane's files are unchanged.
   void airports.refresh();
+  void sceneryFolders.start().catch((error: unknown) => {
+    logger.error({ err: error }, 'scenery folders could not be read');
+  });
 }
 
 /**
