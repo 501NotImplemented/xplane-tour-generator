@@ -468,6 +468,11 @@ export const CyclingEditions: readonly CyclingEdition[] = [
         url: 'https://www.giroditalia.it/en/the-route/',
         checkedOn: '2026-12-10',
       },
+      {
+        name: 'Wikipedia (it) – Giro d’Italia 2027 (rest days)',
+        url: 'https://it.wikipedia.org/wiki/Giro_d%27Italia_2027',
+        checkedOn: '2026-12-25',
+      },
     ],
     stages: [
       {
@@ -1053,7 +1058,7 @@ export const CyclingEditions: readonly CyclingEdition[] = [
         climbs: [],
       },
     ],
-    restDays: [],
+    restDays: ['2027-05-17', '2027-05-24'],
   },
   {
     id: 'giro-d-italia-2026',

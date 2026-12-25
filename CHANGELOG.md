@@ -26,6 +26,8 @@ section becomes the notes of the GitHub release.
 - A one-day race is one flight over its climbs, cobbled and gravel
   sectors and towns, or, with **Land along the way**, a tour of short legs
   between the fields along the course. The courses are approximate.
+- The Giro d'Italia 2027 has its rest days (17 and 24 May), so it can be
+  saved as three weekly parts like the other grand tours.
 - A cycling stage's length in the preview counts the way over its climbs,
   not the straight line between its airports.
 - The ground along a leg follows the leg's waypoints, not the straight

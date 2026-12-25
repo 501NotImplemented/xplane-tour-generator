@@ -49,6 +49,17 @@ describe('CyclingEditions', () => {
     }
   });
 
+  it('has the rest days of every grand tour, none on a day of racing', () => {
+    for (const edition of CyclingEditions) {
+      if (raceFormat(edition) !== RaceFormat.grandTour) continue;
+      // Two at least: they cut the race into its weeks.
+      expect(edition.restDays.length, edition.id).toBeGreaterThanOrEqual(2);
+      const raced = new Set(edition.stages.map((stage) => stage.date));
+      for (const day of edition.restDays)
+        expect(raced.has(day), `${edition.id} ${day}`).toBe(false);
+    }
+  });
+
   it('lists stages in order, each placed, one day after another', () => {
     for (const edition of CyclingEditions) {
       expect(edition.stages.length).toBeGreaterThan(0);
