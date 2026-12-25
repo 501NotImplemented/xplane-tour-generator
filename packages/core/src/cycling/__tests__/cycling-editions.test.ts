@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { CyclingRace } from '../cycling-race';
+import { greatCircleDistanceNm } from '../../geo/great-circle';
+import { CyclingRace, CyclingRaceNames, raceFormat, RaceFormat } from '../cycling-race';
 import { CyclingEditions } from '../cycling-editions';
 
 const MaxLatitude = 90;
@@ -17,6 +18,37 @@ describe('CyclingEditions', () => {
     }
   });
 
+  it('has the whole World Tour of 2026, and every race named', () => {
+    const names = CyclingEditions.map((edition) => CyclingRaceNames[edition.race]);
+    expect(names).toEqual(expect.arrayContaining(Object.values(CyclingRaceNames)));
+    const count = (format: RaceFormat) =>
+      CyclingEditions.filter((edition) => edition.year === 2026 && raceFormat(edition) === format)
+        .length;
+    // 36 races of the calendar, and Milano–Torino and Paris–Tours.
+    expect(count(RaceFormat.grandTour)).toBe(3);
+    expect(count(RaceFormat.stageRace)).toBe(12);
+    expect(count(RaceFormat.oneDay)).toBe(23);
+  });
+
+  it('places a stage no longer than it was ridden', () => {
+    const KmPerNm = 1.852;
+    for (const edition of CyclingEditions) {
+      for (const stage of edition.stages) {
+        if (stage.km === null) continue;
+        const line = [stage.start, ...stage.climbs, stage.finish];
+        const km = line
+          .slice(1)
+          .reduce(
+            (sum, place, index) =>
+              sum + greatCircleDistanceNm(line[index] ?? place, place) * KmPerNm,
+            0,
+          );
+        // A town's own point may lie a few km from the line.
+        expect(km, `${edition.id} ${stage.number}`).toBeLessThan(stage.km * 1.05 + 5);
+      }
+    }
+  });
+
   it('lists stages in order, each placed, one day after another', () => {
     for (const edition of CyclingEditions) {
       expect(edition.stages.length).toBeGreaterThan(0);
@@ -27,7 +59,9 @@ describe('CyclingEditions', () => {
           expect(stage.date > previous.date).toBe(true);
         }
         expect(stage.date.startsWith(String(edition.year))).toBe(true);
-        for (const place of [stage.start, stage.finish]) expect(place.qid).toMatch(/^Q\d+$/);
+        for (const place of [stage.start, stage.finish]) {
+          expect(place.qid ?? place.osm).toMatch(/^(Q\d+|(node|way|relation)\/\d+)$/);
+        }
         // A climb: a Wikidata item, or an OpenStreetMap element.
         for (const climb of stage.climbs) {
           expect(climb.qid ?? climb.osm).toMatch(/^(Q\d+|(node|way|relation)\/\d+)$/);

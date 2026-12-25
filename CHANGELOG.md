@@ -6,6 +6,17 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.10
 
+- Tours → Catalog → Cycling races has the whole UCI World Tour of 2026,
+  not only the three grand tours: 12 stage races (Paris–Nice,
+  Tirreno–Adriatico, Itzulia, Romandie, Suisse, Pologne and more), the
+  Tour de France 2026, and 23 one-day races, among them Paris–Roubaix,
+  the Ronde van Vlaanderen, Milano–Sanremo, Liège–Bastogne–Liège and
+  Il Lombardia, with Milano–Torino and Paris–Tours beside them.
+- A one-day race is one flight over its climbs, cobbled and gravel
+  sectors and towns, or, with **Land along the way**, a tour of short legs
+  between the fields along the course. The courses are approximate.
+- A cycling stage's length in the preview counts the way over its climbs,
+  not the straight line between its airports.
 - The ground along a leg follows the leg's waypoints, not the straight
   line between its airports, and the suggested VFR altitude, the booklet
   and the Little Navmap plans clear it by at least 1,000 ft. Cold Bay to

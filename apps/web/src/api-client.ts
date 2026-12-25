@@ -9,6 +9,7 @@
  */
 import {
   type AirlineSort,
+  type RaceFormat,
   ApiHeader,
   ApiPath,
   SessionTokenFragmentParameter,
@@ -1321,6 +1322,7 @@ export interface CyclingEditionSummary {
   readonly id: string;
   readonly race: string;
   readonly raceName: string;
+  readonly format: RaceFormat;
   readonly year: number;
   readonly stages: readonly {
     readonly number: number;
@@ -1343,6 +1345,8 @@ export interface CyclingTourRequest {
   readonly edition: string;
   readonly aircraftClass: string;
   readonly stages?: readonly number[];
+  /** A one-day race: land at the fields along the course. */
+  readonly landings?: boolean;
   readonly name?: string;
 }
 

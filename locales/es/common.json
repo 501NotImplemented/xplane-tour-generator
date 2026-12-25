@@ -2300,7 +2300,7 @@
   },
   "cycling": {
     "title": "Carreras ciclistas",
-    "intro": "Una gran vuelta ciclista como tour: cada etapa es un tramo desde el aeropuerto más cercano a la ciudad de salida hasta el más cercano a la de llegada (con preferencia por el escenario instalado), y los puertos de montaña de la etapa son puntos que sobrevolar. Los traslados entre etapas son tramos de posicionamiento. Solo ediciones cuya ruta ha publicado el organizador.",
+    "intro": "Carreras ciclistas como tours de vuelo: las grandes vueltas y las carreras por etapas y de un día del UCI World Tour. Cada etapa es un tramo desde el aeropuerto más cercano a la ciudad de salida hasta el más cercano a la de llegada (con preferencia por el escenario instalado), con las subidas como puntos que sobrevolar. Los traslados entre etapas son tramos de posicionamiento.",
     "none": "Aún no se conoce ninguna edición de carrera.",
     "source": "Etapas según la lectura del {{day}}:",
     "places": "Ciudades y puertos situados con Wikidata; algunos puertos con OpenStreetMap (© colaboradores de OpenStreetMap).",
@@ -2323,7 +2323,19 @@
     "raceLine_many": "{{count}} etapas, {{from}} – {{to}}",
     "raceLine_other": "{{count}} etapas, {{from}} – {{to}}",
     "open": "Planificar esta carrera",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "grandTours": "Grandes vueltas",
+    "stageRaces": "Carreras por etapas",
+    "oneDayRaces": "Carreras de un día",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, un circuito de {{km, number}} km",
+    "landings": "Aterrizar por el camino: un tour de tramos cortos en lugar de un solo vuelo",
+    "approximate": "El recorrido es aproximado: sus principales subidas, tramos de adoquín y de grava y localidades en el orden de la carrera; lo que se pasa varias veces, solo en su último paso.",
+    "points": "Para sobrevolar: {{points}}",
+    "oneDaySummary_one": "{{count}} tramo sobre el recorrido, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} tramos sobre el recorrido, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} tramos sobre el recorrido, {{nm}} NM.",
+    "noLandings": "No hay otro aeródromo para este avión cerca del recorrido: sigue siendo un solo vuelo."
   },
   "terrain": {
     "title": "Terreno a lo largo del tramo",

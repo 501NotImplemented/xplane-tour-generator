@@ -2350,7 +2350,7 @@
   },
   "cycling": {
     "title": "Wyścigi kolarskie",
-    "intro": "Wielki tour kolarski jako trasa: każdy etap wyścigu to etap lotu z lotniska najbliższego miastu startu do lotniska najbliższego miastu mety (preferowana zainstalowana sceneria), a podjazdy etapu to punkty do przelotu. Przejazdy między etapami to etapy przebazowania. Tylko edycje, których trasę organizator opublikował.",
+    "intro": "Wyścigi kolarskie jako trasy lotnicze: wielkie toury oraz wyścigi etapowe i jednodniowe UCI World Tour. Każdy etap to lot z lotniska najbliższego miastu startu do lotniska najbliższego miastu mety (preferowana zainstalowana sceneria), a podjazdy to punkty do przelecenia. Przeloty między etapami to etapy dolotowe.",
     "none": "Nie jest jeszcze znana żadna edycja wyścigu.",
     "source": "Etapy według stanu z {{day}}:",
     "places": "Miasta i podjazdy umieszczone według Wikidata; niektóre podjazdy z OpenStreetMap (© współtwórcy OpenStreetMap).",
@@ -2376,7 +2376,20 @@
     "raceLine_many": "{{count}} etapów, {{from}} – {{to}}",
     "raceLine_other": "{{count}} etapu, {{from}} – {{to}}",
     "open": "Zaplanuj ten wyścig",
-    "close": "Zamknij"
+    "close": "Zamknij",
+    "grandTours": "Wielkie toury",
+    "stageRaces": "Wyścigi etapowe",
+    "oneDayRaces": "Wyścigi jednodniowe",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, pętla {{km, number}} km",
+    "landings": "Lądowania po drodze: trasa z krótkich etapów zamiast jednego lotu",
+    "approximate": "Trasa jest przybliżona: najważniejsze podjazdy, odcinki bruku i szutru oraz miejscowości w kolejności wyścigu; to, co pokonuje się kilka razy, tylko tam, gdzie wypada ostatni raz.",
+    "points": "Do przelecenia: {{points}}",
+    "oneDaySummary_one": "{{count}} etap nad trasą, {{nm}} NM.",
+    "oneDaySummary_few": "{{count}} etapy nad trasą, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} etapów nad trasą, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} etapu nad trasą, {{nm}} NM.",
+    "noLandings": "Brak innego lotniska dla tego samolotu przy trasie: pozostaje jeden lot."
   },
   "terrain": {
     "title": "Teren wzdłuż etapu",

@@ -2350,7 +2350,7 @@
   },
   "cycling": {
     "title": "Cyklistické závody",
-    "intro": "Cyklistická grand tour jako okruh: každá etapa závodu je etapou letu z letiště nejbližšího startovnímu městu na letiště nejbližší cíli (přednost mají nainstalované scenérie), stoupání etapy jsou body k přeletu. Přesuny mezi etapami jsou přistavovací etapy. Jen ročníky, jejichž trasu pořadatel zveřejnil.",
+    "intro": "Cyklistické závody jako letecké okruhy: Grand Tours a etapové i jednodenní závody UCI World Tour. Každá etapa vede z letiště nejbližšího startovnímu městu na letiště nejbližší cíli (přednost mají nainstalované scenérie), stoupání jsou body k přeletu. Přesuny mezi etapami jsou přeletové etapy.",
     "none": "Zatím není znám žádný ročník závodu.",
     "source": "Etapy podle stavu k {{day}}:",
     "places": "Města a stoupání umístěna podle Wikidata; některá stoupání z OpenStreetMap (© přispěvatelé OpenStreetMap).",
@@ -2376,7 +2376,20 @@
     "raceLine_many": "{{count}} etapy, {{from}} – {{to}}",
     "raceLine_other": "{{count}} etap, {{from}} – {{to}}",
     "open": "Naplánovat tento závod",
-    "close": "Zavřít"
+    "close": "Zavřít",
+    "grandTours": "Grand Tours",
+    "stageRaces": "Etapové závody",
+    "oneDayRaces": "Jednodenní závody",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, okruh {{km, number}} km",
+    "landings": "Přistávat cestou: okruh z krátkých etap místo jednoho letu",
+    "approximate": "Trasa je přibližná: hlavní stoupání, dlážděné a šotolinové úseky a města v pořadí závodu; co se jede vícekrát, jen tam, kde je to naposledy.",
+    "points": "K přeletu: {{points}}",
+    "oneDaySummary_one": "{{count}} etapa nad tratí, {{nm}} NM.",
+    "oneDaySummary_few": "{{count}} etapy nad tratí, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} etapy nad tratí, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} etap nad tratí, {{nm}} NM.",
+    "noLandings": "U trati není jiné letiště pro toto letadlo: zůstává jeden let."
   },
   "terrain": {
     "title": "Terén podél etapy",

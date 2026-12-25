@@ -2252,7 +2252,7 @@
   },
   "cycling": {
     "title": "Radrennen",
-    "intro": "Eine große Radrundfahrt als Tour: jede Etappe des Rennens eine Flugetappe vom Flughafen, der dem Startort am nächsten liegt, zu dem, der dem Zielort am nächsten liegt (installierte Szenerie bevorzugt), die Anstiege der Etappe als Überflugpunkte. Transfers zwischen den Etappen sind Positionierungsetappen. Nur Ausgaben, deren Strecke der Veranstalter veröffentlicht hat.",
+    "intro": "Radrennen als Flugtouren: die großen Rundfahrten sowie die Etappen- und Eintagesrennen der UCI World Tour. Jede Etappe führt vom Flughafen, der dem Startort am nächsten liegt, zu dem, der dem Zielort am nächsten liegt (installierte Szenerie bevorzugt), die Anstiege sind Punkte zum Überfliegen. Transfers zwischen Etappen sind Überführungsflüge.",
     "none": "Noch keine Ausgabe eines Rennens bekannt.",
     "source": "Etappen, gelesen am {{day}}:",
     "places": "Orte und Anstiege aus Wikidata platziert; einige Anstiege aus OpenStreetMap (© OpenStreetMap-Mitwirkende).",
@@ -2272,7 +2272,18 @@
     "raceLine_one": "{{count}} Etappe, {{from}} – {{to}}",
     "raceLine_other": "{{count}} Etappen, {{from}} – {{to}}",
     "open": "Dieses Rennen planen",
-    "close": "Schließen"
+    "close": "Schließen",
+    "grandTours": "Große Rundfahrten",
+    "stageRaces": "Etappenrennen",
+    "oneDayRaces": "Eintagesrennen",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, Rundkurs von {{km, number}} km",
+    "landings": "Unterwegs landen: eine Tour aus kurzen Etappen statt eines Fluges",
+    "approximate": "Die Strecke ist ungefähr: ihre wichtigsten Anstiege, Kopfsteinpflaster- und Schotterabschnitte und Orte in der Reihenfolge des Rennens; mehrfach Befahrenes nur dort, wo es zuletzt kommt.",
+    "points": "Zu überfliegen: {{points}}",
+    "oneDaySummary_one": "{{count}} Flugetappe über der Strecke, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} Flugetappen über der Strecke, {{nm}} NM.",
+    "noLandings": "Kein weiterer Flugplatz für dieses Flugzeug an der Strecke: es bleibt ein Flug."
   },
   "terrain": {
     "title": "Gelände entlang der Etappe",

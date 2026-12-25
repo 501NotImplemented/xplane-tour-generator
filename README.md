@@ -91,8 +91,10 @@ and planning, the ferry planner and the tour list all use it.
   airways, STAR and approach.
 - **Ferry flights:** one aircraft from A to B in as few legs as its fuel
   allows, with reserves, stops for fuel and customs, and alternates.
-- **Cycling races:** the Tour de France, the Giro and the Vuelta as
-  flying tours, a leg for each stage, the climbs as points to fly over.
+- **Cycling races:** the Tour de France, the Giro, the Vuelta and the
+  rest of the UCI World Tour as flying tours, a leg for each stage; the
+  one-day classics (Paris–Roubaix, Ronde van Vlaanderen, Milano–Sanremo)
+  as one flight over the course or with landings along it.
 - **$100 hamburger:** short out-and-backs to fields with somewhere to
   eat.
 - **Weather check:** each leg's departure and arrival against the TAFs,

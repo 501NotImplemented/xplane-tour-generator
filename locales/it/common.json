@@ -2300,7 +2300,7 @@
   },
   "cycling": {
     "title": "Corse ciclistiche",
-    "intro": "Un grande giro ciclistico come tour: ogni tappa è una tratta dall'aeroporto più vicino alla città di partenza a quello più vicino all'arrivo (preferibilmente con scenari installati), le salite della tappa come punti da sorvolare. I trasferimenti tra le tappe sono tratte di posizionamento. Solo le edizioni di cui l'organizzatore ha pubblicato il percorso.",
+    "intro": "Corse ciclistiche come tour di volo: i grandi giri e le corse a tappe e di un giorno dell'UCI World Tour. Ogni tappa è una tratta dall'aeroporto più vicino alla città di partenza a quello più vicino all'arrivo (preferibilmente con scenari installati), con le salite come punti da sorvolare. I trasferimenti tra le tappe sono tratte di posizionamento.",
     "none": "Nessuna edizione della corsa è ancora nota.",
     "source": "Tappe come lette il {{day}}:",
     "places": "Città e salite posizionate da Wikidata; alcune salite da OpenStreetMap (© contributori di OpenStreetMap).",
@@ -2323,7 +2323,19 @@
     "raceLine_many": "{{count}} tappe, {{from}} – {{to}}",
     "raceLine_other": "{{count}} tappe, {{from}} – {{to}}",
     "open": "Pianifica questa corsa",
-    "close": "Chiudi"
+    "close": "Chiudi",
+    "grandTours": "Grandi giri",
+    "stageRaces": "Corse a tappe",
+    "oneDayRaces": "Corse di un giorno",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, un anello di {{km, number}} km",
+    "landings": "Atterrare lungo il percorso: un tour di tratte brevi invece di un solo volo",
+    "approximate": "Il percorso è approssimativo: le salite principali, i settori in pavé e sterrati e le località nell’ordine della corsa; ciò che si affronta più volte, solo all’ultimo passaggio.",
+    "points": "Da sorvolare: {{points}}",
+    "oneDaySummary_one": "{{count}} tratta sul percorso, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} tratte sul percorso, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} tratte sul percorso, {{nm}} NM.",
+    "noLandings": "Nessun altro campo per questo aereo vicino al percorso: resta un solo volo."
   },
   "terrain": {
     "title": "Terreno lungo la tratta",

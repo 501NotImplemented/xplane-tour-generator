@@ -2252,7 +2252,7 @@
   },
   "cycling": {
     "title": "Cycling races",
-    "intro": "A cycling grand tour as a tour: each stage a leg from the airport nearest the start town to the one nearest the finish (installed scenery preferred), the stage's climbs as points to fly over. Transfers between stages are positioning legs. Only editions whose route the organiser has published.",
+    "intro": "Cycling races as flying tours: the grand tours, and the UCI World Tour's stage races and one-day races. Each stage is a leg from the airport nearest the start town to the one nearest the finish (installed scenery preferred), the climbs as points to fly over. Transfers between stages are positioning legs.",
     "none": "No race edition is known yet.",
     "source": "Stages as read on {{day}}:",
     "places": "Towns and climbs placed from Wikidata; some climbs from OpenStreetMap (© OpenStreetMap contributors).",
@@ -2272,7 +2272,18 @@
     "raceLine_one": "{{count}} stage, {{from}} – {{to}}",
     "raceLine_other": "{{count}} stages, {{from}} – {{to}}",
     "open": "Plan this race",
-    "close": "Close"
+    "close": "Close",
+    "grandTours": "Grand tours",
+    "stageRaces": "Stage races",
+    "oneDayRaces": "One-day races",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, a loop of {{km, number}} km",
+    "landings": "Land along the way: a tour of short legs instead of one flight",
+    "approximate": "The course is approximate: its main climbs, cobbled and gravel sectors and towns in race order, one ridden more than once only where it comes last.",
+    "points": "To fly over: {{points}}",
+    "oneDaySummary_one": "{{count}} leg over the course, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} legs over the course, {{nm}} NM.",
+    "noLandings": "No other field near the course for this aircraft: it stays one flight."
   },
   "terrain": {
     "title": "Ground along the leg",

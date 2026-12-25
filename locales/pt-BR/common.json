@@ -2300,7 +2300,7 @@
   },
   "cycling": {
     "title": "Corridas de ciclismo",
-    "intro": "Uma grande volta de ciclismo como um tour: cada etapa é um trecho do aeroporto mais próximo da cidade de largada até o mais próximo da chegada (de preferência com cenário instalado), e as subidas da etapa como pontos a sobrevoar. As transferências entre etapas são trechos de posicionamento. Somente edições cujo percurso o organizador publicou.",
+    "intro": "Corridas de ciclismo como tours de voo: as grandes voltas e as corridas por etapas e de um dia do UCI World Tour. Cada etapa é um trecho do aeroporto mais próximo da cidade de largada até o mais próximo da chegada (de preferência com cenário instalado), com as subidas como pontos para sobrevoar. Os deslocamentos entre etapas são trechos de posicionamento.",
     "none": "Nenhuma edição de corrida é conhecida ainda.",
     "source": "Etapas conforme lidas em {{day}}:",
     "places": "Cidades e subidas localizadas pelo Wikidata; algumas subidas pelo OpenStreetMap (© colaboradores do OpenStreetMap).",
@@ -2323,7 +2323,19 @@
     "raceLine_many": "{{count}} etapas, {{from}} – {{to}}",
     "raceLine_other": "{{count}} etapas, {{from}} – {{to}}",
     "open": "Planejar esta corrida",
-    "close": "Fechar"
+    "close": "Fechar",
+    "grandTours": "Grandes voltas",
+    "stageRaces": "Corridas por etapas",
+    "oneDayRaces": "Corridas de um dia",
+    "oneDayLine": "{{day}}: {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}}: {{start}}, um circuito de {{km, number}} km",
+    "landings": "Pousar no caminho: um tour de trechos curtos em vez de um único voo",
+    "approximate": "O percurso é aproximado: suas principais subidas, setores de paralelepípedo e de cascalho e cidades na ordem da corrida; o que é percorrido mais de uma vez, só na última passagem.",
+    "points": "Para sobrevoar: {{points}}",
+    "oneDaySummary_one": "{{count}} trecho sobre o percurso, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} trechos sobre o percurso, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} trechos sobre o percurso, {{nm}} NM.",
+    "noLandings": "Nenhum outro campo para esta aeronave perto do percurso: continua sendo um único voo."
   },
   "terrain": {
     "title": "Terreno ao longo do trecho",
