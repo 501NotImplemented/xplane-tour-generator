@@ -10,9 +10,11 @@
  * it is left out. A start or finish with no place of its own (an arena,
  * a ski station, a shopping centre) is put at the town it is in. The
  * Tour de France's stage pages give no climbs: only its three summit
- * finishes are listed.
+ * finishes are listed. The rest of the World Tour is in
+ * world-tour-editions.ts.
  */
 import type { CyclingEdition } from './cycling-race';
+import { WorldTourEditions } from './world-tour-editions';
 
 export const CyclingEditions: readonly CyclingEdition[] = [
   {
@@ -2326,4 +2328,5 @@ export const CyclingEditions: readonly CyclingEdition[] = [
     ],
     restDays: ['2026-08-31', '2026-09-07'],
   },
+  ...WorldTourEditions,
 ];

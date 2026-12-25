@@ -2300,7 +2300,7 @@
   },
   "cycling": {
     "title": "Courses cyclistes",
-    "intro": "Un grand tour cycliste sous forme de circuit : chaque étape de course devient une étape de vol, de l’aéroport le plus proche de la ville de départ à celui le plus proche de l’arrivée (scènes installées privilégiées), avec les ascensions de l’étape comme points à survoler. Les transferts entre étapes sont des étapes de mise en place. Seules les éditions dont l’organisateur a publié le parcours.",
+    "intro": "Les courses cyclistes à parcourir en vol : les grands tours, et les courses par étapes et d’un jour de l’UCI World Tour. Chaque étape va de l’aéroport le plus proche de la ville de départ à celui le plus proche de l’arrivée (scènes installées de préférence), les montées étant des points à survoler. Les transferts entre étapes sont des vols de mise en place.",
     "none": "Aucune édition de course n’est encore connue.",
     "source": "Étapes telles que lues le {{day}} :",
     "places": "Villes et ascensions placées d’après Wikidata ; certaines ascensions d’après OpenStreetMap (© contributeurs d’OpenStreetMap).",
@@ -2323,7 +2323,19 @@
     "raceLine_many": "{{count}} étapes, {{from}} – {{to}}",
     "raceLine_other": "{{count}} étapes, {{from}} – {{to}}",
     "open": "Planifier cette course",
-    "close": "Fermer"
+    "close": "Fermer",
+    "grandTours": "Grands tours",
+    "stageRaces": "Courses par étapes",
+    "oneDayRaces": "Courses d’un jour",
+    "oneDayLine": "{{day}} : {{start}} – {{finish}}, {{km, number}} km",
+    "oneDayLoop": "{{day}} : {{start}}, une boucle de {{km, number}} km",
+    "landings": "Se poser en route : un circuit d’étapes courtes au lieu d’un seul vol",
+    "approximate": "Le parcours est approximatif : ses principales montées, ses secteurs pavés et de gravier et ses villes dans l’ordre de la course ; ce qui est franchi plusieurs fois, seulement au dernier passage.",
+    "points": "À survoler : {{points}}",
+    "oneDaySummary_one": "{{count}} étape au-dessus du parcours, {{nm}} NM.",
+    "oneDaySummary_many": "{{count}} étapes au-dessus du parcours, {{nm}} NM.",
+    "oneDaySummary_other": "{{count}} étapes au-dessus du parcours, {{nm}} NM.",
+    "noLandings": "Aucun autre terrain pour cet avion près du parcours : cela reste un seul vol."
   },
   "terrain": {
     "title": "Relief le long de l’étape",

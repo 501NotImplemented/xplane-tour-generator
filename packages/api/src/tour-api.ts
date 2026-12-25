@@ -30,6 +30,11 @@ import {
   CyclingEditions,
   CyclingRaceNames,
   planCyclingEdition,
+  pathDistanceNm,
+  CoursePointKind,
+  RaceFormat,
+  raceFormat,
+  type CyclingClimb,
   raceWeeks,
   townFromAirport,
   type CyclingPlace,
@@ -755,6 +760,7 @@ export interface CyclingEditionSummary {
   readonly id: string;
   readonly race: CyclingRace;
   readonly raceName: string;
+  readonly format: RaceFormat;
   readonly year: number;
   readonly stages: readonly {
     readonly number: number;
@@ -797,27 +803,41 @@ export interface CyclingTourPreview extends WithProvenance {
   readonly highPasses: CyclingPlan['highPasses'];
 }
 
-/** A stage's briefing: the stage, its kind and length, the climbs to pass. */
+/** What a point of the course is, in brackets after its name; nothing for an ungraded climb. */
+function pointNote(climb: CyclingClimb): string {
+  if (climb.kind !== undefined)
+    return climb.kind === CoursePointKind.place ? '' : ` (${climb.kind})`;
+  if (climb.category === 'summit') return ' (summit finish)';
+  return climb.category === null ? '' : ` (category ${climb.category})`;
+}
+
+/** A leg's briefing: the stage, its kind and length, the climbs to pass. */
 function stageBriefing(
   stage: CyclingStage,
+  leg: CyclingLeg,
+  format: RaceFormat,
   high: readonly HighPass[] = [],
   airports?: { readonly from: TourStop; readonly to: TourStop },
 ): string {
   const facts = [stage.kind, stage.km === null ? null : `${stage.km} km`].filter(
     (fact) => fact !== null,
   );
-  const lines = [`**${stageTitle(stage)}**${facts.length === 0 ? '' : ` (${facts.join(', ')})`}`];
-  if (stage.climbs.length > 0) {
+  const lines = [
+    `**${stageTitle(stage, format)}**${facts.length === 0 ? '' : ` (${facts.join(', ')})`}`,
+  ];
+  if (leg.climbs.length > 0) {
     lines.push(
       '',
-      'Climbs to fly over:',
-      ...stage.climbs.map(
+      format === RaceFormat.oneDay
+        ? 'Points of the course to fly over, in race order:'
+        : 'Climbs to fly over:',
+      ...leg.climbs.map(
         (climb) =>
-          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${climb.category === 'summit' ? ' (summit finish)' : climb.category === null ? '' : ` (category ${climb.category})`}`,
+          `- ${climb.name}${climb.elevationMeters === null ? '' : `, ${climb.elevationMeters} m`}${pointNote(climb)}`,
       ),
     );
   }
-  if (airports !== undefined) {
+  if (airports !== undefined && (leg.starts || leg.finishes)) {
     const where = (role: string, town: CyclingPlace, airport: TourStop) => {
       const seen = townFromAirport(town, airport);
       return seen.distanceNm === 0
@@ -827,8 +847,8 @@ function stageBriefing(
     lines.push(
       '',
       'Towns to look for:',
-      where('Start', stage.start, airports.from),
-      where('Finish', stage.finish, airports.to),
+      ...(leg.starts ? [where('Start', stage.start, airports.from)] : []),
+      ...(leg.finishes ? [where('Finish', stage.finish, airports.to)] : []),
     );
   }
   if (high.length > 0) {
@@ -2288,6 +2308,7 @@ export class TourApi {
         id: edition.id,
         race: edition.race,
         raceName: CyclingRaceNames[edition.race],
+        format: raceFormat(edition),
         year: edition.year,
         stages: edition.stages.map((stage) => ({
           number: stage.number,
@@ -2306,6 +2327,7 @@ export class TourApi {
         sources: [
           ...new Set(this.editions().flatMap((edition) => edition.sources.map((s) => s.url))),
           'Wikidata (places of towns and climbs, CC0)',
+          'OpenStreetMap contributors (places of some climbs, ODbL)',
         ],
         at: this.now().toISOString(),
       },
@@ -2338,13 +2360,13 @@ export class TourApi {
           from,
           to,
           stage: leg.stage,
-          title: stage === undefined ? null : stageTitle(stage),
+          title: stage === undefined ? null : stageTitle(stage, raceFormat(edition)),
           climbs: leg.waypoints.map((waypoint) => ({
             name: waypoint.name ?? '',
             latitude: waypoint.latitude,
             longitude: waypoint.longitude,
           })),
-          distanceNm: Math.round(greatCircleDistanceNm(from, to)),
+          distanceNm: Math.round(pathDistanceNm(from, leg.waypoints, to)),
         };
       }),
       skipped: plan.skipped,
@@ -2420,12 +2442,17 @@ export class TourApi {
     const raceName = `${CyclingRaceNames[edition.race]} ${edition.year}`;
     const stages = new Map(edition.stages.map((stage) => [stage.number, stage]));
     const route = [legs[0]?.from ?? '', ...legs.map((leg) => leg.to)];
-    const source = edition.sources[0];
+    const format = raceFormat(edition);
+    const sources = edition.sources
+      .map((source) => `${source.name} (${source.url}), read on ${source.checkedOn}`)
+      .join('; ');
     const description = [
-      `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
-      source === undefined
+      format === RaceFormat.oneDay
+        ? `The course of the ${raceName} from the air, from the airport nearest its start to the one nearest its finish. The course is approximate: its climbs, sectors and towns in race order, one ridden more than once only where it comes last.`
+        : `The stages of the ${raceName}, one leg from the airport nearest each stage's start to the one nearest its finish, with the stage's climbs as points to pass.`,
+      sources === ''
         ? ''
-        : `Stages: ${source.name} (${source.url}), read on ${source.checkedOn}. Towns and climbs placed from Wikidata.`,
+        : `${format === RaceFormat.oneDay ? 'Course' : 'Stages'}: ${sources}. Towns and climbs placed from Wikidata and OpenStreetMap (© OpenStreetMap contributors).`,
       edition.restDays.length === 0 ? '' : `Rest days: ${edition.restDays.join(', ')}.`,
     ]
       .filter((line) => line !== '')
@@ -2460,6 +2487,8 @@ export class TourApi {
                 booklet: {
                   en: stageBriefing(
                     stage,
+                    planned as CyclingLeg,
+                    format,
                     plan.highPasses.filter((pass) => pass.stage === stage.number),
                     {
                       from: routed.stops[index] as TourStop,
@@ -2484,7 +2513,7 @@ export class TourApi {
       edition,
       this.options.airports.generatorPool(),
       AircraftClasses[input.aircraftClass],
-      input.stages,
+      { stages: input.stages, landings: input.landings },
     );
     return { edition, plan };
   }

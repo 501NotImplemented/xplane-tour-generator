@@ -3721,6 +3721,13 @@ button.dragging {
   font-size: var(--step--1);
 }
 
+/* The races by kind: grand tours open, the rest folded. */
+.cycling-group > summary {
+  padding: 8px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /* Each race edition a ready tour: its name and dates, opened to plan it. */
 .cycling-races {
   display: grid;

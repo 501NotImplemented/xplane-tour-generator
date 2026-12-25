@@ -6,6 +6,8 @@ import {
   CyclingRace,
   highPasses,
   planCyclingEdition,
+  raceFormat,
+  RaceFormat,
   raceWeeks,
   stageTitle,
   townAirport,
@@ -117,7 +119,7 @@ describe('cycling race tours', () => {
       { name: 'Col Test (2000 m)', radiusNm: 2, elevationFeet: 6562 },
     ]);
     expect(plan.skipped).toEqual([{ stage: 3, town: 'Nowhere' }]);
-    const two = planCyclingEdition(edition, pool, light, [1, 3]);
+    const two = planCyclingEdition(edition, pool, light, { stages: [1, 3] });
     expect(two.legs).toHaveLength(1);
   });
 
@@ -172,10 +174,83 @@ describe('cycling race tours', () => {
     });
   });
 
+  // One day from Alpha to Delta, past two towns with a field and one without.
+  const point = (name: string, latitude: number, longitude: number): CyclingClimb => ({
+    ...town(name, latitude, longitude),
+    category: null,
+    elevationMeters: null,
+  });
+  const oneDay: CyclingEdition = {
+    ...edition,
+    race: CyclingRace.parisRoubaix,
+    restDays: [],
+    stages: [
+      {
+        number: 1,
+        date: '2027-04-11',
+        start: town('Alpha', 45.01, 6.01),
+        finish: town('Delta', 46.51, 6.51),
+        kind: 'flat, cobbles',
+        km: 250,
+        climbs: [
+          point('Nowhere', 45.25, 7),
+          point('Bravo', 45.51, 6.01),
+          point('Bravo again', 45.52, 6.01),
+          point('Near the finish', 46.45, 6.5),
+        ],
+      },
+    ],
+  };
+
+  it('tells the grand tours, the stage races and the one-day races apart', () => {
+    expect(raceFormat(edition)).toBe(RaceFormat.grandTour);
+    expect(raceFormat({ ...edition, race: CyclingRace.parisNice })).toBe(RaceFormat.stageRace);
+    expect(raceFormat(oneDay)).toBe(RaceFormat.oneDay);
+  });
+
+  it('flies a one-day race in one leg over its points', () => {
+    const plan = planCyclingEdition(oneDay, pool, light);
+    expect(plan.legs).toHaveLength(1);
+    expect(plan.legs[0]).toMatchObject({ from: 'A', to: 'D', starts: true, finishes: true });
+    expect(plan.legs[0]?.waypoints).toHaveLength(4);
+  });
+
+  it('lands along a one-day race, each field once, every point still passed in order', () => {
+    const plan = planCyclingEdition(oneDay, pool, light, { landings: true });
+    expect(plan.legs.map((leg) => [leg.from, leg.to, leg.stage])).toEqual([
+      ['A', 'BS', 1],
+      ['BS', 'D', 1],
+    ]);
+    expect(plan.legs.map((leg) => leg.climbs.map((climb) => climb.name))).toEqual([
+      ['Nowhere', 'Bravo'],
+      ['Bravo again', 'Near the finish'],
+    ]);
+    expect(plan.legs.map((leg) => [leg.starts, leg.finishes])).toEqual([
+      [true, false],
+      [false, true],
+    ]);
+  });
+
+  it('keeps a loop with landings out of the circuits', () => {
+    const stage = oneDay.stages[0] as CyclingEdition['stages'][number];
+    const loop = { ...oneDay, stages: [{ ...stage, finish: stage.start }] };
+    expect(planCyclingEdition(loop, pool, light).circuits).toEqual([1]);
+    const landed = planCyclingEdition(loop, pool, light, { landings: true });
+    expect(landed.circuits).toEqual([]);
+    expect(landed.legs.map((leg) => [leg.from, leg.to])).toEqual([
+      ['A', 'BS'],
+      ['BS', 'D'],
+      ['D', 'A'],
+    ]);
+  });
+
   it('names a stage', () => {
     expect(stageTitle(edition.stages[1] as CyclingEdition['stages'][number])).toBe(
       'Stage 2, 2027-07-04: Bravo – Charlie',
     );
+    expect(
+      stageTitle(oneDay.stages[0] as CyclingEdition['stages'][number], RaceFormat.oneDay),
+    ).toBe('One-day race, 2027-04-11: Alpha – Delta');
     expect(climbWaypoints(edition.stages[0] as CyclingEdition['stages'][number])).toEqual([]);
   });
 });

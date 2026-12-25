@@ -1348,6 +1348,13 @@ export const CyclingTourInput = z.object({
     .max(TourLimit.maxStops)
     .optional()
     .describe('Stage numbers to fly; all when left out'),
+  landings: z
+    .boolean()
+    .optional()
+    .describe(
+      'For a one-day race: true lands at the fields along the course, a tour of short legs; ' +
+        'default one flight over all its points',
+    ),
   name: TourName.optional().describe('Default: the race and year'),
   plannedAt: z.iso
     .datetime({ offset: true })

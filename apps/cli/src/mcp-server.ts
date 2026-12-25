@@ -497,10 +497,14 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
     {
       title: 'List cycling race editions',
       description:
-        "Cycling grand tour editions (Tour de France, Giro d'Italia, Vuelta a España) whose " +
-        "stages the app has from the organiser's route page, with the source and the day it " +
-        'was read: stages with date, start and finish towns, kind, length and climbs, and the ' +
-        'rest days. Never add a stage that is not listed.',
+        "Cycling race editions the app has: the grand tours (Tour de France, Giro d'Italia, " +
+        'Vuelta a España), the stage races and one-day races of the UCI World Tour 2026 ' +
+        '(Paris–Roubaix, Ronde van Vlaanderen, Milano–Sanremo…), and Milano–Torino and ' +
+        'Paris–Tours. Each with its format (grand-tour, stage-race, one-day), the source and ' +
+        'the day it was read, stages with date, start and finish towns, kind, length and ' +
+        "climbs, and the rest days. A one-day race is one stage; its climbs are the course's " +
+        'climbs, cobbled and gravel sectors and towns, approximate. Never add a stage or a ' +
+        'point that is not listed.',
       inputSchema: z.object({}),
       annotations: reading,
     },
@@ -515,7 +519,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         'The legs of a race edition for an aircraft class, nothing saved: each stage from the ' +
         'airport nearest the start town to the one nearest the finish (installed scenery ' +
         'preferred), transfer legs between stages, the climbs to pass, and the stages left ' +
-        'out because no airport is near.',
+        'out because no airport is near. A one-day race is one flight over the points of its ' +
+        'course; with landings: true, a tour that lands at the fields along it.',
       inputSchema: CyclingTourInput,
       annotations: reading,
     },

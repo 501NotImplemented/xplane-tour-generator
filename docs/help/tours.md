@@ -117,12 +117,23 @@ A landing counts even when you flew it outside the grand tour.
 
 Tours made by others, ready to fly.
 
-- **Cycling races**: the grand tours of cycling (Tour de France, Giro
-  d'Italia, Vuelta a España) as flying tours. Each stage is a leg from
-  the airport nearest the start town to the one nearest the finish, with
-  the stage's climbs as points to fly over. **Plan this race** opens it:
-  pick the stages, the aircraft class, and save it as one tour or as a
-  grand tour of weekly parts split at the rest days.
+- **Cycling races** as flying tours, in three lists: the **grand tours**
+  (Tour de France, Giro d'Italia, Vuelta a España), and the **stage
+  races** and **one-day races** of the UCI World Tour 2026, with
+  Milano–Torino and Paris–Tours. **Plan this race** opens one.
+  - A race of several days: each stage is a leg from the airport nearest
+    the start town to the one nearest the finish, with the stage's climbs
+    as points to fly over where they are known (the stage races list
+    none). Pick the stages, the aircraft class, and save it as one tour
+    or, for a grand tour, as weekly parts split at the rest days.
+  - A one-day race (Paris–Roubaix, Ronde van Vlaanderen, Milano–Sanremo):
+    one flight over its climbs, cobbled and gravel sectors and towns in
+    race order. Tick **Land along the way** to make it a tour of short
+    legs between the fields along the course. The course is approximate:
+    what the race rides more than once is passed only where it comes last.
+  - A stage with no airport for your aircraft near its start or finish is
+    left out, and the card says so: the Tour of Guangxi has none for a
+    light piston aircraft.
 - **Tour catalog**: tours that other pilots share. Search, look inside a
   tour before downloading it, and fly it reversed if you like. A catalog
   is the address of an index file; add more under **Catalogs**, and

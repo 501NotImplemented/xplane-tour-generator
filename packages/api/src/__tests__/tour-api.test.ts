@@ -2741,6 +2741,52 @@ describe('cycling race tours', () => {
   });
 });
 
+describe('one-day cycling races', () => {
+  it('makes one flight over the course, briefed with its points', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-api-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const [first, second] = source.generatorPool();
+    if (first === undefined || second === undefined) throw new Error('pool');
+    const at = (airport: GeneratorAirport, name: string) => ({
+      name,
+      qid: 'Q1',
+      latitude: airport.latitude,
+      longitude: airport.longitude,
+    });
+    const edition: CyclingEdition = {
+      id: 'test-classic-2027',
+      race: CyclingRace.parisRoubaix,
+      year: 2027,
+      sources: [{ name: 'Source', url: 'https://example.org/', checkedOn: '2026-12-25' }],
+      restDays: [],
+      stages: [
+        {
+          number: 1,
+          date: '2027-04-11',
+          start: at(first, 'Uno'),
+          finish: at(first, 'Uno'),
+          kind: 'flat, cobbles',
+          km: 250,
+          climbs: [
+            { ...at(second, 'Sector'), category: null, elevationMeters: null, kind: 'cobbles' },
+          ],
+        },
+      ],
+    };
+    const api = new TourApi({ airports: source, tours: library, cyclingEditions: [edition] });
+    expect(api.listCyclingEditions().editions[0]?.format).toBe('one-day');
+    const input = { edition: edition.id, aircraftClass: AircraftClassId.lightPiston };
+    // A loop back to the same airport is as long as the way round its points.
+    expect(api.previewCyclingTour(input).legs[0]?.distanceNm).toBeGreaterThan(0);
+    const { tour } = await api.createCyclingTour(input);
+    expect(tour.name).toBe('Paris–Roubaix 2027');
+    expect(tour.description).toContain('The course is approximate');
+    expect(tour.legs).toHaveLength(1);
+    expect(tour.legs[0]?.booklet?.en).toContain('One-day race, 2027-04-11');
+    expect(tour.legs[0]?.booklet?.en).toContain('- Sector (cobbles)');
+  });
+});
+
 describe('airline schedules', () => {
   /** The pilot's schedules file: Grid Air flies G56–G55 on Wednesdays at 09:00 local. */
   async function withSchedules() {

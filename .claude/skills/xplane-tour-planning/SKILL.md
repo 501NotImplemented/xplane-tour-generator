@@ -115,7 +115,20 @@ way, as many as there are (the app takes up to 60 a leg).
 - **Save** with `save_ferry` only when the pilot agrees: it makes a one-way
   tour of type ferry with the briefing.
 
-## 5. A timetable from a picture
+## 5. A cycling race
+
+- **Find it** with `list_cycling_editions`: the grand tours, and the stage
+  races and one-day races of the UCI World Tour 2026. A race that is not
+  listed is not made up from memory; say it is not there.
+- **Preview** with `preview_cycling_tour`. For a one-day race (`format`
+  `one-day`) ask whether the pilot wants one flight over the course or
+  landings along it (`landings` true); say when landings leave one leg.
+- **Report** the stages left out (`skipped`) and the climbs too high for the
+  class, and that a one-day race's course is approximate.
+- **Save** with `create_cycling_tour`, or `create_cycling_weeks` for a grand
+  tour in weekly parts.
+
+## 6. A timetable from a picture
 
 When the pilot shows a timetable as a picture (a scan, a photo, a newspaper
 cut) and wants to fly it:
@@ -149,7 +162,7 @@ cut) and wants to fly it:
 - **Their own pictures only.** Read what the pilot shows you; never download
   timetable scans from archives for them.
 
-## 6. Authoring a tour to share
+## 7. Authoring a tour to share
 
 Call `authoring_guide` and follow it:
 
