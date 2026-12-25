@@ -56,6 +56,20 @@ choices again, or copy them from it.
 - **Folder of aircraft profiles**: every Little Navmap `.lnmperf` file
   in it and its subfolders becomes an aircraft profile, read again when
   the file changes.
+- **Downloaded scenery**: folders with scenery you have downloaded but
+  not installed. **Choose a folder…** and the app finds the airports in
+  its packs: unpacked, ZIP, RAR and 7z. It only reads; nothing is changed,
+  unpacked or installed. RAR needs WinRAR or 7-Zip on the computer.
+  - A large folder takes a few minutes the first time; you can keep
+    working. **Read again** opens only the packs that are new or changed.
+  - Under the folder are the airports found with their packs, the files
+    that **could not be read** and why (damaged, a password, an installer,
+    a missing part), and the packs without airports.
+  - When its drive is not connected, what was read before is kept.
+  - **Remove from the list** forgets the folder; the files stay.
+
+  What tours do with these airports is in
+  [Plan → Downloaded scenery](plan.md#downloaded-scenery).
 
 ## Aircraft profiles
 

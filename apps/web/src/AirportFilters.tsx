@@ -15,6 +15,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { CountryCodeLength } from './airport-filters.constants';
+import { useSceneryFolders } from './scenery-folders';
 import { RunwayChoices, nearestRunwayChoice, unitLabel, useLengthUnit } from './length-unit';
 
 /** What the controls hold; turned into AirportSearchFilters by `toSearchFilters`. */
@@ -27,6 +28,8 @@ export interface FilterState {
   readonly country: string;
   readonly openOnly: boolean;
   readonly installedOnly: boolean;
+  /** Scenery downloaded, not installed. */
+  readonly toInstallOnly: boolean;
   readonly scheduledOnly: boolean;
 }
 
@@ -37,6 +40,7 @@ export const NoFilters: FilterState = {
   country: '',
   openOnly: false,
   installedOnly: false,
+  toInstallOnly: false,
   scheduledOnly: false,
 };
 
@@ -61,6 +65,7 @@ export function toSearchFilters(state: FilterState): AirportSearchFilters {
     ...(country.length === CountryCodeLength ? { countries: [country] } : {}),
     ...(state.openOnly ? { openOnly: true } : {}),
     ...(state.installedOnly ? { installedOnly: true } : {}),
+    ...(state.toInstallOnly ? { toInstallOnly: true } : {}),
     ...(state.scheduledOnly ? { scheduledOnly: true } : {}),
   };
 }
@@ -78,6 +83,7 @@ export function AirportFilters({
   const { t, i18n } = useTranslation();
   const countries = useCountryOptions(i18n.language, refreshedAt);
   const { unit, setUnit } = useLengthUnit();
+  const { status: folders } = useSceneryFolders();
   const set = (change: Partial<FilterState>) => onChange({ ...value, ...change });
   const changeUnit = (next: LengthUnit) => {
     setUnit(next);
@@ -166,6 +172,16 @@ export function AirportFilters({
         />{' '}
         {t(CommonKey.airportsInstalledOnly)}
       </label>
+      {((folders?.folders.length ?? 0) > 0 || value.toInstallOnly) && (
+        <label>
+          <input
+            type="checkbox"
+            checked={value.toInstallOnly}
+            onChange={(event) => set({ toInstallOnly: event.target.checked })}
+          />{' '}
+          {t(CommonKey.airportsToInstallOnly)}
+        </label>
+      )}
       <label>
         <input
           type="checkbox"

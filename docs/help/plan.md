@@ -52,6 +52,24 @@ ground under the leg is known: open the leg to look it up).
 - Give the tour a name and **Save as tour**. It then appears under
   [Tours](tours.md).
 
+### Downloaded scenery
+
+Once you have chosen a folder of downloaded scenery in
+[Settings → Files](settings.md#files), the forms of the planner have the
+choice **Downloaded scenery**:
+
+- **Prefer these airports** (the default): the route stops at airports from that
+  folder where your aircraft and the other options allow.
+- **Only them**: no other stops. Together with **installed scenery only**,
+  either kind.
+- **Ignore them**: as if there were no folder.
+
+Under a route, **Scenery to install before the flight** names the airports
+and the pack of each. Install the packs the usual way and press **Refresh
+airport database**: the note goes away. Some of these airports are not in
+X-Plane at all until then. It cannot load a flight plan with such an
+airport, and **Export** and **Fly this leg** warn you.
+
 ## Grand tour
 
 ![Plan → Grand tour: every public airport in Poland, worked out](images/tabs/plan-grand-tour.jpg)

@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { customsHint } from './generator-form';
 import {
   AircraftClassId,
+  FolderScenery,
   CommonKey,
   SeriesPresets,
   type SeriesPreset,
@@ -29,6 +30,8 @@ import {
 } from './api-client';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { FolderScenerySelect } from './FolderScenerySelect';
+import { InstallFirst } from './InstallFirst';
 import type { DrawnRoute } from './map/route-layers';
 import { drawnTour } from './tour-view';
 
@@ -45,6 +48,7 @@ export interface SeriesForm {
   readonly count: number;
   readonly surface: StopSurface | '';
   readonly sceneryOnly: boolean;
+  readonly folderScenery: FolderScenery;
   readonly clearCustoms: boolean;
   readonly distinctStops: boolean;
   readonly skipVisited: boolean;
@@ -65,6 +69,7 @@ export const EmptyForm: SeriesForm = {
   count: SeriesLimit.defaultTours,
   surface: '',
   sceneryOnly: false,
+  folderScenery: FolderScenery.prefer,
   clearCustoms: true,
   distinctStops: true,
   skipVisited: false,
@@ -119,6 +124,7 @@ export function templateOf(form: SeriesForm): SeriesTemplateBody | undefined {
     departures,
     ...(form.surface === '' ? {} : { stopSurface: form.surface }),
     sceneryOnly: form.sceneryOnly,
+    folderScenery: form.folderScenery,
     clearCustoms: form.clearCustoms,
     distinctStops: form.distinctStops,
     skipVisited: form.skipVisited,
@@ -618,6 +624,10 @@ export function SeriesCard({
               />{' '}
               {t(CommonKey.grandOnlyScenery)}
             </label>
+            <FolderScenerySelect
+              value={form.folderScenery}
+              onChange={(folderScenery) => update({ folderScenery })}
+            />
             <label className="check" title={customsHint(t, i18n.language)}>
               <input
                 type="checkbox"
@@ -739,6 +749,7 @@ function SeriesEntries({
                   <button type="button" className="link" onClick={() => onShow(candidate)}>
                     {t(CommonKey.seriesShowTour)}
                   </button>
+                  <InstallFirst idents={candidate.airports.map((airport) => airport.ident)} />
                 </>
               )}
             </li>

@@ -30,6 +30,15 @@ Ask only what is missing, in one short message:
   answers "how much have I flown" and shows the countries and regions already
   flown, to suggest new ones.
 
+Scenery the pilot has downloaded but not installed: `list_scenery_folders`
+shows its airports still to install and their packs (`nextOffset`: there are
+more). Routes prefer them by default; `folderScenery`
+is `prefer`, `only` or `ignore`. The folders are chosen in the app
+(Settings → Files), not here. When a result has `sceneryToInstall`, name each
+airport and its pack, say it must be installed before the flight, and never
+call it installed. With `inXPlane: false` X-Plane cannot load a plan to the
+airport until then (`notInXPlane` of an export).
+
 `get_presets` gives ready requests (Alaska in winter, Alaska on floats,
 Ukrainian An-2 airfields, around Frankfurt). They are a good start when the
 user wants an example.

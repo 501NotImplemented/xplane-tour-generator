@@ -246,6 +246,11 @@ export function FlyLegDialog({
             </fieldset>
           </>
         )}
+        {(options?.notInXPlane?.length ?? 0) > 0 && (
+          <p className="warning-text">
+            {t(CommonKey.foldersArrivalMissing, { idents: options?.notInXPlane?.join(', ') })}
+          </p>
+        )}
         {active !== null && (
           <div className="fly-leg-active" role="alert">
             <p>{t(ActiveKey[active.state] ?? CommonKey.flyLegActiveAirborne)}</p>

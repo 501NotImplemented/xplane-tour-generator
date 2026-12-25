@@ -127,7 +127,8 @@ const listArgs: Readonly<Record<ArchiveToolKind, (file: string) => string[]>> = 
 const readArgs: Readonly<Record<ArchiveToolKind, (file: string, name: string) => string[]>> = {
   unrar: (file, name) => ['p', '-inul', '-p-', '--', file, name],
   '7z': (file, name) => ['x', '-so', '-spd', '-p-', '-sccUTF-8', '--', file, name],
-  tar: (file, name) => ['-xOf', file, '--include', tarPattern(name)],
+  // q: stops at the file. Otherwise tar unpacks the whole archive after it (minutes for a big 7z).
+  tar: (file, name) => ['-xOqf', file, '--', tarPattern(name)],
 };
 
 export function parseNames(kind: ArchiveToolKind, output: Buffer): string[] {

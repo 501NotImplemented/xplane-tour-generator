@@ -33,6 +33,9 @@ import {
   type RouteStrip,
   type SightDensity,
   type SourceSettings,
+  type SceneryFoldersStatus,
+  type SceneryToInstall,
+  type FolderScenery,
   type PathSettings,
   type CompanionStatus,
   type TafReports,
@@ -100,6 +103,8 @@ import {
 import { markSessionExpired } from './session';
 
 const ViaDecimals = 5;
+/** Airports asked about in one address: it has a limit of its own. */
+const ToInstallBatch = 300;
 const TokenStorageKey = 'xtour.sessionToken';
 /** The server's answer to a missing or wrong session token. */
 const HttpForbidden = 403;
@@ -277,6 +282,14 @@ export async function send<T>(method: string, path: string, body?: unknown): Pro
 }
 
 /** What the grand tour form sends; the server fills in what is left out. */
+/** Plans written to disk (TourApi's ExportFmsResult). */
+export interface ExportedPlans {
+  readonly folder: string;
+  readonly files: readonly string[];
+  /** Airports X-Plane does not have until their scenery is installed. */
+  readonly notInXPlane?: readonly string[];
+}
+
 export type GrandTourRequestBody = Omit<GrandTourRequest, 'avoidHubs'> & {
   readonly avoidHubs?: boolean;
 };
@@ -740,6 +753,26 @@ export const api = {
     xplane?: string | null;
   }): Promise<PathSettings> => send('PUT', ApiPath.settingsPaths, paths),
 
+  /** Folders of downloaded, not installed scenery, as last read. */
+  sceneryFolders: (): Promise<SceneryFoldersStatus> => send('GET', ApiPath.sceneryFolders),
+  addSceneryFolder: (path: string): Promise<SceneryFoldersStatus> =>
+    send('POST', ApiPath.sceneryFolders, { path }),
+  removeSceneryFolder: (path: string): Promise<SceneryFoldersStatus> =>
+    send('POST', ApiPath.sceneryFoldersRemove, { path }),
+  scanSceneryFolder: (path: string): Promise<SceneryFoldersStatus> =>
+    send('POST', ApiPath.sceneryFoldersScan, { path }),
+  /** Of these airports, the scenery to install before flying there. */
+  sceneryToInstall: async (idents: readonly string[]): Promise<SceneryToInstall[]> => {
+    const batches: Promise<SceneryToInstall[]>[] = [];
+    for (let at = 0; at < idents.length; at += ToInstallBatch) {
+      const query = new URLSearchParams({
+        idents: idents.slice(at, at + ToInstallBatch).join(','),
+      });
+      batches.push(send('GET', `${ApiPath.sceneryToInstall}?${query.toString()}`));
+    }
+    return (await Promise.all(batches)).flat();
+  },
+
   /** Which outside sources are set up. */
   sourceSettings: async (): Promise<SourceSettings> =>
     (await expectOk(await fetch(ApiPath.settingsSources))).json() as Promise<SourceSettings>,
@@ -828,6 +861,7 @@ export const api = {
     readonly allowClosed?: boolean;
     readonly allowMilitary?: boolean;
     readonly clearCustoms?: boolean;
+    readonly folderScenery?: FolderScenery;
     readonly avoided?: readonly string[];
     readonly preferred?: readonly string[];
     readonly seed?: number | string;
@@ -847,6 +881,7 @@ export const api = {
     readonly aircraftClass: string;
     readonly allowClosed?: boolean;
     readonly allowMilitary?: boolean;
+    readonly folderScenery?: FolderScenery;
     readonly avoided?: readonly string[];
     readonly preferred?: readonly string[];
     readonly seed?: number | string;
@@ -950,7 +985,7 @@ export const api = {
     await send('DELETE', tourPath(id));
   },
 
-  exportFms: async (id: string): Promise<{ folder: string; files: string[] }> =>
+  exportFms: async (id: string): Promise<ExportedPlans> =>
     send('POST', tourPath(id, ApiPath.tourFms)),
 
   /** IFR routes from X-Plane's navdata for every leg (section 22). */
@@ -962,7 +997,7 @@ export const api = {
     (await send<{ tour: Tour }>('DELETE', tourPath(id, ApiPath.tourIfr))).tour,
 
   /** One Little Navmap plan per leg into Little Navmap's plan folder. */
-  exportLnmpln: async (id: string): Promise<{ folder: string; files: string[] }> =>
+  exportLnmpln: async (id: string): Promise<ExportedPlans> =>
     send('POST', tourPath(id, ApiPath.tourLnmpln)),
 
   /** A leg's (0-based) IVAO flight plan link: alternates and place names filled by the server. */

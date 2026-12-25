@@ -24,6 +24,7 @@ import {
   type RouteWarning,
   type TestPreset,
   EventCatalog,
+  FolderScenery,
   type CatalogEvent,
   type MustPassPoint,
   type TourWaypoint,
@@ -69,6 +70,8 @@ export interface GeneratorForm {
   readonly clearCustoms: boolean;
   /** Prefer routes past well-known sights: on by default. */
   readonly preferSights: boolean;
+  /** Airports whose scenery is downloaded, not installed: preferred by default. */
+  readonly folderScenery: FolderScenery;
   /** Places to fly over, one per line as leg waypoints are written (rule-form.ts). */
   readonly mustPass: string;
 }
@@ -98,6 +101,7 @@ export const DefaultGeneratorForm: GeneratorForm = {
   preferPersonal: false,
   clearCustoms: true,
   preferSights: true,
+  folderScenery: FolderScenery.prefer,
   mustPass: '',
 };
 
@@ -169,6 +173,7 @@ export function toRequestBody(
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
     preferSights: form.preferSights,
+    folderScenery: form.folderScenery,
     ...(mustPass.length === 0 ? {} : { mustPass: [...mustPass] }),
     ...(maxTotalNm === undefined ? {} : { maxTotalNm }),
     ...(maxRadiusNm === undefined ? {} : { maxRadiusNm }),
@@ -199,6 +204,7 @@ export function toSurpriseBody(
   allowMilitary: boolean;
   clearCustoms: boolean;
   preferSights: boolean;
+  folderScenery: FolderScenery;
   avoided?: string[];
   preferred?: string[];
   plannedAt?: string;
@@ -213,6 +219,7 @@ export function toSurpriseBody(
     allowMilitary: form.allowMilitary,
     clearCustoms: form.clearCustoms,
     preferSights: form.preferSights,
+    folderScenery: form.folderScenery,
     ...(form.avoidVisited && visited.length > 0 ? { avoided: [...visited] } : {}),
     ...(form.preferPersonal && preferred.length > 0 ? { preferred: [...new Set(preferred)] } : {}),
     ...(form.plannedAt === '' ? {} : { plannedAt: `${form.plannedAt}:00Z` }),
@@ -305,6 +312,7 @@ export function withRequest(form: GeneratorForm, request: GeneratorRequest): Gen
     clearCustoms: request.clearCustoms ?? form.clearCustoms,
     // A request made before the option existed was scored without sights.
     preferSights: request.preferSights === true,
+    folderScenery: request.folderScenery ?? form.folderScenery,
     mustPass: (request.mustPass ?? []).map(mustPassLine).join('\n'),
     seed: String(request.seed),
     plannedAt: request.plannedAt.slice(0, MinutePrecision),

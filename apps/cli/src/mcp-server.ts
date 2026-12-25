@@ -89,7 +89,14 @@ const SceneryFoldersInput = z.object({
     .array(z.string().regex(/^[A-Z]{2}$/))
     .optional()
     .describe('ISO alpha-2 codes; absent: every country'),
+  offset: z
+    .number()
+    .int()
+    .min(0)
+    .optional()
+    .describe('Airports to skip: nextOffset of the answer before.'),
 });
+type SceneryFoldersInput = Partial<z.infer<typeof SceneryFoldersInput>>;
 
 const ExportFormat = { fms: 'fms', lnmpln: 'lnmpln', xtour: 'xtour' } as const;
 const ExportTourInput = TourIdInput.extend({
@@ -161,14 +168,15 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
       title: 'List scenery folders',
       description:
         'The folders of scenery the pilot has downloaded but not installed, as the application ' +
-        'last read them: each airport with its packs, whether its scenery is installed ' +
-        'already and whether X-Plane has the airport without it; and the files that could not ' +
-        'be read, with the reason. The pilot chooses and re-reads folders in the application ' +
+        'last read them: each airport still to install with its packs (notInXPlane: X-Plane ' +
+        'lacks the airport until then), how many are installed already, and the files that ' +
+        'could not be read, with the reason. nextOffset: there are more, ask again with it ' +
+        'as offset. The pilot chooses and re-reads folders in the application ' +
         '(Settings). Example: {"countries":["US"]}.',
       inputSchema: SceneryFoldersInput,
       annotations: reading,
     },
-    ({ countries }) => answer(() => slimSceneryFolders(api.sceneryFolders(), countries)),
+    (input) => answer(() => slimSceneryFolders(api.sceneryFolders(), input)),
   );
 
   server.registerTool(
@@ -1349,32 +1357,48 @@ function failure(error: unknown): CallToolResult {
   return { isError: true, content: [{ type: 'text', text: message }] };
 }
 
-/** Scenery folders short enough for a model: pack names, not whole paths. */
+/** Airports of one scenery folder in one answer; a big folder has over a thousand. */
+export const SceneryFolderPage = 200;
+
+/**
+ * Scenery folders short enough for a model: pack names, not whole paths,
+ * only the airports still to install, a page at a time.
+ */
 export function slimSceneryFolders(
   { folders }: SceneryFoldersResult,
-  countries: readonly string[] | undefined,
+  { countries = [], offset = 0 }: SceneryFoldersInput = {},
 ) {
   return {
-    folders: folders.map((folder) => ({
-      path: folder.path,
-      scannedAt: folder.scannedAt,
-      airports: folder.airports
-        .filter(
-          (airport) =>
-            countries === undefined ||
-            countries.length === 0 ||
-            (airport.isoCountry !== null && countries.includes(airport.isoCountry)),
-        )
-        .map(({ packs, ...airport }) => ({
-          ...airport,
-          packs: packs.map((pack) => pack.packName),
+    folders: folders.map((folder) => {
+      const here = folder.airports.filter(
+        ({ isoCountry }) =>
+          countries.length === 0 || (isoCountry !== null && countries.includes(isoCountry)),
+      );
+      const toInstall = here.filter((airport) => !airport.installed);
+      const page = toInstall.slice(offset, offset + SceneryFolderPage);
+      const next = offset + page.length;
+      return {
+        path: folder.path,
+        scannedAt: folder.scannedAt,
+        toInstall: toInstall.length,
+        alreadyInstalled: here.length - toInstall.length,
+        ...(next < toInstall.length ? { nextOffset: next } : {}),
+        airports: page.map((airport) => ({
+          ident: airport.ident,
+          name: airport.name,
+          isoCountry: airport.isoCountry,
+          longestRunwayMeters:
+            airport.longestRunwayMeters === null ? null : Math.round(airport.longestRunwayMeters),
+          ...(airport.inXPlane ? {} : { notInXPlane: true }),
+          packs: [...new Set(airport.packs.map((pack) => pack.packName))],
         })),
-      problems: folder.problems.map(({ file, problem }) => ({
-        file: path.relative(folder.path, file),
-        problem,
-      })),
-      withoutAirports: folder.withoutAirports.length,
-    })),
+        problems: folder.problems.map(({ file, problem }) => ({
+          file: path.relative(folder.path, file),
+          problem,
+        })),
+        withoutAirports: folder.withoutAirports.length,
+      };
+    }),
   };
 }
 

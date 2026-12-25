@@ -75,7 +75,8 @@
     "addToTour": "Ajouter au circuit ouvert",
     "removeFromTour": "Retirer du circuit ouvert",
     "departFromHere": "Partir d'ici",
-    "hamburgerFromHere": "Hamburger à 100 $ d’ici"
+    "hamburgerFromHere": "Hamburger à 100 $ d’ici",
+    "legendToInstall": "Scène à installer"
   },
   "airports": {
     "title": "Base de données des aéroports",
@@ -118,7 +119,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Ouverts uniquement",
     "installedOnly": "Scènerie personnalisée installée",
-    "scheduledOnly": "Desserte aérienne"
+    "scheduledOnly": "Desserte aérienne",
+    "toInstall": "scène téléchargée, non installée",
+    "toInstallPacks": "Scène téléchargée, non installée : {{packs}}",
+    "notInXPlane": "absent de X-Plane tant que la scène n’est pas installée",
+    "toInstallOnly": "Scène à installer"
   },
   "units": {
     "feet": "ft",
@@ -863,7 +868,11 @@
     "no-navdata": "Les données de navigation d'X-Plane (earth_awy.dat, CIFP) sont introuvables : indiquez le dossier d'X-Plane dans Paramètres.",
     "no-airline-routes": "Les données ouvertes n’ont aucune route pour cette compagnie : aucun de ses vols n’a encore été enregistré. Choisissez une autre compagnie, ou indiquez vous-même ses routes dans « Vos propres routes » sous la liste.",
     "no-schedules": "Ces fichiers ne contiennent pas d'horaires : choisissez l'archive de Random Flight Database (Random Flight Database.zip) ou sa Database.db, ou un dossier de listes de vols OpenSky (flightlist_….csv.gz).",
-    "active-flight": "Un vol est en cours dans X-Plane. Terminez-le d'abord, ou confirmez qu'il doit prendre fin."
+    "active-flight": "Un vol est en cours dans X-Plane. Terminez-le d'abord, ou confirmez qu'il doit prendre fin.",
+    "airport-not-installed": "X-Plane n’a pas encore l’aéroport de départ : installez d’abord sa scène. Le circuit indique de quel pack il s’agit.",
+    "not-a-folder": "Ce dossier n’existe pas.",
+    "folder-already-chosen": "Ce dossier est déjà choisi, ou il recoupe un dossier choisi.",
+    "unknown-folder": "Ce dossier n’est plus dans la liste."
   },
   "testTours": {
     "alaska": "Une boucle d'étapes courtes depuis Merrill Field, Anchorage, en monomoteur à pistons à la mi-janvier. Les aérodromes sont très éloignés, beaucoup ont des pistes en gravier, et certaines étapes n'ont aucun aérodrome de dégagement à portée : vérifiez le carburant avant chaque étape. Le jour ne dure qu'environ six heures, alors partez tôt à chaque étape.",
@@ -2379,5 +2388,42 @@
     "kindPub": "pub",
     "kindBiergarten": "biergarten",
     "kindFoodCourt": "aire de restauration"
+  },
+  "folders": {
+    "title": "Scènes téléchargées",
+    "hint": "Dossiers des scènes que vous avez téléchargées sans les installer. L’application lit seulement quels aéroports s’y trouvent ; elle ne modifie et n’installe rien. Les circuits préfèrent ces aéroports et indiquent les scènes à installer avant le vol.",
+    "path": "Dossier des scènes téléchargées",
+    "add": "Ajouter",
+    "found": "Aéroports : {{airports, number}} · packs et archives : {{files, number}} · lecture du {{date}}",
+    "notScanned": "Pas encore lu.",
+    "missing": "Le dossier est absent pour l’instant, son disque n’est peut-être pas connecté. Ce qui a déjà été lu est conservé.",
+    "reading": "Lecture des packs : {{done, number}} sur {{total, number}}…",
+    "starting": "Recherche des packs…",
+    "scan": "Relire",
+    "remove": "Retirer de la liste",
+    "airports": "Aéroports trouvés ({{total, number}})",
+    "problems": "Lecture impossible ({{total, number}})",
+    "withoutAirports": "Sans aéroport ({{total, number}})",
+    "installed": "déjà installée",
+    "oneOf": "l’un de : {{packs}}",
+    "installFirst": "Scènes à installer avant le vol : {{idents}}",
+    "plansNotLoad": "X-Plane ne peut pas charger les plans avec {{idents}} tant que leur scène n’est pas installée.",
+    "arrivalMissing": "X-Plane n’a pas encore {{idents}} : installez sa scène avant d’y voler.",
+    "choice": "Scènes téléchargées",
+    "choiceHint": "Aéroports dont la scène se trouve dans les dossiers choisis dans les réglages, pas encore installée. « Seulement eux » avec « scène installée seulement » autorise les deux.",
+    "choicePrefer": "Préférer ces aéroports",
+    "choiceOnly": "Seulement eux",
+    "choiceIgnore": "Les ignorer",
+    "problem": {
+      "encrypted": "archive protégée par mot de passe",
+      "broken": "endommagée ou incomplète",
+      "no-tool": "aucun programme de cet ordinateur ne lit ce format : installez WinRAR ou 7-Zip",
+      "unsupported": "programme d’installation ou format illisible",
+      "too-large": "fichier d’aéroports trop volumineux",
+      "timeout": "lecture trop longue",
+      "missing-volume": "la première partie de l’archive manque",
+      "nested": "contient d’autres archives : décompressez-la d’abord",
+      "unreadable": "ouverture impossible"
+    }
   }
 }

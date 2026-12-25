@@ -11,6 +11,7 @@ describe('map legend', () => {
       MapColor.heliport,
       MapColor.closed,
       MapColor.installed,
+      MapColor.toInstall,
       MapColor.cluster,
     ]) {
       expect(shown).toContain(color);

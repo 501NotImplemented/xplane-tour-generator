@@ -77,6 +77,8 @@ import {
 import { ContinentKeys, TourFilters } from './TourFilters';
 import { ContinueBlock, ListOrderBar, TourGroupView } from './TourListParts';
 import { WarningList } from './WarningList';
+import { InstallFirst } from './InstallFirst';
+import { withMissing } from './scenery-folders-view';
 import type { DrawnRoute } from './map/route-layers';
 import type { SightWaypointAction } from './LegSights';
 import { LegTable } from './LegTable';
@@ -952,10 +954,14 @@ function TourEditor({
                 void run(async () => {
                   const result = await api.exportFms(tour.id);
                   onMessage({
-                    text: t(CommonKey.toursExportedFms, {
-                      count: result.files.length,
-                      folder: result.folder,
-                    }),
+                    text: withMissing(
+                      t(CommonKey.toursExportedFms, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                      result.notInXPlane,
+                      t,
+                    ),
                     keep: true,
                   });
                 }, 'export')
@@ -970,10 +976,14 @@ function TourEditor({
                 void run(async () => {
                   const result = await api.exportLnmpln(tour.id);
                   onMessage({
-                    text: t(CommonKey.lnmExported, {
-                      count: result.files.length,
-                      folder: result.folder,
-                    }),
+                    text: withMissing(
+                      t(CommonKey.lnmExported, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                      result.notInXPlane,
+                      t,
+                    ),
                     keep: true,
                   });
                 }, 'export')
@@ -1119,6 +1129,7 @@ function TourEditor({
             </p>
             <LnmAircraft performance={tour.aircraft.performance} busy={busy} readOnly />
             <WarningList warnings={tour.warnings} folded />
+            <InstallFirst idents={tour.stops.map((stop) => stop.ident)} />
 
             <TestFlightResults
               tour={tour}
@@ -1204,7 +1215,13 @@ function TourEditor({
                           onClick={() =>
                             void run(async () => {
                               const loaded = await api.loadLeg(tour.id, index);
-                              onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
+                              onMessage({
+                                text: withMissing(
+                                  t(CommonKey.toursLegLoaded, { from: loaded.from, to: loaded.to }),
+                                  loaded.notInXPlane,
+                                  t,
+                                ),
+                              });
                             })
                           }
                         >
@@ -1300,6 +1317,7 @@ function TourEditor({
                     }
                   />
                   <WarningList warnings={tour.warnings} folded />
+                  <InstallFirst idents={tour.stops.map((stop) => stop.ident)} />
 
                   <h4>{t(CommonKey.toursStops)}</h4>
                   <ol className="tour-stops" start={0}>

@@ -1,6 +1,6 @@
 // The service over a fake plugin link, installer and tour library.
 import { describe, expect, it } from 'vitest';
-import type { PluginInstallState, RecorderStatus, Tour } from '@xtour/core';
+import type { AirportDetail, PluginInstallState, RecorderStatus, Tour } from '@xtour/core';
 import { PluginCommandKind, type PluginCommand } from '@xtour/xplane';
 import { XPlaneStatusTracker } from '../xplane-integration';
 import { XPlaneService, XPlaneServiceErrorCode } from '../xplane-service';
@@ -30,6 +30,8 @@ function setup(
   answer: (command: PluginCommand) => unknown = () => ({ found: [] }),
   aircraft: typeof cessna | null = cessna,
   recorder: Pick<RecorderStatus, 'state' | 'current'> = { state: 'idle', current: null },
+  /** Airports only a scenery folder has. */
+  notInXPlane: readonly string[] = [],
 ) {
   const sent: PluginCommand[] = [];
   let changed = 0;
@@ -73,6 +75,12 @@ function setup(
             runways: ['08', '26'],
           }
         : undefined,
+    airport: (ident) =>
+      ({
+        ident,
+        ...(notInXPlane.includes(ident) ? { notInXPlane: true } : {}),
+        sceneryPacks: [{ packName: 'My Pack', kind: 'available', file: 'D:/My Pack.zip' }],
+      }) as unknown as AirportDetail,
     lastAircraft: async () => aircraft,
     recorder: () => recorder,
     writeConnectionFile: async () => true,
@@ -131,6 +139,25 @@ describe('XPlaneService', () => {
       missing: ['ZZZZ'],
     });
     expect(sent).toEqual([{ command: PluginCommandKind.findAirports, idents: ['UKKK', 'ZZZZ'] }]);
+  });
+
+  it('does not start a flight where X-Plane has no airport yet, and names the pack', async () => {
+    const { service, sent, connect } = setup(undefined, cessna, undefined, ['UKKK']);
+    connect();
+    await expect(service.legStarts(TourId, 0)).rejects.toMatchObject({
+      code: XPlaneServiceErrorCode.notInstalled,
+      message: expect.stringContaining('My Pack'),
+    });
+    await expect(
+      service.flyLeg({ tourId: TourId, leg: 0, time: 'now', start: undefined }),
+    ).rejects.toMatchObject({ code: XPlaneServiceErrorCode.notInstalled });
+    expect(sent).toEqual([]);
+  });
+
+  it('says when X-Plane does not have the destination yet', async () => {
+    const { service, connect } = setup(undefined, cessna, undefined, ['UKBB']);
+    connect();
+    expect((await service.legStarts(TourId, 0)).notInXPlane).toEqual(['UKBB']);
   });
 
   it('refuses an unexpected answer', async () => {

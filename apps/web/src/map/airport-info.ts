@@ -5,6 +5,7 @@
  */
 import type { TFunction } from 'i18next';
 import { CommonKey, type AirportDetail, type LengthUnit } from '@xtour/core';
+import { toInstallLines } from '../scenery-folders-view';
 import { formatRunway } from '../length-unit';
 
 export const AirportInfoDetail = {
@@ -39,10 +40,15 @@ export function airportInfoLines(
           place,
           runway,
           airport.installedScenery ? t(CommonKey.airportsInstalled) : '',
+          ...toInstallLines(airport, t),
           airport.gateway3d ? t(CommonKey.airportsGateway3d) : '',
           airport.closed ? t(CommonKey.airportsClosed) : '',
         ]
-      : [runway, airport.closed ? t(CommonKey.airportsClosed) : ''];
+      : [
+          runway,
+          ...toInstallLines(airport, t).slice(-1),
+          airport.closed ? t(CommonKey.airportsClosed) : '',
+        ];
   return lines.filter((line) => line !== '');
 }
 

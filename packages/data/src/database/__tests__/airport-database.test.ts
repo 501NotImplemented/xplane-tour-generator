@@ -544,3 +544,119 @@ describe('AirportDatabase', () => {
     expect(db.airport('DUPE')?.name).toBe('First');
   });
 });
+
+describe('scenery folders', () => {
+  const folder = 'D:/Downloads/Scenery';
+  const file = (name: string, idents: readonly string[], problem: 'broken' | null = null) => ({
+    path: `${folder}/${name}.zip`,
+    sizeBytes: 10,
+    modifiedMs: 1,
+    problem,
+    packs:
+      idents.length === 0
+        ? []
+        : [
+            {
+              packName: name,
+              innerPath: `${name}/Earth nav data/apt.dat`,
+              airports: idents.map((ident) => airport(ident, `${name} ${ident}`)),
+            },
+          ],
+  });
+  const globalAirports = (db: AirportDatabase): void => {
+    const run = db.beginImport(source);
+    run.add(zhuliany);
+    run.commit();
+  };
+
+  it('adds airports X-Plane lacks, and never replaces the ones it has', () => {
+    const db = openDatabase();
+    globalAirports(db);
+    db.replaceSceneryFolder(folder, '2026-12-25T00:00:00Z', [file('Kyiv', ['UKKK', 'XNEW'])], []);
+    expect(db.airport('UKKK')).toMatchObject({
+      name: 'Zhuliany',
+      sceneryFolder: true,
+      installedScenery: false,
+    });
+    expect(db.airport('UKKK')?.notInXPlane).toBeUndefined();
+    expect(db.airport('UKKK')?.sceneryPacks).toEqual([
+      { packName: 'Global Airports', kind: 'global' },
+      { packName: 'Kyiv', kind: 'available', file: `${folder}/Kyiv.zip` },
+    ]);
+    expect(db.airport('XNEW')).toMatchObject({ sceneryFolder: true, notInXPlane: true });
+    expect(db.airportCount()).toBe(1);
+    expect(db.generatorPool().find((each) => each.ident === 'XNEW')?.notInXPlane).toBe(true);
+    const flags = new Map(db.mapPoints().map((point) => [point[0], point[4]]));
+    expect((flags.get('XNEW') ?? 0) & AirportMapFlag.notInXPlane).not.toBe(0);
+    expect((flags.get('UKKK') ?? 0) & AirportMapFlag.toInstall).not.toBe(0);
+    expect(
+      db
+        .search('', { toInstallOnly: true })
+        .map((each) => each.ident)
+        .sort(),
+    ).toEqual(['UKKK', 'XNEW']);
+  });
+
+  it('reports packs, duplicates, problems and files without airports', () => {
+    const db = openDatabase();
+    globalAirports(db);
+    db.replaceSceneryFolder(
+      folder,
+      '2026-12-25T00:00:00Z',
+      [file('A', ['XNEW']), file('B', ['XNEW']), file('Bad', [], 'broken'), file('Trees', [])],
+      [],
+    );
+    const report = db.sceneryFolder(folder);
+    expect(report?.files).toBe(4);
+    expect(report?.airports).toMatchObject([
+      {
+        ident: 'XNEW',
+        inXPlane: false,
+        installed: false,
+        packs: [{ packName: 'A' }, { packName: 'B' }],
+      },
+    ]);
+    expect(report?.problems).toEqual([{ file: `${folder}/Bad.zip`, problem: 'broken' }]);
+    expect(report?.withoutAirports).toEqual([`${folder}/Trees.zip`]);
+    expect(db.sceneryToInstall(['XNEW', 'UKKK', 'XNEW'])).toMatchObject([
+      { ident: 'XNEW', inXPlane: false, packs: [{ packName: 'A' }, { packName: 'B' }] },
+    ]);
+  });
+
+  it('keeps unchanged files, drops the ones gone, and forgets a folder whole', () => {
+    const db = openDatabase();
+    globalAirports(db);
+    db.replaceSceneryFolder(folder, '1', [file('A', ['XAAA']), file('B', ['XBBB'])], []);
+    db.replaceSceneryFolder(folder, '2', [file('C', ['XCCC'])], [`${folder}/A.zip`]);
+    expect(db.sceneryFolder(folder)?.airports.map((each) => each.ident)).toEqual(['XAAA', 'XCCC']);
+    expect(db.airport('XBBB')).toBeUndefined();
+    db.removeSceneryFolder(folder);
+    expect(db.sceneryFolderPaths()).toEqual([]);
+    expect(db.airport('XAAA')).toBeUndefined();
+    expect(db.airport('UKKK')?.sceneryFolder).toBeUndefined();
+  });
+
+  it('counts scenery as installed once Custom Scenery has it, and survives a refresh', () => {
+    const db = openDatabase();
+    globalAirports(db);
+    db.replaceSceneryFolder(folder, '1', [file('A', ['XNEW'])], []);
+    const custom: DataSourceFile = {
+      ...source,
+      kind: 'custom',
+      path: 'C:/X-Plane 12/Custom Scenery/A/apt.dat',
+      packName: 'A',
+      priority: 0,
+    };
+    const run = db.beginImport(custom);
+    run.add(airport('XNEW', 'New'));
+    run.commit();
+    db.finishRefresh([source, custom]);
+    expect(db.airport('XNEW')).toMatchObject({ installedScenery: true, sceneryFolder: true });
+    expect(db.airport('XNEW')?.notInXPlane).toBeUndefined();
+    expect(db.sceneryToInstall(['XNEW'])).toEqual([]);
+    expect(db.sceneryFolder(folder)?.airports[0]).toMatchObject({
+      installed: true,
+      inXPlane: true,
+    });
+  });
+});

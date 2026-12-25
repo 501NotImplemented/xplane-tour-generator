@@ -74,7 +74,8 @@
     "addToTour": "Add to the open tour",
     "removeFromTour": "Remove from the open tour",
     "departFromHere": "Depart from here",
-    "hamburgerFromHere": "$100 hamburger from here"
+    "hamburgerFromHere": "$100 hamburger from here",
+    "legendToInstall": "Scenery to install"
   },
   "airports": {
     "title": "Airport database",
@@ -116,7 +117,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Open only",
     "installedOnly": "Custom scenery installed",
-    "scheduledOnly": "Airline service"
+    "scheduledOnly": "Airline service",
+    "toInstall": "scenery downloaded, not installed",
+    "toInstallPacks": "Scenery downloaded, not installed: {{packs}}",
+    "notInXPlane": "not in X-Plane until the scenery is installed",
+    "toInstallOnly": "Scenery to install"
   },
   "units": {
     "feet": "ft",
@@ -849,7 +854,11 @@
     "no-navdata": "X-Plane's navdata (earth_awy.dat, CIFP) was not found: set the X-Plane folder in Settings.",
     "no-airline-routes": "The open data has no routes for this airline: none of its flights has been recorded yet. Choose another airline, or give its routes yourself under “Your own routes” below the list.",
     "no-schedules": "These files hold no schedules: choose the Random Flight Database archive (Random Flight Database.zip) or its Database.db, or a folder of OpenSky flight lists (flightlist_….csv.gz).",
-    "active-flight": "A flight is under way in X-Plane. Finish it first, or confirm that it should end."
+    "active-flight": "A flight is under way in X-Plane. Finish it first, or confirm that it should end.",
+    "airport-not-installed": "X-Plane does not have the departure yet: install its scenery first. The tour says which pack it is.",
+    "not-a-folder": "There is no such folder.",
+    "folder-already-chosen": "This folder is chosen already, or it overlaps with one that is.",
+    "unknown-folder": "This folder is not in the list any more."
   },
   "testTours": {
     "alaska": "A loop of short legs from Merrill Field, Anchorage, in a light piston aircraft in mid-January. The airfields are far apart, many have gravel runways, and some legs have no alternate within reach: check the fuel before every leg. Daylight lasts only about six hours, so start each leg early.",
@@ -2327,5 +2336,42 @@
     "kindPub": "pub",
     "kindBiergarten": "beer garden",
     "kindFoodCourt": "food court"
+  },
+  "folders": {
+    "title": "Downloaded scenery",
+    "hint": "Folders with scenery you have downloaded but not installed. The application only reads which airports are there; it changes and installs nothing. Tours prefer these airports and say which scenery to install before the flight.",
+    "path": "Folder of downloaded scenery",
+    "add": "Add",
+    "found": "Airports: {{airports, number}} · packs and archives: {{files, number}} · read {{date}}",
+    "notScanned": "Not read yet.",
+    "missing": "The folder is not there now, perhaps its drive is not connected. What was read before is kept.",
+    "reading": "Reading packs: {{done, number}} of {{total, number}}…",
+    "starting": "Looking for packs…",
+    "scan": "Read again",
+    "remove": "Remove from the list",
+    "airports": "Airports found ({{total, number}})",
+    "problems": "Could not be read ({{total, number}})",
+    "withoutAirports": "No airport in them ({{total, number}})",
+    "installed": "already installed",
+    "oneOf": "one of: {{packs}}",
+    "installFirst": "Scenery to install before the flight: {{idents}}",
+    "plansNotLoad": "X-Plane cannot load the plans with {{idents}} until that scenery is installed.",
+    "arrivalMissing": "X-Plane does not have {{idents}} yet: install its scenery before you fly there.",
+    "choice": "Downloaded scenery",
+    "choiceHint": "Airports whose scenery is in the folders chosen in Settings, not installed yet. “Only them” together with “installed scenery only” allows either kind.",
+    "choicePrefer": "Prefer these airports",
+    "choiceOnly": "Only them",
+    "choiceIgnore": "Ignore them",
+    "problem": {
+      "encrypted": "the archive has a password",
+      "broken": "damaged or incomplete",
+      "no-tool": "no program on this computer reads this format: install WinRAR or 7-Zip",
+      "unsupported": "an installer or a format that cannot be read",
+      "too-large": "its airport file is too large",
+      "timeout": "reading took too long",
+      "missing-volume": "the first part of the archive is not there",
+      "nested": "holds other archives: unpack it first",
+      "unreadable": "could not be opened"
+    }
   }
 }

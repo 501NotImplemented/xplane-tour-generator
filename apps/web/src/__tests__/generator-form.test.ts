@@ -87,6 +87,7 @@ describe('generator form', () => {
       allowMilitary: false,
       clearCustoms: true,
       preferSights: true,
+      folderScenery: 'prefer',
     });
   });
 

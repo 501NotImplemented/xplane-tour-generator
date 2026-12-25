@@ -5572,7 +5572,8 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       ...tour,
       stops: tour.stops.map((stop) => {
         if (!installed.has(stop.ident)) return stop;
-        const { notInXPlane: _, ...found } = stop;
+        const found: { -readonly [Key in keyof TourStop]: TourStop[Key] } = { ...stop };
+        delete found.notInXPlane;
         return found;
       }),
       warnings: tour.warnings.filter(

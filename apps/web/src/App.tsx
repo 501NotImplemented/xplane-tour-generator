@@ -26,6 +26,8 @@ import { api } from './api-client';
 import { noteServerStart, useSessionExpired } from './session';
 import { i18next } from './i18n';
 import { useAirportDatabase } from './airport-database';
+import { SceneryFoldersProvider, useSceneryFoldersStatus } from './scenery-folders';
+import { forgetAirportFacts } from './airport-fact';
 import { NoFilters, toSearchFilters, type FilterState } from './AirportFilters';
 import { AirportsCard } from './AirportsCard';
 import { FlightsCard } from './FlightsCard';
@@ -210,6 +212,11 @@ export function App() {
   const [recorder, setRecorder] = useState<RecorderStatus>();
   const lastFlightId = recorder?.lastFlight?.id;
   const airportDatabase = useAirportDatabase(events);
+  const sceneryFolders = useSceneryFoldersStatus(events);
+  /** Changes with the airport data: X-Plane's files read again, or a scenery folder. */
+  const airportsVersion = `${airportDatabase?.lastRefresh?.finishedAt ?? ''}|${sceneryFolders.version}`;
+  // Before the pages below ask again.
+  useMemo(forgetAirportFacts, [airportsVersion]);
   const [filterState, setFilterState] = useState<FilterState>(NoFilters);
   const filters = useMemo(() => toSearchFilters(filterState), [filterState]);
   const [selectedIdent, setSelectedIdent] = useState<string>();
@@ -298,309 +305,316 @@ export function App() {
   );
 
   return (
-    <ToastProvider>
-      <div className="app">
-        <TopBar
-          section={section}
-          onSection={setSection}
-          xplane={xplane}
-          recorder={recorder}
-          locales={locales}
-          attention={needsSetup(xplane, airportDatabase) ? [Section.settings] : []}
-          onLanguage={(language) => {
-            // Stored in the server's settings, so the tray menu follows.
-            void api.setUiLanguage(language).then(() => i18n.changeLanguage(language));
-          }}
-        />
-        {serverDown && !sessionExpired && (
-          <p className="banner" role="alert">
-            {t(CommonKey.appServerDown)}
-          </p>
-        )}
-        {sessionExpired && (
-          <p className="banner" role="alert">
-            {t(CommonKey.appSessionExpired)}
-          </p>
-        )}
-        <main className="workspace" style={{ ['--panel-width' as string]: `${panelWidth}px` }}>
-          <aside className="panel">
-            {panel(
-              Section.plan,
-              <>
-                <PlanReadiness
-                  xplane={xplane}
-                  airports={airportDatabase}
-                  onOpenAirports={() => setSection(Section.airports)}
-                />
-                <ViewTabs
-                  views={Object.values(PlanMode)}
-                  labels={PlanModeLabels}
-                  view={planMode}
-                  onView={setPlanMode}
-                  label={t(CommonKey.shellPlanModes)}
-                  panelId={PlanPageId}
-                />
-                <div id={PlanPageId} role="tabpanel">
-                  {planMode === PlanMode.tour && (
-                    <GeneratorCard
-                      onSelect={showRoute.plan}
-                      onSaved={(tour) => showTour(tour.id)}
-                      departure={departFrom}
-                      picking={pickingPlace}
-                      onPicking={setPickingPlace}
-                      picked={pickedPlace}
-                      blocked={planBlock(xplane, airportDatabase) !== undefined}
-                    />
-                  )}
-                  {planMode === PlanMode.grand && (
-                    <GrandTourCard
-                      part={GrandPart.create}
-                      onCreated={showGrand}
-                      onShow={showRoute.grandNew}
-                      onOpenTour={showTour}
-                      onToursChanged={() => setToursRevision((revision) => revision + 1)}
-                      refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
-                      area={drawnArea}
-                      drawing={drawingArea}
-                      onDrawing={setDrawingArea}
-                      onArea={setDrawnArea}
-                    />
-                  )}
-                  {planMode === PlanMode.airline && (
-                    <AirlineCard onShow={showRoute.airlines} onSaved={showGrand} events={events} />
-                  )}
-                  {planMode === PlanMode.ferry && (
-                    <FerryPlannerCard
-                      onShow={showRoute.ferry}
-                      profilesVersion={profilesVersion}
-                      onOpenProfiles={() => {
-                        setSettingsView(SettingsView.aircraft);
-                        setSection(Section.settings);
-                      }}
-                    />
-                  )}
-                </div>
-              </>,
-            )}
-            {panel(
-              Section.tours,
-              <>
-                <ViewTabs
-                  views={Object.values(ToursView)}
-                  labels={ToursViewLabels}
-                  view={toursView}
-                  onView={setToursView}
-                  label={t(CommonKey.shellToursViews)}
-                  panelId={ToursPageId}
-                />
-                <div id={ToursPageId} role="tabpanel">
-                  <div hidden={toursView !== ToursView.tours}>
-                    <WorldToursProgressLine events={events} />
-                    <ToursCard
-                      openId={openTour}
-                      onOpen={setOpenTour}
-                      onShow={showRoute.tours}
-                      revision={toursRevision}
-                      simulatorConnected={xplane?.connected === true}
-                      canStartFlights={canStartFlights}
-                      activeTourId={recorder?.activeTourId ?? null}
-                      activeTestFly={recorder?.testFly ?? false}
-                      onRecorder={setRecorder}
-                      locales={locales?.locales.map((entry) => entry.locale) ?? []}
-                      onGrandImported={showGrand}
-                      mapView={mapView}
-                    />
-                  </div>
-                  <div hidden={toursView !== ToursView.grand}>
-                    <GrandTourCard
-                      part={GrandPart.library}
-                      onNew={() => {
-                        setPlanMode(PlanMode.grand);
-                        setSection(Section.plan);
-                      }}
-                      onShow={showRoute.grand}
-                      onOpenTour={showTour}
-                      onToursChanged={() => {
-                        // An open tour would redraw the map over the grand tour.
-                        setOpenTour(undefined);
-                        setToursRevision((revision) => revision + 1);
-                      }}
-                      refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
-                      area={drawnArea}
-                      drawing={drawingArea}
-                      onDrawing={setDrawingArea}
-                      onArea={setDrawnArea}
-                      openRequest={openGrand}
-                      revision={toursRevision}
-                    />
-                  </div>
-                  {toursView === ToursView.catalog && (
-                    <>
-                      <CyclingRaceCard
-                        onShow={showRoute.cycling}
-                        onSaved={(id) => showTour(id)}
-                        onSavedWeeks={showGrand}
+    <SceneryFoldersProvider value={sceneryFolders}>
+      <ToastProvider>
+        <div className="app">
+          <TopBar
+            section={section}
+            onSection={setSection}
+            xplane={xplane}
+            recorder={recorder}
+            locales={locales}
+            attention={needsSetup(xplane, airportDatabase) ? [Section.settings] : []}
+            onLanguage={(language) => {
+              // Stored in the server's settings, so the tray menu follows.
+              void api.setUiLanguage(language).then(() => i18n.changeLanguage(language));
+            }}
+          />
+          {serverDown && !sessionExpired && (
+            <p className="banner" role="alert">
+              {t(CommonKey.appServerDown)}
+            </p>
+          )}
+          {sessionExpired && (
+            <p className="banner" role="alert">
+              {t(CommonKey.appSessionExpired)}
+            </p>
+          )}
+          <main className="workspace" style={{ ['--panel-width' as string]: `${panelWidth}px` }}>
+            <aside className="panel">
+              {panel(
+                Section.plan,
+                <>
+                  <PlanReadiness
+                    xplane={xplane}
+                    airports={airportDatabase}
+                    onOpenAirports={() => setSection(Section.airports)}
+                  />
+                  <ViewTabs
+                    views={Object.values(PlanMode)}
+                    labels={PlanModeLabels}
+                    view={planMode}
+                    onView={setPlanMode}
+                    label={t(CommonKey.shellPlanModes)}
+                    panelId={PlanPageId}
+                  />
+                  <div id={PlanPageId} role="tabpanel">
+                    {planMode === PlanMode.tour && (
+                      <GeneratorCard
+                        onSelect={showRoute.plan}
+                        onSaved={(tour) => showTour(tour.id)}
+                        departure={departFrom}
+                        picking={pickingPlace}
+                        onPicking={setPickingPlace}
+                        picked={pickedPlace}
+                        blocked={planBlock(xplane, airportDatabase) !== undefined}
                       />
-                      <CatalogCard onInstalled={showTour} />
-                    </>
-                  )}
-                </div>
-              </>,
-            )}
-            {panel(
-              Section.fly,
-              <>
-                <FlyingPanel
-                  recorder={recorder}
-                  revision={toursRevision}
-                  visible={section === Section.fly}
-                  onShow={showRoute.fly}
-                  onOpenTours={() => {
-                    setToursView(ToursView.tours);
-                    setSection(Section.tours);
-                  }}
-                  canStartFlights={canStartFlights}
-                />
-                <SimulatorCard
-                  events={events}
-                  onStatus={setXPlane}
-                  recorder={recorder}
-                  onRecorder={setRecorder}
-                />
-              </>,
-            )}
-            {panel(
-              Section.flights,
-              <>
-                <ViewTabs
-                  views={Object.values(LogbookView)}
-                  labels={LogbookViewLabels}
-                  view={logbookView}
-                  onView={setLogbookView}
-                  label={t(CommonKey.logbookViews)}
-                  panelId={LogbookPageId}
-                />
-                <div id={LogbookPageId} role="tabpanel">
-                  {logbookView === LogbookView.flights ? (
-                    <>
-                      <FlightsCard
-                        lastFlightId={lastFlightId}
-                        onOpen={setOpenFlight}
-                        onReplay={setReplayPoint}
-                        onOffRoute={setOffRoute}
+                    )}
+                    {planMode === PlanMode.grand && (
+                      <GrandTourCard
+                        part={GrandPart.create}
+                        onCreated={showGrand}
+                        onShow={showRoute.grandNew}
+                        onOpenTour={showTour}
+                        onToursChanged={() => setToursRevision((revision) => revision + 1)}
+                        refreshedAt={airportsVersion}
+                        area={drawnArea}
+                        drawing={drawingArea}
+                        onDrawing={setDrawingArea}
+                        onArea={setDrawnArea}
                       />
-                    </>
-                  ) : logbookView === LogbookView.statistics ? (
-                    <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
-                  ) : (
-                    <BadgesCard lastFlightId={lastFlightId} />
-                  )}
-                </div>
-              </>,
-            )}
-            {panel(
-              Section.airports,
-              <AirportsCard
-                status={airportDatabase}
-                filterState={filterState}
-                filters={filters}
-                onFilterState={setFilterState}
-                selectedIdent={selectedIdent}
-                onSelect={setSelectedIdent}
-              />,
-            )}
-            {panel(
-              Section.settings,
-              <>
-                <ReadinessCard
-                  xplane={xplane}
-                  airports={airportDatabase}
-                  onXPlane={setXPlane}
-                  revision={section}
-                  settingsBackup={health?.settingsBackup ?? null}
-                  onGo={(place) => {
-                    if (place === ReadyPlace.catalog) {
-                      setToursView(ToursView.catalog);
+                    )}
+                    {planMode === PlanMode.airline && (
+                      <AirlineCard
+                        onShow={showRoute.airlines}
+                        onSaved={showGrand}
+                        events={events}
+                      />
+                    )}
+                    {planMode === PlanMode.ferry && (
+                      <FerryPlannerCard
+                        onShow={showRoute.ferry}
+                        profilesVersion={profilesVersion}
+                        onOpenProfiles={() => {
+                          setSettingsView(SettingsView.aircraft);
+                          setSection(Section.settings);
+                        }}
+                      />
+                    )}
+                  </div>
+                </>,
+              )}
+              {panel(
+                Section.tours,
+                <>
+                  <ViewTabs
+                    views={Object.values(ToursView)}
+                    labels={ToursViewLabels}
+                    view={toursView}
+                    onView={setToursView}
+                    label={t(CommonKey.shellToursViews)}
+                    panelId={ToursPageId}
+                  />
+                  <div id={ToursPageId} role="tabpanel">
+                    <div hidden={toursView !== ToursView.tours}>
+                      <WorldToursProgressLine events={events} />
+                      <ToursCard
+                        openId={openTour}
+                        onOpen={setOpenTour}
+                        onShow={showRoute.tours}
+                        revision={toursRevision}
+                        simulatorConnected={xplane?.connected === true}
+                        canStartFlights={canStartFlights}
+                        activeTourId={recorder?.activeTourId ?? null}
+                        activeTestFly={recorder?.testFly ?? false}
+                        onRecorder={setRecorder}
+                        locales={locales?.locales.map((entry) => entry.locale) ?? []}
+                        onGrandImported={showGrand}
+                        mapView={mapView}
+                      />
+                    </div>
+                    <div hidden={toursView !== ToursView.grand}>
+                      <GrandTourCard
+                        part={GrandPart.library}
+                        onNew={() => {
+                          setPlanMode(PlanMode.grand);
+                          setSection(Section.plan);
+                        }}
+                        onShow={showRoute.grand}
+                        onOpenTour={showTour}
+                        onToursChanged={() => {
+                          // An open tour would redraw the map over the grand tour.
+                          setOpenTour(undefined);
+                          setToursRevision((revision) => revision + 1);
+                        }}
+                        refreshedAt={airportsVersion}
+                        area={drawnArea}
+                        drawing={drawingArea}
+                        onDrawing={setDrawingArea}
+                        onArea={setDrawnArea}
+                        openRequest={openGrand}
+                        revision={toursRevision}
+                      />
+                    </div>
+                    {toursView === ToursView.catalog && (
+                      <>
+                        <CyclingRaceCard
+                          onShow={showRoute.cycling}
+                          onSaved={(id) => showTour(id)}
+                          onSavedWeeks={showGrand}
+                        />
+                        <CatalogCard onInstalled={showTour} />
+                      </>
+                    )}
+                  </div>
+                </>,
+              )}
+              {panel(
+                Section.fly,
+                <>
+                  <FlyingPanel
+                    recorder={recorder}
+                    revision={toursRevision}
+                    visible={section === Section.fly}
+                    onShow={showRoute.fly}
+                    onOpenTours={() => {
+                      setToursView(ToursView.tours);
                       setSection(Section.tours);
-                    } else if (place === ReadyPlace.airports) setSection(Section.airports);
-                    else {
-                      setSettingsView(SettingsView.general);
-                      setSection(Section.settings);
-                    }
-                  }}
-                />
-                <ViewTabs
-                  views={Object.values(SettingsView)}
-                  labels={SettingsViewLabels}
-                  view={settingsView}
-                  onView={setSettingsView}
-                  label={t(CommonKey.shellSettingsViews)}
-                  panelId={SettingsPageId}
-                />
-                <div id={SettingsPageId} role="tabpanel">
-                  {settingsView === SettingsView.aircraft ? (
-                    <AircraftProfilesCard
-                      onChanged={() => setProfilesVersion((version) => version + 1)}
-                    />
-                  ) : (
-                    <SettingsPanel
-                      view={settingsView}
-                      health={health}
-                      locales={locales}
-                      theme={theme}
-                      onTheme={setTheme}
-                      xplaneFolder={xplane?.installationPath}
-                    />
-                  )}
-                </div>
-              </>,
-            )}
-            <BadgeNews lastFlightId={lastFlightId} />
-            <ToastHost />
-          </aside>
-          <PanelResizer width={panelWidth} onWidth={setPanelWidth} />
-          <section className="map-pane" aria-label={t(CommonKey.mapTitle)}>
-            <Suspense fallback={<div className="map map-loading" />}>
-              <AirportMap
-                filters={filters}
-                selectedIdent={selectedIdent}
-                onSelect={(ident) => {
-                  setSelectedIdent(ident);
-                }}
-                onDeselect={() => setSelectedIdent(undefined)}
-                onDepart={(ident, hamburger) => {
-                  setSelectedIdent(undefined);
-                  setDepartFrom(hamburger === true ? { ident, hamburger } : { ident });
-                  setPlanMode(PlanMode.tour);
-                  setSection(Section.plan);
-                }}
-                refreshedAt={airportDatabase?.lastRefresh?.finishedAt}
-                onView={setMapView}
-                route={route}
-                aircraft={aircraft}
-                flight={showingFlights ? openFlight : undefined}
-                replayPoint={showingFlights ? replayPoint : undefined}
-                offRoute={showingFlights ? offRoute : undefined}
-                drawing={
-                  section === Section.plan && planMode === PlanMode.grand
-                    ? {
-                        corners: drawnArea,
-                        active: drawingArea,
-                        onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
+                    }}
+                    canStartFlights={canStartFlights}
+                  />
+                  <SimulatorCard
+                    events={events}
+                    onStatus={setXPlane}
+                    recorder={recorder}
+                    onRecorder={setRecorder}
+                  />
+                </>,
+              )}
+              {panel(
+                Section.flights,
+                <>
+                  <ViewTabs
+                    views={Object.values(LogbookView)}
+                    labels={LogbookViewLabels}
+                    view={logbookView}
+                    onView={setLogbookView}
+                    label={t(CommonKey.logbookViews)}
+                    panelId={LogbookPageId}
+                  />
+                  <div id={LogbookPageId} role="tabpanel">
+                    {logbookView === LogbookView.flights ? (
+                      <>
+                        <FlightsCard
+                          lastFlightId={lastFlightId}
+                          onOpen={setOpenFlight}
+                          onReplay={setReplayPoint}
+                          onOffRoute={setOffRoute}
+                        />
+                      </>
+                    ) : logbookView === LogbookView.statistics ? (
+                      <StatisticsCard lastFlightId={lastFlightId} onShow={setStatisticsRoute} />
+                    ) : (
+                      <BadgesCard lastFlightId={lastFlightId} />
+                    )}
+                  </div>
+                </>,
+              )}
+              {panel(
+                Section.airports,
+                <AirportsCard
+                  status={airportDatabase}
+                  filterState={filterState}
+                  filters={filters}
+                  onFilterState={setFilterState}
+                  selectedIdent={selectedIdent}
+                  onSelect={setSelectedIdent}
+                />,
+              )}
+              {panel(
+                Section.settings,
+                <>
+                  <ReadinessCard
+                    xplane={xplane}
+                    airports={airportDatabase}
+                    onXPlane={setXPlane}
+                    revision={section}
+                    settingsBackup={health?.settingsBackup ?? null}
+                    onGo={(place) => {
+                      if (place === ReadyPlace.catalog) {
+                        setToursView(ToursView.catalog);
+                        setSection(Section.tours);
+                      } else if (place === ReadyPlace.airports) setSection(Section.airports);
+                      else {
+                        setSettingsView(SettingsView.general);
+                        setSection(Section.settings);
                       }
-                    : section === Section.plan && planMode === PlanMode.tour && pickingPlace
+                    }}
+                  />
+                  <ViewTabs
+                    views={Object.values(SettingsView)}
+                    labels={SettingsViewLabels}
+                    view={settingsView}
+                    onView={setSettingsView}
+                    label={t(CommonKey.shellSettingsViews)}
+                    panelId={SettingsPageId}
+                  />
+                  <div id={SettingsPageId} role="tabpanel">
+                    {settingsView === SettingsView.aircraft ? (
+                      <AircraftProfilesCard
+                        onChanged={() => setProfilesVersion((version) => version + 1)}
+                      />
+                    ) : (
+                      <SettingsPanel
+                        view={settingsView}
+                        health={health}
+                        locales={locales}
+                        theme={theme}
+                        onTheme={setTheme}
+                        xplaneFolder={xplane?.installationPath}
+                      />
+                    )}
+                  </div>
+                </>,
+              )}
+              <BadgeNews lastFlightId={lastFlightId} />
+              <ToastHost />
+            </aside>
+            <PanelResizer width={panelWidth} onWidth={setPanelWidth} />
+            <section className="map-pane" aria-label={t(CommonKey.mapTitle)}>
+              <Suspense fallback={<div className="map map-loading" />}>
+                <AirportMap
+                  filters={filters}
+                  selectedIdent={selectedIdent}
+                  onSelect={(ident) => {
+                    setSelectedIdent(ident);
+                  }}
+                  onDeselect={() => setSelectedIdent(undefined)}
+                  onDepart={(ident, hamburger) => {
+                    setSelectedIdent(undefined);
+                    setDepartFrom(hamburger === true ? { ident, hamburger } : { ident });
+                    setPlanMode(PlanMode.tour);
+                    setSection(Section.plan);
+                  }}
+                  refreshedAt={airportsVersion}
+                  onView={setMapView}
+                  route={route}
+                  aircraft={aircraft}
+                  flight={showingFlights ? openFlight : undefined}
+                  replayPoint={showingFlights ? replayPoint : undefined}
+                  offRoute={showingFlights ? offRoute : undefined}
+                  drawing={
+                    section === Section.plan && planMode === PlanMode.grand
                       ? {
-                          corners: [],
-                          active: true,
-                          onAdd: ([longitude, latitude]) => setPickedPlace({ latitude, longitude }),
+                          corners: drawnArea,
+                          active: drawingArea,
+                          onAdd: (corner) => setDrawnArea((corners) => [...corners, corner]),
                         }
-                      : undefined
-                }
-              />
-            </Suspense>
-          </section>
-        </main>
-      </div>
-    </ToastProvider>
+                      : section === Section.plan && planMode === PlanMode.tour && pickingPlace
+                        ? {
+                            corners: [],
+                            active: true,
+                            onAdd: ([longitude, latitude]) =>
+                              setPickedPlace({ latitude, longitude }),
+                          }
+                        : undefined
+                  }
+                />
+              </Suspense>
+            </section>
+          </main>
+        </div>
+      </ToastProvider>
+    </SceneryFoldersProvider>
   );
 }

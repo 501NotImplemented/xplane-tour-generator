@@ -8,6 +8,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { WarningList } from './WarningList';
+import { InstallFirst } from './InstallFirst';
+import { FolderScenerySelect } from './FolderScenerySelect';
 import {
   AircraftClasses,
   CommonKey,
@@ -269,6 +271,7 @@ export function GeneratorCard({
         aircraftClass,
         allowClosed,
         allowMilitary,
+        folderScenery: rest.folderScenery,
         ...(avoided === undefined ? {} : { avoided }),
         ...(rest.preferred === undefined ? {} : { preferred: rest.preferred }),
         ...(plannedAt === undefined ? {} : { plannedAt }),
@@ -553,6 +556,10 @@ export function GeneratorCard({
             CommonKey.generatorPreferSights,
             CommonKey.generatorPreferSightsHint,
           )}
+          <FolderScenerySelect
+            value={form.folderScenery}
+            onChange={(folderScenery) => update({ folderScenery })}
+          />
           <label>
             <LabelText
               text={t(CommonKey.generatorMustPass)}
@@ -803,6 +810,7 @@ function Candidate({
       {airspaces !== undefined && <AirspaceSummary found={airspaces} />}
       {food !== undefined && <FieldFoodLine food={food} />}
       <WarningList warnings={candidate.warnings} />
+      <InstallFirst idents={candidate.airports.map((airport) => airport.ident)} />
       {selected && (
         <>
           <form

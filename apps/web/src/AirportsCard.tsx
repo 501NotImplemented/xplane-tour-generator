@@ -15,6 +15,8 @@ import {
 } from '@xtour/core';
 import { AirportFilters, type FilterState } from './AirportFilters';
 import { api } from './api-client';
+import { useSceneryFolders } from './scenery-folders';
+import { toInstallLines } from './scenery-folders-view';
 import { formatRunway, useLengthUnit } from './length-unit';
 
 /** Wait this long after the last keystroke before searching. */
@@ -40,6 +42,7 @@ export function AirportsCard({
   const [results, setResults] = useState<AirportSummary[]>([]);
   const searching = query.trim() !== '' || hasActiveFilters(filters);
   const { unit } = useLengthUnit();
+  const { version: foldersVersion } = useSceneryFolders();
 
   // A new import changes the data: search again with the same words.
   const refreshedAt = status?.lastRefresh?.finishedAt;
@@ -59,7 +62,7 @@ export function AirportsCard({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query, filters, searching, refreshedAt]);
+  }, [query, filters, searching, refreshedAt, foldersVersion]);
 
   if (status === undefined) return null;
   const importing = status.state === AirportDatabaseState.importing;
@@ -167,6 +170,12 @@ export function AirportsCard({
             {airport.installedScenery && (
               <span className="installed"> · {t(CommonKey.airportsInstalled)}</span>
             )}
+            {toInstallLines(airport, t).map((line) => (
+              <span key={line} className="warning-text">
+                {' '}
+                · {line}
+              </span>
+            ))}
             {airport.gateway3d && !airport.installedScenery && (
               <span className="muted"> · {t(CommonKey.airportsGateway3d)}</span>
             )}

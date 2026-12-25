@@ -60,6 +60,10 @@ list.
 - The top line says whether the tour is being flown. **Fly this tour**
   (or **Stop flying it**) makes it the tour the logbook checks flights
   against.
+- **Scenery to install before the flight** lists the stops whose scenery
+  you have [downloaded but not installed](plan.md#downloaded-scenery),
+  with the pack of each. X-Plane cannot load the plans with airports it
+  does not have until then; the export names them.
 - **Export** gives FMS plans for X-Plane, plans for Little Navmap, the
   `.xtour` package to share, and the **booklet** to open or save as PDF.
   **More** holds **Copy** and **Fly it in reverse**.

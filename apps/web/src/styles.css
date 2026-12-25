@@ -671,6 +671,29 @@ input[type='radio'] {
   min-width: 0;
 }
 
+/* Folders of downloaded scenery: what each has, long lists scrolled. */
+.scenery-folder {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+
+.scenery-folder > .path {
+  margin: 0;
+}
+
+.path {
+  overflow-wrap: anywhere;
+}
+
+.folder-files {
+  max-height: 320px;
+  overflow: auto;
+  margin: 6px 0;
+  padding-left: 20px;
+  overflow-wrap: anywhere;
+}
+
 /* One row per part of the route score: name, slider, value. */
 .score-weights label {
   display: grid;
@@ -1130,7 +1153,8 @@ dialog.fly-leg label:not(.choice) {
 
 /* The aircraft type field is long ("Регіональний турбогвинтовий — ATR 72,
    Dash 8") and carries its summary under it: a whole row of any form grid. */
-.aircraft-field {
+.aircraft-field,
+.folder-scenery-field {
   grid-column: 1 / -1;
 }
 

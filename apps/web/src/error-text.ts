@@ -37,6 +37,10 @@ const ErrorKeys: Readonly<Record<string, CommonKey>> = {
   'no-navdata': CommonKey.errorNoNavdata,
   'no-airline-routes': CommonKey.errorNoAirlineRoutes,
   'no-schedules': CommonKey.errorNoSchedules,
+  'airport-not-installed': CommonKey.errorAirportNotInstalled,
+  'not-a-folder': CommonKey.errorNotAFolder,
+  'folder-already-chosen': CommonKey.errorFolderAlreadyChosen,
+  'unknown-folder': CommonKey.errorUnknownFolder,
 };
 
 export function errorText(failure: unknown, t: TFunction): string {

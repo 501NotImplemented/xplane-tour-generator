@@ -76,7 +76,8 @@
     "addToTour": "Přidat do otevřeného okruhu",
     "removeFromTour": "Odebrat z otevřeného okruhu",
     "departFromHere": "Odletět odsud",
-    "hamburgerFromHere": "Hamburger za 100 $ odsud"
+    "hamburgerFromHere": "Hamburger za 100 $ odsud",
+    "legendToInstall": "Scenérie k instalaci"
   },
   "airports": {
     "title": "Databáze letišť",
@@ -120,7 +121,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Jen otevřená",
     "installedOnly": "Nainstalovaná vlastní scenérie",
-    "scheduledOnly": "Pravidelná linková doprava"
+    "scheduledOnly": "Pravidelná linková doprava",
+    "toInstall": "scenérie stažená, nenainstalovaná",
+    "toInstallPacks": "Scenérie stažená, nenainstalovaná: {{packs}}",
+    "notInXPlane": "není v X-Plane, dokud se scenérie nenainstaluje",
+    "toInstallOnly": "Scenérie k instalaci"
   },
   "units": {
     "feet": "ft",
@@ -879,7 +884,11 @@
     "no-navdata": "Navigační data X-Plane (earth_awy.dat, CIFP) nebyla nalezena: nastavte složku X-Plane v Nastavení.",
     "no-airline-routes": "Otevřená data nemají žádné trasy této aerolinky: žádný její let zatím nebyl zaznamenán. Vyberte jinou aerolinku, nebo zadejte její trasy sami ve „Vlastních trasách“ pod seznamem.",
     "no-schedules": "Tyto soubory neobsahují letové řády: vyberte archiv Random Flight Database (Random Flight Database.zip) nebo jeho Database.db, nebo složku se seznamy letů OpenSky (flightlist_….csv.gz).",
-    "active-flight": "V X-Plane probíhá let. Nejdřív ho dokončete, nebo potvrďte, že má skončit."
+    "active-flight": "V X-Plane probíhá let. Nejdřív ho dokončete, nebo potvrďte, že má skončit.",
+    "airport-not-installed": "X-Plane ještě nemá letiště odletu: nejprve nainstalujte jeho scenérii. Okruh uvádí, který je to balíček.",
+    "not-a-folder": "Taková složka neexistuje.",
+    "folder-already-chosen": "Tato složka je už vybraná nebo se překrývá s vybranou.",
+    "unknown-folder": "Tato složka už v seznamu není."
   },
   "testTours": {
     "alaska": "Okruh krátkých etap z Merrill Field v Anchorage v lehkém pístovém letadle v polovině ledna. Letiště jsou daleko od sebe, mnohá mají štěrkové dráhy a některé etapy nemají v dosahu žádné náhradní letiště: před každou etapou zkontrolujte palivo. Denní světlo trvá jen asi šest hodin, proto každou etapu začněte brzy.",
@@ -2433,5 +2442,42 @@
     "kindPub": "hospoda",
     "kindBiergarten": "pivní zahrádka",
     "kindFoodCourt": "food court"
+  },
+  "folders": {
+    "title": "Stažené scenérie",
+    "hint": "Složky se scenériemi, které jste stáhli, ale nenainstalovali. Aplikace jen čte, jaká letiště v nich jsou; nic nemění ani neinstaluje. Okruhy tato letiště upřednostňují a uvádějí, které scenérie před letem nainstalovat.",
+    "path": "Složka se staženými scenériemi",
+    "add": "Přidat",
+    "found": "Letiště: {{airports, number}} · balíčky a archivy: {{files, number}} · načteno {{date}}",
+    "notScanned": "Zatím nenačteno.",
+    "missing": "Složka tu teď není, možná není připojený disk. Dříve načtené údaje zůstávají.",
+    "reading": "Čtení balíčků: {{done, number}} z {{total, number}}…",
+    "starting": "Hledání balíčků…",
+    "scan": "Načíst znovu",
+    "remove": "Odebrat ze seznamu",
+    "airports": "Nalezená letiště ({{total, number}})",
+    "problems": "Nelze načíst ({{total, number}})",
+    "withoutAirports": "Bez letiště ({{total, number}})",
+    "installed": "už nainstalovaná",
+    "oneOf": "jeden z: {{packs}}",
+    "installFirst": "Scenérie k instalaci před letem: {{idents}}",
+    "plansNotLoad": "X-Plane nenačte plány s {{idents}}, dokud se jejich scenérie nenainstaluje.",
+    "arrivalMissing": "X-Plane ještě nemá {{idents}}: než tam poletíte, nainstalujte scenérii.",
+    "choice": "Stažené scenérie",
+    "choiceHint": "Letiště, jejichž scenérie je ve složkách vybraných v nastavení a ještě není nainstalovaná. „Jen tato“ spolu s „jen nainstalovaná scenérie“ povolí oba druhy.",
+    "choicePrefer": "Upřednostnit tato letiště",
+    "choiceOnly": "Jen tato",
+    "choiceIgnore": "Nebrat v úvahu",
+    "problem": {
+      "encrypted": "archiv s heslem",
+      "broken": "poškozený nebo neúplný",
+      "no-tool": "žádný program v počítači tento formát nečte: nainstalujte WinRAR nebo 7-Zip",
+      "unsupported": "instalátor nebo formát, který nelze přečíst",
+      "too-large": "soubor letišť je příliš velký",
+      "timeout": "čtení trvalo příliš dlouho",
+      "missing-volume": "chybí první část archivu",
+      "nested": "obsahuje další archivy: nejprve jej rozbalte",
+      "unreadable": "nelze otevřít"
+    }
   }
 }

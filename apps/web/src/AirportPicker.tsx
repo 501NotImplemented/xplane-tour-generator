@@ -7,6 +7,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, type AirportSummary } from '@xtour/core';
 import { api } from './api-client';
+import { toInstallLines } from './scenery-folders-view';
 import { AirportPickerLimit } from './airport-picker.constants';
 
 export function AirportPicker({
@@ -121,6 +122,14 @@ export function AirportPicker({
               <code>{airport.ident}</code>
               {airport.iataCode !== null && <code className="muted">{airport.iataCode}</code>}{' '}
               <span>{airport.name}</span>
+              {toInstallLines(airport, t)
+                .slice(-1)
+                .map((line) => (
+                  <span key={line} className="warning-text small">
+                    {' '}
+                    · {line}
+                  </span>
+                ))}
               {airport.countryName !== null && (
                 <span className="muted small"> · {airport.countryName}</span>
               )}

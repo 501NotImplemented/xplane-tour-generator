@@ -530,6 +530,7 @@ function setAirports(map: MapLibreMap, points: readonly AirportMapPoint[]): void
         [AirportProperty.runway]: runway,
         [AirportProperty.closed]: (flags & AirportMapFlag.closed) !== 0,
         [AirportProperty.installed]: (flags & AirportMapFlag.installed) !== 0,
+        [AirportProperty.toInstall]: (flags & AirportMapFlag.toInstall) !== 0,
       },
     })),
   });

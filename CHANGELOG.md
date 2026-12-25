@@ -6,6 +6,17 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.10
 
+- Tours to scenery you have downloaded but not installed. Choose its
+  folder in Settings → Files → **Downloaded scenery**: the app reads which
+  airports are in the packs (folders, ZIP, RAR, 7z) and changes nothing
+  there. Tours prefer those airports, or stop only at them, or ignore
+  them, as you choose under **Downloaded scenery** in the planner. A route
+  lists **Scenery to install before the flight** with the pack of each
+  airport; the map, the airport's card and the search show such airports
+  too. X-Plane may not have the airport at all without its pack: the
+  export of flight plans and **Fly this leg** say so. Packs that could not
+  be read are listed with the reason. For assistants: the MCP tool
+  `list_scenery_folders` and `folderScenery` in the planning tools.
 - Tours → Catalog → Cycling races has the whole UCI World Tour of 2026,
   not only the three grand tours: 12 stage races (Paris–Nice,
   Tirreno–Adriatico, Itzulia, Romandie, Suisse, Pologne and more), the
