@@ -51,6 +51,7 @@ import { AirportPicker } from './AirportPicker';
 import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { openExternal } from './external-links';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
 import { AircraftClassKeys, legWarnings, routeStops } from './generator-form';
@@ -1879,6 +1880,8 @@ function TourNavigation({
  */
 function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number }) {
   const { t } = useTranslation();
+  // Place names come from Wikidata, which can take a few seconds.
+  const [busy, setBusy] = useState(false);
   const plan = ivaoFlightPlan(tour, index);
   if (plan === undefined) return null;
   // The tour's own plan is the link; a click asks the server for the full one
@@ -1892,19 +1895,21 @@ function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number
         target="_blank"
         rel="noreferrer"
         title={t(CommonKey.legsIvaoHint)}
+        aria-busy={busy}
         onClick={(event) => {
           event.preventDefault();
-          // Opened now, in the click, so no popup blocker stops it; filled when the plan comes.
-          const opened = window.open('', '_blank');
-          if (opened === null) return;
-          opened.opener = null;
-          void api.ivaoFlightPlan(tour.id, index).then(
-            ({ link }) => opened.location.replace(link),
-            () => opened.location.replace(fallback),
-          );
+          if (busy) return;
+          setBusy(true);
+          void api
+            .ivaoFlightPlan(tour.id, index)
+            .then(
+              ({ link }) => openExternal(link),
+              () => openExternal(fallback),
+            )
+            .finally(() => setBusy(false));
         }}
       >
-        {t(CommonKey.legsIvao)}
+        <BusyLabel busy={busy}>{t(CommonKey.legsIvao)}</BusyLabel>
       </a>
     </>
   );

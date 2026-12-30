@@ -107,6 +107,7 @@ import {
   littleNavmapLogbookFile,
   LittleNavmapLogbookReader,
   openFile,
+  openLink,
   resolveAppDirectories,
   XPlaneLogbookReader,
   logbookFiles,
@@ -719,6 +720,10 @@ async function main(): Promise<void> {
       },
     },
     openWindow: () => windows.openOrFocus(),
+    openLink: (url) =>
+      openLink(platform, url, (error) =>
+        logger.error({ err: error }, 'could not open a link in the browser'),
+      ),
     xplaneStatus: () => xplane.status(),
     xplane: xplaneService,
     flights: flightService,

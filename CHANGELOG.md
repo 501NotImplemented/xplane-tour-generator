@@ -56,6 +56,9 @@ section becomes the notes of the GitHub release.
   (Wikidata), and numbers the rest.
 - The Fly page no longer offers **Fly this leg** for the leg you are
   already flying.
+- Links to other sites (the **IVAO flight plan**, SimBrief, charts,
+  Wikipedia) open in your default browser, where you are signed in, not in
+  a clean window of the app's own browser profile.
 
 ## 0.9.9
 

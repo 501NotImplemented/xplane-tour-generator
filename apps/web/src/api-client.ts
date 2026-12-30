@@ -577,6 +577,17 @@ export const api = {
   locales: async (): Promise<LocalesResponse> =>
     (await expectOk(await fetch(ApiPath.i18nLocales))).json() as Promise<LocalesResponse>,
 
+  /** Opens another site's page in the user's default browser. */
+  openLink: async (url: string): Promise<void> => {
+    await expectOk(
+      await fetch(ApiPath.openLink, {
+        method: 'POST',
+        headers: writeHeaders(),
+        body: JSON.stringify({ url }),
+      }),
+    );
+  },
+
   setUiLanguage: async (language: string): Promise<void> => {
     await expectOk(
       await fetch(ApiPath.settingsUiLanguage, {

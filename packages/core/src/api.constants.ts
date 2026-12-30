@@ -18,6 +18,8 @@ export const ApiPath = {
   health: '/api/health',
   events: '/api/events',
   instanceOpenWindow: '/api/instance/open-window',
+  /** POST { url }: another site's page, in the user's default browser. */
+  openLink: '/api/open-link',
   settingsUiLanguage: '/api/settings/ui-language',
   settingsSightDensity: '/api/settings/sight-density',
   /** Which outside sources are set up; never their keys. */

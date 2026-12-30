@@ -100,7 +100,9 @@ list.
   leg's waypoints, altitude, two alternates). A VFR leg's waypoints are
   named by the nearest town or village (Wikidata), coordinates where none
   is within 10 km. A leg without alternates of its own (an imported tour)
-  gets the nearest suitable ones for the tour's aircraft class. Sign in there, add your
+  gets the nearest suitable ones for the tour's aircraft class. The form
+  opens in your default browser, so a sign-in you already have there is
+  used. Sign in if it asks, add your
   equipment, endurance and persons on board, and file it yourself. The
   app is not affiliated with IVAO or VATSIM.
 

@@ -50,13 +50,17 @@ export function planUiWindowLaunch(request: UiWindowRequest): UiWindowLaunch {
   return { ...defaultBrowserLaunch(request.platform, request.url), appMode: false };
 }
 
-/** Starts the planned process without tying its lifetime to ours. */
-export function launchDetached(launch: UiWindowLaunch): void {
+/**
+ * Starts the planned process without tying its lifetime to ours. `onError`
+ * hears of a program that could not be started (unheard, it ends ours).
+ */
+export function launchDetached(launch: UiWindowLaunch, onError?: (error: Error) => void): void {
   const child = spawn(launch.command, [...launch.args], {
     detached: true,
     stdio: 'ignore',
     windowsHide: true,
   });
+  if (onError !== undefined) child.on('error', onError);
   child.unref();
 }
 

@@ -6,6 +6,7 @@
 export * from './platform';
 export * from './app-directories';
 export * from './ui-window';
+export * from './open-link';
 export * from './print-to-pdf';
 export * from './little-navmap';
 export * from './xplane-logbook-reader';
