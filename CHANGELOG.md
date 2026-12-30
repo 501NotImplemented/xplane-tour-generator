@@ -59,6 +59,9 @@ section becomes the notes of the GitHub release.
 - Links to other sites (the **IVAO flight plan**, SimBrief, charts,
   Wikipedia) open in your default browser, where you are signed in, not in
   a clean window of the app's own browser profile.
+- The IVAO flight plan of a leg whose planned time is past departs in
+  about 30 minutes from now, with that date in the remarks: IVAO refused
+  it ("Departure Time or DOF in remarks must be in the future").
 
 ## 0.9.9
 

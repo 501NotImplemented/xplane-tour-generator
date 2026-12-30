@@ -10,6 +10,9 @@ import {
 import { FlightRules } from '../tour.constants';
 import type { Tour } from '../tour-types';
 
+/** The day before the leg is planned. */
+const dayBefore = new Date('2026-12-13T12:00:00.000Z');
+
 const stop = (ident: string, name: string, elevationFeet: number) => ({
   ident,
   name,
@@ -44,7 +47,7 @@ const tour = (classId: AircraftClassId, extra: Partial<Tour> = {}): Tour =>
 
 describe('IVAO flight plan', () => {
   it('fills what the tour knows, a strip as ZZZZ named in the remarks', () => {
-    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0);
+    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, dayBefore);
     expect(plan).toMatchObject({
       flightRules: 'V',
       flightType: 'G',
@@ -64,7 +67,22 @@ describe('IVAO flight plan', () => {
     expect(plan?.remarks).toBe(
       'DEST/UA-0042 POLE BROVARY DOF/261214 RMK/KYIV - LVIV LEG 1 OF 1 X-PLANE TOUR GENERATOR',
     );
-    expect(ivaoFlightPlan(tour(AircraftClassId.lightPiston), 1)).toBeUndefined();
+    expect(ivaoFlightPlan(tour(AircraftClassId.lightPiston), 1, dayBefore)).toBeUndefined();
+  });
+
+  // IVAO refuses it: "Departure Time or DOF in remarks must be in the future."
+  it('departs in half an hour when the planned time is past or too close', () => {
+    const at = (now: string) => {
+      const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, new Date(now));
+      return [plan?.departureTime, /DOF\/(\d+)/.exec(plan?.remarks ?? '')?.[1]];
+    };
+    const time = (hours: number, minutes: number) => (hours * 60 + minutes) * 60;
+    // Planned for 09:35 on 14 December.
+    expect(at('2026-12-14T09:05:00.000Z')).toEqual([time(9, 35), '261214']);
+    expect(at('2026-12-14T09:20:00.000Z')).toEqual([time(9, 50), '261214']);
+    expect(at('2026-12-30T16:01:10.000Z')).toEqual([time(16, 35), '261230']);
+    // Past midnight, the date moves on as well.
+    expect(at('2026-12-31T23:40:00.000Z')).toEqual([time(0, 10), '270101']);
   });
 
   it('routes a VFR leg through its waypoints, each as coordinates', () => {
@@ -84,7 +102,9 @@ describe('IVAO flight plan', () => {
         },
       ],
     } as Tour;
-    expect(ivaoFlightPlan(bent, 0)?.route).toBe('DCT 4726N01143E 4747N01300E 3357S00030W');
+    expect(ivaoFlightPlan(bent, 0, dayBefore)?.route).toBe(
+      'DCT 4726N01143E 4747N01300E 3357S00030W',
+    );
   });
 
   it('writes a point as degrees and minutes', () => {
@@ -104,7 +124,7 @@ describe('IVAO flight plan', () => {
       ...leg,
       ifr: { cruiseFeet: 34_000, routeString: 'DCT KOVEL UL1 LUGAS' },
     }));
-    const plan = ivaoFlightPlan({ ...ifrTour, legs } as unknown as Tour, 0);
+    const plan = ivaoFlightPlan({ ...ifrTour, legs } as unknown as Tour, 0, dayBefore);
     expect(plan).toMatchObject({
       flightRules: 'I',
       aircraftId: 'B738',
@@ -117,7 +137,7 @@ describe('IVAO flight plan', () => {
   });
 
   it('links to the form with the plan as base64 JSON', () => {
-    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0);
+    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, dayBefore);
     if (plan === undefined) throw new Error('no plan');
     const url = new URL(ivaoFlightPlanLink(plan));
     expect(`${url.origin}${url.pathname}`).toBe(IvaoFlightPlanUrl);
@@ -148,7 +168,7 @@ describe('IVAO flight plan, filled further by the caller', () => {
 
   // Asked: alternates in the plan too (an imported tour keeps none of its own).
   it('takes the alternates found near the destination when the leg has none', () => {
-    const plan = ivaoFlightPlan(withWaypoints(), 0, {
+    const plan = ivaoFlightPlan(withWaypoints(), 0, dayBefore, {
       alternates: ['UKKK', 'UA-7', 'UKBB', 'UKKM'],
     });
     // Not the departure (UKKK), not a strip without an ICAO code; the first two left.
@@ -156,13 +176,15 @@ describe('IVAO flight plan, filled further by the caller', () => {
   });
 
   it("keeps the leg's own alternates first", () => {
-    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, { alternates: ['UKLL'] });
+    const plan = ivaoFlightPlan(tour(AircraftClassId.lightPiston), 0, dayBefore, {
+      alternates: ['UKLL'],
+    });
     expect(plan).toMatchObject({ alternativeId: 'UKBB', alternative2Id: 'UKKM' });
   });
 
   // Asked: a VFR route by the nearest settlements' names instead of coordinates.
   it('names the waypoints by their settlements, coordinates where none was found', () => {
-    const plan = ivaoFlightPlan(withWaypoints(), 0, {
+    const plan = ivaoFlightPlan(withWaypoints(), 0, dayBefore, {
       places: ['Novyi Oleksynets', undefined, 'Броди'],
     });
     expect(plan?.route).toBe('DCT NOVYI-OLEKSYNETS DCT 4957N02436E DCT BRODY');

@@ -1882,11 +1882,15 @@ function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number
   const { t } = useTranslation();
   // Place names come from Wikidata, which can take a few seconds.
   const [busy, setBusy] = useState(false);
-  const plan = ivaoFlightPlan(tour, index);
-  if (plan === undefined) return null;
+  // Made anew at the click: a page open for long would give a departure already past.
+  const ownLink = () => {
+    const plan = ivaoFlightPlan(tour, index, new Date());
+    return plan === undefined ? undefined : ivaoFlightPlanLink(plan);
+  };
   // The tour's own plan is the link; a click asks the server for the full one
   // (alternates near the destination, VFR waypoints by settlement name).
-  const fallback = ivaoFlightPlanLink(plan);
+  const fallback = ownLink();
+  if (fallback === undefined) return null;
   return (
     <>
       {' '}
@@ -1904,7 +1908,7 @@ function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number
             .ivaoFlightPlan(tour.id, index)
             .then(
               ({ link }) => openExternal(link),
-              () => openExternal(fallback),
+              () => openExternal(ownLink() ?? fallback),
             )
             .finally(() => setBusy(false));
         }}

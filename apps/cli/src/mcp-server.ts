@@ -1256,7 +1256,8 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
         '(rules, aircraft type from the Little Navmap profile, airports, off-block time, ' +
         'speed, level, route, time en route, two alternates (the nearest suitable ones when the ' +
         "leg has none of its own), remarks; a VFR leg's waypoints named by their nearest " +
-        'settlements) and a link that opens ' +
+        'settlements; a planned departure that is past, or less than 30 minutes ahead, becomes ' +
+        'one in about 30 minutes, as IVAO takes only future ones) and a link that opens ' +
         "IVAO's flight plan form filled in. The pilot signs in there, adds equipment, " +
         'endurance and persons on board, and files it; nothing is filed here.',
       inputSchema: LegInput,
