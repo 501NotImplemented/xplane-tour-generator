@@ -57,6 +57,10 @@ const MinutesPerHour = 60;
 const MaxRemarks = 200;
 const DateDigits = 2;
 const YearDigits = 2;
+/** IVAO takes only a departure in the future: time left to fill in the rest and file. */
+const FilingLeadMinutes = 30;
+const DepartureStepMinutes = 5;
+const MillisecondsPerMinute = 60_000;
 const MinutesPerDegree = 60;
 const LatitudeDegreeDigits = 2;
 const LongitudeDegreeDigits = 3;
@@ -190,10 +194,19 @@ export interface IvaoPlanExtras {
   readonly places?: readonly (string | undefined)[];
 }
 
+/** The planned departure; when it is past or too close to file, the soonest one that is not. */
+function filedDeparture(planned: Date, now: Date): Date {
+  const earliest = now.getTime() + FilingLeadMinutes * MillisecondsPerMinute;
+  if (planned.getTime() >= earliest) return planned;
+  const step = DepartureStepMinutes * MillisecondsPerMinute;
+  return new Date(Math.ceil(earliest / step) * step);
+}
+
 /** The leg's plan for IVAO's form; undefined when the tour has no such leg. */
 export function ivaoFlightPlan(
   tour: Tour,
   legIndex: number,
+  now: Date,
   extras: IvaoPlanExtras = {},
 ): IvaoFlightPlan | undefined {
   const leg = tour.legs[legIndex];
@@ -203,7 +216,7 @@ export function ivaoFlightPlan(
   const ifr = tour.rules.flightRules === FlightRules.ifr || leg.ifr !== undefined;
   const feet =
     leg.ifr?.cruiseFeet ?? legCruiseFeet(from, to, leg, ifr ? FlightRules.ifr : FlightRules.vfr);
-  const departs = new Date(leg.departAt);
+  const departs = filedDeparture(new Date(leg.departAt), now);
   const type = tour.aircraft.performance?.aircraftType?.trim().toUpperCase() ?? '';
   const remarks: string[] = [];
   const airport = (stop: TourStop, label: 'DEP' | 'DEST') => {

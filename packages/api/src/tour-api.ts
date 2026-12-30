@@ -1733,7 +1733,7 @@ export class TourApi {
       vfr && lookup !== undefined
         ? await Promise.all((leg.waypoints ?? []).map((waypoint) => lookup(waypoint)))
         : [];
-    const plan = ivaoFlightPlan(tour, input.leg, { alternates, places });
+    const plan = ivaoFlightPlan(tour, input.leg, this.now(), { alternates, places });
     if (plan === undefined) {
       throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
     }

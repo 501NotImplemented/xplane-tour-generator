@@ -100,7 +100,10 @@ list.
   leg's waypoints, altitude, two alternates). A VFR leg's waypoints are
   named by the nearest town or village (Wikidata), coordinates where none
   is within 10 km. A leg without alternates of its own (an imported tour)
-  gets the nearest suitable ones for the tour's aircraft class. The form
+  gets the nearest suitable ones for the tour's aircraft class. IVAO takes
+  only a departure in the future: when the leg's planned time is past or
+  less than half an hour ahead, the plan departs in about 30 minutes (UTC),
+  with that date in the remarks; change both there if you leave later. The form
   opens in your default browser, so a sign-in you already have there is
   used. Sign in if it asks, add your
   equipment, endurance and persons on board, and file it yourself. The
