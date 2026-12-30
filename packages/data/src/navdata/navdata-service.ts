@@ -16,6 +16,7 @@ import {
   NavDatabase,
   NavdataFiles,
   NavdataFolders,
+  parseAirportCodes,
   parseAirways,
   parseCifp,
   parseCycle,
@@ -65,6 +66,7 @@ const exists = async (file: string): Promise<boolean> =>
 export class NavdataService {
   private loaded: { folder: string; database: Promise<NavDatabase | undefined> } | undefined;
   private approaches: { folder: string; airports: ReadonlySet<string> } | undefined;
+  private codes: { folder: string; airports: ReadonlySet<string> } | undefined;
   private scanning: Promise<void> | undefined;
   private readonly procedureCache = new Map<string, AirportProcedures | null>();
 
@@ -157,6 +159,27 @@ export class NavdataService {
     }
     this.procedureCache.set(key, procedures);
     return procedures;
+  }
+
+  /**
+   * The codes X-Plane's FMS knows airports by, read once per folder;
+   * undefined without navdata.
+   */
+  async loadAirportCodes(): Promise<ReadonlySet<string> | undefined> {
+    const folder = await this.folder();
+    if (folder === undefined) return undefined;
+    if (this.codes?.folder !== folder) {
+      const text = await readFile(path.join(folder, NavdataFiles.airports), 'latin1').catch(
+        () => undefined,
+      );
+      this.codes = text === undefined ? undefined : { folder, airports: parseAirportCodes(text) };
+    }
+    return this.codes?.airports;
+  }
+
+  /** The codes `loadAirportCodes` read last. */
+  airportCodes(): ReadonlySet<string> | undefined {
+    return this.codes?.airports;
   }
 
   approachAirports(): ReadonlySet<string> | undefined {

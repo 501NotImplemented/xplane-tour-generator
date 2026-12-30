@@ -11,7 +11,7 @@
  * airports; every figure of the edited route is worked out here again.
  */
 import { randomUUID } from 'node:crypto';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
@@ -107,6 +107,8 @@ import {
   tourFromCandidate,
   tourLnmpln,
   airportFmsCode,
+  fmsPlanName,
+  sameFmsPlan,
   legVia,
   type RouteStrip,
   parsePlanFile,
@@ -129,7 +131,12 @@ import {
   hamburgerRequest,
   type SurpriseRequest,
   type ScoreWeights,
+  isUnnamedWaypoint,
+  namedWaypoints,
   planWaypoints,
+  uniqueWaypoints,
+  waypointKey,
+  type NearbyPlace,
   defaultRules,
   FlightRules,
   ivaoFlightPlan,
@@ -451,6 +458,11 @@ export interface TourApiOptions {
    * leg's waypoints in an IVAO plan; absent or unanswered: coordinates.
    */
   readonly nearestSettlement?: (point: GeoPoint) => Promise<string | undefined>;
+  /**
+   * Named places at a point (Wikidata, on request), nearest first, to call
+   * unnamed waypoints by; it fails without an answer. Absent: not offered.
+   */
+  readonly nearbyPlaces?: (point: GeoPoint) => Promise<readonly NearbyPlace[]>;
   /** Places to eat near a field (OpenStreetMap via Overpass, on request); absent: not offered. */
   readonly fieldFood?: (
     field: GeoPoint & { readonly ident: string },
@@ -765,6 +777,34 @@ export type ImportedPlans = Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'>
   /** An aircraft profile's runway needs and speeds, for the times and runway checks. */
   readonly performance?: TourAircraftPerformance | undefined;
 };
+
+/**
+ * Where a plan goes in a folder: its name, or the first number after it
+ * (-2, -3…) that is free or holds the same plan already.
+ */
+async function fmsPlanFile(folder: string, name: string, content: string): Promise<string> {
+  const { name: base, ext } = path.parse(name);
+  for (let number = 1; ; number += 1) {
+    const file = path.join(folder, number === 1 ? name : `${base}-${number}${ext}`);
+    try {
+      if (sameFmsPlan(await readFile(file, 'utf8'), content)) return file;
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') return file;
+      throw error;
+    }
+  }
+}
+
+/** Wikidata answers a few questions at a time. */
+const PlaceLookupsAtOnce = 3;
+
+export interface NameWaypointsResult extends TourResult {
+  /** Points called by a place now. */
+  readonly named: number;
+  /** Points with a number only. */
+  readonly numbered: number;
+  readonly unanswered: number;
+}
 
 export interface ImportPlansResult {
   readonly tour: Tour;
@@ -1700,6 +1740,66 @@ export class TourApi {
     return { plan, link: ivaoFlightPlanLink(plan) };
   }
 
+  /**
+   * Names a tour's unnamed waypoints ("POI", "WP3"): by the bay, lake,
+   * castle or village within 1 NM (Wikidata), else by a number of their
+   * own, POI1, POI2… Only idents and names change, so results, times and
+   * distances stay. `unanswered`: points Wikidata gave no answer for; they
+   * are numbered, and asking again may name them.
+   */
+  async nameWaypoints(input: TourIdInput): Promise<NameWaypointsResult> {
+    const lookup = this.options.nearbyPlaces;
+    if (lookup === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, 'No lookup of place names is set up.');
+    }
+    const before = await this.tour(input.id);
+    const points = [
+      ...new Map(
+        before.legs
+          .flatMap((leg) => leg.waypoints)
+          .filter(isUnnamedWaypoint)
+          .map((point) => [waypointKey(point), point]),
+      ),
+    ];
+    const places = new Map<string, readonly NearbyPlace[]>();
+    let unanswered = 0;
+    const queue = points.values();
+    const ask = async (): Promise<void> => {
+      for (let next = queue.next(); next.done !== true; next = queue.next()) {
+        const [key, point] = next.value;
+        try {
+          places.set(key, await lookup(point));
+        } catch {
+          unanswered += 1;
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: PlaceLookupsAtOnce }, ask));
+    const tour = await this.change(input.id, (current) => {
+      const paths = namedWaypoints(
+        current.legs.map((leg) => leg.waypoints),
+        places,
+      );
+      return {
+        ...current,
+        legs: current.legs.map((leg, index) => ({ ...leg, waypoints: paths[index] ?? [] })),
+        updatedAt: this.now().toISOString(),
+      };
+    });
+    const left = new Set(
+      tour.legs
+        .flatMap((leg) => leg.waypoints)
+        .filter(isUnnamedWaypoint)
+        .map(waypointKey),
+    );
+    return {
+      tour,
+      named: points.filter(([key]) => !left.has(key)).length,
+      numbered: left.size,
+      unanswered,
+    };
+  }
+
   async copyTour(input: CopyTourInput): Promise<TourResult> {
     const original = await this.tour(input.id);
     const at = this.now().toISOString();
@@ -1971,7 +2071,12 @@ export class TourApi {
     return { id: input.id, movedToTrash: true };
   }
 
-  /** One FMS plan per leg into X-Plane's `Output/FMS plans` (or `folder`). */
+  /**
+   * One FMS plan per leg into X-Plane's `Output/FMS plans` (or `folder`),
+   * named by its airports (UKKK-LBBG.fms). Every tour and the pilot's own
+   * plans share the folder: another plan of that name stays, and this one
+   * becomes UKKK-LBBG-2.fms.
+   */
   async exportFms(input: TourIdInput & { readonly folder?: string }): Promise<ExportFmsResult> {
     const tour = await this.tour(input.id);
     const folder = input.folder ?? this.options.fmsFolder?.();
@@ -1983,9 +2088,9 @@ export class TourApi {
     }
     await mkdir(folder, { recursive: true });
     const files: string[] = [];
-    // FMS files are made from the tour each time: writing one again is safe.
-    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), this.icaoOf)) {
-      const file = path.join(folder, plan.name);
+    const icaoOf = await this.icaoCodes();
+    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), icaoOf)) {
+      const file = await fmsPlanFile(folder, fmsPlanName(plan), plan.content);
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
     }
@@ -2321,6 +2426,8 @@ export class TourApi {
       input.performance === undefined
         ? skeleton
         : { ...skeleton, aircraft: { ...skeleton.aircraft, performance: input.performance } };
+    // Other planners call every sight "POI": each gets an ident of its own.
+    const paths = uniqueWaypoints(route.slice(1).map((_, index) => waypoints.get(index) ?? []));
     const routed = this.reroute(aircraftSkeleton, route, {
       added: route,
       paths: route.slice(1).map((_, index) => waypoints.get(index)),
@@ -2331,7 +2438,7 @@ export class TourApi {
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => ({
         ...leg,
-        waypoints: waypoints.get(index) ?? [],
+        waypoints: paths[index] ?? [],
         ...(input.positioningGaps === true && added.has(index) ? { positioning: true } : {}),
       })),
       ...(input.description === undefined || input.description === ''
@@ -5184,7 +5291,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       bytes: writePackage(tour, {
         now,
         cycleAt: now,
-        icaoOf: this.icaoOf,
+        icaoOf: await this.icaoCodes(),
         highestGround,
         ...(tour.cover
           ? await this.library()
@@ -5462,9 +5569,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
   }
 
-  /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
-  private readonly icaoOf: IcaoCodeOf = (ident) =>
-    airportFmsCode(this.options.airports.airport(ident));
+  /** The code X-Plane's FMS knows an airport by, for the FMS plans (XPA000B is PAUT). */
+  private async icaoCodes(): Promise<IcaoCodeOf> {
+    const known = await this.options.navdata?.loadAirportCodes();
+    return (ident) => airportFmsCode(this.options.airports.airport(ident), known);
+  }
 
   /**
    * The highest ground under each leg, feet; undefined where it is not

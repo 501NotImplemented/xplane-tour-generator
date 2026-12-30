@@ -173,6 +173,15 @@ export function parseAirways(text: string): AirwaySegment[] {
   return segments;
 }
 
+/** The airport codes of earth_aptmeta.dat: "HSSK HS  15.590277778   32.553055556  1271 C …". */
+export function parseAirportCodes(text: string): Set<string> {
+  const codes = new Set<string>();
+  for (const match of text.matchAll(/^ *([A-Z0-9]+) +[A-Z0-9]{2} +-?\d+\.\d+ /gm)) {
+    codes.add(match[1] as string);
+  }
+  return codes;
+}
+
 /** The AIRAC cycle: "AIRAC cycle : 2612" (cycle_info.txt) or "data cycle 2612" (a file header). */
 export function parseCycle(text: string): string | null {
   const match = /(?:AIRAC cycle\s*:|data cycle)\s*(\d{4})/i.exec(text);

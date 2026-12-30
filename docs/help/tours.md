@@ -67,10 +67,16 @@ list.
 - **Export** gives FMS plans for X-Plane, plans for Little Navmap, the
   `.xtour` package to share, and the **booklet** to open or save as PDF.
   **More** holds **Copy** and **Fly it in reverse**.
+  The FMS plans are named by their airports: UKKK-LBBG.fms. When X-Plane's
+  folder has a different plan of that name, from another tour or your own,
+  it stays, and the new one is called UKKK-LBBG-2.fms.
   Load the FMS plans exported here in X-Plane rather than exporting them
   again from Little Navmap: where a scenery pack leaves an airport's ICAO
   code empty, Little Navmap writes its FAA code (CDB for Cold Bay, PACD),
   and the aircraft's FMS refuses the plan.
+  In the plans a leg's points go by their names, shortened to 12
+  characters (Old-Castle); points without one are numbered. Points that
+  other planners all call "POI" become POI1, POI2… when you import them.
 - **Overview** has the route, the aircraft class, the legs with distance,
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.

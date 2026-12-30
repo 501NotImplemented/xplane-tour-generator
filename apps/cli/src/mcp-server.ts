@@ -1266,13 +1266,42 @@ export function createMcpServer(api: TourApi, options: McpServerOptions = {}): M
   );
 
   server.registerTool(
+    ToolName.nameWaypoints,
+    {
+      title: "Name a tour's waypoints",
+      description:
+        'Names the waypoints that are only "POI" or "WP3" (tours made from the plans of other ' +
+        'planners): by the bay, cape, lake, mountain, castle or village within 1 NM ' +
+        '(Wikidata), else by a number of their own through the tour (POI1, POI2…). Changes ' +
+        'idents and names only: places, times and flown legs stay. Takes up to a minute or ' +
+        'two for a long tour. unanswered: points Wikidata gave no answer for; call again to ' +
+        'try them. Export the plans again afterwards.',
+      inputSchema: TourIdInput,
+      annotations: { ...writing, idempotentHint: true },
+    },
+    (input) =>
+      answerLater(async () => {
+        const { tour, ...counts } = await api.nameWaypoints(input);
+        return {
+          ...counts,
+          legs: tour.legs.map(({ from, to, waypoints }) => ({
+            from,
+            to,
+            waypoints: waypoints.map(({ ident, name }) => ({ ident, name })),
+          })),
+        };
+      }),
+  );
+
+  server.registerTool(
     ToolName.exportTour,
     {
       title: 'Export tour',
       description:
         "Writes the tour's X-Plane FMS plans or Little Navmap plans (one per leg), or its " +
         '.xtour package, and ' +
-        'returns the file paths. Little Navmap plans clear the ground along the leg by ' +
+        'returns the file paths in the order flown. FMS plans are named by their airports ' +
+        '(UKKK-LBBG.fms; -2 when another plan has that name). Little Navmap plans clear the ground along the leg by ' +
         '1,000 ft; one made without it says so in its comment. notInXPlane: airports whose ' +
         'scenery must be installed before X-Plane can load the plans.',
       inputSchema: ExportTourInput,

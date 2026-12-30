@@ -21,7 +21,8 @@ The tour you are flying, the next leg, and the link to X-Plane.
   the app's plugin. While a flight is under way (the aircraft taxies,
   flies or rolls out after landing) it warns first: the new flight would
   end that one, recorded as broken off, so it starts only when you tick
-  that the flight under way should end.
+  that the flight under way should end. While you are
+  flying this very leg, the button is not shown.
   It cannot start from an airport X-Plane does not have: install its
   [downloaded scenery](plan.md#downloaded-scenery) first.
 - **Then** lists the legs that come after.

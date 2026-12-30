@@ -33,6 +33,7 @@ import type { IfrRoute } from '../navdata/navdata-types';
 import type { Tour, TourLeg, TourStop, TourWaypoint } from './tour-types';
 import { groundClearingFeet } from '../terrain/route-strip';
 import { VfrAltitude, suggestedVfrAltitude } from './vfr-altitude';
+import { cleanIdent, planIdents } from './waypoint-names';
 
 export const LnmplnFormat = {
   extension: '.lnmpln',
@@ -253,6 +254,7 @@ export function legLnmpln(
     longitude: stop.longitude,
     altitudeFeet: stop.elevationFeet ?? 0,
   });
+  const idents = planIdents(leg.waypoints);
   const middle: PlanPoint[] =
     route !== undefined
       ? route.points.map((entry) => ({
@@ -265,7 +267,9 @@ export function legLnmpln(
           longitude: entry.longitude,
           altitudeFeet: cruise,
         }))
-      : leg.waypoints.map((waypoint, index) => passPoint(waypoint, index, cruise));
+      : leg.waypoints.map((waypoint, index) =>
+          passPoint(waypoint, idents[index] as string, cruise),
+        );
   const waypoints = element(Depth.section, 'Waypoints', [
     ...point(Depth.entry, 'Waypoint', airport(from)),
     ...middle.flatMap((entry) => point(Depth.entry, 'Waypoint', entry)),
@@ -285,7 +289,7 @@ export function legLnmpln(
   ].join('\n');
 }
 
-function passPoint(waypoint: TourWaypoint, index: number, cruise: number): PlanPoint {
+function passPoint(waypoint: TourWaypoint, ident: string, cruise: number): PlanPoint {
   return waypoint.action !== undefined && waypoint.ident !== null
     ? {
         name: waypoint.name,
@@ -297,7 +301,7 @@ function passPoint(waypoint: TourWaypoint, index: number, cruise: number): PlanP
       }
     : {
         name: waypoint.name,
-        ident: waypoint.ident ?? `WP${index + 1}`,
+        ident,
         type: LnmplnWaypointType.user,
         latitude: waypoint.latitude,
         longitude: waypoint.longitude,
@@ -485,22 +489,13 @@ function aircraftTypeOf(plan: string): { aircraftType?: string } {
   return type === undefined || type === '' ? {} : { aircraftType: type };
 }
 
-/** The longest waypoint ident a tour keeps (the API's ident limit). */
-const MaxWaypointIdentLength = 12;
-/** Characters a waypoint ident may hold; the rest become dashes. */
-const NotIdent = /[^A-Za-z0-9_-]+/g;
-
 /**
  * A waypoint ident a tour can keep: user points of other planners are
  * named freely ("Lake Tahoe", "N47.5/W122"). The original stays as the
  * point's name.
  */
 function waypointIdent(ident: string, number: number): string {
-  const clean = ident
-    .replace(NotIdent, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, MaxWaypointIdentLength)
-    .replace(/-+$/, '');
+  const clean = cleanIdent(ident);
   return clean === '' ? `WP${number}` : clean;
 }
 

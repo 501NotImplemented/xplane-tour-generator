@@ -38,9 +38,24 @@ section becomes the notes of the GitHub release.
 - FMS plans name an airport without an ICAO ident by the code X-Plane's
   FMS knows: its ICAO code, also where a scenery pack has it only as the
   FAA code (Akutan in Alaska by Air: PAUT, not XPA000B), else its FAA code
-  (Chignik Lake: A79, not AK79).
+  (Chignik Lake: A79, not AK79). An airport X-Plane's navdata has by
+  another ICAO code than its ident goes by that code (Khartoum: HSSK, not
+  HSSS).
+- FMS plans are named by their airports alone, UKKK-LBBG.fms, without the
+  tour's name and the leg number. A different plan of that name in
+  X-Plane's folder stays: the new one is called UKKK-LBBG-2.fms. Plans
+  exported before keep their old names; delete them if you do not need
+  them. The plans inside a `.xtour` package keep the long names.
 - Little Navmap plans no longer go into a second folder of the same name
   inside the tour's own once Little Navmap has opened a plan from it.
+- Waypoints have names that tell them apart. A tour imported from plans
+  that call every sight "POI" numbers them through the whole tour (POI1,
+  POI2…), and an exported plan calls a point by its name (Old-Castle), not
+  WP1. For assistants: the MCP tool `name_waypoints` names such points of a
+  saved tour by the bay, lake, mountain, castle or village within 1 NM
+  (Wikidata), and numbers the rest.
+- The Fly page no longer offers **Fly this leg** for the leg you are
+  already flying.
 
 ## 0.9.9
 

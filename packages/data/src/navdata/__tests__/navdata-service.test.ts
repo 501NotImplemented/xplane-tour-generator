@@ -66,6 +66,20 @@ describe('NavdataService', () => {
     expect(saved).toMatchObject({ cycle: '2406', airports: ['AAAA'] });
   });
 
+  it('knows the codes of the airports in the navdata', async () => {
+    const own = await navdataFolder(root, ['Resources', 'default data']);
+    const navdata = service();
+    expect(await navdata.loadAirportCodes()).toBeUndefined();
+    await writeFile(
+      path.join(own, 'earth_aptmeta.dat'),
+      'I\n1210 Version - data cycle 2406\n\n' +
+        'HSSK HS  15.590277778   32.553055556  1271 C  9700 I  7000    -1\n' +
+        ' A79 PA  56.255000000 -158.775000000    50 C  2800 I 18000 FL180\n99\n',
+    );
+    expect([...((await navdata.loadAirportCodes()) ?? [])]).toEqual(['HSSK', 'A79']);
+    expect(navdata.airportCodes()?.has('HSSK')).toBe(true);
+  });
+
   it('has nothing without X-Plane', async () => {
     const navdata = new NavdataService({
       xplaneRoot: () => null,

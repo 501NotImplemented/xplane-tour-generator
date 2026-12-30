@@ -94,9 +94,15 @@ way, as many as there are (the app takes up to 60 a leg).
   changes the name, date, rules, briefings and scenery. A flown leg keeps
   its result when an edit only moves it; when `edit_tour` reports
   `droppedResults` above 0, tell the pilot which flown legs lost theirs.
+- **Waypoint names:** when a tour's waypoints are only "POI" or "WP3" (imported
+  plans), call `name_waypoints`: a place within 1 NM gives the name (Wikidata),
+  the rest are numbered POI1, POI2…. Flown legs stay. When `unanswered` is above
+  0, call it again; then export the plans again.
 - **Review:** `get_route_warnings` and `check_tour` show what to look at.
 - **Export:** `export_tour` writes FMS plans (`fms`), Little Navmap plans
-  (`lnmpln`) or a `.xtour` package (`xtour`). Little Navmap plans cruise at
+  (`lnmpln`) or a `.xtour` package (`xtour`). FMS plans are named by their
+  airports (UKKK-LBBG.fms, or -2 when another plan has the name), without the
+  leg number: list `files` in the order flown. Little Navmap plans cruise at
   least 1,000 ft above the ground along the leg's waypoints; a plan whose
   comment says "not checked against the terrain" does not: tell the pilot, or
   export again a minute later.

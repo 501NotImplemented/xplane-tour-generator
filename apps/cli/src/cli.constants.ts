@@ -30,6 +30,7 @@ export const ToolName = {
   reverseTour: 'reverse_tour',
   exportTour: 'export_tour',
   ivaoFlightPlan: 'ivao_flight_plan',
+  nameWaypoints: 'name_waypoints',
   importLnmpln: 'import_lnmpln',
   previewPlanFolder: 'preview_plan_folder',
   importPlanFolder: 'import_plan_folder',

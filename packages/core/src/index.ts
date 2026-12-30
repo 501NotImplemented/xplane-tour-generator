@@ -50,6 +50,7 @@ export * from './tour/tour-route';
 export * from './tour/description-text';
 export * from './tour/file-slug';
 export * from './tour/fms';
+export * from './tour/waypoint-names';
 export * from './tour/lnmpln';
 export * from './tour/ivao';
 export * from './tour/plan-files';

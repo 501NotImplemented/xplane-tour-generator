@@ -325,7 +325,7 @@ async function main(): Promise<void> {
     airportStarts: (ident) => airports.airportStarts(ident),
     airport: (ident) => airports.airport(ident),
     recorder: () => flightService.status(),
-    icaoOf: (ident) => airportFmsCode(airports.airport(ident)),
+    icaoOf: (ident) => airportFmsCode(airports.airport(ident), navdata.airportCodes()),
     lastAircraft: () => flightService.lastAircraft(),
     writeConnectionFile,
     onChanged: broadcastXPlane,
@@ -349,6 +349,7 @@ async function main(): Promise<void> {
   });
   // IFR tours need to know which airports have approaches: find out early.
   void navdata.indexApproaches();
+  void navdata.loadAirportCodes();
   const flightService: FlightService = new FlightService({
     flights: new FlightLibrary(path.join(directories.data, FlightFormat.folder)),
     tours,
@@ -524,6 +525,7 @@ async function main(): Promise<void> {
     installationPath = folder;
     await xplaneService.useInstallation(folder);
     void navdata.indexApproaches();
+    void navdata.loadAirportCodes();
     void airports.folderChanged();
   };
   const windows = new UiWindowController({
