@@ -8,7 +8,8 @@
  * stop is drawn among the airports whose leg falls in the class's leg range
  * and from which the route can still be finished in the legs that are left;
  * legs near the middle of the range, and airports with installed scenery,
- * are drawn more often. Many walks are made, duplicates dropped, each
+ * are drawn more often, and airports whose scenery waits in a scenery folder
+ * most of all (folder-scenery.ts). Many walks are made, duplicates dropped, each
  * remaining route is scored (P0 baseline score, with its parts), and the
  * best are returned. The same request and seed always give the same
  * candidates.
@@ -43,6 +44,12 @@ import {
   type GeneratorResult,
   type RouteCandidate,
 } from './generator-types';
+import {
+  airportsInXPlane,
+  folderSceneryPool,
+  folderWeights,
+  sceneryAllows,
+} from './folder-scenery';
 import { buildRoute, routeContext, type RouteContext } from './route-builder';
 import { untangle } from './untangle';
 import type { SightIndex } from '../sights/sight-index';
@@ -109,8 +116,9 @@ type BasePlan = Omit<Plan, 'stopPool'>;
 /** What a request asks of the pool, or why it cannot be planned. */
 function planOf(
   request: GeneratorRequest,
-  pool: readonly GeneratorAirport[],
+  allAirports: readonly GeneratorAirport[],
 ): GeneratorResult | { basePlan: BasePlan; passes: (readonly GeneratorAirport[])[] } {
+  const pool = folderSceneryPool(allAirports, request.folderScenery);
   const aircraft = AircraftClasses[request.aircraftClass];
   const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
   const departure = byIdent.get(request.departure.toUpperCase());
@@ -167,9 +175,10 @@ function planOf(
         greatCircleDistanceNm(area, airport) <= request.within.radiusNm) &&
       (surfaces === undefined ||
         airport.runways.some((runway) => surfaces.includes(runway.surface))) &&
-      (request.sceneryOnly !== true || airport.installedScenery),
+      sceneryAllows(airport, request.sceneryOnly === true, request.folderScenery),
   );
-  const alternatePool = usable.filter((airport) => reach(airport, aircraft.diversionNm));
+  const inXPlane = airportsInXPlane(usable);
+  const alternatePool = inXPlane.filter((airport) => reach(airport, aircraft.diversionNm));
 
   const basePlan: BasePlan = {
     request: hub ? { ...request, stops, spokeStops } : withoutSpokeStops({ ...request, stops }),
@@ -183,7 +192,7 @@ function planOf(
     departure,
     destination,
     alternatePool: avoidHubs ? alternatePool.filter((airport) => !isHub(airport)) : alternatePool,
-    customsPool: usable,
+    customsPool: inXPlane,
   };
   const passes = avoidHubs ? [regional.filter((airport) => !isHub(airport)), regional] : [regional];
   return { basePlan, passes };
@@ -415,20 +424,21 @@ function walkSegment(
       choices.push({ airport, leg });
     }
     const firstWeight = stop === 0 ? segment.firstStopWeight : undefined;
+    const weight = ({ airport, leg }: (typeof choices)[number]): number =>
+      (ChoiceWeight.floor + Math.max(0, 1 - Math.abs(leg - middle) / halfRange)) *
+      (airport.installedScenery
+        ? ChoiceWeight.installedScenery
+        : airport.gateway3d === true
+          ? ChoiceWeight.gateway3d
+          : 1) *
+      (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1) *
+      (pending.length === 0
+        ? 1
+        : 1 + MustPassSteer.weight * mustPassPull(current, airport, pending, legMax)) *
+      (firstWeight === undefined ? 1 : firstWeight(airport));
     const pick = weightedPick(
       choices,
-      ({ airport, leg }) =>
-        (ChoiceWeight.floor + Math.max(0, 1 - Math.abs(leg - middle) / halfRange)) *
-        (airport.installedScenery
-          ? ChoiceWeight.installedScenery
-          : airport.gateway3d === true
-            ? ChoiceWeight.gateway3d
-            : 1) *
-        (preferred.has(airport.ident) ? ChoiceWeight.preferred : 1) *
-        (pending.length === 0
-          ? 1
-          : 1 + MustPassSteer.weight * mustPassPull(current, airport, pending, legMax)) *
-        (firstWeight === undefined ? 1 : firstWeight(airport)),
+      folderWeights(choices, (choice) => choice.airport, weight),
       random,
     );
     if (pick === undefined) return undefined;

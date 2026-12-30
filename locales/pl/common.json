@@ -76,7 +76,8 @@
     "addToTour": "Dodaj do otwartej trasy",
     "removeFromTour": "Usuń z otwartej trasy",
     "departFromHere": "Wystartuj stąd",
-    "hamburgerFromHere": "Hamburger za 100 $ stąd"
+    "hamburgerFromHere": "Hamburger za 100 $ stąd",
+    "legendToInstall": "Sceneria do zainstalowania"
   },
   "airports": {
     "title": "Baza danych lotnisk",
@@ -120,7 +121,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Tylko czynne",
     "installedOnly": "Zainstalowana własna sceneria",
-    "scheduledOnly": "Połączenia liniowe"
+    "scheduledOnly": "Połączenia liniowe",
+    "toInstall": "sceneria pobrana, niezainstalowana",
+    "toInstallPacks": "Sceneria pobrana, niezainstalowana: {{packs}}",
+    "notInXPlane": "nie ma go w X-Plane do czasu instalacji scenerii",
+    "toInstallOnly": "Sceneria do zainstalowania"
   },
   "units": {
     "feet": "ft",
@@ -879,7 +884,11 @@
     "no-navdata": "Nie znaleziono danych nawigacyjnych X-Plane (earth_awy.dat, CIFP): ustaw folder X-Plane w Ustawieniach.",
     "no-airline-routes": "Otwarte dane nie mają połączeń tej linii: żaden jej lot nie został jeszcze zapisany. Wybierz inną linię albo podaj jej połączenia sam w „Własnych połączeniach” pod listą.",
     "no-schedules": "Te pliki nie zawierają rozkładów: wybierz archiwum Random Flight Database (Random Flight Database.zip) lub jego Database.db albo folder z listami lotów OpenSky (flightlist_….csv.gz).",
-    "active-flight": "W X-Plane trwa lot. Najpierw go zakończ albo potwierdź, że ma się skończyć."
+    "active-flight": "W X-Plane trwa lot. Najpierw go zakończ albo potwierdź, że ma się skończyć.",
+    "airport-not-installed": "X-Plane nie ma jeszcze lotniska odlotu: najpierw zainstaluj jego scenerię. Trasa podaje, który to pakiet.",
+    "not-a-folder": "Nie ma takiego folderu.",
+    "folder-already-chosen": "Ten folder jest już wybrany albo pokrywa się z wybranym.",
+    "unknown-folder": "Tego folderu nie ma już na liście."
   },
   "testTours": {
     "alaska": "Pętla krótkich etapów z Merrill Field w Anchorage, lekkim samolotem tłokowym w połowie stycznia. Lotniska są daleko od siebie, wiele ma pasy żwirowe, a niektóre etapy nie mają lotniska zapasowego w zasięgu: sprawdzaj paliwo przed każdym etapem. Światło dzienne trwa tylko około sześciu godzin, więc zaczynaj każdy etap wcześnie.",
@@ -2433,5 +2442,42 @@
     "kindPub": "pub",
     "kindBiergarten": "ogródek piwny",
     "kindFoodCourt": "strefa gastronomiczna"
+  },
+  "folders": {
+    "title": "Pobrane scenerie",
+    "hint": "Foldery ze sceneriami pobranymi, ale niezainstalowanymi. Aplikacja tylko odczytuje, jakie są w nich lotniska; niczego nie zmienia ani nie instaluje. Trasy wybierają te lotniska chętniej i podają, które scenerie zainstalować przed lotem.",
+    "path": "Folder z pobranymi sceneriami",
+    "add": "Dodaj",
+    "found": "Lotniska: {{airports, number}} · pakiety i archiwa: {{files, number}} · odczyt: {{date}}",
+    "notScanned": "Jeszcze nieodczytany.",
+    "missing": "Folderu teraz nie ma, może dysk nie jest podłączony. Wcześniejszy odczyt został zachowany.",
+    "reading": "Odczyt pakietów: {{done, number}} z {{total, number}}…",
+    "starting": "Szukanie pakietów…",
+    "scan": "Odczytaj ponownie",
+    "remove": "Usuń z listy",
+    "airports": "Znalezione lotniska ({{total, number}})",
+    "problems": "Nie udało się odczytać ({{total, number}})",
+    "withoutAirports": "Bez lotniska ({{total, number}})",
+    "installed": "już zainstalowana",
+    "oneOf": "jeden z: {{packs}}",
+    "installFirst": "Scenerie do zainstalowania przed lotem: {{idents}}",
+    "plansNotLoad": "X-Plane nie wczyta planów z {{idents}}, dopóki ich sceneria nie zostanie zainstalowana.",
+    "arrivalMissing": "X-Plane nie ma jeszcze {{idents}}: zainstaluj scenerię, zanim tam polecisz.",
+    "choice": "Pobrane scenerie",
+    "choiceHint": "Lotniska, których sceneria leży w folderach wybranych w ustawieniach i nie jest jeszcze zainstalowana. „Tylko one” razem z „tylko zainstalowana sceneria” dopuszcza oba rodzaje.",
+    "choicePrefer": "Preferuj te lotniska",
+    "choiceOnly": "Tylko one",
+    "choiceIgnore": "Pomijaj je",
+    "problem": {
+      "encrypted": "archiwum z hasłem",
+      "broken": "uszkodzone lub niepełne",
+      "no-tool": "żaden program na tym komputerze nie czyta tego formatu: zainstaluj WinRAR lub 7-Zip",
+      "unsupported": "instalator lub format, którego nie da się odczytać",
+      "too-large": "plik lotnisk jest za duży",
+      "timeout": "odczyt trwał zbyt długo",
+      "missing-volume": "brakuje pierwszej części archiwum",
+      "nested": "zawiera inne archiwa: najpierw je rozpakuj",
+      "unreadable": "nie udało się otworzyć"
+    }
   }
 }

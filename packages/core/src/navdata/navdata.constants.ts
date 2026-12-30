@@ -15,6 +15,8 @@ export const NavdataFiles = {
   navaids: 'earth_nav.dat',
   fixes: 'earth_fix.dat',
   airways: 'earth_awy.dat',
+  /** Every airport the FMS knows, one per line, its code first. */
+  airports: 'earth_aptmeta.dat',
   /** One file per airport: `CIFP/<ICAO>.dat`. */
   procedureFolder: 'CIFP',
   procedureExtension: '.dat',

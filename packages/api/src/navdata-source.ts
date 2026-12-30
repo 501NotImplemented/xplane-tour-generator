@@ -28,6 +28,8 @@ export interface NavdataSource {
    * in the background); undefined until then or without navdata.
    */
   approachAirports(): ReadonlySet<string> | undefined;
+  /** The codes X-Plane's FMS knows airports by; undefined without navdata. */
+  loadAirportCodes(): Promise<ReadonlySet<string> | undefined>;
 }
 
 /**

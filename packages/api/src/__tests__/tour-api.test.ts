@@ -1,7 +1,7 @@
 import { AircraftProfileLibrary } from '../aircraft-profile-library';
 import { afterEach, describe, expect, it } from 'vitest';
 import { strFromU8, strToU8, unzipSync } from 'fflate';
-import { mkdir, mkdtemp, readdir, readFile, rm, utimes, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, utimes, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {
@@ -842,9 +842,19 @@ describe('tour API', () => {
     );
     const result = await api.exportFms({ id: tour.id, folder });
     expect(result.files).toHaveLength(tour.legs.length);
-    expect((await readdir(folder))[0]).toMatch(/^grid-loop-01-G55-G\d\d\.fms$/);
-    const first = await readFile(present(result.files[0]), 'utf8');
+    const own = present(result.files[0]);
+    expect(path.basename(own)).toMatch(/^G55-G\d\d\.fms$/);
+    const first = await readFile(own, 'utf8');
     expect(first).toContain('ADEP G55');
+    // Again: the same files, whatever cycle they were written in.
+    await writeFile(own, first.replace(/^CYCLE .*$/m, 'CYCLE 2401'));
+    expect((await api.exportFms({ id: tour.id, folder })).files).toEqual(result.files);
+    expect(await readFile(own, 'utf8')).toBe(first);
+    // Somebody else's plan of that name stays.
+    await writeFile(own, 'mine');
+    const again = await api.exportFms({ id: tour.id, folder });
+    expect(again.files[0]).toBe(own.replace(/\.fms$/, '-2.fms'));
+    expect(await readFile(own, 'utf8')).toBe('mine');
     const withoutXPlane = new TourApi({ airports: source, tours: library });
     await expect(withoutXPlane.exportFms({ id: tour.id })).rejects.toMatchObject({
       code: ApiErrorCode.noFmsFolder,
@@ -3047,5 +3057,79 @@ describe('IVAO flight plan of a saved leg', () => {
     await expect(api.ivaoFlightPlan({ id: tour.id, leg: 1 })).rejects.toMatchObject({
       code: ApiErrorCode.noSuchLeg,
     });
+  });
+});
+
+describe('names of waypoints', () => {
+  it('names a point by its place, numbers the others, and keeps the flown legs', async () => {
+    directory = await mkdtemp(path.join(os.tmpdir(), 'xtour-names-'));
+    const library = new TourLibrary(path.join(directory, 'tours'), 'test');
+    const api = new TourApi({
+      airports: source,
+      tours: library,
+      now: () => now,
+      nearbyPlaces: async ({ latitude }) => {
+        if (latitude === 49.7) throw new Error('timeout');
+        return latitude === 49.6 ? [{ name: 'Old Castle', distanceKm: 0.3 }] : [];
+      },
+    });
+    const tour = sampleTour();
+    const [leg] = tour.legs;
+    if (leg === undefined) throw new Error('expected a leg');
+    const point = (latitude: number) => ({
+      ident: 'POI',
+      name: null,
+      latitude,
+      longitude: 8.47,
+      radiusNm: null,
+    });
+    const waypoints = [point(49.5), point(49.6), point(49.7)];
+    await library.create({ ...tour, legs: [{ ...leg, waypoints }] });
+    const result = await api.nameWaypoints({ id: tour.id });
+    expect(result).toMatchObject({ named: 1, numbered: 2, unanswered: 1 });
+    expect(result.tour.legs[0]).toEqual({
+      ...leg,
+      waypoints: [
+        { ...point(49.5), ident: 'POI1' },
+        { ...point(49.6), ident: 'Old-Castle', name: 'Old Castle' },
+        { ...point(49.7), ident: 'POI2' },
+      ],
+    });
+    expect(result.tour.progress).toEqual(tour.progress);
+  });
+
+  it('gives the points of imported plans idents of their own through the tour', async () => {
+    const { api } = await withLibrary();
+    const point = (ident: string, type: string, lat: number, lon: number) =>
+      `<Waypoint><Ident>${ident}</Ident><Type>${type}</Type><Pos Lon="${lon}" Lat="${lat}" Alt="0"/></Waypoint>`;
+    const plan = (points: readonly string[]) =>
+      `<LittleNavmap><Flightplan><Header><FlightplanType>VFR</FlightplanType></Header>` +
+      `<Waypoints>${points.join('')}</Waypoints></Flightplan></LittleNavmap>`;
+    const { tour } = await api.importLnmpln({
+      aircraftClass: AircraftClassId.lightPiston,
+      plans: [
+        {
+          name: 'a.lnmpln',
+          text: plan([
+            point('G55', 'AIRPORT', 49.5, 30),
+            point('POI', 'USER', 49.6, 30.2),
+            point('POI', 'USER', 49.6, 30.4),
+            point('G56', 'AIRPORT', 49.5, 30.6),
+          ]),
+        },
+        {
+          name: 'b.lnmpln',
+          text: plan([
+            point('G56', 'AIRPORT', 49.5, 30.6),
+            point('POI', 'USER', 49.7, 30.5),
+            point('G66', 'AIRPORT', 50, 30.6),
+          ]),
+        },
+      ],
+    });
+    expect(tour.legs.map((leg) => leg.waypoints.map(({ ident }) => ident))).toEqual([
+      ['POI1', 'POI2'],
+      ['POI3'],
+    ]);
   });
 });

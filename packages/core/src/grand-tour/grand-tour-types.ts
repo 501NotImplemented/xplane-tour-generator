@@ -5,6 +5,7 @@
  * ordered stages, and works out the progress from the airports visited.
  */
 import type { AirlineTourStyle } from '../airline/airline-tour';
+import type { FolderScenery } from '../airports/scenery-folder';
 import type { AircraftClassId } from '../generator/generator.constants';
 import type { GrandStageBy, GrandTargetStatus, GrandTourFormat } from './grand-tour.constants';
 
@@ -37,6 +38,13 @@ export interface GrandTourRequest {
   readonly skipVisited: boolean;
   /** Only airports with a custom scenery pack installed. */
   readonly onlyInstalledScenery: boolean;
+  /**
+   * Airports whose scenery waits in a scenery folder. `only`: nothing but
+   * them (with `onlyInstalledScenery`, either kind); `prefer`: the ones
+   * X-Plane does not have yet are targets as well; absent or `ignore`: the
+   * area's airports as X-Plane has them.
+   */
+  readonly folderScenery?: FolderScenery | undefined;
   readonly avoidHubs: boolean;
   readonly allowClosed: boolean;
   readonly allowMilitary: boolean;

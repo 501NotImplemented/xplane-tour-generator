@@ -28,6 +28,7 @@ export const LegendEntries: readonly LegendEntry[] = [
   { label: CommonKey.mapLegendHeliport, fill: MapColor.heliport },
   { label: CommonKey.mapLegendClosed, fill: MapColor.closed },
   { label: CommonKey.mapLegendInstalled, fill: MapColor.land_airport, ring: MapColor.installed },
+  { label: CommonKey.mapLegendToInstall, fill: MapColor.land_airport, ring: MapColor.toInstall },
   { label: CommonKey.mapLegendCluster, fill: MapColor.cluster },
 ];
 

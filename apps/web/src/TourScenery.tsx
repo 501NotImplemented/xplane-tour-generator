@@ -5,8 +5,10 @@
  */
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { CommonKey, TourLimit, type TourScenery } from '@xtour/core';
+import { CommonKey, TourLimit, type AirportDetail, type TourScenery } from '@xtour/core';
 import { airportForFact } from './airport-fact';
+import { useSceneryFolders } from './scenery-folders';
+import { toInstallLines } from './scenery-folders-view';
 import {
   EmptySceneryDraft,
   hasCustomScenery,
@@ -18,18 +20,22 @@ import {
 /** Whether the reader has a custom scenery with the airport; nothing while it is looked up. */
 function InstalledScenery({ ident }: { ident: string }) {
   const { t } = useTranslation();
-  const [installed, setInstalled] = useState<boolean>();
+  const [airport, setAirport] = useState<AirportDetail | null>();
+  const { version } = useSceneryFolders();
   useEffect(() => {
     let live = true;
-    void airportForFact(ident).then((airport) => live && setInstalled(hasCustomScenery(airport)));
+    void airportForFact(ident).then((found) => live && setAirport(found ?? null));
     return () => {
       live = false;
     };
-  }, [ident]);
-  if (installed === undefined) return null;
+  }, [ident, version]);
+  if (airport === undefined) return null;
+  const installed = hasCustomScenery(airport ?? undefined);
+  const waiting = airport === null || installed ? [] : toInstallLines(airport, t);
   return (
     <span className={installed ? 'scenery-installed' : 'scenery-missing'}>
-      {t(installed ? CommonKey.sceneryInstalled : CommonKey.sceneryNotInstalled, { ident })}
+      {waiting[0] ??
+        t(installed ? CommonKey.sceneryInstalled : CommonKey.sceneryNotInstalled, { ident })}
     </span>
   );
 }

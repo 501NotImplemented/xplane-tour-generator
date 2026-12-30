@@ -6,6 +6,7 @@
  * shows comes from the tracker.
  */
 import {
+  type AirportDetail,
   FlightTimeKind,
   RecorderState,
   defaultStart,
@@ -45,6 +46,8 @@ export const XPlaneServiceErrorCode = {
   noStart: 'no-start',
   noAircraft: 'no-aircraft',
   activeFlight: 'active-flight',
+  /** X-Plane does not have the departure until its scenery is installed. */
+  notInstalled: 'airport-not-installed',
 } as const;
 export type XPlaneServiceErrorCode =
   (typeof XPlaneServiceErrorCode)[keyof typeof XPlaneServiceErrorCode];
@@ -78,6 +81,8 @@ export interface XPlaneServiceOptions {
   readonly tours?: { get(id: string): Promise<Tour | undefined> };
   /** Ramps and runways of an airport, from the airport database. */
   readonly airportStarts?: (ident: string) => AirportStarts | undefined;
+  /** An airport as the database has it: whether X-Plane has it, and its packs. */
+  readonly airport?: (ident: string) => AirportDetail | undefined;
   /** The flight recorder: whether a flight is under way. */
   readonly recorder?: () => Pick<RecorderStatus, 'state' | 'current'>;
   /** An airport's ICAO code, for the FMS plan of a field without an ICAO ident. */
@@ -154,12 +159,13 @@ export class XPlaneService {
       command: PluginCommandKind.loadFlightPlan,
       fms: legFms(from, to, leg, this.options.now(), this.options.icaoOf),
     });
-    return { from: from.ident, to: to.ident };
+    return { from: from.ident, to: to.ident, ...this.missing(from, to) };
   }
 
   /** Where the leg's flight can start, the start chosen by default and the aircraft. */
   async legStarts(tourId: string, legIndex: number): Promise<LegStartsResponse> {
-    const { from } = await this.leg(tourId, legIndex);
+    const { from, to } = await this.leg(tourId, legIndex);
+    this.requireInstalled(from);
     const starts = this.starts(from.ident);
     const aircraft = await this.aircraft();
     return {
@@ -167,6 +173,7 @@ export class XPlaneService {
       suggested: defaultStart(starts, aircraft?.maxWeightKg ?? null) ?? null,
       aircraftPath: aircraft?.relativePath ?? null,
       activeFlight: this.activeFlight(),
+      ...this.missing(to),
     };
   }
 
@@ -204,6 +211,7 @@ export class XPlaneService {
    */
   async flyLeg(request: FlyLegRequest): Promise<FlyLegResponse> {
     const { from, to, leg } = await this.leg(request.tourId, request.leg);
+    this.requireInstalled(from);
     if (request.replaceFlight !== true && this.activeFlight() !== null) {
       throw new XPlaneServiceError(
         XPlaneServiceErrorCode.activeFlight,
@@ -271,6 +279,25 @@ export class XPlaneService {
       throw new XPlaneServiceError(XPlaneServiceErrorCode.noSuchLeg, 'The tour has no such leg.');
     }
     return { from, to, leg };
+  }
+
+  /** Those of the stops that only a scenery folder has. */
+  private missing(...stops: readonly TourStop[]): { readonly notInXPlane?: readonly string[] } {
+    const missing = stops
+      .map((stop) => stop.ident)
+      .filter((ident) => this.options.airport?.(ident)?.notInXPlane === true);
+    return missing.length === 0 ? {} : { notInXPlane: missing };
+  }
+
+  /** A flight cannot start at an airport X-Plane does not have: say what to install. */
+  private requireInstalled(stop: TourStop): void {
+    const airport = this.options.airport?.(stop.ident);
+    if (airport?.notInXPlane !== true) return;
+    const packs = airport.sceneryPacks.map((pack) => pack.packName).join(', ');
+    throw new XPlaneServiceError(
+      XPlaneServiceErrorCode.notInstalled,
+      `X-Plane does not have ${stop.ident} yet: install its scenery first (${packs}).`,
+    );
   }
 
   private starts(ident: string): AirportStarts {

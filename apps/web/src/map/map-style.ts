@@ -43,6 +43,7 @@ export const AirportProperty = {
   runway: 'runway',
   closed: 'closed',
   installed: 'installed',
+  toInstall: 'toInstall',
 } as const;
 
 export function baseStyle(baseMap: BaseMap): StyleSpecification {
@@ -124,6 +125,7 @@ const isCluster: ExpressionSpecification = ['has', 'point_count'];
 const isAirport: ExpressionSpecification = ['!', isCluster];
 const runwayMeters: ExpressionSpecification = ['coalesce', ['get', AirportProperty.runway], 0];
 const isInstalled: ExpressionSpecification = ['==', ['get', AirportProperty.installed], true];
+const isToInstall: ExpressionSpecification = ['==', ['get', AirportProperty.toInstall], true];
 
 export function addAirportLayers(map: MapLibreMap, locale: string): void {
   map.addSource(SourceId.airports, {
@@ -199,10 +201,17 @@ export function addAirportLayers(map: MapLibreMap, locale: string): void {
         MapView.runwaySteps.large,
         MapView.airportRadius.large,
       ],
-      'circle-stroke-color': ['case', isInstalled, MapColor.installed, MapColor.stroke],
-      'circle-stroke-width': [
+      'circle-stroke-color': [
         'case',
         isInstalled,
+        MapColor.installed,
+        isToInstall,
+        MapColor.toInstall,
+        MapColor.stroke,
+      ],
+      'circle-stroke-width': [
+        'case',
+        ['any', isInstalled, isToInstall],
         MapView.installedStrokeWidth,
         MapView.airportStrokeWidth,
       ],

@@ -19,6 +19,7 @@ import {
 } from '@xtour/core';
 import { api } from './api-client';
 import { errorText } from './error-text';
+import { InstallFirst } from './InstallFirst';
 import { defaultTourDescription, routeStops, warningLines } from './generator-form';
 import {
   canAddSection,
@@ -248,6 +249,7 @@ export function HybridBuilder({
               </span>
             ))}
           </p>
+          <InstallFirst idents={candidate.airports.map((airport) => airport.ident)} />
           <p>
             <strong>
               {t(CommonKey.generatorHybridResult, {

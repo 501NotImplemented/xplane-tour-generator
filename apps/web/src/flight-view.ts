@@ -16,6 +16,7 @@ import {
   type LegProgress,
   type RecorderStatus,
   type RuleResult,
+  type TourLeg,
 } from '@xtour/core';
 
 const SecondsPerMinute = 60;
@@ -209,3 +210,9 @@ export function ruleText(rule: RuleResult, t: TFunction): string {
   const to = flightClock(segment.toSeconds);
   return `${text} ${t(CommonKey.flightsSegment, { span: from === to ? from : `${from}–${to}` })}`;
 }
+
+/** Whether the flight under way left from where the leg does: the leg is being flown. */
+export const flyingLeg = (
+  status: RecorderStatus | undefined,
+  leg: Pick<TourLeg, 'from'>,
+): boolean => status?.current != null && status.current.departure === leg.from;

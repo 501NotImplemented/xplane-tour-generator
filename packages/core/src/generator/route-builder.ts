@@ -118,9 +118,10 @@ export interface RouteContextOptions {
 /** A context that works variation and alternates out once per airport. */
 /** Custom scenery counts fully, Gateway 3D partly (SceneryValue). */
 export function sceneryValue(
-  airport: Pick<GeneratorAirport, 'installedScenery' | 'gateway3d'>,
+  airport: Pick<GeneratorAirport, 'installedScenery' | 'gateway3d' | 'sceneryFolder'>,
 ): number {
   if (airport.installedScenery) return SceneryValue.installed;
+  if (airport.sceneryFolder === true) return SceneryValue.folder;
   return airport.gateway3d === true ? SceneryValue.gateway3d : SceneryValue.none;
 }
 
@@ -261,9 +262,9 @@ export function buildRoute(
   );
   for (const airport of unique) {
     if (airport.notInXPlane === true) {
-      // Nothing else is known of it: its runways come with its scenery.
       warnings.push({ code: WarningCode.notInXPlane, ident: airport.ident });
-      continue;
+      // Nothing else is known of it, unless a scenery folder has its pack.
+      if (airport.runways.length === 0) continue;
     }
     if (
       context.avoidHubs &&

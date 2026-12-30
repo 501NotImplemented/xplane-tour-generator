@@ -9,6 +9,7 @@ import { mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import {
+  FolderScenery,
   AircraftClassId,
   GeneratorLimit,
   RouteTopology,
@@ -47,6 +48,7 @@ export const SeriesSchema = z.object({
     departures: z.array(Ident).max(SeriesLimit.maxDepartures),
     stopSurface: enumOf(StopSurface).exactOptional(),
     sceneryOnly: z.boolean(),
+    folderScenery: enumOf(FolderScenery).exactOptional(),
     clearCustoms: z.boolean().exactOptional(),
     distinctStops: z.boolean(),
     skipVisited: z.boolean(),

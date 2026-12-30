@@ -20,11 +20,14 @@ Every airport the app knows, to search and to see on the map.
 - **Search** by ICAO, IATA or name, and filter by kind (airport, seaplane
   base, heliport), surface (paved, unpaved, water), the longest runway
   (in feet or metres), country, **Open only**, **Custom scenery
-  installed** and **Airline service**.
+  installed**, **Scenery to install** (once you have a folder of
+  [downloaded scenery](settings.md#files)) and **Airline service**.
 - Click an airport to show it on the map. Its card has the name, the
-  city, the longest runway and whether its scenery is installed, with
+  city, the longest runway and whether its scenery is installed, or
+  downloaded and in which pack, with
   **Depart from here** and **$100 hamburger from here** to start planning
   from it.
 
-The map's **Legend** tells the kinds of airport apart; a number in a
+The map's **Legend** tells the kinds of airport apart (a yellow ring:
+scenery to install); a number in a
 circle is a group of airports that opens as you zoom in.

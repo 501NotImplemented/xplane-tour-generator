@@ -11,10 +11,15 @@
  * airports; every figure of the edited route is worked out here again.
  */
 import { randomUUID } from 'node:crypto';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { strToU8, zipSync } from 'fflate';
 import {
+  airportsInXPlane,
+  FolderScenery,
+  needsInstall,
+  type SceneryFolderReport,
+  type SceneryToInstall,
   matchLogbook,
   planFolderGroups,
   type LogbookEntry,
@@ -102,6 +107,8 @@ import {
   tourFromCandidate,
   tourLnmpln,
   airportFmsCode,
+  fmsPlanName,
+  sameFmsPlan,
   legVia,
   type RouteStrip,
   parsePlanFile,
@@ -124,7 +131,12 @@ import {
   hamburgerRequest,
   type SurpriseRequest,
   type ScoreWeights,
+  isUnnamedWaypoint,
+  namedWaypoints,
   planWaypoints,
+  uniqueWaypoints,
+  waypointKey,
+  type NearbyPlace,
   defaultRules,
   FlightRules,
   ivaoFlightPlan,
@@ -446,6 +458,11 @@ export interface TourApiOptions {
    * leg's waypoints in an IVAO plan; absent or unanswered: coordinates.
    */
   readonly nearestSettlement?: (point: GeoPoint) => Promise<string | undefined>;
+  /**
+   * Named places at a point (Wikidata, on request), nearest first, to call
+   * unnamed waypoints by; it fails without an answer. Absent: not offered.
+   */
+  readonly nearbyPlaces?: (point: GeoPoint) => Promise<readonly NearbyPlace[]>;
   /** Places to eat near a field (OpenStreetMap via Overpass, on request); absent: not offered. */
   readonly fieldFood?: (
     field: GeoPoint & { readonly ident: string },
@@ -533,7 +550,11 @@ export interface GetAirportResult extends WithProvenance {
   readonly airport: AirportDetail;
 }
 
-export type GenerateCandidatesResult = GeneratorResult & WithProvenance;
+export type GenerateCandidatesResult = GeneratorResult &
+  WithProvenance & {
+    /** Scenery of the routes' airports that waits in a scenery folder, not installed. */
+    readonly sceneryToInstall?: readonly SceneryToInstall[];
+  };
 
 export interface GetAlternatesResult extends WithProvenance {
   readonly ident: string;
@@ -718,6 +739,12 @@ export interface FlyInResult {
 
 export interface TourResult {
   readonly tour: Tour;
+  /** getTour: scenery in a scenery folder to install before flying the tour. */
+  readonly sceneryToInstall?: readonly SceneryToInstall[];
+}
+
+export interface SceneryFoldersResult {
+  readonly folders: readonly SceneryFolderReport[];
 }
 
 export interface EditTourResult extends TourResult {
@@ -750,6 +777,34 @@ export type ImportedPlans = Omit<ImportLnmplnInput, 'plans' | 'splitAtAirports'>
   /** An aircraft profile's runway needs and speeds, for the times and runway checks. */
   readonly performance?: TourAircraftPerformance | undefined;
 };
+
+/**
+ * Where a plan goes in a folder: its name, or the first number after it
+ * (-2, -3…) that is free or holds the same plan already.
+ */
+async function fmsPlanFile(folder: string, name: string, content: string): Promise<string> {
+  const { name: base, ext } = path.parse(name);
+  for (let number = 1; ; number += 1) {
+    const file = path.join(folder, number === 1 ? name : `${base}-${number}${ext}`);
+    try {
+      if (sameFmsPlan(await readFile(file, 'utf8'), content)) return file;
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') return file;
+      throw error;
+    }
+  }
+}
+
+/** Wikidata answers a few questions at a time. */
+const PlaceLookupsAtOnce = 3;
+
+export interface NameWaypointsResult extends TourResult {
+  /** Points called by a place now. */
+  readonly named: number;
+  /** Points with a number only. */
+  readonly numbered: number;
+  readonly unanswered: number;
+}
 
 export interface ImportPlansResult {
   readonly tour: Tour;
@@ -866,6 +921,11 @@ function stageBriefing(
 export interface ExportFmsResult {
   readonly folder: string;
   readonly files: readonly string[];
+  /**
+   * Airports of the plans that X-Plane does not have: it cannot load such a
+   * leg's plan until their scenery is installed.
+   */
+  readonly notInXPlane?: readonly string[];
 }
 
 export const ImportWarningCode = {
@@ -1016,7 +1076,7 @@ export class TourApi {
       this.routePool(given.aircraftClass, [given.departure]),
       this.options.sights?.(),
     );
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   /**
@@ -1043,7 +1103,7 @@ export class TourApi {
       this.routePool(request.aircraftClass, [request.departure]),
       this.options.sights?.(),
     );
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   generateCandidates(input: GenerateCandidatesInput): GenerateCandidatesResult {
@@ -1074,7 +1134,7 @@ export class TourApi {
         result = generateRoutes(request, pool, this.options.sights?.());
       }
     }
-    return { ...result, provenance: this.calculated() };
+    return this.withSceneryToInstall(result);
   }
 
   /** The test presets: requests of the built-in test tours, to start from or adapt. */
@@ -1573,6 +1633,35 @@ export class TourApi {
     return { tour };
   }
 
+  /** The airports X-Plane has: not those that only a scenery folder has. */
+  private xplanePool(): readonly GeneratorAirport[] {
+    return airportsInXPlane(this.options.airports.generatorPool());
+  }
+
+  /** The pilot's scenery folders, as last read (docs/features/scenery-folders.md). */
+  sceneryFolders(): SceneryFoldersResult {
+    return { folders: this.options.airports.sceneryFolders?.() ?? [] };
+  }
+
+  /** What to install before flying to these airports. */
+  sceneryToInstall(idents: readonly string[]): SceneryToInstall[] {
+    return this.options.airports.sceneryToInstall?.(idents) ?? [];
+  }
+
+  /** The routes, with the scenery their airports wait for. */
+  private withSceneryToInstall(result: GeneratorResult): GenerateCandidatesResult {
+    const waiting = this.sceneryToInstall(
+      result.candidates.flatMap((candidate) =>
+        candidate.airports.filter(needsInstall).map((airport) => airport.ident),
+      ),
+    );
+    return {
+      ...result,
+      ...(waiting.length === 0 ? {} : { sceneryToInstall: waiting }),
+      provenance: this.calculated(),
+    };
+  }
+
   /** The airports a route may use: IFR classes need an instrument approach (section 22). */
   private routePool(
     classId: SurpriseRequest['aircraftClass'],
@@ -1605,7 +1694,9 @@ export class TourApi {
   }
 
   async getTour(input: TourIdInput): Promise<TourResult> {
-    return { tour: await this.tour(input.id) };
+    const tour = await this.tour(input.id);
+    const waiting = this.sceneryToInstall(tour.stops.map((stop) => stop.ident));
+    return { tour, ...(waiting.length === 0 ? {} : { sceneryToInstall: waiting }) };
   }
 
   /**
@@ -1647,6 +1738,66 @@ export class TourApi {
       throw new ApiError(ApiErrorCode.noSuchLeg, `The tour has no leg ${input.leg + 1}.`);
     }
     return { plan, link: ivaoFlightPlanLink(plan) };
+  }
+
+  /**
+   * Names a tour's unnamed waypoints ("POI", "WP3"): by the bay, lake,
+   * castle or village within 1 NM (Wikidata), else by a number of their
+   * own, POI1, POI2… Only idents and names change, so results, times and
+   * distances stay. `unanswered`: points Wikidata gave no answer for; they
+   * are numbered, and asking again may name them.
+   */
+  async nameWaypoints(input: TourIdInput): Promise<NameWaypointsResult> {
+    const lookup = this.options.nearbyPlaces;
+    if (lookup === undefined) {
+      throw new ApiError(ApiErrorCode.notFound, 'No lookup of place names is set up.');
+    }
+    const before = await this.tour(input.id);
+    const points = [
+      ...new Map(
+        before.legs
+          .flatMap((leg) => leg.waypoints)
+          .filter(isUnnamedWaypoint)
+          .map((point) => [waypointKey(point), point]),
+      ),
+    ];
+    const places = new Map<string, readonly NearbyPlace[]>();
+    let unanswered = 0;
+    const queue = points.values();
+    const ask = async (): Promise<void> => {
+      for (let next = queue.next(); next.done !== true; next = queue.next()) {
+        const [key, point] = next.value;
+        try {
+          places.set(key, await lookup(point));
+        } catch {
+          unanswered += 1;
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: PlaceLookupsAtOnce }, ask));
+    const tour = await this.change(input.id, (current) => {
+      const paths = namedWaypoints(
+        current.legs.map((leg) => leg.waypoints),
+        places,
+      );
+      return {
+        ...current,
+        legs: current.legs.map((leg, index) => ({ ...leg, waypoints: paths[index] ?? [] })),
+        updatedAt: this.now().toISOString(),
+      };
+    });
+    const left = new Set(
+      tour.legs
+        .flatMap((leg) => leg.waypoints)
+        .filter(isUnnamedWaypoint)
+        .map(waypointKey),
+    );
+    return {
+      tour,
+      named: points.filter(([key]) => !left.has(key)).length,
+      numbered: left.size,
+      unanswered,
+    };
   }
 
   async copyTour(input: CopyTourInput): Promise<TourResult> {
@@ -1920,7 +2071,12 @@ export class TourApi {
     return { id: input.id, movedToTrash: true };
   }
 
-  /** One FMS plan per leg into X-Plane's `Output/FMS plans` (or `folder`). */
+  /**
+   * One FMS plan per leg into X-Plane's `Output/FMS plans` (or `folder`),
+   * named by its airports (UKKK-LBBG.fms). Every tour and the pilot's own
+   * plans share the folder: another plan of that name stays, and this one
+   * becomes UKKK-LBBG-2.fms.
+   */
   async exportFms(input: TourIdInput & { readonly folder?: string }): Promise<ExportFmsResult> {
     const tour = await this.tour(input.id);
     const folder = input.folder ?? this.options.fmsFolder?.();
@@ -1932,13 +2088,14 @@ export class TourApi {
     }
     await mkdir(folder, { recursive: true });
     const files: string[] = [];
-    // FMS files are made from the tour each time: writing one again is safe.
-    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), this.icaoOf)) {
-      const file = path.join(folder, plan.name);
+    const icaoOf = await this.icaoCodes();
+    for (const plan of tourFms(tour, fileSlug(tour.name), this.now(), icaoOf)) {
+      const file = await fmsPlanFile(folder, fmsPlanName(plan), plan.content);
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
     }
-    return { folder, files };
+    const missing = this.missingInXPlane(tour);
+    return { folder, files, ...(missing.length === 0 ? {} : { notInXPlane: missing }) };
   }
 
   /**
@@ -1956,7 +2113,8 @@ export class TourApi {
       await writeFile(file, plan.content, 'utf8');
       files.push(file);
     }
-    return { folder, files };
+    const missing = this.missingInXPlane(tour);
+    return { folder, files, ...(missing.length === 0 ? {} : { notInXPlane: missing }) };
   }
 
   /** Writes one leg's Little Navmap plan and opens it in Little Navmap. */
@@ -2268,6 +2426,8 @@ export class TourApi {
       input.performance === undefined
         ? skeleton
         : { ...skeleton, aircraft: { ...skeleton.aircraft, performance: input.performance } };
+    // Other planners call every sight "POI": each gets an ident of its own.
+    const paths = uniqueWaypoints(route.slice(1).map((_, index) => waypoints.get(index) ?? []));
     const routed = this.reroute(aircraftSkeleton, route, {
       added: route,
       paths: route.slice(1).map((_, index) => waypoints.get(index)),
@@ -2278,7 +2438,7 @@ export class TourApi {
       version: TourFormat.firstVersion,
       legs: routed.legs.map((leg, index) => ({
         ...leg,
-        waypoints: waypoints.get(index) ?? [],
+        waypoints: paths[index] ?? [],
         ...(input.positioningGaps === true && added.has(index) ? { positioning: true } : {}),
       })),
       ...(input.description === undefined || input.description === ''
@@ -2511,7 +2671,7 @@ export class TourApi {
     }
     const plan = planCyclingEdition(
       edition,
-      this.options.airports.generatorPool(),
+      this.xplanePool(),
       AircraftClasses[input.aircraftClass],
       { stages: input.stages, landings: input.landings },
     );
@@ -3681,9 +3841,7 @@ export class TourApi {
   ): AirlineNetworkResult {
     const pairs = airlinePairs(kept.flights);
     const hubs = airlineHubs(pairs);
-    const pool = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const pool = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const routes = airlineRoutes(pairs, {
       airport: (ident) => pool.get(ident),
       aircraft:
@@ -3864,7 +4022,7 @@ export class TourApi {
   }): AirlineTourPlan {
     if (options.aircraftClass === undefined) return this.planAirlineFleet(options);
     const { routes, partLegs, start } = options;
-    const pool = this.options.airports.generatorPool();
+    const pool = this.xplanePool();
     const byIdent = new Map(pool.map((airport) => [airport.ident, airport]));
     const aircraft = AircraftClasses[options.aircraftClass];
     const airport = (ident: string) => byIdent.get(ident);
@@ -3910,9 +4068,7 @@ export class TourApi {
     readonly start: string | undefined;
     readonly style: AirlineTourStyle;
   }): AirlineTourPlan {
-    const byIdent = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const byIdent = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const groups = new Map<AircraftClassId, (readonly [string, string])[]>();
     for (const [index, route] of options.routes.entries()) {
       const [from, to] = route;
@@ -3983,9 +4139,7 @@ export class TourApi {
    */
   private async fleetClassesOf(input: AirlineTourInput): Promise<AircraftClassId[] | undefined> {
     if (input.aircraftClass !== undefined) return undefined;
-    const pool = new Map(
-      this.options.airports.generatorPool().map((airport) => [airport.ident, airport]),
-    );
+    const pool = new Map(this.xplanePool().map((airport) => [airport.ident, airport]));
     const historicCode = tourSources(input).historic;
     const kept =
       historicCode === undefined ? undefined : await this.airlines().historicRoutes(historicCode);
@@ -4900,6 +5054,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return {
       ...given,
       name: cleanText(given.name),
+      folderScenery: given.folderScenery ?? FolderScenery.prefer,
       ...(given.base === undefined ? {} : { base: given.base.toUpperCase() }),
       departures: given.departures.map((ident) => ident.toUpperCase()),
       seed:
@@ -5112,7 +5267,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   /** What to fix or look at before the tour is shared (plan, section 13). */
   async checkTour(input: TourIdInput): Promise<CheckTourResult> {
     const tour = await this.tour(input.id);
-    const known = new Set(this.options.airports.generatorPool().map((airport) => airport.ident));
+    const known = new Set(this.xplanePool().map((airport) => airport.ident));
     return {
       id: tour.id,
       findings: checkTour(tour, {
@@ -5136,7 +5291,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       bytes: writePackage(tour, {
         now,
         cycleAt: now,
-        icaoOf: this.icaoOf,
+        icaoOf: await this.icaoCodes(),
         highestGround,
         ...(tour.cover
           ? await this.library()
@@ -5181,7 +5336,7 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
       if (airport.name !== stop.name) {
         warnings.push({ code: ImportWarningCode.airportRenamed, ident: stop.ident });
       }
-      if (!airport.installedScenery && !airport.gateway3d) {
+      if (!airport.installedScenery && !airport.gateway3d && airport.sceneryFolder !== true) {
         warnings.push({ code: ImportWarningCode.noScenery, ident: stop.ident });
       }
     }
@@ -5356,6 +5511,9 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     // an airport elsewhere.
     const own = new Map(options.notInXPlane ?? []);
     for (const stop of tour.stops) {
+      const known = byIdent.get(stop.ident);
+      // Back in the database (its scenery is in a folder, or installed): that one.
+      if (known !== undefined && greatCircleDistanceNm(stop, known) <= SameIdentNm) continue;
       if (stop.notInXPlane === true && !own.has(stop.ident)) {
         own.set(stop.ident, airportNotInXPlane(stop));
       }
@@ -5411,9 +5569,11 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
     return options.keepVersion === true ? { ...rerouted, version: tour.version } : rerouted;
   }
 
-  /** An airport's ICAO code from apt.dat, for the FMS plans (XPA000B is PAUT). */
-  private readonly icaoOf: IcaoCodeOf = (ident) =>
-    airportFmsCode(this.options.airports.airport(ident));
+  /** The code X-Plane's FMS knows an airport by, for the FMS plans (XPA000B is PAUT). */
+  private async icaoCodes(): Promise<IcaoCodeOf> {
+    const known = await this.options.navdata?.loadAirportCodes();
+    return (ident) => airportFmsCode(this.options.airports.airport(ident), known);
+  }
 
   /**
    * The highest ground under each leg, feet; undefined where it is not
@@ -5491,7 +5651,53 @@ ${ferryBriefingMarkdown(result, result.briefing, say, unit)}`,
   private async tour(id: string): Promise<Tour> {
     const tour = await this.library().get(id);
     if (tour === undefined) throw this.noSuchTour(id);
-    return tour;
+    return this.withInstalledFields(tour);
+  }
+
+  /** The airport of that ident where the stop is, not a namesake elsewhere. */
+  private airportAt(stop: Pick<TourStop, 'ident' | 'latitude' | 'longitude'>) {
+    const airport = this.options.airports.airport(stop.ident);
+    return airport !== undefined && greatCircleDistanceNm(stop, airport) <= SameIdentNm
+      ? airport
+      : undefined;
+  }
+
+  /**
+   * A stop saved as "not in X-Plane" loses the mark, and its warning, once
+   * X-Plane has the airport: the pilot has installed the scenery since.
+   */
+  private withInstalledFields(tour: Tour): Tour {
+    const installed = new Set(
+      tour.stops
+        .filter((stop) => {
+          if (stop.notInXPlane !== true) return false;
+          const airport = this.airportAt(stop);
+          return airport !== undefined && airport.notInXPlane !== true;
+        })
+        .map((stop) => stop.ident),
+    );
+    if (installed.size === 0) return tour;
+    return {
+      ...tour,
+      stops: tour.stops.map((stop) => {
+        if (!installed.has(stop.ident)) return stop;
+        const found: { -readonly [Key in keyof TourStop]: TourStop[Key] } = { ...stop };
+        delete found.notInXPlane;
+        return found;
+      }),
+      warnings: tour.warnings.filter(
+        (warning) =>
+          warning.code !== WarningCode.notInXPlane || !installed.has(warning.ident ?? ''),
+      ),
+    };
+  }
+
+  /** The tour's airports that X-Plane does not have now, in the order flown. */
+  private missingInXPlane(tour: Tour): string[] {
+    const missing = tour.stops.filter(
+      (stop) => stop.notInXPlane === true || this.airportAt(stop)?.notInXPlane === true,
+    );
+    return [...new Set(missing.map((stop) => stop.ident))];
   }
 
   /** Changes the tour as it is on disk now (`TourLibrary.modify`); the new tour. */
@@ -5670,6 +5876,7 @@ function grandTourRequest(input: GrandTourRequestInput): GrandTourRequest {
     ...(input.stageHours === undefined ? {} : { stageHours: input.stageHours }),
     skipVisited: input.skipVisited,
     onlyInstalledScenery: input.onlyInstalledScenery,
+    folderScenery: input.folderScenery ?? FolderScenery.prefer,
     avoidHubs: input.avoidHubs ?? AircraftClasses[input.aircraftClass].avoidHubs,
     allowClosed: input.allowClosed,
     allowMilitary: input.allowMilitary,

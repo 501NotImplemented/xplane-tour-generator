@@ -7,7 +7,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CommonKey, legResults, openLegs, type RecorderStatus, type Tour } from '@xtour/core';
 import { api } from './api-client';
-import { currentFlightText } from './flight-view';
+import { currentFlightText, flyingLeg } from './flight-view';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import type { DrawnRoute } from './map/route-layers';
 import { alternatesText, formatCourse, formatDuration } from './route-description';
@@ -127,7 +127,7 @@ export function FlyingPanel({
             </div>
           </dl>
           <p className="muted">{alternatesText(next, t)}</p>
-          {canStartFlights && (
+          {canStartFlights && !flyingLeg(recorder, next) && (
             <button
               type="button"
               className="primary"

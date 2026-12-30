@@ -32,6 +32,10 @@ export interface AirportSummary {
   readonly installedScenery: boolean;
   /** X-Plane ships it with 3D scenery from the Scenery Gateway (apt.dat `gui_label 3D`). */
   readonly gateway3d: boolean;
+  /** A pack in one of the pilot's scenery folders has it (it may be installed as well). */
+  readonly sceneryFolder?: true;
+  /** Only a scenery folder has it: X-Plane does not, until the pack is installed. */
+  readonly notInXPlane?: true;
 }
 
 export interface RunwayDetail {
@@ -62,8 +66,16 @@ export interface AirportDetail extends AirportSummary {
   /** ISO 3166-2 region, e.g. UA-30, from OurAirports. */
   readonly isoRegion: string | null;
   readonly wikipediaLink: string | null;
-  /** Every source that has this airport, the one X-Plane uses first. */
-  readonly sceneryPacks: readonly { readonly packName: string; readonly kind: string }[];
+  /**
+   * Every source that has this airport, the one X-Plane uses first: kind
+   * global, custom (installed), or available (in a scenery folder, not
+   * installed; `file` is the archive or folder it is in).
+   */
+  readonly sceneryPacks: readonly {
+    readonly packName: string;
+    readonly kind: string;
+    readonly file?: string;
+  }[];
 }
 
 /** A few sentences about an airport or the place it serves, from Wikipedia. */

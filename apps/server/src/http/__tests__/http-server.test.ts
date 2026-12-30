@@ -74,6 +74,7 @@ async function createServer(extra: Partial<Parameters<typeof createHttpServer>[0
       refusal: null,
     }),
     airports: {
+      sceneryToInstall: () => [],
       search: (query, filters = {}) => {
         searches.push({ query, filters });
         return query === 'zhul' ? [zhuliany] : [];
@@ -226,6 +227,28 @@ describe('HTTP server', () => {
       headers: { ...headers, [ApiHeader.sessionToken]: token },
     });
     expect(windowRequests()).toBe(1);
+    await server.close();
+  });
+
+  it('opens web pages, and nothing else, in the default browser', async () => {
+    const opened: string[] = [];
+    const { server } = await createServer({ openLink: (url) => opened.push(url) });
+    const post = (
+      url: string,
+      extra: Record<string, string> = { [ApiHeader.sessionToken]: token },
+    ) =>
+      server.inject({
+        method: 'POST',
+        url: ApiPath.openLink,
+        headers: { ...headers, ...extra },
+        payload: { url },
+      });
+    const link = 'https://fpl.ivao.aero/flight-plans/create?flightPlan=eyJ9%3D';
+    expect((await post(link)).statusCode).toBe(204);
+    for (const refused of ['file:///C:/Windows/notepad.exe', 'ms-settings:', 'C:\\a.exe', '--x'])
+      expect((await post(refused)).statusCode).toBe(400);
+    expect((await post(link, {})).statusCode).toBe(403);
+    expect(opened).toEqual([link]);
     await server.close();
   });
 

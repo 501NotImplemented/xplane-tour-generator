@@ -14,6 +14,7 @@ import {
   FerryLimit,
   MustPassLimit,
   CoverFormat,
+  FolderScenery,
   GeneratorLimit,
   GrandStageBy,
   AirlineTourDefaultPartLegs,
@@ -107,6 +108,10 @@ export const SearchAirportsInput = z.object({
     .describe('OurAirports types'),
   openOnly: z.boolean().optional(),
   installedOnly: z.boolean().optional().describe('Only airports with custom scenery installed'),
+  toInstallOnly: z
+    .boolean()
+    .optional()
+    .describe('Only airports whose scenery waits in a scenery folder, not installed yet'),
   scheduledOnly: z.boolean().optional().describe('Only airports with airline service'),
   limit: z.number().int().min(1).max(ApiLimit.maxSearchResults).optional(),
 });
@@ -132,6 +137,8 @@ export const ScoreWeightsSchema = z
     sights: ScoreWeightValue.describe('Places worth seeing along the legs, with preferSights'),
   })
   .refine((weights) => anyScorePartOn(weights), 'At least one weight must be above 0');
+
+const FolderSceneryChoice = z.enum(enumValues(FolderScenery));
 
 const generatorFields = {
   topology: z
@@ -234,6 +241,12 @@ const generatorFields = {
     .optional()
     .describe('Stops only with a paved or an unpaved runway'),
   sceneryOnly: z.boolean().optional().describe('Stops only at airports with installed scenery'),
+  folderScenery: FolderSceneryChoice.optional().describe(
+    "Airports whose scenery is in one of the pilot's scenery folders (downloaded, not " +
+      'installed; list_scenery_folders): prefer (default) makes them most of the stops where ' +
+      'they fit, only stops nowhere else (with sceneryOnly: or where scenery is installed), ' +
+      'ignore plans as if the folders were not there',
+  ),
   clearCustoms: z
     .boolean()
     .optional()
@@ -330,6 +343,7 @@ export const SurpriseInput = z.object({
   allowMilitary: z.boolean().optional(),
   clearCustoms: generatorFields.clearCustoms,
   preferSights: generatorFields.preferSights,
+  folderScenery: generatorFields.folderScenery,
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   candidates: generatorFields.candidates,
@@ -352,6 +366,7 @@ export const HamburgerInput = z.object({
   avoided: generatorFields.avoided,
   preferred: generatorFields.preferred,
   preferSights: generatorFields.preferSights,
+  folderScenery: generatorFields.folderScenery,
   candidates: generatorFields.candidates,
   seed: z
     .union([z.number().int().nonnegative(), z.string().trim().min(1)])
@@ -805,6 +820,11 @@ export const GrandTourRequestInput = z.object({
     .boolean()
     .default(false)
     .describe('Only airports with a custom scenery pack installed'),
+  folderScenery: FolderSceneryChoice.optional().describe(
+    "Airports whose scenery waits in a scenery folder, not installed: prefer (default) adds the area's " +
+      'airports only such a folder has, only takes no others (with onlyInstalledScenery: ' +
+      'either kind), ignore leaves out what X-Plane does not have',
+  ),
   avoidHubs: z.boolean().optional().describe("Leave out large hubs; default: the class's own"),
   allowClosed: z.boolean().default(false),
   allowMilitary: z.boolean().default(false),
@@ -879,6 +899,9 @@ export const SeriesTemplateInput = z.object({
     .describe('Departures taken in turn; empty: drawn from the area'),
   stopSurface: z.enum(enumValues(StopSurface)).optional(),
   sceneryOnly: z.boolean().default(false).describe('Only airports with installed scenery'),
+  folderScenery: FolderSceneryChoice.optional().describe(
+    'Airports whose scenery waits in a scenery folder, as folderScenery in generate_candidates',
+  ),
   clearCustoms: z
     .boolean()
     .optional()

@@ -6,6 +6,17 @@ section becomes the notes of the GitHub release.
 
 ## 0.9.10
 
+- Tours to scenery you have downloaded but not installed. Choose its
+  folder in Settings → Files → **Downloaded scenery**: the app reads which
+  airports are in the packs (folders, ZIP, RAR, 7z) and changes nothing
+  there. Tours prefer those airports, or stop only at them, or ignore
+  them, as you choose under **Downloaded scenery** in the planner. A route
+  lists **Scenery to install before the flight** with the pack of each
+  airport; the map, the airport's card and the search show such airports
+  too. X-Plane may not have the airport at all without its pack: the
+  export of flight plans and **Fly this leg** say so. Packs that could not
+  be read are listed with the reason. For assistants: the MCP tool
+  `list_scenery_folders` and `folderScenery` in the planning tools.
 - Tours → Catalog → Cycling races has the whole UCI World Tour of 2026,
   not only the three grand tours: 12 stage races (Paris–Nice,
   Tirreno–Adriatico, Itzulia, Romandie, Suisse, Pologne and more), the
@@ -15,6 +26,8 @@ section becomes the notes of the GitHub release.
 - A one-day race is one flight over its climbs, cobbled and gravel
   sectors and towns, or, with **Land along the way**, a tour of short legs
   between the fields along the course. The courses are approximate.
+- The Giro d'Italia 2027 has its rest days (17 and 24 May), so it can be
+  saved as three weekly parts like the other grand tours.
 - A cycling stage's length in the preview counts the way over its climbs,
   not the straight line between its airports.
 - The ground along a leg follows the leg's waypoints, not the straight
@@ -25,9 +38,27 @@ section becomes the notes of the GitHub release.
 - FMS plans name an airport without an ICAO ident by the code X-Plane's
   FMS knows: its ICAO code, also where a scenery pack has it only as the
   FAA code (Akutan in Alaska by Air: PAUT, not XPA000B), else its FAA code
-  (Chignik Lake: A79, not AK79).
+  (Chignik Lake: A79, not AK79). An airport X-Plane's navdata has by
+  another ICAO code than its ident goes by that code (Khartoum: HSSK, not
+  HSSS).
+- FMS plans are named by their airports alone, UKKK-LBBG.fms, without the
+  tour's name and the leg number. A different plan of that name in
+  X-Plane's folder stays: the new one is called UKKK-LBBG-2.fms. Plans
+  exported before keep their old names; delete them if you do not need
+  them. The plans inside a `.xtour` package keep the long names.
 - Little Navmap plans no longer go into a second folder of the same name
   inside the tour's own once Little Navmap has opened a plan from it.
+- Waypoints have names that tell them apart. A tour imported from plans
+  that call every sight "POI" numbers them through the whole tour (POI1,
+  POI2…), and an exported plan calls a point by its name (Old-Castle), not
+  WP1. For assistants: the MCP tool `name_waypoints` names such points of a
+  saved tour by the bay, lake, mountain, castle or village within 1 NM
+  (Wikidata), and numbers the rest.
+- The Fly page no longer offers **Fly this leg** for the leg you are
+  already flying.
+- Links to other sites (the **IVAO flight plan**, SimBrief, charts,
+  Wikipedia) open in your default browser, where you are signed in, not in
+  a clean window of the app's own browser profile.
 
 ## 0.9.9
 

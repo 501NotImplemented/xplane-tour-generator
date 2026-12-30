@@ -10,11 +10,31 @@ import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { createInterface } from 'node:readline';
 import { AptDatParser } from '../apt-dat/apt-dat-parser';
-import type { AptDatParseIssues } from '../apt-dat/apt-dat-types';
+import type { AptAirport, AptDatParseIssues } from '../apt-dat/apt-dat-types';
 import type { AirportDatabase, DataSourceFile } from '../database/airport-database';
 
-/** Where an apt.dat comes from; 'custom' sources mark their airports as installed scenery. */
-export const DataSourceKind = { global: 'global', custom: 'custom' } as const;
+/**
+ * Where an apt.dat comes from: 'custom' sources mark their airports as
+ * installed scenery, 'available' ones are packs in a scenery folder, not
+ * installed: they never replace what X-Plane has.
+ */
+export const DataSourceKind = {
+  global: 'global',
+  custom: 'custom',
+  available: 'available',
+} as const;
+
+/** The airports of an apt.dat already in memory (one read out of an archive). */
+export function parseAptDatText(text: string): AptAirport[] {
+  const parser = new AptDatParser();
+  const airports: AptAirport[] = [];
+  const keep = (airport: AptAirport | undefined | null): void => {
+    if (airport) airports.push(airport);
+  };
+  for (const line of text.split(/\r\n|\n|\r/)) keep(parser.push(line));
+  keep(parser.finish());
+  return airports;
+}
 
 export type AptDatImportResult =
   | { readonly kind: 'unchanged'; readonly source: DataSourceFile }

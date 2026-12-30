@@ -24,6 +24,7 @@ import {
 } from './score-weights-view';
 import { Theme } from './theme';
 import { SettingsView } from './shell.constants';
+import { SceneryFoldersSettings } from './SceneryFoldersSettings';
 import { CompanionSettings } from './CompanionSettings';
 
 const SecondsPerMinute = 60;
@@ -57,6 +58,7 @@ export function SettingsPanel({
     return (
       <section className="card settings">
         <PathsSettings xplaneFolder={xplaneFolder} />
+        <SceneryFoldersSettings />
       </section>
     );
   return (

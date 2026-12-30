@@ -17,6 +17,7 @@ import {
   durationText,
   flightLegText,
   flightText,
+  flyingLeg,
   legResultText,
   recorderText,
   ruleText,
@@ -174,5 +175,18 @@ describe('flight view', () => {
     expect(
       ruleText({ rule: ValidationRule.teleport, outcome: RuleOutcome.fail, detail: '5' }, uk),
     ).toBe('✗ Без телепортації: 5 стрибків позиції');
+  });
+});
+
+describe('the leg being flown', () => {
+  it('is the one the flight under way left for, so it is not offered to start', () => {
+    expect(flyingLeg(status, { from: 'EDFE' })).toBe(true);
+    // Another flight, no flight, or one begun in the air: the leg can be started.
+    expect(flyingLeg(status, { from: 'EDFM' })).toBe(false);
+    expect(flyingLeg({ ...status, current: null }, { from: 'EDFE' })).toBe(false);
+    expect(
+      flyingLeg({ ...status, current: { ...current, departure: null } }, { from: 'EDFE' }),
+    ).toBe(false);
+    expect(flyingLeg(undefined, { from: 'EDFE' })).toBe(false);
   });
 });

@@ -10,6 +10,7 @@
  * Still air and cruise speed and fuel flow from takeoff to landing: the
  * briefing says so. Fuel is in the profile's unit.
  */
+import { airportsInXPlane } from '../generator/folder-scenery';
 import { greatCircleDistanceNm } from '../geo/great-circle';
 import { magneticVariation } from '../geo/magnetic';
 import {
@@ -305,7 +306,9 @@ export function planFerry(
       );
     }
   }
-  const usable = pool.filter((airport) => fits(airport) && !airport.closed && !airport.military);
+  const usable = airportsInXPlane(pool).filter(
+    (airport) => fits(airport) && !airport.closed && !airport.military,
+  );
   const preferred = usable.filter(
     (airport) => stopClassOf(airport, aircraft, customs) === StopClass.preferred,
   );

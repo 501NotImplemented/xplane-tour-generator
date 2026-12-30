@@ -49,6 +49,11 @@ export function airportFactText(
 /** One request per airport while the page is open: a briefing may name it often. */
 const known = new Map<string, Promise<AirportDetail | undefined>>();
 
+/** The airport database changed: what was asked before may be out of date. */
+export function forgetAirportFacts(): void {
+  known.clear();
+}
+
 export function airportForFact(ident: string): Promise<AirportDetail | undefined> {
   let found = known.get(ident);
   if (found === undefined) {

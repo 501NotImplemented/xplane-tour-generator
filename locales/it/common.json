@@ -75,7 +75,8 @@
     "addToTour": "Aggiungi al tour aperto",
     "removeFromTour": "Rimuovi dal tour aperto",
     "departFromHere": "Parti da qui",
-    "hamburgerFromHere": "Hamburger da 100 $ da qui"
+    "hamburgerFromHere": "Hamburger da 100 $ da qui",
+    "legendToInstall": "Scenario da installare"
   },
   "airports": {
     "title": "Database aeroporti",
@@ -118,7 +119,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Solo aperti",
     "installedOnly": "Scenario personalizzato installato",
-    "scheduledOnly": "Voli di linea"
+    "scheduledOnly": "Voli di linea",
+    "toInstall": "scenario scaricato, non installato",
+    "toInstallPacks": "Scenario scaricato, non installato: {{packs}}",
+    "notInXPlane": "assente da X-Plane finché lo scenario non è installato",
+    "toInstallOnly": "Scenario da installare"
   },
   "units": {
     "feet": "ft",
@@ -863,7 +868,11 @@
     "no-navdata": "I dati di navigazione di X-Plane (earth_awy.dat, CIFP) non sono stati trovati: impostare la cartella di X-Plane nelle Impostazioni.",
     "no-airline-routes": "I dati aperti non hanno rotte per questa compagnia: nessuno dei suoi voli è stato ancora registrato. Scegliere un'altra compagnia, oppure indicarne le rotte in «Rotte personali» sotto l'elenco.",
     "no-schedules": "Questi file non contengono orari: scegli l'archivio di Random Flight Database (Random Flight Database.zip) o il suo Database.db, oppure una cartella di elenchi dei voli OpenSky (flightlist_….csv.gz).",
-    "active-flight": "In X-Plane è in corso un volo. Terminalo prima, o conferma che deve finire."
+    "active-flight": "In X-Plane è in corso un volo. Terminalo prima, o conferma che deve finire.",
+    "airport-not-installed": "X-Plane non ha ancora l’aeroporto di partenza: installare prima il suo scenario. Il tour indica quale pacchetto.",
+    "not-a-folder": "Questa cartella non esiste.",
+    "folder-already-chosen": "Questa cartella è già scelta o si sovrappone a una già scelta.",
+    "unknown-folder": "Questa cartella non è più nell’elenco."
   },
   "testTours": {
     "alaska": "Un anello di tratte brevi da Merrill Field, Anchorage, con un monomotore a pistoni a metà gennaio. Gli aerodromi sono molto distanti tra loro, molti hanno piste in ghiaia e alcune tratte non hanno un aeroporto alternato raggiungibile: controllare il carburante prima di ogni tratta. La luce del giorno dura solo circa sei ore, quindi partire presto per ogni tratta.",
@@ -2379,5 +2388,42 @@
     "kindPub": "pub",
     "kindBiergarten": "birreria all'aperto",
     "kindFoodCourt": "area ristoro"
+  },
+  "folders": {
+    "title": "Scenari scaricati",
+    "hint": "Cartelle con scenari scaricati ma non installati. L’applicazione legge solo quali aeroporti contengono; non modifica e non installa nulla. I tour preferiscono questi aeroporti e indicano quali scenari installare prima del volo.",
+    "path": "Cartella degli scenari scaricati",
+    "add": "Aggiungi",
+    "found": "Aeroporti: {{airports, number}} · pacchetti e archivi: {{files, number}} · lettura: {{date}}",
+    "notScanned": "Non ancora letta.",
+    "missing": "La cartella ora non c’è, forse l’unità non è collegata. Quanto letto in precedenza è conservato.",
+    "reading": "Lettura dei pacchetti: {{done, number}} di {{total, number}}…",
+    "starting": "Ricerca dei pacchetti…",
+    "scan": "Rileggi",
+    "remove": "Rimuovi dall’elenco",
+    "airports": "Aeroporti trovati ({{total, number}})",
+    "problems": "Impossibile leggere ({{total, number}})",
+    "withoutAirports": "Senza aeroporto ({{total, number}})",
+    "installed": "già installato",
+    "oneOf": "uno tra: {{packs}}",
+    "installFirst": "Scenari da installare prima del volo: {{idents}}",
+    "plansNotLoad": "X-Plane non può caricare i piani con {{idents}} finché il loro scenario non è installato.",
+    "arrivalMissing": "X-Plane non ha ancora {{idents}}: installare il suo scenario prima di volarci.",
+    "choice": "Scenari scaricati",
+    "choiceHint": "Aeroporti il cui scenario è nelle cartelle scelte nelle impostazioni, non ancora installato. «Solo questi» insieme a «solo scenari installati» ammette entrambi i tipi.",
+    "choicePrefer": "Preferisci questi aeroporti",
+    "choiceOnly": "Solo questi",
+    "choiceIgnore": "Ignorali",
+    "problem": {
+      "encrypted": "archivio con password",
+      "broken": "danneggiato o incompleto",
+      "no-tool": "nessun programma su questo computer legge questo formato: installare WinRAR o 7-Zip",
+      "unsupported": "programma di installazione o formato non leggibile",
+      "too-large": "file degli aeroporti troppo grande",
+      "timeout": "lettura troppo lunga",
+      "missing-volume": "manca la prima parte dell’archivio",
+      "nested": "contiene altri archivi: estrarlo prima",
+      "unreadable": "impossibile aprirlo"
+    }
   }
 }

@@ -60,13 +60,23 @@ list.
 - The top line says whether the tour is being flown. **Fly this tour**
   (or **Stop flying it**) makes it the tour the logbook checks flights
   against.
+- **Scenery to install before the flight** lists the stops whose scenery
+  you have [downloaded but not installed](plan.md#downloaded-scenery),
+  with the pack of each. X-Plane cannot load the plans with airports it
+  does not have until then; the export names them.
 - **Export** gives FMS plans for X-Plane, plans for Little Navmap, the
   `.xtour` package to share, and the **booklet** to open or save as PDF.
   **More** holds **Copy** and **Fly it in reverse**.
+  The FMS plans are named by their airports: UKKK-LBBG.fms. When X-Plane's
+  folder has a different plan of that name, from another tour or your own,
+  it stays, and the new one is called UKKK-LBBG-2.fms.
   Load the FMS plans exported here in X-Plane rather than exporting them
   again from Little Navmap: where a scenery pack leaves an airport's ICAO
   code empty, Little Navmap writes its FAA code (CDB for Cold Bay, PACD),
   and the aircraft's FMS refuses the plan.
+  In the plans a leg's points go by their names, shortened to 12
+  characters (Old-Castle); points without one are numbered. Points that
+  other planners all call "POI" become POI1, POI2… when you import them.
 - **Overview** has the route, the aircraft class, the legs with distance,
   course, time and altitude, warnings (an airport X-Plane does not have,
   a runway too short for your aircraft), and **Check the weather**.
@@ -90,7 +100,9 @@ list.
   leg's waypoints, altitude, two alternates). A VFR leg's waypoints are
   named by the nearest town or village (Wikidata), coordinates where none
   is within 10 km. A leg without alternates of its own (an imported tour)
-  gets the nearest suitable ones for the tour's aircraft class. Sign in there, add your
+  gets the nearest suitable ones for the tour's aircraft class. The form
+  opens in your default browser, so a sign-in you already have there is
+  used. Sign in if it asks, add your
   equipment, endurance and persons on board, and file it yourself. The
   app is not affiliated with IVAO or VATSIM.
 

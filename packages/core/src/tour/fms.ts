@@ -28,6 +28,7 @@
 import { NavPointKind } from '../navdata/navdata.constants';
 import type { IfrRoute } from '../navdata/navdata-types';
 import type { Tour, TourLeg, TourStop } from './tour-types';
+import { planIdents } from './waypoint-names';
 
 export const FmsFormat = {
   extension: '.fms',
@@ -67,7 +68,7 @@ export function airacCycle(at: Date): string {
 /** FMS idents have no spaces; X-Plane matches airports by ident and position. */
 const fmsIdent = (ident: string): string => ident.replace(/\s+/g, '');
 
-/** The code X-Plane's navdata has for an airport without an ICAO ident, when it has one. */
+/** The code X-Plane's navdata has for an airport, when it is not the apt.dat ident. */
 export type IcaoCodeOf = (ident: string) => string | null | undefined;
 
 const IcaoShape = /^[A-Z]{4}$/;
@@ -81,10 +82,23 @@ const CodeShape = /^[A-Z0-9]{2,7}$/;
  * A79). Checked against X-Plane 12's earth_aptmeta.dat: of the fields
  * whose ident and FAA code differ, 716 are known by the FAA code alone
  * and 6 by the ident alone.
+ *
+ * `navdataCodes`: the airports of X-Plane's navdata, where it was read. An
+ * ident it has stays: which of two ICAO codes is in use depends on the
+ * AIRAC cycle (Tashkent is UTTT in 2406 and UZTT in 2613).
  */
 export function airportFmsCode(
-  airport: { readonly icaoCode: string | null; readonly faaCode: string | null } | undefined,
+  airport:
+    | {
+        readonly ident?: string;
+        readonly icaoCode: string | null;
+        readonly faaCode: string | null;
+      }
+    | undefined,
+  navdataCodes?: ReadonlySet<string>,
 ): string | undefined {
+  if (airport?.ident !== undefined && navdataCodes?.has(airport.ident) === true)
+    return airport.ident;
   const codes = [airport?.icaoCode, airport?.faaCode].map((code) => code?.trim().toUpperCase());
   return (
     codes.find((code) => code !== undefined && IcaoShape.test(code)) ??
@@ -96,12 +110,14 @@ export function airportFmsCode(
  * The ident X-Plane's FMS knows an airport by. An airport without an
  * ICAO-shaped ident of its own (XPA000B, AK79) is known to the FMS by its
  * ICAO or FAA code (PAUT, A79): with the apt.dat ident X-Plane refuses the
- * plan as having "an invalid destination airport".
+ * plan as having "an invalid destination airport". An ICAO-shaped ident
+ * gives way to another ICAO code only (Khartoum, HSSS: HSSK), never to an
+ * FAA code (Cold Bay, PACD: CDB).
  */
 export function fmsAirportIdent(ident: string, icaoOf?: IcaoCodeOf): string {
-  if (IcaoShape.test(ident)) return ident;
   const code = icaoOf?.(ident)?.trim().toUpperCase();
-  return code !== undefined && CodeShape.test(code) ? code : ident;
+  if (code === undefined) return ident;
+  return (IcaoShape.test(ident) ? IcaoShape : CodeShape).test(code) ? code : ident;
 }
 
 function entry(
@@ -163,6 +179,7 @@ export function legFms(
   icaoOf?: IcaoCodeOf,
 ): string {
   const route = leg.ifr;
+  const idents = planIdents(leg.waypoints);
   const departure = fmsAirportIdent(from.ident, icaoOf);
   const destination = fmsAirportIdent(to.ident, icaoOf);
   const middle =
@@ -173,11 +190,9 @@ export function legFms(
             point.action !== undefined && point.ident !== null
               ? EntryType.airport
               : EntryType.latLon,
-            point.ident === null
-              ? `WP${index + 1}`
-              : point.action === undefined
-                ? point.ident
-                : fmsAirportIdent(point.ident, icaoOf),
+            point.action === undefined || point.ident === null
+              ? (idents[index] as string)
+              : fmsAirportIdent(point.ident, icaoOf),
             Via.direct,
             0,
             point.latitude,
@@ -234,4 +249,20 @@ export function tourFms(tour: Tour, slug: string, cycleAt: Date, icaoOf?: IcaoCo
       content: legFms(from, to, leg, cycleAt, icaoOf),
     };
   });
+}
+
+/**
+ * A plan's name in X-Plane's folder, by the codes of its airports alone
+ * (UKKK-LBBG.fms), as the pilot looks for it in the FMS.
+ */
+export function fmsPlanName(plan: FmsFile): string {
+  const code = (via: string): string =>
+    new RegExp(`^${via} (\\S+)$`, 'm').exec(plan.content)?.[1] ?? '';
+  return `${code(Via.departure)}-${code(Via.destination)}${FmsFormat.extension}`;
+}
+
+/** The same plan but for the AIRAC cycle it was written in. */
+export function sameFmsPlan(a: string, b: string): boolean {
+  const plan = (text: string): string => text.replace(/\r\n/g, '\n').replace(/^CYCLE .*$/m, '');
+  return plan(a) === plan(b);
 }

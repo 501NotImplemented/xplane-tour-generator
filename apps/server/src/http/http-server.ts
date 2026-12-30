@@ -70,6 +70,8 @@ import {
   type TerrainLeg,
 } from '@xtour/api';
 import type { AirportDatabaseService } from '../airports/airport-database-service';
+import type { SceneryFoldersService } from '../airports/scenery-folders-service';
+import { registerSceneryFolderRoutes } from './scenery-folder-routes';
 import type { Logger } from '../logging';
 import type { LocaleStore } from '../i18n/locale-store';
 import { HttpStatus, MillisecondsPerSecond } from '../server.constants';
@@ -114,6 +116,8 @@ export interface HttpServerServices {
   /** Routes of the author's own builds only (src/personal.ts); absent: none. */
   readonly personalRoutes?: (app: HttpApp) => void;
   readonly openWindow: () => void;
+  /** Opens a web page in the user's default browser; absent: the endpoint answers 503. */
+  readonly openLink?: (url: string) => void;
   readonly xplaneStatus: () => XPlaneLinkStatus;
   /** Plugin install and simulator commands (M6); absent: those endpoints are not offered. */
   readonly xplane?: XPlaneService;
@@ -130,7 +134,10 @@ export interface HttpServerServices {
     | 'updateOurAirports'
     | 'generatorPool'
     | 'ourAirportsSnapshot'
+    | 'sceneryToInstall'
   >;
+  /** Folders of scenery not installed; absent: not offered. */
+  readonly sceneryFolders?: SceneryFoldersService;
   /** Region names (OurAirports) for grand tours; absent: regions show their codes. */
   readonly regionName?: (code: string) => string | undefined;
   /** The tour library (M5); absent: the tour endpoints answer 503. */
@@ -239,6 +246,15 @@ export interface HttpServerServices {
 
 /** Longest folder path the settings take (Windows allows 32767). */
 const UiLanguageBody = z.object({ language: z.string().min(1) });
+/** A long route makes a long IVAO link; Windows takes about 32,000 characters in all. */
+const MaxLinkLength = 16_000;
+/** Web pages only: no files, no other programs' schemes. */
+const OpenLinkBody = z.object({
+  url: z
+    .url({ protocol: /^https?$/ })
+    .max(MaxLinkLength)
+    .transform((url) => new URL(url).href),
+});
 const SightDensityBody = z.object({ density: z.enum(SightDensity) });
 const MaxQueryLength = 100;
 const AirportParams = z.object({ ident: z.string().min(1).max(MaxQueryLength) });
@@ -422,6 +438,15 @@ export async function createHttpServer(services: HttpServerServices) {
 
   app.post(ApiPath.instanceOpenWindow, async (_request, reply) => {
     services.openWindow();
+    return reply.code(HttpStatus.noContent).send();
+  });
+
+  app.post(ApiPath.openLink, async (request, reply) => {
+    const body = OpenLinkBody.safeParse(request.body);
+    if (!body.success) return reply.code(HttpStatus.badRequest).send({ error: body.error.issues });
+    if (services.openLink === undefined)
+      return reply.code(HttpStatus.serviceUnavailable).send({ error: 'not offered' });
+    services.openLink(body.data.url);
     return reply.code(HttpStatus.noContent).send();
   });
 
@@ -647,6 +672,10 @@ export async function createHttpServer(services: HttpServerServices) {
     });
     return { path };
   });
+
+  if (services.sceneryFolders !== undefined) {
+    registerSceneryFolderRoutes(app, services.sceneryFolders);
+  }
 
   app.put(ApiPath.settingsOpenAipKey, async (request, reply) => {
     const body = OpenAipKeyBody.safeParse(request.body);

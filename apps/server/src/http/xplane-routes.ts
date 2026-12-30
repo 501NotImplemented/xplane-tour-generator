@@ -67,6 +67,7 @@ const ServiceStatus: Readonly<Record<XPlaneServiceErrorCode, number>> = {
   [XPlaneServiceErrorCode.noStart]: HttpStatus.unprocessable,
   [XPlaneServiceErrorCode.noAircraft]: HttpStatus.conflict,
   [XPlaneServiceErrorCode.activeFlight]: HttpStatus.conflict,
+  [XPlaneServiceErrorCode.notInstalled]: HttpStatus.conflict,
 };
 
 function sendError(reply: FastifyReply, error: unknown): FastifyReply {

@@ -30,6 +30,7 @@ export * from './aircraft-profile-library';
 export * from './award-library';
 export * from './badge-store';
 export * from './wikidata-sights';
+export * from './wikidata-places';
 export * from './wikidata-settlements';
 export * from './overpass-food';
 export * from './route-terrain';

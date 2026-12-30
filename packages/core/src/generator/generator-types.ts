@@ -4,6 +4,7 @@
  * and writes candidates: routes with their legs, alternates, warnings and a
  * score that shows its parts.
  */
+import type { FolderScenery } from '../airports/scenery-folder';
 import type { MustPassPoint } from './must-pass';
 import type { TourWaypoint } from '../tour/tour-types';
 import type { LnmRunwayType } from '../aircraft/runway-need';
@@ -49,9 +50,12 @@ export interface GeneratorAirport {
   readonly elevationFeet?: number;
   /** Land and water runways and helipads. */
   readonly runways: readonly GeneratorRunway[];
+  /** A pack in one of the pilot's scenery folders has it (scenery-folder.ts). */
+  readonly sceneryFolder?: true;
   /**
    * Not in X-Plane's airports: a field a plan flies to that X-Plane does
-   * not have (yet), placed where the plan puts it. No runways are known.
+   * not have (yet), placed where the plan puts it, with no runways known;
+   * or one that only a pack in a scenery folder has, with its runways.
    */
   readonly notInXPlane?: boolean;
 }
@@ -109,6 +113,11 @@ export interface GeneratorRequest {
   readonly stopSurface?: StopSurface;
   /** Stops only at airports with installed custom scenery. */
   readonly sceneryOnly?: boolean;
+  /**
+   * What to do with airports whose scenery waits in a scenery folder;
+   * absent: prefer them. `only`, with `sceneryOnly`, allows either kind.
+   */
+  readonly folderScenery?: FolderScenery;
   /**
    * Clear customs at the border: a leg into another country (both not in
    * Schengen) leaves from and lands at an airport of entry, put in as a

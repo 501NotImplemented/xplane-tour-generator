@@ -6,6 +6,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Application, BookletPage } from '@xtour/core';
 import { api, captureSessionToken } from './api-client';
+import { handleExternalLinks } from './external-links';
 import { initializeI18n } from './i18n';
 import { App } from './App';
 import { Booklet } from './booklet/Booklet';
@@ -20,6 +21,7 @@ import './styles.css';
 
 async function start(): Promise<void> {
   captureSessionToken();
+  handleExternalLinks();
   // The window title is how the tray finds this window to focus it.
   document.title = Application.displayName;
   const health = await api.health();

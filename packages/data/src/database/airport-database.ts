@@ -10,6 +10,7 @@ import { renameSync } from 'node:fs';
 import { DatabaseSync, type SQLInputValue, type StatementSync } from 'node:sqlite';
 import {
   hasActiveFilters,
+  needsInstall,
   AirportMapFlag,
   type AirportDetail,
   type AirportStarts,
@@ -22,6 +23,12 @@ import {
   type GeneratorAirport,
   type GeneratorRunway,
   isMilitaryAirfield,
+  SceneryFolderState,
+  type SceneryFileProblem,
+  type SceneryFolderAirport,
+  type SceneryFolderPack,
+  type SceneryFolderReport,
+  type SceneryToInstall,
 } from '@xtour/core';
 import type { SurfaceCategory } from '../apt-dat/apt-dat.constants';
 import type { AirportKind, AptAirport, RunwayKind } from '../apt-dat/apt-dat-types';
@@ -39,6 +46,29 @@ export interface DataSourceFile {
   readonly priority: number;
   readonly sizeBytes: number;
   readonly modifiedMs: number;
+  /** For a pack of a scenery folder: the archive or folder it is in. */
+  readonly container?: string;
+}
+
+/** What a scan of a scenery folder found in one archive or pack folder. */
+export interface SceneryFileScan {
+  readonly path: string;
+  readonly sizeBytes: number;
+  readonly modifiedMs: number;
+  readonly problem: SceneryFileProblem | null;
+  readonly packs: readonly {
+    readonly packName: string;
+    readonly innerPath: string;
+    readonly airports: readonly AptAirport[];
+  }[];
+}
+
+/** An archive or pack folder as the last scan left it. */
+export interface KnownSceneryFile {
+  readonly path: string;
+  readonly sizeBytes: number;
+  readonly modifiedMs: number;
+  readonly problem: SceneryFileProblem | null;
 }
 
 /** An import in progress: add airports, then commit (or roll back). */
@@ -53,7 +83,8 @@ export const DefaultSearchLimit = 20;
 
 const SummaryColumns = `a.ident, a.kind, a.name, a.latitude, a.longitude, a.icao_code, a.iata_code,
   a.country_code, coalesce(a.country_name, c.name) AS country_name, a.iso_country, a.city,
-  a.closed, a.longest_runway_m, a.installed_scenery, a.gateway_3d, o.type AS airport_type,
+  a.closed, a.longest_runway_m, a.installed_scenery, a.gateway_3d, a.in_scenery_folder,
+  a.not_in_xplane, o.type AS airport_type,
   coalesce(o.scheduled_service, 0) AS scheduled_service`;
 /** Joins SummaryColumns needs; `a` is the airport. */
 const SummaryJoins = `LEFT JOIN ourairports o ON o.id = a.ourairports_id
@@ -114,7 +145,7 @@ export class AirportDatabase {
 
   airportCount(): number {
     const row = this.database
-      .prepare('SELECT count(*) AS n FROM airports WHERE effective = 1')
+      .prepare('SELECT count(*) AS n FROM airports WHERE effective = 1 AND not_in_xplane = 0')
       .get() as { n: number };
     return row.n;
   }
@@ -135,7 +166,11 @@ export class AirportDatabase {
    */
   beginImport(source: DataSourceFile): AirportImport {
     const own = this.file !== InMemory;
-    return new AirportImportTransaction(own ? connect(this.file) : this.database, source, own);
+    return new AirportImportTransaction(
+      own ? connect(this.file) : this.database,
+      source,
+      own ? ImportConnection.own : ImportConnection.database,
+    );
   }
 
   /**
@@ -204,7 +239,7 @@ export class AirportDatabase {
     const rows = this.database
       .prepare(
         `SELECT a.ident, a.longitude, a.latitude, a.kind, a.closed, a.installed_scenery, a.gateway_3d,
-                coalesce(o.scheduled_service, 0) AS scheduled, a.longest_runway_m, o.type
+                a.in_scenery_folder, a.not_in_xplane, coalesce(o.scheduled_service, 0) AS scheduled, a.longest_runway_m, o.type
          FROM airports a ${SummaryJoins}
          WHERE a.effective = 1 ${filter.sql}`,
       )
@@ -217,7 +252,9 @@ export class AirportDatabase {
       (row.closed ? AirportMapFlag.closed : 0) |
         (row.installed_scenery ? AirportMapFlag.installed : 0) |
         (row.gateway_3d ? AirportMapFlag.gateway3d : 0) |
-        (row.scheduled ? AirportMapFlag.scheduled : 0),
+        (row.scheduled ? AirportMapFlag.scheduled : 0) |
+        (row.in_scenery_folder && !row.installed_scenery ? AirportMapFlag.toInstall : 0) |
+        (row.not_in_xplane ? AirportMapFlag.notInXPlane : 0),
       row.longest_runway_m === null ? null : Math.round(row.longest_runway_m),
       row.type,
     ]);
@@ -249,7 +286,8 @@ export class AirportDatabase {
     const rows = this.database
       .prepare(
         `SELECT a.id, a.ident, a.name, a.latitude, a.longitude, a.elevation_ft, a.kind, a.closed,
-                a.iso_country, a.installed_scenery, a.gateway_3d, o.type AS airport_type,
+                a.iso_country, a.installed_scenery, a.gateway_3d, a.in_scenery_folder,
+                a.not_in_xplane, o.type AS airport_type,
                 coalesce(o.scheduled_service, 0) AS scheduled_service,
                 o.name AS ourairports_name, o.keywords, o.iso_region
          FROM airports a LEFT JOIN ourairports o ON o.id = a.ourairports_id
@@ -269,6 +307,7 @@ export class AirportDatabase {
       scheduledService: row.scheduled_service === 1,
       installedScenery: row.installed_scenery === 1,
       gateway3d: row.gateway_3d === 1,
+      ...folderFlags(row),
       military: isMilitaryAirfield(row.ident, [row.name, row.ourairports_name, row.keywords]),
       elevationFeet: row.elevation_ft,
       runways: runways.get(row.id) ?? [],
@@ -282,7 +321,7 @@ export class AirportDatabase {
         `SELECT a.iso_country AS code, coalesce(c.name, a.iso_country) AS name,
                 count(*) AS airportCount
          FROM airports a LEFT JOIN countries c ON c.code = a.iso_country
-         WHERE a.effective = 1 AND a.iso_country IS NOT NULL AND a.iso_country <> ''
+         WHERE a.effective = 1 AND a.not_in_xplane = 0 AND a.iso_country IS NOT NULL AND a.iso_country <> ''
          GROUP BY a.iso_country
          ORDER BY name`,
       )
@@ -311,11 +350,11 @@ export class AirportDatabase {
       .all(row.id) as unknown as FrequencyDetail[];
     const packs = this.database
       .prepare(
-        `SELECT s.pack_name AS packName, s.kind FROM airports a
+        `SELECT s.pack_name AS packName, s.kind, s.container FROM airports a
          JOIN data_sources s ON s.id = a.source_id
          WHERE a.ident = ? ORDER BY s.priority`,
       )
-      .all(ident) as unknown as { packName: string; kind: string }[];
+      .all(ident) as unknown as { packName: string; kind: string; container: string | null }[];
     return {
       ...toSummary(row),
       elevationFeet: row.elevation_ft,
@@ -333,7 +372,11 @@ export class AirportDatabase {
         surface: runway.surface,
       })),
       frequencies,
-      sceneryPacks: packs.map((pack) => ({ packName: pack.packName, kind: pack.kind })),
+      sceneryPacks: packs.map((pack) => ({
+        packName: pack.packName,
+        kind: pack.kind,
+        ...(pack.container === null ? {} : { file: pack.container }),
+      })),
     };
   }
 
@@ -377,7 +420,10 @@ export class AirportDatabase {
     const database = this.database;
     database.exec('BEGIN');
     try {
-      const known = database.prepare('SELECT id, path FROM data_sources').all() as {
+      // Scenery folders are read on their own, by the pilot's word.
+      const known = database
+        .prepare('SELECT id, path FROM data_sources WHERE kind <> ?')
+        .all(AvailableKind) as {
         id: number;
         path: string;
       }[];
@@ -394,23 +440,179 @@ export class AirportDatabase {
             .run(next.priority, next.packName, source.id);
         }
       }
-      database.exec(`UPDATE airports SET effective = 0;
-        UPDATE airports SET effective = 1 WHERE id IN (
-          SELECT id FROM (
-            SELECT a.id, row_number() OVER (
-              PARTITION BY a.ident ORDER BY s.priority, a.id) AS rank
-            FROM airports a JOIN data_sources s ON s.id = a.source_id)
-          WHERE rank = 1);
-        UPDATE airports SET installed_scenery = ident IN (
-          SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
-          WHERE s.kind = 'custom');
-        UPDATE airports SET gateway_3d = ident IN (
-          SELECT ident FROM airports WHERE gui_label = '3D');`);
+      database.exec(effectiveSql());
       this.linkOurAirports();
       database.exec('COMMIT');
       return { removedSources };
     } catch (error) {
       database.exec('ROLLBACK');
+      throw error;
+    }
+  }
+
+  /** What the last scan saw in a folder: an unchanged file need not be read again. */
+  sceneryFiles(folder: string): KnownSceneryFile[] {
+    return this.database
+      .prepare(
+        `SELECT path, size_bytes AS sizeBytes, modified_ms AS modifiedMs, problem
+         FROM scenery_files WHERE folder = ? ORDER BY path`,
+      )
+      .all(folder) as unknown as KnownSceneryFile[];
+  }
+
+  /**
+   * Stores a scan of a scenery folder: `read` are the files read now,
+   * `unchanged` the ones kept from the scan before; the rest are gone.
+   * All in one go, so a reader sees the folder before or after, not half.
+   */
+  replaceSceneryFolder(
+    folder: string,
+    scannedAt: string,
+    read: readonly SceneryFileScan[],
+    unchanged: readonly string[],
+  ): void {
+    const kept = new Set(unchanged);
+    this.inTransaction(() => {
+      this.database
+        .prepare(
+          `INSERT INTO scenery_folders (path, scanned_at) VALUES (?, ?)
+           ON CONFLICT(path) DO UPDATE SET scanned_at = excluded.scanned_at`,
+        )
+        .run(folder, scannedAt);
+      for (const file of this.sceneryFiles(folder)) {
+        if (!kept.has(file.path)) this.deleteSceneryFile(file.path);
+      }
+      const insert = this.database.prepare(
+        `INSERT INTO scenery_files (path, folder, size_bytes, modified_ms, problem)
+         VALUES (?, ?, ?, ?, ?)`,
+      );
+      for (const file of read) {
+        insert.run(file.path, folder, file.sizeBytes, file.modifiedMs, file.problem);
+        for (const [index, pack] of file.packs.entries()) {
+          const source = new AirportImportTransaction(
+            this.database,
+            {
+              kind: AvailableKind,
+              // `|` cannot be in a Windows file name, nor sensibly in another.
+              path: `${file.path}|${pack.innerPath}`,
+              packName: pack.packName,
+              priority: AvailablePriority + index,
+              sizeBytes: file.sizeBytes,
+              modifiedMs: file.modifiedMs,
+              container: file.path,
+            },
+            ImportConnection.shared,
+          );
+          for (const airport of pack.airports) source.add(airport);
+          source.commit();
+        }
+      }
+      this.database.exec(effectiveSql());
+      this.linkOurAirports();
+    });
+  }
+
+  /** Forgets a scenery folder with its packs. */
+  removeSceneryFolder(folder: string): void {
+    this.inTransaction(() => {
+      for (const file of this.sceneryFiles(folder)) this.deleteSceneryFile(file.path);
+      this.database.prepare('DELETE FROM scenery_folders WHERE path = ?').run(folder);
+      this.database.exec(effectiveSql());
+    });
+  }
+
+  /** The scenery folders the database has a scan of. */
+  sceneryFolderPaths(): string[] {
+    const rows = this.database
+      .prepare('SELECT path FROM scenery_folders ORDER BY path')
+      .all() as unknown as { path: string }[];
+    return rows.map((row) => row.path);
+  }
+
+  /** What the last scan of a folder found; undefined when it was never scanned. */
+  sceneryFolder(folder: string): SceneryFolderReport | undefined {
+    const row = this.database
+      .prepare('SELECT scanned_at FROM scenery_folders WHERE path = ?')
+      .get(folder) as { scanned_at: string } | undefined;
+    if (row === undefined) return undefined;
+    const files = this.sceneryFiles(folder);
+    const rows = this.database
+      .prepare(
+        `SELECT a.ident, coalesce(e.name, a.name) AS name, a.iso_country, a.longest_runway_m,
+                a.installed_scenery, a.not_in_xplane, s.pack_name AS packName, s.container AS file
+         FROM scenery_files f JOIN data_sources s ON s.container = f.path
+         JOIN airports a ON a.source_id = s.id
+         LEFT JOIN airports e ON e.ident = a.ident AND +e.effective = 1
+         WHERE f.folder = ? ORDER BY a.ident, s.container`,
+      )
+      .all(folder) as unknown as SceneryAirportRow[];
+    const airports = new Map<string, SceneryFolderAirport & { packs: SceneryFolderPack[] }>();
+    const withAirports = new Set<string>();
+    for (const found of rows) {
+      withAirports.add(found.file);
+      const pack = { packName: found.packName, file: found.file };
+      const known = airports.get(found.ident);
+      if (known !== undefined) known.packs.push(pack);
+      else {
+        airports.set(found.ident, {
+          ident: found.ident,
+          name: found.name,
+          isoCountry: found.iso_country,
+          longestRunwayMeters: found.longest_runway_m,
+          installed: found.installed_scenery !== 0,
+          inXPlane: found.not_in_xplane === 0,
+          packs: [pack],
+        });
+      }
+    }
+    return {
+      path: folder,
+      state: SceneryFolderState.ready,
+      scannedAt: row.scanned_at,
+      files: files.length,
+      airports: [...airports.values()],
+      problems: files.flatMap(({ path, problem }) =>
+        problem === null ? [] : [{ file: path, problem }],
+      ),
+      withoutAirports: files
+        .filter((file) => file.problem === null && !withAirports.has(file.path))
+        .map((file) => file.path),
+    };
+  }
+
+  /** Of these airports, the ones whose scenery waits in a folder, not installed. */
+  sceneryToInstall(idents: readonly string[]): SceneryToInstall[] {
+    return [...new Set(idents)].flatMap((ident) => {
+      const airport = this.airport(ident);
+      if (airport === undefined || !needsInstall(airport)) return [];
+      return [
+        {
+          ident,
+          name: airport.name,
+          inXPlane: airport.notInXPlane !== true,
+          packs: airport.sceneryPacks.flatMap((pack) =>
+            pack.file === undefined ? [] : [{ packName: pack.packName, file: pack.file }],
+          ),
+        },
+      ];
+    });
+  }
+
+  private deleteSceneryFile(file: string): void {
+    const sources = this.database
+      .prepare('SELECT id FROM data_sources WHERE container = ?')
+      .all(file) as { id: number }[];
+    for (const source of sources) deleteSource(this.database, source.id);
+    this.database.prepare('DELETE FROM scenery_files WHERE path = ?').run(file);
+  }
+
+  private inTransaction(work: () => void): void {
+    this.database.exec('BEGIN IMMEDIATE');
+    try {
+      work();
+      this.database.exec('COMMIT');
+    } catch (error) {
+      this.database.exec('ROLLBACK');
       throw error;
     }
   }
@@ -570,11 +772,24 @@ interface PoolRow {
   iso_country: string | null;
   installed_scenery: number;
   gateway_3d: number;
+  in_scenery_folder: number;
+  not_in_xplane: number;
   airport_type: string | null;
   scheduled_service: number;
   ourairports_name: string | null;
   keywords: string | null;
   iso_region: string | null;
+}
+
+interface SceneryAirportRow {
+  ident: string;
+  name: string;
+  iso_country: string | null;
+  longest_runway_m: number | null;
+  installed_scenery: number;
+  not_in_xplane: number;
+  packName: string;
+  file: string;
 }
 
 interface MapRow {
@@ -585,6 +800,8 @@ interface MapRow {
   closed: number;
   installed_scenery: number;
   gateway_3d: number;
+  in_scenery_folder: number;
+  not_in_xplane: number;
   scheduled: number;
   longest_runway_m: number | null;
   type: string | null;
@@ -638,6 +855,9 @@ function filterSql(filters: AirportSearchFilters): { sql: string; params: SQLInp
   inList('o.type', filters.types);
   if (filters.openOnly) conditions.push('AND a.closed = 0');
   if (filters.installedOnly) conditions.push('AND a.installed_scenery = 1');
+  if (filters.toInstallOnly) {
+    conditions.push('AND a.in_scenery_folder = 1 AND a.installed_scenery = 0');
+  }
   if (filters.scheduledOnly) conditions.push('AND o.scheduled_service = 1');
 
   // Surface and length: both on the same runway.
@@ -656,6 +876,47 @@ function filterSql(filters: AirportSearchFilters): { sql: string; params: SQLInp
     conditions.push(`AND EXISTS (${runway})`);
   }
   return { sql: conditions.join(' '), params };
+}
+
+/** `DataSourceKind.available`, which imports this file. */
+const AvailableKind = 'available';
+/** Packs that are not installed come after every source X-Plane reads. */
+const AvailablePriority = 1_000_000;
+
+/**
+ * Which row of each airport X-Plane uses, and what is known of its scenery.
+ * A pack that is not installed gives the row only when X-Plane has none.
+ * `idents` (a subquery) limits the work to some airports.
+ */
+function effectiveSql(idents?: string): string {
+  const where = (column: string): string =>
+    idents === undefined ? '' : `WHERE ${column} IN ${idents}`;
+  const flag = (column: string, value: string): string =>
+    `UPDATE airports SET ${column} = ${value} ${where('ident')};`;
+  const from = (condition: string): string =>
+    `(SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id WHERE ${condition})`;
+  return `UPDATE airports SET effective = 0 ${where('ident')};
+    UPDATE airports SET effective = 1 WHERE id IN (
+      SELECT id FROM (
+        SELECT a.id, row_number() OVER (
+          PARTITION BY a.ident ORDER BY s.priority, a.id) AS rank
+        FROM airports a JOIN data_sources s ON s.id = a.source_id ${where('a.ident')})
+      WHERE rank = 1);
+    ${flag('installed_scenery', `ident IN ${from("s.kind = 'custom'")}`)}
+    ${flag('in_scenery_folder', `ident IN ${from(`s.kind = '${AvailableKind}'`)}`)}
+    ${flag('not_in_xplane', `ident NOT IN ${from(`s.kind <> '${AvailableKind}'`)}`)}
+    ${flag('gateway_3d', `ident IN ${from(`a.gui_label = '3D' AND s.kind <> '${AvailableKind}'`)}`)}`;
+}
+
+/** The two flags of scenery folders, left out when they do not hold. */
+function folderFlags(row: { in_scenery_folder: number; not_in_xplane: number }): {
+  readonly sceneryFolder?: true;
+  readonly notInXPlane?: true;
+} {
+  return {
+    ...(row.in_scenery_folder === 0 ? {} : { sceneryFolder: true }),
+    ...(row.not_in_xplane === 0 ? {} : { notInXPlane: true }),
+  };
 }
 
 /** Removes a source with its airports, their runways, frequencies and search rows. */
@@ -685,6 +946,8 @@ interface SummaryRow {
   longest_runway_m: number | null;
   installed_scenery: number;
   gateway_3d: number;
+  in_scenery_folder: number;
+  not_in_xplane: number;
   airport_type: string | null;
   scheduled_service: number;
 }
@@ -727,8 +990,20 @@ function toSummary(row: SummaryRow): AirportSummary {
     longestRunwayMeters: row.longest_runway_m,
     installedScenery: row.installed_scenery !== 0,
     gateway3d: row.gateway_3d !== 0,
+    ...folderFlags(row),
   };
 }
+
+/** Whose connection, and whose transaction, an import writes in. */
+const ImportConnection = {
+  /** Opened for the import and closed when it ends. */
+  own: 'own',
+  /** The database's, in a transaction of the import's own. */
+  database: 'database',
+  /** The database's, inside a transaction that its caller ends. */
+  shared: 'shared',
+} as const;
+type ImportConnection = (typeof ImportConnection)[keyof typeof ImportConnection];
 
 class AirportImportTransaction implements AirportImport {
   private readonly sourceId: number;
@@ -746,10 +1021,9 @@ class AirportImportTransaction implements AirportImport {
   constructor(
     private readonly database: DatabaseSync,
     private readonly source: DataSourceFile,
-    /** Whether the connection is the import's own, closed when it ends. */
-    private readonly ownConnection = false,
+    private readonly connection: ImportConnection,
   ) {
-    database.exec('BEGIN IMMEDIATE');
+    if (connection !== ImportConnection.shared) database.exec('BEGIN IMMEDIATE');
     this.sourceId = this.replaceSource();
     this.insertAirport = database.prepare(
       `INSERT INTO airports (ident, kind, name, latitude, longitude, elevation_ft, icao_code,
@@ -791,8 +1065,8 @@ class AirportImportTransaction implements AirportImport {
     const inserted = this.database
       .prepare(
         `INSERT INTO data_sources (kind, path, pack_name, priority, size_bytes, modified_ms,
-           imported_at, airport_count)
-         VALUES (?, ?, ?, ?, ?, ?, ?, 0)`,
+           imported_at, container, airport_count)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, 0)`,
       )
       .run(
         this.source.kind,
@@ -802,6 +1076,7 @@ class AirportImportTransaction implements AirportImport {
         this.source.sizeBytes,
         this.source.modifiedMs,
         new Date().toISOString(),
+        this.source.container ?? null,
       );
     return Number(inserted.lastInsertRowid);
   }
@@ -891,15 +1166,17 @@ class AirportImportTransaction implements AirportImport {
     this.database
       .prepare('UPDATE data_sources SET airport_count = ? WHERE id = ?')
       .run(this.count, this.sourceId);
-    this.markEffective();
-    this.database.exec('COMMIT');
+    if (this.connection !== ImportConnection.shared) {
+      this.markEffective();
+      this.database.exec('COMMIT');
+    }
     this.end();
     return this.count;
   }
 
   rollback(): void {
     if (!this.open) return;
-    this.database.exec('ROLLBACK');
+    if (this.connection !== ImportConnection.shared) this.database.exec('ROLLBACK');
     this.end();
   }
 
@@ -918,28 +1195,13 @@ class AirportImportTransaction implements AirportImport {
     this.database.exec('DELETE FROM touched_idents');
     const insert = this.database.prepare('INSERT OR IGNORE INTO touched_idents (ident) VALUES (?)');
     for (const ident of this.touched) insert.run(ident);
-    this.database.exec(`UPDATE airports SET effective = 0
-        WHERE ident IN (SELECT ident FROM touched_idents);
-      UPDATE airports SET effective = 1 WHERE id IN (
-        SELECT id FROM (
-          SELECT a.id, row_number() OVER (
-            PARTITION BY a.ident ORDER BY s.priority, a.id) AS rank
-          FROM airports a JOIN data_sources s ON s.id = a.source_id
-          WHERE a.ident IN (SELECT ident FROM touched_idents))
-        WHERE rank = 1);
-      UPDATE airports SET installed_scenery = ident IN (
-          SELECT a.ident FROM airports a JOIN data_sources s ON s.id = a.source_id
-          WHERE s.kind = 'custom')
-        WHERE ident IN (SELECT ident FROM touched_idents);
-      UPDATE airports SET gateway_3d = ident IN (
-          SELECT ident FROM airports WHERE gui_label = '3D')
-        WHERE ident IN (SELECT ident FROM touched_idents);
-      DELETE FROM touched_idents;`);
+    this.database.exec(effectiveSql('(SELECT ident FROM touched_idents)'));
+    this.database.exec('DELETE FROM touched_idents');
   }
 
   private end(): void {
     this.open = false;
-    if (this.ownConnection) this.database.close();
+    if (this.connection === ImportConnection.own) this.database.close();
   }
 
   private ensureOpen(): void {

@@ -51,6 +51,7 @@ import { AirportPicker } from './AirportPicker';
 import { CoverEditor, CoverView } from './CoverEditor';
 import { useConfirm } from './ConfirmDialog';
 import { errorText } from './error-text';
+import { openExternal } from './external-links';
 import { FlyLegDialog, type FlyLegTarget } from './FlyLegDialog';
 import { legResultText } from './flight-view';
 import { AircraftClassKeys, legWarnings, routeStops } from './generator-form';
@@ -77,6 +78,8 @@ import {
 import { ContinentKeys, TourFilters } from './TourFilters';
 import { ContinueBlock, ListOrderBar, TourGroupView } from './TourListParts';
 import { WarningList } from './WarningList';
+import { InstallFirst } from './InstallFirst';
+import { withMissing } from './scenery-folders-view';
 import type { DrawnRoute } from './map/route-layers';
 import type { SightWaypointAction } from './LegSights';
 import { LegTable } from './LegTable';
@@ -952,10 +955,14 @@ function TourEditor({
                 void run(async () => {
                   const result = await api.exportFms(tour.id);
                   onMessage({
-                    text: t(CommonKey.toursExportedFms, {
-                      count: result.files.length,
-                      folder: result.folder,
-                    }),
+                    text: withMissing(
+                      t(CommonKey.toursExportedFms, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                      result.notInXPlane,
+                      t,
+                    ),
                     keep: true,
                   });
                 }, 'export')
@@ -970,10 +977,14 @@ function TourEditor({
                 void run(async () => {
                   const result = await api.exportLnmpln(tour.id);
                   onMessage({
-                    text: t(CommonKey.lnmExported, {
-                      count: result.files.length,
-                      folder: result.folder,
-                    }),
+                    text: withMissing(
+                      t(CommonKey.lnmExported, {
+                        count: result.files.length,
+                        folder: result.folder,
+                      }),
+                      result.notInXPlane,
+                      t,
+                    ),
                     keep: true,
                   });
                 }, 'export')
@@ -1119,6 +1130,7 @@ function TourEditor({
             </p>
             <LnmAircraft performance={tour.aircraft.performance} busy={busy} readOnly />
             <WarningList warnings={tour.warnings} folded />
+            <InstallFirst idents={tour.stops.map((stop) => stop.ident)} />
 
             <TestFlightResults
               tour={tour}
@@ -1204,7 +1216,13 @@ function TourEditor({
                           onClick={() =>
                             void run(async () => {
                               const loaded = await api.loadLeg(tour.id, index);
-                              onMessage({ text: t(CommonKey.toursLegLoaded, { ...loaded }) });
+                              onMessage({
+                                text: withMissing(
+                                  t(CommonKey.toursLegLoaded, { from: loaded.from, to: loaded.to }),
+                                  loaded.notInXPlane,
+                                  t,
+                                ),
+                              });
                             })
                           }
                         >
@@ -1300,6 +1318,7 @@ function TourEditor({
                     }
                   />
                   <WarningList warnings={tour.warnings} folded />
+                  <InstallFirst idents={tour.stops.map((stop) => stop.ident)} />
 
                   <h4>{t(CommonKey.toursStops)}</h4>
                   <ol className="tour-stops" start={0}>
@@ -1861,6 +1880,8 @@ function TourNavigation({
  */
 function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number }) {
   const { t } = useTranslation();
+  // Place names come from Wikidata, which can take a few seconds.
+  const [busy, setBusy] = useState(false);
   const plan = ivaoFlightPlan(tour, index);
   if (plan === undefined) return null;
   // The tour's own plan is the link; a click asks the server for the full one
@@ -1874,19 +1895,21 @@ function IvaoLink({ tour, index }: { readonly tour: Tour; readonly index: number
         target="_blank"
         rel="noreferrer"
         title={t(CommonKey.legsIvaoHint)}
+        aria-busy={busy}
         onClick={(event) => {
           event.preventDefault();
-          // Opened now, in the click, so no popup blocker stops it; filled when the plan comes.
-          const opened = window.open('', '_blank');
-          if (opened === null) return;
-          opened.opener = null;
-          void api.ivaoFlightPlan(tour.id, index).then(
-            ({ link }) => opened.location.replace(link),
-            () => opened.location.replace(fallback),
-          );
+          if (busy) return;
+          setBusy(true);
+          void api
+            .ivaoFlightPlan(tour.id, index)
+            .then(
+              ({ link }) => openExternal(link),
+              () => openExternal(fallback),
+            )
+            .finally(() => setBusy(false));
         }}
       >
-        {t(CommonKey.legsIvao)}
+        <BusyLabel busy={busy}>{t(CommonKey.legsIvao)}</BusyLabel>
       </a>
     </>
   );

@@ -75,7 +75,8 @@
     "addToTour": "Adicionar ao tour aberto",
     "removeFromTour": "Remover do tour aberto",
     "departFromHere": "Partir daqui",
-    "hamburgerFromHere": "Hambúrguer de US$ 100 daqui"
+    "hamburgerFromHere": "Hambúrguer de US$ 100 daqui",
+    "legendToInstall": "Cenário a instalar"
   },
   "airports": {
     "title": "Banco de dados de aeroportos",
@@ -118,7 +119,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Somente abertos",
     "installedOnly": "Cenário personalizado instalado",
-    "scheduledOnly": "Voos regulares"
+    "scheduledOnly": "Voos regulares",
+    "toInstall": "cenário baixado, não instalado",
+    "toInstallPacks": "Cenário baixado, não instalado: {{packs}}",
+    "notInXPlane": "fora do X-Plane até o cenário ser instalado",
+    "toInstallOnly": "Cenário a instalar"
   },
   "units": {
     "feet": "ft",
@@ -863,7 +868,11 @@
     "no-navdata": "Os dados de navegação do X-Plane (earth_awy.dat, CIFP) não foram encontrados: defina a pasta do X-Plane em Configurações.",
     "no-airline-routes": "Os dados abertos não têm rotas desta companhia: nenhum de seus voos foi registrado ainda. Escolha outra companhia ou informe você mesmo as rotas em “Suas próprias rotas”, abaixo da lista.",
     "no-schedules": "Estes arquivos não têm horários: escolha o pacote do Random Flight Database (Random Flight Database.zip) ou o Database.db dele, ou uma pasta de listas de voos da OpenSky (flightlist_….csv.gz).",
-    "active-flight": "Há um voo em andamento no X-Plane. Termine-o primeiro ou confirme que ele deve acabar."
+    "active-flight": "Há um voo em andamento no X-Plane. Termine-o primeiro ou confirme que ele deve acabar.",
+    "airport-not-installed": "O X-Plane ainda não tem o aeroporto de partida: instale primeiro o cenário dele. O tour diz qual é o pacote.",
+    "not-a-folder": "Essa pasta não existe.",
+    "folder-already-chosen": "Esta pasta já foi escolhida ou se sobrepõe a uma escolhida.",
+    "unknown-folder": "Esta pasta não está mais na lista."
   },
   "testTours": {
     "alaska": "Um circuito de trechos curtos a partir de Merrill Field, Anchorage, em um monomotor a pistão em meados de janeiro. Os aeródromos ficam distantes entre si, muitos têm pistas de cascalho e alguns trechos não têm aeródromo de alternativa ao alcance: verifique o combustível antes de cada trecho. A luz do dia dura apenas cerca de seis horas, então comece cada trecho cedo.",
@@ -2379,5 +2388,42 @@
     "kindPub": "pub",
     "kindBiergarten": "cervejaria ao ar livre",
     "kindFoodCourt": "praça de alimentação"
+  },
+  "folders": {
+    "title": "Cenários baixados",
+    "hint": "Pastas com cenários que você baixou, mas não instalou. O aplicativo apenas lê quais aeroportos estão nelas; não altera nem instala nada. Os tours preferem esses aeroportos e dizem quais cenários instalar antes do voo.",
+    "path": "Pasta de cenários baixados",
+    "add": "Adicionar",
+    "found": "Aeroportos: {{airports, number}} · pacotes e arquivos: {{files, number}} · leitura: {{date}}",
+    "notScanned": "Ainda não lida.",
+    "missing": "A pasta não está lá agora; talvez a unidade não esteja conectada. O que já foi lido é mantido.",
+    "reading": "Lendo pacotes: {{done, number}} de {{total, number}}…",
+    "starting": "Procurando pacotes…",
+    "scan": "Ler de novo",
+    "remove": "Remover da lista",
+    "airports": "Aeroportos encontrados ({{total, number}})",
+    "problems": "Não foi possível ler ({{total, number}})",
+    "withoutAirports": "Sem aeroporto ({{total, number}})",
+    "installed": "já instalado",
+    "oneOf": "um de: {{packs}}",
+    "installFirst": "Cenários a instalar antes do voo: {{idents}}",
+    "plansNotLoad": "O X-Plane não consegue carregar os planos com {{idents}} até o cenário ser instalado.",
+    "arrivalMissing": "O X-Plane ainda não tem {{idents}}: instale o cenário antes de voar para lá.",
+    "choice": "Cenários baixados",
+    "choiceHint": "Aeroportos cujo cenário está nas pastas escolhidas nas configurações, ainda não instalado. “Só eles” junto com “apenas cenário instalado” permite os dois tipos.",
+    "choicePrefer": "Preferir esses aeroportos",
+    "choiceOnly": "Só eles",
+    "choiceIgnore": "Ignorá-los",
+    "problem": {
+      "encrypted": "arquivo com senha",
+      "broken": "danificado ou incompleto",
+      "no-tool": "nenhum programa neste computador lê este formato: instale o WinRAR ou o 7-Zip",
+      "unsupported": "instalador ou formato que não pode ser lido",
+      "too-large": "arquivo de aeroportos grande demais",
+      "timeout": "a leitura demorou demais",
+      "missing-volume": "falta a primeira parte do arquivo",
+      "nested": "contém outros arquivos compactados: extraia-o primeiro",
+      "unreadable": "não foi possível abrir"
+    }
   }
 }

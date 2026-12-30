@@ -40,6 +40,8 @@ you fly it your way.
 - **Your scenery counts.** The app sees which airports have custom
   scenery installed and can prefer them. An airport a tour needs that
   X-Plane does not have is flagged, so you can add its scenery first.
+  Point it at your folder of downloads, and it plans tours to scenery you
+  have not installed yet and says which packs to install.
 
 ## The app at a glance
 

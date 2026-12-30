@@ -74,7 +74,8 @@
     "addToTour": "Zur geöffneten Tour hinzufügen",
     "removeFromTour": "Aus der geöffneten Tour entfernen",
     "departFromHere": "Von hier starten",
-    "hamburgerFromHere": "100-Dollar-Hamburger von hier"
+    "hamburgerFromHere": "100-Dollar-Hamburger von hier",
+    "legendToInstall": "Zu installierende Szenerie"
   },
   "airports": {
     "title": "Flugplatzdatenbank",
@@ -116,7 +117,11 @@
     "countryOption": "{{name}} ({{count, number}})",
     "openOnly": "Nur geöffnete",
     "installedOnly": "Custom Scenery installiert",
-    "scheduledOnly": "Linienverkehr"
+    "scheduledOnly": "Linienverkehr",
+    "toInstall": "Szenerie heruntergeladen, nicht installiert",
+    "toInstallPacks": "Szenerie heruntergeladen, nicht installiert: {{packs}}",
+    "notInXPlane": "erst nach Installation der Szenerie in X-Plane",
+    "toInstallOnly": "Zu installierende Szenerie"
   },
   "units": {
     "feet": "ft",
@@ -849,7 +854,11 @@
     "no-navdata": "Die Navigationsdaten von X-Plane (earth_awy.dat, CIFP) wurden nicht gefunden: Legen Sie den X-Plane-Ordner in den Einstellungen fest.",
     "no-airline-routes": "Die offenen Daten enthalten keine Strecken dieser Fluggesellschaft: Noch keiner ihrer Flüge wurde erfasst. Wählen Sie eine andere Fluggesellschaft oder geben Sie ihre Strecken selbst unter „Eigene Strecken“ unter der Liste ein.",
     "no-schedules": "Diese Dateien enthalten keine Flugpläne: Wählen Sie das Archiv von Random Flight Database (Random Flight Database.zip) oder dessen Database.db, oder einen Ordner mit OpenSky-Fluglisten (flightlist_….csv.gz).",
-    "active-flight": "In X-Plane ist ein Flug im Gange. Beende ihn zuerst oder bestätige, dass er enden soll."
+    "active-flight": "In X-Plane ist ein Flug im Gange. Beende ihn zuerst oder bestätige, dass er enden soll.",
+    "airport-not-installed": "X-Plane kennt den Abflugort noch nicht: Installieren Sie zuerst seine Szenerie. Welches Paket es ist, steht in der Tour.",
+    "not-a-folder": "Diesen Ordner gibt es nicht.",
+    "folder-already-chosen": "Dieser Ordner ist bereits gewählt oder überschneidet sich mit einem gewählten.",
+    "unknown-folder": "Dieser Ordner ist nicht mehr in der Liste."
   },
   "testTours": {
     "alaska": "Ein Rundkurs aus kurzen Etappen ab Merrill Field, Anchorage, in einem Leichtflugzeug (Kolben) Mitte Januar. Die Flugplätze liegen weit auseinander, viele haben Schotterpisten, und manche Etappen haben keinen erreichbaren Ausweichflugplatz: Prüfen Sie vor jeder Etappe den Kraftstoff. Das Tageslicht dauert nur etwa sechs Stunden, starten Sie also jede Etappe früh.",
@@ -2327,5 +2336,42 @@
     "kindPub": "Kneipe",
     "kindBiergarten": "Biergarten",
     "kindFoodCourt": "Food-Court"
+  },
+  "folders": {
+    "title": "Heruntergeladene Szenerien",
+    "hint": "Ordner mit Szenerien, die Sie heruntergeladen, aber nicht installiert haben. Die Anwendung liest nur, welche Flughäfen darin sind; sie ändert und installiert nichts. Touren bevorzugen diese Flughäfen und nennen die Szenerien, die vor dem Flug zu installieren sind.",
+    "path": "Ordner mit heruntergeladenen Szenerien",
+    "add": "Hinzufügen",
+    "found": "Flughäfen: {{airports, number}} · Pakete und Archive: {{files, number}} · gelesen am {{date}}",
+    "notScanned": "Noch nicht gelesen.",
+    "missing": "Der Ordner ist gerade nicht da, vielleicht ist das Laufwerk nicht verbunden. Das früher Gelesene bleibt erhalten.",
+    "reading": "Pakete werden gelesen: {{done, number}} von {{total, number}}…",
+    "starting": "Pakete werden gesucht…",
+    "scan": "Neu lesen",
+    "remove": "Aus der Liste entfernen",
+    "airports": "Gefundene Flughäfen ({{total, number}})",
+    "problems": "Nicht lesbar ({{total, number}})",
+    "withoutAirports": "Ohne Flughafen ({{total, number}})",
+    "installed": "bereits installiert",
+    "oneOf": "eines von: {{packs}}",
+    "installFirst": "Vor dem Flug zu installierende Szenerien: {{idents}}",
+    "plansNotLoad": "X-Plane kann die Pläne mit {{idents}} erst laden, wenn deren Szenerie installiert ist.",
+    "arrivalMissing": "X-Plane kennt {{idents}} noch nicht: Installieren Sie die Szenerie, bevor Sie dorthin fliegen.",
+    "choice": "Heruntergeladene Szenerien",
+    "choiceHint": "Flughäfen, deren Szenerie in den in den Einstellungen gewählten Ordnern liegt und noch nicht installiert ist. „Nur diese“ zusammen mit „nur installierte Szenerie“ erlaubt beide Arten.",
+    "choicePrefer": "Diese Flughäfen bevorzugen",
+    "choiceOnly": "Nur diese",
+    "choiceIgnore": "Nicht beachten",
+    "problem": {
+      "encrypted": "Archiv mit Passwort",
+      "broken": "beschädigt oder unvollständig",
+      "no-tool": "kein Programm auf diesem Computer liest dieses Format: Installieren Sie WinRAR oder 7-Zip",
+      "unsupported": "Installationsprogramm oder nicht lesbares Format",
+      "too-large": "Flughafendatei zu groß",
+      "timeout": "Lesen dauerte zu lange",
+      "missing-volume": "der erste Teil des Archivs fehlt",
+      "nested": "enthält weitere Archive: zuerst entpacken",
+      "unreadable": "ließ sich nicht öffnen"
+    }
   }
 }

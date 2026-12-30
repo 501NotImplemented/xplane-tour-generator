@@ -17,5 +17,6 @@ export const testNavdata = (): NavdataSource => {
     database: () => Promise.resolve(db),
     procedures: () => Promise.resolve(null),
     approachAirports: () => new Set(['EDFM']),
+    loadAirportCodes: () => Promise.resolve(undefined),
   };
 };

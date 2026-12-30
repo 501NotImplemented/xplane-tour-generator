@@ -10,6 +10,7 @@
  * that (a jet) may still go, on a shorter leg than it usually flies.
  */
 import { BadgeLimit } from '../badge/badge.constants';
+import type { FolderScenery } from '../airports/scenery-folder';
 import { AircraftClasses, RouteTopology, type AircraftClassId } from './generator.constants';
 import type { GeneratorRequest } from './generator-types';
 
@@ -35,6 +36,8 @@ export interface HamburgerRequest {
   readonly preferred?: readonly string[];
   /** Prefer a field the way to which passes sights. */
   readonly preferSights?: boolean;
+  /** Fields whose scenery waits in a scenery folder; absent: preferred. */
+  readonly folderScenery?: FolderScenery;
 }
 
 /** The longest leg each way, in nautical miles, for an aircraft class. */
@@ -60,6 +63,7 @@ export function hamburgerRequest(input: HamburgerRequest): GeneratorRequest {
     ...(input.avoided?.length ? { avoided: [...input.avoided] } : {}),
     ...(input.preferred?.length ? { preferred: [...input.preferred] } : {}),
     ...(input.preferSights === true ? { preferSights: true } : {}),
+    ...(input.folderScenery === undefined ? {} : { folderScenery: input.folderScenery }),
     seed: input.seed,
     plannedAt: input.plannedAt,
   };

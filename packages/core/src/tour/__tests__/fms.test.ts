@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { airacCycle, airportFmsCode, legFms, tourFms } from '../fms';
+import { airacCycle, airportFmsCode, fmsPlanName, legFms, sameFmsPlan, tourFms } from '../fms';
 import type { Tour, TourLeg, TourStop } from '../tour-types';
 import { IfrRouteFixture } from './ifr-route.fixture';
 
@@ -113,6 +113,30 @@ describe('FMS plans', () => {
     expect(text).toContain('ADEP PACD');
     expect(text).toContain('ADES A79');
     expect(text).toContain('1 A79 ADES 49.000000');
+  });
+
+  it('names an airport by its other ICAO code, unless the navdata has the ident', () => {
+    const khartoum = { ident: 'HSSS', icaoCode: 'HSSK', faaCode: null };
+    const tashkent = { ident: 'UTTT', icaoCode: 'UZTT', faaCode: null };
+    expect(airportFmsCode(khartoum)).toBe('HSSK');
+    expect(airportFmsCode(khartoum, new Set(['HSSK']))).toBe('HSSK');
+    expect(airportFmsCode(tashkent, new Set(['UTTT']))).toBe('UTTT');
+    expect(airportFmsCode(tashkent, new Set(['UZTT']))).toBe('UZTT');
+    const text = legFms(
+      stop('HELX', 25.67, 32.7, 293),
+      stop('HSSS', 15.59, 32.55, 1265),
+      leg,
+      new Date('2026-12-04T00:00:00Z'),
+      (ident) => (ident === 'HSSS' ? 'HSSK' : undefined),
+    );
+    expect(text).toContain('ADES HSSK');
+    expect(text).toContain('1 HSSK ADES 1265.000000');
+    expect(fmsPlanName({ name: 'tour-01-HELX-HSSS.fms', content: text })).toBe('HELX-HSSK.fms');
+  });
+
+  it('knows a plan again in another AIRAC cycle', () => {
+    expect(sameFmsPlan('I\nCYCLE 2612\nADEP A\n', 'I\r\nCYCLE 2613\r\nADEP A\r\n')).toBe(true);
+    expect(sameFmsPlan('CYCLE 2612\nADEP A\n', 'CYCLE 2612\nADEP B\n')).toBe(false);
   });
 
   it('names the AIRAC cycle in effect', () => {

@@ -62,6 +62,8 @@ export const MapColor = {
   heliport: '#7a4ca0',
   closed: '#9a9a9a',
   installed: '#1f9d55',
+  /** Scenery downloaded, not installed. */
+  toInstall: '#f2b705',
   stroke: '#ffffff',
   selected: '#e0662b',
   labelText: '#1f2933',

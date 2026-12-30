@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AircraftClassId,
+  FolderScenery,
   AircraftClasses,
   CommonKey,
   GrandStageBy,
@@ -34,6 +35,8 @@ import type { DrawnRoute } from './map/route-layers';
 import { byRegionLabel, regionLabel } from './region-label';
 import { drawnTour } from './tour-view';
 import { SeriesCard } from './SeriesCard';
+import { FolderScenerySelect } from './FolderScenerySelect';
+import { InstallFirst } from './InstallFirst';
 import { AircraftClassKeys, customsHint } from './generator-form';
 import { countryNamer, shortRoute } from './tour-list-view';
 
@@ -58,6 +61,7 @@ interface GrandForm {
   readonly stageHours: number;
   readonly skipVisited: boolean;
   readonly onlyInstalledScenery: boolean;
+  readonly folderScenery: FolderScenery;
   readonly clearCustoms: boolean;
   readonly name: string;
 }
@@ -73,6 +77,7 @@ const EmptyForm: GrandForm = {
   stageHours: GrandTourLimit.defaultStageHours,
   skipVisited: true,
   onlyInstalledScenery: false,
+  folderScenery: FolderScenery.prefer,
   // As in the generator: on by default.
   clearCustoms: true,
   name: '',
@@ -100,6 +105,7 @@ const requestOf = (form: GrandForm, area: readonly DrawnCorner[] = []): GrandTou
   stageHours: form.stageHours,
   skipVisited: form.skipVisited,
   onlyInstalledScenery: form.onlyInstalledScenery,
+  folderScenery: form.folderScenery,
   allowClosed: false,
   allowMilitary: false,
   clearCustoms: form.clearCustoms,
@@ -557,6 +563,10 @@ export function GrandTourCard({
                   />{' '}
                   {t(CommonKey.grandOnlyScenery)}
                 </label>
+                <FolderScenerySelect
+                  value={form.folderScenery}
+                  onChange={(folderScenery) => update({ folderScenery })}
+                />
                 <label className="check">
                   <input
                     type="checkbox"
@@ -594,6 +604,7 @@ export function GrandTourCard({
                       speed: AircraftClasses[preview.request.aircraftClass].cruiseKts,
                     })}
                   </p>
+                  <InstallFirst idents={preview.targets} />
                   {preview.skippedVisited > 0 && (
                     <p className="muted">
                       {t(CommonKey.grandSkipped, { count: preview.skippedVisited })}
